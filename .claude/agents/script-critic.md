@@ -1,0 +1,1 @@
+../skills/motion-copy/agents/script-critic.md

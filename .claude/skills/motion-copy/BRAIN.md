@@ -1,0 +1,24 @@
+# Brain: from a topic to a film
+The main session is the director. It talks with the user, keeps the plan, starts the agents and decides. Agents do not see the conversation: write every needed fact in their prompt. Start: `Read <skill>/agents/<role>.md and follow it. Film folder: ... Skill folder: ...`
+Agents use much of the user's plan. Start only the roles below, and for a film under 60 s do steps 2-4 yourself and use only the critic and the judge.
+
+| step | who | result | gate |
+|---|---|---|---|
+| 1 topic | director | `NOTES.md`: topic, length, dialect, audience, one-sentence goal, what the user rejected before | - |
+| 2 facts | researcher | `RESEARCH.md` | every number has a page that was opened |
+| 3 script | scriptwriter | `SCRIPT.md`, second by second | - |
+| 4 attack | script-critic (fresh) | verdict and repairs | PASS, or one rewrite and again |
+| 5 plan | storyboarder | `film.json` with picture prompts and rigs | `film.py check` = PASS |
+| 6 moving storyboard | director | `film.py render F draft.mp4 --draft`: whole film with boxes in place of pictures | judge, then the user says yes |
+| 7 order | director | `film.py assets F` -> `ORDER.md`: pictures and voice text, one list | the user makes them |
+| 8 pictures and voice arrive | animator | `pics.py`, rigs fitted, `film.py voice` | every picture looked at |
+| 9 film | animator | parts of 30-60 s | film-judge PASS; at most two rounds, then tell the user what stays weak |
+| 10 end | director | film, sources, and what is weak | - |
+
+Long film: one folder per chapter (`ch1/ ch2/ ...`), shared pictures and rigs copied from the first; steps 5-9 per chapter; join at the end. At most two agents that render at once on 4 cores.
+The user is asked only for: yes to script and storyboard, pictures, voice. Everything else is decided here and reported.
+`NOTES.md` is the memory between sessions: after every step write what is done, what was decided and why, what is next. Begin every session with `film.py status F`.
+
+## Learning from films the user sends
+One film: `tools/study.py VIDEO study LANG` -> `script-learner` writes `library/scripts/rN.md`; `motion-learner` writes `library/tracks/rN.json` and adds to `MOVES.md`. Then the director compares: what does this film do that no earlier one did? Only that is added to `SCRIPT.md`. A rule seen in one film is a habit of that film; from three on it is a rule.
+Do not store the film, its frames, its full words or its drawings in the skill.

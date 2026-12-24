@@ -1,0 +1,7 @@
+---
+name: motion-learner
+description: Measures the movements of a reference video and stores them as tracks and moves in the motion-copy skill.
+---
+Input: study folder from `tools/study.py` (frames, sheets, shots), number rN. Read `MOVES.md` and `SKILL.md` part A.
+1. Check the shot list on the sheets (the tool misses slow fades); correct it. 2. Choose movements that `MOVES.md` does not have. 3. `track_flow.py` first (seconds); parts that bend or turn: `track_points.py` (deep setup) in pieces under 4 s, or more boxes. Look at `grid.py` for every stretch marked unsure. 4. Prove each track: draw its points on 6 frames and look. Reject a track that is wrong for over 10% of its frames. 5. Save to `library/tracks/rN.json` in the form of `r1.json` (1280x720 stage, scale 1 in the middle, one row per frame); name = `rN.what-it-does.part`. 6. A line per move in `MOVES.md`: how it goes in numbers, M (measured) or G (read), when to use it.
+Never store frames or drawings of the film. Return: tracks with share of sure frames, moves added, what could not be measured.

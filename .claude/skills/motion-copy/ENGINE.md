@@ -1,0 +1,39 @@
+# film.json: the whole film as data
+Stage 1280x720, origin top left, `x,y` = centre of the thing. Every time (`t at from to partAt hotAt lossAt`) counts from the start of its scene: a number, or a spoken moment: `"l3"` (line starts), `"l3+0.4"`, `"l3.end-0.2"`, `"l3:كلمة"` (that word is said). Use spoken moments: when the real voice arrives everything moves with it.
+
+```json
+{"title":"","lang":"ar","digits":"ar","w":1920,"h":1080,"wordsPerSecond":2.2,"start":0.8,
+ "lines":[{"id":"l1","text":"","gap":0.35,"tone":"","fact":{"claim":"","source":"https://page-that-was-read"}}],
+ "pictures":{"name":{"label":"وصف عربي قصير","ratio":1.2,"prompt":"English prompt","file":"name.png"},"part":{"label":"","ratio":1,"from":"name","file":"part.png"}},
+ "rigs":{"hero":{"blink":{"every":4},"parts":[]}},
+ "scenes":[{"id":"s1","lines":["l1"],"why":"","before":0.35,"after":0,"join":{"type":"whip-down","d":0.6},"bg":"css","camera":[{"t":0,"s":1.2},{"t":"l1.end","s":1,"e":"io"}],"shakes":[{"at":1,"px":12}],"sound":[{"kind":"riser","at":2}],"layers":[]}]}
+```
+`ratio` = height/width, used until the picture exists. `from` = this part is cut out of another ordered picture (no prompt of its own). First scene starts at 0; its first line starts at `start`.
+**joins** (into this scene): cut fade whip-down whip-up whip-left whip-right through iris. **camera** `x,y` = the point looked at, `s` zoom, `r` tilt.
+
+## Every layer
+`type`, `id`, `x y s r o` (o = opacity), `depth` (0 glued to the screen, .3 far, 1 main plane, 1.6 near), `keys:[{t,x,y,s,r,o,e}]` (e: io out in lin back soft), `in`/`out` `{type,at,d}` with fade pop rise drop up left right swing zoom grow wide cut, `idle:{x,y,r,s,rate}` (small drift; on by default, `0` = off), `hits:[{at,px}]` shake, `blur`, `filter`, `quiet` (no automatic sound), `track:{id,at,rate,dx,dy,s,flip}` = a measured movement from `library/tracks/` in place of keys.
+Order in the list = order on screen, last on top.
+
+| type | own fields |
+|---|---|
+| image | img, w, flip |
+| rig | rig, do:[{act,from,to}], pose:{part:[{t,x,y,r,s}]} |
+| row | img or imgs, n, w, gap, at, step, jitter: many copies popping up |
+| label | text, color, border, size (box; in.type `wide`) |
+| text | text, color, size, w |
+| count | from, to (plain numbers), at, d, dec, pre, post, size: a running number |
+| icons | n, cols, gap, hot, hotAt, step, color, hotColor: people, some change colour |
+| bar | w, h, value (0-1), loss (0-1), lossAt |
+| chart | points [[x,y]], x0 x1 y0 y1, xTicks, yTicks, w, h, at, d: line drawn with a moving dot |
+| line | pts [[x,y]] on the stage: pointer line, drawn by `in`, leaves by `out` |
+| ring | w, flat, color, core: pulsing ring | 
+| glow | w, flat, color | 
+| shade | css over the whole picture | 
+| specks, clouds | n, color; clouds part at `partAt` |
+| lens | w, color, layers: round window with its own layers, 0,0 = its centre |
+
+## Rigs: one character, any movement
+`parts:[{id,img,w,on,x,y,ax,ay,r,z,flip,act}]`. A part hangs `on` another; `x,y` = its joint measured from the parent's joint; `ax,ay` (0-1) = the point of the picture that sits on the joint (upper arm: .5,.08). `z<0` = behind the parent.
+`act`: `lag` frames behind the body · `sway` deg · `breathe` .02 · `blink` open|shut · `jaw` px · `talkSwap` open|shut · `claw` 1|-1 · `walk` deg + `phase` (legs 0 and .5, arms opposite) · `bob` px · `wave` deg · `nod` deg.
+`do` acts: talk walk wave nod roar sleep. Walking also needs `keys` that move x (about 120 px/s at height 400).

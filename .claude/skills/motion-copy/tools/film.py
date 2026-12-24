@@ -1,0 +1,245 @@
+"""One film = one folder: film.json (the plan), pictures/, voice/, sfx/, music/.   film.py COMMAND FOLDER [...]
+ check   rules a plan must pass (exit 1 on errors)      assets  ORDER.md: every picture prompt + the voice text the user must make
+ voice   read voice/*, find every line in it, cut and place it      build   plan -> engine data + sound
+ still   FOLDER OUT.jpg T T ...   stills beside each other          render  FOLDER OUT.mp4 [FROM TO] [--draft]
+ status  what is done and what is missing
+Pictures that do not exist yet appear as labelled boxes, so the whole film can be watched before any picture is made."""
+import sys,os,json,re,glob,math,subprocess as sp,shutil,wave,difflib,copy
+from concurrent.futures import ThreadPoolExecutor as X
+S=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); C=os.path.expanduser('~/.cache/motion-copy'); cmd,D=sys.argv[1],os.path.abspath(sys.argv[2]); R=sys.argv[3:]
+P=json.load(open(D+'/film.json')); FPS=30; LINES={l['id']:l for l in P['lines']}; ORDER=[l['id'] for l in P['lines']]
+MF=D+'/voice/lines.json'; MEAS=json.load(open(MF)) if os.path.exists(MF) else {}
+nw=lambda t:len(re.findall(r'\w+',re.sub('[\u064b-\u0652]','',t)))
+RATE=P.get('wordsPerSecond',2.2)
+def dur(l): return MEAS[l['id']]['len'] if l['id'] in MEAS else l.get('sec') or max(1.0,nw(l['text'])/RATE)
+def timeline():
+    t=P.get('start',.8); T={}
+    for sc in P['scenes']:
+        sc['_from']=0 if sc is P['scenes'][0] else t; t=sc['_from']+(P.get('start',.8) if sc is P['scenes'][0] else sc.get('before',.35))
+        for i in sc['lines']: l=LINES[i]; T[i]=(t,t+dur(l)); t=T[i][1]+l.get('gap',.35)
+        t+=sc.get('after',0); sc['_to']=t
+        if sc.get('sec') and t-sc['_from']<sc['sec']: t=sc['_to']=sc['_from']+sc['sec']
+    return T,t
+def moment(v,sc,T,where):
+    if not isinstance(v,str): return v
+    m=re.fullmatch(r'([\w-]+?)(\.end)?(?::([^+]+?))?\s*([+-]\s*[\d.]+)?',v.strip())
+    if not m or m[1] not in T: raise SystemExit(f'{where}: time "{v}" is not understood. Use 1.5, "l3", "l3+0.4", "l3.end-0.2" or "l3:word"')
+    a,b=T[m[1]]; t=b if m[2] else a
+    if m[3]:
+        w=MEAS.get(m[1],{}).get('words'); tx=LINES[m[1]]['text']; q=tx.find(m[3])
+        if q<0: raise SystemExit(f'{where}: "{m[3]}" is not in line {m[1]}')
+        k=nw(tx[:q]); t=a+(w[k] if w and k<len(w) else (b-a)*q/len(tx))
+    return round(t+float((m[4] or '0').replace(' ',''))-sc['_from'],3)
+TK={'t','at','from','to','partAt','hotAt','lossAt'}
+def walk(o,sc,T,w):
+    if isinstance(o,dict): return {k:(moment(v,sc,T,w) if k in TK else walk(v,sc,T,w)) for k,v in o.items()}
+    return [walk(x,sc,T,w) for x in o] if isinstance(o,list) else o
+def tracks():
+    r={}
+    for f in glob.glob(S+'/library/tracks/*.json')+glob.glob(D+'/tracks/*.json'): r.update(json.load(open(f))['tracks'])
+    return r
+def pics():
+    from PIL import Image
+    r={}
+    for n,p in P['pictures'].items():
+        f=p.get('file',n+'.png'); q=f'{D}/pictures/{f}'; e=os.path.exists(q); r[n]=dict(file='film/'+f,label=p.get('label',n),ratio=p.get('ratio',1),ready=e)
+        if e: r[n]['w'],r[n]['h']=Image.open(q).size
+    return r
+def used(o,k):
+    if isinstance(o,dict):
+        for a,b in o.items():
+            if a==k: yield from (b if isinstance(b,list) else [b])
+            elif a==k+'s' and k=='img': yield from b
+            else: yield from used(b,k)
+    elif isinstance(o,list):
+        for a in o: yield from used(a,k)
+def events(sc):
+    """moments in a resolved scene when the viewer sees something new"""
+    E=[0]
+    for l in sc['layers']:
+        for k in ('in','out'):
+            if isinstance(l.get(k),dict): E.append(l[k].get('at',0) or 0)
+        E+=[h['at'] for h in l.get('hits',[])]+[d['from'] for d in l.get('do',[])]
+        E+=[l[k] for k in ('at','partAt','hotAt','lossAt') if isinstance(l.get(k),(int,float))]
+        for K in [l.get('keys',[])]+list((l.get('pose') or {}).values()): E+=[k['t'] for k,j in zip(K,K[1:]) if any(k.get(p)!=j.get(p) for p in 'xysro' if p in j)]
+        if l.get('track'): E+=[x*1.5 for x in range(int((sc['to']-sc['from'])/1.5)+1)]
+    c=sc.get('camera',[]); E+=[k['t'] for k,j in zip(c,c[1:]) if any(abs((k.get(p) or 0)-(j.get(p) or 0))>(.04 if p=='s' else 25) for p in 'xys' if p in j)]
+    return sorted(e for e in E if 0<=e<=sc['to']-sc['from'])
+def resolve():
+    T,end=timeline(); out=[]
+    for sc in P['scenes']:
+        q=walk({k:v for k,v in sc.items() if not k.startswith('_') and k not in('lines','why','before','after','sec')},sc,T,'scene '+sc['id']); q['from'],q['to']=round(sc['_from'],3),round(sc['_to'],3)
+        j=q.get('join'); q['lead']=(j.setdefault('d',.6)/2 if j and j['type']!='cut' and out else 0); q.setdefault('layers',[]); out.append(q)
+    return T,out,round(end+P.get('tail',.6),2)
+KINDS={'image','rig','label','text','count','icons','bar','chart','line','ring','glow','shade','specks','clouds','row','lens'}
+MOVES={'fade','pop','rise','drop','up','left','right','swing','zoom','grow','wide','cut'}; JOINS={'cut','fade','whip-down','whip-up','whip-left','whip-right','through','iris'}
+def check(quiet=False):
+    E,W=[],[]; T,sc,end=resolve(); K=tracks(); seen=[i for s in P['scenes'] for i in s['lines']]
+    if seen!=ORDER: E.append('scenes must use every line once, in order; differs near '+str(next((a,b) for a,b in zip(seen+[None],ORDER+[None]) if a!=b)))
+    for l in P['lines']:
+        r=nw(l['text'])/dur(l); 
+        if r>3.0: E.append(f"{l['id']}: {r:.1f} words a second cannot be spoken clearly (aim 1.8-2.6)")
+        if nw(l['text'])>18: W.append(f"{l['id']}: {nw(l['text'])} words; one breath is about 14")
+        if (re.search(r'[0-9٠-٩]|بالمية|بالمئة|مليون|مليار|ألف|نص |ثلث|ربع',l['text']) or l.get('fact')) and not (l.get('fact') or {}).get('source'): E.append(f"{l['id']}: has a number or fact without fact.source")
+        if (l.get('fact') or {}).get('source') and not l['fact']['source'].startswith('http'): E.append(f"{l['id']}: fact.source must be the address of the page that was read")
+    last=[]
+    for s,src in zip(sc,P['scenes']):
+        n='scene '+s['id']; L=s['to']-s['from']
+        if not src.get('why'): E.append(n+': no "why" (what the viewer must understand or feel here)')
+        if (s.get('join') or {}).get('type','cut') not in JOINS: E.append(f"{n}: unknown join {s['join']['type']}")
+        for i,l in enumerate(s['layers']):
+            w=f"{n} layer {i} ({l.get('id') or l.get('type')})"
+            if l.get('type') not in KINDS: E.append(w+': unknown type'); continue
+            for k in('in','out'):
+                if isinstance(l.get(k),dict) and l[k].get('type') not in MOVES: E.append(f"{w}: unknown move {l[k].get('type')}")
+            if l.get('track') and l['track']['id'] not in K: E.append(f"{w}: no measured track {l['track']['id']}")
+            if l['type']=='rig' and l.get('rig') not in P.get('rigs',{}): E.append(f"{w}: no rig {l.get('rig')}")
+            if l['type'] in('label','text'):
+                if nw(l['text'])>7: W.append(f'{w}: {nw(l["text"])} words on screen, keep to 6')
+                x,y=l.get('x',640),l.get('y',360); half=len(l['text'])*l.get('size',32)*.27
+                if l.get('depth',1)==0 and not(half+20<x<1260-half and 35<y<690): W.append(w+': text may leave the picture')
+        ev=events(s)+[L]; g=max((b-a,a) for a,b in zip(ev,ev[1:])) if len(ev)>1 else (L,0)
+        if g[0]>3.2: E.append(f'{n}: nothing new happens for {g[0]:.1f} s from {g[1]:.1f} s (limit 3.2)')
+        if L>14: W.append(f'{n}: {L:.0f} s long (reference film: about 8 s)')
+        sig=(s.get('camera') and 'cam',(s.get('join') or {}).get('type'),tuple(sorted({l['type'] for l in s['layers'] if l['type'] not in('shade','specks','glow','clouds')})));
+        if last[-2:]==[sig,sig]: W.append(n+': third scene in a row built the same way')
+        last.append(sig)
+    U=set(used(P['scenes'],'img'))|set(used(P.get('rigs',{}),'img'))
+    for i in U-set(P['pictures']): E.append(f'picture "{i}" is used but not listed in pictures')
+    for i in set(P['pictures'])-U: W.append(f'picture "{i}" is listed but never used')
+    for n,p in P['pictures'].items():
+        if not p.get('prompt') and not p.get('from') and not os.path.exists(f"{D}/pictures/{p.get('file',n+'.png')}"): E.append(f'picture "{n}": no prompt')
+    if not quiet:
+        ev=sum(len(set(round(e,1) for e in events(s))) for s in sc); print(f"{len(sc)} scenes, {len(P['lines'])} lines, {len(P['pictures'])} pictures, {end:.1f} s, {sum(nw(l['text']) for l in P['lines'])/end:.2f} words/s, something new every {end/max(1,ev):.1f} s")
+        for e in E: print('ERROR  ',e)
+        for w in W: print('look at',w)
+        print('PASS' if not E else f'{len(E)} errors')
+    return E
+def assets():
+    q=pics(); sheet={}; o=[f"# المطلوب منك: {P['title']}\n","## 1. الصور\nكلها بنفس محادثة ChatGPT وبهذا الترتيب. سمّي كل صورة بالاسم المكتوب.\n"]; k=0
+    for n,p in P['pictures'].items():
+        if q[n]['ready'] or p.get('from') and p['from']!=n or not p.get('prompt'): continue
+        k+=1; o.append(f"{k}. **{n}** ({p.get('label',n)})\n```\n{p['prompt']}\n```")
+    if not k: o.append('كل الصور وصلت.')
+    o.append(f"\n## 2. الصوت (ElevenLabs)\nملف واحد، أو ملف لكل جزء. لا تغيّر الكلام. {P.get('voiceNote','')}\n```\n"+'\n\n'.join('\n'.join(LINES[i]['text'] for i in s['lines']) for s in P['scenes'])+'\n```' if not MEAS else '\n## 2. الصوت\nوصل.')
+    open(D+'/ORDER.md','w').write('\n'.join(o)); print(f'ORDER.md: {k} pictures, voice '+('done' if MEAS else 'needed'))
+def norm(t): return re.sub('[^\\w]','',re.sub('[\u064b-\u0652\u0640]','',t).replace('أ','ا').replace('إ','ا').replace('آ','ا').replace('ى','ي').replace('ة','ه').replace('گ','ك').replace('چ','ج').replace('ؤ','و').replace('ئ','ي'))
+def voice():
+    import numpy as np; from faster_whisper import WhisperModel
+    fs=sorted(f for f in glob.glob(D+'/voice/*') if f.lower().endswith(('.mp3','.wav','.m4a'))and not f.endswith('/all.wav'))
+    if not fs: raise SystemExit('put the recordings in voice/ first')
+    sp.run(['ffmpeg','-v','error','-y',*sum([['-i',f] for f in fs],[]),'-filter_complex',''.join(f'[{i}:a]aresample=48000,aformat=channel_layouts=mono[a{i}];' for i in range(len(fs)))+''.join(f'[a{i}]' for i in range(len(fs)))+f'concat=n={len(fs)}:v=0:a=1','-bitexact','-map_metadata','-1',D+'/voice/all.wav'],check=True)
+    a=np.frombuffer(open(D+'/voice/all.wav','rb').read()[44:],np.int16).astype(np.float32)/32768; lo=a[:len(a)//3*3].reshape(-1,3).mean(1)
+    ws=[w for s in WhisperModel(os.environ.get('WHISPER','small'),device='cpu',compute_type='int8',cpu_threads=4).transcribe(lo,language=P.get('lang','ar'),word_timestamps=True,initial_prompt=' '.join(l['text'] for l in P['lines'])[:400])[0] for w in s.words]
+    A,ai='',[]                                    # heard letters -> time; script letters -> line and word
+    for w in ws:
+        z=norm(w.word)
+        for j in range(len(z)): ai.append(w.start+(w.end-w.start)*j/len(z))
+        A+=z
+    B,bi='',[]
+    for l in P['lines']:
+        for j,w in enumerate(re.findall(r'\S+',l['text'])):
+            z=norm(w); bi+=[(l['id'],j)]*len(z); B+=z
+    M={}
+    for m in difflib.SequenceMatcher(None,A,B,autojunk=False).get_matching_blocks():
+        for k in range(m.size): M[m.b+k]=ai[m.a+k]
+    print(f'{len(M)/max(1,len(B)):.0%} of the script was heard'); 
+    e=np.sqrt(np.convolve(a**2,np.ones(960)/960,'same'))[::480]; th=max(.004,np.percentile(e,95)*.06); quiet=e<th; out={}; pos=0
+    ends=[]; N=len(P['lines'])
+    st=[]
+    for l in P['lines']: v=[(k,M[k]) for k,x in enumerate(bi) if x[0]==l['id'] and k in M]; st.append((v[0][1] if v else None,v[-1][1] if v else None))
+    bad=[P['lines'][i]['id'] for i,x in enumerate(st) if x[0] is None]
+    if bad: raise SystemExit('not heard in the recording: '+', '.join(bad))
+    cut=[0]
+    for i in range(1,N):                         # the longest quiet place between two lines
+        x,y=int(max(cut[-1]+.2,st[i-1][1]-.1)*100),int((st[i][0]+.35)*100); best=(0,(x+y)//2); k=x
+        while k<y:
+            if quiet[k]:
+                j=k
+                while j<len(quiet) and quiet[j]: j+=1
+                if j-k>best[0]: best=(j-k,(j+k)//2)
+                k=j
+            k+=1
+        cut.append(best[1]/100)
+        if best[0]<8: print(f"{P['lines'][i-1]['id']} -> {P['lines'][i]['id']}: no pause between them, cut at {best[1]/100:.2f} s; listen to it")
+    cut.append(len(a)/48000)
+    for i,l in enumerate(P['lines']):
+        x,y=int(cut[i]*100),int(cut[i+1]*100); v=np.where(~quiet[x:y])[0]; s0=(x+v[0])/100-.04 if len(v) else cut[i]; s1=(x+v[-1])/100+.1 if len(v) else cut[i+1]; W=re.findall(r'\S+',l['text']); wt=[]
+        for j in range(len(W)): q=[M[k] for k,z in enumerate(bi) if z==(l['id'],j) and k in M]; wt.append(round(max(0,min(q)-s0),2) if q else (wt[-1]+.2 if wt else 0))
+        out[l['id']]=dict(start=round(s0,3),len=round(s1-s0,3),words=wt)
+    json.dump(out,open(MF,'w'),ensure_ascii=False,indent=0); print('voice placed:',', '.join(f"{k} {v['len']:.1f}s" for k,v in out.items()))
+def sound(T,sc,end,out):
+    import numpy as np
+    r=48000; n=int(end*r); g=np.random.default_rng(5); fx=np.zeros(n); vo=np.zeros(n); mu=np.zeros(n); tt=lambda d:np.arange(int(d*r))/r
+    def add(b,t,x):
+        i=int(t*r)
+        if i<0: x=x[-i:]; i=0
+        if i<n: b[i:i+len(x)]+=x[:n-i]
+    def load(p): q=sp.run(['ffmpeg','-v','error','-i',p,'-ac','1','-ar',str(r),'-f','f32le','-'],capture_output=True).stdout; return np.frombuffer(q,np.float32).astype(float)
+    own={os.path.splitext(os.path.basename(f))[0]:f for f in glob.glob(D+'/sfx/*')}
+    def make(k):
+        if k in own: return load(own[k])
+        if k=='whoosh': x=tt(.8); return .30*np.convolve(g.standard_normal(len(x)),np.ones(14)/14,'same')*np.exp(-((x-.45)/.15)**2)*2
+        if k=='boom': x=tt(1.1); return .5*np.sin(2*np.pi*(68*x-22*x**2))*np.exp(-x*4.5)
+        if k=='pop': x=tt(.14); return .16*np.sin(2*np.pi*(420*x+1500*x**2))*np.exp(-x*32)
+        if k=='tick': x=tt(.08); return .05*np.sin(2*np.pi*1100*x)*np.exp(-x*60)
+        if k=='riser': x=tt(1.6); return .16*np.convolve(g.standard_normal(len(x)),np.ones(8)/8,'same')*(x/1.6)**3
+        return np.zeros(1)
+    lead=dict(whoosh=.45,riser=1.6)
+    for s in sc:
+        f=s['from']; hit=lambda k,t:add(fx,f+t-lead.get(k,0),make(k))
+        if s['lead']: hit('whoosh',0)
+        for q in s.get('sound',[]): hit(q['kind'],q['at'])
+        for h in s.get('shakes',[]): hit('boom',h['at'])
+        for l in s['layers']:
+            i=l.get('in') or {}; 
+            if l.get('quiet') or not isinstance(i,dict): continue
+            if l['type'] in('label','count','text') or i.get('type')=='pop': hit('pop',i.get('at',0))
+            elif i.get('type') in('drop','left','right','up','zoom'): hit('whoosh',i.get('at',0)+.2)
+            if l['type'] in('icons','row'):
+                b=l.get('at',i.get('at',0)) or 0
+                for j in range(min(28,l.get('n',8))): hit('tick',b+(j//l.get('cols',7))*.36+(j%l.get('cols',7))*.055)
+            for h in l.get('hits',[]): hit('boom',h['at'])
+    env=[0]*int(end*FPS+2)
+    if MEAS:
+        a=np.frombuffer(open(D+'/voice/all.wav','rb').read()[44:],np.int16)/32768; a=a*(.11/max(1e-4,np.sqrt(np.mean(a[np.abs(a)>.01]**2))))
+        for i,(b,_) in T.items(): m=MEAS[i]; x=a[int(m['start']*r):int((m['start']+m['len'])*r)].copy(); k=min(480,len(x)//2); x[:k]*=np.linspace(0,1,k); x[-k:]*=np.linspace(1,0,k); add(vo,b,x)
+        q=np.array([np.sqrt(np.mean(vo[int(f*r/FPS):int((f+1)*r/FPS)]**2)) if int(f*r/FPS)<n else 0 for f in range(len(env))]); env=[round(float(v),2) for v in np.clip(np.nan_to_num(q)/.2,0,1)]
+    else:
+        for i,(b,e) in T.items():
+            for f in range(int(b*FPS),min(len(env),int(e*FPS))): env[f]=round(.35+.45*abs(math.sin(f*.9)*math.sin(f*.37)),2)
+    M=sorted(glob.glob(D+'/music/*'))
+    if M: x=load(M[0]); mu=np.resize(x,n)*.35*(.12/max(1e-4,np.sqrt(np.mean(x**2))))
+    else:
+        t=np.arange(n)/r
+        for h,v in ((55,.03),(82.4,.018),(110,.014),(164.8,.007)): mu+=v*np.sin(2*np.pi*h*t)*(1+.35*np.sin(2*np.pi*t/7+h))
+    k=int(.12*r); v=np.sqrt(np.convolve(np.pad(vo**2,(k,k)),np.ones(k)/k,'same')[k:-k])[:n] if MEAS else np.zeros(n); duck=1-.6*np.clip(v/.05,0,1); mix=vo+mu*duck+fx*.8*(1-.35*np.clip(v/.05,0,1)); fd=int(.6*r); mix[-fd:]*=np.linspace(1,0,fd); mix=np.tanh(mix*1.05)
+    w=wave.open(out,'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(r); w.writeframes((mix*32000).astype(np.int16).tobytes()); return env
+def build(draft=False):
+    E=check(quiet=True)
+    if E: print('\n'.join('ERROR   '+e for e in E)); raise SystemExit('fix the plan first')
+    T,sc,end=resolve(); W=D+'/.work'; os.makedirs(W+'/src',exist_ok=True); shutil.rmtree(W+'/public',ignore_errors=True); os.makedirs(W+'/public/film'); shutil.copy(S+'/engine/src/index.tsx',W+'/src/'); shutil.copy(S+'/engine/package.json',W)
+    if not os.path.lexists(W+'/node_modules'): os.symlink(C+'/node_modules',W+'/node_modules')
+    for f in glob.glob(D+'/pictures/*'):
+        if os.path.isfile(f): shutil.copy(f,W+'/public/film/')
+    env=sound(T,sc,end,W+'/public/mix.wav'); K=tracks(); use={t['id'] for t in used(sc,'track')}; z=(960,540) if draft else (P.get('w',1920),P.get('h',1080))
+    json.dump(dict(title=P['title'],w=z[0],h=z[1],fps=FPS,length=end,digits=P.get('digits','ar'),mix=None,scenes=sc,pictures=pics(),rigs=P.get('rigs',{}),tracks={k:K[k] for k in use},voiceEnv=env),open(W+'/src/film.json','w'),ensure_ascii=False)
+    sp.run(['npx','remotion','bundle','src/index.tsx','--out-dir',W+'/bundle','--log=error'],cwd=W,check=True); return W,end
+def still():
+    from PIL import Image,ImageDraw
+    W,end=build(True); ts=[float(x) for x in R[1:]]
+    def one(t): f=f'{W}/s{t}.jpg'; sp.run(['npx','remotion','still',W+'/bundle','film',f,f'--frame={min(int(end*FPS)-1,round(t*FPS))}','--image-format=jpeg','--log=error'],cwd=W,check=True); return f
+    with X(3) as e: fs=list(e.map(one,ts))
+    c=3 if len(ts)>4 else 2; A=Image.new('RGB',(640*c,360*((len(ts)+c-1)//c)))
+    for k,(t,f) in enumerate(zip(ts,fs)): im=Image.open(f).resize((640,360)); ImageDraw.Draw(im).text((6,4),f'{t:.1f}',fill='yellow',font_size=22); A.paste(im,((k%c)*640,(k//c)*360))
+    A.save(R[0]); print(R[0])
+def render():
+    d='--draft' in R; q=[x for x in R if x!='--draft']; W,end=build(d); a,b=(round(float(q[1])*FPS),round(float(q[2])*FPS)) if len(q)>2 else (0,round(end*FPS)); b=min(b,round(end*FPS)); k=max(1,min(4,os.cpu_count() or 2,(b-a)//40)); cu=[a+(b-a)*i//k for i in range(k+1)]
+    def one(i): f=f'{W}/part{i}.mp4'; sp.run(['npx','remotion','render',W+'/bundle','film',f,f'--frames={cu[i]}-{cu[i+1]-1}','--concurrency=1','--crf='+('24' if d else '17'),'--muted','--log=error'],cwd=W,check=True); return f
+    with X(k) as e: fs=list(e.map(one,range(k)))
+    open(W+'/l.txt','w').write(''.join(f"file '{f}'\n" for f in fs)); sp.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',W+'/l.txt','-ss',str(a/FPS),'-i',W+'/public/mix.wav','-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-15:TP=-1.5','-ar','48000','-c:a','aac','-b:a','192k','-t',str((b-a)/FPS),q[0]],check=True); print(q[0],f'{(b-a)/FPS:.1f} s')
+def status():
+    q=pics(); m=[n for n,p in q.items() if not p['ready']]; print('plan:','passes' if not check(True) else 'has errors'); print(f'pictures: {len(q)-len(m)} of {len(q)}'+(' | missing: '+', '.join(m) if m else '')); print('voice:','placed' if MEAS else 'missing (planned timing)'); print('music:','own file' if glob.glob(D+'/music/*') else 'temporary drone'); 
+    if os.path.exists(D+'/NOTES.md'): print(open(D+'/NOTES.md').read())
+if cmd=='check': sys.exit(1 if check() else 0)
+dict(assets=assets,voice=voice,build=build,still=still,render=render,status=status)[cmd]()
