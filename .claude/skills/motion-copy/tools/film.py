@@ -72,7 +72,7 @@ def resolve():
     for sc in P['scenes']:
         q=walk({k:v for k,v in sc.items() if not k.startswith('_') and k not in('lines','why','before','after','sec')},sc,T,'scene '+sc['id']); q['from'],q['to']=round(sc['_from'],3),round(sc['_to'],3)
         j=q.get('join'); q['lead']=(j.setdefault('d',.6)/2 if j and j['type']!='cut' and out else 0); q.setdefault('layers',[]); out.append(q)
-    return T,out,round(end+P.get('tail',.6),2)
+    out[-1]['to']=round(end+P.get('tail',.6),2); return T,out,out[-1]['to']
 KINDS={'image','rig','label','text','count','icons','bar','chart','line','ring','glow','shade','specks','clouds','row','lens','svg','window'}
 MOVES={'fade','pop','rise','drop','up','left','right','swing','zoom','grow','wide','cut'}; JOINS={'cut','fade','whip-down','whip-up','whip-left','whip-right','through','iris'}
 def check(quiet=False):
@@ -104,6 +104,19 @@ def check(quiet=False):
                 if nw(l['text'])>7: W.append(f'{w}: {nw(l["text"])} words on screen, keep to 6')
                 x,y=l.get('x',640),l.get('y',360); half=len(l['text'])*l.get('size',32)*.27
                 if l.get('depth',1)==0 and not(half+20<x<1260-half and 35<y<690): W.append(w+': text may leave the picture')
+        def cam(t,p,d):
+            k=[q for q in s.get('camera',[]) if p in q]
+            if not k: return d
+            for a,b in zip(k,k[1:]):
+                if a['t']<=t<b['t']: return a[p]+(b[p]-a[p])*(t-a['t'])/(b['t']-a['t'])
+            return k[0][p] if t<k[0]['t'] else k[-1][p]
+        for l in s['layers']:
+            if l['type'] not in('label','text','count','bar','icons','chart') or l.get('track') or l.get('keys'): continue
+            d=l.get('depth',1); hw=(l.get('w',300)*l.get('s',1)/2 if l['type'] in('bar','chart') else l.get('cols',7)*l.get('gap',40)/2 if l['type']=='icons' else len(str(l.get('text',l.get('to'))))*l.get('size',32 if l['type']=='label' else 44)*.26*l.get('s',1)); t0=max(0,(l.get('in') or {}).get('at',l.get('at',0)) or 0)+.4; t1=min(L,(l.get('out') or {}).get('at',L)); t=t0
+            while t<=t1:
+                z=1+(cam(t,'s',1)-1)*d; x=640+(l.get('x',640)-640-(cam(t,'x',640)-640)*d)*z; y=360+(l.get('y',360)-360-(cam(t,'y',360)-360)*d)*z; h=l.get('h',340 if l['type']=='chart' else 28)/2*z
+                if x-hw*z<8 or x+hw*z>1272 or y-h<8 or y+h>712: E.append(f"{n}: {l['type']} \"{l.get('text',l.get('id',''))}\" is cut off by the camera from {t:.1f} s (at {x:.0f},{y:.0f}); move it, move the camera, or take it out before"); break
+                t+=.2
         ev=events(s)+[L]; g=max((b-a,a) for a,b in zip(ev,ev[1:])) if len(ev)>1 else (L,0)
         if g[0]>3.2: E.append(f'{n}: nothing new happens for {g[0]:.1f} s from {g[1]:.1f} s (limit 3.2)')
         if L>14: W.append(f'{n}: {L:.0f} s long (reference film: about 8 s)')

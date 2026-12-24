@@ -22,3 +22,14 @@ The user is asked only for: yes to script and storyboard, pictures, voice. Every
 ## Learning from films the user sends
 One film: `tools/study.py VIDEO study LANG` -> `script-learner` writes `library/scripts/rN.md`; `motion-learner` writes `library/tracks/rN.json` and adds to `MOVES.md`. Then the director compares: what does this film do that no earlier one did? Only that is added to `SCRIPT.md`. A rule seen in one film is a habit of that film; from three on it is a rule.
 Do not store the film, its frames, its full words or its drawings in the skill.
+
+## What went wrong in the first full test (check these before the judge does)
+- Script said more than the source: "patients deny" where 8 of 289 did. Keep the size of the group in the words.
+- A side story that ended in "nobody knows" sat between proof and answer. Cut.
+- The picture claimed a cause that the words denied. Pictures are claims too.
+- Labels appeared two seconds before their word. Hang them on the word.
+- Camera moved to the new thing and cut off the old one still needed for comparison (`check` now finds this).
+- Cause and effect apart: bell and waking, poke and jump, camera and photo. Contact must be visible, the effect within .2 s.
+- A thing that leaves must leave completely; stopping at the edge or shrinking to a dot reads as a mistake.
+- Jokes and silent pictures need 1.2 s or more.
+- Stills passed, movement failed: always watch dense frames around every entrance and join.
