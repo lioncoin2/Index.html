@@ -4,7 +4,8 @@ Box = the part on a clear frame T (seconds), frame pixels. Several boxes may sha
 changed shape): each frame takes the most certain one. For a bending hand give palm and fingers their own names.
 Each frame: predict from the frame before (optical flow), then match again with the ORIGINAL box, so it does not drift.
 Output {name: [[frame, x, y, scale, rotation, sure 0..1], ...]}; x,y = where the box centre is. Under .5 = check by eye."""
-import sys,json,math,cv2,numpy as np
+import sys,os,json,math,cv2,numpy as np
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); from chain import join
 D,t0,t1,out=sys.argv[1],float(sys.argv[2]),float(sys.argv[3]),sys.argv[4]; F0,F1=round(t0*30),round(t1*30)
 G={i:cv2.imread(f'{D}/f_{i+1:04d}.jpg') for i in range(F0,F1+1)}; H,W=G[F0].shape[:2]
 gray={i:cv2.cvtColor(g,cv2.COLOR_BGR2GRAY) for i,g in G.items()}
@@ -50,8 +51,7 @@ def run(box,R):
     return res
 al={}
 for a in sys.argv[5:]:
-    n,b=a.split('='); b,t=b.split('@'); r=run(tuple(map(float,b.split(','))),round(float(t)*30))
-    for f,v in r.items():
-        if f not in al.setdefault(n,{}) or v[4]>al[n][f][4]: al[n][f]=v
+    n,b=a.split('='); b,t=b.split('@'); b=tuple(map(float,b.split(','))); al.setdefault(n,[]).append(((b[0]+b[2])/2,(b[1]+b[3])/2,run(b,round(float(t)*30))))
+al={n:join(n,v) for n,v in al.items()}
 json.dump({n:[[f,*[round(float(z),3) for z in d[f]]] for f in sorted(d)] for n,d in al.items()},open(out,'w'))
 for n,d in al.items(): u=[v[4] for v in d.values()]; print(f'{n}: {len(d)} of {F1-F0+1} frames, unsure (<.5) {sum(x<.5 for x in u)}, median sure {np.median(u):.2f}')

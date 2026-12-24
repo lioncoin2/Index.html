@@ -1,7 +1,7 @@
 # Moves learned (times in seconds, sizes in px of an 854x480 frame, 30 fps)
 Source R1: first 30 s of a flat-vector science explainer. M = tracked, G = read from the grid.
 
-| move | how it goes | code in example/src/v3.tsx |
+| move | how it goes | code in example/src/v3.tsx (engine: see right column of ENGINE.md) |
 |---|---|---|
 | Slow pull-back that follows an action (M) | object scale 1.52 -> 1.0 over 1.0-2.9, fastest at 1.5; again .95 -> .71 over 7.2-8.4; between them it creeps, never stops | `Shot1`, `M.stone` |
 | Hands before the face (G) | one hand from behind the object at .3, the other at .75; each rises, turns over the edge and grips (1.1 and 1.55) | `Hand`, order changes at the grip |
@@ -19,3 +19,15 @@ Source R1: first 30 s of a flat-vector science explainer. M = tracked, G = read 
 | Parallax drift (G) | planet .65 px/s, panels 1.1-1.45 px/s, in one direction all shot long | `d`, `p`, `q` |
 | Light follows the villain (G) | large soft red glow behind it, trailing its moves | `M.glow` |
 | Flare before leaving (G) | yellow light grows on the place of interest during the last 1.3 | `flare` |
+
+Tracks ready for any picture (`library/tracks/r1.json`): `r1.villain-rise.{head,handL,handR}` 7.7 s (rise behind an object at stage 640,520; starts hidden) · `r1.villain-explains.{head,handL,handR}` 20 s (moves around x 330-1080 and leans to what it explains) · `r1.pullback.object` 9.5 s.
+From the rest of R1, single parts: see the list printed by `python -c "import json;print({k:len(v)/30 for k,v in json.load(open('library/tracks/r1.json'))['tracks'].items()})"`. `r1.looms-over.head` hangs over a tiny person, sways and tilts, 6.7 s (M). `r1.warns.head` 3 s (M). `r1.feverish.head` large face turning on a pillow (M).
+
+| move | how it goes | engine |
+|---|---|---|
+| Tiny person, huge villain (G) | person 1/6 of the picture height at the bottom, still; villain above, 2/3 of the width, moving; person swapped by one blink of light on the word that corrects | `image` small + rig with `track` r1.looms-over |
+| Three equal scenes (G) | same frame, same label place, 4.2 s each, darkness to light in the first .8 s of each | copy the scene, change picture and light |
+| Rise behind a worker (G) | person small at the left, busy; over 2.7 s the villain comes up from behind the ground at the right; camera then pulls back .75 in 2 s | rig behind a foreground strip, keys on y |
+| Graph attacked (G) | line draws itself 2.5 s; then its hands come in and pull the line | `chart`, rig, `shakes` |
+| Window into the small (G) | round lens beside the worker; content changes while the frame stays | `lens` |
+| Timeline ride (G) | camera slides along the ground; each era has its own object and label | wide row of layers, `camera` x keys |

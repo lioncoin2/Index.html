@@ -1,12 +1,13 @@
 """General motion tracker: follows ANY part (head, hand, prop, background) with BootsTAPIR, on the CPU.
 track_points.py FRAMES_DIR T0 T1 OUT.json  name=X0,Y0,X1,Y1@T [name=...]  [--step=1] [--grid=5] [--width=256] [--threads=3]
 Each box marks the part on a clear frame T (seconds) in frame pixels; several boxes may share one name when
-the part is hidden or turns: each frame takes the box with the most visible points.
-Output {name: [[frame, x, y, scale, rotation, visible 0..1, fit error px], ...]}; x,y = where the box centre went.
+the part is hidden or turns: each frame takes the most certain one, brought to the pose of the first box.
+Output {name: [[frame, x, y, scale, rotation, sure 0..1, fit error px], ...]}; x,y = where the box centre went.
 Needs setup.sh once. Keep T1-T0 under about 6 s per call (memory and time); join parts later in motion.json.
 Code and weights: Google DeepMind, Apache 2.0 (commercial use allowed). A fit error above ~4 px means the part bends:
 split it into smaller boxes (palm, each finger)."""
 import sys,os,json,math,time,cv2,numpy as np,torch
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); from chain import join
 a=[x for x in sys.argv[1:] if '--' not in x[:2]]; opt=dict(x[2:].split('=') for x in sys.argv[1:] if x.startswith('--'))
 home=os.environ.get('COTRACKER',os.path.expanduser('~/.cache/motion-copy')); sys.path.insert(0,home+'/tapnet')
 from tapnet.torch import tapir_model
@@ -35,14 +36,14 @@ def fit(A,B):
         if n.sum()<4: break
         k=n
     return R,ma,mb,math.hypot(c,e),math.degrees(math.atan2(e,c)),float(np.median(r[k]))
-res={}
+per=[{} for _ in boxes]
 for j,f in enumerate(fr):
-    best={}
     for k,(n,cx,cy,f0) in enumerate(boxes):
         g=own==k; ok=g&vi[j]; sh=ok.sum()/g.sum()
         if ok.sum()<4: continue
         R,ma,mb,sc,ro,er=fit(tr[f0][ok],tr[j][ok]); x,y=(np.array([cx,cy])-ma)@R.T+mb
-        if n not in best or sh>best[n][5]: best[n]=[f,round(float(x),2),round(float(y),2),round(sc,4),round(ro,2),round(float(sh),2),round(er,2)]
-    for n,v in best.items(): res.setdefault(n,[]).append(v)
+        per[k][f]=[float(x),float(y),sc,ro,float(sh)/(1+max(0,er-1)),er]        # sure = visible share, lowered where the points do not move as one piece
+res={}
+for n in dict.fromkeys(b[0] for b in boxes): d=join(n,[(b[1],b[2],per[k]) for k,b in enumerate(boxes) if b[0]==n]); res[n]=[[f,*[round(v,3) for v in d[f]]] for f in sorted(d)]
 json.dump(res,open(out,'w')); print(f'{len(fr)} frames, {len(q)} points, {time.time()-s:.0f} s')
-for n,v in res.items(): print(n,'seen in',len(v),'frames; under half visible in',sum(r[5]<.5 for r in v),'; median fit error',np.median([r[6] for r in v]))
+for n,v in res.items(): print(n,'seen in',len(v),'frames; unsure (<.5) in',sum(r[5]<.5 for r in v),'; median fit error',np.median([r[6] for r in v]))
