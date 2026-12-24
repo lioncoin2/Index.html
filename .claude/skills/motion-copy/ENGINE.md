@@ -20,20 +20,23 @@ Order in the list = order on screen, last on top.
 | image | img, w, flip |
 | rig | rig, do:[{act,from,to}], pose:{part:[{t,x,y,r,s}]} |
 | row | img or imgs, n, w, gap, at, step, jitter: many copies popping up |
-| label | text, color, border, size (box; in.type `wide`) |
+| label | text, color, ink, border, size (box; in.type `wide`) |
 | text | text, color, size, w |
 | count | from, to (plain numbers), at, d, dec, pre, post, size: a running number |
 | icons | n, cols, gap, hot, hotAt, step, color, hotColor: people, some change colour |
 | bar | w, h, value (0-1), loss (0-1), lossAt |
 | chart | points [[x,y]], x0 x1 y0 y1, xTicks, yTicks, w, h, at, d: line drawn with a moving dot |
-| line | pts [[x,y]] on the stage: pointer line, drawn by `in`, leaves by `out` |
+| line | pts [[x,y]] on the stage: pointer line, drawn by `in`, leaves by `out`; dash (number of dashes), glow (colour, 0 = none) |
 | ring | w, flat, color, core: pulsing ring | 
 | glow | w, flat, color | 
-| shade | css over the whole picture | 
+| shade | css over the whole picture; `blend` works with `depth:0` | 
 | specks, clouds | n, color; clouds part at `partAt` |
-| lens | w, color, layers: round window with its own layers, 0,0 = its centre |
+| lens | w, color, border (0 = none), layers: round window with its own layers, 0,0 = its centre |
+| window | w, h, round, border, color, layers: the same, rectangular |
+| svg | w, box [0,0,w,h], draw: SVG shapes as text, for small flat things that need no picture (page, bell, film strip) |
 
 ## Rigs: one character, any movement
 `parts:[{id,img,w,on,x,y,ax,ay,r,z,flip,act}]`. A part hangs `on` another; `x,y` = its joint measured from the parent's joint; `ax,ay` (0-1) = the point of the picture that sits on the joint (upper arm: .5,.08). `z<0` = behind the parent.
-`act`: `lag` frames behind the body · `sway` deg · `breathe` .02 · `blink` open|shut · `jaw` px · `talkSwap` open|shut · `claw` 1|-1 · `walk` deg + `phase` (legs 0 and .5, arms opposite) · `bob` px · `wave` deg · `nod` deg.
+`act`: `lag` frames behind the body · `sway` deg · `breathe` .02 · `blink` open|shut · `jaw` px · `talkSwap` open|shut · `claw` 1|-1 · `walk` deg + `phase` (legs 0 and .5, arms opposite) · `bob` px · `wave` deg · `nod` deg · `spin` deg a second (`spinOn`: only during that act).
+A part may carry a `layer` instead of or on top of its picture (lamp, glow, svg): it moves with the part. `pose` with `s:0` hides a part, so a fist can change into an open hand. An act with `from:0` is on from the first frame.
 `do` acts: talk walk wave nod roar sleep. Walking also needs `keys` that move x (about 120 px/s at height 400).

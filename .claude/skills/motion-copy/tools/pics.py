@@ -1,7 +1,8 @@
 """Turns the user's pictures into film parts.
 pics.py key   IN.png OUT.png            cut out a flat green or magenta background (colour found by itself), trim
 pics.py pair  A.png B.png OUTA OUTB     same, one shared crop: eyes open/shut, mouth open/closed
-pics.py split SHEET.png OUT_DIR [N]     a parts sheet (head, body, arms... with gaps between) -> one file per part + sheet.jpg with numbers. N = expected count
+pics.py split SHEET.png OUT_DIR [N | name,name,...]   a parts sheet (head, body, arms... with gaps between) -> one file per part + sheet jpg with numbers.
+              N = expected count; names (reading order, row by row) are used as file names. ALWAYS look at the jpg: the order may differ
 pics.py joint PART.png OUT_DIR name=x,y;x,y;... [name=...]   cut joints: each polygon becomes a moving piece, the rest is saved as rest.png (hidden overlap kept)
 pics.py info  FILE...                   size, coverage, leftover background colour"""
 import sys,os,numpy as np
@@ -31,12 +32,13 @@ elif c=='pair':
     if a.shape!=b.shape: sys.exit('the two pictures have different sizes; they cannot be swapped')
     q=box(a,b); save(a[q],v[2]); save(b[q],v[3]); d=np.abs(a[q].astype(int)-b[q])[...,:3].max(2); print(f'changed area {100*(d>40).mean():.0f}% (above ~25% the head moved between the pictures: ask again)')
 elif c=='split':
+    ask=v[2].split(',') if len(v)>2 and not v[2].isdigit() else None; want=len(ask) if ask else int(v[2]) if len(v)>2 else None; base=os.path.splitext(os.path.basename(v[0]))[0]
     a=key(v[0]); m=a[...,3]>40; k=max(2,a.shape[1]//400); lab,n=nd.label(nd.binary_dilation(m,iterations=k)); S=nd.find_objects(lab); ar=nd.sum(m,lab,range(1,n+1))
     keep=[i for i in range(n) if ar[i]>m.size*.0006]; keep.sort(key=lambda i:(round(S[i][0].start/(a.shape[0]/4)),S[i][1].start)); sh=Image.fromarray(a,'RGBA'); bg=Image.new('RGB',sh.size,(70,70,90)); bg.paste(sh,(0,0),sh); d=ImageDraw.Draw(bg)
     for j,i in enumerate(keep):
-        q=S[i]; p=a[q].copy(); p[...,3][lab[q]!=i+1]=0; p=p[box(p)]; save(p,f'{v[1]}/part{j}.png'); d.rectangle([q[1].start,q[0].start,q[1].stop,q[0].stop],outline='yellow',width=3); d.text((q[1].start+6,q[0].start+4),str(j),fill='yellow',font_size=max(24,a.shape[1]//40))
-    bg.save(f'{v[1]}/sheet.jpg'); print(len(keep),'parts'); 
-    if len(v)>2 and len(keep)!=int(v[2]): print(f'EXPECTED {v[2]}: parts touch or one is missing. Look at sheet.jpg')
+        q=S[i]; p=a[q].copy(); p[...,3][lab[q]!=i+1]=0; p=p[box(p)]; save(p,f"{v[1]}/{ask[j] if ask and len(keep)==want else base+'_part'+str(j)}.png"); d.rectangle([q[1].start,q[0].start,q[1].stop,q[0].stop],outline='yellow',width=3); d.text((q[1].start+6,q[0].start+4),str(j),fill='yellow',font_size=max(24,a.shape[1]//40))
+    bg.save(f'{v[1]}/{base}_numbers.jpg'); print(len(keep),'parts'); 
+    if want and len(keep)!=want: print(f'EXPECTED {want}: parts touch, a crumb was counted, or one is missing. Look at {base}_numbers.jpg')
 elif c=='joint':
     a=np.asarray(Image.open(v[0]).convert('RGBA')).copy(); H,W=a.shape[:2]; rest=a.copy(); o=max(6,W//70)
     for s in v[2:]:

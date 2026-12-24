@@ -56,7 +56,9 @@ def used(o,k):
 def events(sc):
     """moments in a resolved scene when the viewer sees something new"""
     E=[0]
-    for l in sc['layers']:
+    L=list(sc['layers'])
+    for l in L:
+        L+=l.get('layers',[])
         for k in ('in','out'):
             if isinstance(l.get(k),dict): E.append(l[k].get('at',0) or 0)
         E+=[h['at'] for h in l.get('hits',[])]+[d['from'] for d in l.get('do',[])]
@@ -71,7 +73,7 @@ def resolve():
         q=walk({k:v for k,v in sc.items() if not k.startswith('_') and k not in('lines','why','before','after','sec')},sc,T,'scene '+sc['id']); q['from'],q['to']=round(sc['_from'],3),round(sc['_to'],3)
         j=q.get('join'); q['lead']=(j.setdefault('d',.6)/2 if j and j['type']!='cut' and out else 0); q.setdefault('layers',[]); out.append(q)
     return T,out,round(end+P.get('tail',.6),2)
-KINDS={'image','rig','label','text','count','icons','bar','chart','line','ring','glow','shade','specks','clouds','row','lens'}
+KINDS={'image','rig','label','text','count','icons','bar','chart','line','ring','glow','shade','specks','clouds','row','lens','svg','window'}
 MOVES={'fade','pop','rise','drop','up','left','right','swing','zoom','grow','wide','cut'}; JOINS={'cut','fade','whip-down','whip-up','whip-left','whip-right','through','iris'}
 def check(quiet=False):
     E,W=[],[]; T,sc,end=resolve(); K=tracks(); seen=[i for s in P['scenes'] for i in s['lines']]
@@ -87,7 +89,11 @@ def check(quiet=False):
         n='scene '+s['id']; L=s['to']-s['from']
         if not src.get('why'): E.append(n+': no "why" (what the viewer must understand or feel here)')
         if (s.get('join') or {}).get('type','cut') not in JOINS: E.append(f"{n}: unknown join {s['join']['type']}")
-        for i,l in enumerate(s['layers']):
+        flat=[]
+        def open_up(L):
+            for q in L: flat.append(q); open_up(q.get('layers',[]))
+        open_up(s['layers'])
+        for i,l in enumerate(flat):
             w=f"{n} layer {i} ({l.get('id') or l.get('type')})"
             if l.get('type') not in KINDS: E.append(w+': unknown type'); continue
             for k in('in','out'):
@@ -106,7 +112,7 @@ def check(quiet=False):
         last.append(sig)
     U=set(used(P['scenes'],'img'))|set(used(P.get('rigs',{}),'img'))
     for i in U-set(P['pictures']): E.append(f'picture "{i}" is used but not listed in pictures')
-    for i in set(P['pictures'])-U: W.append(f'picture "{i}" is listed but never used')
+    for i in set(P['pictures'])-U-{p.get('from') for p in P['pictures'].values()}: W.append(f'picture "{i}" is listed but never used')
     for n,p in P['pictures'].items():
         if not p.get('prompt') and not p.get('from') and not os.path.exists(f"{D}/pictures/{p.get('file',n+'.png')}"): E.append(f'picture "{n}": no prompt')
     if not quiet:
@@ -220,8 +226,7 @@ def build(draft=False):
     if E: print('\n'.join('ERROR   '+e for e in E)); raise SystemExit('fix the plan first')
     T,sc,end=resolve(); W=D+'/.work'; os.makedirs(W+'/src',exist_ok=True); shutil.rmtree(W+'/public',ignore_errors=True); os.makedirs(W+'/public/film'); shutil.copy(S+'/engine/src/index.tsx',W+'/src/'); shutil.copy(S+'/engine/package.json',W)
     if not os.path.lexists(W+'/node_modules'): os.symlink(C+'/node_modules',W+'/node_modules')
-    for f in glob.glob(D+'/pictures/*'):
-        if os.path.isfile(f): shutil.copy(f,W+'/public/film/')
+    shutil.copytree(D+'/pictures',W+'/public/film',dirs_exist_ok=True) if os.path.isdir(D+'/pictures') else None
     env=sound(T,sc,end,W+'/public/mix.wav'); K=tracks(); use={t['id'] for t in used(sc,'track')}; z=(960,540) if draft else (P.get('w',1920),P.get('h',1080))
     json.dump(dict(title=P['title'],w=z[0],h=z[1],fps=FPS,length=end,digits=P.get('digits','ar'),mix=None,scenes=sc,pictures=pics(),rigs=P.get('rigs',{}),tracks={k:K[k] for k in use},voiceEnv=env),open(W+'/src/film.json','w'),ensure_ascii=False)
     sp.run(['npx','remotion','bundle','src/index.tsx','--out-dir',W+'/bundle','--log=error'],cwd=W,check=True); return W,end

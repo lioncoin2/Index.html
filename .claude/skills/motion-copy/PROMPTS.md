@@ -13,6 +13,6 @@ Separate fingers and a clear lip line matter: they are where the joints are cut.
 
 # Parts sheet: one picture = one moving character (best way)
 `Original character for a 2D cut-out animation rig: [WHO, AGE, CLOTHES, COLOURS, FACE]. Flat vector illustration, no outlines, layered cel shading in 4-5 tones. A PARTS SHEET, 16:9: the separate body parts laid out in two rows with wide empty gaps, nothing touching or overlapping. Row 1: head without neck, facing [front / three-quarter right], eyes open, mouth closed; the identical head with eyes closed; the identical head with mouth open. Row 2: torso without arms, head or legs; one upper arm; one forearm with hand; one thigh; one lower leg with shoe. Every limb is drawn straight and vertical with rounded ends that continue a little past the joint. Same scale for all parts. Solid pure #00FF00 background, no shadows, no text, no labels. Original design, not resembling any existing character or channel.`
-Then `pics.py split SHEET.png DIR 8`. One arm and one leg are enough: the other side is the same picture, darker (`filter:"brightness(.8)"`) and behind (`z:-1`).
+Then `pics.py split SHEET.png pictures h_open,h_shut,h_talk,torso,uarm,farm,thigh,shin`. One arm and one leg are enough: the other side is the same picture, darker (`filter:"brightness(.8)"`) and behind (`z:-1`).
 Colour green on the character? Use #FF00FF for the background.
 Style line for all pictures of a film: write it once and repeat it word for word in every prompt.
