@@ -17,7 +17,7 @@ First use on a machine: `tools/setup.sh` (then always `~/.cache/motion-copy/venv
 **Never guess.** Movement is measured on every frame, facts come from opened pages, results are looked at. Tell the user what was measured, what was read by eye, what is weak.
 
 ## Files
-`BRAIN.md` steps and agents · `SCRIPT.md` how to write · `ENGINE.md` film.json, layers, rigs · `MOVES.md` learned moves · `PROMPTS.md` picture prompts · `library/scripts/` studied stories · `library/tracks/` measured movements · `agents/` briefs (also linked in `.claude/agents/`) · `tools/` · `engine/` · `example/` first film: exact copy of a shot by hand-written scene, used where the engine is not exact enough.
+`BRAIN.md` steps and agents · `SCRIPT.md` how to write · `ENGINE.md` film.json, layers, rigs · `MOVES.md` learned moves · `PROMPTS.md` picture prompts · `library/scripts/` studied stories · `library/tracks/` measured movements · `agents/` briefs (also linked in `.claude/agents/`) · `tools/` · `engine/` · `example/` first film: exact copy of a shot by hand-written scene, used where the engine is not exact enough; `example/dreams/` second film: every step from topic to picture order, copy the folder to continue it.
 
 ## Learn from a film
 1. `tools/study.py VIDEO STUDY_DIR LANG`: frames, words with times, shots, sheets, numbers. Look at every sheet. The shot list is a first guess: slow fades are missed and big camera moves are taken for cuts.
