@@ -32,7 +32,8 @@ First use on a machine: `tools/setup.sh` (then always `~/.cache/motion-copy/venv
    | `grid.py` | reading by eye where all fail | - |
    Low certainty or a fit error above 4 px is a wrong track, not a track.
 4. Same movement with other pictures: `"track":{"id":"r1.villain-rise.head"}` on any layer.
-5. Exact copy of a film asked for: build it beside the original, prove it (`verify_eye.py`, or `track_flow.py` on both films and compare), aim under 2 px of 854, send a side-by-side.
+5. Rebuild the richest scenes and pass `tools/match.py` (`BRAIN.md`, "Learned = rebuilt").
+6. Exact copy of a film asked for: build it beside the original, prove it (`verify_eye.py`, or `track_flow.py` on both films and compare), aim under 2 px of 854, send a side-by-side.
 
 ## Make a film
 ```
@@ -42,6 +43,7 @@ film.py check film | render film draft.mp4 --draft | assets film | voice film | 
 Missing pictures show as named boxes and missing voice as planned timing, so the user watches and corrects the whole film before making one picture.
 
 ## Lessons
+- Single things on an empty background look cheap, however well drawn. Studied scenes have 5-7 planes: haze, far things, middle things, subject, things on the subject, near blurred shapes, light. Empty fields .1-.2 of the picture in busy worlds, .65 only in `lab-violet`.
 - A track measures the lean from the FIRST box on. Give an upright frame first, or `save_track.py --tilt=`. Two tracks of R1 were 18-21 degrees wrong until R2 showed it; both are corrected.
 - First compare a new video's words and length with `library/scripts/`: the same film can arrive twice in another quality.
 - Poses read by eye covered the filmed body by only .58; after `track_body.py` .85. Never put eye-read poses into the library. The tool needs a body that stands out by colour; a person in many colours before a busy picture has not been tried.

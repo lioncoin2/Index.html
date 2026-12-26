@@ -1,0 +1,14 @@
+/** Tools for drawing things. Flat shapes, 3-5 tones, no outlines, light from top left. Radius about 100, centre 0,0. Own designs. */
+import React from 'react';
+import {random} from 'remotion';
+export const hex=(c:string)=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16));
+/** one colour, other tone: k<0 darker (and cooler), k>0 lighter (and warmer) */
+export const tone=(c:string,k:number)=>{const a=hex(c),b=k<0?[22,8,52]:[255,240,214],q=Math.min(1,Math.abs(k));return '#'+a.map((v,i)=>Math.round(v+(b[i]-v)*q).toString(16).padStart(2,'0')).join('')};
+export const mix=(a:string,b:string,k:number)=>{const x=hex(a),y=hex(b);return '#'+x.map((v,i)=>Math.round(v+(y[i]-v)*Math.max(0,Math.min(1,k))).toString(16).padStart(2,'0')).join('')};
+export const R=(s:any)=>random('o'+s), go=(t:number,a:number,d:number)=>{const k=Math.max(0,Math.min(1,(t-a)/d));return k*k*(3-2*k)};
+export const smooth=(p:number[][])=>{const n=p.length,m=(a:number[],b:number[])=>[(a[0]+b[0])/2,(a[1]+b[1])/2];let d='';for(let i=0;i<n;i++){const a=m(p[i],p[(i+1)%n]),c=p[(i+1)%n],b=m(c,p[(i+2)%n]);d+=(i?'':`M${a}`)+`Q${c} ${b}`}return d+'Z'};
+/** living edge: n bumps, high hi, breathing */
+export const blob=(r:number,id:string,t:number,hi=.08,n=14,sp=1)=>smooth(new Array(n).fill(0).map((_,i)=>{const a=i/n*6.2832,q=r*(1+hi*(R(id+i)*2-1)+hi*.55*Math.sin(t*1.7*sp+R(id+'p'+i)*6.28));return [Math.cos(a)*q,Math.sin(a)*q]}));
+/** round thing with 4 tones: body, shade crescent, light, small shine */
+export const Ball=({r,c,id,shine=true,x=0,y=0}:any)=><g transform={`translate(${x},${y})`}><clipPath id={id}><circle r={r}/></clipPath><circle r={r} fill={tone(c,-.42)}/><g clipPath={`url(#${id})`}><circle cx={-r*.13} cy={-r*.15} r={r*.93} fill={c}/><circle cx={-r*.3} cy={-r*.34} r={r*.58} fill={tone(c,.16)}/></g>{shine&&<ellipse cx={-r*.42} cy={-r*.48} rx={r*.17} ry={r*.11} fill={tone(c,.7)} transform={`rotate(-40 ${-r*.42} ${-r*.48})`}/>}</g>;
+export const blinkK=(t:number,id:string,e=3.4)=>{const u=(t+R(id+'b')*e)%e;return u<.16?Math.max(.06,Math.abs(u-.08)/.08):1};

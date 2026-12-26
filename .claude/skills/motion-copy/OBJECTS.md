@@ -26,4 +26,4 @@ Common fields: `w` (radius 100 of the drawing = w/2), `color`, `sick` 0-1 or `si
 | Laboratory | microscope, glasses, round window beside it | glass bubbles | what the window shows gets clean | picture + `lens` |
 | Newspaper, phone | paper with torn edges; screen with light | photo starts to live | screen gets dark | picture + `window` |
 
-**Same thing, other film** (volcano, money, sleep): keep the construction: a simple round or square body, 3-5 tones, one part that never stops, one colour that means "bad", one way to multiply. Write the new thing into `engine/src/objects.tsx` (agent `object-maker`) if it is simple and returns often; order it as a picture if it is a character or a place.
+**Same thing, other film** (volcano, money, sleep): keep the construction: a simple round or square body, 3-5 tones, one part that never stops, one colour that means "bad", one way to multiply. Write the new thing into a family file in `engine/src/things/` (agent `object-maker`) if it is simple and returns often; order it as a picture if it is a character or a place.

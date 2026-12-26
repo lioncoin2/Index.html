@@ -47,7 +47,7 @@ def pics():
         if e: r[n]['w'],r[n]['h']=Image.open(q).size
     return r
 def worlds(): return json.load(open(S+'/library/worlds.json'))
-THINGS={'virus','cell','bacterium','globe','dna','body','grave','skull','leaves','city','pill'}
+THINGS={k for f in glob.glob(S+'/engine/src/things/*.tsx') for k in re.findall(r'^ (\w+):\(\{',open(f).read(),re.M)}
 def used(o,k):
     if isinstance(o,dict):
         for a,b in o.items():
@@ -252,7 +252,7 @@ def sound(T,sc,end,out):
 def build(draft=False):
     E=check(quiet=True)
     if E: print('\n'.join('ERROR   '+e for e in E)); raise SystemExit('fix the plan first')
-    T,sc,end=resolve(); W=D+'/.work'; os.makedirs(W+'/src',exist_ok=True); shutil.rmtree(W+'/public',ignore_errors=True); os.makedirs(W+'/public/film'); [shutil.copy(f,W+'/src/') for f in glob.glob(S+'/engine/src/*.tsx')]; shutil.copy(S+'/engine/package.json',W)
+    T,sc,end=resolve(); W=D+'/.work'; os.makedirs(W+'/src',exist_ok=True); shutil.rmtree(W+'/public',ignore_errors=True); os.makedirs(W+'/public/film'); shutil.rmtree(W+'/src/things',ignore_errors=True); shutil.copytree(S+'/engine/src',W+'/src',dirs_exist_ok=True); shutil.copy(S+'/engine/package.json',W)
     if not os.path.lexists(W+'/node_modules'): os.symlink(C+'/node_modules',W+'/node_modules')
     shutil.copytree(D+'/pictures',W+'/public/film',dirs_exist_ok=True) if os.path.isdir(D+'/pictures') else None
     env=sound(T,sc,end,W+'/public/mix.wav'); K=tracks(); use={t['id'] for t in used(sc,'track')}; z=(960,540) if draft else (P.get('w',1920),P.get('h',1080))

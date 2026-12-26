@@ -16,6 +16,7 @@ Agents use much of the user's plan. Start only the roles below, and for a film u
 | 8 pictures and voice arrive | animator | `pics.py`, rigs fitted, `film.py voice` | every picture looked at |
 | 8b pictures checked | art-director | use / repair / again, per picture | one style |
 | 8c sound | sound-designer | sounds on events, music prompts | levels measured |
+| 8d richness | director | every scene against the studied scene of the same colour world: `match.py` | no row FAR without a reason |
 | 9 film | animator | parts of 30-60 s | film-judge PASS; at most two rounds, then tell the user what stays weak |
 | 10 end | director | film, sources, and what is weak | - |
 
@@ -27,6 +28,13 @@ The user is asked only for: yes to script and storyboard, pictures, voice. Every
 
 ## Learning from films the user sends
 One film: `tools/study.py VIDEO study LANG` -> `script-learner` writes `library/scripts/rN.md`; `motion-learner` writes `library/tracks/rN.json` and adds to `MOVES.md`; `look-learner` -> `LOOK.md`, `library/worlds.json`; `object-learner` -> `OBJECTS.md` (everything that is not a person), then `object-maker` draws what is missing; `sound-learner` -> `SOUND.md`. All five are done for every film: nothing on the screen or in the sound stays without an owner. One session can do them one after the other instead of starting agents. Then the director compares: what does this film do that no earlier one did? Only that is added to `SCRIPT.md`. A rule seen in one film is a habit of that film; from three on it is a rule.
+**Learned = rebuilt.** Reading a film is not enough: the first result after three films was "too simple" to the user, and `tools/match.py` showed why (detail 38%, movement 16% of the reference). So for every new film:
+1. Choose the 2-3 scenes with the most in them that we cannot make yet.
+2. One `object-maker` per scene (own file in `engine/src/things/`, own test film) rebuilds it: same construction, density, light, layout, movement; own drawings.
+3. Gate: `match.py REF R0 R1 OURS O0 O1 side.jpg`: every row ok, or the reason is written down; then a fresh `film-judge` compares the pictures by eye.
+4. Only then the kinds enter `OBJECTS.md`, with their weak points.
+At most three agents at once, each with one file; the director changes the engine and the documents.
+
 Do not store the film, its frames, its full words or its drawings in the skill.
 
 ## What went wrong in the first full test (check these before the judge does)
