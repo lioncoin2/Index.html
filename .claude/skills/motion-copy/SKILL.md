@@ -41,6 +41,8 @@ film.py check film | render film draft.mp4 --draft | assets film | voice film | 
 Missing pictures show as named boxes and missing voice as planned timing, so the user watches and corrects the whole film before making one picture.
 
 ## Lessons
+- First compare a new video's words and length with `library/scripts/`: the same film can arrive twice in another quality.
+- Ask for 720p or more. A thin clawed hand that was lost at 480p was followed at 720p (2 s of film, checked with `show_track.py`), though its certainty stayed under .5: for hands look at the cross, not only at the number.
 - Still pictures twice a second are not enough to copy movement; the result looks wrong at once.
 - Clouds, smoke and bodies follow the head 4-9 frames late. A character that arrives all at once looks like paper.
 - Moving pieces lie under the fixed piece, with overlap. Eyes open and shut need the same head in the same place.
