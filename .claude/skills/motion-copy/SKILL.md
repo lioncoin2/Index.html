@@ -17,7 +17,7 @@ First use on a machine: `tools/setup.sh` (then always `~/.cache/motion-copy/venv
 **Never guess.** Movement is measured on every frame, facts come from opened pages, results are looked at. Tell the user what was measured, what was read by eye, what is weak.
 
 ## Files
-`BRAIN.md` steps and agents · `SCRIPT.md` how to write · `ENGINE.md` film.json, layers, rigs · `MOVES.md` learned moves · `PROMPTS.md` picture prompts · `library/scripts/` studied stories · `library/tracks/` measured movements · `agents/` briefs (also linked in `.claude/agents/`) · `tools/` · `engine/` · `example/` first film: exact copy of a shot by hand-written scene, used where the engine is not exact enough; `example/dreams/` second film: every step from topic to picture order, copy the folder to continue it.
+`BRAIN.md` steps and agents · `SCRIPT.md` how to write · `ENGINE.md` film.json, layers, rigs · `MOVES.md` learned moves · `PROMPTS.md` picture prompts · `library/scripts/` studied stories · `library/tracks/` measured movements · `library/bodies.json` measured whole bodies · `agents/` briefs (also linked in `.claude/agents/`) · `tools/` · `engine/` · `example/` first film: exact copy of a shot by hand-written scene, used where the engine is not exact enough; `example/dreams/` second film: every step from topic to picture order, copy the folder to continue it.
 
 ## Learn from a film
 1. `tools/study.py VIDEO STUDY_DIR LANG`: frames, words with times, shots, sheets, numbers. Look at every sheet. The shot list is a first guess: slow fades are missed and big camera moves are taken for cuts.
@@ -27,6 +27,7 @@ First use on a machine: `tools/setup.sh` (then always `~/.cache/motion-copy/venv
    |---|---|---|
    | `track_flow.py` | parts that keep their shape: heads, objects, camera | 1 s for 1 s of film |
    | `track_points.py` | parts that turn, bend or are partly hidden | about 0.5 s per frame |
+   | `track_body.py` | a whole person, ten joints, on a plain or one-coloured body; you give a pose every .3-.4 s | about 15 s for 3 s of film |
    | `track_eye_pair.py` | a face with two bright pupils | instant |
    | `grid.py` | reading by eye where all fail | - |
    Low certainty or a fit error above 4 px is a wrong track, not a track.
@@ -43,6 +44,7 @@ Missing pictures show as named boxes and missing voice as planned timing, so the
 ## Lessons
 - A track measures the lean from the FIRST box on. Give an upright frame first, or `save_track.py --tilt=`. Two tracks of R1 were 18-21 degrees wrong until R2 showed it; both are corrected.
 - First compare a new video's words and length with `library/scripts/`: the same film can arrive twice in another quality.
+- Poses read by eye covered the filmed body by only .58; after `track_body.py` .85. Never put eye-read poses into the library. The tool needs a body that stands out by colour; a person in many colours before a busy picture has not been tried.
 - Ask for 720p or more. A thin clawed hand that was lost at 480p was followed at 720p (2 s of film, checked with `show_track.py`), though its certainty stayed under .5: for hands look at the cross, not only at the number.
 - Still pictures twice a second are not enough to copy movement; the result looks wrong at once.
 - Clouds, smoke and bodies follow the head 4-9 frames late. A character that arrives all at once looks like paper.

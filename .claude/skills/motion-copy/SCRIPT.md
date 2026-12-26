@@ -28,6 +28,13 @@ Studied films are in `library/scripts/`. What is written there as "why" is our r
 - What is not known is said ("probably") and written small on the picture.
 - The villain or hero is rationed: long absent = strong return.
 - One joke in a chapter, at the driest explanation.
+- A mechanism is a play with 4-6 roles: each has one job, one colour, one place. The voice uses the role, a small label the real name.
+- Every new role is introduced by the same short ritual, and is seen doing its job on a good day before it is attacked.
+- Hope and loss change places at least every 40-60 s; before the true defeat stands a false victory.
+- Time that passes = one graph that comes back and goes on, never a second graph.
+- If everybody knows the final name, say it last.
+- Before the end one picture of 10-20 s that adds no fact, only what it all means.
+- Explaining chapters may have longer sentences (12) and shots (5 s) than telling chapters (8 and 3.5).
 
 ## Long films
 | length | parts | words (about 2.1 a second with pauses) |

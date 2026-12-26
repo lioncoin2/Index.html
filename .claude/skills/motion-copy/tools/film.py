@@ -30,7 +30,7 @@ def moment(v,sc,T,where):
         if q<0: raise SystemExit(f'{where}: "{m[3]}" is not in line {m[1]}')
         k=nw(tx[:q]); t=a+(w[k] if w and k<len(w) else (b-a)*q/len(tx))
     return round(t+float((m[4] or '0').replace(' ',''))-sc['_from'],3)
-TK={'t','at','from','to','partAt','hotAt','lossAt'}
+TK={'t','sharpAt','labelAt','at','from','to','partAt','hotAt','lossAt'}
 def walk(o,sc,T,w):
     if isinstance(o,dict): return {k:(moment(v,sc,T,w) if k in TK else walk(v,sc,T,w)) for k,v in o.items()}
     return [walk(x,sc,T,w) for x in o] if isinstance(o,list) else o
@@ -38,6 +38,7 @@ def tracks():
     r={}
     for f in glob.glob(S+'/library/tracks/*.json')+glob.glob(D+'/tracks/*.json'): r.update(json.load(open(f))['tracks'])
     return r
+def bodies(): return json.load(open(S+'/library/bodies.json'))['bodies'] if os.path.exists(S+'/library/bodies.json') else {}
 def pics():
     from PIL import Image
     r={}
@@ -62,6 +63,10 @@ def events(sc):
         for k in ('in','out'):
             if isinstance(l.get(k),dict): E.append(l[k].get('at',0) or 0)
         E+=[h['at'] for h in l.get('hits',[])]+[d['from'] for d in l.get('do',[])]+[h['at'] for h in l.get('waves',[])]
+        if l.get('body'): E+=list(range(int(sc['to']-sc['from'])+1))
+        E+=[k['t'] for k in l.get('open',[])[1:]]+([l['sharpAt']] if 'sharpAt' in l else [])
+        for q in l.get('series',[]): E+=[k['t'] for k in q['go']]
+        if l.get('sweep'): E+=[l['sweep']['at']+x for x in range(int(l['sweep'].get('d',3))+1)]
         if l.get('type')=='ribbon': E+=[(l.get('at') or 0)+x for x in range(int(l.get('d',2))+1)]
         E+=[l[k] for k in ('at','partAt','hotAt','lossAt') if isinstance(l.get(k),(int,float))]
         for K in [l.get('keys',[])]+list((l.get('pose') or {}).values()): E+=[k['t'] for k,j in zip(K,K[1:]) if any(k.get(p)!=j.get(p) for p in 'xysro' if p in j)]
@@ -74,8 +79,8 @@ def resolve():
         q=walk({k:v for k,v in sc.items() if not k.startswith('_') and k not in('lines','why','before','after','sec')},sc,T,'scene '+sc['id']); q['from'],q['to']=round(sc['_from'],3),round(sc['_to'],3)
         j=q.get('join'); q['lead']=(j.setdefault('d',.6)/2 if j and j['type']!='cut' and out else 0); q.setdefault('layers',[]); out.append(q)
     out[-1]['to']=round(end+P.get('tail',.6),2); return T,out,out[-1]['to']
-KINDS={'image','rig','label','text','count','icons','bar','chart','line','ring','glow','shade','specks','clouds','row','lens','svg','window','crowd','ribbon'}
-MOVES={'fade','pop','rise','drop','up','left','right','swing','zoom','grow','wide','cut'}; JOINS={'cut','fade','whip-down','whip-up','whip-left','whip-right','through','iris'}
+KINDS={'image','rig','label','text','count','icons','bar','chart','line','ring','glow','shade','specks','clouds','row','lens','svg','window','crowd','ribbon','lines','tentacles','rays'}
+MOVES={'fade','pop','rise','drop','up','left','right','swing','zoom','grow','wide','cut'}; JOINS={'cut','fade','whip-down','whip-up','whip-left','whip-right','through','iris','slant'}
 def check(quiet=False):
     E,W=[],[]; T,sc,end=resolve(); K=tracks(); seen=[i for s in P['scenes'] for i in s['lines']]
     if seen!=ORDER: E.append('scenes must use every line once, in order; differs near '+str(next((a,b) for a,b in zip(seen+[None],ORDER+[None]) if a!=b)))
@@ -100,6 +105,7 @@ def check(quiet=False):
             for k in('in','out'):
                 if isinstance(l.get(k),dict) and l[k].get('type') not in MOVES: E.append(f"{w}: unknown move {l[k].get('type')}")
             if l.get('track') and l['track']['id'] not in K: E.append(f"{w}: no measured track {l['track']['id']}")
+            if l.get('body') and l['body']['id'] not in bodies(): E.append(f"{w}: no measured body {l['body']['id']}")
             if l['type']=='rig' and l.get('rig') not in P.get('rigs',{}): E.append(f"{w}: no rig {l.get('rig')}")
             if l['type'] in('label','text'):
                 if nw(l['text'])>7: W.append(f'{w}: {nw(l["text"])} words on screen, keep to 6')
@@ -242,10 +248,11 @@ def build(draft=False):
     if not os.path.lexists(W+'/node_modules'): os.symlink(C+'/node_modules',W+'/node_modules')
     shutil.copytree(D+'/pictures',W+'/public/film',dirs_exist_ok=True) if os.path.isdir(D+'/pictures') else None
     env=sound(T,sc,end,W+'/public/mix.wav'); K=tracks(); use={t['id'] for t in used(sc,'track')}; z=(960,540) if draft else (P.get('w',1920),P.get('h',1080))
-    json.dump(dict(title=P['title'],w=z[0],h=z[1],fps=FPS,length=end,digits=P.get('digits','ar'),mix=None,scenes=sc,pictures=pics(),rigs=P.get('rigs',{}),tracks={k:K[k] for k in use},voiceEnv=env),open(W+'/src/film.json','w'),ensure_ascii=False)
+    json.dump(dict(title=P['title'],w=z[0],h=z[1],fps=FPS,length=end,digits=P.get('digits','ar'),mix=None,scenes=sc,pictures=pics(),rigs=P.get('rigs',{}),tracks={k:K[k] for k in use},bodies={k:v for k,v in bodies().items() if k in {b['id'] for b in used(sc,'body')}},voiceEnv=env),open(W+'/src/film.json','w'),ensure_ascii=False)
     sp.run(['npx','remotion','bundle','src/index.tsx','--out-dir',W+'/bundle','--log=error'],cwd=W,check=True); return W,end
 def still():
     from PIL import Image,ImageDraw
+    if len(R)<2 or R[0][-4:] not in ('.jpg','.png'): raise SystemExit('still FILM OUT.jpg SECOND [SECOND ...]')
     W,end=build(True); ts=[float(x) for x in R[1:]]
     def one(t): f=f'{W}/s{t}.jpg'; sp.run(['npx','remotion','still',W+'/bundle','film',f,f'--frame={min(int(end*FPS)-1,round(t*FPS))}','--image-format=jpeg','--log=error'],cwd=W,check=True); return f
     with X(3) as e: fs=list(e.map(one,ts))
@@ -253,7 +260,7 @@ def still():
     for k,(t,f) in enumerate(zip(ts,fs)): im=Image.open(f).resize((640,360)); ImageDraw.Draw(im).text((6,4),f'{t:.1f}',fill='yellow',font_size=22); A.paste(im,((k%c)*640,(k//c)*360))
     A.save(R[0]); print(R[0])
 def render():
-    d='--draft' in R; q=[x for x in R if x!='--draft']; W,end=build(d); a,b=(round(float(q[1])*FPS),round(float(q[2])*FPS)) if len(q)>2 else (0,round(end*FPS)); b=min(b,round(end*FPS)); k=max(1,min(4,os.cpu_count() or 2,(b-a)//40)); cu=[a+(b-a)*i//k for i in range(k+1)]
+    d='--draft' in R; q=[x for x in R if x!='--draft'] or [D+('/draft.mp4' if '--draft' in R else '/film.mp4')]; W,end=build(d); a,b=(round(float(q[1])*FPS),round(float(q[2])*FPS)) if len(q)>2 else (0,round(end*FPS)); b=min(b,round(end*FPS)); k=max(1,min(4,os.cpu_count() or 2,(b-a)//40)); cu=[a+(b-a)*i//k for i in range(k+1)]
     def one(i): f=f'{W}/part{i}.mp4'; sp.run(['npx','remotion','render',W+'/bundle','film',f,f'--frames={cu[i]}-{cu[i+1]-1}','--concurrency=1','--crf='+('24' if d else '17'),'--muted','--log=error'],cwd=W,check=True); return f
     with X(k) as e: fs=list(e.map(one,range(k)))
     open(W+'/l.txt','w').write(''.join(f"file '{f}'\n" for f in fs)); sp.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',W+'/l.txt','-ss',str(a/FPS),'-i',W+'/public/mix.wav','-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-15:TP=-1.5','-ar','48000','-c:a','aac','-b:a','192k','-t',str((b-a)/FPS),q[0]],check=True); print(q[0],f'{(b-a)/FPS:.1f} s')

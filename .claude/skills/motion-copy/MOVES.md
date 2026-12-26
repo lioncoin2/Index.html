@@ -53,3 +53,25 @@ Tracks (`library/tracks/r2.json`): `r2.person-listens.{head,chest}` 3.7 s, stand
 | Into a newspaper (G) | paper leaves its place, fills the screen in 1.0 while the photo gets its colours and starts to live | join `through`, or image keys s |
 | Lights out round one bed (G) | room fades to black in .5, only bed and nurse stay; they shrink to a third in .5; the villain unfolds from behind them | `shade`, keys s, rig behind |
 | Number becomes a face (G) | one skull, two, four, ... camera back without a stop for 4 s until they are dots; the face comes through behind the dots 1.2; dots fade | `crowd` with `img`, `step` .17, keys s; rig behind |
+
+## From R3 (chapter of 298 s; px of a 960x540 frame)
+Whole body (`library/bodies.json`, tool `track_body.py`): `r3.puppet-on-strings` 2.6 s, ten joints, 79 frames, drawn figure covers the filmed one by .85 (worst .80) (M). It is a slow, hanging run, **not a walk**: feet touch nothing.
+Tracks (`library/tracks/r3.json`): `r3.villain-owns-world.head` 12 s, looks over a globe, tilt -14..38 (M) · `r3.villain-recoils.head` 5.3 s, thrown back when the light comes at .7, then weighs left and right, tilt -21..27 (M) · `r3.face-over-puppet.head` 10.2 s, huge face, almost still, sinks and rises 40 px, no tilt (M). Hands were tried and lost.
+
+| move | how it goes | engine |
+|---|---|---|
+| Run on strings (M) | legs wide -> body sinks forward 40 degrees -> stands on the back leg, front knee up -> body upright .5 -> back leg thrown up behind; 2.6 s for one round; hands stay up because strings hold them | rig with `body`, strings = parts with `act.plumb` |
+| Strings (G) | thin line from every hand and foot to the villain's claws; claws rise and fall slowly against each other | part `layer` svg line + `plumb` |
+| Villain behind the puppet (G) | dark; two blurred lights open 252; face fades in 254-256 under them; hands never leave the frame | `glow`, rig `in` fade 2 s |
+| Slanted line wipe (G) | white line, top leaning right, crosses in .8, new picture behind it | join `slant` |
+| Scope hunt (G) | round window wanders 2 s with one overshoot; locks; target gets sharp in .3; red light; label 1.5 later; scope leaves outward | `lens` keys, `sharpAt`, `ring`, `label` |
+| Living arms (G) | every arm bends on its own phase, more at the tip; eye looks around | `tentacles` |
+| Loops open (G) | arms rolled in a ball open one cell after another, .4 each | `tentacles` with `open` 0 -> 1 |
+| Panels squeeze (G) | side panels push in .5-.7, the middle gets narrow and turns yellow | `window` with keys x |
+| Sliding halves (G) | new picture pushes in from the right to the middle, next one pushes both on | `window` with keys x |
+| Grid dies (G) | all turn red together 1.2; then they go dark from one corner to the other in 4 | `crowd` waves, `sweep` |
+| Body fills (G) | colour rises from the feet in 3, bar beside it slows at the end | `window` keys + `bar` |
+| Two lines tell a story (G) | line heads are small figures; they stop; the time axis is pressed together in 1.4 and the lines go on; dotted wall between phases; names under the axis | `lines` with `view`, `marks` |
+| Villain behind the numbers (G) | same graph, face at 20% and blurred behind it | rig with `o`, `blur` |
+| Light pushes back (M head, G rest) | dome pops .45 with green rings; 4.7 s later rays shoot out in .8, villain gets pale and shakes behind them | `svg` dome, `rays`, track `r3.villain-recoils.head` |
+| Old video game (G) | square pixels, health bars, text box typed letter by letter, moves in steps | `svg`, `bar`, `text`; not built as one layer yet |

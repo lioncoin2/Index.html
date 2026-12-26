@@ -9,7 +9,7 @@ Stage 1280x720, origin top left, `x,y` = centre of the thing. Every time (`t at 
  "scenes":[{"id":"s1","lines":["l1"],"why":"","before":0.35,"after":0,"join":{"type":"whip-down","d":0.6},"bg":"css","camera":[{"t":0,"s":1.2},{"t":"l1.end","s":1,"e":"io"}],"shakes":[{"at":1,"px":12}],"sound":[{"kind":"riser","at":2}],"layers":[]}]}
 ```
 `ratio` = height/width, used until the picture exists. `from` = this part is cut out of another ordered picture (no prompt of its own). First scene starts at 0; its first line starts at `start`.
-**joins** (into this scene): cut fade whip-down whip-up whip-left whip-right through iris. **camera** `x,y` = the point looked at, `s` zoom, `r` tilt.
+**joins** (into this scene): cut fade whip-down whip-up whip-left whip-right through iris slant (white leaning line). **camera** `x,y` = the point looked at, `s` zoom, `r` tilt.
 
 ## Every layer
 `type`, `id`, `x y s r o` (o = opacity), `depth` (0 glued to the screen, .3 far, 1 main plane, 1.6 near), `keys:[{t,x,y,s,r,o,e}]` (e: io out in lin back soft), `in`/`out` `{type,at,d}` with fade pop rise drop up left right swing zoom grow wide cut, `idle:{x,y,r,s,rate}` (small drift; on by default, `0` = off), `hits:[{at,px}]` shake, `blur`, `filter`, `quiet` (no automatic sound), `track:{id,at,rate,dx,dy,s,flip}` = a measured movement from `library/tracks/` in place of keys.
@@ -36,9 +36,16 @@ Order in the list = order on screen, last on top.
 | svg | w, box [0,0,w,h], draw: SVG shapes as text, for small flat things that need no picture (page, bell, film strip) |
 | crowd | cols, rows, gap, size, tall, stagger, color; hot [[col,row,t]] from the middle; waves [{at,d,R}] first one recolours (waveColor, waveBg), the others are rings; step = appears from the middle outwards; img = pictures in place of people; hill 1 = rises to the right |
 | ribbon | pts [[x,y]] on the stage, at, d, w, len (tail as part of the way), color, color2, leave (tail follows out), light 0 = no glow: a snake of colour |
+| lines | w, h, series:[{color, points [[x,0-1]], go:[{t,x}] how far the line has come, head = svg text of the figure at its end, label, labelAt}], view:[{t,x1}] = where the time axis ends (larger = pressed together), marks:[{x,tx,text,at,line:0}] |
+| tentacles | n, core, len, w, colors, ring, eye, open:[{t,o}] 0 = rolled up, 1 = open: round cell with living arms |
+| rays | n, len, spread, color, at, d: light beams from x,y |
+
+`crowd` also has `sweep:{at,d,color}`: colour runs from one corner to the other. `blur` with `sharpAt`: the thing gets sharp at that time.
 
 ## Rigs: one character, any movement
 `parts:[{id,img,w,on,x,y,ax,ay,r,z,flip,act}]`. A part hangs `on` another; `x,y` = its joint measured from the parent's joint; `ax,ay` (0-1) = the point of the picture that sits on the joint (upper arm: .5,.08). `z<0` = behind the parent.
 `act`: `lag` frames behind the body · `sway` deg · `breathe` .02 · `blink` open|shut · `jaw` px · `talkSwap` open|shut · `claw` 1|-1 · `walk` deg + `phase` (legs 0 and .5, arms opposite) · `bob` px · `wave` deg · `nod` deg · `spin` deg a second (`spinOn`: only during that act).
 A part may carry a `layer` instead of or on top of its picture (lamp, glow, svg): it moves with the part. `pose` with `s:0` hides a part, so a fist can change into an open hand. An act with `from:0` is on from the first frame.
+`act.plumb` deg: the part always hangs or stands at this angle, whatever its parent does (string, lamp, medal).
+**Measured whole body**: `"body":{"id":"r3.puppet-on-strings","at":0,"rate":1,"loop":"back"}` on a rig whose parts are called torso head upL loL upR loR thL shL thR shR (other names: `map:{part:column}`; `flip` mirrors). All limbs drawn hanging straight down, head and torso upright; upper arms, thighs and head hang on the torso. `loop:"back"` runs forth and back without a jump. It moves the joints only: the way over the ground needs `keys`. See `python3 -c "import json;print(json.load(open('library/bodies.json'))['bodies'].keys())"`.
 `do` acts: talk walk wave nod roar sleep. Walking also needs `keys` that move x (about 120 px/s at height 400).
