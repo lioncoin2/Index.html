@@ -30,7 +30,7 @@ def moment(v,sc,T,where):
         if q<0: raise SystemExit(f'{where}: "{m[3]}" is not in line {m[1]}')
         k=nw(tx[:q]); t=a+(w[k] if w and k<len(w) else (b-a)*q/len(tx))
     return round(t+float((m[4] or '0').replace(' ',''))-sc['_from'],3)
-TK={'t','sharpAt','labelAt','at','from','to','partAt','hotAt','lossAt'}
+TK={'t','sickAt','sharpAt','labelAt','at','from','to','partAt','hotAt','lossAt'}
 def walk(o,sc,T,w):
     if isinstance(o,dict): return {k:(moment(v,sc,T,w) if k in TK else walk(v,sc,T,w)) for k,v in o.items()}
     return [walk(x,sc,T,w) for x in o] if isinstance(o,list) else o
@@ -46,6 +46,8 @@ def pics():
         f=p.get('file',n+'.png'); q=f'{D}/pictures/{f}'; e=os.path.exists(q); r[n]=dict(file='film/'+f,label=p.get('label',n),ratio=p.get('ratio',1),ready=e)
         if e: r[n]['w'],r[n]['h']=Image.open(q).size
     return r
+def worlds(): return json.load(open(S+'/library/worlds.json'))
+THINGS={'virus','cell','bacterium','globe','dna','body','grave','skull','leaves','city','pill'}
 def used(o,k):
     if isinstance(o,dict):
         for a,b in o.items():
@@ -67,8 +69,11 @@ def events(sc):
         E+=[k['t'] for k in l.get('open',[])[1:]]+([l['sharpAt']] if 'sharpAt' in l else [])
         for q in l.get('series',[]): E+=[k['t'] for k in q['go']]
         if l.get('sweep'): E+=[l['sweep']['at']+x for x in range(int(l['sweep'].get('d',3))+1)]
+        if isinstance(l.get('fill'),dict): E+=[(l['fill'].get('at') or 0)+x for x in range(int(l['fill'].get('d',3))+1)]
+        if isinstance(l.get('sickAt'),(int,float)): E+=[l['sickAt']+x for x in range(int(l.get('sickD',1.2))+1)] # spreads: new spots all the time
+        E+=[p[3] for p in l.get('spots',[]) if len(p)>3]
         if l.get('type')=='ribbon': E+=[(l.get('at') or 0)+x for x in range(int(l.get('d',2))+1)]
-        E+=[l[k] for k in ('at','partAt','hotAt','lossAt') if isinstance(l.get(k),(int,float))]
+        E+=[l[k] for k in ('at','partAt','hotAt','lossAt','sickAt') if isinstance(l.get(k),(int,float))]
         for K in [l.get('keys',[])]+list((l.get('pose') or {}).values()): E+=[k['t'] for k,j in zip(K,K[1:]) if any(k.get(p)!=j.get(p) for p in 'xysro' if p in j)]
         if l.get('track'): E+=[x*1.5 for x in range(int((sc['to']-sc['from'])/1.5)+1)]
     c=sc.get('camera',[]); E+=[k['t'] for k,j in zip(c,c[1:]) if any(abs((k.get(p) or 0)-(j.get(p) or 0))>(.04 if p=='s' else 25) for p in 'xys' if p in j)]
@@ -78,8 +83,9 @@ def resolve():
     for sc in P['scenes']:
         q=walk({k:v for k,v in sc.items() if not k.startswith('_') and k not in('lines','why','before','after','sec')},sc,T,'scene '+sc['id']); q['from'],q['to']=round(sc['_from'],3),round(sc['_to'],3)
         j=q.get('join'); q['lead']=(j.setdefault('d',.6)/2 if j and j['type']!='cut' and out else 0); q.setdefault('layers',[]); out.append(q)
+        if q.get('world') in worlds(): q.setdefault('bg',worlds()[q['world']]['bg'])
     out[-1]['to']=round(end+P.get('tail',.6),2); return T,out,out[-1]['to']
-KINDS={'image','rig','label','text','count','icons','bar','chart','line','ring','glow','shade','specks','clouds','row','lens','svg','window','crowd','ribbon','lines','tentacles','rays'}
+KINDS={'image','rig','label','text','count','icons','bar','chart','line','ring','glow','shade','specks','clouds','row','lens','svg','window','crowd','ribbon','lines','tentacles','rays','object'}
 MOVES={'fade','pop','rise','drop','up','left','right','swing','zoom','grow','wide','cut'}; JOINS={'cut','fade','whip-down','whip-up','whip-left','whip-right','through','iris','slant'}
 def check(quiet=False):
     E,W=[],[]; T,sc,end=resolve(); K=tracks(); seen=[i for s in P['scenes'] for i in s['lines']]
@@ -94,6 +100,7 @@ def check(quiet=False):
     for s,src in zip(sc,P['scenes']):
         n='scene '+s['id']; L=s['to']-s['from']
         if not src.get('why'): E.append(n+': no "why" (what the viewer must understand or feel here)')
+        if s.get('world') and s['world'] not in worlds(): E.append(f"{n}: no colour world {s['world']}, there are: {' '.join(worlds())}")
         if (s.get('join') or {}).get('type','cut') not in JOINS: E.append(f"{n}: unknown join {s['join']['type']}")
         flat=[]
         def open_up(L):
@@ -104,6 +111,7 @@ def check(quiet=False):
             if l.get('type') not in KINDS: E.append(w+': unknown type'); continue
             for k in('in','out'):
                 if isinstance(l.get(k),dict) and l[k].get('type') not in MOVES: E.append(f"{w}: unknown move {l[k].get('type')}")
+            if l['type']=='object' and l.get('kind') not in THINGS: E.append(f"{w}: no such object {l.get('kind')}, there are: {' '.join(sorted(THINGS))}")
             if l.get('track') and l['track']['id'] not in K: E.append(f"{w}: no measured track {l['track']['id']}")
             if l.get('body') and l['body']['id'] not in bodies(): E.append(f"{w}: no measured body {l['body']['id']}")
             if l['type']=='rig' and l.get('rig') not in P.get('rigs',{}): E.append(f"{w}: no rig {l.get('rig')}")
@@ -244,7 +252,7 @@ def sound(T,sc,end,out):
 def build(draft=False):
     E=check(quiet=True)
     if E: print('\n'.join('ERROR   '+e for e in E)); raise SystemExit('fix the plan first')
-    T,sc,end=resolve(); W=D+'/.work'; os.makedirs(W+'/src',exist_ok=True); shutil.rmtree(W+'/public',ignore_errors=True); os.makedirs(W+'/public/film'); shutil.copy(S+'/engine/src/index.tsx',W+'/src/'); shutil.copy(S+'/engine/package.json',W)
+    T,sc,end=resolve(); W=D+'/.work'; os.makedirs(W+'/src',exist_ok=True); shutil.rmtree(W+'/public',ignore_errors=True); os.makedirs(W+'/public/film'); [shutil.copy(f,W+'/src/') for f in glob.glob(S+'/engine/src/*.tsx')]; shutil.copy(S+'/engine/package.json',W)
     if not os.path.lexists(W+'/node_modules'): os.symlink(C+'/node_modules',W+'/node_modules')
     shutil.copytree(D+'/pictures',W+'/public/film',dirs_exist_ok=True) if os.path.isdir(D+'/pictures') else None
     env=sound(T,sc,end,W+'/public/mix.wav'); K=tracks(); use={t['id'] for t in used(sc,'track')}; z=(960,540) if draft else (P.get('w',1920),P.get('h',1080))

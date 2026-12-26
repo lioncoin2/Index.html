@@ -6,9 +6,10 @@ Stage 1280x720, origin top left, `x,y` = centre of the thing. Every time (`t at 
  "lines":[{"id":"l1","text":"","gap":0.35,"tone":"","fact":{"claim":"","source":"https://page-that-was-read"}}],
  "pictures":{"name":{"label":"وصف عربي قصير","ratio":1.2,"prompt":"English prompt","file":"name.png"},"part":{"label":"","ratio":1,"from":"name","file":"part.png"}},
  "rigs":{"hero":{"blink":{"every":4},"parts":[]}},
- "scenes":[{"id":"s1","lines":["l1"],"why":"","before":0.35,"after":0,"join":{"type":"whip-down","d":0.6},"bg":"css","camera":[{"t":0,"s":1.2},{"t":"l1.end","s":1,"e":"io"}],"shakes":[{"at":1,"px":12}],"sound":[{"kind":"riser","at":2}],"layers":[]}]}
+ "scenes":[{"id":"s1","lines":["l1"],"why":"","world":"flesh","before":0.35,"after":0,"join":{"type":"whip-down","d":0.6},"bg":"css","camera":[{"t":0,"s":1.2},{"t":"l1.end","s":1,"e":"io"}],"shakes":[{"at":1,"px":12}],"sound":[{"kind":"riser","at":2}],"layers":[]}]}
 ```
 `ratio` = height/width, used until the picture exists. `from` = this part is cut out of another ordered picture (no prompt of its own). First scene starts at 0; its first line starts at `start`.
+`world` = measured colours from `library/worlds.json`, sets `bg` when none is given.
 **joins** (into this scene): cut fade whip-down whip-up whip-left whip-right through iris slant (white leaning line). **camera** `x,y` = the point looked at, `s` zoom, `r` tilt.
 
 ## Every layer
@@ -37,6 +38,7 @@ Order in the list = order on screen, last on top.
 | crowd | cols, rows, gap, size, tall, stagger, color; hot [[col,row,t]] from the middle; waves [{at,d,R}] first one recolours (waveColor, waveBg), the others are rings; step = appears from the middle outwards; img = pictures in place of people; hill 1 = rises to the right |
 | ribbon | pts [[x,y]] on the stage, at, d, w, len (tail as part of the way), color, color2, leave (tail follows out), light 0 = no glow: a snake of colour |
 | lines | w, h, series:[{color, points [[x,0-1]], go:[{t,x}] how far the line has come, head = svg text of the figure at its end, label, labelAt}], view:[{t,x1}] = where the time axis ends (larger = pressed together), marks:[{x,tx,text,at,line:0}] |
+| object | kind: virus cell bacterium globe dna body grave skull leaves city pill; w, color, sick or sickAt+sickD, glow, spots [[x,y,size,t]]; own fields in `OBJECTS.md`: drawn and living, no picture |
 | tentacles | n, core, len, w, colors, ring, eye, open:[{t,o}] 0 = rolled up, 1 = open: round cell with living arms |
 | rays | n, len, spread, color, at, d: light beams from x,y |
 

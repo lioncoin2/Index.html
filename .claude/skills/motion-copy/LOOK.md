@@ -1,0 +1,26 @@
+# Look: the style, measured on R1-R3 (637 s of one film; `tools/look.py`, numbers in `library/look/`)
+Colours and light are measured (M). Rules of shape are read from the frames (G). One film = one house style; more films may bring others: then add a second section, do not mix.
+
+## Colour worlds
+A scene does not choose colours, it stands in a **world**: `"world":"flesh"` in `film.json` sets the background; `library/worlds.json` holds the measured colours (`ink` text, `good`, `bad`, `extra`), what the world is for, and where it was seen. Worlds: space, dread, blood, void, night, lab-violet, indigo, flesh, deep, clinic, paper, warm.
+- 6-8 worlds in a chapter; one lasts 8-30 s, then another one with a clear jump in light or hue (M).
+- **Dark by default**: middle light of a second 6-38 of 100 in 77-97% of a chapter; light worlds (58-80) are only 3-23% and mean science, hope or a joke (M).
+- One background hue takes 30-85% of the picture, the hot colour mostly 1-10%, more only in `dread` (M). That is why red shouts.
+- Edges are half as bright as the middle in dark worlds (mostly .34-.85), but not in light ones (.75-1.2) or over a bright globe (1.1) (M): `shade` at depth 0 in dark worlds only.
+- Red = danger, everywhere and only that. Teal/blue-green = healthy, people in general. Yellow = lit up, important. Violet = the body as a subject; the villain is violet + red.
+- Getting sick = the same drawing changes from teal to orange-red, the spot under it turns red. Never a new drawing.
+
+## Shape
+- Flat areas, **no outlines**. Volume = 3-5 tones of one colour: base, darker crescent at the lower right, lighter area at the upper left, one small shine.
+- Shadows go towards violet-blue, lights towards cream, never towards black or white.
+- Round and soft for good, spikes, teeth, claws, thin lines for bad. A joke = bad thing with round face and pink cheeks.
+- Three planes: large dark blurred shapes near the camera, sharp subject, pale shapes in the haze.
+- Glow only from things with a meaning: eyes, infection, nucleus, rescue. Light = blurred disc behind the thing, not a white rim.
+- People: large simple head, dots or small ovals as eyes, thick neckless limbs, one colour for each piece of clothing.
+- Sizes tell power: villain 40-60% of the picture height, a person beside it 8-15%.
+
+## Words on the picture
+Box, straight corners, 1 px lighter border, white bold round-ish type, 1-3 words, at the top or right under the thing. Colour of the box = the meaning (red bad, teal good, magenta title of a graph). Pill shape = symptom or phase. Speech of small things = plain white words with a short curved line, 2-3 words, always a joke. Notes and sources: small, in the corner.
+
+## Style line for every ordered picture (word for word, only the world changes)
+`Flat vector illustration for a 2D animated explainer, no outlines, volume from 3-5 flat tones of the same colour, darker crescent lower right, lighter area upper left, one small highlight, shadows shift toward deep violet, highlights toward cream, rounded simple shapes, saturated accents on a dark [WORLD COLOURS] palette, soft glow only on [WHAT GLOWS]. Original design, not resembling any existing character, logo or channel.`
