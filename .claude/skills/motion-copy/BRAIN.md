@@ -47,3 +47,5 @@ Do not store the film, its frames, its full words or its drawings in the skill.
 - A thing that leaves must leave completely; stopping at the edge or shrinking to a dot reads as a mistake.
 - Jokes and silent pictures need 1.2 s or more.
 - Stills passed, movement failed: always watch dense frames around every entrance and join.
+
+Before step 9 the storyboarder and the film-judge check every scene against "Staging lessons" in `example/scenes/NOTES.md`.
