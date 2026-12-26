@@ -1,0 +1,2071 @@
+{
+ "title": "إعادة بناء المشاهد",
+ "w": 1280,
+ "h": 720,
+ "start": 0,
+ "lines": [],
+ "pictures": {
+  "head_up": {
+   "label": "head_up",
+   "file": "head_up.png",
+   "ratio": 1
+  },
+  "shut_up": {
+   "label": "shut_up",
+   "file": "shut_up.png",
+   "ratio": 1
+  },
+  "jaw": {
+   "label": "jaw",
+   "file": "jaw.png",
+   "ratio": 1
+  },
+  "palm": {
+   "label": "palm",
+   "file": "palm.png",
+   "ratio": 1
+  },
+  "tip0": {
+   "label": "tip0",
+   "file": "tip0.png",
+   "ratio": 1
+  },
+  "tip1": {
+   "label": "tip1",
+   "file": "tip1.png",
+   "ratio": 1
+  },
+  "tip2": {
+   "label": "tip2",
+   "file": "tip2.png",
+   "ratio": 1
+  },
+  "tip3": {
+   "label": "tip3",
+   "file": "tip3.png",
+   "ratio": 1
+  },
+  "smoke": {
+   "label": "smoke",
+   "file": "smoke.png",
+   "ratio": 1
+  },
+  "grave": {
+   "label": "grave",
+   "file": "grave.png",
+   "ratio": 1
+  },
+  "city": {
+   "label": "city",
+   "file": "city.png",
+   "ratio": 1
+  },
+  "planet": {
+   "label": "planet",
+   "file": "planet.png",
+   "ratio": 1
+  },
+  "yard": {
+   "label": "yard",
+   "file": "yard.jpg",
+   "ratio": 1
+  },
+  "space": {
+   "label": "space",
+   "file": "space.jpg",
+   "ratio": 1
+  }
+ },
+ "rigs": {
+  "villain": {
+   "blink": {
+    "every": 3.5
+   },
+   "parts": [
+    {
+     "id": "smoke",
+     "img": "smoke",
+     "w": 350,
+     "ay": 0.36,
+     "y": 40,
+     "z": -5,
+     "act": {
+      "lag": 7,
+      "sway": 4,
+      "rate": 1.6
+     }
+    },
+    {
+     "id": "head",
+     "w": 1,
+     "act": {}
+    },
+    {
+     "id": "hole",
+     "img": "jaw",
+     "w": 477,
+     "on": "head",
+     "ay": 0.4883,
+     "z": 0,
+     "filter": "brightness(.22)"
+    },
+    {
+     "id": "jaw",
+     "img": "jaw",
+     "w": 477,
+     "on": "head",
+     "ay": 0.4883,
+     "z": 1,
+     "act": {
+      "jaw": 20
+     }
+    },
+    {
+     "id": "open",
+     "img": "head_up",
+     "w": 477,
+     "on": "head",
+     "ay": 0.4883,
+     "z": 2,
+     "act": {
+      "blink": "open"
+     }
+    },
+    {
+     "id": "shut",
+     "img": "shut_up",
+     "w": 477,
+     "on": "head",
+     "ay": 0.4883,
+     "z": 2,
+     "act": {
+      "blink": "shut"
+     }
+    }
+   ]
+  },
+  "hand": {
+   "parts": [
+    {
+     "id": "palm",
+     "img": "palm",
+     "w": 160,
+     "ay": 0.52,
+     "act": {
+      "sway": 3,
+      "rate": 2.3
+     }
+    },
+    {
+     "id": "c0",
+     "img": "tip0",
+     "w": 160,
+     "on": "palm",
+     "ax": 0.06580259222333001,
+     "ay": 0.641340782122905,
+     "x": -69.4715852442672,
+     "y": 17.324027916251243,
+     "z": -1,
+     "act": {
+      "claw": -1,
+      "phase": 0.0
+     }
+    },
+    {
+     "id": "c1",
+     "img": "tip1",
+     "w": 160,
+     "on": "palm",
+     "ax": 0.36490528414755735,
+     "ay": 0.7195530726256983,
+     "x": -21.615154536390826,
+     "y": 28.490528414755733,
+     "z": -1,
+     "act": {
+      "claw": -1,
+      "phase": 0.17
+     }
+    },
+    {
+     "id": "c2",
+     "img": "tip2",
+     "w": 160,
+     "on": "palm",
+     "ax": 0.6739780658025922,
+     "ay": 0.6972067039106146,
+     "x": 27.836490528414757,
+     "y": 25.300099700897313,
+     "z": -1,
+     "act": {
+      "claw": 1,
+      "phase": 0.34
+     }
+    },
+    {
+     "id": "c3",
+     "img": "tip3",
+     "w": 160,
+     "on": "palm",
+     "ax": 0.938185443668993,
+     "ay": 0.6748603351955307,
+     "x": 70.10967098703888,
+     "y": 22.109670987038875,
+     "z": -1,
+     "act": {
+      "claw": 1,
+      "phase": 0.51
+     }
+    }
+   ]
+  },
+  "man": {
+   "parts": [
+    {
+     "id": "torso",
+     "layer": {
+      "type": "svg",
+      "box": [
+       -100,
+       -100,
+       200,
+       200
+      ],
+      "w": 200,
+      "draw": "<path d=\"M-20,4 Q-25,-40 -19,-78 Q0,-92 19,-78 Q24,-40 19,4 Q0,14 -20,4Z\" fill=\"#e8622c\"/><path d=\"M-9,-84 Q0,-70 9,-84\" stroke=\"#fff\" stroke-width=\"4\" fill=\"none\"/>",
+      "idle": 0
+     }
+    },
+    {
+     "id": "head",
+     "on": "torso",
+     "y": -82,
+     "z": 1,
+     "layer": {
+      "type": "svg",
+      "box": [
+       -100,
+       -100,
+       200,
+       200
+      ],
+      "w": 200,
+      "draw": "<rect x=\"-6\" y=\"-12\" width=\"12\" height=\"18\" fill=\"#d99a6c\"/><circle cx=\"0\" cy=\"-32\" r=\"25\" fill=\"#d99a6c\"/><path d=\"M-26,-30 Q-28,-62 2,-61 Q29,-59 25,-36 Q14,-46 -4,-44 Q-14,-42 -17,-22 Q-24,-22 -26,-30Z\" fill=\"#2b1b16\"/><circle cx=\"13\" cy=\"-32\" r=\"3.4\" fill=\"#20120e\"/><path d=\"M8,-17 q7,-5 12,0\" stroke=\"#20120e\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M25,-29 q8,4 0,8\" fill=\"#d99a6c\"/>",
+      "idle": 0
+     }
+    },
+    {
+     "id": "upL",
+     "on": "torso",
+     "x": 0,
+     "y": -74,
+     "z": -1,
+     "layer": {
+      "type": "svg",
+      "box": [
+       -100,
+       -100,
+       200,
+       200
+      ],
+      "w": 200,
+      "draw": "<line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"40\" stroke=\"#c44f20\" stroke-width=\"19\" stroke-linecap=\"round\"/>",
+      "idle": 0
+     }
+    },
+    {
+     "id": "loL",
+     "on": "upL",
+     "y": 40,
+     "z": 1,
+     "layer": {
+      "type": "svg",
+      "box": [
+       -100,
+       -100,
+       200,
+       200
+      ],
+      "w": 200,
+      "draw": "<line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"30\" stroke=\"#c44f20\" stroke-width=\"16\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"41\" r=\"9.5\" fill=\"#d99a6c\"/>",
+      "idle": 0
+     }
+    },
+    {
+     "id": "stringL",
+     "on": "loL",
+     "y": 41,
+     "z": -1,
+     "act": {
+      "plumb": -24
+     },
+     "layer": {
+      "type": "svg",
+      "box": [
+       -10,
+       -900,
+       20,
+       1800
+      ],
+      "w": 20,
+      "idle": 0,
+      "draw": "<line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"-900\" stroke=\"#a86bff\" stroke-width=\"2.6\"/>"
+     }
+    },
+    {
+     "id": "upR",
+     "on": "torso",
+     "x": 0,
+     "y": -74,
+     "z": 2,
+     "layer": {
+      "type": "svg",
+      "box": [
+       -100,
+       -100,
+       200,
+       200
+      ],
+      "w": 200,
+      "draw": "<line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"40\" stroke=\"#e8622c\" stroke-width=\"19\" stroke-linecap=\"round\"/>",
+      "idle": 0
+     }
+    },
+    {
+     "id": "loR",
+     "on": "upR",
+     "y": 40,
+     "z": 1,
+     "layer": {
+      "type": "svg",
+      "box": [
+       -100,
+       -100,
+       200,
+       200
+      ],
+      "w": 200,
+      "draw": "<line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"30\" stroke=\"#e8622c\" stroke-width=\"16\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"41\" r=\"9.5\" fill=\"#d99a6c\"/>",
+      "idle": 0
+     }
+    },
+    {
+     "id": "stringR",
+     "on": "loR",
+     "y": 41,
+     "z": -1,
+     "act": {
+      "plumb": 26
+     },
+     "layer": {
+      "type": "svg",
+      "box": [
+       -10,
+       -900,
+       20,
+       1800
+      ],
+      "w": 20,
+      "idle": 0,
+      "draw": "<line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"-900\" stroke=\"#a86bff\" stroke-width=\"2.6\"/>"
+     }
+    },
+    {
+     "id": "thL",
+     "on": "torso",
+     "y": 0,
+     "z": -1,
+     "layer": {
+      "type": "svg",
+      "box": [
+       -100,
+       -100,
+       200,
+       200
+      ],
+      "w": 200,
+      "draw": "<line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"46\" stroke=\"#1d3158\" stroke-width=\"25\" stroke-linecap=\"round\"/>",
+      "idle": 0
+     }
+    },
+    {
+     "id": "shL",
+     "on": "thL",
+     "y": 46,
+     "z": 1,
+     "layer": {
+      "type": "svg",
+      "box": [
+       -100,
+       -100,
+       200,
+       200
+      ],
+      "w": 200,
+      "draw": "<line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"42\" stroke=\"#1d3158\" stroke-width=\"19\" stroke-linecap=\"round\"/><path d=\"M-9,46 h16 q13,3 14,12 h-30z\" fill=\"#f3f0e6\"/>",
+      "idle": 0
+     }
+    },
+    {
+     "id": "thR",
+     "on": "torso",
+     "y": 0,
+     "z": 1,
+     "layer": {
+      "type": "svg",
+      "box": [
+       -100,
+       -100,
+       200,
+       200
+      ],
+      "w": 200,
+      "draw": "<line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"46\" stroke=\"#27406e\" stroke-width=\"25\" stroke-linecap=\"round\"/>",
+      "idle": 0
+     }
+    },
+    {
+     "id": "shR",
+     "on": "thR",
+     "y": 46,
+     "z": 1,
+     "layer": {
+      "type": "svg",
+      "box": [
+       -100,
+       -100,
+       200,
+       200
+      ],
+      "w": 200,
+      "draw": "<line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"42\" stroke=\"#27406e\" stroke-width=\"19\" stroke-linecap=\"round\"/><path d=\"M-9,46 h16 q13,3 14,12 h-30z\" fill=\"#f3f0e6\"/>",
+      "idle": 0
+     }
+    }
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "id": "ga",
+   "lines": [],
+   "sec": 5,
+   "why": "explains",
+   "world": "space",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "skyglow",
+     "idle": 0,
+     "id": "sky",
+     "w": 200,
+     "depth": 0.4
+    },
+    {
+     "type": "glow",
+     "w": 900,
+     "color": "#ff2a08d0",
+     "idle": 0,
+     "track": {
+      "id": "r1.villain-explains.head",
+      "at": 0.35,
+      "s": 0.92,
+      "dx": 110,
+      "dy": -40
+     }
+    },
+    {
+     "type": "object",
+     "kind": "murk",
+     "idle": 0,
+     "id": "mk",
+     "w": 330,
+     "tail": 1,
+     "track": {
+      "id": "r1.villain-explains.head",
+      "at": 0.16,
+      "s": 0.92,
+      "dx": 0,
+      "dy": 0
+     }
+    },
+    {
+     "type": "rig",
+     "rig": "villain",
+     "id": "v",
+     "idle": 0,
+     "track": {
+      "id": "r1.villain-explains.head",
+      "at": 0,
+      "s": 0.92,
+      "dx": 0,
+      "dy": 0
+     },
+     "do": [
+      {
+       "act": "roar",
+       "from": 0.6,
+       "to": 1.5
+      },
+      {
+       "act": "roar",
+       "from": 2.6,
+       "to": 3.6
+      }
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "globe",
+     "idle": 0,
+     "id": "g",
+     "x": 640,
+     "y": 1806,
+     "w": 2580,
+     "turn": 0.12,
+     "red": 0,
+     "cities": [
+      [
+       0,
+       0.9
+      ],
+      [
+       3,
+       4.2
+      ]
+     ]
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "hl",
+     "s": 1,
+     "idle": 0,
+     "track": {
+      "id": "r1.villain-explains.handL",
+      "at": 0,
+      "s": 1
+     }
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "hr",
+     "s": 1,
+     "idle": 0,
+     "track": {
+      "id": "r1.villain-explains.handR",
+      "at": 0,
+      "flip": false
+     }
+    },
+    {
+     "type": "label",
+     "text": "البالغين",
+     "x": 250,
+     "y": 78,
+     "color": "#0a83a0",
+     "border": "#35c3cf",
+     "size": 30,
+     "depth": 0,
+     "in": {
+      "type": "wide",
+      "at": 0.05,
+      "d": 0.4
+     }
+    },
+    {
+     "type": "icons",
+     "id": "i1",
+     "x": 247,
+     "y": 258,
+     "n": 28,
+     "cols": 7,
+     "gap": 39,
+     "color": "#1b7d97",
+     "hot": 8,
+     "at": 0,
+     "hotAt": 1.9,
+     "depth": 0,
+     "idle": 0
+    },
+    {
+     "type": "text",
+     "text": "٣٠٪ مصابين",
+     "x": 236,
+     "y": 440,
+     "size": 29,
+     "color": "#ffb21c",
+     "depth": 0,
+     "idle": 0,
+     "in": {
+      "type": "rise",
+      "at": 1.1,
+      "d": 0.35
+     }
+    },
+    {
+     "type": "line",
+     "pts": [
+      [
+       332,
+       446
+      ],
+      [
+       364,
+       460
+      ],
+      [
+       366,
+       535
+      ]
+     ],
+     "color": "#ffb21c",
+     "width": 5,
+     "depth": 0,
+     "in": {
+      "type": "cut",
+      "at": 1.4,
+      "d": 0.45
+     }
+    },
+    {
+     "type": "label",
+     "text": "الحوامل",
+     "x": 1024,
+     "y": 78,
+     "color": "#7a14b0",
+     "border": "#d65cf0",
+     "size": 30,
+     "depth": 0,
+     "in": {
+      "type": "wide",
+      "at": 2.9,
+      "d": 0.4
+     }
+    },
+    {
+     "type": "icons",
+     "id": "i2",
+     "x": 1030,
+     "y": 258,
+     "n": 28,
+     "cols": 7,
+     "gap": 39,
+     "color": "#a63fd8",
+     "at": 3.0,
+     "hot": 8,
+     "hotAt": 4.2,
+     "depth": 0,
+     "idle": 0
+    },
+    {
+     "type": "text",
+     "text": "٤٠٪ مصابين",
+     "x": 1010,
+     "y": 440,
+     "size": 29,
+     "color": "#ffb21c",
+     "depth": 0,
+     "idle": 0,
+     "in": {
+      "type": "rise",
+      "at": 3.8,
+      "d": 0.35
+     }
+    },
+    {
+     "type": "line",
+     "pts": [
+      [
+       1012,
+       460
+      ],
+      [
+       1014,
+       500
+      ],
+      [
+       1052,
+       615
+      ]
+     ],
+     "color": "#ffb21c",
+     "width": 5,
+     "depth": 0,
+     "in": {
+      "type": "cut",
+      "at": 4.0,
+      "d": 0.45
+     }
+    }
+   ]
+  },
+  {
+   "id": "gb",
+   "lines": [],
+   "sec": 4,
+   "why": "fire",
+   "world": "space",
+   "join": {
+    "type": "fade",
+    "d": 0.4
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "skyglow",
+     "idle": 0,
+     "id": "sky2",
+     "w": 200,
+     "haze": "#d81ca6",
+     "haze2": "#3a0f86",
+     "stars": 60,
+     "depth": 0.4
+    },
+    {
+     "type": "glow",
+     "w": 900,
+     "color": "#e01808b0",
+     "idle": 0,
+     "track": {
+      "id": "r3.villain-owns-world.head",
+      "at": 0.35,
+      "s": 0.92,
+      "dx": 50,
+      "dy": -40
+     }
+    },
+    {
+     "type": "object",
+     "kind": "murk",
+     "idle": 0,
+     "id": "mk",
+     "w": 330,
+     "tail": -1,
+     "track": {
+      "id": "r3.villain-owns-world.head",
+      "at": 0.16,
+      "s": 0.92,
+      "dx": -60,
+      "dy": 0
+     }
+    },
+    {
+     "type": "rig",
+     "rig": "villain",
+     "id": "v",
+     "idle": 0,
+     "track": {
+      "id": "r3.villain-owns-world.head",
+      "at": 0,
+      "s": 0.92,
+      "dx": -60,
+      "dy": 0
+     },
+     "do": [
+      {
+       "act": "roar",
+       "from": 0.6,
+       "to": 1.5
+      },
+      {
+       "act": "roar",
+       "from": 2.6,
+       "to": 3.6
+      }
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "globe",
+     "idle": 0,
+     "id": "g",
+     "x": 640,
+     "y": 1868,
+     "w": 2900,
+     "turn": 0.12,
+     "front": {
+      "at": -1,
+      "d": 5.4
+     }
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "h1",
+     "idle": {
+      "x": 10,
+      "y": 7,
+      "r": 5,
+      "rate": 1.6
+     },
+     "keys": [
+      {
+       "t": 0,
+       "x": 190,
+       "y": 330,
+       "r": 25,
+       "s": 0.8
+      },
+      {
+       "t": 1.4,
+       "x": 215,
+       "y": 400,
+       "r": 10,
+       "s": 0.85
+      },
+      {
+       "t": 2.6,
+       "x": 250,
+       "y": 455,
+       "r": 0,
+       "s": 0.9
+      },
+      {
+       "t": 4,
+       "x": 240,
+       "y": 440,
+       "r": 8,
+       "s": 0.9
+      }
+     ]
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "h2",
+     "idle": {
+      "x": 10,
+      "y": 7,
+      "r": 5,
+      "rate": 1.6
+     },
+     "keys": [
+      {
+       "t": 0,
+       "x": 640,
+       "y": 250,
+       "r": 60,
+       "s": 0.75
+      },
+      {
+       "t": 1.5,
+       "x": 720,
+       "y": 300,
+       "r": 40,
+       "s": 0.8
+      },
+      {
+       "t": 2.8,
+       "x": 690,
+       "y": 400,
+       "r": 0,
+       "s": 0.85
+      },
+      {
+       "t": 4,
+       "x": 720,
+       "y": 380,
+       "r": 12,
+       "s": 0.85
+      }
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "fire",
+     "idle": 0,
+     "id": "f",
+     "x": 640,
+     "y": 1868,
+     "w": 2900,
+     "at": -1,
+     "d": 5.4
+    }
+   ]
+  },
+  {
+   "id": "gc",
+   "lines": [],
+   "sec": 4.6,
+   "why": "dome",
+   "world": "space",
+   "join": {
+    "type": "fade",
+    "d": 0.4
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "skyglow",
+     "idle": 0,
+     "id": "sky3",
+     "w": 200,
+     "haze": "#d81ca6",
+     "haze2": "#3a0f86",
+     "stars": 60,
+     "depth": 0.4
+    },
+    {
+     "type": "glow",
+     "w": 900,
+     "color": "#e01808b0",
+     "idle": 0,
+     "track": {
+      "id": "r3.villain-recoils.head",
+      "at": 0.35,
+      "s": 0.92,
+      "dx": 50,
+      "dy": 0
+     }
+    },
+    {
+     "type": "object",
+     "kind": "murk",
+     "idle": 0,
+     "id": "mk",
+     "w": 330,
+     "tail": -1,
+     "track": {
+      "id": "r3.villain-recoils.head",
+      "at": 0.16,
+      "s": 0.92,
+      "dx": -60,
+      "dy": 40
+     }
+    },
+    {
+     "type": "rig",
+     "rig": "villain",
+     "id": "v",
+     "idle": 0,
+     "track": {
+      "id": "r3.villain-recoils.head",
+      "at": 0,
+      "s": 0.92,
+      "dx": -60,
+      "dy": 40
+     },
+     "do": [
+      {
+       "act": "roar",
+       "from": 0.6,
+       "to": 1.5
+      },
+      {
+       "act": "roar",
+       "from": 2.6,
+       "to": 3.6
+      }
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "globe",
+     "idle": 0,
+     "id": "g",
+     "x": 640,
+     "y": 1868,
+     "w": 2900,
+     "turn": 0,
+     "sick": 1,
+     "safe": [
+      2
+     ],
+     "safeAt": 0.2,
+     "healAt": 2.8
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "h1",
+     "idle": {
+      "x": 10,
+      "y": 7,
+      "r": 5,
+      "rate": 1.6
+     },
+     "keys": [
+      {
+       "t": 0,
+       "x": 230,
+       "y": 440,
+       "r": 8,
+       "s": 0.9
+      },
+      {
+       "t": 1.7,
+       "x": 240,
+       "y": 450,
+       "r": 0,
+       "s": 0.9
+      },
+      {
+       "t": 2.2,
+       "x": 170,
+       "y": 360,
+       "r": 40,
+       "s": 0.8
+      }
+     ]
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "h2",
+     "idle": {
+      "x": 10,
+      "y": 7,
+      "r": 5,
+      "rate": 1.6
+     },
+     "keys": [
+      {
+       "t": 0,
+       "x": 720,
+       "y": 400,
+       "r": 0,
+       "s": 0.9
+      },
+      {
+       "t": 0.3,
+       "x": 740,
+       "y": 330,
+       "r": 20,
+       "s": 0.9
+      },
+      {
+       "t": 1.7,
+       "x": 790,
+       "y": 385,
+       "r": 10,
+       "s": 0.9
+      },
+      {
+       "t": 2.1,
+       "x": 860,
+       "y": 180,
+       "r": 70,
+       "s": 0.75
+      }
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "dome",
+     "idle": 0,
+     "id": "d",
+     "x": 732,
+     "y": 588,
+     "w": 390,
+     "raysAt": 2.6,
+     "in": {
+      "type": "pop",
+      "at": 0.2,
+      "d": 0.45
+     }
+    }
+   ]
+  },
+  {
+   "id": "ca",
+   "lines": [],
+   "sec": 5.2,
+   "why": "الخلية المتشعبة تنبه الخلية المساعدة",
+   "world": "flesh",
+   "camera": [
+    {
+     "t": 0,
+     "s": 1.03,
+     "x": 634,
+     "y": 362
+    },
+    {
+     "t": 5.2,
+     "s": 1.0,
+     "x": 642,
+     "y": 358,
+     "e": "io"
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "tissue",
+     "idle": 0,
+     "id": "ts",
+     "depth": 0.6,
+     "x": 640,
+     "y": 360,
+     "w": 200
+    },
+    {
+     "type": "object",
+     "kind": "dendritic",
+     "idle": 0,
+     "id": "dc",
+     "n": 12,
+     "n2": 9,
+     "w": 700,
+     "keys": [
+      {
+       "t": 0,
+       "x": 490,
+       "y": 376
+      },
+      {
+       "t": 5.2,
+       "x": 500,
+       "y": 368,
+       "e": "io"
+      }
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "helper",
+     "idle": {
+      "y": 7,
+      "r": 5,
+      "x": 5
+     },
+     "id": "th",
+     "w": 165,
+     "wake": 2.0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 1010,
+       "y": 235,
+       "s": 0.95
+      },
+      {
+       "t": 2,
+       "x": 950,
+       "y": 230,
+       "s": 1
+      },
+      {
+       "t": 3.2,
+       "x": 925,
+       "y": 228,
+       "s": 1.18,
+       "e": "io"
+      },
+      {
+       "t": 5.2,
+       "x": 915,
+       "y": 232,
+       "s": 1.2
+      }
+     ]
+    },
+    {
+     "type": "label",
+     "text": "خلية مساعدة",
+     "x": 930,
+     "y": 362,
+     "color": "#f06a14",
+     "border": "#ffa52e",
+     "depth": 1,
+     "in": {
+      "type": "wide",
+      "at": 0.7,
+      "d": 0.4
+     },
+     "size": 27
+    },
+    {
+     "type": "label",
+     "text": "خلية متشعبة",
+     "x": 520,
+     "y": 668,
+     "color": "#0c98a4",
+     "border": "#35d0d6",
+     "depth": 1,
+     "in": {
+      "type": "wide",
+      "at": 1.6,
+      "d": 0.4
+     },
+     "size": 27
+    },
+    {
+     "type": "speech",
+     "text": "لكيت مرض!",
+     "x": 720,
+     "y": 110,
+     "tail": -1,
+     "in": {
+      "type": "pop",
+      "at": 2.6,
+      "d": 0.3
+     },
+     "out": {
+      "type": "fade",
+      "at": 4.8,
+      "d": 0.3
+     }
+    }
+   ],
+   "join": {
+    "type": "through",
+    "d": 0.6
+   }
+  },
+  {
+   "id": "cb",
+   "lines": [],
+   "sec": 4.6,
+   "why": "الأوامر توصل داخل الوعاء",
+   "world": "flesh",
+   "join": {
+    "type": "slant",
+    "d": 0.7
+   },
+   "camera": [
+    {
+     "t": 0,
+     "s": 1.1,
+     "x": 640,
+     "y": 330
+    },
+    {
+     "t": 4.6,
+     "s": 1,
+     "x": 640,
+     "y": 365,
+     "e": "io"
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "vessel",
+     "idle": 0,
+     "id": "vs",
+     "depth": 0.8,
+     "x": 640,
+     "y": 360,
+     "w": 200
+    },
+    {
+     "type": "glow",
+     "x": 560,
+     "y": 190,
+     "w": 330,
+     "color": "#1fe01add",
+     "in": {
+      "type": "pop",
+      "at": 0.7,
+      "d": 0.6
+     }
+    },
+    {
+     "type": "ring",
+     "id": "rg",
+     "x": 585,
+     "y": 205,
+     "w": 78,
+     "flat": 1,
+     "at": 0.9,
+     "color": "#1f9a2e55",
+     "core": "#24e01a44"
+    },
+    {
+     "type": "object",
+     "kind": "helper",
+     "idle": {
+      "x": 8,
+      "y": 7,
+      "r": 6
+     },
+     "id": "h2",
+     "w": 105,
+     "reach": 1.2,
+     "arms": "#ffd22e",
+     "keys": [
+      {
+       "t": 0,
+       "x": 470,
+       "y": 20
+      },
+      {
+       "t": 1.1,
+       "x": 535,
+       "y": 165,
+       "e": "out"
+      },
+      {
+       "t": 2.4,
+       "x": 585,
+       "y": 200
+      },
+      {
+       "t": 4.6,
+       "x": 550,
+       "y": 170
+      }
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "bcell",
+     "idle": {
+      "x": 9,
+      "y": 12,
+      "r": 5,
+      "rate": 1.5
+     },
+     "id": "q1",
+     "x": 800,
+     "y": 235,
+     "w": 225,
+     "r": -52,
+     "alarm": 1.3
+    },
+    {
+     "type": "object",
+     "kind": "bcell",
+     "idle": {
+      "x": 9,
+      "y": 12,
+      "r": 5,
+      "rate": 1.5
+     },
+     "id": "q2",
+     "x": 535,
+     "y": 440,
+     "w": 225,
+     "r": 112,
+     "alarm": 1.6
+    },
+    {
+     "type": "object",
+     "kind": "bcell",
+     "idle": {
+      "x": 9,
+      "y": 12,
+      "r": 5,
+      "rate": 1.5
+     },
+     "id": "q3",
+     "x": 755,
+     "y": 500,
+     "w": 225,
+     "r": -14,
+     "alarm": 1.9
+    },
+    {
+     "type": "object",
+     "kind": "swarm",
+     "idle": 0,
+     "id": "ab",
+     "of": "dot",
+     "n": 70,
+     "x": 640,
+     "y": 340,
+     "w": 200,
+     "wide": 600,
+     "high": 480,
+     "color": "#2fd68c",
+     "core": "#d8ffb0",
+     "glow": 0,
+     "size": 0.55,
+     "dx": 10,
+     "dy": -14,
+     "burst": {
+      "at": 1.8,
+      "x": 20,
+      "y": 20,
+      "d": 1.5
+     }
+    },
+    {
+     "type": "label",
+     "text": "خلايا بائية",
+     "x": 650,
+     "y": 632,
+     "color": "#a01c8a",
+     "border": "#e04ac0",
+     "depth": 1,
+     "in": {
+      "type": "wide",
+      "at": 0.8,
+      "d": 0.4
+     },
+     "size": 27
+    },
+    {
+     "type": "text",
+     "text": "!!!",
+     "x": 415,
+     "y": 350,
+     "size": 30,
+     "in": {
+      "type": "rise",
+      "at": 1.7,
+      "d": 0.35
+     },
+     "out": {
+      "type": "fade",
+      "at": 4.4,
+      "d": 0.3
+     }
+    },
+    {
+     "type": "text",
+     "text": "!!!",
+     "x": 905,
+     "y": 330,
+     "size": 30,
+     "in": {
+      "type": "rise",
+      "at": 1.4,
+      "d": 0.35
+     },
+     "out": {
+      "type": "fade",
+      "at": 4.4,
+      "d": 0.3
+     }
+    },
+    {
+     "type": "text",
+     "text": "!!!",
+     "x": 895,
+     "y": 560,
+     "size": 30,
+     "in": {
+      "type": "rise",
+      "at": 2.0,
+      "d": 0.35
+     },
+     "out": {
+      "type": "fade",
+      "at": 4.4,
+      "d": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "id": "cc",
+   "lines": [],
+   "sec": 4.8,
+   "why": "العدوى تنتشر",
+   "world": "flesh",
+   "join": {
+    "type": "whip-left",
+    "d": 0.55
+   },
+   "camera": [
+    {
+     "t": 0,
+     "s": 1.0,
+     "x": 628,
+     "y": 360
+    },
+    {
+     "t": 4.8,
+     "s": 1.05,
+     "x": 665,
+     "y": 350,
+     "e": "io"
+    }
+   ],
+   "shakes": [
+    {
+     "at": 1.2,
+     "px": 8
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "cavity",
+     "idle": 0,
+     "id": "cv",
+     "mouth": false,
+     "depth": 0.5,
+     "light": [
+      -470,
+      210
+     ],
+     "high": 330,
+     "color": "#0f5f72",
+     "warm": {
+      "at": 0.9,
+      "x": 260,
+      "y": -60,
+      "r": 560,
+      "d": 2
+     },
+     "x": 640,
+     "y": 360,
+     "w": 200
+    },
+    {
+     "type": "object",
+     "kind": "swarm",
+     "idle": 0,
+     "id": "far",
+     "of": "cell",
+     "n": 22,
+     "depth": 0.6,
+     "x": 640,
+     "y": 360,
+     "w": 200,
+     "size": 0.6,
+     "color": "#2b7fb8",
+     "blur": 1.5
+    },
+    {
+     "type": "object",
+     "kind": "dendritic",
+     "idle": 0,
+     "id": "d1",
+     "x": 110,
+     "y": 40,
+     "w": 560,
+     "look": [
+      0.6,
+      0.3
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "dendritic",
+     "idle": 0,
+     "id": "d2",
+     "x": 330,
+     "y": 440,
+     "w": 620
+    },
+    {
+     "type": "object",
+     "kind": "dendritic",
+     "idle": 0,
+     "id": "d3",
+     "x": 560,
+     "y": 790,
+     "w": 520,
+     "look": [
+      0.1,
+      -0.6
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "swarm",
+     "idle": 0,
+     "id": "red",
+     "of": "dot",
+     "n": 170,
+     "x": 900,
+     "y": 330,
+     "w": 200,
+     "wide": 760,
+     "high": 760,
+     "color": "#ff2a1c",
+     "size": 0.62,
+     "dx": -14,
+     "dy": -10,
+     "burst": {
+      "at": 0.9,
+      "x": 60,
+      "y": -60,
+      "d": 2.2
+     }
+    },
+    {
+     "type": "object",
+     "kind": "helper",
+     "idle": {
+      "x": 6,
+      "y": 8,
+      "r": 7
+     },
+     "id": "i0",
+     "x": 960,
+     "y": 250,
+     "w": 150,
+     "sickAt": 0.8,
+     "sickD": 0.7
+    },
+    {
+     "type": "object",
+     "kind": "helper",
+     "idle": {
+      "x": 6,
+      "y": 8,
+      "r": 7
+     },
+     "id": "i1",
+     "x": 715,
+     "y": 320,
+     "w": 140,
+     "sickAt": 1.5,
+     "sickD": 0.7
+    },
+    {
+     "type": "object",
+     "kind": "helper",
+     "idle": {
+      "x": 6,
+      "y": 8,
+      "r": 7
+     },
+     "id": "i2",
+     "x": 760,
+     "y": 70,
+     "w": 140,
+     "sickAt": 1.9,
+     "sickD": 0.7
+    },
+    {
+     "type": "object",
+     "kind": "helper",
+     "idle": {
+      "x": 6,
+      "y": 8,
+      "r": 7
+     },
+     "id": "i3",
+     "x": 1190,
+     "y": 50,
+     "w": 150,
+     "sickAt": 1.8,
+     "sickD": 0.7
+    },
+    {
+     "type": "object",
+     "kind": "helper",
+     "idle": {
+      "x": 6,
+      "y": 8,
+      "r": 7
+     },
+     "id": "i4",
+     "x": 1250,
+     "y": 335,
+     "w": 150,
+     "sickAt": 1.7,
+     "sickD": 0.7
+    },
+    {
+     "type": "object",
+     "kind": "helper",
+     "idle": {
+      "x": 6,
+      "y": 8,
+      "r": 7
+     },
+     "id": "i5",
+     "x": 925,
+     "y": 565,
+     "w": 150,
+     "sickAt": 2.1,
+     "sickD": 0.7
+    },
+    {
+     "type": "object",
+     "kind": "helper",
+     "idle": {
+      "x": 6,
+      "y": 8,
+      "r": 7
+     },
+     "id": "i6",
+     "x": 1165,
+     "y": 610,
+     "w": 155,
+     "sickAt": 2.6,
+     "sickD": 0.7
+    },
+    {
+     "type": "object",
+     "kind": "swarm",
+     "idle": 0,
+     "id": "vr",
+     "of": "virus",
+     "n": 9,
+     "x": 930,
+     "y": 330,
+     "w": 200,
+     "wide": 720,
+     "high": 700,
+     "size": 0.75,
+     "color": "#8a1f9a",
+     "burst": {
+      "at": 1.0,
+      "x": 30,
+      "y": -80,
+      "d": 1.5
+     }
+    },
+    {
+     "type": "label",
+     "text": "خلايا مصابة",
+     "x": 960,
+     "y": 415,
+     "color": "#e8140c",
+     "border": "#ff9a2a",
+     "depth": 1,
+     "in": {
+      "type": "wide",
+      "at": 1.9,
+      "d": 0.4
+     },
+     "size": 29
+    },
+    {
+     "type": "speech",
+     "text": "أوبس...",
+     "x": 430,
+     "y": 205,
+     "tail": 1,
+     "in": {
+      "type": "pop",
+      "at": 2.6,
+      "d": 0.3
+     },
+     "out": {
+      "type": "fade",
+      "at": 4.6,
+      "d": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "id": "ba",
+   "lines": [],
+   "sec": 6,
+   "why": "الشبكة تضوي بالجسم والأحمر ينتشر بيها",
+   "world": "lab-violet",
+   "camera": [
+    {
+     "t": 0,
+     "x": 640,
+     "y": 360,
+     "s": 1
+    },
+    {
+     "t": 1.6,
+     "s": 1,
+     "y": 360
+    },
+    {
+     "t": 4.0,
+     "s": 1.72,
+     "y": 226,
+     "e": "io"
+    },
+    {
+     "t": 6.6,
+     "s": 1.84,
+     "y": 226,
+     "e": "lin"
+    }
+   ],
+   "layers": [
+    {
+     "type": "glow",
+     "x": 640,
+     "y": 360,
+     "w": 1100,
+     "color": "#4a3aa877",
+     "depth": 0.4
+    },
+    {
+     "type": "specks",
+     "color": "#8f86ff",
+     "n": 22,
+     "speed": 12,
+     "depth": 0.5
+    },
+    {
+     "type": "object",
+     "kind": "body",
+     "idle": 0,
+     "id": "h",
+     "x": 640,
+     "y": 372,
+     "w": 590,
+     "netAt": 0.2,
+     "netD": 1.2,
+     "sickAt": 1.7,
+     "sickD": 3,
+     "halo": 0.25
+    },
+    {
+     "type": "label",
+     "text": "العقد اللمفاوية",
+     "x": 640,
+     "y": 655,
+     "color": "#0b8a8c",
+     "border": "#25c0b8",
+     "depth": 0,
+     "in": {
+      "type": "wide",
+      "at": 0.8,
+      "d": 0.4
+     },
+     "out": {
+      "type": "fade",
+      "at": 2.0,
+      "d": 0.3
+     }
+    },
+    {
+     "type": "label",
+     "text": "٧ - ٢١ يوم بعد العدوى",
+     "x": 215,
+     "y": 75,
+     "color": "#a80f2c",
+     "border": "#e8304a",
+     "depth": 0,
+     "in": {
+      "type": "wide",
+      "at": 2.6,
+      "d": 0.4
+     }
+    },
+    {
+     "type": "shade",
+     "depth": 0,
+     "css": "linear-gradient(transparent 66%, #1f1344dd 96%)"
+    },
+    {
+     "type": "shade",
+     "depth": 0,
+     "css": "radial-gradient(ellipse at 50% 50%, transparent 45%, #0a062a66 100%)"
+    }
+   ],
+   "join": {
+    "type": "iris",
+    "d": 0.6
+   }
+  },
+  {
+   "id": "bb",
+   "lines": [],
+   "sec": 4,
+   "why": "غرفة مرضى مظلمة",
+   "world": "blood",
+   "join": {
+    "type": "slant",
+    "d": 0.7
+   },
+   "camera": [
+    {
+     "t": 0,
+     "s": 1
+    },
+    {
+     "t": 4.4,
+     "s": 1.02,
+     "e": "lin"
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "ward",
+     "idle": 0,
+     "id": "w",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "lightAt": 0.9,
+     "dark": 0.55,
+     "sickAt": 1.6,
+     "sickD": 1.6,
+     "planes": [
+      0,
+      1
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "ward",
+     "idle": 0,
+     "id": "w2",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "planes": [
+      2
+     ],
+     "depth": 1.5
+    },
+    {
+     "type": "label",
+     "text": "ألم شديد",
+     "x": 640,
+     "y": 650,
+     "color": "#f0200c",
+     "border": "#ff8a1f",
+     "depth": 0,
+     "in": {
+      "type": "wide",
+      "at": 1.3,
+      "d": 0.4
+     }
+    },
+    {
+     "type": "shade",
+     "depth": 0
+    }
+   ]
+  },
+  {
+   "id": "bc",
+   "lines": [],
+   "sec": 4.5,
+   "why": "مدينة على تلال القبور",
+   "world": "night",
+   "join": {
+    "type": "whip-left",
+    "d": 0.5
+   },
+   "camera": [
+    {
+     "t": 0,
+     "x": 420,
+     "s": 1.1,
+     "y": 372
+    },
+    {
+     "t": 2.6,
+     "x": 700,
+     "e": "lin"
+    },
+    {
+     "t": 4.8,
+     "x": 860,
+     "s": 1.1,
+     "y": 372,
+     "e": "lin"
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "hills",
+     "idle": 0,
+     "id": "hh",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "planes": [
+      0
+     ],
+     "depth": 0.35
+    },
+    {
+     "type": "object",
+     "kind": "hills",
+     "idle": 0,
+     "id": "hh",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "planes": [
+      1
+     ],
+     "depth": 0.6
+    },
+    {
+     "type": "glow",
+     "x": 930,
+     "y": 330,
+     "w": 900,
+     "color": "#e0220fcc",
+     "depth": 0.6,
+     "in": {
+      "type": "grow",
+      "at": 2.2,
+      "d": 1.6
+     }
+    },
+    {
+     "type": "object",
+     "kind": "virus",
+     "idle": 0,
+     "id": "big",
+     "x": 960,
+     "y": 235,
+     "w": 330,
+     "color": "#5a1a8a",
+     "tip": "#c02a20",
+     "depth": 0.7,
+     "o": 0.9,
+     "in": {
+      "type": "rise",
+      "at": 2.0,
+      "d": 1.2
+     }
+    },
+    {
+     "type": "object",
+     "kind": "city",
+     "idle": 0,
+     "id": "t",
+     "x": 830,
+     "y": 566,
+     "w": 310,
+     "n": 8,
+     "depth": 0.8,
+     "sickAt": 2.5,
+     "sickD": 1.6
+    },
+    {
+     "type": "object",
+     "kind": "hills",
+     "idle": 0,
+     "id": "hh",
+     "x": 640,
+     "y": 390,
+     "w": 1280,
+     "planes": [
+      3
+     ],
+     "n": 0.62
+    },
+    {
+     "type": "object",
+     "kind": "hills",
+     "idle": 0,
+     "id": "hh",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "planes": [
+      4
+     ],
+     "depth": 1.5
+    },
+    {
+     "type": "label",
+     "text": "الطب الحديث",
+     "x": 270,
+     "y": 130,
+     "color": "#0a8a6a",
+     "border": "#2fd0a8",
+     "depth": 0,
+     "in": {
+      "type": "wide",
+      "at": 0.7,
+      "d": 0.4
+     }
+    },
+    {
+     "type": "shade",
+     "depth": 0
+    }
+   ]
+  }
+ ]
+}

@@ -85,7 +85,7 @@ def resolve():
         j=q.get('join'); q['lead']=(j.setdefault('d',.6)/2 if j and j['type']!='cut' and out else 0); q.setdefault('layers',[]); out.append(q)
         if q.get('world') in worlds(): q.setdefault('bg',worlds()[q['world']]['bg'])
     out[-1]['to']=round(end+P.get('tail',.6),2); return T,out,out[-1]['to']
-KINDS={'image','rig','label','text','count','icons','bar','chart','line','ring','glow','shade','specks','clouds','row','lens','svg','window','crowd','ribbon','lines','tentacles','rays','object'}
+KINDS={'image','rig','label','text','count','icons','bar','chart','line','ring','glow','shade','specks','clouds','row','lens','svg','window','crowd','ribbon','lines','tentacles','rays','object','speech'}
 MOVES={'fade','pop','rise','drop','up','left','right','swing','zoom','grow','wide','cut'}; JOINS={'cut','fade','whip-down','whip-up','whip-left','whip-right','through','iris','slant'}
 def check(quiet=False):
     E,W=[],[]; T,sc,end=resolve(); K=tracks(); seen=[i for s in P['scenes'] for i in s['lines']]
@@ -115,7 +115,7 @@ def check(quiet=False):
             if l.get('track') and l['track']['id'] not in K: E.append(f"{w}: no measured track {l['track']['id']}")
             if l.get('body') and l['body']['id'] not in bodies(): E.append(f"{w}: no measured body {l['body']['id']}")
             if l['type']=='rig' and l.get('rig') not in P.get('rigs',{}): E.append(f"{w}: no rig {l.get('rig')}")
-            if l['type'] in('label','text'):
+            if l['type'] in('label','text','speech'):
                 if nw(l['text'])>7: W.append(f'{w}: {nw(l["text"])} words on screen, keep to 6')
                 x,y=l.get('x',640),l.get('y',360); half=len(l['text'])*l.get('size',32)*.27
                 if l.get('depth',1)==0 and not(half+20<x<1260-half and 35<y<690): W.append(w+': text may leave the picture')

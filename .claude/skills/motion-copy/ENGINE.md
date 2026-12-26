@@ -38,7 +38,8 @@ Order in the list = order on screen, last on top.
 | crowd | cols, rows, gap, size, tall, stagger, color; hot [[col,row,t]] from the middle; waves [{at,d,R}] first one recolours (waveColor, waveBg), the others are rings; step = appears from the middle outwards; img = pictures in place of people; hill 1 = rises to the right |
 | ribbon | pts [[x,y]] on the stage, at, d, w, len (tail as part of the way), color, color2, leave (tail follows out), light 0 = no glow: a snake of colour |
 | lines | w, h, series:[{color, points [[x,0-1]], go:[{t,x}] how far the line has come, head = svg text of the figure at its end, label, labelAt}], view:[{t,x1}] = where the time axis ends (larger = pressed together), marks:[{x,tx,text,at,line:0}] |
-| object | kind: virus cell bacterium globe dna body grave skull leaves city pill; w, color, sick or sickAt+sickD, glow, spots [[x,y,size,t]]; own fields in `OBJECTS.md`: drawn and living, no picture |
+| speech | text, tail -1/1, size: a small thing says 1-3 words |
+| object | kind: every bold name in `OBJECTS.md`; w, color, sick or sickAt+sickD, glow, spots [[x,y,size,t]]; own fields in `OBJECTS.md`: drawn and living, no picture |
 | tentacles | n, core, len, w, colors, ring, eye, open:[{t,o}] 0 = rolled up, 1 = open: round cell with living arms |
 | rays | n, len, spread, color, at, d: light beams from x,y |
 
