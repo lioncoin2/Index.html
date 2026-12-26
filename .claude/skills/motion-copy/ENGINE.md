@@ -34,6 +34,8 @@ Order in the list = order on screen, last on top.
 | lens | w, color, border (0 = none), layers: round window with its own layers, 0,0 = its centre |
 | window | w, h, round, border, color, layers: the same, rectangular |
 | svg | w, box [0,0,w,h], draw: SVG shapes as text, for small flat things that need no picture (page, bell, film strip) |
+| crowd | cols, rows, gap, size, tall, stagger, color; hot [[col,row,t]] from the middle; waves [{at,d,R}] first one recolours (waveColor, waveBg), the others are rings; step = appears from the middle outwards; img = pictures in place of people; hill 1 = rises to the right |
+| ribbon | pts [[x,y]] on the stage, at, d, w, len (tail as part of the way), color, color2, leave (tail follows out), light 0 = no glow: a snake of colour |
 
 ## Rigs: one character, any movement
 `parts:[{id,img,w,on,x,y,ax,ay,r,z,flip,act}]`. A part hangs `on` another; `x,y` = its joint measured from the parent's joint; `ax,ay` (0-1) = the point of the picture that sits on the joint (upper arm: .5,.08). `z<0` = behind the parent.

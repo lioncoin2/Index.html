@@ -31,3 +31,25 @@ From the rest of R1, single parts: see the list printed by `python -c "import js
 | Graph attacked (G) | line draws itself 2.5 s; then its hands come in and pull the line | `chart`, rig, `shakes` |
 | Window into the small (G) | round lens beside the worker; content changes while the frame stays | `lens` |
 | Timeline ride (G) | camera slides along the ground; each era has its own object and label | wide row of layers, `camera` x keys |
+
+## From R2 (chapter of 209 s; px of a 960x540 frame)
+Tracks (`library/tracks/r2.json`): `r2.person-listens.{head,chest}` 3.7 s, stands, leans 12 degrees in, blinks (M) · `r2.person-bends-shrugs.{head,chest}` 4.9 s, bent down to something small, straightens at 1.3, shrugs from 2.5, trembles (M) · `r2.villain-clings.head` 4.9 s, hangs over a shoulder, leaning 31-41 degrees (M) · `r2.villain-hovers.head` 4.6 s (M) · `r2.villain-surges.head` 4.7 s, rises, jumps at the viewer at 1.7-2.4, settles (M) · `r2.face-fills-screen.head` 4.3 s, huge face weighing left and right (M).
+
+| move | how it goes | engine |
+|---|---|---|
+| Person bends to look (M) | chest 0 -> -30 degrees and head -40 in .5, knees bend, the camera pulls back 2:1 in the same .9 s so that the small thing enters the frame | rig, both tracks, camera s |
+| Shrug (G) | forearms swing out to level in .25, up to the shoulders in .25, held; head tilts 10-20 the other way | rig `pose` on forearms |
+| Changed person (G) | face turns red, eyes glow, sparks at the hands in bursts of .4 with .3 of quiet | second head picture, `glow` as part `layer` |
+| Group turns bad (G) | eyes light .4, everything shrinks to .8 and darkens in .8, red smoke comes from behind the feet | `keys` s, `shade`, `clouds` |
+| One picture, three states (G) | same frame for 12 s: labels in, labels out, dark, core opens, camera .8, light again | one scene, `window`/`lens`, `shade` keys |
+| Wave through a crowd (G) | one figure lights .5; ring grows from it over the whole picture in 1.7 and everything inside changes colour; more thin rings every .7 | `crowd` with `waves` |
+| Divided screen (G) | white bar slides in from the right .5 to the middle; left goes on, right stays calm; later it slides out left and the calm side takes over | two `window` layers with keys x |
+| Crowd steps back (G) | figures shrink to a third in one push while 8 single ones light up one after another, .1 apart | `crowd` keys s, `hot` with times |
+| Eyes in the dark (G) | leaves cover the picture from the sides (.4), part; two eyes open from a line in .2; blink at 2.3; they grow 1.3 in 4 s; close to a line, and open as somebody else's eyes | `svg` or pictures with depth 1.6 |
+| Comic panels (G) | panel slides in from the edge .35; the panel before loses its colour as the next arrives; camera slides right to the next pair; smoke and drops leave their panel | `window` layers, `filter` saturate, wide camera keys x |
+| Squares wipe (G) | light squares of many sizes fly over from the right in .5, dark behind them | `row` of `svg` squares, or join `whip-left` |
+| Snake over a map (G) | a tail 60% as long as its way runs between people for 1.4 s, a red pool stays under each one it passes; the head bursts into the villain at .3; again over cities | `ribbon`, `ring`, rig `in` pop |
+| Graves multiply (M head, G rest) | five graves; villain jumps forward and the camera goes back to .42; behind them a hill of graves rises to the right | `crowd` with `hill`, `row` keys s |
+| Into a newspaper (G) | paper leaves its place, fills the screen in 1.0 while the photo gets its colours and starts to live | join `through`, or image keys s |
+| Lights out round one bed (G) | room fades to black in .5, only bed and nurse stay; they shrink to a third in .5; the villain unfolds from behind them | `shade`, keys s, rig behind |
+| Number becomes a face (G) | one skull, two, four, ... camera back without a stop for 4 s until they are dots; the face comes through behind the dots 1.2; dots fade | `crowd` with `img`, `step` .17, keys s; rig behind |

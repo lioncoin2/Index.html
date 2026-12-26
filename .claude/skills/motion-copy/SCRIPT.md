@@ -21,6 +21,14 @@ Studied films are in `library/scripts/`. What is written there as "why" is our r
 - The end answers the promise of the beginning, or opens the next part on purpose.
 - Speed 1.8-2.6 words a second, pauses .3-.8 s, longer after a blow.
 
+- A mechanism gets one place that changes, not a new picture for each sentence.
+- A story of danger may first prove, honestly, why it should not have happened. Then "until".
+- Before the hardest blow comes a false calm (3-5 s).
+- After a large number, one person. The most decisive moment gets the shortest sentences and small pictures.
+- What is not known is said ("probably") and written small on the picture.
+- The villain or hero is rationed: long absent = strong return.
+- One joke in a chapter, at the driest explanation.
+
 ## Long films
 | length | parts | words (about 2.1 a second with pauses) |
 |---|---|---|
@@ -28,4 +36,4 @@ Studied films are in `library/scripts/`. What is written there as "why" is our r
 | 5 min | intro 60-90 s, 3 chapters, end | 630 |
 | 16 min | intro 120 s, 5-6 chapters of 2-2.5 min, end 60 s | 2000 |
 
-Each chapter is a small film: own question, own colour world, own peak, and it ends by opening the next. A chapter that can be removed without anyone noticing is removed.
+Each chapter is a small film: own question, own colour world, own peak, and it ends by opening the next. Joint between chapters as measured in R1/R2: question, title card 1.5 s, tune with pictures 5 s, then a calm start far away from the last scene. A chapter that can be removed without anyone noticing is removed.

@@ -41,6 +41,7 @@ film.py check film | render film draft.mp4 --draft | assets film | voice film | 
 Missing pictures show as named boxes and missing voice as planned timing, so the user watches and corrects the whole film before making one picture.
 
 ## Lessons
+- A track measures the lean from the FIRST box on. Give an upright frame first, or `save_track.py --tilt=`. Two tracks of R1 were 18-21 degrees wrong until R2 showed it; both are corrected.
 - First compare a new video's words and length with `library/scripts/`: the same film can arrive twice in another quality.
 - Ask for 720p or more. A thin clawed hand that was lost at 480p was followed at 720p (2 s of film, checked with `show_track.py`), though its certainty stayed under .5: for hands look at the cross, not only at the number.
 - Still pictures twice a second are not enough to copy movement; the result looks wrong at once.

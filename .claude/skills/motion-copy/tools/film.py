@@ -61,7 +61,8 @@ def events(sc):
         L+=l.get('layers',[])
         for k in ('in','out'):
             if isinstance(l.get(k),dict): E.append(l[k].get('at',0) or 0)
-        E+=[h['at'] for h in l.get('hits',[])]+[d['from'] for d in l.get('do',[])]
+        E+=[h['at'] for h in l.get('hits',[])]+[d['from'] for d in l.get('do',[])]+[h['at'] for h in l.get('waves',[])]
+        if l.get('type')=='ribbon': E+=[(l.get('at') or 0)+x for x in range(int(l.get('d',2))+1)]
         E+=[l[k] for k in ('at','partAt','hotAt','lossAt') if isinstance(l.get(k),(int,float))]
         for K in [l.get('keys',[])]+list((l.get('pose') or {}).values()): E+=[k['t'] for k,j in zip(K,K[1:]) if any(k.get(p)!=j.get(p) for p in 'xysro' if p in j)]
         if l.get('track'): E+=[x*1.5 for x in range(int((sc['to']-sc['from'])/1.5)+1)]
@@ -73,7 +74,7 @@ def resolve():
         q=walk({k:v for k,v in sc.items() if not k.startswith('_') and k not in('lines','why','before','after','sec')},sc,T,'scene '+sc['id']); q['from'],q['to']=round(sc['_from'],3),round(sc['_to'],3)
         j=q.get('join'); q['lead']=(j.setdefault('d',.6)/2 if j and j['type']!='cut' and out else 0); q.setdefault('layers',[]); out.append(q)
     out[-1]['to']=round(end+P.get('tail',.6),2); return T,out,out[-1]['to']
-KINDS={'image','rig','label','text','count','icons','bar','chart','line','ring','glow','shade','specks','clouds','row','lens','svg','window'}
+KINDS={'image','rig','label','text','count','icons','bar','chart','line','ring','glow','shade','specks','clouds','row','lens','svg','window','crowd','ribbon'}
 MOVES={'fade','pop','rise','drop','up','left','right','swing','zoom','grow','wide','cut'}; JOINS={'cut','fade','whip-down','whip-up','whip-left','whip-right','through','iris'}
 def check(quiet=False):
     E,W=[],[]; T,sc,end=resolve(); K=tracks(); seen=[i for s in P['scenes'] for i in s['lines']]
@@ -218,7 +219,7 @@ def sound(T,sc,end,out):
             if l['type'] in('icons','row'):
                 b=l.get('at',i.get('at',0)) or 0
                 for j in range(min(28,l.get('n',8))): hit('tick',b+(j//l.get('cols',7))*.36+(j%l.get('cols',7))*.055)
-            for h in l.get('hits',[]): hit('boom',h['at'])
+            for h in l.get('hits',[])+l.get('waves',[])[:1]: hit('boom',h['at'])
     env=[0]*int(end*FPS+2)
     if MEAS:
         a=np.frombuffer(open(D+'/voice/all.wav','rb').read()[44:],np.int16)/32768; a=a*(.11/max(1e-4,np.sqrt(np.mean(a[np.abs(a)>.01]**2))))
