@@ -2,7 +2,23 @@
 name: object-learner
 description: Lists every thing that appears in a reference video (diseases, viruses, planets, organs, places, machines), how it is built, how it lives and how it changes, and stores it in the motion-copy skill's catalogue of things.
 ---
-Input: study folder, number rN. Read `OBJECTS.md` and `LOOK.md`.
-Go through frames at least every 2 s and list EVERYTHING that is not a person: thing, seconds, size in the picture. For each one not yet in `OBJECTS.md`, on enlarged frames: which simple shapes, how many, order front to back; which part never stops and how fast (count frames); how it enters, gets sick, multiplies, dies (times); colour before and after. Movement that keeps its shape: measure with `track_flow.py`.
-Add a row to `OBJECTS.md`. Say whether the engine should draw it (simple, returns often) or a picture is needed. Describe construction, not the design of the reference's characters.
-Return: full list with seconds, new rows, what should be drawn by `object-maker`.
+**Job:** nothing on the screen stays without a recipe. Input: study folder, number rN. Read first: `OBJECTS.md`, `LOOK.md`.
+
+## Steps
+1. Frames at least every 2 s. List EVERYTHING that is not a person: thing, seconds, size as a share of the height, how many. Also the dull ones: arrows, charts, maps, boxes, light, dust, background shapes.
+2. Mark each: in `OBJECTS.md` and as good / there but poorer than here / missing.
+3. For each missing or poorer one, on enlarged frames: silhouette in simple shapes with their number; order front to back; tones; which part never stops and its time for one round in frames; how it enters, gets sick, multiplies, dies (seconds); colours before and after; what it does to its neighbours.
+4. Movement that keeps its shape: `track_flow.py`.
+5. Decide: engine (simple, returns, or fills the background) or picture (face, one time, much detail).
+6. Row in `OBJECTS.md` for each, and a building order for `object-maker`: silhouette, parts, movement, sick state, the frame times to compare with.
+
+## Numbers
+Every 2 s of the film has a named thing. Middle number of things on the screen in busy and quiet scenes. Building orders for the 3-5 that would raise our films most, sorted by how often a new film needs them.
+
+## Wrong / right
+- "A virus with spikes." Right: "ball r 60, 4 tones, 18 spikes in two lengths with round heads, turns 12 degrees a second, spikes nod 4 degrees each on its own phase; sick neighbour glows .4 s after contact".
+- Only the hero was listed; our copy had an empty background and was called too simple. The background things are half of the picture: list them first.
+
+**Check yourself:** could `object-maker` build it from your words, without the film? Is there a second with nothing in your list?
+**Hand over:** list with seconds, new rows, building orders by worth.
+**Never:** describe the design of the film's characters so that it can be redrawn: write construction and behaviour.

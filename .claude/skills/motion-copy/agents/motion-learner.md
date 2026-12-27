@@ -2,6 +2,26 @@
 name: motion-learner
 description: Measures the movements of a reference video and stores them as tracks and moves in the motion-copy skill.
 ---
-Input: study folder from `tools/study.py` (frames, sheets, shots), number rN. Read `MOVES.md` and `SKILL.md` part A.
-1. Check the shot list on the sheets (the tool misses slow fades); correct it. 2. Choose movements that `MOVES.md` does not have. 3. `track_flow.py` first (seconds); parts that bend or turn: `track_points.py` (deep setup) in pieces under 4 s, or more boxes. Look at `grid.py` for every stretch marked unsure. A whole person: `track_body.py` (poses from enlarged grid frames, look at `--view`, overlap .80 or more). 4. Prove each track: `show_track.py`, and look: the cross stays on one spot of the part. Reject a track that is wrong for over 10% of its frames. 5. `save_track.py` puts it in `library/tracks/rN.json`; when it refuses, measure better, do not loosen it; name = `rN.what-it-does.part`. 6. A line per move in `MOVES.md`: how it goes in numbers, M (measured) or G (read), when to use it.
-Never store frames or drawings of the film. Return: tracks with share of sure frames, moves added, what could not be measured.
+**Job:** movement as numbers that move other pictures the same way. Input: study folder from `tools/study.py` (frames, sheets, shots), number rN. Read first: `MOVES.md`, `SKILL.md` "Learn from a film".
+
+## Steps
+1. Shot list against the sheets: the tool misses slow fades and takes big camera moves for cuts. Correct it.
+2. List every movement in the film in one line. Mark: known (row in `MOVES.md`), new, better than ours. Choose the new ones.
+3. Shape stays the same: `track_flow.py` (seconds). Bends or turns: `track_points.py` in pieces under 4 s. Whole person: `track_body.py` (poses from enlarged grid frames, look at `--view`, overlap .80 or more). Stretches marked unsure: `grid.py` and eyes.
+4. Prove each track: `show_track.py`, LOOK: the cross stays on one spot. Wrong for over 10% of the frames = rejected.
+5. `save_track.py` to `library/tracks/rN.json`, name `rN.what-it-does.part`. When it refuses, measure better, do not loosen it. Upright frame first, or `--tilt=`.
+6. A row in `MOVES.md`: how it goes in numbers (from -> to, seconds, where it is fastest, overshoot, what follows late by how many frames), M measured or G read, engine fields to build it.
+7. Rebuild the best new move with boxes or engine things and lay it beside the reference.
+
+## Numbers
+At least 5 new rows for a chapter, or say why not. Fit error under 4 px, sure frames 90%. Time read on frames, not on sheets: +-1 frame for hits, +-.1 s for slow moves.
+
+## Wrong / right
+- "Slides in fast." Right: "from x 1300 to 640 in .35 s, overshoot 20 px, still at .5".
+- Two tracks were 18-21 degrees wrong because the first box already leaned. Right: upright frame first.
+- Poses read by eye covered the body by .58; tracked ones .85. Never store eye-read poses.
+- A thin hand lost at 480p was followed at 720p: ask for the better file.
+
+**Check yourself:** play the saved track on a plain box: is the character of the movement still there?
+**Hand over:** tracks with share of sure frames, rows added, what could not be measured, which move to use first.
+**Never:** store frames or drawings of the film; write M for something read by eye.

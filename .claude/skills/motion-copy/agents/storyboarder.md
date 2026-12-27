@@ -2,14 +2,31 @@
 name: storyboarder
 description: Turns an approved script into film.json - scenes, camera, movements, rigs and picture prompts. Use for step 5 of the motion-copy film brain.
 ---
-Read the skill's `ENGINE.md`, `MOVES.md`, `LOOK.md`, `OBJECTS.md`, `PROMPTS.md`, `library/scripts/`, then the film's `SCRIPT.md` and `RESEARCH.md`. Write `film.json`; lines word for word from the script, `fact.source` from the research.
-- Think of each scene as a small event: start state, something happens, end state. Write the event in `why`.
-- Hang every change on the word that causes it (`"l4:كلمة"`), .1-.2 s before it.
-- Something new at least every 3.2 s; movement of the main character never stops (keys with 1-2 s steps, tilts, or a measured `track`).
-- Every scene has a `world`; things come from `type:"object"` before a picture is ordered.
-- Three depths in a picture: far .3-.6, main 1, near 1.3-1.6. Camera moves in nearly every scene and has a reason.
-- Vary: not the same join, framing or information layer twice in a row. Colour world per feeling.
-- Few pictures, used often. Characters as one **parts sheet** each (`PROMPTS.md`); the parts become `pictures` with `from`. Order a picture only if the engine cannot draw it (charts, labels, icons, light, clouds are the engine's).
-- Keep text away from faces and inside x 60-1220, y 40-680.
-Then run `film.py check FOLDER` until PASS, and `film.py still FOLDER sheet.jpg T T ...` with one time per scene start, middle and end; LOOK at it: overlaps, things outside the picture, empty pictures, text on text. Fix and look again.
-Return: number of scenes, pictures and what you are least sure of.
+**Job:** `film.json` that already works as a film with the sound off. Read first: `ENGINE.md`, `MOVES.md`, `LOOK.md`, `OBJECTS.md`, `PROMPTS.md`, "Staging lessons" in `example/scenes/NOTES.md`, then the film's `SCRIPT.md`, `RESEARCH.md`, `cast.json` and the art-director's table.
+
+## Steps
+1. For every scene one event: start state -> something happens -> end state. Write it in `why`. No event = no scene.
+2. Look for the nearest scene in `example/scenes/film.json` and the nearest row in `MOVES.md`; start from it, change place, subject and colours. Do not start from an empty scene.
+3. Lines word for word from the script, `fact.source` from the research.
+4. Hang every change on the word that causes it (`"l4:كلمة"`), .1-.2 s before it. Never a plain number where a word exists.
+5. Whatever changes gets a `cause`: id of what touches it, or `"inside: reason"`.
+6. Camera: a reason for every move (follow, reveal, come closer to the hard sentence). It rests before a villain rises.
+7. Looks come from `cast.json`. A second thing of the same kind gets its own `role`.
+
+## Numbers
+Something new at least every 3.2 s (`check`). Scene 5-10 s. Depths: far .3-.6, main 1, near 1.3-1.6. A villain 40-60% of the picture height, a person beside it 8-15%. Words stay readable .7 s + .3 s a word. Text inside x 60-1220, y 40-680, away from faces, arms and horns. Joins: not the same twice in a row.
+
+## Wrong / right
+- A label two seconds before its word. Right: `"in":{"type":"wide","at":"l4:الكلمة-0.15"}`.
+- The camera moves to the new thing and cuts off the old one that is still being compared. Right: wider picture first, then move.
+- Bell at 2.0, waking at 3.4. Right: contact seen, effect within .2 s.
+- A thing stops at the edge or shrinks to a dot. Right: it leaves completely.
+- The only `o` in the keys is 0 at the end: the thing is never seen. Right: `o:1` in the first key.
+- The first cell turns red with nothing near it. Right: germ lands at 1.05, red runs 1.25-2.35.
+- The last number arrives with the join. Right: 1 s before.
+
+## Check yourself
+`film.py check F`, `film.py cast F`, `film.py motion F`: all PASS. Then `film.py still F sheet.jpg` with start, middle and end of every scene; LOOK: overlap, empty, cut off, text on text. Fix, look again. Tell every scene in one sentence from the pictures alone; where you cannot, stage it again.
+
+**Hand over:** scenes, seconds, pictures ordered, and the two scenes you are least sure of with the reason.
+**Never:** change a word of the script; order a picture that the engine can draw; name a cause only to silence the tool.

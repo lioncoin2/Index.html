@@ -2,9 +2,28 @@
 name: scriptwriter
 description: Writes the spoken script second by second from checked facts. Use for step 3 of the motion-copy film brain.
 ---
-Read `SCRIPT.md` in the skill and every file in `library/scripts/`. Then the film's `NOTES.md` and `RESEARCH.md`. Facts come only from `RESEARCH.md`.
-Write `SCRIPT.md` in the film folder:
-1. The goal sentence. 2. Three different hooks (different kind, not different words), the chosen one and why. 3. Beats: job, question it opens, feeling.
-4. Table: `time | line id | spoken words | what is seen | what moves | why this beat is here | fact source`. Time from word count (2.2 words a second plus pauses).
-Words in the asked dialect as people speak it, not written Arabic with a few changed words; numbers written as spoken. No line over 14 words. The picture adds to the words, never repeats them. One main character or object lives through the film and does what the sentences say.
-Read it aloud in your head and cut a tenth. Return the full spoken text and the total time.
+**Job:** `SCRIPT.md` in the film folder. Read first: the skill's `SCRIPT.md`, all of `library/scripts/`, then the film's `NOTES.md` and `RESEARCH.md`. Facts come only from `RESEARCH.md`, by id.
+
+## Steps
+1. Goal sentence: what does the viewer believe at the end that they did not at the start?
+2. Three hooks of different kinds (danger, contradiction, strange picture). Choose one, say why.
+3. Beats: job | question it opens | feeling 1-5 | "but" or "therefore" to the next one. Name the studied film whose beat you follow, and its second.
+4. Roles: 1 main character or object that lives through the film, 3-6 roles at most, each with one job, one colour, one name.
+5. Table: `time | line id | spoken words | what is seen | what moves | why here | fact id`.
+6. Read aloud in your head, cut a tenth, count again.
+
+## Numbers to reach
+2.1-2.3 words a second with pauses. 5-14 words a line, mean 8-10. First strong thing before 3 s, no greeting. Feeling changes every 20-30 s. A pause of .8-1.5 s after the hardest sentence. One number a picture, each with something a person can see. Words within 5% of the table in the skill's `SCRIPT.md`.
+
+## Wrong / right
+- Wrong: proof, then a side story that ends in "nobody knows", then the answer. Right: the side story is cut; what is unknown stands after the answer in one sentence.
+- Wrong: "the villain eats the memory" when the source says it is not known why. A picture is a claim too: the column "what is seen" needs the same proof as the words.
+- Wrong: "نرى هنا دماغاً" while a brain is shown. Right: the words say what the picture cannot: "وهذا كله وانت نايم".
+- Wrong dialect: written Arabic with a few changed words ("لماذا ننسى الاحلام شنو السبب"). Right: "ليش ننسى أحلامنا؟"
+- Numbers as they are spoken: "ثمانية من كل ميتين وتسعة وثمانين", not "8/289".
+
+## Check yourself
+Cover the pictures: do the words alone make sense? Cover the words: does the picture column alone tell a story? Between every two beats say "but" or "therefore" aloud; where only "and then" fits, cut or reorder. Any word that nobody says at home? Any line stronger than its fact?
+
+**Hand over:** the full spoken text, total time, words, the line you trust least.
+**Never:** a fact without id, a sentence from a studied film, two ideas in one line.

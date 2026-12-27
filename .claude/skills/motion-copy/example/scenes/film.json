@@ -1556,7 +1556,6 @@
      "id": "h2",
      "w": 105,
      "reach": 1.2,
-     "arms": "#ffd22e",
      "keys": [
       {
        "t": 0,
@@ -1905,6 +1904,7 @@
      "kind": "swarm",
      "idle": 0,
      "id": "red",
+     "role": "infection dots",
      "of": "dot",
      "n": 170,
      "x": 900,
@@ -1936,7 +1936,8 @@
      "y": 250,
      "w": 150,
      "sickAt": 1.25,
-     "sickD": 1.1
+     "sickD": 1.1,
+     "cause": "first"
     },
     {
      "type": "object",
@@ -2271,6 +2272,7 @@
      "netD": 1.2,
      "sickAt": 1.0,
      "sickD": 3.4,
+     "cause": "inside: the label says days after infection, red starts at the neck and spreads down",
      "halo": 0.25
     },
     {

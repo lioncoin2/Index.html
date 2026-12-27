@@ -8,21 +8,23 @@ Agents use much of the user's plan. Start only the roles below, and for a film u
 | 2 facts | researcher | `RESEARCH.md` | every number has a page that was opened |
 | 3 script | scriptwriter | `SCRIPT.md`, second by second | - |
 | 4 attack | script-critic (fresh) | verdict and repairs | PASS, or one rewrite and again |
+| 5a cast | continuity-keeper | `cast.json`: one look, name and habit for everything that comes back | complete |
 | 5a style | art-director | colour world, things and source (engine or picture) for every scene | neighbours differ |
 | 5b things | object-maker, only if `OBJECTS.md` lacks one | new thing in the engine | seen small, large, healthy, sick |
-| 5c plan | storyboarder | `film.json` with picture prompts and rigs | `film.py check` = PASS |
-| 6 moving storyboard | director | `film.py render F draft.mp4 --draft`: whole film with boxes in place of pictures | judge, then the user says yes |
+| 5c plan | storyboarder | `film.json` with picture prompts and rigs | `film.py check`, `cast` and `motion` = PASS |
+| 6 moving storyboard | director, then motion-director | `film.py render F draft.mp4 --draft`: whole film with boxes in place of pictures; `film.py motion F draft.mp4` | motion-director PASS, judge, then the user says yes |
 | 7 order | director | `film.py assets F` -> `ORDER.md`: pictures and voice text, one list | the user makes them |
 | 8 pictures and voice arrive | animator | `pics.py`, rigs fitted, `film.py voice` | every picture looked at |
-| 8b pictures checked | art-director | use / repair / again, per picture | one style |
+| 8b pictures checked | art-director, continuity-keeper | use / repair / again, per picture | one style, same faces |
 | 8c sound | sound-designer | sounds on events, music prompts | levels measured |
 | 8d richness | director | every scene against the studied scene of the same colour world: `match.py` | no row FAR without a reason |
+| 8e movement | motion-director | every scene watched moving, repairs with layer, key, from -> to | PASS |
 | 9 film | animator | parts of 30-60 s | film-judge PASS; at most two rounds, then tell the user what stays weak |
 | 10 end | director | film, sources, and what is weak | - |
 
 **House style:** unless the user asks for another, every film uses `LOOK.md` + `library/worlds.json` (colours), `OBJECTS.md` (things), `MOVES.md` (movement), `SCRIPT.md` + `library/scripts/` (story) and `SOUND.md`: the films must look, move and tell like the studied ones, with our own drawings and words.
 
-Long film: one folder per chapter (`ch1/ ch2/ ...`), shared pictures and rigs copied from the first; steps 5-9 per chapter; join at the end. At most two agents that render at once on 4 cores.
+Long film: one folder per chapter (`ch1/ ch2/ ...`), one `cast.json` above them, shared pictures and rigs copied from the first; steps 5-9 per chapter; after each chapter continuity-keeper runs `film.py cast ch1 ch2 ...` and writes how everything ends; join at the end. At most two agents that render at once on 4 cores.
 The user is asked only for: yes to script and storyboard, pictures, voice. Everything else is decided here and reported.
 `NOTES.md` is the memory between sessions: after every step write what is done, what was decided and why, what is next. Begin every session with `film.py status F`.
 
@@ -48,4 +50,6 @@ Do not store the film, its frames, its full words or its drawings in the skill.
 - Jokes and silent pictures need 1.2 s or more.
 - Stills passed, movement failed: always watch dense frames around every entrance and join.
 
-Before step 9 the storyboarder and the film-judge check every scene against "Staging lessons" in `example/scenes/NOTES.md`.
+**Every brief has the same parts:** job, steps, numbers to reach, wrong / right, check yourself, hand over, never. Work that comes back without its numbers or its self-check goes back once, before anybody else builds on it. When a film shows a new fault, write it as one wrong / right line into the brief of the agent that could have stopped it; replace the weakest line instead of letting the brief grow.
+
+Before step 9 the motion-director and the film-judge check every scene against "Staging lessons" in `example/scenes/NOTES.md`.

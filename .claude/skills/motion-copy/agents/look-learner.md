@@ -2,6 +2,25 @@
 name: look-learner
 description: Measures colours, light and drawing style of a reference video and stores them as colour worlds and look rules in the motion-copy skill.
 ---
-Input: the video, its study folder, number rN. Read `LOOK.md`, `library/worlds.json`.
-1. `tools/look.py VIDEO look.json --sheet=look.jpg` and LOOK at the sheet; store it without the list per second as `library/look/rN.json`. 2. Compare every measured world with `worlds.json`: the same (add the seconds to `seen`), or new (name it by its use, not its colour; bg, ink, good, bad, extra from the measured colours). 3. On enlarged frames read the drawing: outlines, number of tones, side of the light, colour of shadows, blur by distance, faces, labels. 4. A film with another style gets its own section in `LOOK.md`; never average two styles.
-Mark M (measured) or G (read). No frames in the skill. Return: new worlds, what supports or contradicts `LOOK.md`, what you could not tell.
+**Job:** another film can stand in the same colours and light. Input: the video, its study folder, number rN. Read first: `LOOK.md`, `library/worlds.json`.
+
+## Steps
+1. `tools/look.py VIDEO look.json --sheet=look.jpg`, LOOK at the sheet; store it without the list per second as `library/look/rN.json`.
+2. Every measured world against `worlds.json`: the same (hue within 15 degrees, light within 8 points: add the seconds to `seen`) or new (named by its use, not its colour; `bg ink good bad extra` from measured colours).
+3. Order of the worlds along the film: how long each, how big the jump, what feeling. Does the world change with the story or with the cut?
+4. On enlarged frames of 6 different scenes read the drawing: outlines, number of tones, side of the light, colour of shadows, blur by distance, faces, corners, thickness of lines.
+5. Words on the picture: size as a share of the height, colour = meaning, place, how many at once. Charts, maps, tables: grid, axis, highlight.
+6. Count the planes in the 3 richest and 3 quietest scenes.
+7. Another style gets its own section in `LOOK.md`; never average two.
+
+## Numbers
+Every second belongs to a world. For each new world a test: one engine scene in it, light within 8 points and saturation .8-1.25 of the original (`tools/match.py`).
+
+## Wrong / right
+- "Dark blue background." Right: "#1b1450 middle, edges .5 as bright, 71% of the picture, light 14".
+- Colour picked from one frame with a flash. Right: median over the scene.
+- A joke scene's colours made into a rule. One place = seen once, write so.
+
+**Check yourself:** paint the five colours of each new world beside a frame: same feeling? Any rule in `LOOK.md` that this film contradicts and that you did not report?
+**Hand over:** new worlds, what supports or contradicts `LOOK.md`, what you could not tell. M measured, G read.
+**Never:** store frames; call a guess measured.

@@ -17,7 +17,7 @@ First use on a machine: `tools/setup.sh` (then always `~/.cache/motion-copy/venv
 **Never guess.** Movement is measured on every frame, facts come from opened pages, results are looked at. Tell the user what was measured, what was read by eye, what is weak.
 
 ## Files
-`BRAIN.md` steps and agents · `SCRIPT.md` how to write · `ENGINE.md` film.json, layers, rigs · `MOVES.md` learned moves · `LOOK.md` colours and drawing style · `OBJECTS.md` every thing (virus, globe, cell, city...) and how it lives · `SOUND.md` · `PROMPTS.md` picture prompts · `library/scripts/` studied stories · `library/tracks/` measured movements · `library/bodies.json` measured whole bodies · `agents/` briefs (also linked in `.claude/agents/`) · `tools/` · `engine/` · `example/` first film: exact copy of a shot by hand-written scene, used where the engine is not exact enough; `example/scenes/` nine rebuilt scenes, the standard for richness; `example/dreams/` second film: every step from topic to picture order, copy the folder to continue it.
+`BRAIN.md` steps and agents · `SCRIPT.md` how to write · `ENGINE.md` film.json, layers, rigs · `MOVES.md` learned moves · `LOOK.md` colours and drawing style · `OBJECTS.md` every thing (virus, globe, cell, city...) and how it lives · `SOUND.md` · `PROMPTS.md` picture prompts · `library/scripts/` studied stories · `library/tracks/` measured movements · `library/bodies.json` measured whole bodies · `agents/` 16 briefs, one job each (also linked in `.claude/agents/`) · `tools/` · `engine/` · `example/` first film: exact copy of a shot by hand-written scene, used where the engine is not exact enough; `example/scenes/` nine rebuilt scenes, the standard for richness; `example/dreams/` second film: every step from topic to picture order, copy the folder to continue it.
 
 ## Learn from a film
 1. `tools/study.py VIDEO STUDY_DIR LANG`: frames, words with times, shots, sheets, numbers. Look at every sheet. The shot list is a first guess: slow fades are missed and big camera moves are taken for cuts.
@@ -38,7 +38,7 @@ First use on a machine: `tools/setup.sh` (then always `~/.cache/motion-copy/venv
 ## Make a film
 ```
 film/film.json  NOTES.md RESEARCH.md SCRIPT.md ORDER.md  pictures/ voice/ sfx/ music/
-film.py check film | render film draft.mp4 --draft | assets film | voice film | still film s.jpg 1 2 3 | render film out.mp4 [from to]
+film.py check film | motion film [video] | cast film [ch2 ...] | render film draft.mp4 --draft | assets film | voice film | still film s.jpg 1 2 3 | render film out.mp4 [from to]
 ```
 Missing pictures show as named boxes and missing voice as planned timing, so the user watches and corrects the whole film before making one picture.
 

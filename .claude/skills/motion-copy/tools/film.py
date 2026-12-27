@@ -3,6 +3,8 @@
  voice   read voice/*, find every line in it, cut and place it      build   plan -> engine data + sound
  still   FOLDER OUT.jpg T T ...   stills beside each other          render  FOLDER OUT.mp4 [FROM TO] [--draft]
  status  what is done and what is missing
+ motion  FOLDER [VIDEO]   cause before effect, time to read, and with a video: still stretches and jumps
+ cast    FOLDER [CHAPTER2 ...] [--write]   does every character, thing and name look the same everywhere? keeps cast.json
 Pictures that do not exist yet appear as labelled boxes, so the whole film can be watched before any picture is made."""
 import sys,os,json,re,glob,math,subprocess as sp,shutil,wave,difflib,copy
 from concurrent.futures import ThreadPoolExecutor as X
@@ -277,5 +279,86 @@ def render():
 def status():
     q=pics(); m=[n for n,p in q.items() if not p['ready']]; print('plan:','passes' if not check(True) else 'has errors'); print(f'pictures: {len(q)-len(m)} of {len(q)}'+(' | missing: '+', '.join(m) if m else '')); print('voice:','placed' if MEAS else 'missing (planned timing)'); print('music:','own file' if glob.glob(D+'/music/*') else 'temporary drone'); 
     if os.path.exists(D+'/NOTES.md'): print(open(D+'/NOTES.md').read())
+def at(l,t):
+    """where a layer is at second t of its scene: x, y, half width, opacity; None when a measured track moves it"""
+    if l.get('track'): return None
+    def v(p,d):
+        k=[q for q in l.get('keys',[]) if p in q]
+        if not k: return l.get(p,d)
+        for a,b in zip(k,k[1:]):
+            if a['t']<=t<b['t']: return a[p]+(b[p]-a[p])*(t-a['t'])/(b['t']-a['t'])
+        return k[0][p] if t<k[0]['t'] else k[-1][p]
+    i,o=l.get('in'),l.get('out'); on=(not isinstance(i,dict) or (i.get('at') or 0)<=t) and (not isinstance(o,dict) or t<=o.get('at',99)+o.get('d',.4))
+    return v('x',640),v('y',360),l.get('w',200)*v('s',1)/2,v('o',1)*on
+def motion():
+    T,sc,end=resolve(); E,W=[],[]
+    for s in sc:
+        L=s['to']-s['from']; n=s['id']; ids={l['id']:l for l in s['layers'] if l.get('id')}; sick=sorted((l for l in s['layers'] if isinstance(l.get('sickAt'),(int,float))),key=lambda l:l['sickAt'])
+        for l in sick:
+            c=l.get('cause'); me=f"{l.get('id',l.get('kind'))} changes at {s['from']+l['sickAt']:.1f} s"
+            if not c:
+                if l is sick[0]: E.append(f'{n}: {me} and no cause is named. Give the layer "cause":"id of what touches it", or "cause":"inside: reason"')
+                continue
+            if c.startswith('inside:'): continue
+            if c not in ids: E.append(f'{n}: {me}, its cause "{c}" is not in the scene'); continue
+            a,b=at(l,l['sickAt']),at(ids[c],l['sickAt'])
+            if not a or not b: W.append(f'{n}: {me}, moved by a measured track: look whether {c} touches it'); continue
+            d=math.hypot(a[0]-b[0],a[1]-b[1])
+            if b[3]<.3: E.append(f'{n}: {me}, but its cause {c} cannot be seen then')
+            elif d>(a[2]+b[2])*1.15: E.append(f'{n}: {me}, but its cause {c} is still {d-a[2]-b[2]:.0f} px away')
+            if l.get('sickD',1.2)<.5: W.append(f'{n}: {me} within {l["sickD"]} s: a change needs .8-1.2 s to be read')
+        for l in s['layers']:
+            if l['type'] not in('label','text','count','speech'): continue
+            i=l.get('in') if isinstance(l.get('in'),dict) else {}; o=l.get('out') if isinstance(l.get('out'),dict) else {}; a=(i.get('at') or 0)+i.get('d',0)+(l.get('d',0) if l['type']=='count' else 0); q=min(o.get('at',L),L)-a; k=nw(str(l.get('text','1'))); need=.7+.3*k
+            if q<need and len(str(l.get('text','000')))>1: (E if q<need*.8 else W).append(f'{n}: "{l.get("text",l.get("to"))}" can be read for {q:.1f} s, {k} words need {need:.1f}')
+    if R:
+        import numpy as np
+        w,h=320,180; F=np.frombuffer(sp.run(['ffmpeg','-v','error','-i',R[0],'-vf',f'fps=30,scale={w}:{h}:flags=area','-f','rawvideo','-pix_fmt','gray','-'],stdout=sp.PIPE,check=True).stdout,np.uint8).reshape(-1,h,w).astype(np.int16); D1=np.array([np.abs(b-a).mean() for a,b in zip(F,F[1:])]); print(f'{len(F)/30:.1f} s of video. Change per frame, mean (reference chapters: see agents/motion-director.md)')
+        for s in sc:
+            a,b=int((s['from']+s['lead'])*30),min(len(D1),int(s['to']*30)); d=D1[a:b]
+            if len(d)<20: continue
+            m=np.convolve(d,np.ones(24)/24,'valid'); low=m<STILL; k=0; runs=[]
+            for i,z in enumerate(list(low)+[False]):
+                if z: k+=1
+                elif k: runs.append((i-k,i+23)); k=0
+            print(f"  {s['id']:6} {s['from']:6.1f}-{s['to']:5.1f}  mean {d.mean():.2f}  quietest .8 s {m.min():.2f} at {(a+int(m.argmin()))/30:.1f}")
+            for q0,q1 in runs:
+                if q1-q0>=36: (E if q1-q0>75 else W).append(f"{s['id']}: almost still from {(a+q0)/30:.1f} to {(a+q1)/30:.1f} s")
+            for i in range(2,len(d)-2):
+                if d[i]>JUMP and d[i]>5*max(d[i-2],d[i-1],.1) and d[i]>5*max(d[i+1],d[i+2],.1): W.append(f"{s['id']}: jump in one frame at {(a+i+1)/30:.2f} s ({d[i]:.1f})")
+    for e in E: print('ERROR  ',e)
+    for w in W: print('look at',w)
+    print('PASS' if not E else f'{len(E)} errors'); sys.exit(1 if E else 0)
+STILL,JUMP=.10,2.5
+LOOKS=('color','color2','core','arms','inner','img')
+def cast():
+    films=[(D,P)]+[(os.path.abspath(f),json.load(open(f+'/film.json'))) for f in R if f!='--write']; f=next((q for q in(D+'/cast.json',os.path.dirname(D)+'/cast.json') if os.path.exists(q)),None); C0=json.load(open(f)) if f else {}; seen={}; names={}; E,W=[],[]
+    def go(L,w):
+        for l in L:
+            go(l.get('layers',[]),w); k=l.get('role') or (l.get('rig') if l['type']=='rig' else l.get('kind','')+(':'+l['of'] if l.get('of') else '') if l['type']=='object' else None)
+            if k: look={a:l[a] for a in LOOKS if a in l}; seen.setdefault(k,[]).append((w,look,l.get('w',0)*(l.get('s',1) or 1),l.get('change')))
+            if l['type']=='label': names.setdefault(l['text'].strip(),[]).append((w,l.get('color')))
+    for d,q in films:
+        for s in q['scenes']: go(s['layers'],(os.path.basename(d)+'/' if len(films)>1 else '')+s['id'])
+    most=lambda q:max(q,key=q.count); base={k:C0.get('things',{}).get(k) or most([q[1] for q in v]) for k,v in seen.items()}
+    for k,v in sorted(seen.items(),key=lambda q:-len(q[1])):
+        z=[q[2] for q in v if q[2]]; print(f"{k:12} {len(v):3}x in {' '.join(dict.fromkeys(q[0] for q in v))} | {base[k] or 'default look'}"+(f' | w {min(z):.0f}-{max(z):.0f}' if z else ''))
+        for w,look,_,ch in v:
+            for a in sorted(set(base[k])|set(look)):
+                if base[k].get(a)!=look.get(a) and not ch: E.append(f"{w}: {k} has {a} {look.get(a,'default')}, elsewhere {base[k].get(a,'default')}. Same thing: same look. Another thing: give it its own \"role\". Meant so: \"change\":\"why\"")
+    lab=C0.get('names',{})
+    for n,v in names.items():
+        c=lab.get(n) or most([q[1] for q in v])
+        for w,q in v:
+            if q!=c: E.append(f'{w}: the name box "{n}" is {q}, elsewhere {c}')
+    N=list(dict.fromkeys(list(lab)+list(names)))
+    for i,a in enumerate(N):
+        for b in N[i+1:]:
+            if not re.search(r'\d|[٠-٩]',a+b) and difflib.SequenceMatcher(None,a,b).ratio()>.8: W.append(f'"{a}" and "{b}": one thing with two names?')
+    if '--write' in R:
+        q=f or D+'/cast.json'; json.dump(dict(note='one look for every thing in the whole film; change it here first',style=C0.get('style',''),voice=C0.get('voice',''),things={**C0.get('things',{}),**base},names={**{n:most([q[1] for q in v]) for n,v in names.items()},**lab}),open(q,'w'),ensure_ascii=False,indent=1); print('written',q)
+    for e in E: print('ERROR  ',e)
+    for w in W: print('look at',w)
+    print('PASS' if not E else f'{len(E)} errors'); sys.exit(1 if E else 0)
 if cmd=='check': sys.exit(1 if check() else 0)
-dict(assets=assets,voice=voice,build=build,still=still,render=render,status=status)[cmd]()
+dict(assets=assets,voice=voice,build=build,still=still,render=render,status=status,motion=motion,cast=cast)[cmd]()
