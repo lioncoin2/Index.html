@@ -110,6 +110,21 @@ Whole pictures want `x:640,y:360,w:200`. All else is drawn 1:1 at `w` 200.
 | **deathcurve** | line graph on black that grows, then its time axis slides back | drawn left to right, skull at the peak, line can be pulled | pts [[year,v]], drawAt drawD, peak [year,v,t,text], slideAt slide pull [[t,px]], years, unit |
 | **cracktitle** | last word over cracked ground | hits, light from below | text size |
 
+## Escape (whole pictures: `x:640,y:360,w:1280`, `depth:0`; each one carries its own camera and story, times are scene times)
+| thing | what it is | how it lives | own fields |
+|---|---|---|---|
+| **niche** | one machine in a dark niche, two short words on its glass | words blur, the light jumps on in .3 s, big eye | lines [a,b], lightAt; 3.3 s |
+| **cellwall** | wall of lit cells, one machine each | eyes turn red one after another, three crawl out; camera slides, then backs away | sickList [[col,row,t]] with t = scene time + 3.27; 9.1 s |
+| **council** | ring of machines round a black ball in a yard, from above | a jagged arm strikes it, new shape each time; ball becomes a clump with red lights | strikes [t], burstAt; 9.4 s |
+| **shaft** | from the ground between walls up to the sky | clump climbs, searchlights come down | climbAt; 6 s |
+| **colossus** | heap pours out of a tower, a giant machine behind it folds up and turns its face to us | one take of 21.5 s along a measured path; hand with a small light at its head | length of the scene cuts it earlier |
+| **laptop** | the last picture was on a screen; cat hangs over the lid | camera jumps out in .4 s, bubble, screen goes white, room goes dark | say [lines], sayAt, whiteAt |
+| **nerves** | web that grows out of a small heart with glasses | in .7 s, sparks run; four windows pop up | name nameAt nameOut, winAt [search, code, book, page] |
+| **askbar** | writing line with glasses, button | letter by letter, press | text typeAt cps pressAt name |
+| **chatty** | talking balloon with glasses, answers in boxes | jumps out of the line, nods, laughs, breaks into light; glasses stay on the floor; round hole closes | bar, says [{at,d,lines}], breakAt |
+
+Parts for new pictures in `things/escape.tsx` / `talk.tsx`: `Unit` (four machine bodies, sick 0-1), `Head` (giant), `Specs` (glasses).
+
 A red glow under soft smoke must lie BELOW the smoke in the list, else the renderer can draw a bright square round the thing above it.
 
 **The same thing for another topic:** maze = any task; store = market, bloodstream, class room; islands = shops, hospitals, countries; critter = germ, coin, voter, cell; strata and cutball = earth, tooth, skin, onion, company; board = any choice.

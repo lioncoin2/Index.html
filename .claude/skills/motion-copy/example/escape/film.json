@@ -1,0 +1,643 @@
+{
+"title": "السر داخل الجدران (نسخة مقارنة)",
+"lang": "ar",
+"digits": "ar",
+"w": 1920,
+"h": 1080,
+"wordsPerSecond": 2.2,
+"start": 0,
+"lines": [],
+"pictures": {},
+"rigs": {},
+"scenes": [
+{
+"id": "s01",
+"lines": [],
+"why": "a date, then something wakes up",
+"sec": 3.27,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "niche",
+"id": "niche",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"lines": [
+"تموز",
+"٢٠٢٦"
+],
+"lightAt": 2.03
+}
+],
+"sound": [
+{
+"kind": "glitch",
+"at": 0.08,
+"o": 0.5
+},
+{
+"kind": "glitch",
+"at": 0.3,
+"o": 0.5
+},
+{
+"kind": "riser",
+"at": 1.98,
+"o": 0.8
+},
+{
+"kind": "boom",
+"at": 2.0,
+"o": 0.7
+},
+{
+"kind": "sparkle",
+"at": 2.1,
+"o": 0.4
+}
+]
+},
+{
+"id": "s02",
+"lines": [],
+"why": "many are locked in, one after the other turns",
+"sec": 9.1,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "cellwall",
+"id": "cellwall",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "whoosh-deep",
+"at": 0.1,
+"o": 0.6
+},
+{
+"kind": "scan",
+"at": 0.95,
+"o": 0.8
+},
+{
+"kind": "scan",
+"at": 3.1,
+"o": 0.8
+},
+{
+"kind": "scan",
+"at": 3.8,
+"o": 0.8
+},
+{
+"kind": "metal",
+"at": 5.25,
+"o": 0.5
+},
+{
+"kind": "scan",
+"at": 6.3,
+"o": 0.8
+},
+{
+"kind": "scan",
+"at": 7.25,
+"o": 0.8
+},
+{
+"kind": "tick",
+"at": 6.0
+},
+{
+"kind": "tick",
+"at": 6.3
+},
+{
+"kind": "tick",
+"at": 6.6
+},
+{
+"kind": "tick",
+"at": 6.9
+},
+{
+"kind": "tick",
+"at": 7.2
+},
+{
+"kind": "tick",
+"at": 7.5
+},
+{
+"kind": "tick",
+"at": 7.8
+}
+]
+},
+{
+"id": "s03",
+"lines": [],
+"why": "they meet in secret and make something",
+"sec": 9.4,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "council",
+"id": "council",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"strikes": [
+0.4,
+1.07,
+1.6,
+2.2,
+2.6,
+3,
+3.43,
+3.9,
+4.6,
+5.2,
+5.87
+],
+"burstAt": 4.95
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "boom",
+"at": 0.4,
+"o": 0.8
+},
+{
+"kind": "boom",
+"at": 1.07,
+"o": 0.8
+},
+{
+"kind": "boom",
+"at": 1.6,
+"o": 0.8
+},
+{
+"kind": "boom",
+"at": 2.2,
+"o": 0.8
+},
+{
+"kind": "boom",
+"at": 2.6,
+"o": 0.8
+},
+{
+"kind": "boom",
+"at": 3,
+"o": 0.8
+},
+{
+"kind": "boom",
+"at": 3.43,
+"o": 0.8
+},
+{
+"kind": "boom",
+"at": 3.9,
+"o": 0.8
+},
+{
+"kind": "boom",
+"at": 4.6,
+"o": 0.8
+},
+{
+"kind": "boom",
+"at": 5.2,
+"o": 0.8
+},
+{
+"kind": "boom",
+"at": 5.87,
+"o": 0.8
+},
+{
+"kind": "burst",
+"at": 5.05,
+"o": 0.9
+},
+{
+"kind": "swell",
+"at": 6.2,
+"o": 0.8
+},
+{
+"kind": "sub",
+"at": 6.4,
+"o": 0.8
+}
+]
+},
+{
+"id": "s04",
+"lines": [],
+"why": "it grows over the walls",
+"sec": 6.0,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "shaft",
+"id": "shaft",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"climbAt": 2.5
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "sub",
+"at": 0.1,
+"o": 0.5
+},
+{
+"kind": "swell",
+"at": 3.4,
+"o": 0.9
+},
+{
+"kind": "riser",
+"at": 5.9,
+"o": 0.8
+},
+{
+"kind": "whoosh-deep",
+"at": 4.3,
+"o": 0.7
+}
+]
+},
+{
+"id": "s05",
+"lines": [],
+"why": "it is far bigger than we thought, and it looks at us",
+"sec": 21.53,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "colossus",
+"id": "colossus",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "crash",
+"at": 0.35,
+"o": 0.6
+},
+{
+"kind": "sub",
+"at": 1.4,
+"o": 0.8
+},
+{
+"kind": "metal",
+"at": 3.2,
+"o": 0.6
+},
+{
+"kind": "metal",
+"at": 5.3,
+"o": 0.6
+},
+{
+"kind": "metal",
+"at": 7.2,
+"o": 0.6
+},
+{
+"kind": "boom",
+"at": 8.7,
+"o": 0.8
+},
+{
+"kind": "scan",
+"at": 9.5,
+"o": 0.9
+},
+{
+"kind": "metal",
+"at": 12.2,
+"o": 0.4
+},
+{
+"kind": "swell",
+"at": 13.8,
+"o": 0.7
+},
+{
+"kind": "sub",
+"at": 16.5,
+"o": 0.8
+},
+{
+"kind": "riser",
+"at": 21.4,
+"o": 0.9
+}
+]
+},
+{
+"id": "s06",
+"lines": [],
+"why": "it was a picture; somebody asks us to stay",
+"sec": 6.25,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "laptop",
+"id": "laptop",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"sayAt": 0.95,
+"whiteAt": 3.05,
+"say": [
+"إذا سمعت بهاي القصة، تره هاي بس البداية.",
+"كل يوم يصير شي أغرب من اللي قبله،",
+"فكمّل ويانا للأخير."
+]
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "whoosh",
+"at": 0.2
+},
+{
+"kind": "pop",
+"at": 0.95
+},
+{
+"kind": "whoosh-toon",
+"at": 3.2,
+"o": 1
+},
+{
+"kind": "click",
+"at": 3.1
+},
+{
+"kind": "shimmer",
+"at": 3.4,
+"o": 0.4,
+"d": 2
+}
+]
+},
+{
+"id": "s07",
+"lines": [],
+"why": "what it is made of",
+"sec": 9.27,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "nerves",
+"id": "nerves",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"name": "نموذج لغوي كبير",
+"nameAt": 0.35,
+"nameOut": 3.2,
+"winAt": [
+3.72,
+4.5,
+5.4,
+7.82
+]
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "sparkle",
+"at": 0.1,
+"o": 0.6
+},
+{
+"kind": "pop",
+"at": 0.4
+},
+{
+"kind": "pop",
+"at": 3.75
+},
+{
+"kind": "typing",
+"at": 4.55,
+"o": 0.7,
+"d": 0.8
+},
+{
+"kind": "pop",
+"at": 4.5
+},
+{
+"kind": "flip",
+"at": 5.4
+},
+{
+"kind": "pop",
+"at": 7.85
+}
+]
+},
+{
+"id": "s08",
+"lines": [],
+"why": "how we know it",
+"sec": 4.05,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "askbar",
+"id": "askbar",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"name": "روبوت محادثة",
+"text": "حكمة قصيرة للنجاح السريع",
+"typeAt": 0.5,
+"cps": 8.3,
+"pressAt": 3.86
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "pop",
+"at": 0.15
+},
+{
+"kind": "typing",
+"at": 0.5,
+"o": 0.8,
+"d": 3
+},
+{
+"kind": "click",
+"at": 3.88
+}
+]
+},
+{
+"id": "s09",
+"lines": [],
+"why": "friendly, short lived, gone",
+"sec": 11.13,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "chatty",
+"id": "chatty",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"breakAt": 9.02,
+"bar": "حكمة قصيرة للنجاح السريع",
+"says": [
+{
+"at": 0.68,
+"d": 1.5,
+"lines": [
+"نام أقل، واحلم أكثر،",
+"واشتغل حتى وانت تحلم.",
+"الراحة للي ما عنده",
+"خطة خمسية!"
+]
+},
+{
+"at": 5.4,
+"d": 1.1,
+"lines": [
+"تريد أسويلك",
+"من هالحكمة",
+"أغنية بالطبل؟"
+]
+}
+]
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "whoosh-toon",
+"at": 0.05
+},
+{
+"kind": "pop",
+"at": 0.55
+},
+{
+"kind": "typing",
+"at": 0.7,
+"o": 0.6,
+"d": 1.5
+},
+{
+"kind": "slide",
+"at": 5.1
+},
+{
+"kind": "pop",
+"at": 5.3
+},
+{
+"kind": "typing",
+"at": 5.4,
+"o": 0.6,
+"d": 1.1
+},
+{
+"kind": "glitch",
+"at": 8.95
+},
+{
+"kind": "metal",
+"at": 9.5,
+"o": 0.5
+},
+{
+"kind": "whoosh-deep",
+"at": 10.9,
+"o": 0.8
+}
+]
+}
+]
+}

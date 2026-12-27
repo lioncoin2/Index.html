@@ -78,6 +78,14 @@ def events(sc):
         if l.get('kind') in('storm','islands'): E+=[k[0 if l['kind']=='storm' else 2] for k in l.get('strikes',[])+l.get('hitList',[])]
         if l.get('kind') in('strata','board'): E+=[k[3] for k in l.get('names',[])]+[k[6] for k in l.get('cards',[]) if len(k)>6]+[x for w in [l.get('way')] if w for x in range(max(0,int(w[3])),int(w[4])+1)]
         if l.get('kind')=='flow': E+=[k[0] for k in l.get('edgeKeys',[])]
+        # whole pictures that carry their own story: the times are those at which they are drawn to change
+        E+={'cellwall':[.93,3.08,3.78,5.23,6.28,7.23,8.23],'colossus':[.35,1.43,3,4.3,6.3,8.3,9.4,11.4,14,17,19.6]}.get(l.get('kind'),[])
+        if l.get('kind') in('niche','council','shaft','laptop','nerves','askbar','chatty'):
+            E+=[l[a] for a in('lightAt','burstAt','climbAt','sayAt','whiteAt','nameAt','nameOut','typeAt','pressAt','breakAt') if isinstance(l.get(a),(int,float))]+l.get('strikes',[])+l.get('winAt',[])+[x['at']+i for x in l.get('says',[]) for i in(0,x.get('d',1.4))]
+            if l['kind']=='council' and 'burstAt' in l: E+=[l['burstAt']+.7,l['burstAt']+2.6] # floods with light, the last lumps grow
+            if l['kind']=='shaft' and 'climbAt' in l: E+=[l['climbAt']+x for x in(1.1,1.7,3.5)]
+            if l['kind']=='chatty': E+=[6.35]+[x['at']-.3 for x in l.get('says',[])[1:]] # happy eyes; the old answer is pushed up
+            if l['kind']=='askbar': E+=[l.get('typeAt',.5)+x for x in range(int(len(l.get('text',''))/l.get('cps',8))+1)] # letter by letter
         if l.get('kind')=='maze' and l.get('go'): E+=[l['go'][0]+x for x in range(int(l['go'][1]-l['go'][0])+1)]
         for a,d in(('drawAt',l.get('drawD',2.6)),('cleanAt',l.get('cleanD',3.6))): # grows step by step
             if isinstance(l.get(a),(int,float)): E+=[l[a]+x for x in range(int(d)+2)]
