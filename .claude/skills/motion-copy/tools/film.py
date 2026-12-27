@@ -13,6 +13,7 @@ P=json.load(open(D+'/film.json')); FPS=30; LINES={l['id']:l for l in P['lines']}
 MF=D+'/voice/lines.json'; MEAS=json.load(open(MF)) if os.path.exists(MF) else {}
 nw=lambda t:len(re.findall(r'\w+',re.sub('[\u064b-\u0652]','',t)))
 RATE=P.get('wordsPerSecond',2.2)
+SFX=json.load(open(S+'/library/sfx/sfx.json')) if os.path.exists(S+'/library/sfx/sfx.json') else {}
 def dur(l): return MEAS[l['id']]['len'] if l['id'] in MEAS else l.get('sec') or max(1.0,nw(l['text'])/RATE)
 def timeline():
     t=P.get('start',.8); T={}
@@ -117,6 +118,8 @@ def check(quiet=False):
     last=[]
     for s,src in zip(sc,P['scenes']):
         n='scene '+s['id']; L=s['to']-s['from']
+        for q in src.get('sound',[]):
+            if q.get('kind') not in SFX and q.get('kind') not in ('whoosh','boom','pop','tick','riser') and not glob.glob(f"{D}/sfx/{q.get('kind')}.*"): E.append(f"{n}: no sound called {q.get('kind')}, there are: {' '.join(sorted(SFX))}")
         if not src.get('why'): E.append(n+': no "why" (what the viewer must understand or feel here)')
         if s.get('world') and s['world'] not in worlds(): E.append(f"{n}: no colour world {s['world']}, there are: {' '.join(worlds())}")
         if (s.get('join') or {}).get('type','cut') not in JOINS: E.append(f"{n}: unknown join {s['join']['type']}")
@@ -229,21 +232,31 @@ def sound(T,sc,end,out):
         i=int(t*r)
         if i<0: x=x[-i:]; i=0
         if i<n: b[i:i+len(x)]+=x[:n-i]
-    def load(p): q=sp.run(['ffmpeg','-v','error','-i',p,'-ac','1','-ar',str(r),'-f','f32le','-'],capture_output=True).stdout; return np.frombuffer(q,np.float32).astype(float)
-    own={os.path.splitext(os.path.basename(f))[0]:f for f in glob.glob(D+'/sfx/*')}
-    def make(k):
-        if k in own: return load(own[k])
+    def load(p):
+        if p not in had: had[p]=read(p)
+        return had[p]
+    def read(p): q=sp.run(['ffmpeg','-v','error','-i',p,'-ac','1','-ar',str(r),'-f','f32le','-'],capture_output=True).stdout; return np.frombuffer(q,np.float32).astype(float)
+    own={os.path.splitext(os.path.basename(f))[0]:f for f in glob.glob(D+'/sfx/*')}; old=dict(whoosh=.45,riser=1.6)
+    turn={}; had={}
+    def make(k,v=None):                               # -> sound, seconds before its hit. The film's own sfx/ first, then library/sfx (its variants in turn), then a made-up one
+        if k in own: return load(own[k]),old.get(k,0)
+        if k in SFX: j=(v-1 if v else turn.get(k,-1)+1)%len(SFX[k]); turn[k]=j; q=SFX[k][j]; return load(S+'/library/sfx/'+q['f']),q['lead']
+        return synth(k),old.get(k,0)
+    def synth(k):
         if k=='whoosh': x=tt(.8); return .30*np.convolve(g.standard_normal(len(x)),np.ones(14)/14,'same')*np.exp(-((x-.45)/.15)**2)*2
         if k=='boom': x=tt(1.1); return .5*np.sin(2*np.pi*(68*x-22*x**2))*np.exp(-x*4.5)
         if k=='pop': x=tt(.14); return .16*np.sin(2*np.pi*(420*x+1500*x**2))*np.exp(-x*32)
         if k=='tick': x=tt(.08); return .05*np.sin(2*np.pi*1100*x)*np.exp(-x*60)
         if k=='riser': x=tt(1.6); return .16*np.convolve(g.standard_normal(len(x)),np.ones(8)/8,'same')*(x/1.6)**3
         return np.zeros(1)
-    lead=dict(whoosh=.45,riser=1.6)
     for s in sc:
-        f=s['from']; hit=lambda k,t:add(fx,f+t-lead.get(k,0),make(k))
+        f=s['from']
+        def hit(k,t,v=None,o=1,d=None):
+            x,b=make(k,v)
+            if d: x=np.resize(x,int(d*r)); z=min(2400,len(x)//2); x[-z:]*=np.linspace(1,0,z)
+            add(fx,f+t-b,x*o)
         if s['lead']: hit('whoosh',0)
-        for q in s.get('sound',[]): hit(q['kind'],q['at'])
+        for q in s.get('sound',[]): hit(q['kind'],q['at'],q.get('n'),q.get('o',1),q.get('d'))
         for h in s.get('shakes',[]): hit('boom',h['at'])
         for l in s['layers']:
             i=l.get('in') or {}; 

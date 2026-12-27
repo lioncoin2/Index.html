@@ -6,7 +6,7 @@ description: Places music, effects and pauses in a planned film by the measured 
 
 ## Steps
 1. List the events: lands, breaks, lights up, name appears, turn of the story. Give each a weight 1-3. Only weight 3 gets a boom.
-2. Place `sound:[{kind,at}]` on the same spoken moment as the event. `quiet` on all but the first of a group.
+2. Choose the kind from the table "Effects library" in `SOUND.md`: the sound of the thing that is seen (paper tears = `rip`), not a pop for everything. Place `sound:[{kind,at}]` on the same moment as the event. `quiet` on all but the first of a group.
 3. Pauses: after the hardest sentence the voice rests .8-1.5 s, the music goes on. Riser 1-2 s before the turn, and something must really turn.
 4. Music: one prompt for each part of the story: mood, speed in bpm, instruments by family, how it builds, where it opens, "loopable, no vocals". No named artist or work. For the user to generate; never spend their credits.
 5. Light worlds get lighter sounds; the villain has one sound of its own that returns each time.
