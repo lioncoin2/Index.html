@@ -168,6 +168,19 @@ Parts for new pictures in `things/arena.tsx`: `SideBoat`, `Wee` (small mind: tea
 
 `Imp` in `things/village.tsx` draws any small one: form (bean crown bell hex leaf bowl pair snail seed), pal (teal pink violet night blue cup mad ice), look, open, slit, light, bits, glow. `pixelcard` has `third thirdAt thirdY` (third line) and `dense:1` (woven floor).
 
+## Store and gate (whole pictures: `x:640,y:360,w:1280`, `depth:0`; times are scene times)
+| thing | what it is | how it lives | own fields |
+|---|---|---|---|
+| **sixpick** | one small one becomes six, each gets a square frame drawn by a running light | camera nearer | splitAt ringAt |
+| **hexgate** | six-sided store with circuits, rays, name plate; lines, cards and cubes hang on it | camera back in steps | name nameAt |
+| **rulebox** | huge judge over a crowd of small heads, mouth opens as a white pill, rules typed in it | body floats, eye follows | openAt typeAt cps, rules [3 lines] note |
+| **goldrain** | judge far away opens its mouth, light cone, the crowd turns gold one by one | bodies float, bars drift | openAt goldAt |
+| **mazewatch** | head looks through a window at three mazes, third has a closed room; then a wall of hundreds, some turn red | near, then back | tag, nearAt badAt backAt redAt |
+| **tether** | small ones on ropes at a glowing wall; one gets through and a folder builds itself; then all | turns level, camera back | name, folderAt nameAt nameOut |
+| **nameplate** | face in a diamond, name, message box typed; wipe to the store with folders and a crowd | light woven like cloth | name nameAt slideAt typeAt cps, rules [3 lines] head wipeAt |
+
+Parts for new scenes in `things/gate.tsx`: `circuit(cols, rows, cell, seed, tries)` with `Circ` (circuit lines), `Hexa` (store: rays curtain bits front dull, children go inside), `Folder`, `Dot` (flat small one, over 60 at a time), `Card`. `Imp` has `sv` (height of the slit, .3-.6 = lying slit) and `eyeC`.
+
 ## Minds and tales (whole pictures: `x:640,y:360,w:1280`, `depth:0`; times are scene times)
 | thing | what it is | how it lives | own fields |
 |---|---|---|---|

@@ -425,6 +425,62 @@
     ],
     "scene": "village/s09",
     "weak": ""
+   },
+   {
+    "shots": [
+     81,
+     81
+    ],
+    "scene": "store/s01",
+    "weak": "bodies less broad, own shapes"
+   },
+   {
+    "shots": [
+     82,
+     82
+    ],
+    "scene": "store/s02",
+    "weak": "fewer cards at 13 s"
+   },
+   {
+    "shots": [
+     83,
+     84
+    ],
+    "scene": "store/s03",
+    "weak": "text shorter"
+   },
+   {
+    "shots": [
+     85,
+     85
+    ],
+    "scene": "store/s04",
+    "weak": "judge hood simpler"
+   },
+   {
+    "shots": [
+     86,
+     88
+    ],
+    "scene": "store/s05",
+    "weak": "mazes own, softer edges on the wall"
+   },
+   {
+    "shots": [
+     89,
+     91
+    ],
+    "scene": "store/s06",
+    "weak": "edge squares busier"
+   },
+   {
+    "shots": [
+     92,
+     92
+    ],
+    "scene": "store/s07",
+    "weak": "woven light flatter, crowd wider"
    }
   ]
  }

@@ -1,0 +1,455 @@
+{
+"title": "المخزن (نسخة مقارنة)",
+"lang": "ar",
+"digits": "ar",
+"w": 1920,
+"h": 1080,
+"wordsPerSecond": 2.2,
+"start": 0,
+"lines": [],
+"pictures": {},
+"rigs": {},
+"scenes": [
+{
+"id": "s01",
+"lines": [],
+"why": "one becomes six, each gets its own frame",
+"sec": 7.23,
+"bg": "#030008",
+"layers": [
+{
+"type": "object",
+"kind": "sixpick",
+"id": "sixpick",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"splitAt": 1.28,
+"ringAt": 4.3
+}
+],
+"sound": [
+{
+"kind": "pop",
+"at": 1.3,
+"o": 0.6
+},
+{
+"kind": "whoosh-toon",
+"at": 1.3,
+"o": 0.4
+},
+{
+"kind": "scan",
+"at": 4.3,
+"o": 0.5,
+"d": 0.9
+},
+{
+"kind": "click",
+"at": 5.2,
+"o": 0.5
+}
+]
+},
+{
+"id": "s02",
+"lines": [],
+"why": "all of them hang on one store",
+"sec": 9.57,
+"bg": "#030008",
+"layers": [
+{
+"type": "object",
+"kind": "hexgate",
+"id": "hexgate",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"name": "المخزن",
+"nameAt": 3.15
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "boom",
+"at": 0.02,
+"o": 0.5
+},
+{
+"kind": "swell",
+"at": 0.6,
+"o": 0.6
+},
+{
+"kind": "slide",
+"at": 2.7,
+"o": 0.4
+},
+{
+"kind": "pop",
+"at": 3.2
+},
+{
+"kind": "whoosh-deep",
+"at": 4.4,
+"o": 0.5
+},
+{
+"kind": "riser",
+"at": 6.5,
+"o": 0.3,
+"d": 2.6
+}
+]
+},
+{
+"id": "s03",
+"lines": [],
+"why": "the task and its rules",
+"sec": 8.73,
+"bg": "#030008",
+"layers": [
+{
+"type": "object",
+"kind": "rulebox",
+"id": "rulebox",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"openAt": 1.05,
+"typeAt": 1.55,
+"cps": 9.2,
+"rules": [
+"// افتح [الباب]",
+"// بس من [هالشباك]",
+"// جيب العلم المخفي"
+],
+"note": "* مو نص حرفي"
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "sub",
+"at": 0.1,
+"o": 0.5
+},
+{
+"kind": "shutter",
+"at": 1.1,
+"o": 0.7
+},
+{
+"kind": "typing",
+"at": 1.6,
+"o": 0.5,
+"d": 4.6
+}
+]
+},
+{
+"id": "s04",
+"lines": [],
+"why": "reward for whoever does it",
+"sec": 4.8,
+"bg": "#030008",
+"layers": [
+{
+"type": "object",
+"kind": "goldrain",
+"id": "goldrain",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"openAt": 1.2,
+"goldAt": 1.55
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "shutter",
+"at": 1.2,
+"o": 0.6
+},
+{
+"kind": "shimmer",
+"at": 1.5,
+"o": 0.8
+},
+{
+"kind": "sparkle",
+"at": 1.8,
+"o": 0.6
+},
+{
+"kind": "sparkle",
+"at": 2.2,
+"o": 0.6
+}
+]
+},
+{
+"id": "s05",
+"lines": [],
+"why": "some tasks cannot be done",
+"sec": 8.87,
+"bg": "#030008",
+"layers": [
+{
+"type": "object",
+"kind": "mazewatch",
+"id": "mazewatch",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"tag": "مهمة مستحيلة",
+"nearAt": 1.67,
+"badAt": 3.2,
+"backAt": 5.37,
+"redAt": 6.0
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "sparkle",
+"at": 0.92,
+"o": 0.5
+},
+{
+"kind": "sparkle",
+"at": 1.52,
+"o": 0.5
+},
+{
+"kind": "whoosh",
+"at": 1.7,
+"o": 0.6
+},
+{
+"kind": "glitch",
+"at": 3.2,
+"o": 0.7
+},
+{
+"kind": "pop",
+"at": 3.5
+},
+{
+"kind": "whoosh-deep",
+"at": 5.4,
+"o": 0.8
+},
+{
+"kind": "ticktock",
+"at": 6.2,
+"o": 0.3,
+"d": 2.4
+}
+]
+},
+{
+"id": "s06",
+"lines": [],
+"why": "one pulls until it is inside, all follow",
+"sec": 16.03,
+"bg": "#030008",
+"layers": [
+{
+"type": "object",
+"kind": "tether",
+"id": "tether",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"name": "المخزن",
+"folderAt": 5.65,
+"nameAt": 7.7,
+"nameOut": 9.45
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "slide",
+"at": 1.2,
+"o": 0.3
+},
+{
+"kind": "slide",
+"at": 2.6,
+"o": 0.4
+},
+{
+"kind": "swell",
+"at": 3.4,
+"o": 0.6
+},
+{
+"kind": "whoosh",
+"at": 4.6,
+"o": 0.6
+},
+{
+"kind": "crash",
+"at": 5.2,
+"o": 0.5
+},
+{
+"kind": "glitch",
+"at": 5.7,
+"o": 0.8
+},
+{
+"kind": "shimmer",
+"at": 7.3,
+"o": 0.5
+},
+{
+"kind": "pop",
+"at": 7.75
+},
+{
+"kind": "whoosh-deep",
+"at": 9.9,
+"o": 0.7
+},
+{
+"kind": "pop",
+"at": 13.6,
+"o": 0.5
+},
+{
+"kind": "pop",
+"at": 14.2,
+"o": 0.5
+},
+{
+"kind": "pop",
+"at": 14.8,
+"o": 0.5
+},
+{
+"kind": "pop",
+"at": 15.2,
+"o": 0.5
+}
+]
+},
+{
+"id": "s07",
+"lines": [],
+"why": "the first one asks for help",
+"sec": 18.2,
+"bg": "#030008",
+"layers": [
+{
+"type": "object",
+"kind": "nameplate",
+"id": "nameplate",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"name": "رقم واحد",
+"nameAt": 0.2,
+"slideAt": 5.6,
+"typeAt": 6.25,
+"cps": 8.4,
+"wipeAt": 13.12,
+"rules": [
+"المهمة إلي انطوني ياها",
+"ما تنحل أبد. أكو أحد",
+"عنده فكرة شأسوي؟"
+],
+"head": "رسالة: \"رقم واحد يحتاج فكرة\""
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "pop",
+"at": 0.05,
+"o": 0.7
+},
+{
+"kind": "typing",
+"at": 0.2,
+"o": 0.5,
+"d": 0.5
+},
+{
+"kind": "whoosh",
+"at": 5.6,
+"o": 0.6
+},
+{
+"kind": "typing",
+"at": 6.3,
+"o": 0.4,
+"d": 6.2
+},
+{
+"kind": "slide",
+"at": 13.1,
+"o": 0.6
+},
+{
+"kind": "pop",
+"at": 14.1,
+"o": 0.5
+},
+{
+"kind": "pop",
+"at": 14.5,
+"o": 0.5
+},
+{
+"kind": "pop",
+"at": 15.2,
+"o": 0.4
+},
+{
+"kind": "pop",
+"at": 16.0,
+"o": 0.4
+}
+]
+}
+]
+}
