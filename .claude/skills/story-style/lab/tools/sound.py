@@ -134,6 +134,11 @@ def tiles(y, G):  # G: dB per second and octave (45 Hz to 11 kHz), from tiles.py
     return o
 
 
+def split(y):  # four layers that add up to the whole: bass, low middle, high middle, treble (borders 150, 600, 2400 Hz)
+    X = np.fft.rfft(y); f = np.log2(np.fft.rfftfreq(len(y), 1 / SR) + 1); e = np.log2([150, 600, 2400]); up = [np.clip((f - q) / .3 + .5, 0, 1) for q in e]
+    return [np.fft.irfft(X * w, len(y)) for w in (1 - up[0], up[0] * (1 - up[1]), up[1] * (1 - up[2]), up[2])]
+
+
 def build(c):
     dur = c.get('dur', 24); n = int(dur * SR); t = tt(dur); g = np.ones(n)
     a, z = c.get('dip', [dur - 3.6, dur - 2]); g = 1 - c.get('hush', .55) * np.clip((t - a) / .25, 0, 1) * np.clip((z + .1 - t) / .2, 0, 1)  # hush before the loop
@@ -160,6 +165,8 @@ def build(c):
     s = np.cumsum(np.concatenate([[0], y[-4410:], y, y[:4410]]) ** 2); e = np.sqrt((s[8820:8820 + n] - s[:n]) / 8820) + 1e-4; q = (e / np.median(e)) ** -k; y = y * np.clip(q, .5, 2) * np.where((t > a) & (t < z), np.minimum(1, 1 / q), 1)
     rd = c.get('ride')  # one dB value per second, from tiles.py: the last hand on the fader, so loud and quiet seconds lie where they do in the reference
     if rd: y = y * 10 ** (np.interp(t, np.arange(len(rd)) + .5, rd) / 20)
+    if 'fine' in c:  # from fine.py: dB for four layers in every fifth of a second, so that swells and stops happen when they do in the reference
+        F = np.array(c['fine']); T = (np.arange(-1, len(F) + 1) + .5) * .2; y = sum(p * 10 ** (np.interp(t, T, np.concatenate([F[-1:, j], F[:, j], F[:1, j]])) / 20) for j, p in enumerate(split(y)))
     return wide(y, c.get('width', -3.))
 
 

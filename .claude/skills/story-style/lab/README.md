@@ -32,6 +32,7 @@ tools/quick.sh ID OUT.mp4                                # test film from 48 pic
 tools/fit_all.sh REF.mp4 ID 2.7,16.6 WORK_DIR            # writes src/fit/ID.json: smooth zoom and shift per act (cuts as in the film, "" for none). Last step, after all drawing
 tools/fast.sh ID WORK_DIR [REF.mp4]                    # judging copy: every 5th picture, sound and score, a fifth of the time. Correct on this, then draw the full film once
 tools/balance.sh OUT_DIR SILENT.mp4 cues/ID.json REF.mp4  # sound: mix, measure, correct, three rounds; run several films at the same time
+python3 tools/fine.py OURS.mp4 cues/ID.json REF.mp4  # after balance.sh: four layers in every fifth of a second; mix and fine three times, mix once more
 tools/finish.sh ID OUT [REF.mp4]                         # sound, side by side, loop and flicker checks in one go
 ```
 
