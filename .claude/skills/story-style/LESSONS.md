@@ -105,3 +105,7 @@ Add one line per lesson. Delete a line that proves wrong.
 | lips with torn edges | two solids joined with too small a blend for the mesh size | blend at least twice the mesh step |
 | a light shaft draws a circle on the window | the cone cuts through the window plane | start the shaft's brightness only in front of that plane |
 | a queued render stops half way | the background job reached its time limit while it waited | one script for the whole queue, with a long limit |
+| the music feels chopped, the reference feels soft | bass, drum and effects all start within 4 ms | count hits with `tools/strikes.py`; swell every sound in over 20-45 ms, only impacts, scissors and heartbeats may strike |
+| foam looks like plaster | even surface, straight walls beside the shaved strip, no hair in it | slope the edge down to the skin, a few soft diagonal folds, single hairs coming through |
+| hairs under the chin look like scribbles | they lie along the surface that faces away | on surfaces seen from below, stubble points at the viewer and is sparse |
+| signs in a yard look pasted on | they stand perfectly still | slow turn and lean of 1-3 degrees, a different phase for each |

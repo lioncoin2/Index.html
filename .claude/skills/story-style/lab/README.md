@@ -20,6 +20,7 @@ python3 tools/ab.py REF.mp4 ID SECOND out.png CROP       # one moment, big
 tools/beside.sh REF.mp4 OURS.mp4 out.mp4                 # film: ours left, original right. Study only, never publish
 python3 tools/score.py REF.mp4 OURS.mp4                  # colour and shape distance, the eight worst moments
 python3 tools/tone.py REF.mp4 OURS.mp4                   # sound: octave levels, stereo width, hush; copy the balance into the cue file as "eq"
+python3 tools/strikes.py REF.mp4 OURS.mp4                # sound: how many sudden hits; the references have 1 to 10
 python3 tools/bands.py REF.mp4 OURS.mp4                  # sound: share per band and level
 tools/finish.sh ID OUT [REF.mp4]                         # sound, side by side, loop and flicker checks in one go
 ```

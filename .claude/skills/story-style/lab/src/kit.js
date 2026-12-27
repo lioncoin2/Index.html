@@ -46,7 +46,7 @@ export const streakBump = () => once('streakBump', () => tex(256, 512, (u, v) =>
 
 export function bg(kind) { // radial gradient background
   const c = document.createElement('canvas'); c.width = 360; c.height = 318; const g = c.getContext('2d');
-  const G = { red: ['#9c382c', '#822b20', '#4e1711'], blue: ['#2a7db6', '#1c639a', '#0d3a63'] }[kind] || kind;
+  const G = { red: ['#9c382c', '#822b20', '#431310'], blue: ['#2a7db6', '#1c639a', '#0a3259'] }[kind] || kind;
   const r = g.createRadialGradient(205, 125, 10, 190, 140, 265); r.addColorStop(0, G[0]); r.addColorStop(.45, G[1]); r.addColorStop(1, G[2]);
   g.fillStyle = r; g.fillRect(0, 0, 360, 318); const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace; return t;
 }
