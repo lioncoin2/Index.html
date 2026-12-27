@@ -12,4 +12,4 @@ s01 a thought, then eighteen with names · s02 path from folder to folder · s03
 6. One, four, fifteen: one box is explained slowly (3.6 s), four stand in a row (3 s), then the bodies fade, the boxes fly into a grid and every one grows a tree of lines. The same thing gets smaller and more each time.
 7. Text that nobody has to read is made of small bars in two colours that change 7-9 times a second. With 2-3 changes the whole picture looked dead (movement .24 of the studied film; .7 after the change).
 8. A list being worked off: ticks come .7-1.2 s apart, in mixed order, the line of text slides out to the right as the circle turns green. It is never finished: three stay open.
-9. What the numbers still say against us: woven light has fewer tones and details (.67), line of light has harder edges, folders at the edge too crowded far right.
+9. What the numbers still say against us (final film, 93 of 108 inside .8-1.25): the path of light moves .47 of the studied film and has harder edges, store points .66, small bars .7; violet woven light has fewer tones (.63) but too much fine detail (1.5); colours of the whole piece a little weak (14 against 17).
