@@ -149,7 +149,11 @@ def build(c):
     b = bed(dur, c.get('bpm', 75), c.get('key', 0), c.get('tune', 1.), c.get('pulse', .5)); y = tone(shape(b / np.sqrt((b ** 2).mean()) * .15 * c.get('bed', 1) * g * duck + hit(fx) * 1.3 * c.get('fx', 1)), c.get('eq', {}))
     for a, z, lo, hi, db in c.get('bands', []): y = y + np.clip((t - a) / .4 + .5, 0, 1) * np.clip((z - t) / .4 + .5, 0, 1) * (10 ** (db / 20) - 1) * band(y, lo, hi, .12)  # [from, to, low Hz, high Hz, dB]
     if 'tiles' in c: y = tiles(y, np.array(c['tiles']))
-    k = c.get('even', .3)  # quiet moments come up, loud ones go down a little: the references breathe over 8 to 10 dB only
+    # no sub-bass outside the tense part: under 80 Hz all seven references are silent (-55 dB) before second 6 and after second 18; it comes in with the danger
+    on = np.zeros(n)
+    for a1, z1 in c.get('sub', [[6, 18]]): on = np.maximum(on, np.clip((t - a1) / .5 + .5, 0, 1) * np.clip((z1 - t) / .5 + .5, 0, 1))
+    X = np.fft.rfft(y); f = np.fft.rfftfreq(n, 1 / SR) + 1e-6; low = np.fft.irfft(X / (1 + (f / 97) ** 30), n); y = y - low * (1 - on)
+    k = c.get('even', .45)  # quiet moments come up, loud ones go down a little: the references breathe over 8 to 10 dB only
     s = np.cumsum(np.concatenate([[0], y[-4410:], y, y[:4410]]) ** 2); e = np.sqrt((s[8820:8820 + n] - s[:n]) / 8820) + 1e-4; q = (e / np.median(e)) ** -k; y = y * np.clip(q, .5, 2) * np.where((t > a) & (t < z), np.minimum(1, 1 / q), 1)
     return wide(y, c.get('width', -3.))
 
