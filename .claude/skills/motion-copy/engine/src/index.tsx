@@ -24,7 +24,9 @@ const show=(l:any,t:number,end:number)=>{let r:any={dx:0,dy:0,s:1,r:0,o:1,wide:1
  if(l.in){const k=go(t,l.in.at||0,l.in.d??.5,l.in.e||EASE[l.in.type]||'out');r.p=k;add((MOVE[l.in.type]||MOVE.fade)(k));if(t<(l.in.at||0))r.o=0}
  if(l.out){const k=1-go(t,l.out.at??end-.4,l.out.d??.4,'in');add((MOVE[l.out.type]||MOVE.fade)(k));if(k<=0)r.o=0}return r};
 /** life while standing still: never a frozen picture */
-const idle=(l:any,t:number)=>{const i=l.idle===undefined?{y:3,r:.6}:l.idle||{};const n=random(l.id||l.img||l.type||'x')*9,w=i.rate||1;return {x:(i.x||0)*Math.sin(t*1.1*w+n),y:(i.y||0)*Math.sin(t*1.7*w+n*2),r:(i.r||0)*Math.sin(t*1.3*w+n*3),s:1+(i.s||0)*Math.sin(t*2*w+n)}};
+// measured on R6 and R7: hover = small thing in the air, wild = body in a storm, stand = person on the ground
+const IDLES:any={hover:{x:1.8,y:5.5,r:1.2,rate:2.9},wild:{x:24,y:21,r:6,rate:2.6},stand:{x:2.8,y:3,r:1.2,rate:2.8}};
+const idle=(l:any,t:number)=>{const i=l.idle===undefined?{y:3,r:.6}:typeof l.idle==='string'?IDLES[l.idle]||{}:l.idle||{};const n=random(l.id||l.img||l.type||'x')*9,w=i.rate||1;return {x:(i.x||0)*Math.sin(t*1.1*w+n),y:(i.y||0)*Math.sin(t*1.7*w+n*2),r:(i.r||0)*Math.sin(t*1.3*w+n*3),s:1+(i.s||0)*Math.sin(t*2*w+n)}};
 const place=(l:any,t:number,end:number)=>{const b={x:l.x??640,y:l.y??360,s:l.s??1,r:l.r??0,o:l.o??1};const k=l.track?{...tracked(l.track,t),o:l.o??1}:keyed(l.keys,t,b);const a=show(l,t,end),i=idle(l,t);
  let sh=0;(l.hits||[]).forEach((h:any)=>{const u=t-h.at;if(u>0&&u<.6)sh+=Math.sin(u*60)*(h.px||10)*(1-u/.6)});
  return {x:k.x+a.dx+i.x+sh,y:k.y+a.dy+i.y,s:k.s*a.s*i.s,r:k.r+a.r+i.r,o:k.o*a.o,wide:a.wide,p:a.p}};

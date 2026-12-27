@@ -20,7 +20,7 @@ Write the form into `NOTES.md`. It decides speed, music level and share of light
 7. **Way out.** Join by meaning: `through` = go inside, `portal` = another place at once, `bolt` = torn in two, `fade` = time, `whip` = jump, `slant` = next chapter.
 
 ## Rhythm of a whole film
-Shots: middle 3.5-5 s, scenes 5-14 s. Never the same recipe twice in a row; a recipe that returns on purpose (graph, map, three equal scenes) returns to the same place. Dark, dark, dark, light. Feeling changes every 20-30 s. The villain is rationed. `tools/recipe.py plan FILM` shows the row of jobs, recipes and worlds: read it as a sentence; three times the same job in a row is a list, not a story.
+Shots: half of all between 2.2 and 7 s, middle 4.1 (570 shots; the length by kind is in the camera table of `MOVES.md`), scenes 5-14 s. Something sudden every 7-15 s. Never the same recipe twice in a row; a recipe that returns on purpose (graph, map, three equal scenes) returns to the same place. Dark, dark, dark, light. Feeling changes every 20-30 s. The villain is rationed. `tools/recipe.py plan FILM` shows the row of jobs, recipes and worlds: read it as a sentence; three times the same job in a row is a list, not a story.
 
 ## Two gates, both needed
 **Numbers:** `tools/style.py check FILM video.mp4`. The whole film must be as rich, dark and lively as the studied films (R1-R7; learned again after R7: the early weak film is still refused, three rows below); the lines per scene say what to change. What it can and cannot do was tested: it refuses our early "too simple" films and lets the rebuilt scenes through, but it cannot see whether a thing is well drawn or whether the story is understood.

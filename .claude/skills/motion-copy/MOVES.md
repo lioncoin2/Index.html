@@ -122,11 +122,59 @@ Tracks (`library/tracks/r5.json`): `r5.person-floats.body` 4.4 s, body hangs in 
 
 **How this film is drawn (seen at 1080p)**: no outlines; every part has one soft gradient from its own colour into the colour of the room (legs fade into violet, hands into red), that is what makes a flat figure sit in the light. One rim or cheek takes the colour of the lamp. Eyes are large, white and never empty: a cut-out shine, looking at the thing. Hands have four fingers, thick and round. Near sheets are plain dark and a little blurred, far ones have a drawing on them. Gradients are smooth, edges sharp, no texture except in the picture inside the picture.
 
-## From R6 and R7 (1080p; times read from strips of 10-30 frames a second, not tracked: all G)
+## From R6 and R7 (1080p; px of the 1280x720 stage)
+**Measured frame by frame** (`library/tracks/r6.json`, `r7.json`; the cross of every track was looked at in 12 pictures). "Sway" is what is left when the slow way of the thing is taken out, full height from top to bottom.
+
+| how a thing keeps alive (M) | sway | tilt | one round | engine |
+|---|---|---|---|---|
+| small creature hovering (20 tracks) | up and down 9 px, big ones 15-20; sideways only 4 | 2-3 degrees | 1.2-1.4 s, never the same twice | `idle:"hover"` or track `r6.golden-hop.small`, `r6.small-hops.small`, `r6.two-hover.left` |
+| person standing, talking (13) | 6 px each way, 15 when turning to somebody | 2-4, 7-10 to look at a sheet | 1.4-1.6 s | `idle:"stand"`, `r7.talk-stand.person`, `r6.two-read.left` |
+| body in a storm | 40-75 px both ways | up to 25 | 1.3-1.6 s | `idle:"wild"`, `r7.dive.person`, `r7.shaken-in-wind.person` |
+| body in pain | 27-48 px, short and hard | 7 | .4-.9 s | `r7.pain-tremble.body`, `.body-2`, `.head` |
+| body torn in a whirl | 15 px sideways, 8 up | 0 | .4 s | `r7.torn-in-whirl.person` |
+| fall seen from far, glide | 1 px: nothing sways, only the way counts | under 1 | - | `r7.head-first-fall.person`, `r7.slow-glide.person` |
+
+Our old standing drift (6 px, 3.7 s a round) was three times too slow for a small creature; that is why ours looked asleep.
+
+| single moves (M) | numbers | track |
+|---|---|---|
+| Two dive through the picture | both sway against each other; for 3.4 s nearly in place, then a jump of 80-140 px in .2 s | `r7.dive.person`, `.helper` |
+| Grabs in the fall | upper one comes down 284 px in 1.4 s and passes 180 px over to the other, tilt 22 -> 8; the lower hardly gives way | `r7.grab-in-fall.*` |
+| Holds up a microphone | never holds it still: up 70 px in .6, stands .6, swings 140 px to the side and leans 14 in 1.1, back and 210 down in .9, out again 160 px with 16 degrees in .9, then sinks away | `r7.holds-up-microphone.hand` |
+| Floats from lying to upright | 450 px right and 80 down in 9.4 s without one stop, grows .8 -> 1.5 (camera) | `r7.drifts-from-flat-to-upright.head` |
+| Big one passes the camera | 200 -> 985 px in 3 s, last .3 s at 1200 px a second | `r7.big-one-passes-camera.helper` |
+| Falls to the border | sinks away in 7.7 s: size 1.2 -> .54, 220 px up the picture | `r7.falls-to-border.person` |
+| Head first | turned 165 and 180 degrees, get smaller 1.07 -> .75 in 4.2 s | `r7.head-first-fall.*` |
+| Shows a stone | hand nearly still for 9.8 s, camera comes in x1.34; the face looks over twice (50 px, 5 degrees), the round is 3.3 s | `r7.shows-stone.*` |
+| Machine lifts its head | comes down into the picture 280 px in 3.6 s while the camera nears x1.45, tilt 0 -> -10 | `r6.machine-lifts-head.head`, `.machine-comes-near.head` |
+| Talking mask | bobs 20 px up and down, one round 1.3 s, for as long as letters come; tilt stands at 12 | `r6.mask-talks.mask` |
+| Big judge | sinks and rises 15-20 px, moves over 170 px and shrinks to .83 in 1 s when the small one comes; another time it comes down on them: x.9 -> 1.8 in .5 s, last bit in .3, then only hovers | `r6.big-judge.judge`, `r6.judge-leans-in.judge` |
+| Look through a slit | pupil stands 1.0 s, creeps, then across 435 px in .3 s (2300 px a second at its fastest), stands | `r6.look-through-slit.pupil` |
+| Lands after a wide throw | cup comes in from the side 120 px, brakes in .4, then only the eye moves | `r6.cup-turns-angry.cup` |
+| Reads, then decides | leans 12 degrees to the first text in .4 s and comes back slowly over 2 s; 4.4 s later a hop with x1.1 and -18 to the other text, back in .8 | `r6.reads-then-decides.body` |
+| Laughs | up and down 9-11 px each .9-1.0 s, tilt 3-5 | `r6.laughing-face.face` |
+| Two clink glasses | bottle first dips back .5 s (tilt -18 -> -23), then 150 px to the other and upright in .7, touches, swings back 11 degrees, comes forward a little once more; heads move only with the camera | `r6.toast.*` |
+| Boat | tilt 13 stays, rocks 13 px and 3 degrees each .7 s, drives 440 px in 3.1 s | `r6.boat-rides.boat` |
+| Big one reaches out of a frame | head 240 px left and 130 down in 3.5 s, tilt 11 -> -20, slow in and out | `r6.arm-reaches-out.head` |
+| Lamp searches | swings 20 degrees in 1.7 s, the light sweeps with it | `r6.searching-beam.one` |
+| Speaker | walks 390 px across the stage in 2.2 s, quick at first and slower and slower, then arm work with 2-6 degrees of body | `r6.speaker-on-stage.man` |
+
+**Faces (M, brow, eye white and mouth found by colour in each frame, `tools/track_color.py`):**
+
+| what the face does | numbers |
+|---|---|
+| Blink | 9 frames = .3 s: open part 100, 84, 60, 24, shut one frame, 24, 60, 83, 100 of 100. 2.2 s to the next. It comes just before the look or the mood changes, never in the middle of one |
+| Mood turns (worried -> suspicious) | blink; .15 s after it one brow alone turns from -25 to +3 degrees in .27 s, middle part fastest, no overshoot; the other brow sinks 5 px. Two unequal brows are the whole expression |
+| Shock | in this order: lids tear open x1.3 in .2 s; .07 s later the brows fly up 45 px of 480 in .27 s; mouth opens .2 s after the lids; .4 s later one blink. Eye open is 85 px high, before the shock 62, squinting against light 30 |
+| Eyes looking away | head and brows go with them slowly: brows lean 8 degrees more in 1.2 s, eye whites get slanted, the pupil sits at the rim |
+| Squint in strong light | eye stays a slit for 2.6 s (read by eye); .6 s after the hand covers the lamp it opens to 59 px, in .3 s |
+
+**Lightning (M, light and length read on each frame):** the main stem stands in full length from one frame to the next; its first arm .07 s later, side arms .1-.3 s, the tip then creeps on 2-3 px a frame. Stands .6-.8 s, goes in .1-.25 with the whole bolt paling at once. The next stands .3 s later at the same root with other arms; 3 roots lit at once, 4 at most. The shaft of light behind is there .3 s before the bolt and stays after it.
+**Bolt in slow time (M):** 6.6 s in all. The tip runs 290 px in the first .5 s, 390 at 1.5, then stands almost 2.5 s while the arms fill; second run 435 -> 750 from 3.9 to 6.6 s, then it stops. Light of the picture 1 -> 20 in 1.5 s, 30 at 4, 53 at 6 (of 255).
+
+**Read by eye from strips of 10-30 frames a second (all G):**
 | move | how it goes | engine |
 |---|---|---|
-| Bolt | grows in .13 s from the root, arms at the same time; stands .55 with small flicker, goes in .25; the next one before the last is gone: 2-3 stand at once; the light behind jumps with it | `storm` strikes |
-| Bolt in slow time | the same root again every .5 s, each time 40-50 px longer, whole scene 6 s | `storm`, twelve strikes at one x y |
 | Fall into marble | small figures over haze; the border rises 500 px in 3 s and tilts; hard cut into the deep; figures shoot in .45 s from the top edge to their place, then brake; behind them a trail of balls that goes from white-cyan over yellow to pink in 1.5 s and stays behind when they slow down | `flow` edgeKeys, `pod` hotAt hotEnd fat |
 | Folds of marble | never stop, never repeat: 1.4-1.7 folds pass a point in a second near the border, .4 as background of a title | `flow` speed |
 | Way on the map | dots run inwards at even speed for 7 s, ring closes round the end, words "we are here" beside it; the map itself turns .7 degrees a second | `strata` way here drift |
@@ -141,3 +189,23 @@ Tracks (`library/tracks/r5.json`): `r5.person-floats.body` 4.4 s, body hangs in 
 | Store turns | single things turn first, one every .5 s; then frame, beams, crowd, all within .6 s | `store` badAt badD |
 | Thought | halves slide apart .5, light branches jump out .2, letters 20 a second, everything else is still | `thought` |
 | Place is hit | flickers three times in .4 s, turns bright, ragged red edge pops, squares rise, name comes .4 s later | `islands` hitList, `label` |
+
+## The camera, over all 570 shots of the seven films (`tools/shots.py numbers [TAG]`; M)
+A shot stands in only 22 of 100. It goes in (30) or back (35), usually with a slide (49), 2.7% of size a second. The way is nearly even with soft ends: 17% done after a fifth of the shot, 39, 65, 85 (202 shots). Shots begin hard 58, fast 14, slow 27.
+
+| the shot is... | seconds (half of all) | camera | note |
+|---|---|---|---|
+| size, distance (`scale`) | 3.3-10.4 | back 65 of 100, never stands, 4.4% a second | the thing gets small in front of our eyes |
+| something becomes many (`multiply`) | 3.4-8.4 | back 66, never stands | one film |
+| reveal | 2.6-9.6 | back 63 | what was hidden enters from the edge |
+| row of panels or a grid | 1.8-7.6 | back 55-63 | the camera makes room for the next one |
+| how it works (`mechanism`) | 4.2-10.4 | back 44, in 31, slow | |
+| feeling, close to a person | 2.0-5.9 | in 42-53 | comes nearer to the hard sentence |
+| title | 1.6-3.8 | in 73 | |
+| own words on the screen | 2.2-7.5 | in 48 | |
+| number, comparison | 4.2-11.6 | stands 26-28 or creeps | the eye must read |
+| holding still on purpose (`hold`) | 5.4-16.3 | stands 33 | change .8, the calmest shots |
+| way (`travel`) | 2.4-9.5 | slides 48 px a second | |
+| years (`history`) | 1.0-3.7 | stands 43 | change 4.4: hard cuts do the work, light pictures |
+| attack | 2.1-6.3 | in 40 | change 2.8, twice the middle |
+| victory | 2.5-6.0 | stands 33 | begins hard only 45 |

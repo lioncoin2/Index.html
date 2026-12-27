@@ -3,7 +3,7 @@ shots.py measure VIDEO rN OUT_DIR [--range=0-291,371-755] [--at=12.4,30.1] [--no
    --at: cuts the measure missed (seconds), --not: cuts that are none
 shots.py save OUT_DIR/rN.json NOTES.txt        notes, one line per shot: "12.40 | what is seen | how it moves | tags"  -> library/shots/rN.json. Refused while a shot has no note.
 shots.py find WORD [WORD..]                    shots of all films whose note has every word
-shots.py numbers                               camera, length and joins over all films
+shots.py numbers [TAG..]                       camera, length and joins over all films, or of the shots with these tags
 Per shot: t, d (seconds), join (how it begins: hard, fast, slow), cam {zoom: size at the end / start, x y: px on the 1280 stage, turn: degrees, sure: share of the frame pairs where a camera could be read,
 path: [t zoom x y turn] each .5 s}, beat: movement each .1 s as a digit (0 nothing, 1 .3, 2 .7, 3 1.4, 4 2.6, 5 4.5, 6 7, 7 11, 8 18, 9 30 mean change of a pixel a frame), hits: seconds of sudden peaks, light [start end], colors."""
 import sys,os,json,glob,math,re,subprocess as sp
@@ -116,9 +116,10 @@ def find(W):
     R=[(f,s) for f,s in allshots() if all(w.lower() in (s['see']+' '+s['move']+' '+' '.join(s['tags'])).lower() for w in W)]
     for f,s in R: c=s['cam']; print(f"{f} {s['t']:7.2f} {s['d']:4.1f}s {s['join']:5} zoom {c['zoom']:.2f} x {c['x']} y {c['y']} | {s['see']} | {s['move']} | {' '.join(s['tags'])}")
     print(len(R),'shots')
-def numbers():
+def numbers(tags=()):
     import numpy as np
-    A=allshots()
+    A=[(f,s) for f,s in allshots() if set(tags)<=set(s['tags'])]
+    if not A: sys.exit('no shot with '+' '.join(tags))
     for f in sorted({f for f,_ in A})+['all']:
         S=[s for g,s in A if f in(g,'all')]; D=np.array([s['d'] for s in S]); G=[s for s in S if s['cam']['sure']>=.6 and s['d']>=1]
         v=[abs(math.log(s['cam']['zoom']))/s['d']*100 for s in G]; p=[math.hypot(s['cam']['x'],s['cam']['y'])/s['d'] for s in G]; st=[a<.6 and b<8 for a,b in zip(v,p)]; z=[x for x,s in zip(v,G) if x>=.6]
@@ -128,4 +129,4 @@ if __name__=='__main__':
     if c=='measure': measure(a[1],a[2],a[3])
     elif c=='save': save(a[1],a[2])
     elif c=='find': find(a[1:])
-    else: numbers()
+    else: numbers(a[1:])
