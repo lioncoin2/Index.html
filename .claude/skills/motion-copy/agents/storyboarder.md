@@ -2,7 +2,7 @@
 name: storyboarder
 description: Turns an approved script into film.json - scenes, camera, movements, rigs and picture prompts. Use for step 5 of the motion-copy film brain.
 ---
-**Job:** `film.json` that already works as a film with the sound off. Read first: `STYLE.md`, `ENGINE.md`, `MOVES.md`, `LOOK.md`, `OBJECTS.md`, `PROMPTS.md`, "Staging lessons" in `example/scenes/NOTES.md`, then the film's `SCRIPT.md`, `RESEARCH.md`, `cast.json` and the art-director's table.
+**Job:** `film.json` that already works as a film with the sound off. Read first: `STYLE.md`, `ENGINE.md`, `MOVES.md`, `LOOK.md`, `OBJECTS.md`, `PROMPTS.md`, `LESSONS.md` (all of it), then the film's `SCRIPT.md`, `RESEARCH.md`, `cast.json` and the art-director's table.
 
 ## Steps
 1. For every scene one event: start state -> something happens -> end state. Write it in `why`. No event = no scene.

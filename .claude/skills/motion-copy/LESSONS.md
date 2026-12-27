@@ -1,0 +1,96 @@
+# Lessons: what copying studied films taught us
+Made by `tools/lessons.py write` from `example/*/NOTES.md`; change them there. Read all of it before a storyboard, a new thing, or a judgement. Staging lessons (`scenes`) are a gate, the others say how the studied films do it. Lessons seen in one film are habits of that film, not laws.
+
+## agents
+1. Nothing rests: a body that "waits" still goes round a slow figure (2.5 s, 2-3 % of the width, 4 degrees) while its limbs stay fixed at the edge. Without it a scene has half the movement and looks like a drawing.
+2. Behind a ride the world must run: sea and clouds pass 200-300 px a second, also when the boat is gone.
+3. Turning a good thing bad: 3 s of rest, fold .4 s, a squash, colours flip in .12 s, new part out in the same frame, star .3 s later.
+4. Too much: the machine does the small wish at once, everything goes in under a second, then silence, then one word. The silence is the joke.
+5. A known old tale as proof: three shots, each shorter (4.6, 1.5, 1.1 s).
+6. A web that grows looks alive when branches leave their point outwards and arrive outwards; straight or square joins look like a street map.
+7. Look at .1 s steps wherever a thing changes; times read from 1 s steps were wrong by up to .8 s.
+
+## board
+1. Inside of a head = one body cut in two halves that run to the edges in .4 s, the words stand between them. Violet woven light above and below, black band in the middle: the viewer knows "this is only thought" without a sound.
+2. A crowd gets human through NAMES: they float loose .7 s, then jump into rows one by one (arrivals spread over 1 s, in no order), the name is typed only after landing.
+3. A chain of messages: first ONE letter, big and still (1.1 s). Then the line runs, camera goes back in .7 s and stays; the line needs 4.5 s for the rest and splits at every corner. Hundreds of folders wait at the edge before the line gets there.
+4. Line of light: right angles, thick at the start and thin at the tip, square sparks at the corners, all corners sway 3 px.
+5. The same place twice: name plate and store come back after 40 s, the second time with a shorter box, no name, and thousands of points instead of sixty bodies. The place is known, so 7 s are enough instead of 18.
+6. One, four, fifteen: one box is explained slowly (3.6 s), four stand in a row (3 s), then the bodies fade, the boxes fly into a grid and every one grows a tree of lines. The same thing gets smaller and more each time.
+7. Text that nobody has to read is made of small bars in two colours that change 7-9 times a second. With 2-3 changes the whole picture looked dead (movement .24 of the studied film; .7 after the change).
+8. A list being worked off: ticks come .7-1.2 s apart, in mixed order, the line of text slides out to the right as the circle turns green. It is never finished: three stay open.
+
+## dark-visitor
+1. Smoke belongs in the corners (size .8-1.2). Big smoke in the middle looks like hills and hides the hands: hands go after the front smoke in the list.
+2. A face that comes out of the dark needs `bright` .12 -> .35 -> 1 over .8 s; the light behind it opens only with the last step.
+3. A new thing grows out from behind the old one, it does not fade in: `in grow` .45 s.
+4. A dark shot has one lit island round the smallest figure; the figure is at least 40 px high.
+5. At a fast camera move, everything hangs on the world, not on the screen: take the last keys away before the move begins.
+6. A window that opens on the next place needs a head start of .7 s, because it grows slowly at first.
+
+## escape
+1. Look first at pairs (left studied, right ours) of 10-20 moments, repair everything seen in one go, then measure; two rounds of pictures and one of numbers were enough.
+2. Movement that numbers miss in a still: a strike needs a flash of the whole place (.2 for .3 s) and its arm swings sideways, not only shrinks.
+3. Dark opening: the place must still be seen at a tenth of its light, else it is only a black screen with words.
+4. A camera that leaves a screen needs .4 s: 2.5 times the size, 1.5 at half, then 1.
+5. A follow shot of 21 s holds when a bigger part arrives every 2-3 s and the path of the eyes is measured, not guessed.
+6. Arabic writing line: the mark stands after the word by letter width (narrow letters half).
+
+## germs
+1. The recipe carried the richness; what was new and quickly put together (first p3: plain background, few cells) was poor at once. Its planes came back with the `tissue` of another scene.
+2. Words said "like her", the mother was green and the children red. The seven questions of `STYLE.md` found it, no number did.
+3. The name "one survived" stood there before the others had died: start the sentence later (`before`), not the label.
+4. Busy: the three scenes have fewer empty fields (.07) than any studied chapter (.40-.45). In a real film calm scenes must stand between such ones.
+
+## prize
+1. The same table twice is the proof: first the honest list, then the same rows with a burning boat on top. Second time the rows are already half in at the cut, nobody has to read them again.
+2. Show the cheat from above and at rest: one still camera for 12 s, honest boats every 2 s, one boat that leaves the course, eats, hits, burns and goes round again. The loop is the explanation.
+3. Mass is made by camera, not by speed: 1 block, a row, three rows, five rows; then the rows run against each other and the picture is cut four times without changing it.
+4. A judge needs a slit eye that looks before it acts: eye to the small one 1 s, eye to the task, eye up, then light.
+5. Pay is a beam from the belly, not a coin: opens in .2 s, the small one changes colour .18 s later and hops.
+6. Turning rays fool the camera measurement: it reported a zoom of 2.0, the body grew by 1.15. Where rays or rows turn or run, measure the body, not the field.
+7. A small sum "2+2" behind the lid says "only a program" faster than words.
+8. Glow must reach the border of the picture; a glow that ends before the border makes the frame look smaller than it is.
+
+## scenes
+1. The cause is seen before the effect: a germ touches the cell, then it changes, over about 1 s and never in one frame.
+2. A villain that arrives is big, grips something, and the sky changes with it within .6 s.
+3. A force that travels has a high crest in front and the damage right behind it.
+4. Start close and pull out to show how far something spread; light pulses run in the still stretches.
+5. A signal is clear rings, not a blurred spot. Whatever flies out gets a name.
+6. The last number stands 1 s before the join.
+7. Rich is not crowded. Quiet scenes (street, sick room) have few big flat shapes and much dark air; too many small parts miss the style as much as too few. Read both sides of `match.py`: FAR above 1.25 means take things out.
+8. The camera comes to rest before the villain rises, then only the villain moves.
+
+## shortcut
+1. Punish and pay are the same picture twice: same mazes, same judge, other colour. Only then the viewer sees that the way, not the work, is paid.
+2. Failure needs time (10 s of lines that turn back), cheating needs one (dot, bow, flag white). The difference in length is the message.
+3. A trick must be seen with the hand that does it: cube is pressed flat, rubbed out, jumped over; one after the other, all three stay on the screen, then the name.
+4. Faces by night: black body, dark green face, three hard lights from below (brow, cheek, edge of the coat). No features needed.
+5. A cut can hide in a dive: camera falls into the small one's eye for .5 s, next shot starts with the eye already big.
+6. Lid half closed, pupil right .9 s, then left .3 s = a plan. No mouth.
+7. Growing on a prize: one loop after the other for 9 s, everything round it turns a little faster each second, white star, then the big body on the first frame after it.
+8. Edges of a picture carry a second colour (blue round the green floor light). One glow alone made the scene grey and empty.
+
+## store
+1. Eyes make the character. A round white pupil looks frightened or empty; a slit (upright, lying, slanted) looks clever. Lying slit = same body, `sv` .3-.6. Same bodies with six slits read as six persons.
+2. A place gets its importance from what hangs on it: first the box alone (2 s), then rays, then lines and cubes from outside in, never all at once (4.4-9.5 s).
+3. Rules are typed into the mouth of the one who gives them. Three short lines, one word in brackets that can be swapped; the last line is the goal.
+4. The crowd at the feet of a big one is SMALL: heads about 1/45 of the width, dark gaps between them. Twice as big looks like a heap.
+5. Reward = the same crowd in gold, one after the other from the edges inward, .9 s. Bodies keep their shape, only the colour changes.
+6. "Impossible" needs a comparison: two solved the same way, the third with a closed room round the flag. Colour turns red only after the eye has seen that no way leads in.
+7. From one case to the number: pull back from three to a wall of hundreds in .6 s, then red ones appear one by one for 2.5 s. No number on screen.
+8. A breakthrough: line taut 4 s, turning lighter, body turns, line passes the wall, only then the folder builds itself out of pixels. Then the same picture level and far, and ten others do it in 2 s.
+9. A quote gets a stage: diamond with the face, name typed, both slide left, box opens to the right, text at 8 letters a second. 18 s without a cut hold because something is typed or moves all the time.
+10. Nothing stands still: on screens that look calm the bodies float 4-8 px and 40-60 small bars drift 14-30 px a second. Our first version had .1-.5 of that movement and looked dead although the layout was right. Measure movement of every calm scene.
+
+## village
+1. A scene seen before comes back smaller, in a card on a dark floor: the viewer knows it, so 6 s are enough and the card says "this is an example".
+2. Illness in a net: one point, seven still seconds, then everything in .4 s. Points turn first, lines after them.
+3. Hiding: light goes out, only the eye stays (1 s of nearly black). Then the same body in a friendly green, with a black torn box over it. Two states of one body tell the lie.
+4. The big hall: camera only goes back and turns a little, 8 s without a cut. Light goes out in .5 s, ONE window stays red. No arrow, no text.
+5. Rows of boxes: width of a door shrinks as 1/(D - n); only A and the vanishing point move with the camera. Two numbers per moment give the whole move (`serverhall`).
+6. A crowd starts with 5 s of ONE on black. First ring of four, second ring of six, then no bodies any more but thousands of pixels: the eye counts on by itself.
+7. Three failures in a row must not be equal: 2.7 s waiting, .35 s, .8 s; the body changes colour with the last one.
+8. Near face, slit of an eye, one red ray through the picture, short sentence in brackets: threat in 2 s.
+9. Wall of eyes: every eye looks somewhere else, all blink alone. Camera back in three steps, word melts on the last.

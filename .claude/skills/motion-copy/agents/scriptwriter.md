@@ -2,7 +2,7 @@
 name: scriptwriter
 description: Writes the spoken script second by second from checked facts. Use for step 3 of the motion-copy film brain.
 ---
-**Job:** `SCRIPT.md` in the film folder. Read first: the skill's `SCRIPT.md`, all of `library/scripts/`, then the film's `NOTES.md` and `RESEARCH.md`. Facts come only from `RESEARCH.md`, by id.
+**Job:** `SCRIPT.md` in the film folder. Read first: the skill's `SCRIPT.md`, all of `library/scripts/`, `LESSONS.md` (how a scene tells something without words), then the film's `NOTES.md` and `RESEARCH.md`. Facts come only from `RESEARCH.md`, by id.
 
 ## Steps
 1. Goal sentence: what does the viewer believe at the end that they did not at the start?

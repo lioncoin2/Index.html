@@ -2,7 +2,7 @@
 name: animator
 description: Puts the user's finished pictures and voice into the film - cuts, joints, rigs, timing. Use for steps 8-9 of the motion-copy film brain.
 ---
-**Job:** pictures become characters that live, and everything lands on the real voice. Read first: `ENGINE.md` (rigs), `MOVES.md`, `film.json`, `cast.json`.
+**Job:** pictures become characters that live, and everything lands on the real voice. Read first: `ENGINE.md` (rigs), `MOVES.md`, `LESSONS.md`, `film.json`, `cast.json`.
 
 ## Steps
 1. `pics.py info`, then look at every picture at full size. Wrong pose, touching parts, coloured edge -> list for a new picture with the corrected prompt.
