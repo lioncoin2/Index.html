@@ -121,3 +121,17 @@ Add one line per lesson. Delete a line that proves wrong.
 | moving the whole picture up spoils the perspective | the camera was moved | shift the image in the projection matrix (`elements[9]`), set to a fixed value, never added per frame |
 | a liquid glow burns out to white | wide streams with added light | colour by thickness: violet edge, blue middle, white only in the core |
 | lower jaw becomes a V | chin solid narrower than the jaw with a wide blend | chin about two thirds of the jaw width, jaw corners as own solids at mouth height |
+| short stubble looks like a field of spikes | a whole hair scaled down keeps its thickness and bend | give stubs their own small dot shape; hide the long hair below a tenth of its length |
+| one part sits right in one second and wrong in another | it was moved after checking a single time | compare at two times first: if it stays while the skin moves, the camera height is wrong, not the part |
+| a swelling pops up out of nothing | redness and head arrive together | redness first, the head about half a second later, both fade slowly |
+| light blue water over pink tissue turns grey | pale colour mixed with the pink behind it | a deeper, more saturated blue, one bright line at the surface, a few glints |
+| the next shot contradicts the last one | the liquid had drained away before the cut | check the state on both sides of every cut |
+| a side face does not match although every part was moved | the parts were guessed one by one | read the outline of the reference as a list of points, turn it into scene units, and build the profile from it |
+| white cells look like stars or footballs | creases came from a flat texture that meets at the poles | crumple the ball itself with folds made from the solid |
+| a counter runs like a stopwatch | the number follows the clock | step it once per item that arrives |
+| a grown part shows a straight seam on the face | it had its own material and its box edge lay above the skin | share the skin's material, and sink the patch slightly below the skin away from the growth |
+| a nose looks like a clown's ball with two handles | tip and wings too far apart with a small blend | overlap wings and tip, blend about as wide as the wing's radius |
+| nostril hairs stick out like straws | thick, spread sideways | thin, tapering, nearly parallel, hanging down; more of them |
+| drum hits feel early | the cue was set before the measured time to allow for the attack | a hit with a 1 ms attack belongs exactly on the measured time |
+| the heartbeat sounds like a drum | one hard hit | two soft thumps below 150 Hz, 0.2 s apart |
+| the tone fits over the whole film but not in one part | one tone curve for 24 seconds | `"bands": [[from, to, low, high, dB]]` in the cues corrects a stretch of time |
