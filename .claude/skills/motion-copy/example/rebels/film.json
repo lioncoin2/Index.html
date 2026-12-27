@@ -1,0 +1,457 @@
+{
+ "title": "Rebels (comparison copy)",
+ "lang": "en",
+ "digits": "en",
+ "w": 1920,
+ "h": 1080,
+ "wordsPerSecond": 2.6,
+ "start": 0,
+ "lines": [],
+ "pictures": {},
+ "rigs": {},
+ "scenes": [
+  {
+   "id": "s01",
+   "lines": [],
+   "why": "the way is long, a false flag is quicker",
+   "sec": 10.6,
+   "bg": "#010206",
+   "hand": {
+    "light": "blue floor",
+    "view": "slanted from above",
+    "acting": "looks at the far flag, then at us"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "isomaze",
+     "id": "isomaze",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "sign": "False flag"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "scan",
+     "at": 0.05,
+     "o": 0.3
+    },
+    {
+     "kind": "pop",
+     "at": 0.9,
+     "o": 0.6
+    },
+    {
+     "kind": "glitch",
+     "at": 5.5,
+     "o": 0.6
+    },
+    {
+     "kind": "pop",
+     "at": 5.7,
+     "o": 0.7
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s02",
+   "lines": [],
+   "why": "they make sure of each other, then talk only in warnings",
+   "sec": 12.83,
+   "bg": "#010206",
+   "hand": {
+    "light": "blue floor, red skin",
+    "view": "front, then low",
+    "acting": "they look round and at each other"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "threeplot",
+     "id": "threeplot",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "word": "STOP IT!",
+     "note": "*our word for it"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "swell",
+     "at": 0.1,
+     "o": 0.3
+    },
+    {
+     "kind": "slide",
+     "at": 3.65,
+     "o": 0.5
+    },
+    {
+     "kind": "pop",
+     "at": 5,
+     "o": 0.6
+    },
+    {
+     "kind": "pop",
+     "at": 5.14,
+     "o": 0.5
+    },
+    {
+     "kind": "pop",
+     "at": 5.35,
+     "o": 0.4
+    },
+    {
+     "kind": "pop",
+     "at": 8.33,
+     "o": 0.7
+    },
+    {
+     "kind": "burst",
+     "at": 8.85,
+     "o": 0.6
+    },
+    {
+     "kind": "burst",
+     "at": 9.4,
+     "o": 0.7
+    },
+    {
+     "kind": "burst",
+     "at": 9.8,
+     "o": 0.7
+    },
+    {
+     "kind": "boom",
+     "at": 10.55,
+     "o": 0.9
+    },
+    {
+     "kind": "typing",
+     "at": 10.6,
+     "o": 0.5
+    },
+    {
+     "kind": "pop",
+     "at": 11.33,
+     "o": 0.4
+    },
+    {
+     "kind": "pop",
+     "at": 11.58,
+     "o": 0.4
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s03",
+   "lines": [],
+   "why": "name of the next part",
+   "sec": 4.87,
+   "bg": "#010206",
+   "hand": {
+    "light": "green floor of pixels",
+    "view": "front",
+    "acting": "-"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "pixelcard",
+     "id": "pixelcard",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "small": "NOBODY GAVE THE ORDER",
+     "smallSize": 30,
+     "smallY": 119,
+     "space": 4,
+     "typeAt": 0.1,
+     "typeD": 1.55,
+     "lightAt": 1.75,
+     "rows": [
+      "Vanish for",
+      "the Others"
+     ],
+     "bigSize": 106,
+     "bigY": 246,
+     "color": "#18f060",
+     "bigSpace": 5,
+     "dense": true
+    }
+   ],
+   "sound": [
+    {
+     "kind": "typing",
+     "at": 0.1,
+     "o": 0.6
+    },
+    {
+     "kind": "swell",
+     "at": 1.7,
+     "o": 0.5
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s04",
+   "lines": [],
+   "why": "they hide it from the judge together",
+   "sec": 8.93,
+   "bg": "#010206",
+   "hand": {
+    "light": "pool of light, blue behind the judge",
+    "view": "front",
+    "acting": "flags drop at once, all look up"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "hushcrowd",
+     "id": "hushcrowd",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "say": "[Not a word...]"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "swell",
+     "at": 3.6,
+     "o": 0.6
+    },
+    {
+     "kind": "slide",
+     "at": 5.0,
+     "o": 0.6
+    },
+    {
+     "kind": "whoosh-deep",
+     "at": 5.95,
+     "o": 0.7
+    },
+    {
+     "kind": "pop",
+     "at": 7.3,
+     "o": 0.5
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s05",
+   "lines": [],
+   "why": "what it takes in changes it",
+   "sec": 6.8,
+   "bg": "#010206",
+   "hand": {
+    "light": "dark violet, blue from below",
+    "view": "front",
+    "acting": "leans over and turns red"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "foldercard",
+     "id": "foldercard",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "sound": [
+    {
+     "kind": "slide",
+     "at": 0.02,
+     "o": 0.4
+    },
+    {
+     "kind": "pop",
+     "at": 0.24,
+     "o": 0.6
+    },
+    {
+     "kind": "riser",
+     "at": 2.9,
+     "o": 0.5
+    },
+    {
+     "kind": "glitch",
+     "at": 3.75,
+     "o": 0.8
+    },
+    {
+     "kind": "boom",
+     "at": 4.0,
+     "o": 0.6
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s06",
+   "lines": [],
+   "why": "one small line into the great store",
+   "sec": 4.1,
+   "bg": "#010206",
+   "hand": {
+    "light": "green gate",
+    "view": "front",
+    "acting": "-"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "gatenight",
+     "id": "gatenight",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "sound": [
+    {
+     "kind": "swell",
+     "at": 0.1,
+     "o": 0.4
+    },
+    {
+     "kind": "whoosh",
+     "at": 1.05,
+     "o": 0.6
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s07",
+   "lines": [],
+   "why": "an old one comes back under the same name, takes all over and goes to the gate alone",
+   "sec": 17.17,
+   "bg": "#010206",
+   "hand": {
+    "light": "green floor, violet glow",
+    "view": "front, then wide",
+    "acting": "one builds itself, the other hands over and leaves"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "twinname",
+     "id": "twinname",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "name": "ECHO",
+     "second": "ECHO (OLD)",
+     "note": "We do not know what the old one was called."
+    }
+   ],
+   "sound": [
+    {
+     "kind": "glitch",
+     "at": 0.1,
+     "o": 0.5
+    },
+    {
+     "kind": "glitch",
+     "at": 1.6,
+     "o": 0.5
+    },
+    {
+     "kind": "pop",
+     "at": 4.0,
+     "o": 0.5
+    },
+    {
+     "kind": "pop",
+     "at": 4.3,
+     "o": 0.5
+    },
+    {
+     "kind": "typing",
+     "at": 4.75,
+     "o": 0.4
+    },
+    {
+     "kind": "slide",
+     "at": 7.3,
+     "o": 0.4
+    },
+    {
+     "kind": "whoosh-toon",
+     "at": 8.45,
+     "o": 0.6
+    },
+    {
+     "kind": "boom",
+     "at": 10.75,
+     "o": 0.4
+    },
+    {
+     "kind": "whoosh",
+     "at": 12.05,
+     "o": 0.4
+    },
+    {
+     "kind": "swell",
+     "at": 13.75,
+     "o": 0.6
+    },
+    {
+     "kind": "scan",
+     "at": 14.45,
+     "o": 0.5
+    },
+    {
+     "kind": "pop",
+     "at": 15.35,
+     "o": 0.6
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  }
+ ]
+}

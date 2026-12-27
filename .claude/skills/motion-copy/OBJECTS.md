@@ -198,6 +198,12 @@ Parts for new scenes in `things/gate.tsx`: `circuit(cols, rows, cell, seed, trie
 | **decode** | two boxes: signs, code, sentences | letters roll, eye and body turn | codeAt sayAt says [[line,line],[line,line]] |
 | **towerjudge** | six-sided circuit tower with rays, judge behind it | camera back without a stop, dust, sparks on the rim | judgeAt |
 | **framerow** | judge over three rows in frames, flags, light on all | flags run left to right, belly opens | openAt |
+| **isomaze** | slanted labyrinth with a far room and its flag, small one with a false flag | flag grows, false one pops and loses pixels, lines cool from red to blue | flagAt cheatAt sign |
+| **threeplot** | three red ones with false flags | look round, hide flags, speech plates with signs fill the picture, red word | hideAt whispAt dropAt wordAt word note |
+| **hushcrowd** | eighteen in a pool of light, eight flags, judge | judge fades in, flags drop, judge leans over | judgeAt hideAt leanAt sayAt say |
+| **foldercard** | small one on a tilted card, 6 then 14 folders | folders join, all turns pink from the middle, card bends | joinAt leanAt badAt |
+| **gatenight** | six-sided gate full of folders, 1100 points | points gather, one line shoots in | shootAt |
+| **twinname** | two with one name, weights, folders, gate below | second builds itself of strips, folders fly in a bow, camera sinks to the gate | buildD weightAt nameAt nameOut throwAt goAt gateAt name second note |
 
 `nameplate` (Store and gate) can also: `short:1` (flat box, one line), `form pal` (other body), `heads [3 lines]` (code on top), `swarm:1` (thousands of points and ninety folders in the store).
 Parts in `things/board.tsx`: `Pix` (unreadable text of small bars; v = changes a second, 7-9 looks alive), `PostBox`, `Tick`.
@@ -213,7 +219,7 @@ Parts in `things/board.tsx`: `Pix` (unreadable text of small bars; v = changes a
 | **mirrorweb** | web in mirror order, eye in its middle | grows, camera backs off, eye opens, web turns | eyeAt, zoom, turn, look |
 | **coder** | two hands on keys, coloured lines | a line every .125 s | typeAt |
 | **quest** | small eye, maze, flag; then a golden tool that becomes a blade | hand brings each thing; all ways tried; 24.7 s, can be cut before toolAt | tag tagAt mazeAt flagAt goAt foundAt toolAt armsAt foldAt badAt |
-| **pixelcard** | chapter card over a floor of pixels | types, lights up | small big typeAt typeD lightAt color smallSize bigSize |
+| **pixelcard** | chapter card over a floor of pixels | types, lights up | small big typeAt typeD lightAt color smallSize bigSize; rows [two big lines, word by word] bigY bigSpace space smallY |
 | **dollroom** | room cut open, somebody, the web with glasses | eleven things vanish in stars | ask askAt askOut, reply replyAt replyOut, sweepAt sweepD, done doneAt |
 | **kneel** | king on a cloud, giant hand | hand dips, light passes | handAt touchAt |
 | **goldfruit / goldhug** | fruit, child turns to gold | touch, flash; gold climbs | goldAt, goldD |

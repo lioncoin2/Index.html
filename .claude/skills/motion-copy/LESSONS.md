@@ -99,6 +99,20 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md`; change them there. R
 7. A small sum "2+2" behind the lid says "only a program" faster than words.
 8. Glow must reach the border of the picture; a glow that ends before the border makes the frame look smaller than it is.
 
+## rebels
+1. A cheat needs no picture of cheating: the true flag stays far away and lit, the false one pops up right on the cheat's head after 5.6 s of looking. True = orange and still, false = yellow with a pink rim and losing pixels.
+2. In the moment of the cheat the red labyrinth cools to blue: the danger is over for it, so the colour of the obstacle changes, not only the actor.
+3. Conspiracy = eyes only. Three stand still, look away, at each other, at us, one after the other .4 s apart; at 3.65 all flags sink together in .3 s.
+4. Speech without words: signs in plates. First two plates and three dots (2.7 s), then a cut to a lower camera and eleven plates in 1.75 s, each .1-.15 s after the last, up to the edges; the red word lies over them at 2.2 s and trembles.
+5. The camera cut drops the speakers to the lower edge so that the room above them can fill: make the room before the crowd comes.
+6. Name of a part: small line types 1.5 s, the big one appears word by word, .19 s a word, two lines.
+7. Hiding from a judge: 3.75 s of the crowd alone, judge fades in, flags fall 1.2 s later, all in .26 s, then the judge leans in to more than twice its size in .75 s; only then somebody whispers. The crowd shrinks by a twelfth and goes aside to make room.
+8. Something bad taken in: folders arrive in .3 s and are green for 3.5 s; the actor leans first (.8 s before), then colour runs outwards, a second column joins and the card itself loses its corners.
+9. A crowd as points: three hundred to a thousand, dense at the rim of the gate, thin outside; one pink point with one white line is enough to say "one of them gets in".
+10. Two with one name: the second gets a dashed line for a name while it is still built from sixteen strips, 3.5 s; name only after the body is whole and carries the same weight.
+11. Handing over is a bow that stays drawn for 1.5 s after the things have arrived: the way is remembered.
+12. Last one alone: partner leaves to the side in 1 s, 1 s of nothing, camera sinks to the gate under it, the light goes down.
+
 ## scenes
 1. The cause is seen before the effect: a germ touches the cell, then it changes, over about 1 s and never in one frame.
 2. A villain that arrives is big, grips something, and the sky changes with it within .6 s.

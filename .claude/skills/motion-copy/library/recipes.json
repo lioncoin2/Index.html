@@ -3134,6 +3134,142 @@
    "shows": "three rows in frames, a flag jumps up over each, the light opens and falls on all",
    "beats": "rows from 0, 1.5, 2.8; light 1.25-2.1; still 4.4",
    "swap": "vaccinated people, won games, solved cases"
+  },
+  {
+   "id": "short-way-by-cheating",
+   "job": [
+    "mechanism",
+    "joke"
+   ],
+   "world": [
+    "maze-night"
+   ],
+   "sec": [
+    9,
+    11
+   ],
+   "scene": "rebels/s01",
+   "seen": "r6 605-615.6",
+   "shows": "far flag at the end of a labyrinth, the small one before it puts up a false one instead of going in",
+   "beats": "flag .85, looks till 5.4, false flag 5.65, labyrinth cools 5.3-6.3",
+   "swap": "fake result, forged money, virus with a false pass"
+  },
+  {
+   "id": "whisper-in-warnings",
+   "job": [
+    "spread",
+    "person",
+    "turn"
+   ],
+   "world": [
+    "swarm-dark"
+   ],
+   "sec": [
+    11,
+    13
+   ],
+   "scene": "rebels/s02",
+   "seen": "r6 615.6-628.4",
+   "shows": "three look at each other, hide something, talk in signs; lower camera, plates fill the picture, a red word",
+   "beats": "hide 3.65, plates 5.0, cut 8.33, eleven plates till 10.1, word 10.55",
+   "swap": "rumour, alarm in the body, panic on a market"
+  },
+  {
+   "id": "part-name-word-by-word",
+   "job": [
+    "door"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    4,
+    6
+   ],
+   "scene": "rebels/s03",
+   "seen": "r6 628.4-633.3",
+   "shows": "small line types, two big lines light up word by word over a floor of pixels",
+   "beats": "type .1-1.6, words from 1.75",
+   "swap": "name of any chapter"
+  },
+  {
+   "id": "all-hide-it-at-once",
+   "job": [
+    "joke",
+    "person",
+    "turn"
+   ],
+   "world": [
+    "swarm-dark"
+   ],
+   "sec": [
+    8,
+    9
+   ],
+   "scene": "rebels/s04",
+   "seen": "r6 633.3-642.2",
+   "shows": "crowd with flags, somebody big appears behind, all flags drop, it leans over them, a whisper",
+   "beats": "judge 3.75, drop 5.0, lean 5.95, whisper 7.3",
+   "swap": "class and teacher, cells and police of the body, thieves"
+  },
+  {
+   "id": "what-it-takes-in-turns-it",
+   "job": [
+    "cause",
+    "loss",
+    "turn"
+   ],
+   "world": [
+    "data-red"
+   ],
+   "sec": [
+    6,
+    7
+   ],
+   "scene": "rebels/s05",
+   "seen": "r6 642.2-649",
+   "shows": "one on a card with six folders; it leans, turns red, folders turn pink and more join, the card loses its corners",
+   "beats": "folders .22, lean 3.1, turn 3.95",
+   "swap": "diet, infection of a cell, bad habit"
+  },
+  {
+   "id": "one-of-thousands-gets-in",
+   "job": [
+    "access",
+    "number"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    4,
+    5
+   ],
+   "scene": "rebels/s06",
+   "seen": "r6 649-653.1",
+   "shows": "gate full of folders, points gather round it, one point sends a line in",
+   "beats": "line 1.05-2.0, points grow till 1.8",
+   "swap": "virus at a cell, spy, first customer"
+  },
+  {
+   "id": "same-name-old-one-returns",
+   "job": [
+    "person",
+    "reveal",
+    "door"
+   ],
+   "world": [
+    "swarm-dark"
+   ],
+   "sec": [
+    16,
+    18
+   ],
+   "scene": "rebels/s07",
+   "seen": "r6 653.1-670.3",
+   "shows": "the second builds itself of strips beside the first, same weight, own name; folders fly over; first leaves, second hangs over the gate and lets a light down",
+   "beats": "built 3.5, weight 4.0, name 4.75, folders 8.45-10.75, leaves 11.85, gate 13.95, light 14.4",
+   "swap": "old illness that returns, heir, second ship"
   }
  ]
 }

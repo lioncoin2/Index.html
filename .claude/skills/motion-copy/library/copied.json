@@ -593,6 +593,62 @@
     ],
     "scene": "flags/s08",
     "weak": "moves 1.32, tones 1.43"
+   },
+   {
+    "shots": [
+     115,
+     115
+    ],
+    "scene": "rebels/s01",
+    "weak": "moving 1.71"
+   },
+   {
+    "shots": [
+     116,
+     117
+    ],
+    "scene": "rebels/s02",
+    "weak": "first part moves .68"
+   },
+   {
+    "shots": [
+     118,
+     118
+    ],
+    "scene": "rebels/s03",
+    "weak": "floor too busy 1.5-1.8"
+   },
+   {
+    "shots": [
+     119,
+     119
+    ],
+    "scene": "rebels/s04",
+    "weak": ""
+   },
+   {
+    "shots": [
+     120,
+     120
+    ],
+    "scene": "rebels/s05",
+    "weak": ""
+   },
+   {
+    "shots": [
+     121,
+     121
+    ],
+    "scene": "rebels/s06",
+    "weak": "edge of picture 2.62"
+   },
+   {
+    "shots": [
+     122,
+     122
+    ],
+    "scene": "rebels/s07",
+    "weak": "first half details .75"
    }
   ]
  }
