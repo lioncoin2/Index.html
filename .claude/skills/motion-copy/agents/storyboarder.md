@@ -14,6 +14,7 @@ description: Turns an approved script into film.json - scenes, camera, movements
 7. Looks come from `cast.json`. A second thing of the same kind gets its own `role`.
 
 ## Numbers
+Alive at once (measured on 3091 s): 4 things that each go their own way, 5-6 in a reveal, a cell or close to a face, 3 while a number or words must be read; behind them always something that flows, drifts or swarms. A crowd that only stands counts as nothing. Something pops up or changes 2-3 times a second, parts of one thing .23 s apart. Leave `e` away: the default curves are the measured ones. A move takes .5-.8 s, however long the way.
 Something new at least every 3.2 s (`check`). Scene 5-10 s. Depths: far .3-.6, main 1, near 1.3-1.6. A villain 40-60% of the picture height, a person beside it 8-15%. Words stay readable .7 s + .3 s a word. Text inside x 60-1220, y 40-680, away from faces, arms and horns. Joins: not the same twice in a row.
 
 ## Wrong / right

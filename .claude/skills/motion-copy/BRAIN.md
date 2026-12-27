@@ -18,7 +18,7 @@ Agents use much of the user's plan. Start only the roles below, and for a film u
 | 8 pictures and voice arrive | animator | `pics.py`, rigs fitted, `film.py voice` | every picture looked at |
 | 8b pictures checked | art-director, continuity-keeper | use / repair / again, per picture | one style, same faces |
 | 8c sound | sound-designer | sounds on events, music prompts | levels measured |
-| 8d style gate | director | `style.py check F film.mp4`, then the seven questions of `STYLE.md` | PASS and seven times yes; rebuilt scenes also `match.py` |
+| 8d style gate | director | `style.py check F film.mp4` and `lively.py check F film.mp4` (does as much live at once as in the films?), then the seven questions of `STYLE.md` | PASS and seven times yes; rebuilt scenes also `match.py` |
 | 8e movement | motion-director | every scene watched moving, repairs with layer, key, from -> to | PASS |
 | 9 film | animator | parts of 30-60 s | film-judge PASS; at most two rounds, then tell the user what stays weak |
 | 10 end | director | film, sources, and what is weak | - |
@@ -30,7 +30,7 @@ The user is asked only for: yes to script and storyboard, pictures, voice. Every
 `NOTES.md` is the memory between sessions: after every step write what is done, what was decided and why, what is next. Begin every session with `film.py status F`.
 
 ## Learning from films the user sends
-One film: `tools/study.py VIDEO study LANG`, then every shot with `tools/shots.py measure / save` -> `library/shots/rN.json` -> `script-learner` writes `library/scripts/rN.md`; `motion-learner` writes `library/tracks/rN.json` and adds to `MOVES.md`; `look-learner` -> `LOOK.md`, `library/worlds.json`; `object-learner` -> `OBJECTS.md` (everything that is not a person), then `object-maker` draws what is missing; `sound-learner` -> `SOUND.md`. All five are done for every film: nothing on the screen or in the sound stays without an owner. One session can do them one after the other instead of starting agents. Then the director compares: what does this film do that no earlier one did? Only that is added to `SCRIPT.md`. A rule seen in one film is a habit of that film; from three on it is a rule.
+One film: `tools/study.py VIDEO study LANG`, then every shot with `tools/shots.py measure / save` -> `library/shots/rN.json`, then every second with `tools/movers.py measure / again` -> `library/motion/rN.json` and `tools/lively.py learn` -> `script-learner` writes `library/scripts/rN.md`; `motion-learner` writes `library/tracks/rN.json` and adds to `MOVES.md`; `look-learner` -> `LOOK.md`, `library/worlds.json`; `object-learner` -> `OBJECTS.md` (everything that is not a person), then `object-maker` draws what is missing; `sound-learner` -> `SOUND.md`. All five are done for every film: nothing on the screen or in the sound stays without an owner. One session can do them one after the other instead of starting agents. Then the director compares: what does this film do that no earlier one did? Only that is added to `SCRIPT.md`. A rule seen in one film is a habit of that film; from three on it is a rule.
 **Learned = rebuilt.** Reading a film is not enough: the first result after three films was "too simple" to the user, and `tools/match.py` showed why (detail 38%, movement 16% of the reference). So for every new film:
 1. Choose the 2-3 scenes with the most in them that we cannot make yet.
 2. One `object-maker` per scene (own file in `engine/src/things/`, own test film) rebuilds it: same construction, density, light, layout, movement; own drawings.

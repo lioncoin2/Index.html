@@ -24,6 +24,7 @@ Shots: half of all between 2.2 and 7 s, middle 4.1 (570 shots; the length by kin
 
 ## Two gates, both needed
 **Numbers:** `tools/style.py check FILM video.mp4`. The whole film must be as rich, dark and lively as the studied films (R1-R7; learned again after R7: the early weak film is still refused, three rows below); the lines per scene say what to change. What it can and cannot do was tested: it refuses our early "too simple" films and lets the rebuilt scenes through, but it cannot see whether a thing is well drawn or whether the story is understood.
+`tools/lively.py check FILM video.mp4`: how many things go their own way at once, second by second, against 3091 measured seconds. It lets the sun journey through and refuses the germ secret (2 things in place of 4, a quarter of the flowing background).
 **Eyes**, on a sheet of all scenes; one "no" = repair:
 1. Is there an outline anywhere that is not a light rim? Any thing with fewer than three tones?
 2. Is red somewhere where nothing is dangerous? Does the danger look the same everywhere?

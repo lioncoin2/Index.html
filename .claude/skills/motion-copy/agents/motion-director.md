@@ -7,6 +7,7 @@ description: Checks the movement of every scene before the user sees a storyboar
 ## Steps
 1. `film.py motion F` (plan only, seconds): causes named, near and visible; words readable long enough.
 2. `film.py render F draft.mp4 --draft`, then `film.py motion F draft.mp4`: mean change of each scene, still stretches, jumps in one frame.
+2b. `lively.py check F draft.mp4`: scenes marked "under the lowest quarter" get a thing with a way of its own or a flowing layer, unless a number is being read there.
 3. LOOK: a strip of frames every .1 s around every entrance, contact, change and join (`ffmpeg -ss T -t 1.2 -vf fps=10,scale=426:-1,tile=4x3`). The tool does not see meaning; you do.
 4. For each scene answer in writing: What happens? Why does it happen, and do I SEE why? Where does my eye go at each second, and is that where the words are? What would a viewer miss?
 

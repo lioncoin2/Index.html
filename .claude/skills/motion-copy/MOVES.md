@@ -214,4 +214,51 @@ A shot stands in only 22 of 100. It goes in (30) or back (35), usually with a sl
 | attack | 2.1-6.3 | in 40 | change 2.8, twice the middle |
 | victory | 2.5-6.0 | stands 33 | begins hard only 45 |
 
-**Not measured in R6 and R7:** whole bodies with bending arms and legs (runs, climbing, the arm of the big machine), flight of the swarm of balls, single small ones in a crowd, marble folds, the way dots run on maps. Those rows stay G.
+**Bodies with bending arms and legs** (runs, climbing, the arm of the big machine) are measured only as single pieces (head, chest, hand, shin) in `library/motion/`, not as one body. The flight of the swarm of balls, marble folds and lines of force have only field numbers (speed, share, direction). Rows above that say G stay G.
+
+## Every second of the seven films (3091 s, 570 shots; `tools/movers.py`, `library/motion/`; M)
+Every shot was measured on every frame: 88% of the seconds have at least one piece that goes its own way, 9% only pieces that go with the camera, 3% only a field or events, 6 s nothing at all. Against 98 tracks proved by hand: half of them within 1.4 px (R6) and 1.9 px (R7), 89 of 98 within 6 px, and it held a piece without a break for about 70% of the time of the hand track; very fast shaking (pain, drilling), and faces that change shape are where it fails, use the hand tracks there. On test pictures with a known way it was off by .1-.7 px in the middle, 4 at worst.
+One shot: `movers.py list rN T`. A piece you want to use: `movers.py track rN T PART NAME` -> a track for any layer.
+
+**The three curves (they replace the usual ease-in-out, which is too sharp in the middle and too symmetrical):**
+| way | done after each tenth of the time | seconds (quarter, middle, quarter) | engine |
+|---|---|---|---|
+| from rest to rest (173) | 7, 16, 29, 44, 61, 73, 84, 92, 97, 100 | .53 .77 1.2; 160-320 px .77, over 320 px still only .57 | `e:"way"`, now the default of `keys` |
+| comes in moving, stops (254) | 30, 46, 59, 69, 78, 85, 91, 95, 98, 100 | .33 .47 .8 | `e:"stop"`, default of `in` left right up rise |
+| starts and leaves (287) | 6, 11, 17, 24, 34, 44, 56, 70, 85, 100 | .27 .33 .5 | `e:"away"`, default of `out` |
+
+- A longer way does not take longer: 50 px and 500 px both take .5-.8 s, only the speed changes (140 px a second at the peak for 25-60 px, 1000 for 250-500).
+- Swinging back before the start is rare (8 of 100 over 5% of the way). Going too far and coming back: 31 of 100, then 5-27% of the way. So not every move bounces: one in three.
+- Things that grow out of nothing: .4-.65 s, 6-11% too big, then back = `pop`.
+- Things that belong together start one after another .1-.44 s apart, middle .23.
+- Something pops up, vanishes, lights up or changes colour 2.8 times a second; a change that spreads takes .33 s (.23-.6), one that comes as a whole .23 (.1-.4).
+- Neighbours that move together do it in the same frame (144 of 173 pairs); where one follows, it is 1-2 or 4-6 frames late.
+
+**Sway of everything that seems to stand (1104 pieces, the slow way taken out):**
+| size on the screen | up and down | sideways | tilt | one round |
+|---|---|---|---|---|
+| 60-120 px | 6 (2-13) | 5 | 1.0 (.6-2.9) | 1.3 s |
+| 120-220 | 5 (2-13) | 5 | 1.1 (.4-3.2) | 1.4 |
+| 220-400 | 5 (2-13) | 4 | .9 (.3-2.6) | 1.4 |
+| 400-800 | 2 (.5-11) | 2 | .2 (0-.8) | 1.6 |
+
+Figures and pictures up to 500 px now do this in the engine when no `idle` is given.
+
+**How much is alive at once (`tools/lively.py`, `library/lively.json`; quarter, middle, quarter of all seconds):** 2 / **4** / 7 things go their own way; field (speed x share of smoke, liquid, crowd, far layers) 5 / **19** / 57; no film has a middle under 4 things or 9 field. Only 1.6% of the seconds stand still.
+| the shot is... | things of their own | field | events a second |
+|---|---|---|---|
+| reveal | 6 | 17 | 2.9 |
+| panels side by side | 6 | 26 | 3.7 |
+| close to a face | 5 | 23 | 4.0 |
+| feeling | 5 | 20 | 3.8 |
+| one thing infects another | 5 | 8 | 3.9 |
+| cell | 5 | 12 | 2.9 |
+| travel | 5 | 43 | 3.3 |
+| victory | 5 | 21 | 2.9 |
+| villain | 4 | 28 | 2.8 |
+| how it works | 4 | 17 | 2.4 |
+| title | 4 | 42 | 2.7 |
+| number, words, comparison | 3 | 5-8 | 1.8-2.5 |
+| holding still on purpose | 3 | 6 | 2.1 |
+
+Ours, measured the same way: `example/sun-journey` 4 things, field 46 = as alive as the films. `example/germ-secret` 2 things, field 5 = poorer than every studied film; its scenes g, e, d and b have a crowd or a map but hardly one thing with a way of its own and nothing that flows behind.

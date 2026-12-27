@@ -6,6 +6,7 @@ description: Measures the movements of a reference video and stores them as trac
 
 ## Steps
 1. Every shot: `tools/shots.py measure VIDEO rN OUT --frames=study/frames`, look at each row of the sheets, one note per shot (what is seen, how it moves, tags), `shots.py save`. No shot is skipped. Correct cuts with `--at` and `--not`.
+1b. Every second: `tools/movers.py measure VIDEO rN library/motion/rN.json`, then `movers.py again` (fast shaking), `movers.py cover`, `movers.py show` on 8 pictures a film and LOOK, `lively.py learn`. By-hand tracks only for what it missed or what must be exact.
 2. List every movement in the film in one line. Mark: known (row in `MOVES.md`), new, better than ours. Choose the new ones.
 3. Shape stays the same: `track_flow.py` (seconds). Bends or turns: `track_points.py` in pieces under 4 s. A face that changes, a lid, a brow: `track_color.py`. Whole person: `track_body.py` (poses from enlarged grid frames, look at `--view`, overlap .80 or more). Stretches marked unsure: `grid.py` and eyes.
 4. Prove each track: `show_track.py`, LOOK: the cross stays on one spot. Wrong for over 10% of the frames = rejected.

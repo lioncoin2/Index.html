@@ -5,11 +5,12 @@ import '@fontsource/ibm-plex-sans-arabic/500.css'; import '@fontsource/ibm-plex-
 import FILM from './film.json';
 import {Thing} from './objects';
 const F:any=FILM, W=1280,H=720,FONT='IBM Plex Sans Arabic', C={extrapolateLeft:'clamp' as const,extrapolateRight:'clamp' as const};
-const EZ:any={io:Easing.inOut(Easing.cubic),out:Easing.out(Easing.cubic),in:Easing.in(Easing.cubic),lin:(x:number)=>x,back:Easing.out(Easing.back(1.6)),soft:Easing.inOut(Easing.sin)};
+// way, stop, away: middle curves of all seven films (173 ways from rest to rest, 254 arrivals, 287 departures; tools/movers.py)
+const EZ:any={way:Easing.bezier(.33,0,.5,1),stop:Easing.out(Easing.exp),away:Easing.in(Easing.quad),io:Easing.inOut(Easing.cubic),out:Easing.out(Easing.cubic),in:Easing.in(Easing.cubic),lin:(x:number)=>x,back:Easing.out(Easing.back(1.6)),soft:Easing.inOut(Easing.sin)};
 const go=(t:number,a:number,d:number,e='out')=>d<=0?(t>=a?1:0):EZ[e](Math.max(0,Math.min(1,(t-a)/d)));
 /** keys: [{t,x,y,s,r,o,e}]; a value left out keeps the one before it */
 const D0:any={x:640,y:360,s:1,r:0,o:1};
-const keyed=(keys:any[],t:number,d:any=D0)=>{const out:any={...d};for(const p of Object.keys(d)){const k=(keys||[]).filter(q=>q[p]!==undefined);if(!k.length)continue;if(t<=k[0].t){out[p]=k[0][p];continue}let v=k[k.length-1][p];for(let i=1;i<k.length;i++)if(t<k[i].t){v=k[i-1][p]+(k[i][p]-k[i-1][p])*go(t,k[i-1].t,k[i].t-k[i-1].t,k[i].e||'io');break}out[p]=v}return out};
+const keyed=(keys:any[],t:number,d:any=D0)=>{const out:any={...d};for(const p of Object.keys(d)){const k=(keys||[]).filter(q=>q[p]!==undefined);if(!k.length)continue;if(t<=k[0].t){out[p]=k[0][p];continue}let v=k[k.length-1][p];for(let i=1;i<k.length;i++)if(t<k[i].t){v=k[i-1][p]+(k[i][p]-k[i-1][p])*go(t,k[i-1].t,k[i].t-k[i-1].t,k[i].e||'way');break}out[p]=v}return out};
 /** a measured movement on any picture: {id,at,rate,dx,dy,s,flip} */
 const tracked=(q:any,t:number)=>{const a=F.tracks[q.id];if(!a)return D0;const u=Math.max(0,Math.min(a.length-1,(t-(q.at||0))*30*(q.rate||1))),i=Math.floor(u),j=Math.min(a.length-1,i+1),k=u-i;const v=[0,1,2,3].map(n=>a[i][n]+(a[j][n]-a[i][n])*k);const z=q.s||1,m=q.flip?-1:1;return {x:640+(v[0]-640)*z*m+(q.dx||0),y:360+(v[1]-360)*z+(q.dy||0),s:v[2]*z,r:v[3]*m,o:1}};
 /** a measured body: 10 joint angles per frame; {id,at,rate,loop:'back'|'on',map:{part:column}} */
@@ -19,14 +20,16 @@ const bodyAt=(q:any,t:number)=>{const a=(F.bodies||{})[q.id];if(!a)return null;c
 const MOVE:any={
  fade:(k:number)=>({o:k}), pop:(k:number)=>({s:k}), rise:(k:number)=>({dy:(1-k)*160,o:Math.min(1,k*3)}), drop:(k:number)=>({dy:(1-k)*-520}), up:(k:number)=>({dy:(1-k)*620}),
  left:(k:number)=>({dx:(1-k)*-900}), right:(k:number)=>({dx:(1-k)*900}), swing:(k:number)=>({r:(1-k)*-70,o:Math.min(1,k*3)}), zoom:(k:number)=>({s:1+(1-k)*2.2,o:Math.min(1,k*2)}), grow:(k:number)=>({s:.6+.4*k,o:k}), wide:(k:number)=>({wide:k}), cut:(k:number)=>({o:k>0?1:0})};
-const EASE:any={pop:'back',drop:'back',grow:'io'};
+const EASE:any={pop:'back',drop:'back',grow:'io',rise:'stop',up:'stop',left:'stop',right:'stop'};
 const show=(l:any,t:number,end:number)=>{let r:any={dx:0,dy:0,s:1,r:0,o:1,wide:1,p:1};const add=(m:any)=>{r.dx+=m.dx||0;r.dy+=m.dy||0;r.r+=m.r||0;r.s*=m.s??1;r.o*=m.o??1;r.wide*=m.wide??1};
  if(l.in){const k=go(t,l.in.at||0,l.in.d??.5,l.in.e||EASE[l.in.type]||'out');r.p=k;add((MOVE[l.in.type]||MOVE.fade)(k));if(t<(l.in.at||0))r.o=0}
- if(l.out){const k=1-go(t,l.out.at??end-.4,l.out.d??.4,'in');add((MOVE[l.out.type]||MOVE.fade)(k));if(k<=0)r.o=0}return r};
+ if(l.out){const k=1-go(t,l.out.at??end-.4,l.out.d??.4,l.out.e||'away');add((MOVE[l.out.type]||MOVE.fade)(k));if(k<=0)r.o=0}return r};
 /** life while standing still: never a frozen picture */
 // measured on R6 and R7: hover = small thing in the air, wild = body in a storm, stand = person on the ground
 const IDLES:any={hover:{x:1.8,y:5.5,r:1.2,rate:2.9},wild:{x:24,y:21,r:6,rate:2.6},stand:{x:2.8,y:3,r:1.2,rate:2.8}};
-const idle=(l:any,t:number)=>{const i=l.idle===undefined?{y:3,r:.6}:typeof l.idle==='string'?IDLES[l.idle]||{}:l.idle||{};const n=random(l.id||l.img||l.type||'x')*9,w=i.rate||1;return {x:(i.x||0)*Math.sin(t*1.1*w+n),y:(i.y||0)*Math.sin(t*1.7*w+n*2),r:(i.r||0)*Math.sin(t*1.3*w+n*3),s:1+(i.s||0)*Math.sin(t*2*w+n)}};
+// nothing said: figures and pictures up to 500 px sway as the middle of 627 measured pieces of all seven films (5x5 px, 1.3 degrees, 1.4 s a round); the rest only drifts
+const REST:any={x:2.3,y:2.5,r:.65,rate:2.7};
+const idle=(l:any,t:number)=>{const i=l.idle===undefined?((l.type==='rig'||l.type==='image')&&(l.w||300)<=500?REST:{y:3,r:.6}):typeof l.idle==='string'?IDLES[l.idle]||{}:l.idle||{};const n=random(l.id||l.img||l.type||'x')*9,w=i.rate||1;return {x:(i.x||0)*Math.sin(t*1.1*w+n),y:(i.y||0)*Math.sin(t*1.7*w+n*2),r:(i.r||0)*Math.sin(t*1.3*w+n*3),s:1+(i.s||0)*Math.sin(t*2*w+n)}};
 const place=(l:any,t:number,end:number)=>{const b={x:l.x??640,y:l.y??360,s:l.s??1,r:l.r??0,o:l.o??1};const k=l.track?{...tracked(l.track,t),o:l.o??1}:keyed(l.keys,t,b);const a=show(l,t,end),i=idle(l,t);
  let sh=0;(l.hits||[]).forEach((h:any)=>{const u=t-h.at;if(u>0&&u<.6)sh+=Math.sin(u*60)*(h.px||10)*(1-u/.6)});
  return {x:k.x+a.dx+i.x+sh,y:k.y+a.dy+i.y,s:k.s*a.s*i.s,r:k.r+a.r+i.r,o:k.o*a.o,wide:a.wide,p:a.p}};
