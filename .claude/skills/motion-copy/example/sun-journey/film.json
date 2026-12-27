@@ -1453,9 +1453,9 @@
      "id": "deep",
      "depth": 0,
      "ramp": "deep",
-     "size": 340,
-     "speed": 1.7,
-     "gain": 0.85,
+     "size": 290,
+     "speed": 1.8,
+     "gain": 1.25,
      "stars": 40,
      "rise": 130,
      "in": {
@@ -1691,11 +1691,50 @@
     },
     {
      "t": 5,
-     "s": 1.08,
+     "s": 1.2,
      "e": "lin"
     }
    ],
    "layers": [
+    {
+     "type": "object",
+     "kind": "flow",
+     "idle": 0,
+     "x": 640,
+     "y": 360,
+     "w": 200,
+     "id": "air",
+     "depth": 0,
+     "ramp": [
+      "#ffffff",
+      "#f4fffc",
+      "#ffffff",
+      "#fff8c8",
+      "#ffffff",
+      "#ffe4f6",
+      "#ffffff",
+      "#c8fff0"
+     ],
+     "size": 700,
+     "speed": 2.2,
+     "gain": 0.8,
+     "stars": 0
+    },
+    {
+     "type": "object",
+     "kind": "bokeh",
+     "idle": 0,
+     "x": 640,
+     "y": 360,
+     "w": 200,
+     "id": "bk",
+     "role": "pale light",
+     "color": "#ffe89a",
+     "color2": "#9affe0",
+     "vy": -120,
+     "n": 26,
+     "depth": 0
+    },
     {
      "type": "object",
      "kind": "crystals",

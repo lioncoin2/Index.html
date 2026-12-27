@@ -1,6 +1,15 @@
 # The style brain: read this first, decide with it, check with it
 Everything learned lies in many files. This page is the way through them: how one sentence becomes one scene in the studied style, without a reference video beside it.
 
+## First the form of the whole film
+| the topic is... | form | learn it from | stage |
+|---|---|---|---|
+| how something works, a danger, a disease | explaining | R1-R4 | 6-8 worlds, dark by default |
+| an opinion, a feeling | essay | R5 | 7-8 worlds, enemy has its own colour |
+| something that happened, a case, a mystery | report | R6 | black, few burning colours, one vocabulary of 3-4 things |
+| a place, the inside of something, a scale, a day | journey | R7 | every stop its own full-screen colour, white as the climax |
+Write the form into `NOTES.md`. It decides speed, music level and share of light (`SCRIPT.md`, `SOUND.md`, `LOOK.md`). Two forms in one film only if one is a short stop inside the other.
+
 ## From a sentence to a scene: seven decisions, in this order
 1. **Job.** What must this sentence do? (hook number compare cause mechanism spread person history places role turn loss victory hope access joke meaning door end) A sentence with two jobs is two sentences.
 2. **Recipe.** `tools/recipe.py find JOB [WORLD]`. Finished ones first: `recipe.py take ID FILM NEW_ID` copies a working scene. Not built yet: the row says from which layers. No recipe fits: take the nearest and change the subject; only then invent. Write `"recipe":"ID"` on the scene.
@@ -14,7 +23,7 @@ Everything learned lies in many files. This page is the way through them: how on
 Shots: middle 3.5-5 s, scenes 5-14 s. Never the same recipe twice in a row; a recipe that returns on purpose (graph, map, three equal scenes) returns to the same place. Dark, dark, dark, light. Feeling changes every 20-30 s. The villain is rationed. `tools/recipe.py plan FILM` shows the row of jobs, recipes and worlds: read it as a sentence; three times the same job in a row is a list, not a story.
 
 ## Two gates, both needed
-**Numbers:** `tools/style.py check FILM video.mp4`. The whole film must be as rich, dark and lively as the four studied chapters; the lines per scene say what to change. What it can and cannot do was tested: it refuses our early "too simple" films and lets the rebuilt scenes through, but it cannot see whether a thing is well drawn or whether the story is understood.
+**Numbers:** `tools/style.py check FILM video.mp4`. The whole film must be as rich, dark and lively as the studied films (R1-R7; learned again after R7: the early weak film is still refused, three rows below); the lines per scene say what to change. What it can and cannot do was tested: it refuses our early "too simple" films and lets the rebuilt scenes through, but it cannot see whether a thing is well drawn or whether the story is understood.
 **Eyes**, on a sheet of all scenes; one "no" = repair:
 1. Is there an outline anywhere that is not a light rim? Any thing with fewer than three tones?
 2. Is red somewhere where nothing is dangerous? Does the danger look the same everywhere?
