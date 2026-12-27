@@ -529,6 +529,70 @@
     ],
     "scene": "board/s06",
     "weak": "bars move .7"
+   },
+   {
+    "shots": [
+     102,
+     106
+    ],
+    "scene": "flags/s01",
+    "weak": "second half moves .74, floor has fewer tones"
+   },
+   {
+    "shots": [
+     107,
+     107
+    ],
+    "scene": "flags/s02",
+    "weak": "edge of the picture brighter"
+   },
+   {
+    "shots": [
+     108,
+     108
+    ],
+    "scene": "flags/s03",
+    "weak": ""
+   },
+   {
+    "shots": [
+     109,
+     109
+    ],
+    "scene": "flags/s04",
+    "weak": "moves .72"
+   },
+   {
+    "shots": [
+     110,
+     110
+    ],
+    "scene": "flags/s05",
+    "weak": "moves .78"
+   },
+   {
+    "shots": [
+     111,
+     111
+    ],
+    "scene": "flags/s06",
+    "weak": "too many fine shapes 1.30"
+   },
+   {
+    "shots": [
+     112,
+     112
+    ],
+    "scene": "flags/s07",
+    "weak": "moves .76"
+   },
+   {
+    "shots": [
+     113,
+     114
+    ],
+    "scene": "flags/s08",
+    "weak": "moves 1.32, tones 1.43"
    }
   ]
  }

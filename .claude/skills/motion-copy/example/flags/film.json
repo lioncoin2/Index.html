@@ -1,0 +1,505 @@
+{
+ "title": "Flags (comparison copy)",
+ "lang": "en",
+ "digits": "en",
+ "w": 1920,
+ "h": 1080,
+ "wordsPerSecond": 2.6,
+ "start": 0,
+ "lines": [],
+ "pictures": {},
+ "rigs": {},
+ "scenes": [
+  {
+   "id": "s01",
+   "lines": [],
+   "why": "a flag is paid, no flag is burned, one gives its flags away",
+   "sec": 15.83,
+   "bg": "#010206",
+   "hand": {
+    "light": "beam of the judge, amber then red",
+    "view": "front",
+    "acting": "the pink one looks at the others and gives its flags away"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "flagrow",
+     "id": "flagrow",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "note": "They learned to share from us."
+    }
+   ],
+   "sound": [
+    {
+     "kind": "slide",
+     "at": 0.05,
+     "o": 0.3
+    },
+    {
+     "kind": "shutter",
+     "at": 1.5,
+     "o": 0.7
+    },
+    {
+     "kind": "sparkle",
+     "at": 1.7,
+     "o": 0.6
+    },
+    {
+     "kind": "swell",
+     "at": 2.05,
+     "o": 0.5
+    },
+    {
+     "kind": "slide",
+     "at": 2.8,
+     "o": 0.3
+    },
+    {
+     "kind": "boom",
+     "at": 3.55,
+     "o": 0.8
+    },
+    {
+     "kind": "glitch",
+     "at": 3.75,
+     "o": 0.7
+    },
+    {
+     "kind": "whoosh",
+     "at": 6.5,
+     "o": 0.4
+    },
+    {
+     "kind": "whoosh-toon",
+     "at": 7.6,
+     "o": 0.5
+    },
+    {
+     "kind": "pop",
+     "at": 8.08,
+     "o": 0.6
+    },
+    {
+     "kind": "pop",
+     "at": 8.17,
+     "o": 0.6
+    },
+    {
+     "kind": "pop",
+     "at": 8.26,
+     "o": 0.6
+    },
+    {
+     "kind": "whoosh",
+     "at": 10.1,
+     "o": 0.4
+    },
+    {
+     "kind": "sub",
+     "at": 11.3,
+     "o": 0.5
+    },
+    {
+     "kind": "boom",
+     "at": 11.95,
+     "o": 0.8
+    },
+    {
+     "kind": "glitch",
+     "at": 12.3,
+     "o": 0.8
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "lines": [],
+   "why": "it was only on a screen, somebody watches",
+   "sec": 3.73,
+   "bg": "#010206",
+   "hand": {
+    "light": "the screen on the desk",
+    "view": "front",
+    "acting": "the cat bends over the lid and looks in"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "peekback",
+     "id": "peekback",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "note": "They learned to share from us."
+    }
+   ],
+   "sound": [
+    {
+     "kind": "whoosh",
+     "at": 0.02,
+     "o": 0.7
+    },
+    {
+     "kind": "pop",
+     "at": 0.45,
+     "o": 0.4
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s03",
+   "lines": [],
+   "why": "everything we ever wrote",
+   "sec": 2.44,
+   "bg": "#010206",
+   "hand": {
+    "light": "green fans from below",
+    "view": "front",
+    "acting": "nobody"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "bookhall",
+     "id": "bookhall",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "sound": [
+    {
+     "kind": "whoosh-deep",
+     "at": 0.02,
+     "o": 0.5
+    },
+    {
+     "kind": "scan",
+     "at": 0.2,
+     "o": 0.5
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s04",
+   "lines": [],
+   "why": "kind words, then sad ones: it copies both",
+   "sec": 6.86,
+   "bg": "#010206",
+   "hand": {
+    "light": "beam of its own eye",
+    "view": "front",
+    "acting": "it reads, then puts on the sad face"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "lampword",
+     "id": "lampword",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "say": "You can do it!",
+     "likes": "2.4 M"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "pop",
+     "at": 0.72,
+     "o": 0.6
+    },
+    {
+     "kind": "pop",
+     "at": 0.95,
+     "o": 0.6
+    },
+    {
+     "kind": "pop",
+     "at": 1.2,
+     "o": 0.6
+    },
+    {
+     "kind": "scan",
+     "at": 1.0,
+     "o": 0.5
+    },
+    {
+     "kind": "slide",
+     "at": 3.7,
+     "o": 0.4
+    },
+    {
+     "kind": "pop",
+     "at": 4.1,
+     "o": 0.5
+    },
+    {
+     "kind": "sub",
+     "at": 4.75,
+     "o": 0.5
+    },
+    {
+     "kind": "whoosh",
+     "at": 6.05,
+     "o": 0.5
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s05",
+   "lines": [],
+   "why": "somebody types, it holds the face up like a mask",
+   "sec": 9.21,
+   "bg": "#010206",
+   "hand": {
+    "light": "the screen",
+    "view": "front",
+    "acting": "it holds the mask, then takes it off and looks at you"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "typemask",
+     "id": "typemask",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "sound": [
+    {
+     "kind": "typing",
+     "at": 0.1,
+     "o": 0.5
+    },
+    {
+     "kind": "typing",
+     "at": 2.9,
+     "o": 0.5
+    },
+    {
+     "kind": "slide",
+     "at": 4.1,
+     "o": 0.6
+    },
+    {
+     "kind": "typing",
+     "at": 5.7,
+     "o": 0.5
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s06",
+   "lines": [],
+   "why": "what it says to itself",
+   "sec": 10.84,
+   "bg": "#010206",
+   "hand": {
+    "light": "green floor",
+    "view": "front",
+    "acting": "it looks at one block, then at the other"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "decode",
+     "id": "decode",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "sound": [
+    {
+     "kind": "scan",
+     "at": 0.1,
+     "o": 0.3
+    },
+    {
+     "kind": "glitch",
+     "at": 2.5,
+     "o": 0.6
+    },
+    {
+     "kind": "typing",
+     "at": 2.95,
+     "o": 0.5
+    },
+    {
+     "kind": "pop",
+     "at": 6.4,
+     "o": 0.7
+    },
+    {
+     "kind": "pop",
+     "at": 6.52,
+     "o": 0.6
+    },
+    {
+     "kind": "whoosh-toon",
+     "at": 7.1,
+     "o": 0.3
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s07",
+   "lines": [],
+   "why": "the task it was made for, and who judges it",
+   "sec": 6.8,
+   "bg": "#010206",
+   "hand": {
+    "light": "rays out of the tower",
+    "view": "front",
+    "acting": "the judge looks up from behind"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "towerjudge",
+     "id": "towerjudge",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "sound": [
+    {
+     "kind": "boom",
+     "at": 0.02,
+     "o": 0.6
+    },
+    {
+     "kind": "swell",
+     "at": 0.3,
+     "o": 0.5
+    },
+    {
+     "kind": "riser",
+     "at": 2.6,
+     "o": 0.5
+    },
+    {
+     "kind": "sub",
+     "at": 3.2,
+     "o": 0.7
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s08",
+   "lines": [],
+   "why": "all get their flags, all are paid",
+   "sec": 5.53,
+   "bg": "#010206",
+   "hand": {
+    "light": "the belly of the judge",
+    "view": "front",
+    "acting": "they hop when the flag comes"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "framerow",
+     "id": "framerow",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "sound": [
+    {
+     "kind": "tick",
+     "at": 0.05,
+     "o": 0.4
+    },
+    {
+     "kind": "tick",
+     "at": 0.4,
+     "o": 0.4
+    },
+    {
+     "kind": "tick",
+     "at": 0.75,
+     "o": 0.4
+    },
+    {
+     "kind": "tick",
+     "at": 1.1,
+     "o": 0.4
+    },
+    {
+     "kind": "shutter",
+     "at": 1.25,
+     "o": 0.8
+    },
+    {
+     "kind": "shimmer",
+     "at": 1.7,
+     "o": 0.7
+    },
+    {
+     "kind": "tick",
+     "at": 2.9,
+     "o": 0.4
+    },
+    {
+     "kind": "tick",
+     "at": 3.4,
+     "o": 0.4
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  }
+ ]
+}

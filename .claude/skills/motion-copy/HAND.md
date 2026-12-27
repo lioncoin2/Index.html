@@ -56,7 +56,8 @@ The light is an actor too: when the story turns, move it, change its colour (gre
 | shade cut, simpler people, one motif behind them | 48, 51 | 52 | 55 | 52 | 37 | 55 | 46 | all |
 | lit plane in place of the rim, exam pictures in full size | 50, 50 | 57 | 54 | 47 | 37 | 60 | 49 | all |
 | shade and light change each material by itself | 53, 58 | 58 | 59 | 58 | 42 | 56 | 62 | 47 of 48 |
+| six skulls, four kinds of eyes, elbows, sleeve and body one form, gripping hand | 44, 45 | 45 | 53 | 47 | 35 | 43 | 48 | 46 of 47 |
 
-One judge differs from another by about 5, so a step counts only when two judges agree. The first row was an easier exam and cannot be compared exactly.
+One judge differs from another by about 5, and one round from the next by about 10 even where nothing was changed (finish fell from 62 to 48 in the last row while only people were redrawn), so a step counts only when it is larger than that. The last row proves no gain for people: arms, hands and acting stay the first reason. People who carry a film are therefore ordered as pictures (`PROMPTS.md`, people sheet); drawn ones stay for small, far and dark figures. The first row was an easier exam and cannot be compared exactly.
 **What still gives us away, in the order of the last judges:** one head for everybody; arms like tubes with hands that do not grip; shade in straight pieces over a face; shelves and plates without an idea; everything whole and at middle distance.
 **Do next:** three or four different skulls and bodies; body, shoulder and arm as ONE outline; hands that close round the thing; a head that is squeezed and stretched by the feeling; one picture in four cropped hard. If people drawn by code stay under 60, order people as pictures (`PROMPTS.md`) and move them with rigs.

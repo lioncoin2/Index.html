@@ -190,6 +190,14 @@ Parts for new scenes in `things/gate.tsx`: `circuit(cols, rows, cell, seed, trie
 | **heartnote** | two of them near, a note with a heart pops between | camera slowly nearer | noteAt |
 | **postbox** | post box with folders tumbling in, neighbours with theirs, then fifteen in a grid with growing lists | camera slides, boxes fly | boxAt fillAt rowAt gridAt |
 | **checklist** | one hands a list to a group of eight, points get ticked | dashes crawl | ticks [[point 0-7, time]] |
+| **flagrow** | a row comes before the judge: paid, burned, giver burned | queue moves up, flags fly over in bows, beam amber or red | payAt burnAt lastAt note |
+| **peekback** | the scene before runs on in a laptop, cat bends over the lid | camera falls back | note |
+| **bookhall** | shelves behind shelves, three fans of green light | slides, fans breathe, line reads the books | - |
+| **lampword** | small one with a beam from its eye on kind words, then a sad mask | words pop, beam opens, mask is pulled up, camera into a screen | say likes fanAt maskAt faceAt backAt |
+| **typemask** | paws type, on the screen the mask is held and taken off | fingers and keys, tear, shaking | offAt |
+| **decode** | two boxes: signs, code, sentences | letters roll, eye and body turn | codeAt sayAt says [[line,line],[line,line]] |
+| **towerjudge** | six-sided circuit tower with rays, judge behind it | camera back without a stop, dust, sparks on the rim | judgeAt |
+| **framerow** | judge over three rows in frames, flags, light on all | flags run left to right, belly opens | openAt |
 
 `nameplate` (Store and gate) can also: `short:1` (flat box, one line), `form pal` (other body), `heads [3 lines]` (code on top), `swarm:1` (thousands of points and ninety folders in the store).
 Parts in `things/board.tsx`: `Pix` (unreadable text of small bars; v = changes a second, 7-9 looks alive), `PostBox`, `Tick`.

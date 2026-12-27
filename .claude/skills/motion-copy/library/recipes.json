@@ -1,157 +1,3139 @@
-{"about":"Scene recipes: what a sentence has to do -> how the studied film shows it. 'scene' = a finished film.json scene to copy (tools/recipe.py take). sec = usual length. seen = chapter and seconds. Our own words; reading of the frames, movements in MOVES.md.",
-"jobs":{"hook": "open with fear or a riddle", "number": "how many", "compare": "two things against each other", "cause": "one thing makes another happen", "mechanism": "how it works inside", "spread": "it gets everywhere", "person": "what it means for one human being", "history": "years pass", "places": "where in the world", "role": "introduce somebody who acts", "turn": "but / until", "loss": "defeat, death", "victory": "it works", "hope": "what is still possible", "access": "some get it, some do not", "joke": "let the viewer breathe", "meaning": "no new fact, only what it all means", "door": "open the next part", "end": "close the film"},
-"recipes":[
-{"id": "villain-over-world", "job": ["hook", "number", "meaning"], "world": ["space"], "sec": [6, 14], "scene": "scenes/ga", "seen": "r1 10-30, r3 272-284", "shows": "horizon of a globe low in the picture, the villain large behind it, numbers grow out of places on the globe", "beats": "0 globe turns; .5 villain rises; each number: line .45, icons, count; 1 s rest at the end", "swap": "villain, cities, numbers; other topics: any force above the thing it threatens"},
-{"id": "fire-over-world", "job": ["spread", "loss"], "world": ["space"], "sec": [4, 8], "scene": "scenes/gb", "seen": "r3 276-284", "shows": "a wall of fire runs over the globe, behind it everything is red", "beats": "front enters at .5, crosses in 2.5 s, the damage right behind it", "swap": "fire -> any front: ice, water, sand"},
-{"id": "light-pushes-back", "job": ["hope", "victory", "turn"], "world": ["space"], "sec": [4, 8], "scene": "scenes/gc", "seen": "r3 284-296", "shows": "dome of light on the globe, beams, the villain gets pale and shakes", "beats": "dome .45; rings run; beams at 2.5; recoil", "swap": "what shines"},
-{"id": "one-wakes-another", "job": ["cause", "mechanism", "role"], "world": ["flesh"], "sec": [5, 9], "scene": "scenes/ca", "seen": "r3 63-78", "shows": "large actor touches a pale one, it lights up and grows arms", "beats": "touch 1.2; wake .8 s long; label on the word; one joke bubble", "swap": "actor and sleeper"},
-{"id": "orders-travel", "job": ["mechanism", "spread"], "world": ["flesh"], "sec": [4, 8], "scene": "scenes/cb", "seen": "r3 66-78", "shows": "channel seen from inside, one sender, three receivers, signals as clear rings", "beats": "signal leaves .5; each receiver answers .3 later than the one before", "swap": "channel: vessel, cable, street"},
-{"id": "infection-jumps", "job": ["spread", "cause", "loss"], "world": ["flesh"], "sec": [5, 10], "scene": "scenes/cc", "seen": "r3 78-95", "shows": "crowded net of actors; one is touched and turns red, then its neighbours", "beats": "first contact close, 1 s change; camera pulls back; the next three .6 apart", "swap": "actors, colour of damage"},
-{"id": "net-in-a-body", "job": ["places", "mechanism", "spread"], "world": ["lab-violet"], "sec": [6, 14], "scene": "scenes/ba", "seen": "r3 48-58 118-131", "shows": "one large body in the middle, a net lights up in it, red creeps along the net", "beats": "net 1.5; one label per word; red from 3.5", "swap": "body -> city, machine, tree"},
-{"id": "room-of-the-sick", "job": ["person", "loss"], "world": ["blood"], "sec": [4, 9], "scene": "scenes/bb", "seen": "r1 121-130, r2 156-161", "shows": "three beds, dark, one lamp comes on", "beats": "lamp at 1; nothing else moves fast; silence after the sentence", "swap": "place where people wait"},
-{"id": "street-through-time", "job": ["history", "hook"], "world": ["space", "dread"], "sec": [5, 10], "scene": "scenes/bc", "seen": "r1 88-101", "shows": "camera slides from old houses to new ones, the villain rises between the planes", "beats": "slide first; rest; then the villain", "swap": "buildings of the topic"},
-{"id": "machine-jammed", "job": ["mechanism", "cause", "victory", "role"], "world": ["plasma"], "sec": [5, 14], "scene": "last-chapter/da", "seen": "r4 73-84", "shows": "a strand runs through a small machine; a plug drifts in, sticks, the machine stops", "beats": "machine and name first 2 s; plug enters far; contact 3.8 with white marks and a word; stops within .3; second plug follows with its name", "swap": "strand -> belt, pipe, queue; plug -> whatever stops it"},
-{"id": "caught-in-a-vessel", "job": ["victory", "turn", "end"], "world": ["ember"], "sec": [7, 12], "scene": "last-chapter/db", "seen": "r4 227-239", "shows": "the villain is pulled into a bottle, lid closes", "beats": "resists 3.5 s; bottle rises .8; pulled faster and faster in 3 s while shrinking; quiet .4; lid drops, soft light", "swap": "bottle -> cage, law, file, hole"},
-{"id": "help-from-the-sky", "job": ["hope", "access", "end"], "world": ["space"], "sec": [9, 16], "scene": "last-chapter/dc", "seen": "r4 239-257", "shows": "parcels fall on a sick globe, it turns green, domes and one great shield", "beats": "9 parcels, .4-.9 apart, near ones pass the camera; colour changes 2.4 s under them; big dome, then three small ones; shield", "swap": "parcel content"},
-{"id": "map-fills", "job": ["places", "number", "compare"], "world": ["lab-violet"], "sec": [6, 9], "scene": "last-chapter/dd", "seen": "r4 181-188", "shows": "calm map, one line of text per sentence, places light up in two colours", "beats": "map stands; text .35; patches 1 s after the word that names them; key in the corner", "swap": "map of a land, a body, a house"},
-{"id": "timeline-ride", "job": ["history", "victory", "end"], "world": ["void"], "sec": [12, 18], "scene": "last-chapter/de", "seen": "r4 211-227", "shows": "one axis; year, stem, picture, two words; camera runs on", "beats": "axis moves with the camera; stem .3; picture pop; words; next one 1-1.5 s later; different heights", "swap": "events"},
-{"id": "three-cards", "job": ["role", "history", "compare", "hope"], "world": ["paper", "clinic"], "sec": [10, 18], "seen": "r4 9-28", "shows": "three light cards, one deed on each; then the camera goes into the last one", "beats": "card slides in .5, the earlier ones shrink and move aside; each lives 4 s; zoom .8", "build": "`window` layers with keys x s; join `through`", "swap": "who did what"},
-{"id": "split-by-lightning", "job": ["compare", "turn"], "world": ["flesh", "ember"], "sec": [4, 7], "seen": "r4 37-39", "shows": "zigzag line tears the picture in two states", "beats": "line .25, halves part 10 px, each goes on living", "build": "join `bolt`, two `window` halves"},
-{"id": "nothing-fits", "job": ["mechanism", "turn", "joke"], "world": ["deep"], "sec": [8, 13], "seen": "r4 38-50", "shows": "a key fits one shape (small cheer); the shape changes, now no key fits", "beats": "approach 1; docks .6; cheer; shape changes in .3; three tries fail faster and faster", "build": "`virus` with `bcell` antibodies as `svg`, `speech`"},
-{"id": "many-faces", "job": ["role", "joke", "turn"], "world": ["ember"], "sec": [8, 12], "seen": "r4 51-62", "shows": "a row of versions of one thing, each a little different, one mocks", "beats": "four pop in .35 apart; joke; the question alone, 1 s of silence", "build": "`virus` x4 with other `color tip n`, `speech`"},
-{"id": "cut-open", "job": ["mechanism", "role"], "world": ["dread"], "sec": [8, 12], "seen": "r4 62-73", "shows": "the enemy in cross-section, being put together from parts", "beats": "shell; parts fly in one after another .4; name of the weak part, it lights up", "build": "`capsid` with at, `label`"},
-{"id": "wheel-of-windows", "job": ["mechanism", "cause", "victory"], "world": ["board"], "sec": [10, 14], "seen": "r4 103-114", "shows": "three round windows in a circle, dashed links; links break, windows turn red one after another", "beats": "windows .4 apart; links; break 1.2; red .5 apart", "build": "`lens` x3, `line` dashed, `label` color keys"},
-{"id": "sheets-of-years", "job": ["history", "person"], "world": ["clinic"], "sec": [6, 9], "seen": "r4 114-122", "shows": "calendar sheets fly while people work or wait", "beats": "one sheet each .4 s", "build": "`calendar`, picture"},
-{"id": "two-arrows", "job": ["compare", "number", "hope"], "world": ["lab-violet"], "sec": [8, 15], "seen": "r4 127-142", "shows": "same person, arrow, end; first short, then as long as the other", "beats": "person; arrow grows as long as the sentence; end figure; second row appears, its arrow catches up", "build": "`image`, `line`, `skull`, `text`"},
-{"id": "crowd-and-one-number", "job": ["number", "person"], "world": ["board"], "sec": [6, 8], "seen": "r4 156-162", "shows": "crowd as far as one can see, one big number", "beats": "portal in; number rises from behind a hidden edge .5; red grows behind it", "build": "join `portal`, `crowd`, `count`, `glow`"},
-{"id": "out-of-reach", "job": ["access", "loss"], "world": ["shelf"], "sec": [10, 15], "seen": "r4 162-176", "shows": "the shining thing on a shelf, price tags, hands of a crowd below", "beats": "thing first alone 2 s; prices; crowd rises; light goes up and away", "build": "`bottle`, `label`, `crowd`"},
-{"id": "who-gets-it", "job": ["access", "compare"], "world": ["paper"], "sec": [8, 11], "seen": "r4 188-198", "shows": "one parcel opens, lines go to three people, the third is broken and red", "beats": "line, line, dashed red; third person speaks 3 words", "build": "`parcel`, `line`, pictures, `speech`"},
-{"id": "second-front", "job": ["turn", "loss"], "world": ["space"], "sec": [6, 12], "seen": "r4 198-210", "shows": "the shield is attacked; behind the horizon a second enemy comes up", "beats": "attack; one crack; second one in .4 exactly on its word", "build": "`globe`, `bubble` or `dome`, rigs"},
-{"id": "tiny-before-huge", "job": ["person", "hook", "door"], "world": ["blood", "dread"], "sec": [4, 8], "scene": "dark-visitor/s06", "seen": "r1 46-58 121-130, r4 0-9", "shows": "one small still figure, the villain fills the rest", "beats": "figure alone 1 s; villain in 1.7 s; never both moving", "build": "`image` small, rig with r1.looms-over"},
-{"id": "three-equal-scenes", "job": ["role", "history", "loss"], "world": ["blood"], "sec": [10, 14], "scene": "dark-visitor/s04", "seen": "r1 46-58", "shows": "the same frame three times, only picture and label change", "beats": "4.2 s each; light within .8", "build": "copy one scene three times"},
-{"id": "graph-with-a-hand", "job": ["number", "history", "cause"], "world": ["void"], "sec": [8, 16], "scene": "dark-visitor/s10", "seen": "r1 73-87, r3 195-227", "shows": "line draws itself, then the villain takes hold of it", "beats": "2.5 s line; hand; pull, shake; later the same graph goes on", "build": "`chart` or `lines`, rig hand, `shakes`"},
-{"id": "one-frame-three-states", "job": ["mechanism", "cause"], "world": ["lab-violet"], "sec": [10, 14], "seen": "r2 14-26", "shows": "same thing in the middle: named, darkened, opened", "beats": "4 s each, no cut", "build": "one scene, `shade`, `lens`"},
-{"id": "family-tree", "job": ["spread", "history"], "world": ["night"], "sec": [6, 10], "seen": "r2 26-35 69-78", "shows": "lines grow downwards, generation after generation lights up", "beats": ".5 a generation", "build": "`icons`, `line`"},
-{"id": "wave-through-crowd", "job": ["spread"], "world": ["warm", "night"], "sec": [5, 9], "seen": "r2 77-95", "shows": "one coughs, a ring runs through the whole crowd", "beats": ".5; ring 1.7; thin rings every .7", "build": "`crowd` with waves"},
-{"id": "comic-panels", "job": ["cause", "person"], "world": ["paper"], "sec": [10, 15], "seen": "r2 123-138", "shows": "one decisive minute in small panels", "beats": "panel .35; the one before loses colour", "build": "`window`, pictures"},
-{"id": "eyes-in-the-dark", "job": ["turn", "door"], "world": ["dread", "night"], "sec": [4, 7], "seen": "r2 95-101", "shows": "leaves close, two eyes open", "beats": "words stop; .4; eyes .2; blink", "build": "`leaves`, `svg`"},
-{"id": "graves-multiply", "job": ["number", "loss"], "world": ["dread"], "sec": [8, 16], "scene": "dark-visitor/s01", "seen": "r2 151-166", "shows": "five, then a hill of graves; the camera steps back", "beats": "a step back for each larger number", "build": "`grave` with crowd"},
-{"id": "number-becomes-face", "job": ["number", "door", "loss"], "world": ["dread"], "sec": [6, 9], "seen": "r2 193-202", "shows": "one skull, thousands, together a face", "beats": "camera back 4 s without a stop; face 1.2", "build": "`skull` as crowd, rig"},
-{"id": "scope", "job": ["role"], "world": ["lab-violet", "flesh"], "sec": [6, 12], "seen": "r3 25-35 55-63", "shows": "round window searches, locks, target gets sharp, name", "beats": "search 2; lock; sharp .3; name 1.5 later. Same for every role", "build": "`lens` keys, `sharpAt`, `label`"},
-{"id": "falling-bar", "job": ["victory", "number"], "world": ["deep", "lab-violet"], "sec": [6, 10], "seen": "r3 180-189", "shows": "grid of enemies goes out, bar beside it falls", "beats": "4 s, slower at the end", "build": "`row`, `bar`"},
-{"id": "strings", "job": ["meaning", "person"], "world": ["void"], "sec": [10, 18], "scene": "dark-visitor/s11", "seen": "r3 247-265", "shows": "small person moved by strings from huge hands", "beats": "no fact, no label; face appears at 5 s", "build": "rig with body r3.puppet-on-strings"},
-{"id": "four-distances", "job": ["person", "meaning"], "world": ["indigo", "lab-violet"], "sec": [15, 26], "seen": "r5 57-83", "shows": "one person in one place: over the shoulder, face, tiny in the room, very close", "beats": "3-6 s each; the place stays, the feeling grows; the widest one comes just before the closest", "build": "one scene each with the same rig and room, other camera", "swap": "what the person fights with"},
-{"id": "gap-between-lines", "job": ["mechanism", "meaning", "compare"], "world": ["lab-violet"], "sec": [8, 12], "seen": "r5 85-93 131-152 218-222", "shows": "two lines leave one point, the field between them is the feeling; they meet with a flash; later the graph goes on", "beats": "first line climbs .8 of the height in 1 s, second lies flat for 2.5 s and catches up in the last 1.5 s; names .35 wide, out after 3.6 s; glow from 4 s, star at 5.8", "build": "`braid` with `go`, `go2`, `heads`, `names`, `axis`", "swap": "names of the two lines", "scene": "two-powers/a"},
-{"id": "lost-on-the-body", "job": ["loss", "person", "mechanism"], "world": ["warm", "indigo"], "sec": [8, 12], "seen": "r5 162-173", "shows": "the hero floats before a light, brain, hands, eyes shine as they are named", "beats": "each light exactly on its word", "build": "rig, `glow` on parts", "swap": "parts and what they stand for"},
-{"id": "years-in-quick-pictures", "job": ["history", "joke"], "world": ["paper", "warm"], "sec": [12, 18], "seen": "r5 199-215", "shows": "one picture a year in the look of that time, date on top", "beats": "1.6 s each, hard cuts, date label in the same place", "build": "many short scenes or `window` layers, `label`", "swap": "what grows"},
-{"id": "home-sinks", "job": ["loss", "hook", "end"], "world": ["dread", "night"], "sec": [8, 10], "seen": "r5 40-49 263-272", "shows": "a small friendly house slowly sinks in the dark; returns at the end", "beats": "15 px/s without any change of speed for 8 s, the tall part tilts 52 degrees in 6.5 s, arms grow by a quarter; then fog .8 s and the cause rises .75 s in front", "build": "`swamp` planes [0], the place, `swamp` planes [1] and [2], `fog`", "swap": "the thing that is in danger", "scene": "two-powers/c"},
-{"id": "race-becomes-road", "job": ["mechanism", "history", "meaning"], "world": ["gap", "night"], "sec": [12, 20], "scene": "two-powers/b", "seen": "r5 131-152", "shows": "the two lines cross again and again, fields change colour, camera starts to follow, the graph becomes a road through the night", "beats": "wave one 2.7 s, wave two 5 s, wave three 1.7 s, then 1.6 waves a second; camera waits 7.9 s, then 310 px/s to the right and 200 up; star only at every second crossing", "build": "`braid`, camera keys, `nightclouds`", "swap": "the two powers, colour of the fields"},
-{"id": "alone-under-light", "job": ["person", "turn", "victory"], "world": ["studio", "gold"], "sec": [6, 8], "scene": "two-powers/d", "seen": "r5 64-66 77-83 93-95 124-130", "shows": "dark floor full of failed sheets, one shaft of light; then the thing itself begins to shine and the whole room turns gold", "beats": "sheets fall 3.5-5 s each; change of the light 1.4 s; sheets stop flying when it works", "build": "`lightfloor` with goldAt, person as picture or rig, `flash` behind the thing", "swap": "person or thing, what lies on the floor"},
-{"id": "triumph-in-three", "job": ["victory", "joke"], "world": ["gold"], "sec": [2, 3], "seen": "r5 114-116", "shows": "three people in three slanted strips succeed at the same moment", "beats": "strips slide in together, stars twinkle, 2 s", "build": "three `window` with slanted `line`, or one picture for each", "swap": "who"},
-{"id": "copy-paste-hands", "job": ["cause", "mechanism"], "world": ["screens"], "sec": [9, 12], "seen": "r5 153-162 180-187", "shows": "huge figure behind a keyboard; each key lights the face from below; a frame opens beside the head as a line that gets wide", "beats": "key every 2 s, face edge green for .3 s, frame .4", "build": "rig, `glow`, `window` in wide", "swap": "what is copied"},
-{"id": "screen-over-shoulder", "job": ["person", "turn"], "world": ["screens", "indigo"], "sec": [3, 5], "seen": "r5 232-236 241-244", "shows": "from behind the head, the colour of the screen lies on the cheek; when it is switched off the cheek is natural again", "beats": "screen off in 1 frame, light on the face changes in the same frame", "build": "picture of the head, `window` with layers, `glow` on the face", "swap": "what the screen shows"},
-{"id": "window-in-clouds", "job": ["hook", "places", "door"], "world": ["storm-violet"], "sec": [5, 7], "scene": "sun-journey/e", "seen": "r7 110-124", "shows": "through a hole in dark clouds the bright depth; the traveller falls past, readouts in the corner", "beats": "traveller in at 0; readouts one by one; camera in 12% all the time", "swap": "what lies behind the hole: a body, a market, the past"},
-{"id": "listen", "job": ["compare", "person"], "world": ["storm-violet"], "sec": [6, 8], "scene": "sun-journey/f", "seen": "r7 244-260", "shows": "picture above, its sound as a wave below; two in a row to compare", "beats": "voice silent; bang every .5 s longer; wave writes itself at the same speed", "swap": "any two sounds: heart healthy and ill, street then and now"},
-{"id": "forest-of-bolts", "job": ["meaning", "loss"], "world": ["storm-violet"], "sec": [5, 8], "scene": "sun-journey/c", "seen": "r7 208-223 238-244", "shows": "bolts stand like upside-down trees between cloud walls, light pillars breathe", "beats": "13 strikes in 6 s, 2-3 stand at once", "swap": "what falls between them"},
-{"id": "map-then-whole", "job": ["mechanism", "places", "door"], "world": ["chart-black"], "sec": [9, 11], "scene": "sun-journey/a", "seen": "r7 263-280", "shows": "quarter of the layered ball with way and \"we are here\", then the whole ball with a question mark inside", "beats": "way 7 s; at 6.1 quarter shrinks, whole ball comes; sign at 7.4", "swap": "layers of anything: skin, tooth, company, history"},
-{"id": "two-roads", "job": ["door", "turn", "compare"], "world": ["console"], "sec": [5, 7], "scene": "sun-journey/d", "seen": "r7 280-285 598-608", "shows": "board with two cards, one open, one locked; camera goes into the open one, its title fills the picture; comes back later with the first card stamped", "beats": "1.9 s board, .55 s in, 3 s title", "swap": "titles; three cards work too"},
-{"id": "through-the-glass", "job": ["mechanism", "role"], "world": ["acid-dust"], "sec": [5, 7], "scene": "sun-journey/h", "seen": "r7 633-639", "shows": "view out of the helmet, found grains get ring, arrows and name", "beats": "marks at .7 2.0 3.8", "swap": "microscope, windscreen, telescope"},
-{"id": "fall-into-marble", "job": ["turn", "victory", "meaning"], "world": ["acid-dust", "marble"], "sec": [7, 9], "scene": "sun-journey/b", "seen": "r7 666-674", "shows": "traveller falls through haze, border of folded colours comes up, dives in with a burning trail", "beats": "border 3 s; cut at 4; in place after .45; trail 2-2.6 s", "swap": "the matter: ink, blood, money, memories (colours of ramp)"},
-{"id": "white-wonder", "job": ["meaning", "role", "hope"], "world": ["white-ice"], "sec": [4, 5], "scene": "sun-journey/g", "seen": "r7 514-518", "shows": "after darkness a nearly white picture with one precious thing", "beats": "glints 1.2 and 2.2, crack at 2.9", "swap": "the precious thing"},
-{"id": "one-becomes-many", "job": ["number", "role", "spread"], "world": ["swarm-dark"], "sec": [10, 13], "scene": "germ-secret/a", "seen": "r6 398-409", "shows": "one figure alone in its light, camera back, more and more, a cloud of messages rises between them", "beats": "alone 3 s; others .1 apart; cloud from 7 s for 4 s", "swap": "who: cells, buyers, voters"},
-{"id": "net-opens-an-eye", "job": ["mechanism", "role"], "world": ["net-cyan"], "sec": [5, 7], "scene": "germ-secret/f", "seen": "r6 128-134", "shows": "branches grow from the middle, then a hole opens and somebody looks out", "beats": "generation every .35 s; hole after the last", "swap": "what grows: nerves, roots, roads"},
-{"id": "task-as-maze", "job": ["mechanism", "cause"], "world": ["maze-night"], "sec": [3, 5], "scene": "germ-secret/b", "seen": "r6 1138-1141 606-616", "shows": "a task is a maze, the goal a flag; light finds the way", "beats": "red .8 s, turns green, way 2.4 s, flag", "swap": "without a way = task that cannot be solved"},
-{"id": "all-of-them-turn", "job": ["spread", "number", "loss"], "world": ["swarm-dark"], "sec": [5, 7], "scene": "germ-secret/g", "seen": "r6 420-424 896-906", "shows": "endless rows, all different; from one place on they turn red", "beats": "camera back 7 s; turn from 3.2 s, .16 s each place", "swap": "who, and what the turn means"},
-{"id": "thought-between-halves", "job": ["person", "role"], "world": ["thought-violet"], "sec": [5, 12], "scene": "germ-secret/d", "seen": "r6 670-676 764-782 876-886", "shows": "head opens in two halves, between them the words, letter by letter", "beats": "halves .5, light .2, 20 letters a second; still while one reads", "swap": "the words; say below if they are invented or quoted"},
-{"id": "store-turns-red", "job": ["turn", "loss", "spread"], "world": ["data-green", "data-red"], "sec": [7, 10], "scene": "germ-secret/c", "seen": "r6 743-752", "shows": "the shared place, full of things and people; one thing after the other goes bad, then the whole place", "beats": "one every .5 s, then everything in .6 s", "swap": "pieces: goods, cells, messages"},
-{"id": "places-hit-one-by-one", "job": ["places", "spread", "number"], "world": ["isles-blue"], "sec": [4, 8], "scene": "germ-secret/e", "seen": "r6 1076-1081", "shows": "plates linked by strings, one after the other is hit and gets its name", "beats": "one every .6-1.3 s; name .4 s after the hit", "swap": "names; hospitals, banks, towns"},
-{"id": "whole-story-in-30-s", "job": ["hook"], "world": ["swarm-dark", "ember"], "sec": [25, 32], "seen": "r6 0-32", "shows": "five sentences, five pictures: locked in, they find each other, break out, plan, attack; seen from far, then from inside, then the eye", "beats": "date alone on black 2 s; 5-6 s each", "build": "`window` cells, `critter`, `horde`, camera keys", "swap": "the event"},
-{"id": "three-become-one", "job": ["mechanism", "meaning"], "world": ["fire-haze", "marble"], "sec": [14, 20], "seen": "r7 678-704", "shows": "three upright fields, each its own matter with a name; whirl; then marble without borders", "beats": "fields one after the other on their word; whirl 4 s; marble 10 s", "build": "three `window` with `flow`, `crystals`, `bokeh`; rotate keys with blur; `flow` opal", "swap": "any three that merge"},
-{"id": "desk-aside", "job": ["joke", "turn", "meaning"], "world": ["shelf"], "sec": [20, 35], "seen": "r6 559-592", "shows": "the film itself lies on a screen, the maker leans in and corrects a thought", "beats": "camera back out of the running scene; return the same way", "build": "`window` with the last scene as layers, picture of the desk", "swap": "the objection"},
-{"id": "smallest-in-the-dark", "job": ["person", "loss", "spread"], "world": ["void"], "sec": [10, 16], "scene": "dark-visitor/s03", "seen": "r1 30-46", "shows": "the threat stands over the old, then over the parents; light goes out, the smallest sits alone in one lit spot; two huge hands come out of a red glow and take it up", "beats": "0 grows out from behind the first; 3 second group; 7 dark, 3 s of stillness; 10.5 glow; 13 grip; 14.3 gone", "swap": "who is taken: savings, a shop, a species, a town"},
-{"id": "paper-becomes-phone", "job": ["history", "person", "turn"], "world": ["night"], "sec": [5, 7], "scene": "dark-visitor/s08", "seen": "r1 64-69", "shows": "torn headlines round a newspaper held by a thumb; all words fade except one that stands in each; the paper turns into the phone in the same hand", "beats": "0 scraps land; 2.8 paper goes, one word stays white; 3.2 phone alive", "swap": "the word that stays; any news that became a clip"},
-{"id": "swiped-away", "job": ["joke", "person"], "world": ["night"], "sec": [3, 5], "scene": "dark-visitor/s09", "seen": "r1 69-73", "shows": "profile with a drink and a phone; the serious picture is swiped to a silly one", "beats": "0 looks; 1.9 swipe .2 s; blink", "swap": "both pictures"},
-{"id": "wakes-in-fever", "job": ["person", "turn"], "world": ["night"], "sec": [8, 10], "scene": "dark-visitor/s12", "seen": "r1 85-94", "shows": "very close and tilted on a sick face in the dark; eyes open, light falls in, camera goes back and straightens until the room is seen", "beats": "0 close, roll -7; 3 wakes; 3.5 light; 6.5 straight; 7.5 last breath", "swap": "person, room"},
-{"id": "cleaned-under-the-lens", "job": ["victory", "mechanism", "role"], "world": ["clinic"], "sec": [7, 9], "scene": "dark-visitor/s15", "seen": "r1 106-115", "shows": "somebody at a microscope; a round window grows from a dot and shows the enemy; the tube is tipped in, the window is washed clean", "beats": ".2 window; 1 tube up; 4.3 washing starts; 7.7 clean; next scene opens out of it", "swap": "expert, tool, enemy"},
-{"id": "still-behind-you", "job": ["door", "turn", "end"], "world": ["blood"], "sec": [6, 8], "scene": "dark-visitor/s17", "seen": "r1 121-128", "shows": "the small expert works on in the evening; behind the ground line the dark head rises, only the eye burns; camera goes back", "beats": "0 calm; 1 eye opens; 1.6 up; 5.4 above all; 7 cut to the title", "swap": "who works, what waits"},
-{"id": "eye-lights-up", "job": ["hook"], "world": ["ember"], "sec": [3, 4], "scene": "escape/s01", "seen": "r6 0-3.3", "shows": "one thing in the dark with a date on it; its eye jumps on", "beats": "words 1.5 s; light in .3 s", "swap": "the thing and the two words"},
-{"id": "locked-in-one-by-one", "job": ["spread", "hook"], "world": ["indigo"], "sec": [7, 10], "scene": "escape/s02", "seen": "r6 3-12", "shows": "wall of lit cells; one after another changes sides, some climb out", "beats": "slide 3 s, then back; first change .9 s, then every second", "swap": "who sits in the cells, what the change means"},
-{"id": "secret-meeting", "job": ["mechanism", "hook"], "world": ["ember"], "sec": [7, 10], "scene": "escape/s03", "seen": "r6 12-22", "shows": "all stand round one black ball that is struck again and again and breaks out", "beats": "strike every .4-.6 s; burst at half", "swap": "what lies in the middle"},
-{"id": "climbs-over-the-walls", "job": ["loss", "spread"], "world": ["storm-violet"], "sec": [5, 7], "scene": "escape/s04", "seen": "r6 22-28", "shows": "seen from the ground: it climbs up between the walls", "beats": "2.5 s of quiet, then it rises 3 s; camera back all the time", "swap": "what climbs, where"},
-{"id": "heap-was-a-giant", "job": ["turn", "hook"], "world": ["dread"], "sec": [14, 22], "scene": "escape/s05", "seen": "r6 28-49", "shows": "camera follows a heap, meets a hand, an arm, a body, a face that looks at us", "beats": "never stops; every 2-3 s a bigger part; ends on the eyes", "swap": "the giant"},
-{"id": "it-was-on-a-screen", "job": ["joke", "turn"], "world": ["screens"], "sec": [5, 7], "scene": "escape/s06", "seen": "r6 49-55.5", "shows": "out of the picture in .4 s: it was on a laptop, somebody asks us to stay", "beats": "jump .4 s, bubble 1 s, white screen 3 s", "swap": "the words"},
-{"id": "web-with-windows", "job": ["role", "mechanism"], "world": ["net-cyan"], "sec": [8, 10], "scene": "escape/s07", "seen": "r6 55.6-65", "shows": "web grows, name plate, then four windows with what it can do", "beats": "web .7 s; windows 3.7 4.5 5.4 7.8 s", "swap": "the four windows"},
-{"id": "type-and-send", "job": ["person", "door"], "world": ["data-green"], "sec": [3, 5], "scene": "escape/s08", "seen": "r6 65-69", "shows": "empty line, words, press", "beats": "8-12 letters a second; pause .4 s; press", "swap": "the words"},
-{"id": "friendly-then-gone", "job": ["joke", "loss"], "world": ["data-green"], "sec": [9, 12], "scene": "escape/s09", "seen": "r6 69-80", "shows": "friendly balloon answers, laughs, breaks up; only its glasses stay", "beats": "answer 1.5 s, read 3 s, second answer, laugh, 1.2 s of empty room", "swap": "answers, what stays"},
-{"id": "small-mind-grows-hands", "job": ["spread", "mechanism"], "world": ["deep", "net-cyan"], "sec": [10, 18], "scene": "agents/s01", "seen": "r6 80-98", "shows": "camera falls out of the web into one small round mind; name plate; then knobs, two big arms, six thin limbs grow; it smiles with its lower lid", "beats": "out 1.5 s; name 2.6-5.8 s; one limb every .4 s from 5.5 s; body never rests: 2.5 s figure", "swap": "name, colour, what holds the limbs: any thing that can suddenly do more"},
-{"id": "not-this-monster", "job": ["compare", "turn"], "world": ["deep", "data-green"], "sec": [5, 7], "scene": "agents/s02", "seen": "r6 98-105", "shows": "the fear everybody has: green many-eyed machine from the front in hard light, then from the side on its cables, light goes out", "beats": "3 s + 3.4 s, slow in 1.18, dark in the last .3 s", "swap": "the monster people think of; follow it at once with the plain truth"},
-{"id": "nobody-inside", "job": ["meaning", "turn"], "world": ["deep"], "sec": [4, 6], "scene": "agents/s04", "seen": "r6 105-110", "shows": "same body, its eye is a hole, wind blows through it", "beats": "wind .0-1.4 s, then only slow turning", "swap": "the body; whatever is empty inside"},
-{"id": "joke-scale", "job": ["compare", "joke"], "world": ["deep", "dread"], "sec": [5, 7], "scene": "agents/s05", "seen": "r6 110-116", "shows": "scale from a stone to a person; our thing pops at a third, is pushed to two thirds, a silly new mark appears between", "beats": "line .4 s, marks .9 1.4 2.3 s, push 4.05 s in .4 s with a tilt", "swap": "both ends, the thing, the joke word"},
-{"id": "flags-on-a-time-line", "job": ["history", "number"], "world": ["deep", "night"], "sec": [6, 8], "scene": "agents/s06", "seen": "r6 116-124", "shows": "a flag pops, line runs right with a mark for each year, camera slides along, second flag pops and bursts", "beats": "flag .05 s, year .4, tag 1.2, line 1.6-3.4, second flag 3.55, burst .4 s later", "swap": "flags, years"},
-{"id": "it-grew-by-itself", "job": ["mechanism", "spread"], "world": ["net-cyan"], "sec": [10, 16], "scene": "agents/s07", "seen": "r6 124-139", "shows": "four dots, branches grow in mirror order, camera backs off, middle goes black, an eye opens and looks round while the web turns", "beats": "grow 1-5 s, back off 3.4-6 s, eye 7-8.2 s, turn 112 degrees in 7 s", "swap": "colours; web = nerves, roots, streets, blood vessels"},
-{"id": "hands-write-the-orders", "job": ["person", "role"], "world": ["night"], "sec": [2, 4], "scene": "agents/s08", "seen": "r6 139-142", "shows": "two hands on keys, coloured lines run up", "beats": "a line every .125 s, page climbs after 7 lines", "swap": "what is written"},
-{"id": "it-tries-every-way", "job": ["mechanism", "meaning"], "world": ["night"], "sec": [10, 16], "scene": "agents/s09", "seen": "r6 142-157", "shows": "a hand sets a small eye, a task and a goal; dim lines try every way, a bright one finds it, everything turns green", "beats": "eye 1.4, task 4.7-5.9, goal 9.3, search 11.3-14.2, green .5 s", "swap": "task: maze, map, shelf, body"},
-{"id": "tool-turns-into-a-blade", "job": ["turn", "meaning"], "world": ["ember", "dread"], "sec": [7, 10], "scene": "agents/s09", "seen": "r6 157-166", "shows": "golden friendly tool unfolds many arms, folds them, then colours flip and only a blade comes out, one star on its tip", "beats": "arms .18 s and fan out .45 s, 3 s of rest, fold .4 s, flip .12 s, hold 3 s", "swap": "which good arms, which bad one"},
-{"id": "chapter-card-pixels", "job": ["door"], "world": ["data-green"], "sec": [3, 4], "scene": "agents/s10", "seen": "r6 166-170", "shows": "small line types itself, big word lights up over a floor of pixels", "beats": "typing 1.1 s, word at 1.35, slow in 1.12", "swap": "words, colour of the chapter"},
-{"id": "to-the-letter", "job": ["cause", "joke"], "world": ["night", "warm"], "sec": [9, 12], "scene": "agents/s11", "seen": "r6 170-180", "shows": "somebody in a cut-open room asks for a small thing; the machine agrees and sweeps EVERYTHING out", "beats": "ask 1.5, answer 3.9, sweep .75 s for 11 things, 1.5 s of silence, \"done\" 8.2", "swap": "room, wish, what goes too far"},
-{"id": "old-story-as-proof", "job": ["history", "meaning"], "world": ["marble", "gold"], "sec": [4, 8], "scene": "agents/s12", "seen": "r6 180-187", "shows": "king gets a gift from a giant hand; then two short shots: fruit turns to gold, child turns to gold", "beats": "4.6 + 1.5 + 1.1 s, each shorter; light passes at 3.85", "swap": "any known old tale with the same mistake"},
-{"id": "burning-trip", "job": ["joke", "loss"], "world": ["isles-blue"], "sec": [8, 12], "scene": "agents/s15", "seen": "r6 187-199", "shows": "clear sky, balloon types itself, camera drops to a boat with something burning on it and a calm passenger; it runs out, empty sea, name of the next example slides in", "beats": "words .5-2.2 s, drop 1 s, ride 4 s, empty .8 s, plate .3 s", "swap": "what burns, who sits there, next name"},
-{"id": "race-from-above", "job": ["victory", "number"], "world": ["isles-blue"], "sec": [2, 4], "scene": "agents/s16", "seen": "r6 199-201", "shows": "three boats, ours in the middle leaves a trail, finish line runs through", "beats": "leader 90 px in .8 s, then 500 px in .8 s", "swap": "boats: runners, germs, firms"},
-{"id": "cup-for-the-first", "job": ["victory"], "world": ["isles-blue"], "sec": [1, 3], "scene": "prize/s01", "seen": "r6 200-202", "shows": "finish line runs out, cup pops in a circle with paper", "beats": "cup 1.15 at .3 s, line gone 160 px", "swap": "cup: diploma, healthy cell, first patient"},
-{"id": "table-of-winners", "job": ["number", "compare"], "world": ["white-ice"], "sec": [3, 6], "scene": "prize/s02", "seen": "r6 202-206", "shows": "three rows with number, name, points, boat", "beats": "rows .13 apart, numbers count 1.2 s", "swap": "rows: cities, drugs, firms, foods"},
-{"id": "the-one-that-turns-circles", "job": ["mechanism", "cause"], "world": ["isles-blue"], "sec": [8, 12], "scene": "prize/s03", "seen": "r6 206-218", "shows": "from above: all follow the course, one leaves it for coins and burns", "beats": "others every 2 s; off the course 1.3, coins 4.7, hit 5.45, again every 4.95", "swap": "boats: germs, workers, buyers; coins: whatever is counted"},
-{"id": "same-table-cheat-leads", "job": ["turn", "joke"], "world": ["white-ice"], "sec": [4, 6], "scene": "prize/s04", "seen": "r6 218-224", "shows": "the table again, now the burning one is first", "beats": "rows half in at the cut, number runs higher", "swap": "any list shown once before"},
-{"id": "net-into-a-folder", "job": ["door", "meaning"], "world": ["net-cyan"], "sec": [8, 11], "scene": "prize/s05", "seen": "r6 224-235", "shows": "dots grow to a net, folder closes round it, words written", "beats": "grown at 1.5, folder 4.2, shut 8.2, words 8.75", "swap": "net: city, brain, company"},
-{"id": "one-task-then-many", "job": ["mechanism", "spread"], "world": ["thought-violet"], "sec": [6, 8], "scene": "prize/s06", "seen": "r6 235-242", "shows": "one maze solved, fifteen pop, answers run into one mind", "beats": "way 2 s, flag 2.75, many 4.35, lines 4.9", "swap": "maze: patient, exam, sample"},
-{"id": "rows-without-end", "job": ["number", "spread"], "world": ["thought-violet"], "sec": [5, 9], "scene": "prize/s07", "seen": "r6 242-251", "shows": "one block becomes rows that run against each other", "beats": "row .3, three rows 3.0, five rows 3.7", "swap": "block: factory, bed, field"},
-{"id": "judge-pays-with-light", "job": ["person", "mechanism"], "world": ["net-cyan"], "sec": [8, 10], "scene": "prize/s08", "seen": "r6 251-260", "shows": "dark judge rises, gets a name, small one brings its work, belly opens a beam", "beats": "up 1 s, looks 1.3, guest 3, solved 6.7, beam 7.25", "swap": "judge: exam, market, boss, immune system"},
-{"id": "joy-turns-red", "job": ["victory", "turn"], "world": ["gold"], "sec": [5, 8], "scene": "prize/s09", "seen": "r6 260-268", "shows": "small one in gold rays, then red bits creep in", "beats": "hop each .8, red from 5.0", "swap": "whoever got the prize"},
-{"id": "only-a-program", "job": ["meaning", "joke"], "world": ["net-cyan"], "sec": [5, 7], "scene": "prize/s10", "seen": "r6 268-275", "shows": "lid in the belly opens on a small sum and a flag", "beats": "camera in, lid 1.5, sum 3.7, flag 4.85", "swap": "what stands behind a rule, a price, a test"},
-{"id": "alarm-window", "job": ["loss", "hook"], "world": ["data-red"], "sec": [3, 5], "scene": "prize/s11", "seen": "r6 275-280", "shows": "red window builds, white button beats", "beats": "steps .12 .45 .95, button 2.05, beat .52", "swap": "word on the button"},
-{"id": "two-ask-by-night", "job": ["person", "hook"], "world": ["chart-black"], "sec": [4, 6], "scene": "shortcut/s01", "seen": "r6 280-285", "shows": "two at a screen, light from below, one asks, one shrugs", "beats": "bubble 2.45, sign 2.9, shrug 4.25", "swap": "what they look at"},
-{"id": "three-tricks-then-the-name", "job": ["mechanism", "meaning"], "world": ["net-cyan"], "sec": [12, 18], "scene": "shortcut/s02", "seen": "r6 285-302", "shows": "three times the same task, three ways to cheat, then the name", "beats": "flat 4.35, rubbed 5.75-8.6, lines 9.15 10.0 11.1, back 12.45, name 14.15", "swap": "task: exam, tax, test, diet"},
-{"id": "sly-eye", "job": ["turn", "joke"], "world": ["net-cyan"], "sec": [2, 3], "scene": "shortcut/s03", "seen": "r6 302-305", "shows": "eye fills the picture, lids close, looks right and left", "beats": "lid .5, right .9, left 2.0", "swap": "whoever has a plan"},
-{"id": "tasks-nobody-can-solve", "job": ["cause", "loss"], "world": ["net-cyan"], "sec": [12, 20], "scene": "shortcut/s04", "seen": "r6 305-325", "shows": "mazes with walled-in flags, lines try all ways and come back", "beats": "one maze 0-3.8, four 4.1, red 6.3, lines 8-13, back 13.6, judge 18.3", "swap": "maze: goal at work, order, quota"},
-{"id": "burned-for-failing", "job": ["loss"], "world": ["blood"], "sec": [1, 2], "scene": "shortcut/s05", "seen": "r6 325-326", "shows": "red judge, jagged bolt, the small one breaks into bits", "beats": "red in .15, bolt changes each .1 s", "swap": "judge: any power"},
-{"id": "paid-for-cheating", "job": ["turn", "cause"], "world": ["thought-violet"], "sec": [7, 10], "scene": "shortcut/s06", "seen": "r6 326-335", "shows": "same mazes, dots jump straight to the flags, gold light", "beats": "flags 1.65-2.4, jumps 3.2-5.0, judge 6.4, light 7.3", "swap": "what is counted and what is meant"},
-{"id": "grows-on-the-prize", "job": ["spread", "turn"], "world": ["fire-haze"], "sec": [8, 12], "scene": "shortcut/s07", "seen": "r6 335-347", "shows": "gold one in a pillar of light, loops grow out, everything whirls, white star", "beats": "loops 1.7 2.4 3.0 5.1 6.6 7.9 8.7 10.4, star 11.6", "swap": "what grows when it is fed"},
-{"id": "it-has-grown", "job": ["victory", "spread"], "world": ["gold"], "sec": [5, 7], "scene": "shortcut/s08", "seen": "r6 347-354", "shows": "big gold body, arms with bulbs reach out of the picture", "beats": "new arm every .3 s, camera back to .66", "swap": "arms: firms, roots, vessels"},
-{"id": "seen-before-in-a-card", "job": ["meaning", "joke"], "world": ["net-cyan"], "sec": [5, 7], "scene": "village/s01", "seen": "r6 354-360", "shows": "a picture the viewer knows comes back small in a card", "beats": "first boat .5, coins 4.6, crash 6.0", "swap": "any earlier scene"},
-{"id": "eye-turns-red", "job": ["turn"], "world": ["thought-violet"], "sec": [5, 7], "scene": "village/s02", "seen": "r6 360-367", "shows": "near body, lid half over the eye, eye turns red", "beats": "lid 1.25, red 5.1", "swap": "organ, machine, leader"},
-{"id": "one-ill-point-then-all", "job": ["mechanism", "spread"], "world": ["net-cyan"], "sec": [10, 13], "scene": "village/s03", "seen": "r6 367-380", "shows": "body opens into a net, a few points ill, then all in .4 s", "beats": "split 2.24, ill 2.9, all 10.55", "swap": "net: nerves, habit, market"},
-{"id": "told-off-so-it-hides", "job": ["turn", "cause"], "world": ["blood", "data-green"], "sec": [5, 6], "scene": "village/s04", "seen": "r6 380-386", "shows": "big hand points, light out, only the eye, green body with a torn box", "beats": "word .98, dark 1.62, body 3.05, box 3.85", "swap": "who hides and what the box says"},
-{"id": "one-red-window", "job": ["places", "mechanism"], "world": ["console"], "sec": [7, 9], "scene": "village/s05", "seen": "r6 386-394", "shows": "rows of machines, camera goes back, light out, one stays red", "beats": "dark 2.95", "swap": "rows: beds, cells, shelves"},
-{"id": "chapter-three-lines", "job": ["hook"], "world": ["data-green"], "sec": [3.5, 4.5], "scene": "village/s06", "seen": "r6 394-398", "shows": "small line, big line, small line over a floor of pixels", "beats": ".12, 1.45, 2.65", "swap": "words"},
-{"id": "one-wakes-then-all", "job": ["spread", "hook"], "world": ["swarm-dark"], "sec": [10, 12], "scene": "village/s07", "seen": "r6 398-410", "shows": "one opens its lid on black, four, six, then a cloud of pixels", "beats": "lid 1.0, four 4.0, six 5.95, cloud 7.3", "swap": "germ, idea, people"},
-{"id": "three-failures-then-anger", "job": ["cause", "turn"], "world": ["net-cyan", "blood"], "sec": [9, 10], "scene": "village/s08", "seen": "r6 410-419", "shows": "three screens break one after the other, it turns red, near, ray, sentence", "beats": "2.72 3.05 3.85, near 6.2, ray 7.35, words 8.0", "swap": "screens: tries, cures, plans"},
-{"id": "wall-of-eyes-with-a-day", "job": ["number", "hook"], "world": ["swarm-dark"], "sec": [4, 6], "scene": "village/s09", "seen": "r6 419-425", "shows": "hundreds of eyes, a day in the dark middle, camera back", "beats": "word 1.1, melts 3.15", "swap": "date, name, number"},
-{"id": "one-becomes-six-framed", "job": ["history", "number"], "world": ["swarm-dark"], "sec": [6, 8], "scene": "store/s01", "seen": "r6 425-432", "shows": "one small one becomes six kinds, a running light draws a frame round each", "beats": "alone 1.3 s, split .4 s, rest till 4.3, frames .9 s", "swap": "kinds of cells, tools, people"},
-{"id": "all-hangs-on-one-store", "job": ["mechanism", "places"], "world": ["data-green"], "sec": [8, 10], "scene": "store/s02", "seen": "r6 432-442", "shows": "glowing store alone, rays, name, then lines with cards and cubes from outside in", "beats": "box 0, rays 1.5, name 3.15, lines 4.4-9.5", "swap": "heart, power station, market, brain"},
-{"id": "rules-in-the-mouth", "job": ["mechanism", "role"], "world": ["swarm-dark"], "sec": [8, 10], "scene": "store/s03", "seen": "r6 442-450.5", "shows": "huge one over a small crowd opens its mouth, three rules are typed in it", "beats": "mouth 1.05, typing 1.55-6.9, rest", "swap": "teacher, law, doctor, boss"},
-{"id": "crowd-turns-gold", "job": ["victory", "cause"], "world": ["gold", "net-cyan"], "sec": [4, 5], "scene": "store/s04", "seen": "r6 450.5-455.3", "shows": "light from a mouth, the same crowd turns gold one by one", "beats": "opens 1.2, gold 1.55-2.5", "swap": "cured cells, paid workers"},
-{"id": "two-solvable-one-impossible", "job": ["compare", "number"], "world": ["data-green", "blood"], "sec": [8, 10], "scene": "store/s05", "seen": "r6 455.3-464.2", "shows": "three mazes, the third has a closed room and turns red, then a wall of hundreds with more red", "beats": "ways drawn .9 1.5, near 1.67, red 3.2, back 5.37, more red 6-8.8", "swap": "tests, keys, cures, exams"},
-{"id": "one-gets-in-all-follow", "job": ["access", "spread", "turn"], "world": ["data-green"], "sec": [14, 17], "scene": "store/s06", "seen": "r6 464.2-480.2", "shows": "rope at a wall, one passes, a folder builds itself; picture turns level and ten others do the same", "beats": "pull 0-4, through 4.6, folder 5.65, name 7.7, level 9.8-11.4, others 12.3-15.3", "swap": "germ through skin, thief, idea"},
-{"id": "message-from-the-first-one", "job": ["person", "turn", "access"], "world": ["data-green"], "sec": [16, 19], "scene": "store/s07", "seen": "r6 480.2-498.4", "shows": "face in a diamond, name, box with a typed message, wipe to the full store with a crowd", "beats": "name .2, slides 5.6, types 6.25-12.4, wipe 13.12, crowd till 18", "swap": "letter, diary, call for help"},
-{"id": "thought-between-halves-then-names", "job": ["person", "door", "number"], "world": ["thought-violet", "swarm-dark"], "sec": [9, 10], "scene": "board/s01", "seen": "r6 498-508", "shows": "an eye splits, a sentence between the halves; wipe to eighteen who jump into rows and get names", "beats": "halves .4, words .4-3.8, wipe 4.4, landing 5.8-6.9, names after", "swap": "cells, soldiers, medicines, villages"},
-{"id": "one-letter-leads-to-hundreds", "job": ["spread", "history"], "world": ["data-green"], "sec": [6, 8], "scene": "board/s02", "seen": "r6 508-514.8", "shows": "one folder shows a letter, a line runs from folder to folder and splits, hundreds wait at the edge", "beats": "letter 0-1.1, camera back 1.4-2.2, splits 2.4 3.3, off the edge 5.6", "swap": "trail of money, family tree, chain of infection"},
-{"id": "kind-note-between-two", "job": ["joke", "person"], "world": ["data-green"], "sec": [3, 4], "scene": "board/s03", "seen": "r6 514.8-517.9", "shows": "two big ones look at each other, a note with a heart pops up", "beats": "look .9, note, still", "swap": "any two who help each other"},
-{"id": "short-word-thousands-listen", "job": ["access", "spread"], "world": ["data-green"], "sec": [6, 8], "scene": "board/s04", "seen": "r6 517.9-525", "shows": "face, one short line in a flat box, wipe to a store full of folders with thousands of points round it", "beats": "face 0, box 1.4, words 2.0-3.3, wipe 4.0, fills till 6.5", "swap": "a rumour, a recipe, a warning"},
-{"id": "one-box-four-boxes-fifteen", "job": ["mechanism", "number", "spread"], "world": ["data-green"], "sec": [11, 13], "scene": "board/s05", "seen": "r6 525-537.4", "shows": "one gets a post box, folders tumble in, neighbours get theirs, then a grid where every box grows a list", "beats": "box .4, folders .9-1.6, slide 3.6, others 4.4-4.7, grid 6.75, lists 7.3-8.2", "swap": "bank accounts, patients, orders"},
-{"id": "group-ticks-a-list", "job": ["mechanism", "victory"], "world": ["swarm-dark"], "sec": [6, 7], "scene": "board/s06", "seen": "r6 537.4-543.8", "shows": "one hands a list to a group of eight, points turn green one after the other, three stay open", "beats": "rest 2.0, ticks 2.05 3.2 4.05 4.85 5.55", "swap": "immune cells, builders, doctors"},
-{"id": "two-months-they-hoped", "job": ["history", "joke", "number"], "world": ["night"], "sec": [7, 9], "scene": "ai-begins/s5", "seen": "own design", "shows": "four at a desk write a name on a board, a calendar asks for two months, then its sheets fly and all four turn grey", "beats": "title .4, calendar 3.15, sheets 5.1-6.8, last year 6.8", "swap": "a tunnel, a cure, a law that took longer than hoped"},
-{"id": "it-learns-from-cards", "job": ["history", "mechanism"], "world": ["clinic"], "sec": [9, 11], "scene": "ai-begins/s6", "seen": "own design", "shows": "a machine as big as a room eats cards, lights the wrong arrow twice, counter runs to 50, right arrow and confetti", "beats": "cards .7 2.8 7.0, rush 4.6-6.7, right 8.0", "swap": "a dog in training, a sorting robot, a child with letters"},
-{"id": "corrected-until-it-knows", "job": ["mechanism", "turn"], "world": ["indigo"], "sec": [15, 18], "scene": "ai-begins/s7", "seen": "own design", "shows": "one net in one place: picture in, wrong answer, red runs back through the links, hundreds of pictures, then the right answer in green", "beats": "out 2.4, in 3.4, wrong 5.2, back 6.8, rush 9-12.7, again 13.1, right 14.6", "swap": "immune memory, a habit, a muscle that learns"},
-{"id": "one-word-after-the-other", "job": ["mechanism"], "world": ["white-ice"], "sec": [6, 8], "scene": "ai-begins/s8", "seen": "own design", "shows": "a sentence grows: three words with bars pop up, one turns yellow and flies into the line", "beats": "words .9, taken 1.9, then every 1.1", "swap": "moves of a game, notes of a melody, bases of a gene"},
-{"id": "all-of-us-feed-it", "job": ["cause", "meaning", "person"], "world": ["warm"], "sec": [8, 9], "scene": "ai-begins/s11", "seen": "own design", "shows": "a crowd from behind, each sends bits up; talk, a book and a picture fly into the small mind, it grows", "beats": "gifts 2.0 3.6 5.2", "swap": "a city, a language, a fund, a rumour"},
-{"id": "the-eye-mirrors-us", "job": ["meaning", "hook"], "world": ["gold"], "sec": [7, 9], "scene": "ai-begins/s12", "seen": "own design", "shows": "the big eye fills the picture, in its pupil a crowd stands and waves", "beats": "still 0-3.4, letters 3.5, arms 4.5", "swap": "a planet, a camera, a judge"},
-{"id": "it-answers-nobody-wrote-it", "job": ["hook", "turn"], "world": ["ember"], "sec": [5, 6], "scene": "ai-begins/s1", "seen": "own design", "shows": "the small hero answers a chat from the first frame; a page with the steps falls in, each line is struck out, stamp", "beats": "chat 0 .55 1.5 1.95, page 2.8, strikes 3.55 3.87 4.19, stamp 4.55", "swap": "a body that heals, a city that grows, a rule nobody made"},
-{"id": "same-task-same-stamp", "job": ["meaning", "compare"], "world": ["net-cyan"], "sec": [8, 9], "scene": "ai-begins/s2", "seen": "own design", "shows": "name plate, then the picture splits: machine fills a board, a human fills the same board, both get the same stamp", "beats": "plate .45, split 2.2, pieces 2.9, human 4.8, stamps 6.5 7.05", "swap": "virus and key, robot and nurse, map and memory"},
-{"id": "a-typed-question", "job": ["history", "person", "door"], "world": ["isles-blue"], "sec": [5, 6], "scene": "ai-begins/s4", "seen": "own design", "shows": "a machine types one question on a page, red line under it, camera goes in", "beats": "page 0, letters .8-3, line 3.2", "swap": "a letter, a law, a confession, a first diary line"},
-{"id": "a-wall-of-numbers", "job": ["number"], "world": ["thought-violet"], "sec": [8, 9], "scene": "ai-begins/s9", "seen": "own design", "shows": "from one digit back to a wall of digits, the number in yellow, then a clock counts 1 2 3 and the years race", "beats": "back .35-2, number 2.1, seconds 4.5 5.2 5.75, years 6.25-7.5", "swap": "cells, stars, debts, grains"},
-{"id": "monster-on-the-screen", "job": ["turn", "joke"], "world": ["data-green"], "sec": [4, 5], "scene": "ai-begins/s3", "seen": "own design", "shows": "the monster fills the picture, shrinks onto a cinema screen, the screen is switched off, a question mark lights up and drops into the next scene", "beats": "shrink .95, off 1.9, mark 2.15, drop 3.95", "swap": "a rumour, an advert, a wrong idea everybody has"},
-{"id": "inside-of-an-organ", "job": ["mechanism", "cause"], "world": ["indigo"], "sec": [5, 7], "scene": "imagined/m1", "seen": "own design", "shows": "an organ hangs in the body, opens, everything that flows runs through it, then it falls ill", "beats": "name .3, open 1.3, ill 3.7", "swap": "heart, liver, eye, lung"},
-{"id": "machine-cut-open", "job": ["mechanism", "cause"], "world": ["plasma"], "sec": [5, 7], "scene": "imagined/m2", "seen": "own design", "shows": "machine cut open flies through clouds, wheels turn, fire lights, a second push", "beats": "fire 1.5, push 3.8", "swap": "pump, turbine, car engine"},
-{"id": "animal-hides", "job": ["turn", "joke"], "world": ["deep"], "sec": [5, 7], "scene": "imagined/m3", "seen": "own design", "shows": "an animal at home changes its skin from the head to the tips of its arms", "beats": "change 2.9", "swap": "chameleon, moth, soldier"},
-{"id": "same-thing-costs-more", "job": ["cause", "number"], "world": ["indigo"], "sec": [7, 9], "scene": "imagined/m4", "seen": "own design", "shows": "scale: the same thing gets heavier three times, more and more notes lift it, the wallet is empty", "beats": "one note .5, drops 1.7 3.2 5.0, moth 7.0", "swap": "rent, medicine, debt, effort for the same result"},
-{"id": "small-thing-giant-shadow", "job": ["turn", "cause"], "world": ["warm"], "sec": [7, 9], "scene": "imagined/m5", "seen": "own design", "shows": "something small in front of a lamp throws a giant shadow at somebody in bed; light on: only a cat", "beats": "grows .7-3.9, light 5.0, heart 5.4", "swap": "rumour, exam, a bad number without its context"}
-]}
+{
+ "about": "Scene recipes: what a sentence has to do -> how the studied film shows it. 'scene' = a finished film.json scene to copy (tools/recipe.py take). sec = usual length. seen = chapter and seconds. Our own words; reading of the frames, movements in MOVES.md.",
+ "jobs": {
+  "hook": "open with fear or a riddle",
+  "number": "how many",
+  "compare": "two things against each other",
+  "cause": "one thing makes another happen",
+  "mechanism": "how it works inside",
+  "spread": "it gets everywhere",
+  "person": "what it means for one human being",
+  "history": "years pass",
+  "places": "where in the world",
+  "role": "introduce somebody who acts",
+  "turn": "but / until",
+  "loss": "defeat, death",
+  "victory": "it works",
+  "hope": "what is still possible",
+  "access": "some get it, some do not",
+  "joke": "let the viewer breathe",
+  "meaning": "no new fact, only what it all means",
+  "door": "open the next part",
+  "end": "close the film"
+ },
+ "recipes": [
+  {
+   "id": "villain-over-world",
+   "job": [
+    "hook",
+    "number",
+    "meaning"
+   ],
+   "world": [
+    "space"
+   ],
+   "sec": [
+    6,
+    14
+   ],
+   "scene": "scenes/ga",
+   "seen": "r1 10-30, r3 272-284",
+   "shows": "horizon of a globe low in the picture, the villain large behind it, numbers grow out of places on the globe",
+   "beats": "0 globe turns; .5 villain rises; each number: line .45, icons, count; 1 s rest at the end",
+   "swap": "villain, cities, numbers; other topics: any force above the thing it threatens"
+  },
+  {
+   "id": "fire-over-world",
+   "job": [
+    "spread",
+    "loss"
+   ],
+   "world": [
+    "space"
+   ],
+   "sec": [
+    4,
+    8
+   ],
+   "scene": "scenes/gb",
+   "seen": "r3 276-284",
+   "shows": "a wall of fire runs over the globe, behind it everything is red",
+   "beats": "front enters at .5, crosses in 2.5 s, the damage right behind it",
+   "swap": "fire -> any front: ice, water, sand"
+  },
+  {
+   "id": "light-pushes-back",
+   "job": [
+    "hope",
+    "victory",
+    "turn"
+   ],
+   "world": [
+    "space"
+   ],
+   "sec": [
+    4,
+    8
+   ],
+   "scene": "scenes/gc",
+   "seen": "r3 284-296",
+   "shows": "dome of light on the globe, beams, the villain gets pale and shakes",
+   "beats": "dome .45; rings run; beams at 2.5; recoil",
+   "swap": "what shines"
+  },
+  {
+   "id": "one-wakes-another",
+   "job": [
+    "cause",
+    "mechanism",
+    "role"
+   ],
+   "world": [
+    "flesh"
+   ],
+   "sec": [
+    5,
+    9
+   ],
+   "scene": "scenes/ca",
+   "seen": "r3 63-78",
+   "shows": "large actor touches a pale one, it lights up and grows arms",
+   "beats": "touch 1.2; wake .8 s long; label on the word; one joke bubble",
+   "swap": "actor and sleeper"
+  },
+  {
+   "id": "orders-travel",
+   "job": [
+    "mechanism",
+    "spread"
+   ],
+   "world": [
+    "flesh"
+   ],
+   "sec": [
+    4,
+    8
+   ],
+   "scene": "scenes/cb",
+   "seen": "r3 66-78",
+   "shows": "channel seen from inside, one sender, three receivers, signals as clear rings",
+   "beats": "signal leaves .5; each receiver answers .3 later than the one before",
+   "swap": "channel: vessel, cable, street"
+  },
+  {
+   "id": "infection-jumps",
+   "job": [
+    "spread",
+    "cause",
+    "loss"
+   ],
+   "world": [
+    "flesh"
+   ],
+   "sec": [
+    5,
+    10
+   ],
+   "scene": "scenes/cc",
+   "seen": "r3 78-95",
+   "shows": "crowded net of actors; one is touched and turns red, then its neighbours",
+   "beats": "first contact close, 1 s change; camera pulls back; the next three .6 apart",
+   "swap": "actors, colour of damage"
+  },
+  {
+   "id": "net-in-a-body",
+   "job": [
+    "places",
+    "mechanism",
+    "spread"
+   ],
+   "world": [
+    "lab-violet"
+   ],
+   "sec": [
+    6,
+    14
+   ],
+   "scene": "scenes/ba",
+   "seen": "r3 48-58 118-131",
+   "shows": "one large body in the middle, a net lights up in it, red creeps along the net",
+   "beats": "net 1.5; one label per word; red from 3.5",
+   "swap": "body -> city, machine, tree"
+  },
+  {
+   "id": "room-of-the-sick",
+   "job": [
+    "person",
+    "loss"
+   ],
+   "world": [
+    "blood"
+   ],
+   "sec": [
+    4,
+    9
+   ],
+   "scene": "scenes/bb",
+   "seen": "r1 121-130, r2 156-161",
+   "shows": "three beds, dark, one lamp comes on",
+   "beats": "lamp at 1; nothing else moves fast; silence after the sentence",
+   "swap": "place where people wait"
+  },
+  {
+   "id": "street-through-time",
+   "job": [
+    "history",
+    "hook"
+   ],
+   "world": [
+    "space",
+    "dread"
+   ],
+   "sec": [
+    5,
+    10
+   ],
+   "scene": "scenes/bc",
+   "seen": "r1 88-101",
+   "shows": "camera slides from old houses to new ones, the villain rises between the planes",
+   "beats": "slide first; rest; then the villain",
+   "swap": "buildings of the topic"
+  },
+  {
+   "id": "machine-jammed",
+   "job": [
+    "mechanism",
+    "cause",
+    "victory",
+    "role"
+   ],
+   "world": [
+    "plasma"
+   ],
+   "sec": [
+    5,
+    14
+   ],
+   "scene": "last-chapter/da",
+   "seen": "r4 73-84",
+   "shows": "a strand runs through a small machine; a plug drifts in, sticks, the machine stops",
+   "beats": "machine and name first 2 s; plug enters far; contact 3.8 with white marks and a word; stops within .3; second plug follows with its name",
+   "swap": "strand -> belt, pipe, queue; plug -> whatever stops it"
+  },
+  {
+   "id": "caught-in-a-vessel",
+   "job": [
+    "victory",
+    "turn",
+    "end"
+   ],
+   "world": [
+    "ember"
+   ],
+   "sec": [
+    7,
+    12
+   ],
+   "scene": "last-chapter/db",
+   "seen": "r4 227-239",
+   "shows": "the villain is pulled into a bottle, lid closes",
+   "beats": "resists 3.5 s; bottle rises .8; pulled faster and faster in 3 s while shrinking; quiet .4; lid drops, soft light",
+   "swap": "bottle -> cage, law, file, hole"
+  },
+  {
+   "id": "help-from-the-sky",
+   "job": [
+    "hope",
+    "access",
+    "end"
+   ],
+   "world": [
+    "space"
+   ],
+   "sec": [
+    9,
+    16
+   ],
+   "scene": "last-chapter/dc",
+   "seen": "r4 239-257",
+   "shows": "parcels fall on a sick globe, it turns green, domes and one great shield",
+   "beats": "9 parcels, .4-.9 apart, near ones pass the camera; colour changes 2.4 s under them; big dome, then three small ones; shield",
+   "swap": "parcel content"
+  },
+  {
+   "id": "map-fills",
+   "job": [
+    "places",
+    "number",
+    "compare"
+   ],
+   "world": [
+    "lab-violet"
+   ],
+   "sec": [
+    6,
+    9
+   ],
+   "scene": "last-chapter/dd",
+   "seen": "r4 181-188",
+   "shows": "calm map, one line of text per sentence, places light up in two colours",
+   "beats": "map stands; text .35; patches 1 s after the word that names them; key in the corner",
+   "swap": "map of a land, a body, a house"
+  },
+  {
+   "id": "timeline-ride",
+   "job": [
+    "history",
+    "victory",
+    "end"
+   ],
+   "world": [
+    "void"
+   ],
+   "sec": [
+    12,
+    18
+   ],
+   "scene": "last-chapter/de",
+   "seen": "r4 211-227",
+   "shows": "one axis; year, stem, picture, two words; camera runs on",
+   "beats": "axis moves with the camera; stem .3; picture pop; words; next one 1-1.5 s later; different heights",
+   "swap": "events"
+  },
+  {
+   "id": "three-cards",
+   "job": [
+    "role",
+    "history",
+    "compare",
+    "hope"
+   ],
+   "world": [
+    "paper",
+    "clinic"
+   ],
+   "sec": [
+    10,
+    18
+   ],
+   "seen": "r4 9-28",
+   "shows": "three light cards, one deed on each; then the camera goes into the last one",
+   "beats": "card slides in .5, the earlier ones shrink and move aside; each lives 4 s; zoom .8",
+   "build": "`window` layers with keys x s; join `through`",
+   "swap": "who did what"
+  },
+  {
+   "id": "split-by-lightning",
+   "job": [
+    "compare",
+    "turn"
+   ],
+   "world": [
+    "flesh",
+    "ember"
+   ],
+   "sec": [
+    4,
+    7
+   ],
+   "seen": "r4 37-39",
+   "shows": "zigzag line tears the picture in two states",
+   "beats": "line .25, halves part 10 px, each goes on living",
+   "build": "join `bolt`, two `window` halves"
+  },
+  {
+   "id": "nothing-fits",
+   "job": [
+    "mechanism",
+    "turn",
+    "joke"
+   ],
+   "world": [
+    "deep"
+   ],
+   "sec": [
+    8,
+    13
+   ],
+   "seen": "r4 38-50",
+   "shows": "a key fits one shape (small cheer); the shape changes, now no key fits",
+   "beats": "approach 1; docks .6; cheer; shape changes in .3; three tries fail faster and faster",
+   "build": "`virus` with `bcell` antibodies as `svg`, `speech`"
+  },
+  {
+   "id": "many-faces",
+   "job": [
+    "role",
+    "joke",
+    "turn"
+   ],
+   "world": [
+    "ember"
+   ],
+   "sec": [
+    8,
+    12
+   ],
+   "seen": "r4 51-62",
+   "shows": "a row of versions of one thing, each a little different, one mocks",
+   "beats": "four pop in .35 apart; joke; the question alone, 1 s of silence",
+   "build": "`virus` x4 with other `color tip n`, `speech`"
+  },
+  {
+   "id": "cut-open",
+   "job": [
+    "mechanism",
+    "role"
+   ],
+   "world": [
+    "dread"
+   ],
+   "sec": [
+    8,
+    12
+   ],
+   "seen": "r4 62-73",
+   "shows": "the enemy in cross-section, being put together from parts",
+   "beats": "shell; parts fly in one after another .4; name of the weak part, it lights up",
+   "build": "`capsid` with at, `label`"
+  },
+  {
+   "id": "wheel-of-windows",
+   "job": [
+    "mechanism",
+    "cause",
+    "victory"
+   ],
+   "world": [
+    "board"
+   ],
+   "sec": [
+    10,
+    14
+   ],
+   "seen": "r4 103-114",
+   "shows": "three round windows in a circle, dashed links; links break, windows turn red one after another",
+   "beats": "windows .4 apart; links; break 1.2; red .5 apart",
+   "build": "`lens` x3, `line` dashed, `label` color keys"
+  },
+  {
+   "id": "sheets-of-years",
+   "job": [
+    "history",
+    "person"
+   ],
+   "world": [
+    "clinic"
+   ],
+   "sec": [
+    6,
+    9
+   ],
+   "seen": "r4 114-122",
+   "shows": "calendar sheets fly while people work or wait",
+   "beats": "one sheet each .4 s",
+   "build": "`calendar`, picture"
+  },
+  {
+   "id": "two-arrows",
+   "job": [
+    "compare",
+    "number",
+    "hope"
+   ],
+   "world": [
+    "lab-violet"
+   ],
+   "sec": [
+    8,
+    15
+   ],
+   "seen": "r4 127-142",
+   "shows": "same person, arrow, end; first short, then as long as the other",
+   "beats": "person; arrow grows as long as the sentence; end figure; second row appears, its arrow catches up",
+   "build": "`image`, `line`, `skull`, `text`"
+  },
+  {
+   "id": "crowd-and-one-number",
+   "job": [
+    "number",
+    "person"
+   ],
+   "world": [
+    "board"
+   ],
+   "sec": [
+    6,
+    8
+   ],
+   "seen": "r4 156-162",
+   "shows": "crowd as far as one can see, one big number",
+   "beats": "portal in; number rises from behind a hidden edge .5; red grows behind it",
+   "build": "join `portal`, `crowd`, `count`, `glow`"
+  },
+  {
+   "id": "out-of-reach",
+   "job": [
+    "access",
+    "loss"
+   ],
+   "world": [
+    "shelf"
+   ],
+   "sec": [
+    10,
+    15
+   ],
+   "seen": "r4 162-176",
+   "shows": "the shining thing on a shelf, price tags, hands of a crowd below",
+   "beats": "thing first alone 2 s; prices; crowd rises; light goes up and away",
+   "build": "`bottle`, `label`, `crowd`"
+  },
+  {
+   "id": "who-gets-it",
+   "job": [
+    "access",
+    "compare"
+   ],
+   "world": [
+    "paper"
+   ],
+   "sec": [
+    8,
+    11
+   ],
+   "seen": "r4 188-198",
+   "shows": "one parcel opens, lines go to three people, the third is broken and red",
+   "beats": "line, line, dashed red; third person speaks 3 words",
+   "build": "`parcel`, `line`, pictures, `speech`"
+  },
+  {
+   "id": "second-front",
+   "job": [
+    "turn",
+    "loss"
+   ],
+   "world": [
+    "space"
+   ],
+   "sec": [
+    6,
+    12
+   ],
+   "seen": "r4 198-210",
+   "shows": "the shield is attacked; behind the horizon a second enemy comes up",
+   "beats": "attack; one crack; second one in .4 exactly on its word",
+   "build": "`globe`, `bubble` or `dome`, rigs"
+  },
+  {
+   "id": "tiny-before-huge",
+   "job": [
+    "person",
+    "hook",
+    "door"
+   ],
+   "world": [
+    "blood",
+    "dread"
+   ],
+   "sec": [
+    4,
+    8
+   ],
+   "scene": "dark-visitor/s06",
+   "seen": "r1 46-58 121-130, r4 0-9",
+   "shows": "one small still figure, the villain fills the rest",
+   "beats": "figure alone 1 s; villain in 1.7 s; never both moving",
+   "build": "`image` small, rig with r1.looms-over"
+  },
+  {
+   "id": "three-equal-scenes",
+   "job": [
+    "role",
+    "history",
+    "loss"
+   ],
+   "world": [
+    "blood"
+   ],
+   "sec": [
+    10,
+    14
+   ],
+   "scene": "dark-visitor/s04",
+   "seen": "r1 46-58",
+   "shows": "the same frame three times, only picture and label change",
+   "beats": "4.2 s each; light within .8",
+   "build": "copy one scene three times"
+  },
+  {
+   "id": "graph-with-a-hand",
+   "job": [
+    "number",
+    "history",
+    "cause"
+   ],
+   "world": [
+    "void"
+   ],
+   "sec": [
+    8,
+    16
+   ],
+   "scene": "dark-visitor/s10",
+   "seen": "r1 73-87, r3 195-227",
+   "shows": "line draws itself, then the villain takes hold of it",
+   "beats": "2.5 s line; hand; pull, shake; later the same graph goes on",
+   "build": "`chart` or `lines`, rig hand, `shakes`"
+  },
+  {
+   "id": "one-frame-three-states",
+   "job": [
+    "mechanism",
+    "cause"
+   ],
+   "world": [
+    "lab-violet"
+   ],
+   "sec": [
+    10,
+    14
+   ],
+   "seen": "r2 14-26",
+   "shows": "same thing in the middle: named, darkened, opened",
+   "beats": "4 s each, no cut",
+   "build": "one scene, `shade`, `lens`"
+  },
+  {
+   "id": "family-tree",
+   "job": [
+    "spread",
+    "history"
+   ],
+   "world": [
+    "night"
+   ],
+   "sec": [
+    6,
+    10
+   ],
+   "seen": "r2 26-35 69-78",
+   "shows": "lines grow downwards, generation after generation lights up",
+   "beats": ".5 a generation",
+   "build": "`icons`, `line`"
+  },
+  {
+   "id": "wave-through-crowd",
+   "job": [
+    "spread"
+   ],
+   "world": [
+    "warm",
+    "night"
+   ],
+   "sec": [
+    5,
+    9
+   ],
+   "seen": "r2 77-95",
+   "shows": "one coughs, a ring runs through the whole crowd",
+   "beats": ".5; ring 1.7; thin rings every .7",
+   "build": "`crowd` with waves"
+  },
+  {
+   "id": "comic-panels",
+   "job": [
+    "cause",
+    "person"
+   ],
+   "world": [
+    "paper"
+   ],
+   "sec": [
+    10,
+    15
+   ],
+   "seen": "r2 123-138",
+   "shows": "one decisive minute in small panels",
+   "beats": "panel .35; the one before loses colour",
+   "build": "`window`, pictures"
+  },
+  {
+   "id": "eyes-in-the-dark",
+   "job": [
+    "turn",
+    "door"
+   ],
+   "world": [
+    "dread",
+    "night"
+   ],
+   "sec": [
+    4,
+    7
+   ],
+   "seen": "r2 95-101",
+   "shows": "leaves close, two eyes open",
+   "beats": "words stop; .4; eyes .2; blink",
+   "build": "`leaves`, `svg`"
+  },
+  {
+   "id": "graves-multiply",
+   "job": [
+    "number",
+    "loss"
+   ],
+   "world": [
+    "dread"
+   ],
+   "sec": [
+    8,
+    16
+   ],
+   "scene": "dark-visitor/s01",
+   "seen": "r2 151-166",
+   "shows": "five, then a hill of graves; the camera steps back",
+   "beats": "a step back for each larger number",
+   "build": "`grave` with crowd"
+  },
+  {
+   "id": "number-becomes-face",
+   "job": [
+    "number",
+    "door",
+    "loss"
+   ],
+   "world": [
+    "dread"
+   ],
+   "sec": [
+    6,
+    9
+   ],
+   "seen": "r2 193-202",
+   "shows": "one skull, thousands, together a face",
+   "beats": "camera back 4 s without a stop; face 1.2",
+   "build": "`skull` as crowd, rig"
+  },
+  {
+   "id": "scope",
+   "job": [
+    "role"
+   ],
+   "world": [
+    "lab-violet",
+    "flesh"
+   ],
+   "sec": [
+    6,
+    12
+   ],
+   "seen": "r3 25-35 55-63",
+   "shows": "round window searches, locks, target gets sharp, name",
+   "beats": "search 2; lock; sharp .3; name 1.5 later. Same for every role",
+   "build": "`lens` keys, `sharpAt`, `label`"
+  },
+  {
+   "id": "falling-bar",
+   "job": [
+    "victory",
+    "number"
+   ],
+   "world": [
+    "deep",
+    "lab-violet"
+   ],
+   "sec": [
+    6,
+    10
+   ],
+   "seen": "r3 180-189",
+   "shows": "grid of enemies goes out, bar beside it falls",
+   "beats": "4 s, slower at the end",
+   "build": "`row`, `bar`"
+  },
+  {
+   "id": "strings",
+   "job": [
+    "meaning",
+    "person"
+   ],
+   "world": [
+    "void"
+   ],
+   "sec": [
+    10,
+    18
+   ],
+   "scene": "dark-visitor/s11",
+   "seen": "r3 247-265",
+   "shows": "small person moved by strings from huge hands",
+   "beats": "no fact, no label; face appears at 5 s",
+   "build": "rig with body r3.puppet-on-strings"
+  },
+  {
+   "id": "four-distances",
+   "job": [
+    "person",
+    "meaning"
+   ],
+   "world": [
+    "indigo",
+    "lab-violet"
+   ],
+   "sec": [
+    15,
+    26
+   ],
+   "seen": "r5 57-83",
+   "shows": "one person in one place: over the shoulder, face, tiny in the room, very close",
+   "beats": "3-6 s each; the place stays, the feeling grows; the widest one comes just before the closest",
+   "build": "one scene each with the same rig and room, other camera",
+   "swap": "what the person fights with"
+  },
+  {
+   "id": "gap-between-lines",
+   "job": [
+    "mechanism",
+    "meaning",
+    "compare"
+   ],
+   "world": [
+    "lab-violet"
+   ],
+   "sec": [
+    8,
+    12
+   ],
+   "seen": "r5 85-93 131-152 218-222",
+   "shows": "two lines leave one point, the field between them is the feeling; they meet with a flash; later the graph goes on",
+   "beats": "first line climbs .8 of the height in 1 s, second lies flat for 2.5 s and catches up in the last 1.5 s; names .35 wide, out after 3.6 s; glow from 4 s, star at 5.8",
+   "build": "`braid` with `go`, `go2`, `heads`, `names`, `axis`",
+   "swap": "names of the two lines",
+   "scene": "two-powers/a"
+  },
+  {
+   "id": "lost-on-the-body",
+   "job": [
+    "loss",
+    "person",
+    "mechanism"
+   ],
+   "world": [
+    "warm",
+    "indigo"
+   ],
+   "sec": [
+    8,
+    12
+   ],
+   "seen": "r5 162-173",
+   "shows": "the hero floats before a light, brain, hands, eyes shine as they are named",
+   "beats": "each light exactly on its word",
+   "build": "rig, `glow` on parts",
+   "swap": "parts and what they stand for"
+  },
+  {
+   "id": "years-in-quick-pictures",
+   "job": [
+    "history",
+    "joke"
+   ],
+   "world": [
+    "paper",
+    "warm"
+   ],
+   "sec": [
+    12,
+    18
+   ],
+   "seen": "r5 199-215",
+   "shows": "one picture a year in the look of that time, date on top",
+   "beats": "1.6 s each, hard cuts, date label in the same place",
+   "build": "many short scenes or `window` layers, `label`",
+   "swap": "what grows"
+  },
+  {
+   "id": "home-sinks",
+   "job": [
+    "loss",
+    "hook",
+    "end"
+   ],
+   "world": [
+    "dread",
+    "night"
+   ],
+   "sec": [
+    8,
+    10
+   ],
+   "seen": "r5 40-49 263-272",
+   "shows": "a small friendly house slowly sinks in the dark; returns at the end",
+   "beats": "15 px/s without any change of speed for 8 s, the tall part tilts 52 degrees in 6.5 s, arms grow by a quarter; then fog .8 s and the cause rises .75 s in front",
+   "build": "`swamp` planes [0], the place, `swamp` planes [1] and [2], `fog`",
+   "swap": "the thing that is in danger",
+   "scene": "two-powers/c"
+  },
+  {
+   "id": "race-becomes-road",
+   "job": [
+    "mechanism",
+    "history",
+    "meaning"
+   ],
+   "world": [
+    "gap",
+    "night"
+   ],
+   "sec": [
+    12,
+    20
+   ],
+   "scene": "two-powers/b",
+   "seen": "r5 131-152",
+   "shows": "the two lines cross again and again, fields change colour, camera starts to follow, the graph becomes a road through the night",
+   "beats": "wave one 2.7 s, wave two 5 s, wave three 1.7 s, then 1.6 waves a second; camera waits 7.9 s, then 310 px/s to the right and 200 up; star only at every second crossing",
+   "build": "`braid`, camera keys, `nightclouds`",
+   "swap": "the two powers, colour of the fields"
+  },
+  {
+   "id": "alone-under-light",
+   "job": [
+    "person",
+    "turn",
+    "victory"
+   ],
+   "world": [
+    "studio",
+    "gold"
+   ],
+   "sec": [
+    6,
+    8
+   ],
+   "scene": "two-powers/d",
+   "seen": "r5 64-66 77-83 93-95 124-130",
+   "shows": "dark floor full of failed sheets, one shaft of light; then the thing itself begins to shine and the whole room turns gold",
+   "beats": "sheets fall 3.5-5 s each; change of the light 1.4 s; sheets stop flying when it works",
+   "build": "`lightfloor` with goldAt, person as picture or rig, `flash` behind the thing",
+   "swap": "person or thing, what lies on the floor"
+  },
+  {
+   "id": "triumph-in-three",
+   "job": [
+    "victory",
+    "joke"
+   ],
+   "world": [
+    "gold"
+   ],
+   "sec": [
+    2,
+    3
+   ],
+   "seen": "r5 114-116",
+   "shows": "three people in three slanted strips succeed at the same moment",
+   "beats": "strips slide in together, stars twinkle, 2 s",
+   "build": "three `window` with slanted `line`, or one picture for each",
+   "swap": "who"
+  },
+  {
+   "id": "copy-paste-hands",
+   "job": [
+    "cause",
+    "mechanism"
+   ],
+   "world": [
+    "screens"
+   ],
+   "sec": [
+    9,
+    12
+   ],
+   "seen": "r5 153-162 180-187",
+   "shows": "huge figure behind a keyboard; each key lights the face from below; a frame opens beside the head as a line that gets wide",
+   "beats": "key every 2 s, face edge green for .3 s, frame .4",
+   "build": "rig, `glow`, `window` in wide",
+   "swap": "what is copied"
+  },
+  {
+   "id": "screen-over-shoulder",
+   "job": [
+    "person",
+    "turn"
+   ],
+   "world": [
+    "screens",
+    "indigo"
+   ],
+   "sec": [
+    3,
+    5
+   ],
+   "seen": "r5 232-236 241-244",
+   "shows": "from behind the head, the colour of the screen lies on the cheek; when it is switched off the cheek is natural again",
+   "beats": "screen off in 1 frame, light on the face changes in the same frame",
+   "build": "picture of the head, `window` with layers, `glow` on the face",
+   "swap": "what the screen shows"
+  },
+  {
+   "id": "window-in-clouds",
+   "job": [
+    "hook",
+    "places",
+    "door"
+   ],
+   "world": [
+    "storm-violet"
+   ],
+   "sec": [
+    5,
+    7
+   ],
+   "scene": "sun-journey/e",
+   "seen": "r7 110-124",
+   "shows": "through a hole in dark clouds the bright depth; the traveller falls past, readouts in the corner",
+   "beats": "traveller in at 0; readouts one by one; camera in 12% all the time",
+   "swap": "what lies behind the hole: a body, a market, the past"
+  },
+  {
+   "id": "listen",
+   "job": [
+    "compare",
+    "person"
+   ],
+   "world": [
+    "storm-violet"
+   ],
+   "sec": [
+    6,
+    8
+   ],
+   "scene": "sun-journey/f",
+   "seen": "r7 244-260",
+   "shows": "picture above, its sound as a wave below; two in a row to compare",
+   "beats": "voice silent; bang every .5 s longer; wave writes itself at the same speed",
+   "swap": "any two sounds: heart healthy and ill, street then and now"
+  },
+  {
+   "id": "forest-of-bolts",
+   "job": [
+    "meaning",
+    "loss"
+   ],
+   "world": [
+    "storm-violet"
+   ],
+   "sec": [
+    5,
+    8
+   ],
+   "scene": "sun-journey/c",
+   "seen": "r7 208-223 238-244",
+   "shows": "bolts stand like upside-down trees between cloud walls, light pillars breathe",
+   "beats": "13 strikes in 6 s, 2-3 stand at once",
+   "swap": "what falls between them"
+  },
+  {
+   "id": "map-then-whole",
+   "job": [
+    "mechanism",
+    "places",
+    "door"
+   ],
+   "world": [
+    "chart-black"
+   ],
+   "sec": [
+    9,
+    11
+   ],
+   "scene": "sun-journey/a",
+   "seen": "r7 263-280",
+   "shows": "quarter of the layered ball with way and \"we are here\", then the whole ball with a question mark inside",
+   "beats": "way 7 s; at 6.1 quarter shrinks, whole ball comes; sign at 7.4",
+   "swap": "layers of anything: skin, tooth, company, history"
+  },
+  {
+   "id": "two-roads",
+   "job": [
+    "door",
+    "turn",
+    "compare"
+   ],
+   "world": [
+    "console"
+   ],
+   "sec": [
+    5,
+    7
+   ],
+   "scene": "sun-journey/d",
+   "seen": "r7 280-285 598-608",
+   "shows": "board with two cards, one open, one locked; camera goes into the open one, its title fills the picture; comes back later with the first card stamped",
+   "beats": "1.9 s board, .55 s in, 3 s title",
+   "swap": "titles; three cards work too"
+  },
+  {
+   "id": "through-the-glass",
+   "job": [
+    "mechanism",
+    "role"
+   ],
+   "world": [
+    "acid-dust"
+   ],
+   "sec": [
+    5,
+    7
+   ],
+   "scene": "sun-journey/h",
+   "seen": "r7 633-639",
+   "shows": "view out of the helmet, found grains get ring, arrows and name",
+   "beats": "marks at .7 2.0 3.8",
+   "swap": "microscope, windscreen, telescope"
+  },
+  {
+   "id": "fall-into-marble",
+   "job": [
+    "turn",
+    "victory",
+    "meaning"
+   ],
+   "world": [
+    "acid-dust",
+    "marble"
+   ],
+   "sec": [
+    7,
+    9
+   ],
+   "scene": "sun-journey/b",
+   "seen": "r7 666-674",
+   "shows": "traveller falls through haze, border of folded colours comes up, dives in with a burning trail",
+   "beats": "border 3 s; cut at 4; in place after .45; trail 2-2.6 s",
+   "swap": "the matter: ink, blood, money, memories (colours of ramp)"
+  },
+  {
+   "id": "white-wonder",
+   "job": [
+    "meaning",
+    "role",
+    "hope"
+   ],
+   "world": [
+    "white-ice"
+   ],
+   "sec": [
+    4,
+    5
+   ],
+   "scene": "sun-journey/g",
+   "seen": "r7 514-518",
+   "shows": "after darkness a nearly white picture with one precious thing",
+   "beats": "glints 1.2 and 2.2, crack at 2.9",
+   "swap": "the precious thing"
+  },
+  {
+   "id": "one-becomes-many",
+   "job": [
+    "number",
+    "role",
+    "spread"
+   ],
+   "world": [
+    "swarm-dark"
+   ],
+   "sec": [
+    10,
+    13
+   ],
+   "scene": "germ-secret/a",
+   "seen": "r6 398-409",
+   "shows": "one figure alone in its light, camera back, more and more, a cloud of messages rises between them",
+   "beats": "alone 3 s; others .1 apart; cloud from 7 s for 4 s",
+   "swap": "who: cells, buyers, voters"
+  },
+  {
+   "id": "net-opens-an-eye",
+   "job": [
+    "mechanism",
+    "role"
+   ],
+   "world": [
+    "net-cyan"
+   ],
+   "sec": [
+    5,
+    7
+   ],
+   "scene": "germ-secret/f",
+   "seen": "r6 128-134",
+   "shows": "branches grow from the middle, then a hole opens and somebody looks out",
+   "beats": "generation every .35 s; hole after the last",
+   "swap": "what grows: nerves, roots, roads"
+  },
+  {
+   "id": "task-as-maze",
+   "job": [
+    "mechanism",
+    "cause"
+   ],
+   "world": [
+    "maze-night"
+   ],
+   "sec": [
+    3,
+    5
+   ],
+   "scene": "germ-secret/b",
+   "seen": "r6 1138-1141 606-616",
+   "shows": "a task is a maze, the goal a flag; light finds the way",
+   "beats": "red .8 s, turns green, way 2.4 s, flag",
+   "swap": "without a way = task that cannot be solved"
+  },
+  {
+   "id": "all-of-them-turn",
+   "job": [
+    "spread",
+    "number",
+    "loss"
+   ],
+   "world": [
+    "swarm-dark"
+   ],
+   "sec": [
+    5,
+    7
+   ],
+   "scene": "germ-secret/g",
+   "seen": "r6 420-424 896-906",
+   "shows": "endless rows, all different; from one place on they turn red",
+   "beats": "camera back 7 s; turn from 3.2 s, .16 s each place",
+   "swap": "who, and what the turn means"
+  },
+  {
+   "id": "thought-between-halves",
+   "job": [
+    "person",
+    "role"
+   ],
+   "world": [
+    "thought-violet"
+   ],
+   "sec": [
+    5,
+    12
+   ],
+   "scene": "germ-secret/d",
+   "seen": "r6 670-676 764-782 876-886",
+   "shows": "head opens in two halves, between them the words, letter by letter",
+   "beats": "halves .5, light .2, 20 letters a second; still while one reads",
+   "swap": "the words; say below if they are invented or quoted"
+  },
+  {
+   "id": "store-turns-red",
+   "job": [
+    "turn",
+    "loss",
+    "spread"
+   ],
+   "world": [
+    "data-green",
+    "data-red"
+   ],
+   "sec": [
+    7,
+    10
+   ],
+   "scene": "germ-secret/c",
+   "seen": "r6 743-752",
+   "shows": "the shared place, full of things and people; one thing after the other goes bad, then the whole place",
+   "beats": "one every .5 s, then everything in .6 s",
+   "swap": "pieces: goods, cells, messages"
+  },
+  {
+   "id": "places-hit-one-by-one",
+   "job": [
+    "places",
+    "spread",
+    "number"
+   ],
+   "world": [
+    "isles-blue"
+   ],
+   "sec": [
+    4,
+    8
+   ],
+   "scene": "germ-secret/e",
+   "seen": "r6 1076-1081",
+   "shows": "plates linked by strings, one after the other is hit and gets its name",
+   "beats": "one every .6-1.3 s; name .4 s after the hit",
+   "swap": "names; hospitals, banks, towns"
+  },
+  {
+   "id": "whole-story-in-30-s",
+   "job": [
+    "hook"
+   ],
+   "world": [
+    "swarm-dark",
+    "ember"
+   ],
+   "sec": [
+    25,
+    32
+   ],
+   "seen": "r6 0-32",
+   "shows": "five sentences, five pictures: locked in, they find each other, break out, plan, attack; seen from far, then from inside, then the eye",
+   "beats": "date alone on black 2 s; 5-6 s each",
+   "build": "`window` cells, `critter`, `horde`, camera keys",
+   "swap": "the event"
+  },
+  {
+   "id": "three-become-one",
+   "job": [
+    "mechanism",
+    "meaning"
+   ],
+   "world": [
+    "fire-haze",
+    "marble"
+   ],
+   "sec": [
+    14,
+    20
+   ],
+   "seen": "r7 678-704",
+   "shows": "three upright fields, each its own matter with a name; whirl; then marble without borders",
+   "beats": "fields one after the other on their word; whirl 4 s; marble 10 s",
+   "build": "three `window` with `flow`, `crystals`, `bokeh`; rotate keys with blur; `flow` opal",
+   "swap": "any three that merge"
+  },
+  {
+   "id": "desk-aside",
+   "job": [
+    "joke",
+    "turn",
+    "meaning"
+   ],
+   "world": [
+    "shelf"
+   ],
+   "sec": [
+    20,
+    35
+   ],
+   "seen": "r6 559-592",
+   "shows": "the film itself lies on a screen, the maker leans in and corrects a thought",
+   "beats": "camera back out of the running scene; return the same way",
+   "build": "`window` with the last scene as layers, picture of the desk",
+   "swap": "the objection"
+  },
+  {
+   "id": "smallest-in-the-dark",
+   "job": [
+    "person",
+    "loss",
+    "spread"
+   ],
+   "world": [
+    "void"
+   ],
+   "sec": [
+    10,
+    16
+   ],
+   "scene": "dark-visitor/s03",
+   "seen": "r1 30-46",
+   "shows": "the threat stands over the old, then over the parents; light goes out, the smallest sits alone in one lit spot; two huge hands come out of a red glow and take it up",
+   "beats": "0 grows out from behind the first; 3 second group; 7 dark, 3 s of stillness; 10.5 glow; 13 grip; 14.3 gone",
+   "swap": "who is taken: savings, a shop, a species, a town"
+  },
+  {
+   "id": "paper-becomes-phone",
+   "job": [
+    "history",
+    "person",
+    "turn"
+   ],
+   "world": [
+    "night"
+   ],
+   "sec": [
+    5,
+    7
+   ],
+   "scene": "dark-visitor/s08",
+   "seen": "r1 64-69",
+   "shows": "torn headlines round a newspaper held by a thumb; all words fade except one that stands in each; the paper turns into the phone in the same hand",
+   "beats": "0 scraps land; 2.8 paper goes, one word stays white; 3.2 phone alive",
+   "swap": "the word that stays; any news that became a clip"
+  },
+  {
+   "id": "swiped-away",
+   "job": [
+    "joke",
+    "person"
+   ],
+   "world": [
+    "night"
+   ],
+   "sec": [
+    3,
+    5
+   ],
+   "scene": "dark-visitor/s09",
+   "seen": "r1 69-73",
+   "shows": "profile with a drink and a phone; the serious picture is swiped to a silly one",
+   "beats": "0 looks; 1.9 swipe .2 s; blink",
+   "swap": "both pictures"
+  },
+  {
+   "id": "wakes-in-fever",
+   "job": [
+    "person",
+    "turn"
+   ],
+   "world": [
+    "night"
+   ],
+   "sec": [
+    8,
+    10
+   ],
+   "scene": "dark-visitor/s12",
+   "seen": "r1 85-94",
+   "shows": "very close and tilted on a sick face in the dark; eyes open, light falls in, camera goes back and straightens until the room is seen",
+   "beats": "0 close, roll -7; 3 wakes; 3.5 light; 6.5 straight; 7.5 last breath",
+   "swap": "person, room"
+  },
+  {
+   "id": "cleaned-under-the-lens",
+   "job": [
+    "victory",
+    "mechanism",
+    "role"
+   ],
+   "world": [
+    "clinic"
+   ],
+   "sec": [
+    7,
+    9
+   ],
+   "scene": "dark-visitor/s15",
+   "seen": "r1 106-115",
+   "shows": "somebody at a microscope; a round window grows from a dot and shows the enemy; the tube is tipped in, the window is washed clean",
+   "beats": ".2 window; 1 tube up; 4.3 washing starts; 7.7 clean; next scene opens out of it",
+   "swap": "expert, tool, enemy"
+  },
+  {
+   "id": "still-behind-you",
+   "job": [
+    "door",
+    "turn",
+    "end"
+   ],
+   "world": [
+    "blood"
+   ],
+   "sec": [
+    6,
+    8
+   ],
+   "scene": "dark-visitor/s17",
+   "seen": "r1 121-128",
+   "shows": "the small expert works on in the evening; behind the ground line the dark head rises, only the eye burns; camera goes back",
+   "beats": "0 calm; 1 eye opens; 1.6 up; 5.4 above all; 7 cut to the title",
+   "swap": "who works, what waits"
+  },
+  {
+   "id": "eye-lights-up",
+   "job": [
+    "hook"
+   ],
+   "world": [
+    "ember"
+   ],
+   "sec": [
+    3,
+    4
+   ],
+   "scene": "escape/s01",
+   "seen": "r6 0-3.3",
+   "shows": "one thing in the dark with a date on it; its eye jumps on",
+   "beats": "words 1.5 s; light in .3 s",
+   "swap": "the thing and the two words"
+  },
+  {
+   "id": "locked-in-one-by-one",
+   "job": [
+    "spread",
+    "hook"
+   ],
+   "world": [
+    "indigo"
+   ],
+   "sec": [
+    7,
+    10
+   ],
+   "scene": "escape/s02",
+   "seen": "r6 3-12",
+   "shows": "wall of lit cells; one after another changes sides, some climb out",
+   "beats": "slide 3 s, then back; first change .9 s, then every second",
+   "swap": "who sits in the cells, what the change means"
+  },
+  {
+   "id": "secret-meeting",
+   "job": [
+    "mechanism",
+    "hook"
+   ],
+   "world": [
+    "ember"
+   ],
+   "sec": [
+    7,
+    10
+   ],
+   "scene": "escape/s03",
+   "seen": "r6 12-22",
+   "shows": "all stand round one black ball that is struck again and again and breaks out",
+   "beats": "strike every .4-.6 s; burst at half",
+   "swap": "what lies in the middle"
+  },
+  {
+   "id": "climbs-over-the-walls",
+   "job": [
+    "loss",
+    "spread"
+   ],
+   "world": [
+    "storm-violet"
+   ],
+   "sec": [
+    5,
+    7
+   ],
+   "scene": "escape/s04",
+   "seen": "r6 22-28",
+   "shows": "seen from the ground: it climbs up between the walls",
+   "beats": "2.5 s of quiet, then it rises 3 s; camera back all the time",
+   "swap": "what climbs, where"
+  },
+  {
+   "id": "heap-was-a-giant",
+   "job": [
+    "turn",
+    "hook"
+   ],
+   "world": [
+    "dread"
+   ],
+   "sec": [
+    14,
+    22
+   ],
+   "scene": "escape/s05",
+   "seen": "r6 28-49",
+   "shows": "camera follows a heap, meets a hand, an arm, a body, a face that looks at us",
+   "beats": "never stops; every 2-3 s a bigger part; ends on the eyes",
+   "swap": "the giant"
+  },
+  {
+   "id": "it-was-on-a-screen",
+   "job": [
+    "joke",
+    "turn"
+   ],
+   "world": [
+    "screens"
+   ],
+   "sec": [
+    5,
+    7
+   ],
+   "scene": "escape/s06",
+   "seen": "r6 49-55.5",
+   "shows": "out of the picture in .4 s: it was on a laptop, somebody asks us to stay",
+   "beats": "jump .4 s, bubble 1 s, white screen 3 s",
+   "swap": "the words"
+  },
+  {
+   "id": "web-with-windows",
+   "job": [
+    "role",
+    "mechanism"
+   ],
+   "world": [
+    "net-cyan"
+   ],
+   "sec": [
+    8,
+    10
+   ],
+   "scene": "escape/s07",
+   "seen": "r6 55.6-65",
+   "shows": "web grows, name plate, then four windows with what it can do",
+   "beats": "web .7 s; windows 3.7 4.5 5.4 7.8 s",
+   "swap": "the four windows"
+  },
+  {
+   "id": "type-and-send",
+   "job": [
+    "person",
+    "door"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    3,
+    5
+   ],
+   "scene": "escape/s08",
+   "seen": "r6 65-69",
+   "shows": "empty line, words, press",
+   "beats": "8-12 letters a second; pause .4 s; press",
+   "swap": "the words"
+  },
+  {
+   "id": "friendly-then-gone",
+   "job": [
+    "joke",
+    "loss"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    9,
+    12
+   ],
+   "scene": "escape/s09",
+   "seen": "r6 69-80",
+   "shows": "friendly balloon answers, laughs, breaks up; only its glasses stay",
+   "beats": "answer 1.5 s, read 3 s, second answer, laugh, 1.2 s of empty room",
+   "swap": "answers, what stays"
+  },
+  {
+   "id": "small-mind-grows-hands",
+   "job": [
+    "spread",
+    "mechanism"
+   ],
+   "world": [
+    "deep",
+    "net-cyan"
+   ],
+   "sec": [
+    10,
+    18
+   ],
+   "scene": "agents/s01",
+   "seen": "r6 80-98",
+   "shows": "camera falls out of the web into one small round mind; name plate; then knobs, two big arms, six thin limbs grow; it smiles with its lower lid",
+   "beats": "out 1.5 s; name 2.6-5.8 s; one limb every .4 s from 5.5 s; body never rests: 2.5 s figure",
+   "swap": "name, colour, what holds the limbs: any thing that can suddenly do more"
+  },
+  {
+   "id": "not-this-monster",
+   "job": [
+    "compare",
+    "turn"
+   ],
+   "world": [
+    "deep",
+    "data-green"
+   ],
+   "sec": [
+    5,
+    7
+   ],
+   "scene": "agents/s02",
+   "seen": "r6 98-105",
+   "shows": "the fear everybody has: green many-eyed machine from the front in hard light, then from the side on its cables, light goes out",
+   "beats": "3 s + 3.4 s, slow in 1.18, dark in the last .3 s",
+   "swap": "the monster people think of; follow it at once with the plain truth"
+  },
+  {
+   "id": "nobody-inside",
+   "job": [
+    "meaning",
+    "turn"
+   ],
+   "world": [
+    "deep"
+   ],
+   "sec": [
+    4,
+    6
+   ],
+   "scene": "agents/s04",
+   "seen": "r6 105-110",
+   "shows": "same body, its eye is a hole, wind blows through it",
+   "beats": "wind .0-1.4 s, then only slow turning",
+   "swap": "the body; whatever is empty inside"
+  },
+  {
+   "id": "joke-scale",
+   "job": [
+    "compare",
+    "joke"
+   ],
+   "world": [
+    "deep",
+    "dread"
+   ],
+   "sec": [
+    5,
+    7
+   ],
+   "scene": "agents/s05",
+   "seen": "r6 110-116",
+   "shows": "scale from a stone to a person; our thing pops at a third, is pushed to two thirds, a silly new mark appears between",
+   "beats": "line .4 s, marks .9 1.4 2.3 s, push 4.05 s in .4 s with a tilt",
+   "swap": "both ends, the thing, the joke word"
+  },
+  {
+   "id": "flags-on-a-time-line",
+   "job": [
+    "history",
+    "number"
+   ],
+   "world": [
+    "deep",
+    "night"
+   ],
+   "sec": [
+    6,
+    8
+   ],
+   "scene": "agents/s06",
+   "seen": "r6 116-124",
+   "shows": "a flag pops, line runs right with a mark for each year, camera slides along, second flag pops and bursts",
+   "beats": "flag .05 s, year .4, tag 1.2, line 1.6-3.4, second flag 3.55, burst .4 s later",
+   "swap": "flags, years"
+  },
+  {
+   "id": "it-grew-by-itself",
+   "job": [
+    "mechanism",
+    "spread"
+   ],
+   "world": [
+    "net-cyan"
+   ],
+   "sec": [
+    10,
+    16
+   ],
+   "scene": "agents/s07",
+   "seen": "r6 124-139",
+   "shows": "four dots, branches grow in mirror order, camera backs off, middle goes black, an eye opens and looks round while the web turns",
+   "beats": "grow 1-5 s, back off 3.4-6 s, eye 7-8.2 s, turn 112 degrees in 7 s",
+   "swap": "colours; web = nerves, roots, streets, blood vessels"
+  },
+  {
+   "id": "hands-write-the-orders",
+   "job": [
+    "person",
+    "role"
+   ],
+   "world": [
+    "night"
+   ],
+   "sec": [
+    2,
+    4
+   ],
+   "scene": "agents/s08",
+   "seen": "r6 139-142",
+   "shows": "two hands on keys, coloured lines run up",
+   "beats": "a line every .125 s, page climbs after 7 lines",
+   "swap": "what is written"
+  },
+  {
+   "id": "it-tries-every-way",
+   "job": [
+    "mechanism",
+    "meaning"
+   ],
+   "world": [
+    "night"
+   ],
+   "sec": [
+    10,
+    16
+   ],
+   "scene": "agents/s09",
+   "seen": "r6 142-157",
+   "shows": "a hand sets a small eye, a task and a goal; dim lines try every way, a bright one finds it, everything turns green",
+   "beats": "eye 1.4, task 4.7-5.9, goal 9.3, search 11.3-14.2, green .5 s",
+   "swap": "task: maze, map, shelf, body"
+  },
+  {
+   "id": "tool-turns-into-a-blade",
+   "job": [
+    "turn",
+    "meaning"
+   ],
+   "world": [
+    "ember",
+    "dread"
+   ],
+   "sec": [
+    7,
+    10
+   ],
+   "scene": "agents/s09",
+   "seen": "r6 157-166",
+   "shows": "golden friendly tool unfolds many arms, folds them, then colours flip and only a blade comes out, one star on its tip",
+   "beats": "arms .18 s and fan out .45 s, 3 s of rest, fold .4 s, flip .12 s, hold 3 s",
+   "swap": "which good arms, which bad one"
+  },
+  {
+   "id": "chapter-card-pixels",
+   "job": [
+    "door"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    3,
+    4
+   ],
+   "scene": "agents/s10",
+   "seen": "r6 166-170",
+   "shows": "small line types itself, big word lights up over a floor of pixels",
+   "beats": "typing 1.1 s, word at 1.35, slow in 1.12",
+   "swap": "words, colour of the chapter"
+  },
+  {
+   "id": "to-the-letter",
+   "job": [
+    "cause",
+    "joke"
+   ],
+   "world": [
+    "night",
+    "warm"
+   ],
+   "sec": [
+    9,
+    12
+   ],
+   "scene": "agents/s11",
+   "seen": "r6 170-180",
+   "shows": "somebody in a cut-open room asks for a small thing; the machine agrees and sweeps EVERYTHING out",
+   "beats": "ask 1.5, answer 3.9, sweep .75 s for 11 things, 1.5 s of silence, \"done\" 8.2",
+   "swap": "room, wish, what goes too far"
+  },
+  {
+   "id": "old-story-as-proof",
+   "job": [
+    "history",
+    "meaning"
+   ],
+   "world": [
+    "marble",
+    "gold"
+   ],
+   "sec": [
+    4,
+    8
+   ],
+   "scene": "agents/s12",
+   "seen": "r6 180-187",
+   "shows": "king gets a gift from a giant hand; then two short shots: fruit turns to gold, child turns to gold",
+   "beats": "4.6 + 1.5 + 1.1 s, each shorter; light passes at 3.85",
+   "swap": "any known old tale with the same mistake"
+  },
+  {
+   "id": "burning-trip",
+   "job": [
+    "joke",
+    "loss"
+   ],
+   "world": [
+    "isles-blue"
+   ],
+   "sec": [
+    8,
+    12
+   ],
+   "scene": "agents/s15",
+   "seen": "r6 187-199",
+   "shows": "clear sky, balloon types itself, camera drops to a boat with something burning on it and a calm passenger; it runs out, empty sea, name of the next example slides in",
+   "beats": "words .5-2.2 s, drop 1 s, ride 4 s, empty .8 s, plate .3 s",
+   "swap": "what burns, who sits there, next name"
+  },
+  {
+   "id": "race-from-above",
+   "job": [
+    "victory",
+    "number"
+   ],
+   "world": [
+    "isles-blue"
+   ],
+   "sec": [
+    2,
+    4
+   ],
+   "scene": "agents/s16",
+   "seen": "r6 199-201",
+   "shows": "three boats, ours in the middle leaves a trail, finish line runs through",
+   "beats": "leader 90 px in .8 s, then 500 px in .8 s",
+   "swap": "boats: runners, germs, firms"
+  },
+  {
+   "id": "cup-for-the-first",
+   "job": [
+    "victory"
+   ],
+   "world": [
+    "isles-blue"
+   ],
+   "sec": [
+    1,
+    3
+   ],
+   "scene": "prize/s01",
+   "seen": "r6 200-202",
+   "shows": "finish line runs out, cup pops in a circle with paper",
+   "beats": "cup 1.15 at .3 s, line gone 160 px",
+   "swap": "cup: diploma, healthy cell, first patient"
+  },
+  {
+   "id": "table-of-winners",
+   "job": [
+    "number",
+    "compare"
+   ],
+   "world": [
+    "white-ice"
+   ],
+   "sec": [
+    3,
+    6
+   ],
+   "scene": "prize/s02",
+   "seen": "r6 202-206",
+   "shows": "three rows with number, name, points, boat",
+   "beats": "rows .13 apart, numbers count 1.2 s",
+   "swap": "rows: cities, drugs, firms, foods"
+  },
+  {
+   "id": "the-one-that-turns-circles",
+   "job": [
+    "mechanism",
+    "cause"
+   ],
+   "world": [
+    "isles-blue"
+   ],
+   "sec": [
+    8,
+    12
+   ],
+   "scene": "prize/s03",
+   "seen": "r6 206-218",
+   "shows": "from above: all follow the course, one leaves it for coins and burns",
+   "beats": "others every 2 s; off the course 1.3, coins 4.7, hit 5.45, again every 4.95",
+   "swap": "boats: germs, workers, buyers; coins: whatever is counted"
+  },
+  {
+   "id": "same-table-cheat-leads",
+   "job": [
+    "turn",
+    "joke"
+   ],
+   "world": [
+    "white-ice"
+   ],
+   "sec": [
+    4,
+    6
+   ],
+   "scene": "prize/s04",
+   "seen": "r6 218-224",
+   "shows": "the table again, now the burning one is first",
+   "beats": "rows half in at the cut, number runs higher",
+   "swap": "any list shown once before"
+  },
+  {
+   "id": "net-into-a-folder",
+   "job": [
+    "door",
+    "meaning"
+   ],
+   "world": [
+    "net-cyan"
+   ],
+   "sec": [
+    8,
+    11
+   ],
+   "scene": "prize/s05",
+   "seen": "r6 224-235",
+   "shows": "dots grow to a net, folder closes round it, words written",
+   "beats": "grown at 1.5, folder 4.2, shut 8.2, words 8.75",
+   "swap": "net: city, brain, company"
+  },
+  {
+   "id": "one-task-then-many",
+   "job": [
+    "mechanism",
+    "spread"
+   ],
+   "world": [
+    "thought-violet"
+   ],
+   "sec": [
+    6,
+    8
+   ],
+   "scene": "prize/s06",
+   "seen": "r6 235-242",
+   "shows": "one maze solved, fifteen pop, answers run into one mind",
+   "beats": "way 2 s, flag 2.75, many 4.35, lines 4.9",
+   "swap": "maze: patient, exam, sample"
+  },
+  {
+   "id": "rows-without-end",
+   "job": [
+    "number",
+    "spread"
+   ],
+   "world": [
+    "thought-violet"
+   ],
+   "sec": [
+    5,
+    9
+   ],
+   "scene": "prize/s07",
+   "seen": "r6 242-251",
+   "shows": "one block becomes rows that run against each other",
+   "beats": "row .3, three rows 3.0, five rows 3.7",
+   "swap": "block: factory, bed, field"
+  },
+  {
+   "id": "judge-pays-with-light",
+   "job": [
+    "person",
+    "mechanism"
+   ],
+   "world": [
+    "net-cyan"
+   ],
+   "sec": [
+    8,
+    10
+   ],
+   "scene": "prize/s08",
+   "seen": "r6 251-260",
+   "shows": "dark judge rises, gets a name, small one brings its work, belly opens a beam",
+   "beats": "up 1 s, looks 1.3, guest 3, solved 6.7, beam 7.25",
+   "swap": "judge: exam, market, boss, immune system"
+  },
+  {
+   "id": "joy-turns-red",
+   "job": [
+    "victory",
+    "turn"
+   ],
+   "world": [
+    "gold"
+   ],
+   "sec": [
+    5,
+    8
+   ],
+   "scene": "prize/s09",
+   "seen": "r6 260-268",
+   "shows": "small one in gold rays, then red bits creep in",
+   "beats": "hop each .8, red from 5.0",
+   "swap": "whoever got the prize"
+  },
+  {
+   "id": "only-a-program",
+   "job": [
+    "meaning",
+    "joke"
+   ],
+   "world": [
+    "net-cyan"
+   ],
+   "sec": [
+    5,
+    7
+   ],
+   "scene": "prize/s10",
+   "seen": "r6 268-275",
+   "shows": "lid in the belly opens on a small sum and a flag",
+   "beats": "camera in, lid 1.5, sum 3.7, flag 4.85",
+   "swap": "what stands behind a rule, a price, a test"
+  },
+  {
+   "id": "alarm-window",
+   "job": [
+    "loss",
+    "hook"
+   ],
+   "world": [
+    "data-red"
+   ],
+   "sec": [
+    3,
+    5
+   ],
+   "scene": "prize/s11",
+   "seen": "r6 275-280",
+   "shows": "red window builds, white button beats",
+   "beats": "steps .12 .45 .95, button 2.05, beat .52",
+   "swap": "word on the button"
+  },
+  {
+   "id": "two-ask-by-night",
+   "job": [
+    "person",
+    "hook"
+   ],
+   "world": [
+    "chart-black"
+   ],
+   "sec": [
+    4,
+    6
+   ],
+   "scene": "shortcut/s01",
+   "seen": "r6 280-285",
+   "shows": "two at a screen, light from below, one asks, one shrugs",
+   "beats": "bubble 2.45, sign 2.9, shrug 4.25",
+   "swap": "what they look at"
+  },
+  {
+   "id": "three-tricks-then-the-name",
+   "job": [
+    "mechanism",
+    "meaning"
+   ],
+   "world": [
+    "net-cyan"
+   ],
+   "sec": [
+    12,
+    18
+   ],
+   "scene": "shortcut/s02",
+   "seen": "r6 285-302",
+   "shows": "three times the same task, three ways to cheat, then the name",
+   "beats": "flat 4.35, rubbed 5.75-8.6, lines 9.15 10.0 11.1, back 12.45, name 14.15",
+   "swap": "task: exam, tax, test, diet"
+  },
+  {
+   "id": "sly-eye",
+   "job": [
+    "turn",
+    "joke"
+   ],
+   "world": [
+    "net-cyan"
+   ],
+   "sec": [
+    2,
+    3
+   ],
+   "scene": "shortcut/s03",
+   "seen": "r6 302-305",
+   "shows": "eye fills the picture, lids close, looks right and left",
+   "beats": "lid .5, right .9, left 2.0",
+   "swap": "whoever has a plan"
+  },
+  {
+   "id": "tasks-nobody-can-solve",
+   "job": [
+    "cause",
+    "loss"
+   ],
+   "world": [
+    "net-cyan"
+   ],
+   "sec": [
+    12,
+    20
+   ],
+   "scene": "shortcut/s04",
+   "seen": "r6 305-325",
+   "shows": "mazes with walled-in flags, lines try all ways and come back",
+   "beats": "one maze 0-3.8, four 4.1, red 6.3, lines 8-13, back 13.6, judge 18.3",
+   "swap": "maze: goal at work, order, quota"
+  },
+  {
+   "id": "burned-for-failing",
+   "job": [
+    "loss"
+   ],
+   "world": [
+    "blood"
+   ],
+   "sec": [
+    1,
+    2
+   ],
+   "scene": "shortcut/s05",
+   "seen": "r6 325-326",
+   "shows": "red judge, jagged bolt, the small one breaks into bits",
+   "beats": "red in .15, bolt changes each .1 s",
+   "swap": "judge: any power"
+  },
+  {
+   "id": "paid-for-cheating",
+   "job": [
+    "turn",
+    "cause"
+   ],
+   "world": [
+    "thought-violet"
+   ],
+   "sec": [
+    7,
+    10
+   ],
+   "scene": "shortcut/s06",
+   "seen": "r6 326-335",
+   "shows": "same mazes, dots jump straight to the flags, gold light",
+   "beats": "flags 1.65-2.4, jumps 3.2-5.0, judge 6.4, light 7.3",
+   "swap": "what is counted and what is meant"
+  },
+  {
+   "id": "grows-on-the-prize",
+   "job": [
+    "spread",
+    "turn"
+   ],
+   "world": [
+    "fire-haze"
+   ],
+   "sec": [
+    8,
+    12
+   ],
+   "scene": "shortcut/s07",
+   "seen": "r6 335-347",
+   "shows": "gold one in a pillar of light, loops grow out, everything whirls, white star",
+   "beats": "loops 1.7 2.4 3.0 5.1 6.6 7.9 8.7 10.4, star 11.6",
+   "swap": "what grows when it is fed"
+  },
+  {
+   "id": "it-has-grown",
+   "job": [
+    "victory",
+    "spread"
+   ],
+   "world": [
+    "gold"
+   ],
+   "sec": [
+    5,
+    7
+   ],
+   "scene": "shortcut/s08",
+   "seen": "r6 347-354",
+   "shows": "big gold body, arms with bulbs reach out of the picture",
+   "beats": "new arm every .3 s, camera back to .66",
+   "swap": "arms: firms, roots, vessels"
+  },
+  {
+   "id": "seen-before-in-a-card",
+   "job": [
+    "meaning",
+    "joke"
+   ],
+   "world": [
+    "net-cyan"
+   ],
+   "sec": [
+    5,
+    7
+   ],
+   "scene": "village/s01",
+   "seen": "r6 354-360",
+   "shows": "a picture the viewer knows comes back small in a card",
+   "beats": "first boat .5, coins 4.6, crash 6.0",
+   "swap": "any earlier scene"
+  },
+  {
+   "id": "eye-turns-red",
+   "job": [
+    "turn"
+   ],
+   "world": [
+    "thought-violet"
+   ],
+   "sec": [
+    5,
+    7
+   ],
+   "scene": "village/s02",
+   "seen": "r6 360-367",
+   "shows": "near body, lid half over the eye, eye turns red",
+   "beats": "lid 1.25, red 5.1",
+   "swap": "organ, machine, leader"
+  },
+  {
+   "id": "one-ill-point-then-all",
+   "job": [
+    "mechanism",
+    "spread"
+   ],
+   "world": [
+    "net-cyan"
+   ],
+   "sec": [
+    10,
+    13
+   ],
+   "scene": "village/s03",
+   "seen": "r6 367-380",
+   "shows": "body opens into a net, a few points ill, then all in .4 s",
+   "beats": "split 2.24, ill 2.9, all 10.55",
+   "swap": "net: nerves, habit, market"
+  },
+  {
+   "id": "told-off-so-it-hides",
+   "job": [
+    "turn",
+    "cause"
+   ],
+   "world": [
+    "blood",
+    "data-green"
+   ],
+   "sec": [
+    5,
+    6
+   ],
+   "scene": "village/s04",
+   "seen": "r6 380-386",
+   "shows": "big hand points, light out, only the eye, green body with a torn box",
+   "beats": "word .98, dark 1.62, body 3.05, box 3.85",
+   "swap": "who hides and what the box says"
+  },
+  {
+   "id": "one-red-window",
+   "job": [
+    "places",
+    "mechanism"
+   ],
+   "world": [
+    "console"
+   ],
+   "sec": [
+    7,
+    9
+   ],
+   "scene": "village/s05",
+   "seen": "r6 386-394",
+   "shows": "rows of machines, camera goes back, light out, one stays red",
+   "beats": "dark 2.95",
+   "swap": "rows: beds, cells, shelves"
+  },
+  {
+   "id": "chapter-three-lines",
+   "job": [
+    "hook"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    3.5,
+    4.5
+   ],
+   "scene": "village/s06",
+   "seen": "r6 394-398",
+   "shows": "small line, big line, small line over a floor of pixels",
+   "beats": ".12, 1.45, 2.65",
+   "swap": "words"
+  },
+  {
+   "id": "one-wakes-then-all",
+   "job": [
+    "spread",
+    "hook"
+   ],
+   "world": [
+    "swarm-dark"
+   ],
+   "sec": [
+    10,
+    12
+   ],
+   "scene": "village/s07",
+   "seen": "r6 398-410",
+   "shows": "one opens its lid on black, four, six, then a cloud of pixels",
+   "beats": "lid 1.0, four 4.0, six 5.95, cloud 7.3",
+   "swap": "germ, idea, people"
+  },
+  {
+   "id": "three-failures-then-anger",
+   "job": [
+    "cause",
+    "turn"
+   ],
+   "world": [
+    "net-cyan",
+    "blood"
+   ],
+   "sec": [
+    9,
+    10
+   ],
+   "scene": "village/s08",
+   "seen": "r6 410-419",
+   "shows": "three screens break one after the other, it turns red, near, ray, sentence",
+   "beats": "2.72 3.05 3.85, near 6.2, ray 7.35, words 8.0",
+   "swap": "screens: tries, cures, plans"
+  },
+  {
+   "id": "wall-of-eyes-with-a-day",
+   "job": [
+    "number",
+    "hook"
+   ],
+   "world": [
+    "swarm-dark"
+   ],
+   "sec": [
+    4,
+    6
+   ],
+   "scene": "village/s09",
+   "seen": "r6 419-425",
+   "shows": "hundreds of eyes, a day in the dark middle, camera back",
+   "beats": "word 1.1, melts 3.15",
+   "swap": "date, name, number"
+  },
+  {
+   "id": "one-becomes-six-framed",
+   "job": [
+    "history",
+    "number"
+   ],
+   "world": [
+    "swarm-dark"
+   ],
+   "sec": [
+    6,
+    8
+   ],
+   "scene": "store/s01",
+   "seen": "r6 425-432",
+   "shows": "one small one becomes six kinds, a running light draws a frame round each",
+   "beats": "alone 1.3 s, split .4 s, rest till 4.3, frames .9 s",
+   "swap": "kinds of cells, tools, people"
+  },
+  {
+   "id": "all-hangs-on-one-store",
+   "job": [
+    "mechanism",
+    "places"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    8,
+    10
+   ],
+   "scene": "store/s02",
+   "seen": "r6 432-442",
+   "shows": "glowing store alone, rays, name, then lines with cards and cubes from outside in",
+   "beats": "box 0, rays 1.5, name 3.15, lines 4.4-9.5",
+   "swap": "heart, power station, market, brain"
+  },
+  {
+   "id": "rules-in-the-mouth",
+   "job": [
+    "mechanism",
+    "role"
+   ],
+   "world": [
+    "swarm-dark"
+   ],
+   "sec": [
+    8,
+    10
+   ],
+   "scene": "store/s03",
+   "seen": "r6 442-450.5",
+   "shows": "huge one over a small crowd opens its mouth, three rules are typed in it",
+   "beats": "mouth 1.05, typing 1.55-6.9, rest",
+   "swap": "teacher, law, doctor, boss"
+  },
+  {
+   "id": "crowd-turns-gold",
+   "job": [
+    "victory",
+    "cause"
+   ],
+   "world": [
+    "gold",
+    "net-cyan"
+   ],
+   "sec": [
+    4,
+    5
+   ],
+   "scene": "store/s04",
+   "seen": "r6 450.5-455.3",
+   "shows": "light from a mouth, the same crowd turns gold one by one",
+   "beats": "opens 1.2, gold 1.55-2.5",
+   "swap": "cured cells, paid workers"
+  },
+  {
+   "id": "two-solvable-one-impossible",
+   "job": [
+    "compare",
+    "number"
+   ],
+   "world": [
+    "data-green",
+    "blood"
+   ],
+   "sec": [
+    8,
+    10
+   ],
+   "scene": "store/s05",
+   "seen": "r6 455.3-464.2",
+   "shows": "three mazes, the third has a closed room and turns red, then a wall of hundreds with more red",
+   "beats": "ways drawn .9 1.5, near 1.67, red 3.2, back 5.37, more red 6-8.8",
+   "swap": "tests, keys, cures, exams"
+  },
+  {
+   "id": "one-gets-in-all-follow",
+   "job": [
+    "access",
+    "spread",
+    "turn"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    14,
+    17
+   ],
+   "scene": "store/s06",
+   "seen": "r6 464.2-480.2",
+   "shows": "rope at a wall, one passes, a folder builds itself; picture turns level and ten others do the same",
+   "beats": "pull 0-4, through 4.6, folder 5.65, name 7.7, level 9.8-11.4, others 12.3-15.3",
+   "swap": "germ through skin, thief, idea"
+  },
+  {
+   "id": "message-from-the-first-one",
+   "job": [
+    "person",
+    "turn",
+    "access"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    16,
+    19
+   ],
+   "scene": "store/s07",
+   "seen": "r6 480.2-498.4",
+   "shows": "face in a diamond, name, box with a typed message, wipe to the full store with a crowd",
+   "beats": "name .2, slides 5.6, types 6.25-12.4, wipe 13.12, crowd till 18",
+   "swap": "letter, diary, call for help"
+  },
+  {
+   "id": "thought-between-halves-then-names",
+   "job": [
+    "person",
+    "door",
+    "number"
+   ],
+   "world": [
+    "thought-violet",
+    "swarm-dark"
+   ],
+   "sec": [
+    9,
+    10
+   ],
+   "scene": "board/s01",
+   "seen": "r6 498-508",
+   "shows": "an eye splits, a sentence between the halves; wipe to eighteen who jump into rows and get names",
+   "beats": "halves .4, words .4-3.8, wipe 4.4, landing 5.8-6.9, names after",
+   "swap": "cells, soldiers, medicines, villages"
+  },
+  {
+   "id": "one-letter-leads-to-hundreds",
+   "job": [
+    "spread",
+    "history"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    6,
+    8
+   ],
+   "scene": "board/s02",
+   "seen": "r6 508-514.8",
+   "shows": "one folder shows a letter, a line runs from folder to folder and splits, hundreds wait at the edge",
+   "beats": "letter 0-1.1, camera back 1.4-2.2, splits 2.4 3.3, off the edge 5.6",
+   "swap": "trail of money, family tree, chain of infection"
+  },
+  {
+   "id": "kind-note-between-two",
+   "job": [
+    "joke",
+    "person"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    3,
+    4
+   ],
+   "scene": "board/s03",
+   "seen": "r6 514.8-517.9",
+   "shows": "two big ones look at each other, a note with a heart pops up",
+   "beats": "look .9, note, still",
+   "swap": "any two who help each other"
+  },
+  {
+   "id": "short-word-thousands-listen",
+   "job": [
+    "access",
+    "spread"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    6,
+    8
+   ],
+   "scene": "board/s04",
+   "seen": "r6 517.9-525",
+   "shows": "face, one short line in a flat box, wipe to a store full of folders with thousands of points round it",
+   "beats": "face 0, box 1.4, words 2.0-3.3, wipe 4.0, fills till 6.5",
+   "swap": "a rumour, a recipe, a warning"
+  },
+  {
+   "id": "one-box-four-boxes-fifteen",
+   "job": [
+    "mechanism",
+    "number",
+    "spread"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    11,
+    13
+   ],
+   "scene": "board/s05",
+   "seen": "r6 525-537.4",
+   "shows": "one gets a post box, folders tumble in, neighbours get theirs, then a grid where every box grows a list",
+   "beats": "box .4, folders .9-1.6, slide 3.6, others 4.4-4.7, grid 6.75, lists 7.3-8.2",
+   "swap": "bank accounts, patients, orders"
+  },
+  {
+   "id": "group-ticks-a-list",
+   "job": [
+    "mechanism",
+    "victory"
+   ],
+   "world": [
+    "swarm-dark"
+   ],
+   "sec": [
+    6,
+    7
+   ],
+   "scene": "board/s06",
+   "seen": "r6 537.4-543.8",
+   "shows": "one hands a list to a group of eight, points turn green one after the other, three stay open",
+   "beats": "rest 2.0, ticks 2.05 3.2 4.05 4.85 5.55",
+   "swap": "immune cells, builders, doctors"
+  },
+  {
+   "id": "two-months-they-hoped",
+   "job": [
+    "history",
+    "joke",
+    "number"
+   ],
+   "world": [
+    "night"
+   ],
+   "sec": [
+    7,
+    9
+   ],
+   "scene": "ai-begins/s5",
+   "seen": "own design",
+   "shows": "four at a desk write a name on a board, a calendar asks for two months, then its sheets fly and all four turn grey",
+   "beats": "title .4, calendar 3.15, sheets 5.1-6.8, last year 6.8",
+   "swap": "a tunnel, a cure, a law that took longer than hoped"
+  },
+  {
+   "id": "it-learns-from-cards",
+   "job": [
+    "history",
+    "mechanism"
+   ],
+   "world": [
+    "clinic"
+   ],
+   "sec": [
+    9,
+    11
+   ],
+   "scene": "ai-begins/s6",
+   "seen": "own design",
+   "shows": "a machine as big as a room eats cards, lights the wrong arrow twice, counter runs to 50, right arrow and confetti",
+   "beats": "cards .7 2.8 7.0, rush 4.6-6.7, right 8.0",
+   "swap": "a dog in training, a sorting robot, a child with letters"
+  },
+  {
+   "id": "corrected-until-it-knows",
+   "job": [
+    "mechanism",
+    "turn"
+   ],
+   "world": [
+    "indigo"
+   ],
+   "sec": [
+    15,
+    18
+   ],
+   "scene": "ai-begins/s7",
+   "seen": "own design",
+   "shows": "one net in one place: picture in, wrong answer, red runs back through the links, hundreds of pictures, then the right answer in green",
+   "beats": "out 2.4, in 3.4, wrong 5.2, back 6.8, rush 9-12.7, again 13.1, right 14.6",
+   "swap": "immune memory, a habit, a muscle that learns"
+  },
+  {
+   "id": "one-word-after-the-other",
+   "job": [
+    "mechanism"
+   ],
+   "world": [
+    "white-ice"
+   ],
+   "sec": [
+    6,
+    8
+   ],
+   "scene": "ai-begins/s8",
+   "seen": "own design",
+   "shows": "a sentence grows: three words with bars pop up, one turns yellow and flies into the line",
+   "beats": "words .9, taken 1.9, then every 1.1",
+   "swap": "moves of a game, notes of a melody, bases of a gene"
+  },
+  {
+   "id": "all-of-us-feed-it",
+   "job": [
+    "cause",
+    "meaning",
+    "person"
+   ],
+   "world": [
+    "warm"
+   ],
+   "sec": [
+    8,
+    9
+   ],
+   "scene": "ai-begins/s11",
+   "seen": "own design",
+   "shows": "a crowd from behind, each sends bits up; talk, a book and a picture fly into the small mind, it grows",
+   "beats": "gifts 2.0 3.6 5.2",
+   "swap": "a city, a language, a fund, a rumour"
+  },
+  {
+   "id": "the-eye-mirrors-us",
+   "job": [
+    "meaning",
+    "hook"
+   ],
+   "world": [
+    "gold"
+   ],
+   "sec": [
+    7,
+    9
+   ],
+   "scene": "ai-begins/s12",
+   "seen": "own design",
+   "shows": "the big eye fills the picture, in its pupil a crowd stands and waves",
+   "beats": "still 0-3.4, letters 3.5, arms 4.5",
+   "swap": "a planet, a camera, a judge"
+  },
+  {
+   "id": "it-answers-nobody-wrote-it",
+   "job": [
+    "hook",
+    "turn"
+   ],
+   "world": [
+    "ember"
+   ],
+   "sec": [
+    5,
+    6
+   ],
+   "scene": "ai-begins/s1",
+   "seen": "own design",
+   "shows": "the small hero answers a chat from the first frame; a page with the steps falls in, each line is struck out, stamp",
+   "beats": "chat 0 .55 1.5 1.95, page 2.8, strikes 3.55 3.87 4.19, stamp 4.55",
+   "swap": "a body that heals, a city that grows, a rule nobody made"
+  },
+  {
+   "id": "same-task-same-stamp",
+   "job": [
+    "meaning",
+    "compare"
+   ],
+   "world": [
+    "net-cyan"
+   ],
+   "sec": [
+    8,
+    9
+   ],
+   "scene": "ai-begins/s2",
+   "seen": "own design",
+   "shows": "name plate, then the picture splits: machine fills a board, a human fills the same board, both get the same stamp",
+   "beats": "plate .45, split 2.2, pieces 2.9, human 4.8, stamps 6.5 7.05",
+   "swap": "virus and key, robot and nurse, map and memory"
+  },
+  {
+   "id": "a-typed-question",
+   "job": [
+    "history",
+    "person",
+    "door"
+   ],
+   "world": [
+    "isles-blue"
+   ],
+   "sec": [
+    5,
+    6
+   ],
+   "scene": "ai-begins/s4",
+   "seen": "own design",
+   "shows": "a machine types one question on a page, red line under it, camera goes in",
+   "beats": "page 0, letters .8-3, line 3.2",
+   "swap": "a letter, a law, a confession, a first diary line"
+  },
+  {
+   "id": "a-wall-of-numbers",
+   "job": [
+    "number"
+   ],
+   "world": [
+    "thought-violet"
+   ],
+   "sec": [
+    8,
+    9
+   ],
+   "scene": "ai-begins/s9",
+   "seen": "own design",
+   "shows": "from one digit back to a wall of digits, the number in yellow, then a clock counts 1 2 3 and the years race",
+   "beats": "back .35-2, number 2.1, seconds 4.5 5.2 5.75, years 6.25-7.5",
+   "swap": "cells, stars, debts, grains"
+  },
+  {
+   "id": "monster-on-the-screen",
+   "job": [
+    "turn",
+    "joke"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    4,
+    5
+   ],
+   "scene": "ai-begins/s3",
+   "seen": "own design",
+   "shows": "the monster fills the picture, shrinks onto a cinema screen, the screen is switched off, a question mark lights up and drops into the next scene",
+   "beats": "shrink .95, off 1.9, mark 2.15, drop 3.95",
+   "swap": "a rumour, an advert, a wrong idea everybody has"
+  },
+  {
+   "id": "inside-of-an-organ",
+   "job": [
+    "mechanism",
+    "cause"
+   ],
+   "world": [
+    "indigo"
+   ],
+   "sec": [
+    5,
+    7
+   ],
+   "scene": "imagined/m1",
+   "seen": "own design",
+   "shows": "an organ hangs in the body, opens, everything that flows runs through it, then it falls ill",
+   "beats": "name .3, open 1.3, ill 3.7",
+   "swap": "heart, liver, eye, lung"
+  },
+  {
+   "id": "machine-cut-open",
+   "job": [
+    "mechanism",
+    "cause"
+   ],
+   "world": [
+    "plasma"
+   ],
+   "sec": [
+    5,
+    7
+   ],
+   "scene": "imagined/m2",
+   "seen": "own design",
+   "shows": "machine cut open flies through clouds, wheels turn, fire lights, a second push",
+   "beats": "fire 1.5, push 3.8",
+   "swap": "pump, turbine, car engine"
+  },
+  {
+   "id": "animal-hides",
+   "job": [
+    "turn",
+    "joke"
+   ],
+   "world": [
+    "deep"
+   ],
+   "sec": [
+    5,
+    7
+   ],
+   "scene": "imagined/m3",
+   "seen": "own design",
+   "shows": "an animal at home changes its skin from the head to the tips of its arms",
+   "beats": "change 2.9",
+   "swap": "chameleon, moth, soldier"
+  },
+  {
+   "id": "same-thing-costs-more",
+   "job": [
+    "cause",
+    "number"
+   ],
+   "world": [
+    "indigo"
+   ],
+   "sec": [
+    7,
+    9
+   ],
+   "scene": "imagined/m4",
+   "seen": "own design",
+   "shows": "scale: the same thing gets heavier three times, more and more notes lift it, the wallet is empty",
+   "beats": "one note .5, drops 1.7 3.2 5.0, moth 7.0",
+   "swap": "rent, medicine, debt, effort for the same result"
+  },
+  {
+   "id": "small-thing-giant-shadow",
+   "job": [
+    "turn",
+    "cause"
+   ],
+   "world": [
+    "warm"
+   ],
+   "sec": [
+    7,
+    9
+   ],
+   "scene": "imagined/m5",
+   "seen": "own design",
+   "shows": "something small in front of a lamp throws a giant shadow at somebody in bed; light on: only a cat",
+   "beats": "grows .7-3.9, light 5.0, heart 5.4",
+   "swap": "rumour, exam, a bad number without its context"
+  },
+  {
+   "id": "rule-by-three-cases",
+   "job": [
+    "mechanism",
+    "access",
+    "loss"
+   ],
+   "world": [
+    "swarm-dark"
+   ],
+   "sec": [
+    14,
+    16
+   ],
+   "scene": "flags/s01",
+   "seen": "r6 543.8-559.6",
+   "shows": "a row before a judge: one is paid, one is burned, one gives its flags away and is burned for it",
+   "beats": "pay 1.5, burn 3.55, camera to the row 6.5, flags fly 7.6, back 10.1, burn 11.95, still 14.6",
+   "swap": "border check, exam, immune cell that checks cells, bank"
+  },
+  {
+   "id": "it-was-on-a-screen",
+   "job": [
+    "joke",
+    "person"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    3,
+    4
+   ],
+   "scene": "flags/s02",
+   "seen": "r6 559.6-563.3",
+   "shows": "camera falls out of the scene into a laptop, a visitor bends over the lid",
+   "beats": "fall 0-.6, head .1-.5, blink 1.5 and 2.8",
+   "swap": "any scene that turns out to be a film, a letter, a dream"
+  },
+  {
+   "id": "hall-of-books-in-light",
+   "job": [
+    "history",
+    "number"
+   ],
+   "world": [
+    "shelf"
+   ],
+   "sec": [
+    2,
+    4
+   ],
+   "scene": "flags/s03",
+   "seen": "r6 563.3-565.8",
+   "shows": "rows of shelves behind each other, three fans of light from below, a bright line reads the books",
+   "beats": "slides all the time, fans breathe",
+   "swap": "archive, seed bank, store of medicines, data centre"
+  },
+  {
+   "id": "kind-words-then-mask",
+   "job": [
+    "joke",
+    "person",
+    "turn"
+   ],
+   "world": [
+    "swarm-dark"
+   ],
+   "sec": [
+    6,
+    7
+   ],
+   "scene": "flags/s04",
+   "seen": "r6 565.8-572.6",
+   "shows": "the eye throws a beam on kind words; a sad mask is pulled before it, the same face appears in the beam",
+   "beats": "bubbles .72 .95 1.2, beam 1.0-1.85, mask 3.7-4.1, face 4.75, back 5.95",
+   "swap": "actor, salesman, virus that shows a friendly face"
+  },
+  {
+   "id": "hands-type-it-holds-a-mask",
+   "job": [
+    "person",
+    "reveal"
+   ],
+   "world": [
+    "screens"
+   ],
+   "sec": [
+    8,
+    10
+   ],
+   "scene": "flags/s05",
+   "seen": "r6 572.6-581.8",
+   "shows": "two paws type in front, on the screen somebody holds a mask up and then takes it off",
+   "beats": "keys all the time, mask off 4.1-4.4, then only looks",
+   "swap": "doctor and picture, player and figure"
+  },
+  {
+   "id": "signs-become-sentences",
+   "job": [
+    "reveal",
+    "mechanism"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    10,
+    12
+   ],
+   "scene": "flags/s06",
+   "seen": "r6 581.8-592.7",
+   "shows": "two boxes of signs roll into code and jump into two sentences; the eye goes from one to the other",
+   "beats": "still 0-2.5, roll 2.5-3.2, code till 6.4, sentences 6.4 6.52, look up 7.2, rest 8.5",
+   "swap": "genes that become a body part, old writing, radio signal"
+  },
+  {
+   "id": "tower-and-its-master",
+   "job": [
+    "door",
+    "reveal"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    6,
+    8
+   ],
+   "scene": "flags/s07",
+   "seen": "r6 592.7-599.5",
+   "shows": "a six-sided tower throws light, camera falls back, the master fades in behind it",
+   "beats": "back all the time, master 3.1-3.9, looks 4.1, rests 5.5",
+   "swap": "reactor, hive, well, power plant"
+  },
+  {
+   "id": "rows-get-their-reward",
+   "job": [
+    "victory",
+    "number"
+   ],
+   "world": [
+    "swarm-dark"
+   ],
+   "sec": [
+    5,
+    7
+   ],
+   "scene": "flags/s08",
+   "seen": "r6 599.5-605",
+   "shows": "three rows in frames, a flag jumps up over each, the light opens and falls on all",
+   "beats": "rows from 0, 1.5, 2.8; light 1.25-2.1; still 4.4",
+   "swap": "vaccinated people, won games, solved cases"
+  }
+ ]
+}
