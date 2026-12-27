@@ -172,3 +172,15 @@ Add one line per lesson. Delete a line that proves wrong.
 | the redness stays full until the swelling is gone | one value drives size and colour | colour fades about 2 s earlier than the size |
 | sound breathes more than the reference (LRA 8 against 4) | octave levels fitted before the levelling step | `"ride"`: one dB value per second as the last step, written by `tiles.py`; `tools/balance.sh` runs the whole loop |
 | the film hums from the first second | sub-bass everywhere | under 80 Hz only in the tense part, second 6 to 18 (`"sub"`) |
+
+## Round 7 (two independent judges, quick copies)
+| symptom | cause | cure |
+|---|---|---|
+| the bass is there in every second and still sounds broken | loudness was balanced per second and octave, but no note was playing there: a filter cannot raise what does not exist | measure the bass every half second; lay one held note of the own chord under the holes and across the loop (`hold` in the cues) |
+| a thin line and a small ball where a hair should begin to grow | the hair was uncovered from below, so its bulb was cut in half | grow the bulb as a whole (scale it from its foot) until it is complete, only then uncover the shaft |
+| a patch or film looks like a dark disc | grey colour on a see-through sheet darkens the skin | light, warm colour, .5 opacity, a thin pale rim that throws no shadow |
+| an oil or paint layer fades out evenly | one opacity for the whole layer | let it break into islands (`voro` cells) that shrink from their edges |
+| foam looks like crumpled plaster | fine bumps too deep | big folds stay, fine noise a fifth, the bump map carries the grain |
+| a closed mouth turns into a hole or loses its line | the groove between the lips is cut deeper than the lips are thick | a groove of negative radius plus a painted dark line; the lips stay apart at the corners |
+| a correction makes it worse | the judge named a direction, the amount was guessed | measure the same spot in both pictures before and after; go half way, look, go on |
+| an old check picture is taken for the new one | the render failed or the file name was different | delete old pictures first, and stop when the expected file is missing |
