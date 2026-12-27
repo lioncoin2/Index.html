@@ -56,3 +56,7 @@ One unit is 100 px of the panel at z = 0. The panel is 720 x 637, so x runs from
 | `src/v3.js` | house, garden, signs, banknotes, phone screen, counter |
 
 `v1` to `v7` are rebuilds made to learn. Do not publish them: their topics and framing belong to the references. New films use the parts, not these scenes.
+
+## Drawing only what changed
+
+When a correction touches only a few seconds, delete just those frames from the film's picture folder (`films/ID/0123.jpg`) and run `tools/film.sh` again: `render.js` keeps the frames that exist. Outside acts run over the loop point, so a change there touches the first and the last seconds. Finish with the full check (720 frames, loop, loudness, score) every time.

@@ -166,7 +166,7 @@ def build(c):
     rd = c.get('ride')  # one dB value per second, from tiles.py: the last hand on the fader, so loud and quiet seconds lie where they do in the reference
     if rd: y = y * 10 ** (np.interp(t, np.arange(len(rd)) + .5, rd) / 20)
     if 'fine' in c:  # from fine.py: dB for four layers in every fifth of a second, so that swells and stops happen when they do in the reference
-        F = np.array(c['fine']); T = (np.arange(-1, len(F) + 1) + .5) * .2; y = sum(p * 10 ** (np.interp(t, T, np.concatenate([F[-1:, j], F[:, j], F[:1, j]])) / 20) for j, p in enumerate(split(y)))
+        F = np.array(c['fine']); T = ((np.arange(-1, len(F) + 1) + .5) * .2)[:, None] + np.array([-.075, .075]); T = T.ravel(); y = sum(p * 10 ** (np.interp(t, T, np.repeat(np.concatenate([F[-1:, j], F[:, j], F[:1, j]]), 2)) / 20) for j, p in enumerate(split(y)))
     return wide(y, c.get('width', -3.))
 
 

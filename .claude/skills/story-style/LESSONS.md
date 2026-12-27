@@ -244,3 +244,17 @@ Add one line per lesson. Delete a line that proves wrong.
 | leaves look like pebbles | round flattened spheres | pointed at both ends, half the size, more of them, lighter towards the top of the tree |
 | a dark smudge beside hair | the colour under the hair reached further than the hair | give the paint and the strands the same limit |
 | a judge asks for more notes in the air, the pictures show the same number | the judge estimated | count in both pictures before changing anything |
+
+## Round 12
+
+| What was seen | Cause | Rule |
+|---|---|---|
+| a correction broke a neighbour: a slimmer neck left the rim of the skull hanging in the air | the change was compared with the reference only at the place that was corrected | put three pictures side by side: reference, last round, now; look at the whole panel, not only at the corrected place |
+| marks stay the same although many faults were removed | new faults came in with the corrections | a round counts only when the old list is shorter **and** nothing new is broken |
+| tweezers spread like a V from the closed tips | both arms turned around the tip | real tweezers are joined at the far end: the `far` value of `pose` turns the arms there, the tips open and close |
+| lips look like an open slit with a jagged rim | the crease was carved out of the solid, finer than the sculpting grid | let the lips meet in a small smooth union, keep the carved line shallow and paint the dark line |
+| a nose looks like a tube | the bridge was joined to the face with a small radius | about .15 between bridge and face, tip and wings share one lower edge |
+| white cells moved into a neat grid | positions came from rows and columns | shift every second row, and add noise of half the spacing |
+| a sound that should stop still rings for a fifth of a second | levels were interpolated from the middle of one step to the middle of the next | `sound.py` holds each step and changes within .05 s |
+| a stick narrows where a finger holds it | the finger cut into the stick | move the finger away until the full width of the stick shows |
+| foam looks like clay | smooth surface, small difference between lit and shaded parts | fine noise in the thickness, stronger bump, lit part at full white, shaded part about a third darker |
