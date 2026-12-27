@@ -181,6 +181,19 @@ Parts for new pictures in `things/arena.tsx`: `SideBoat`, `Wee` (small mind: tea
 
 Parts for new scenes in `things/gate.tsx`: `circuit(cols, rows, cell, seed, tries)` with `Circ` (circuit lines), `Hexa` (store: rays curtain bits front dull, children go inside), `Folder`, `Dot` (flat small one, over 60 at a time), `Card`. `Imp` has `sv` (height of the slit, .3-.6 = lying slit) and `eyeC`.
 
+## Shared board (whole pictures: `x:640,y:360,w:1280`, `depth:0`; times are scene times)
+| thing | what it is | how it lives | own fields |
+|---|---|---|---|
+| **overheard** | an eye opens into two halves, light branches, a sentence typed between; violet woven light | halves run apart in .4 s | say [lines] cps head note |
+| **roster** | eighteen loose small ones jump into three rows and get names | names typed after landing | names [18] note, rosterAt (wiped in over the layer below) |
+| **folderpath** | a folder shows its letter, a line of light runs from folder to folder, hundreds at the edge | camera back once | letterAt pathAt |
+| **heartnote** | two of them near, a note with a heart pops between | camera slowly nearer | noteAt |
+| **postbox** | post box with folders tumbling in, neighbours with theirs, then fifteen in a grid with growing lists | camera slides, boxes fly | boxAt fillAt rowAt gridAt |
+| **checklist** | one hands a list to a group of eight, points get ticked | dashes crawl | ticks [[point 0-7, time]] |
+
+`nameplate` (Store and gate) can also: `short:1` (flat box, one line), `form pal` (other body), `heads [3 lines]` (code on top), `swarm:1` (thousands of points and ninety folders in the store).
+Parts in `things/board.tsx`: `Pix` (unreadable text of small bars; v = changes a second, 7-9 looks alive), `PostBox`, `Tick`.
+
 ## Minds and tales (whole pictures: `x:640,y:360,w:1280`, `depth:0`; times are scene times)
 | thing | what it is | how it lives | own fields |
 |---|---|---|---|

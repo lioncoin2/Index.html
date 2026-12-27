@@ -481,6 +481,54 @@
     ],
     "scene": "store/s07",
     "weak": "woven light flatter, crowd wider"
+   },
+   {
+    "shots": [
+     93,
+     94
+    ],
+    "scene": "board/s01",
+    "weak": "woven light fewer tones, bodies own"
+   },
+   {
+    "shots": [
+     95,
+     96
+    ],
+    "scene": "board/s02",
+    "weak": "edge harder, right side crowded"
+   },
+   {
+    "shots": [
+     97,
+     97
+    ],
+    "scene": "board/s03",
+    "weak": "own bodies"
+   },
+   {
+    "shots": [
+     98,
+     98
+    ],
+    "scene": "board/s04",
+    "weak": "store less saturated"
+   },
+   {
+    "shots": [
+     99,
+     100
+    ],
+    "scene": "board/s05",
+    "weak": "bars move .7 of the studied film"
+   },
+   {
+    "shots": [
+     101,
+     101
+    ],
+    "scene": "board/s06",
+    "weak": "bars move .7"
    }
   ]
  }
