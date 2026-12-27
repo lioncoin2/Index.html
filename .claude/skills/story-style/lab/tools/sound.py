@@ -65,8 +65,9 @@ def chime(notes=(880, 1318.5, 1760), **o):
     return norm(x * env(1.6, .002, .8))
 def shimmer(d=4., seed=5, **o): return norm(grains(d, 9, lambda r: click(float(r.choice([1174.7, 1396.9, 1760, 2093, 2349.3, 2793.8])), .5), seed) * env(d, .5, 1.) + .12 * band(noise(d), 5000, 11000) * env(d, 1., 1.))
 def heart(**o): x = np.zeros(int(.7 * SR)); add(x, sweep(95, 42, .2) * env(.2, .035, .16), 0); add(x, .5 * sweep(85, 40, .2) * env(.2, .035, .16), .2); return norm(x)
-def beat(**o):  # the drum of the tense part: sudden, low, short
-    x = sweep(150, 46, .5, .35) * env(.5, .001, .49, 3) + .5 * band(noise(.5), 90, 450) * env(.5, .001, .06); return norm(np.tanh(1.6 * x))
+def beat(**o):  # the drum of the tense part: sudden, low, short, and a second, softer hit .2 s later (measured on four references: 1, .37 between the hits, .6)
+    t = tt(.5); one = lambda a, r=.012, z=.3: (np.sin(2 * np.pi * np.cumsum(46 + 104 * np.exp(-np.clip(t - a, 0, 9) * 28)) / SR) * np.clip((t - a) / r, 0, 1) * np.clip((a + .2 - t) / .07, 0, 1) + z * band(noise(.5), 90, 450) * np.clip((t - a) / .002, 0, 1) * np.exp(-np.clip(t - a, 0, 9) * 45))
+    return norm(np.tanh(1.6 * one(0)) + .5 * np.tanh(1.6 * one(.16, .1, 0)))
 def buzz(d=1., f=110, **o): t = tt(d); return norm(band(np.sign(np.sin(2 * np.pi * f * t)) * (1 + .4 * np.sin(2 * np.pi * 13 * t)), 80, 1400) * env(d, .1, .2))
 def motor(d=1.2, up=True, **o):
     t = tt(d); f = np.interp(t / d, [0, .3, 1], [38, 52, 66 if up else 44]); p = np.cumsum(f) / SR; x = np.sin(2 * np.pi * p) + .7 * np.sign(np.sin(2 * np.pi * p * 2)) * .5 + band(noise(d), 200, 1800) * .5 * (.5 + .5 * np.sin(2 * np.pi * p)); return norm(x * env(d, .12, .5))
@@ -80,7 +81,7 @@ def crickets(d=6., **o): t = tt(d); return norm(np.sin(2 * np.pi * 4300 * t) * n
 FX = {k: v for k, v in globals().items() if callable(v) and k in 'snip pluck glide pop plop whoosh thud boom riser squish breath scrape crackle germs cells sizzle water drip chime shimmer heart beat buzz motor flutter tick cash fail smack yawn crickets'.split()}
 
 HARD = {'beat', 'thud'}  # only these may strike; everything else swells in, as in the references
-SOFT = {'boom': .28, 'heart': .05, 'snip': .03, 'smack': .03, 'cash': .03, 'plop': .06, 'pop': .03}  # seconds of swelling; .02 for the rest
+SOFT = {'boom': .28, 'heart': .05, 'snip': .03, 'smack': .03, 'cash': .03, 'plop': .12, 'pop': .06, 'drip': .05}  # seconds of swelling; .02 for the rest
 
 
 # ---------- the bed: 75 beats a minute = one beat every 0.8 s, 30 beats = 24.0 s, so it loops without a seam (measured: all references use this grid)

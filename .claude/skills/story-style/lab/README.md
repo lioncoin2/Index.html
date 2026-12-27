@@ -26,6 +26,7 @@ python3 tools/level.py REF.mp4 OURS.mp4 cues/ID.json     # sound: rise and fall 
 python3 tools/strikes.py REF.mp4 OURS.mp4                # sound: how many sudden hits; the references have 1 to 10
 python3 tools/bands.py REF.mp4 OURS.mp4                  # sound: share per band and level
 python3 tools/tiles.py OURS.mp4 cues/ID.json REF.mp4...  # sound: level of nine octaves in every second, written into the cues; repeat mix and tiles 3 times (replaces fit, level, bands)
+python3 tools/tilt.py FILM.mp4 [FROM TO]                   # how the camera turns round the inside scene, second by second; measure it before drawing
 python3 tools/align.py REF.mp4 OURS.mp4                  # is the picture only shifted, too large or too dark? run it before touching any part
 tools/quick.sh ID OUT.mp4                                # test film from 48 pictures, one each half second, under a minute; good enough for score and align
 tools/fit_all.sh REF.mp4 ID 2.7,16.6 WORK_DIR            # writes src/fit/ID.json: smooth zoom and shift per act (cuts as in the film, "" for none). Last step, after all drawing

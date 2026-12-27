@@ -148,3 +148,14 @@ Add one line per lesson. Delete a line that proves wrong.
 | the sound matches in total but not from second to second | one tone curve and one level curve | `tools/tiles.py`: nine octaves in every second; three rounds of mix and measure |
 | quiet seconds sound empty | our sounds stand alone with nothing between | held bass louder, plucked bass weaker, gentle levelling (`"even"`, .3) |
 | a film without a reference has an unbalanced sound | nothing to measure against | give `tiles.py` several references of the family; it uses their mean |
+| the inside scene looks flat next to the reference though every part is right | our camera stood still; the reference turns slowly round the scene, about 11 degrees in 12 seconds | `python3 tools/tilt.py FILM` prints how far the red vessel falls from left to right each second; feed the matching turn to `camera.aim` as the last value |
+| hair looks like flat ribbons | few thick strands that also catch shadows from each other | three times more strands at half the width, small spread in direction and brightness, no received shadow |
+| a beard sticks out sideways | strands follow the skin normal to the side | let the normal count little sideways and full forwards, so that hair hangs and bends down |
+| thin pencil lines on a wet surface | folds shade each other at a flat viewing angle | switch off cast and received shadow on that surface and make the folds shallower towards the back |
+| a gel surface looks dirty | a strong height texture | weak height texture; show the pools with colour: a darker ring round a lighter middle |
+| a lump under the surface looks like a ball put on top | a separate sphere | lift the surface itself there, colour the top, and draw a pale ring round it |
+| a swelling is only red paint | colour without shape | push the points of the mesh out along their normals together with the redness, and let both throb |
+| a plaster stands above the skin on dark legs | it follows the front edge only | behind the front edge take the larger of edge and surface |
+| a nose in close-up has a notch between tip and wing | tip and wing blended too tightly | blend the tip about as wide as half its radius; one soft wing below, one nostril |
+| the second heartbeat counts as a strike of its own | both hits start equally hard | second hit at half the strength, rising over 0.1 s, without noise |
+| small cues turn into strikes after `tiles.py` | the level fit lifts a quiet second and the sharp sound in it | give drops, pops and plops a slower start in `SOFT` |
