@@ -143,6 +143,10 @@ Our old standing drift (6 px, 3.7 s a round) was three times too slow for a smal
 | Holds up a microphone | never holds it still: up 70 px in .6, stands .6, swings 140 px to the side and leans 14 in 1.1, back and 210 down in .9, out again 160 px with 16 degrees in .9, then sinks away | `r7.holds-up-microphone.hand` |
 | Floats from lying to upright | 450 px right and 80 down in 9.4 s without one stop, grows .8 -> 1.5 (camera) | `r7.drifts-from-flat-to-upright.head` |
 | Big one passes the camera | 200 -> 985 px in 3 s, last .3 s at 1200 px a second | `r7.big-one-passes-camera.helper` |
+| Two drill downwards | both nearly nailed to the camera, shaking 30 px up and down and 12 degrees, hard and uneven; the world flies past | `r7.drills-down.person`, `.helper` |
+| Leans into the wind | body turns 0 -> -16 degrees in 4.6 s and sinks 60 px, the head gives way the other way, 21 -> 10, and wobbles 10 px | `r7.leans-in-wind.body`, `.head` |
+| Glides through marble | brakes 35 px back to the left in 1 s, turns, then faster and faster to the right, 215 px in 3 s, grows x1.27 (turning not measured) | `r7.glides-through-marble.helper` |
+| Ears hurt | head rocks 30 px to the side and back in .7 s, eyes shut, tilt stays | `r7.ears-hurt.head` |
 | Falls to the border | sinks away in 7.7 s: size 1.2 -> .54, 220 px up the picture | `r7.falls-to-border.person` |
 | Head first | turned 165 and 180 degrees, get smaller 1.07 -> .75 in 4.2 s | `r7.head-first-fall.*` |
 | Shows a stone | hand nearly still for 9.8 s, camera comes in x1.34; the face looks over twice (50 px, 5 degrees), the round is 3.3 s | `r7.shows-stone.*` |
@@ -209,3 +213,5 @@ A shot stands in only 22 of 100. It goes in (30) or back (35), usually with a sl
 | years (`history`) | 1.0-3.7 | stands 43 | change 4.4: hard cuts do the work, light pictures |
 | attack | 2.1-6.3 | in 40 | change 2.8, twice the middle |
 | victory | 2.5-6.0 | stands 33 | begins hard only 45 |
+
+**Not measured in R6 and R7:** whole bodies with bending arms and legs (runs, climbing, the arm of the big machine), flight of the swarm of balls, single small ones in a crowd, marble folds, the way dots run on maps. Those rows stay G.
