@@ -25,6 +25,7 @@ python3 tools/fit.py REF.mp4 OUT/ID.mp4 cues/ID.json     # sound: finds the "eq"
 python3 tools/level.py REF.mp4 OURS.mp4 cues/ID.json     # sound: rise and fall per second as in the reference (mix once without "level" first)
 python3 tools/strikes.py REF.mp4 OURS.mp4                # sound: how many sudden hits; the references have 1 to 10
 python3 tools/bands.py REF.mp4 OURS.mp4                  # sound: share per band and level
+python3 tools/pitch.py OURS.mp4 REF.mp4                 # sound: strongest tone in every fifth of a second; shows missing glides and held notes ("hold" in the cues)
 python3 tools/tiles.py OURS.mp4 cues/ID.json REF.mp4...  # sound: level of nine octaves in every second, written into the cues; repeat mix and tiles 3 times (replaces fit, level, bands)
 python3 tools/tilt.py FILM.mp4 [FROM TO]                   # how the camera turns round the inside scene, second by second; measure it before drawing
 python3 tools/align.py REF.mp4 OURS.mp4                  # is the picture only shifted, too large or too dark? run it before touching any part

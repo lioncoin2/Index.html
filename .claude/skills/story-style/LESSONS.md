@@ -228,3 +228,19 @@ Add one line per lesson. Delete a line that proves wrong.
 | the last picture of an act contradicts the first of the next | the action was finished before the cut | cut while it is still going on: water still in the canal, then water running out |
 | water sinks through a closed skin | the level was lowered because the scene had to end | leave it full, let it run over the rim, or cut |
 | an inflamed place looks pale | one wide, soft cloud of red | a narrow, strong edge beside the wound on top of the cloud |
+
+## Round 11 (corrections after a stricter judge)
+| symptom | cause | cure |
+|---|---|---|
+| loudness fits in every band, yet a moment sounds like nothing is happening | levels were matched, pitch was not: the reference has a tone that rises while the hair is pulled, ours held one note | `tools/pitch.py` compares the strongest tone in every fifth of a second; write a glide into `hold` as `[from, to, Hz, loudness, end Hz]`, then `fine.py` again |
+| nails look like stickers | the plate lay parallel to the skin, so its square root end was visible | tilt it about .25 rad: the root sinks into the flesh, the tip stands out, and a dark copy just below gives it an edge |
+| lumps of a layer hang below the skin line | the front strip was thicker where islands remain | thin the strip everywhere and raise the islands on top of the surface |
+| a swelling on a surface has a pleated foot and a black rim | a dome cut off with a square root | a smooth step over the whole radius, and let it end before the front edge |
+| the same film gets 7.9 from one judge and 6 from the next | judges are not calibrated against each other | compare rounds only with the same judge or by faults removed; do not report a rise that is only a change of judge |
+| a shadow stands where no hair is yet | a clipping plane cuts the drawing, not the shadow | `material.clipShadows = true` beside every `clippingPlanes` |
+| a hair grows out of the skin as a finished rod | only its length was animated | let it start at a third of its thickness |
+| spots and stubble change in one frame | a state was switched at a time | keep the two states as numbers and fade between them over 12 to 20 frames |
+| a tool clears skin it has not reached | the edge of the cleared part sat in front of the tool's body | put the edge under the middle of the tool |
+| leaves look like pebbles | round flattened spheres | pointed at both ends, half the size, more of them, lighter towards the top of the tree |
+| a dark smudge beside hair | the colour under the hair reached further than the hair | give the paint and the strands the same limit |
+| a judge asks for more notes in the air, the pictures show the same number | the judge estimated | count in both pictures before changing anything |

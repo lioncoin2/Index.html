@@ -78,6 +78,7 @@ Order of work for a new body part: silhouette first, then big hollows, then fold
 
 ## 7 Sound
 Write `lab/cues/ID.json`: name, second, loudness. One sound for each visible event, on its frame. `"beats": [first, last, gain]` puts the drum every 0.8 s under the tense part (from the first white cells to the peak); copy the `eq` and `width` of the closest film. Effects list in `lab/tools/sound.py`. Mix to -14.1 LUFS, hush from 20.5 to 22, then the cut back to the start. The bed is our own; change `key` or `bpm` (75, 90, 105, 120 close the loop; the references are on 75) between films.
+Two tones shape every film of the family: after the second cut a low tone falls by about four semitones in 1.3 s and is then held for a second (settling), and before the loop one rises by three semitones (it starts again). A strong pull or squeeze in the inside view gets its own rising tone, about an octave in 1.3 s, that ends on the release. Write them as `hold` entries `[from, to, Hz, loudness, end Hz]` and check with `tools/pitch.py`.
 Copy the `eq` line of `cues/ear.json` (the middle balance of four references) into a new cue file; the mixer makes the stereo width itself. Then balance every second against the family: three rounds of `sound.py` and `tiles.py OURS.mp4 cues/ID.json REF1.mp4 REF2.mp4 ...`. Without references, copy `tiles` from `cues/ear.json`. Check with `lab/tools/tone.py`.
 
 ## 8 Check, in this order

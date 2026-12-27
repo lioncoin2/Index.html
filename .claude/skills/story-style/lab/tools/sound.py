@@ -158,8 +158,8 @@ def build(c):
     on = np.zeros(n)
     for a1, z1 in c.get('sub', [[6, 18]]): on = np.maximum(on, np.clip((t - a1) / .5 + .5, 0, 1) * np.clip((z1 - t) / .5 + .5, 0, 1))
     X = np.fft.rfft(y); f = np.fft.rfftfreq(n, 1 / SR) + 1e-6; low = np.fft.irfft(X / (1 + (f / 97) ** 30), n); y = y - low * (1 - on)
-    for a1, z1, hz, v in c.get('hold', []):  # one held low note [from, to, Hz, loudness against the whole film]: the references keep one note under the quiet half and across the loop
-        for w in ((0, dur) if z1 > dur else (0,)): y = y + v * 2 ** .5 * np.sqrt((y ** 2).mean()) * np.sin(2 * np.pi * hz * t) * np.clip((t + w - a1) / .12, 0, 1) * np.clip((z1 - t - w) / .25, 0, 1)
+    for a1, z1, hz, v, *hz2 in c.get('hold', []):  # one held low note [from, to, Hz, loudness against the whole film, end Hz if it glides]: the references keep one note under the quiet half and across the loop
+        for w in ((0, dur) if z1 > dur else (0,)): y = y + v * 2 ** .5 * np.sqrt((y ** 2).mean()) * np.sin(2 * np.pi * np.cumsum(hz * ((hz2[0] if hz2 else hz) / hz) ** np.clip((t + w - a1) / (z1 - a1), 0, 1)) / SR) * np.clip((t + w - a1) / .12, 0, 1) * np.clip((z1 - t - w) / .25, 0, 1)
     for a1, z1, lo, hi, db in c.get('last', []): y = y + np.clip((t - a1) / .16 + .5, 0, 1) * np.clip((z1 - t) / .16 + .5, 0, 1) * (10 ** (db / 20) - 1) * band(y, lo, hi, .12)  # like bands, after the tiles
     k = c.get('even', .45)  # quiet moments come up, loud ones go down a little: the references breathe over 8 to 10 dB only
     s = np.cumsum(np.concatenate([[0], y[-4410:], y, y[:4410]]) ** 2); e = np.sqrt((s[8820:8820 + n] - s[:n]) / 8820) + 1e-4; q = (e / np.median(e)) ** -k; y = y * np.clip(q, .5, 2) * np.where((t > a) & (t < z), np.minimum(1, 1 / q), 1)
