@@ -32,7 +32,7 @@ def moment(v,sc,T,where):
         if q<0: raise SystemExit(f'{where}: "{m[3]}" is not in line {m[1]}')
         k=nw(tx[:q]); t=a+(w[k] if w and k<len(w) else (b-a)*q/len(tx))
     return round(t+float((m[4] or '0').replace(' ',''))-sc['_from'],3)
-TK={'t','sickAt','sharpAt','labelAt','at','from','to','partAt','hotAt','lossAt','raysAt','safeAt','healAt','netAt','lightAt','jamAt','openAt','capAt','endAt','goldAt','litAt','headsOut','hereAt','signAt','hotEnd','badAt','goodAt','flagAt','holeAt','beamsAt'}
+TK={'t','sickAt','sharpAt','labelAt','at','from','to','partAt','hotAt','lossAt','raysAt','safeAt','healAt','netAt','lightAt','jamAt','openAt','capAt','endAt','goldAt','litAt','headsOut','hereAt','signAt','hotEnd','badAt','goodAt','flagAt','holeAt','beamsAt','wakeAt','dryAt','swipeAt','paperOut','drawAt','slideAt','cleanAt','dotAt','popAt','mummyAt'}
 def walk(o,sc,T,w):
     if isinstance(o,dict): return {k:(moment(v,sc,T,w) if k in TK else walk(v,sc,T,w)) for k,v in o.items()}
     return [walk(x,sc,T,w) for x in o] if isinstance(o,list) else o
@@ -78,6 +78,10 @@ def events(sc):
         if l.get('kind') in('strata','board'): E+=[k[3] for k in l.get('names',[])]+[k[6] for k in l.get('cards',[]) if len(k)>6]+[x for w in [l.get('way')] if w for x in range(max(0,int(w[3])),int(w[4])+1)]
         if l.get('kind')=='flow': E+=[k[0] for k in l.get('edgeKeys',[])]
         if l.get('kind')=='maze' and l.get('go'): E+=[l['go'][0]+x for x in range(int(l['go'][1]-l['go'][0])+1)]
+        for a,d in(('drawAt',l.get('drawD',2.6)),('cleanAt',l.get('cleanD',3.6))): # grows step by step
+            if isinstance(l.get(a),(int,float)): E+=[l[a]+x for x in range(int(d)+2)]
+        for a in('tube','slide','pull','bob','a','p'): # own ways inside a whole picture
+            if isinstance(l.get(a),list): E+=[k[0] for k in l[a] if isinstance(k,list)]
         if l.get('kind')=='visor': E+=[m[2] for m in l.get('marks',[])]
         if l.get('kind')=='crystals' and isinstance(l.get('crackAt'),(int,float)): E.append(l['crackAt'])
         if l.get('kind')=='horde' and isinstance(l.get('badAt'),(int,float)): E+=[l['badAt']+j*.5 for j in range(int(2*(l.get('badStep') or .1)*max(l.get('cols') or 9,l.get('rows') or 5))+1)]
@@ -87,7 +91,7 @@ def events(sc):
         if isinstance(l.get('sickAt'),(int,float)): E+=[l['sickAt']+x for x in range(int(l.get('sickD',1.2))+1)] # spreads: new spots all the time
         E+=[p[-1] for p in l.get('spots',[])+l.get('patches',[]) if len(p)>3]+[p[3] for p in l.get('items',[]) if len(p)>3]
         if l.get('type')=='ribbon': E+=[(l.get('at') or 0)+x for x in range(int(l.get('d',2))+1)]
-        E+=[l[k] for k in ('at','partAt','hotAt','lossAt','sickAt','raysAt','safeAt','healAt','lightAt','jamAt','openAt','capAt','goldAt','litAt','hereAt','signAt','hotEnd','badAt','goodAt','flagAt','holeAt','beamsAt') if isinstance(l.get(k),(int,float))]
+        E+=[l[k] for k in ('at','partAt','hotAt','lossAt','sickAt','raysAt','safeAt','healAt','lightAt','jamAt','openAt','capAt','goldAt','litAt','hereAt','signAt','hotEnd','badAt','goodAt','flagAt','holeAt','beamsAt','wakeAt','dryAt','swipeAt','paperOut','slideAt','dotAt','popAt','mummyAt') if isinstance(l.get(k),(int,float))]
         for K in [l.get('keys',[])]+list((l.get('pose') or {}).values()): E+=[k['t'] for k,j in zip(K,K[1:]) if any(k.get(p)!=j.get(p) for p in 'xysro' if p in j)]
         if l.get('track'): E+=[x*1.5 for x in range(int((sc['to']-sc['from'])/1.5)+1)]
     c=sc.get('camera',[]); E+=[k['t'] for k,j in zip(c,c[1:]) if any(abs((k.get(p) or 0)-(j.get(p) or 0))>(.04 if p=='s' else 25) for p in 'xys' if p in j)]

@@ -88,4 +88,28 @@ Whole pictures want `x:640,y:360,w:200`. All else is drawn 1:1 at `w` 200.
 | **bitfield**, **bitcloud** | squares, full and empty | rise | n, raster, bands; at, d, wide, high |
 | **thought** | two halves of a figure, light branches, words | flicker | text a|b, at, cps, note |
 
+## People, hauntings, papers (whole pictures: `x:640,y:360,w:1280`; times are scene times, `[[t,v]]` = own way)
+| thing | what it is | how it lives | own fields |
+|---|---|---|---|
+| **folk** | small figures w 50-180: elder in a wheelchair, family, kid, one seen from behind | breathe, look round | v elder/family/kid/back, look up fear [[t,v]] |
+| **girl** | whole picture: sick child in bed, close | wakes, light falls in, dries, eyes close again; camera s 2 -> .9 and roll does the rest | tilt look gape sleepy mouth cover [[t,v]], wakeAt lightAt dryAt |
+| **boy** | whole picture: profile with a carton | rocks, blinks | bob [[t,px]], blinks [t] |
+| **singer** | stage figure; bust:1 = head for a newspaper | sings, waves | bust |
+| **lab** | whole picture: scientist, microscope, round window with cells and germs | window pops out of a dot, tube is lifted, looked at, tipped; window is washed clean | head tube [[t,x,y,r]], hand [[t,x,y]], look sad down shift [[t,v]], window [x,y,r], popAt, cleanAt cleanD, dotAt |
+| **desk** | the same scientist far away, w 200 | works | edge = rim colour |
+| **smokehills** | whole picture: soft smoke round the frame | creeps outward | puffs [[x,y,size,vx,o]] (size 1 = 480 px wide; corners only), colors, color2, soft, back [[x,y,w,h,colour,o]] |
+| **smoketail** | thick S of smoke, one colour into another | waves | pts, color, color2, fat |
+| **scythe** | hand at its centre | - | give it the keys of the hand |
+| **yard** | graves in planes to the horizon | - | planes 0 sky 1 far rows 2 front row 3 near shadows (one layer each, depth 1 / 1.5), horizon ground row [[x,form,size,t]] near |
+| **oldtimes** | pyramid, coffin, graves, time strip; fits left of `street` | mummy sits up | mummyAt, word, wordX |
+| **pox**, **gnat**, **coughcloud** | three old plagues, w 200-350 | gape, flap, cough | coughAt [t] |
+| **threads** | puppet on two strings | swings | a b p [[t,x,y]] |
+| **dominoes** | row of people that falls | one after the other | at step n gap |
+| **scrap** | torn paper with words | paper goes, hot word stays white | lines (a line is text or [text,...]), hot, paperOut, wide high size ink |
+| **paper**, **thumb**, **mobile** | newspaper, holding thumb, phone with the singer | swipe to a joke picture | name; swipeAt, joke, actor [x,y,size] |
+| **deathcurve** | line graph on black that grows, then its time axis slides back | drawn left to right, skull at the peak, line can be pulled | pts [[year,v]], drawAt drawD, peak [year,v,t,text], slideAt slide pull [[t,px]], years, unit |
+| **cracktitle** | last word over cracked ground | hits, light from below | text size |
+
+A red glow under soft smoke must lie BELOW the smoke in the list, else the renderer can draw a bright square round the thing above it.
+
 **The same thing for another topic:** maze = any task; store = market, bloodstream, class room; islands = shops, hospitals, countries; critter = germ, coin, voter, cell; strata and cutball = earth, tooth, skin, onion, company; board = any choice.

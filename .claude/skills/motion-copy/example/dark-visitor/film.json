@@ -1,0 +1,8877 @@
+{
+ "title": "practice: a dark visitor, 18 shots",
+ "tail": 0,
+ "lang": "ar",
+ "digits": "ar",
+ "w": 1920,
+ "h": 1080,
+ "start": 0,
+ "lines": [],
+ "rigs": {
+  "villain": {
+   "blink": {
+    "every": 3.5
+   },
+   "parts": [
+    {
+     "id": "smoke",
+     "img": "smoke",
+     "w": 350,
+     "ay": 0.36,
+     "y": 40,
+     "z": -5,
+     "act": {
+      "lag": 7,
+      "sway": 4,
+      "rate": 1.6
+     }
+    },
+    {
+     "id": "head",
+     "w": 1,
+     "act": {}
+    },
+    {
+     "id": "hole",
+     "img": "jaw",
+     "w": 477,
+     "on": "head",
+     "ay": 0.4883,
+     "z": 0,
+     "filter": "brightness(.22)"
+    },
+    {
+     "id": "jaw",
+     "img": "jaw",
+     "w": 477,
+     "on": "head",
+     "ay": 0.4883,
+     "z": 1,
+     "act": {
+      "jaw": 20
+     }
+    },
+    {
+     "id": "open",
+     "img": "head_up",
+     "w": 477,
+     "on": "head",
+     "ay": 0.4883,
+     "z": 2,
+     "act": {
+      "blink": "open"
+     }
+    },
+    {
+     "id": "shut",
+     "img": "shut_up",
+     "w": 477,
+     "on": "head",
+     "ay": 0.4883,
+     "z": 2,
+     "act": {
+      "blink": "shut"
+     }
+    }
+   ]
+  },
+  "hand": {
+   "parts": [
+    {
+     "id": "palm",
+     "img": "palm",
+     "w": 160,
+     "ay": 0.52,
+     "act": {
+      "sway": 3,
+      "rate": 2.3
+     }
+    },
+    {
+     "id": "c0",
+     "img": "tip0",
+     "w": 160,
+     "on": "palm",
+     "ax": 0.06580259222333001,
+     "ay": 0.641340782122905,
+     "x": -69.4715852442672,
+     "y": 17.324027916251243,
+     "z": -1,
+     "act": {
+      "claw": -1,
+      "phase": 0.0
+     }
+    },
+    {
+     "id": "c1",
+     "img": "tip1",
+     "w": 160,
+     "on": "palm",
+     "ax": 0.36490528414755735,
+     "ay": 0.7195530726256983,
+     "x": -21.615154536390826,
+     "y": 28.490528414755733,
+     "z": -1,
+     "act": {
+      "claw": -1,
+      "phase": 0.17
+     }
+    },
+    {
+     "id": "c2",
+     "img": "tip2",
+     "w": 160,
+     "on": "palm",
+     "ax": 0.6739780658025922,
+     "ay": 0.6972067039106146,
+     "x": 27.836490528414757,
+     "y": 25.300099700897313,
+     "z": -1,
+     "act": {
+      "claw": 1,
+      "phase": 0.34
+     }
+    },
+    {
+     "id": "c3",
+     "img": "tip3",
+     "w": 160,
+     "on": "palm",
+     "ax": 0.938185443668993,
+     "ay": 0.6748603351955307,
+     "x": 70.10967098703888,
+     "y": 22.109670987038875,
+     "z": -1,
+     "act": {
+      "claw": 1,
+      "phase": 0.51
+     }
+    }
+   ]
+  }
+ },
+ "pictures": {
+  "head_up": {
+   "label": "head_up",
+   "file": "head_up.png",
+   "ratio": 1,
+   "prompt": "Part 'head_up' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
+  },
+  "shut_up": {
+   "label": "shut_up",
+   "file": "shut_up.png",
+   "ratio": 1,
+   "prompt": "Part 'shut_up' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
+  },
+  "jaw": {
+   "label": "jaw",
+   "file": "jaw.png",
+   "ratio": 1,
+   "prompt": "Part 'jaw' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
+  },
+  "palm": {
+   "label": "palm",
+   "file": "palm.png",
+   "ratio": 1,
+   "prompt": "Part 'palm' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
+  },
+  "tip0": {
+   "label": "tip0",
+   "file": "tip0.png",
+   "ratio": 1,
+   "prompt": "Part 'tip0' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
+  },
+  "tip1": {
+   "label": "tip1",
+   "file": "tip1.png",
+   "ratio": 1,
+   "prompt": "Part 'tip1' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
+  },
+  "tip2": {
+   "label": "tip2",
+   "file": "tip2.png",
+   "ratio": 1,
+   "prompt": "Part 'tip2' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
+  },
+  "tip3": {
+   "label": "tip3",
+   "file": "tip3.png",
+   "ratio": 1,
+   "prompt": "Part 'tip3' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
+  },
+  "smoke": {
+   "label": "smoke",
+   "file": "smoke.png",
+   "ratio": 1,
+   "prompt": "Part 'smoke' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
+  },
+  "space": {
+   "label": "space",
+   "file": "space.jpg",
+   "ratio": 1,
+   "prompt": "Part 'space' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
+  },
+  "grave": {
+   "label": "شاهد قبر",
+   "file": "grave.png",
+   "ratio": 0.96,
+   "prompt": "made by the user"
+  }
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "sec": 9.9,
+   "lines": [],
+   "why": "the thing that ends every life shown at one grave, then thousands",
+   "layers": [
+    {
+     "type": "shade",
+     "depth": 0,
+     "css": "radial-gradient(ellipse 66% 84% at 46% 26%, #d98a34 0%, #d8541c 26%, #c81a0c 46%, #7a0a14 72%, #26040e 100%)"
+    },
+    {
+     "type": "object",
+     "kind": "smokehills",
+     "w": 1280,
+     "id": "bk",
+     "depth": 0.4,
+     "puffs": [],
+     "back": [
+      [
+       700,
+       150,
+       150,
+       84,
+       "#e0220a"
+      ],
+      [
+       840,
+       250,
+       130,
+       56,
+       "#d81c0a"
+      ],
+      [
+       470,
+       250,
+       300,
+       90,
+       "#e88a2c",
+       0.5
+      ],
+      [
+       930,
+       380,
+       260,
+       60,
+       "#c81008",
+       0.7
+      ]
+     ],
+     "out": {
+      "type": "fade",
+      "at": 5.0,
+      "d": 1
+     },
+     "x": 640,
+     "y": 360,
+     "idle": 0,
+     "change": "smoke takes the colour of its place"
+    },
+    {
+     "type": "object",
+     "kind": "yard",
+     "w": 1280,
+     "id": "yd0",
+     "planes": [
+      0
+     ],
+     "horizon": 175,
+     "ground": 600,
+     "depth": 1,
+     "in": {
+      "type": "fade",
+      "at": 5.0,
+      "d": 1.5
+     },
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "object",
+     "kind": "yard",
+     "w": 1280,
+     "id": "yd1",
+     "planes": [
+      1
+     ],
+     "horizon": 175,
+     "ground": 600,
+     "depth": 1,
+     "in": {
+      "type": "fade",
+      "at": 5.0,
+      "d": 1.1
+     },
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "svg",
+     "id": "beam",
+     "x": 620,
+     "y": 300,
+     "w": 900,
+     "box": [
+      0,
+      0,
+      900,
+      900
+     ],
+     "draw": "<defs><linearGradient id=\"bm\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffc04a\" stop-opacity=\".62\"/><stop offset=\"1\" stop-color=\"#ffa83a\" stop-opacity=\".08\"/></linearGradient></defs><path d=\"M300,-200 H620 L760,790 H140Z\" fill=\"url(#bm)\"/>",
+     "idle": 0,
+     "out": {
+      "type": "fade",
+      "at": 1.3,
+      "d": 1.4
+     }
+    },
+    {
+     "type": "shade",
+     "depth": 0,
+     "css": "radial-gradient(ellipse 66% 78% at 50% 44%, transparent 30%, #5a0410b0 100%)",
+     "in": {
+      "type": "fade",
+      "at": 1.4,
+      "d": 0.9
+     },
+     "out": {
+      "type": "fade",
+      "at": 5.0,
+      "d": 1
+     }
+    },
+    {
+     "type": "object",
+     "kind": "smokehills",
+     "w": 1280,
+     "id": "f0",
+     "depth": 0.7,
+     "colors": [
+      "#d9a692",
+      "#c08470",
+      "#a86458"
+     ],
+     "color2": "#5a0c14",
+     "soft": 9,
+     "puffs": [
+      [
+       70,
+       420,
+       1.7,
+       6,
+       0.8
+      ],
+      [
+       1190,
+       330,
+       1.6,
+       -7,
+       0.6
+      ],
+      [
+       -30,
+       130,
+       1.7,
+       5,
+       0.85
+      ],
+      [
+       1290,
+       560,
+       1.6,
+       -5,
+       0.7
+      ],
+      [
+       330,
+       80,
+       0.9,
+       4,
+       0.5
+      ]
+     ],
+     "out": {
+      "type": "fade",
+      "at": 5.6,
+      "d": 2.2
+     },
+     "x": 640,
+     "y": 360,
+     "idle": 0,
+     "change": "smoke takes the colour of its place"
+    },
+    {
+     "type": "glow",
+     "x": 680,
+     "y": 330,
+     "w": 1000,
+     "color": "#ff3a12b0",
+     "idle": 0,
+     "depth": 0,
+     "in": {
+      "type": "fade",
+      "at": 1.6,
+      "d": 1
+     }
+    },
+    {
+     "type": "object",
+     "kind": "murk",
+     "id": "vm",
+     "w": 330,
+     "tail": 0,
+     "tip": "#2a0a5c",
+     "track": {
+      "id": "r1.villain-rise.head",
+      "at": 1.91,
+      "dy": 6
+     },
+     "depth": 0,
+     "in": {
+      "type": "fade",
+      "at": 1.7,
+      "d": 0.2
+     },
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "rig",
+     "rig": "villain",
+     "id": "v",
+     "idle": 0,
+     "do": [
+      {
+       "act": "roar",
+       "from": 3.1,
+       "to": 4.4
+      },
+      {
+       "act": "roar",
+       "from": 4.9,
+       "to": 6.2
+      },
+      {
+       "act": "roar",
+       "from": 6.9,
+       "to": 7.7
+      },
+      {
+       "act": "roar",
+       "from": 8.4,
+       "to": 9.6
+      }
+     ],
+     "track": {
+      "id": "r1.villain-rise.head",
+      "at": 1.75,
+      "dy": 6
+     },
+     "depth": 0,
+     "in": {
+      "type": "fade",
+      "at": 1.7,
+      "d": 0.2
+     }
+    },
+    {
+     "type": "object",
+     "kind": "yard",
+     "w": 1280,
+     "id": "yd2",
+     "planes": [
+      2
+     ],
+     "horizon": 175,
+     "ground": 606,
+     "row": [
+      [
+       80,
+       0,
+       1,
+       5.1
+      ],
+      [
+       330,
+       1,
+       1,
+       5.2
+      ],
+      [
+       930,
+       2,
+       1,
+       5.1
+      ],
+      [
+       1200,
+       3,
+       1,
+       5.2
+      ],
+      [
+       -170,
+       2,
+       1
+      ],
+      [
+       1470,
+       0,
+       1
+      ],
+      [
+       -420,
+       3,
+       1
+      ],
+      [
+       1720,
+       1,
+       1
+      ]
+     ],
+     "depth": 1,
+     "in": {
+      "type": "fade",
+      "at": 5.05,
+      "d": 0.5
+     },
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "svg",
+     "id": "patch",
+     "x": 622,
+     "y": 620,
+     "w": 560,
+     "box": [
+      -280,
+      -70,
+      560,
+      140
+     ],
+     "draw": "<ellipse rx=\"262\" ry=\"60\" fill=\"#ffd040\" opacity=\".28\"/><ellipse rx=\"240\" ry=\"52\" fill=\"#c8842a\"/><ellipse cy=\"-5\" rx=\"216\" ry=\"42\" fill=\"#d9a53a\"/><ellipse cy=\"-6\" rx=\"160\" ry=\"28\" fill=\"#e6bc52\" opacity=\".6\"/>",
+     "idle": 0,
+     "out": {
+      "type": "fade",
+      "at": 7.4,
+      "d": 1
+     }
+    },
+    {
+     "type": "image",
+     "img": "grave",
+     "id": "gr",
+     "x": 622,
+     "y": 516,
+     "w": 280,
+     "idle": 0,
+     "hits": [
+      {
+       "at": 1.8,
+       "px": 6
+      }
+     ]
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "hl0",
+     "s": 1,
+     "idle": {
+      "x": 8,
+      "y": 6,
+      "r": 4,
+      "rate": 1.6
+     },
+     "depth": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 400,
+       "y": 470,
+       "s": 1,
+       "r": -60
+      },
+      {
+       "t": 0.35,
+       "x": 440,
+       "y": 420,
+       "s": 1,
+       "r": -60
+      },
+      {
+       "t": 1.0,
+       "x": 475,
+       "y": 350,
+       "s": 1,
+       "r": -48
+      },
+      {
+       "t": 1.5,
+       "x": 480,
+       "y": 360,
+       "s": 1,
+       "r": -40
+      },
+      {
+       "t": 1.8,
+       "x": 501,
+       "y": 428,
+       "s": 1,
+       "r": -45
+      }
+     ],
+     "out": {
+      "type": "cut",
+      "at": 1.8,
+      "d": 0.01
+     }
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "hr0",
+     "s": 1,
+     "idle": {
+      "x": 8,
+      "y": 6,
+      "r": 4,
+      "rate": 1.6
+     },
+     "depth": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 760,
+       "y": 470,
+       "s": 1,
+       "r": 40
+      },
+      {
+       "t": 0.3,
+       "x": 800,
+       "y": 330,
+       "s": 1,
+       "r": 50
+      },
+      {
+       "t": 0.75,
+       "x": 770,
+       "y": 235,
+       "s": 1,
+       "r": 62
+      },
+      {
+       "t": 1.2,
+       "x": 765,
+       "y": 235,
+       "s": 1,
+       "r": 45
+      },
+      {
+       "t": 1.5,
+       "x": 755,
+       "y": 250,
+       "s": 1,
+       "r": 40
+      },
+      {
+       "t": 1.8,
+       "x": 721,
+       "y": 365,
+       "s": 1,
+       "r": 33
+      }
+     ],
+     "out": {
+      "type": "cut",
+      "at": 1.8,
+      "d": 0.01
+     }
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "hl",
+     "s": 1,
+     "idle": {
+      "x": 8,
+      "y": 6,
+      "r": 4,
+      "rate": 1.6
+     },
+     "depth": 0,
+     "track": {
+      "id": "r1.villain-rise.handL",
+      "at": 1.75
+     },
+     "in": {
+      "type": "cut",
+      "at": 1.79,
+      "d": 0.01
+     }
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "hr",
+     "s": 1,
+     "idle": {
+      "x": 8,
+      "y": 6,
+      "r": 4,
+      "rate": 1.6
+     },
+     "depth": 0,
+     "track": {
+      "id": "r1.villain-rise.handR",
+      "at": 1.75
+     },
+     "in": {
+      "type": "cut",
+      "at": 1.79,
+      "d": 0.01
+     }
+    },
+    {
+     "type": "object",
+     "kind": "smokehills",
+     "w": 1280,
+     "id": "f1",
+     "depth": 0,
+     "colors": [
+      "#d9a692",
+      "#c08470",
+      "#a86458"
+     ],
+     "color2": "#6a1218",
+     "soft": 10,
+     "puffs": [
+      [
+       40,
+       230,
+       1.7,
+       -4,
+       0.8
+      ],
+      [
+       1230,
+       170,
+       1.4,
+       5,
+       0.55
+      ],
+      [
+       1230,
+       650,
+       1.2,
+       6,
+       0.8
+      ],
+      [
+       70,
+       700,
+       1.2,
+       -4,
+       0.7
+      ],
+      [
+       1010,
+       720,
+       0.9,
+       5,
+       0.5
+      ]
+     ],
+     "out": {
+      "type": "fade",
+      "at": 5.2,
+      "d": 2.4
+     },
+     "x": 640,
+     "y": 360,
+     "idle": 0,
+     "change": "smoke takes the colour of its place"
+    },
+    {
+     "type": "object",
+     "kind": "yard",
+     "w": 1280,
+     "id": "yd3",
+     "planes": [
+      3
+     ],
+     "near": [
+      [
+       150,
+       850,
+       170
+      ],
+      [
+       640,
+       842,
+       210
+      ],
+      [
+       1260,
+       836,
+       190
+      ]
+     ],
+     "depth": 1.5,
+     "in": {
+      "type": "fade",
+      "at": 5.6,
+      "d": 0.8
+     },
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "shade",
+     "css": "radial-gradient(ellipse at 50% 50%, transparent 48%, #02010ac0 100%)",
+     "depth": 0
+    },
+    {
+     "type": "svg",
+     "id": "pill",
+     "x": 1130,
+     "y": 32,
+     "w": 240,
+     "box": [
+      0,
+      0,
+      240,
+      34
+     ],
+     "draw": "<rect width=\"240\" height=\"34\" rx=\"10\" fill=\"#e8d0cc\" opacity=\".62\"/><text x=\"120\" y=\"24\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"700\" font-family=\"IBM Plex Sans Arabic\" fill=\"#3a1620\">نسخة تجريبية للمقارنة</text>",
+     "idle": 0,
+     "depth": 0,
+     "out": {
+      "type": "fade",
+      "at": 4.7,
+      "d": 0.3
+     }
+    }
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "x": 656.5,
+     "y": 478.2,
+     "s": 1.52,
+     "e": "lin"
+    },
+    {
+     "t": 0.2,
+     "x": 656.5,
+     "y": 479.9,
+     "s": 1.52,
+     "e": "lin"
+    },
+    {
+     "t": 0.4,
+     "x": 656.8,
+     "y": 482.5,
+     "s": 1.51,
+     "e": "lin"
+    },
+    {
+     "t": 0.6,
+     "x": 656.8,
+     "y": 483.0,
+     "s": 1.51,
+     "e": "lin"
+    },
+    {
+     "t": 0.8,
+     "x": 656.9,
+     "y": 482.2,
+     "s": 1.5,
+     "e": "lin"
+    },
+    {
+     "t": 1.0,
+     "x": 656.2,
+     "y": 478.3,
+     "s": 1.49,
+     "e": "lin"
+    },
+    {
+     "t": 1.2,
+     "x": 656.0,
+     "y": 462.5,
+     "s": 1.44,
+     "e": "lin"
+    },
+    {
+     "t": 1.4,
+     "x": 655.1,
+     "y": 455.5,
+     "s": 1.36,
+     "e": "lin"
+    },
+    {
+     "t": 1.6,
+     "x": 654.1,
+     "y": 437.5,
+     "s": 1.24,
+     "e": "lin"
+    },
+    {
+     "t": 1.8,
+     "x": 652.0,
+     "y": 413.5,
+     "s": 1.15,
+     "e": "lin"
+    },
+    {
+     "t": 2.0,
+     "x": 650.3,
+     "y": 401.4,
+     "s": 1.09,
+     "e": "lin"
+    },
+    {
+     "t": 2.2,
+     "x": 649.6,
+     "y": 392.6,
+     "s": 1.06,
+     "e": "lin"
+    },
+    {
+     "t": 2.4,
+     "x": 649.1,
+     "y": 384.6,
+     "s": 1.03,
+     "e": "lin"
+    },
+    {
+     "t": 2.6,
+     "x": 647.9,
+     "y": 379.4,
+     "s": 1.01,
+     "e": "lin"
+    },
+    {
+     "t": 2.8,
+     "x": 646.4,
+     "y": 376.2,
+     "s": 1.0,
+     "e": "lin"
+    },
+    {
+     "t": 3.0,
+     "x": 644.7,
+     "y": 375.4,
+     "s": 1.01,
+     "e": "lin"
+    },
+    {
+     "t": 3.2,
+     "x": 645.3,
+     "y": 375.0,
+     "s": 1.0,
+     "e": "lin"
+    },
+    {
+     "t": 3.4,
+     "x": 645.5,
+     "y": 375.1,
+     "s": 1.0,
+     "e": "lin"
+    },
+    {
+     "t": 3.6,
+     "x": 645.2,
+     "y": 374.7,
+     "s": 0.99,
+     "e": "lin"
+    },
+    {
+     "t": 3.8,
+     "x": 644.9,
+     "y": 374.9,
+     "s": 0.99,
+     "e": "lin"
+    },
+    {
+     "t": 4.0,
+     "x": 644.9,
+     "y": 374.9,
+     "s": 0.99,
+     "e": "lin"
+    },
+    {
+     "t": 4.2,
+     "x": 644.7,
+     "y": 374.9,
+     "s": 0.99,
+     "e": "lin"
+    },
+    {
+     "t": 4.4,
+     "x": 645.3,
+     "y": 374.2,
+     "s": 0.97,
+     "e": "lin"
+    },
+    {
+     "t": 4.6,
+     "x": 645.5,
+     "y": 374.5,
+     "s": 0.97,
+     "e": "lin"
+    },
+    {
+     "t": 4.8,
+     "x": 645.4,
+     "y": 374.6,
+     "s": 0.97,
+     "e": "lin"
+    },
+    {
+     "t": 5.0,
+     "x": 645.3,
+     "y": 373.4,
+     "s": 0.95,
+     "e": "lin"
+    },
+    {
+     "t": 5.2,
+     "x": 645.5,
+     "y": 373.9,
+     "s": 0.96,
+     "e": "lin"
+    },
+    {
+     "t": 5.4,
+     "x": 645.8,
+     "y": 373.8,
+     "s": 0.95,
+     "e": "lin"
+    },
+    {
+     "t": 5.6,
+     "x": 644.7,
+     "y": 375.6,
+     "s": 0.97,
+     "e": "lin"
+    },
+    {
+     "t": 5.8,
+     "x": 645.3,
+     "y": 374.8,
+     "s": 0.95,
+     "e": "lin"
+    },
+    {
+     "t": 6.0,
+     "x": 645.3,
+     "y": 374.8,
+     "s": 0.95,
+     "e": "lin"
+    },
+    {
+     "t": 6.2,
+     "x": 645.3,
+     "y": 374.8,
+     "s": 0.95,
+     "e": "lin"
+    },
+    {
+     "t": 6.4,
+     "x": 645.3,
+     "y": 374.8,
+     "s": 0.95,
+     "e": "lin"
+    },
+    {
+     "t": 6.6,
+     "x": 644.9,
+     "y": 374.5,
+     "s": 0.94,
+     "e": "lin"
+    },
+    {
+     "t": 6.8,
+     "x": 644.7,
+     "y": 374.7,
+     "s": 0.94,
+     "e": "lin"
+    },
+    {
+     "t": 7.0,
+     "x": 645.6,
+     "y": 374.3,
+     "s": 0.93,
+     "e": "lin"
+    },
+    {
+     "t": 7.2,
+     "x": 645.6,
+     "y": 374.3,
+     "s": 0.93,
+     "e": "lin"
+    },
+    {
+     "t": 7.4,
+     "x": 645.4,
+     "y": 367.6,
+     "s": 0.91,
+     "e": "lin"
+    },
+    {
+     "t": 7.6,
+     "x": 647.5,
+     "y": 334.8,
+     "s": 0.83,
+     "e": "lin"
+    },
+    {
+     "t": 7.8,
+     "x": 647.8,
+     "y": 307.1,
+     "s": 0.78,
+     "e": "lin"
+    },
+    {
+     "t": 8.0,
+     "x": 648.6,
+     "y": 292.0,
+     "s": 0.76,
+     "e": "lin"
+    },
+    {
+     "t": 8.2,
+     "x": 648.9,
+     "y": 284.0,
+     "s": 0.75,
+     "e": "lin"
+    },
+    {
+     "t": 8.4,
+     "x": 649.7,
+     "y": 276.3,
+     "s": 0.73,
+     "e": "lin"
+    },
+    {
+     "t": 8.6,
+     "x": 649.7,
+     "y": 274.2,
+     "s": 0.73,
+     "e": "lin"
+    },
+    {
+     "t": 8.8,
+     "x": 649.7,
+     "y": 268.7,
+     "s": 0.71,
+     "e": "lin"
+    },
+    {
+     "t": 9.0,
+     "x": 649.6,
+     "y": 269.2,
+     "s": 0.71,
+     "e": "lin"
+    },
+    {
+     "t": 9.2,
+     "x": 649.2,
+     "y": 273.6,
+     "s": 0.72,
+     "e": "lin"
+    },
+    {
+     "t": 9.4,
+     "x": 649.6,
+     "y": 270.8,
+     "s": 0.71,
+     "e": "lin"
+    }
+   ],
+   "world": "blood",
+   "before": 0
+  },
+  {
+   "id": "s02",
+   "sec": 20.27,
+   "lines": [],
+   "why": "how much it takes: people, unborn, years, deaths",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "skyglow",
+     "id": "sky",
+     "depth": 0.4,
+     "haze": "#8a0a3a",
+     "haze2": "#2a0c74",
+     "x": 640,
+     "y": 360,
+     "w": 200,
+     "idle": 0
+    },
+    {
+     "type": "glow",
+     "x": 60,
+     "y": 470,
+     "w": 700,
+     "color": "#c8101c66",
+     "idle": 0,
+     "depth": 0.4
+    },
+    {
+     "type": "glow",
+     "x": 1220,
+     "y": 430,
+     "w": 760,
+     "color": "#5a1cb044",
+     "idle": 0,
+     "depth": 0.4
+    },
+    {
+     "type": "glow",
+     "x": 640,
+     "y": 360,
+     "w": 900,
+     "color": "#ff2a08d0",
+     "idle": 0,
+     "track": {
+      "id": "r1.villain-explains.head",
+      "at": 0.35,
+      "dx": 110,
+      "dy": -40
+     }
+    },
+    {
+     "type": "object",
+     "kind": "murk",
+     "id": "vm",
+     "w": 330,
+     "tail": 1,
+     "tip": "#2a0a5c",
+     "track": {
+      "id": "r1.villain-explains.head",
+      "s": 0.98,
+      "at": 0.16
+     },
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "rig",
+     "rig": "villain",
+     "id": "v",
+     "idle": 0,
+     "do": [
+      {
+       "act": "roar",
+       "from": 0.6,
+       "to": 1.6
+      },
+      {
+       "act": "roar",
+       "from": 2.6,
+       "to": 3.6
+      },
+      {
+       "act": "roar",
+       "from": 4.9,
+       "to": 6.2
+      },
+      {
+       "act": "roar",
+       "from": 7.6,
+       "to": 8.8
+      },
+      {
+       "act": "roar",
+       "from": 10.1,
+       "to": 11.3
+      },
+      {
+       "act": "roar",
+       "from": 13.0,
+       "to": 14.2
+      },
+      {
+       "act": "roar",
+       "from": 16.0,
+       "to": 17.4
+      },
+      {
+       "act": "roar",
+       "from": 18.4,
+       "to": 19.6
+      }
+     ],
+     "track": {
+      "id": "r1.villain-explains.head",
+      "s": 0.98
+     }
+    },
+    {
+     "type": "object",
+     "kind": "globe",
+     "id": "g",
+     "y": 1806,
+     "w": 2580,
+     "turn": 0.05,
+     "red": 0,
+     "cities": [
+      [
+       0,
+       0.9
+      ],
+      [
+       3,
+       3.4
+      ],
+      [
+       1,
+       8.3
+      ],
+      [
+       4,
+       11.2
+      ],
+      [
+       2,
+       15.6
+      ]
+     ],
+     "x": 640,
+     "idle": 0
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "hl",
+     "s": 1,
+     "idle": {
+      "x": 8,
+      "y": 6,
+      "r": 4,
+      "rate": 1.6
+     },
+     "track": {
+      "id": "r1.villain-explains.handL",
+      "s": 1
+     }
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "hr",
+     "s": 1,
+     "idle": {
+      "x": 8,
+      "y": 6,
+      "r": 4,
+      "rate": 1.6
+     },
+     "track": {
+      "id": "r1.villain-explains.handR",
+      "dx": -40
+     }
+    },
+    {
+     "type": "label",
+     "text": "البالغين",
+     "x": 250,
+     "y": 78,
+     "color": "#0a83a0",
+     "border": "#35c3cf",
+     "size": 30,
+     "depth": 0,
+     "in": {
+      "type": "wide",
+      "at": 0.3,
+      "d": 0.4
+     },
+     "out": {
+      "type": "wide",
+      "at": 6.85,
+      "d": 0.35
+     }
+    },
+    {
+     "type": "icons",
+     "id": "i1",
+     "x": 247,
+     "y": 258,
+     "n": 28,
+     "cols": 7,
+     "gap": 39,
+     "color": "#1b7d97",
+     "hot": 8,
+     "hotAt": 2.2,
+     "at": 0.12,
+     "depth": 0,
+     "idle": 0,
+     "out": {
+      "type": "fade",
+      "at": 6.8,
+      "d": 0.3
+     }
+    },
+    {
+     "type": "text",
+     "text": "حوالي ٣٠٪ مصابين",
+     "x": 236,
+     "y": 440,
+     "size": 28,
+     "color": "#ffb21c",
+     "depth": 0,
+     "idle": 0,
+     "in": {
+      "type": "rise",
+      "at": 1.2,
+      "d": 0.35
+     },
+     "out": {
+      "type": "fade",
+      "at": 7.0,
+      "d": 0.3
+     }
+    },
+    {
+     "type": "line",
+     "pts": [
+      [
+       372,
+       446
+      ],
+      [
+       388,
+       456
+      ],
+      [
+       388,
+       524
+      ]
+     ],
+     "color": "#ffb21c",
+     "width": 5,
+     "depth": 0,
+     "in": {
+      "type": "cut",
+      "at": 0.6,
+      "d": 0.45
+     },
+     "out": {
+      "type": "cut",
+      "at": 7.0,
+      "d": 0.3
+     }
+    },
+    {
+     "type": "label",
+     "text": "الحوامل",
+     "x": 1066,
+     "y": 78,
+     "color": "#7a14b0",
+     "border": "#d65cf0",
+     "size": 30,
+     "depth": 0,
+     "in": {
+      "type": "wide",
+      "at": 3.1,
+      "d": 0.4
+     },
+     "out": {
+      "type": "wide",
+      "at": 6.9,
+      "d": 0.35
+     }
+    },
+    {
+     "type": "icons",
+     "id": "i2",
+     "x": 1068,
+     "y": 258,
+     "n": 28,
+     "cols": 7,
+     "gap": 39,
+     "color": "#a63fd8",
+     "hot": 11,
+     "hotAt": 4.4,
+     "at": 2.85,
+     "depth": 0,
+     "idle": 0,
+     "out": {
+      "type": "fade",
+      "at": 6.95,
+      "d": 0.3
+     }
+    },
+    {
+     "type": "text",
+     "text": "حوالي ٤٠٪ مصابين",
+     "x": 1030,
+     "y": 440,
+     "size": 28,
+     "color": "#ffb21c",
+     "depth": 0,
+     "idle": 0,
+     "in": {
+      "type": "rise",
+      "at": 3.8,
+      "d": 0.35
+     },
+     "out": {
+      "type": "fade",
+      "at": 6.95,
+      "d": 0.3
+     }
+    },
+    {
+     "type": "line",
+     "pts": [
+      [
+       1052,
+       462
+      ],
+      [
+       1052,
+       494
+      ],
+      [
+       1074,
+       586
+      ]
+     ],
+     "color": "#ffb21c",
+     "width": 5,
+     "depth": 0,
+     "in": {
+      "type": "cut",
+      "at": 3.2,
+      "d": 0.45
+     },
+     "out": {
+      "type": "cut",
+      "at": 7.2,
+      "d": 0.3
+     }
+    },
+    {
+     "type": "label",
+     "text": "متوسط العمر",
+     "x": 206,
+     "y": 252,
+     "color": "#0a5a9c",
+     "border": "#2fb0e0",
+     "size": 30,
+     "depth": 0,
+     "in": {
+      "type": "wide",
+      "at": 8.0,
+      "d": 0.4
+     }
+    },
+    {
+     "type": "svg",
+     "id": "one",
+     "x": 90,
+     "y": 345,
+     "w": 40,
+     "box": [
+      -14,
+      -22,
+      28,
+      42
+     ],
+     "draw": "<g fill=\"#1f86a3\"><circle cy=\"-12\" r=\"7\"/><path d=\"M-10,18V4Q-9,-5 0,-5Q9,-5 10,4V18Z\"/></g>",
+     "idle": 0,
+     "depth": 0,
+     "in": {
+      "type": "pop",
+      "at": 8.0,
+      "d": 0.3
+     }
+    },
+    {
+     "type": "bar",
+     "id": "br",
+     "x": 230,
+     "y": 343,
+     "w": 204,
+     "h": 25,
+     "loss": 0.24,
+     "at": 8.2,
+     "lossAt": 9.5,
+     "color": "#1b5f7c",
+     "depth": 0,
+     "idle": 0
+    },
+    {
+     "type": "text",
+     "text": "ناقص ١٨ سنة",
+     "x": 298,
+     "y": 385,
+     "size": 28,
+     "color": "#ffb21c",
+     "depth": 0,
+     "idle": 0,
+     "in": {
+      "type": "rise",
+      "at": 10.3,
+      "d": 0.35
+     }
+    },
+    {
+     "type": "line",
+     "pts": [
+      [
+       336,
+       343
+      ],
+      [
+       404,
+       343
+      ],
+      [
+       556,
+       630
+      ]
+     ],
+     "color": "#ffb21c",
+     "width": 5,
+     "depth": 0,
+     "in": {
+      "type": "cut",
+      "at": 7.9,
+      "d": 0.45
+     }
+    },
+    {
+     "type": "line",
+     "pts": [
+      [
+       1098,
+       500
+      ],
+      [
+       1098,
+       532
+      ],
+      [
+       1050,
+       590
+      ]
+     ],
+     "color": "#ffb21c",
+     "width": 5,
+     "depth": 0,
+     "in": {
+      "type": "cut",
+      "at": 15.1,
+      "d": 0.45
+     }
+    },
+    {
+     "type": "svg",
+     "id": "sk",
+     "x": 958,
+     "y": 476,
+     "w": 34,
+     "box": [
+      -17,
+      -17,
+      34,
+      34
+     ],
+     "draw": "<path d=\"M-15,1 Q-16,-15 0,-15 Q16,-15 15,1 L9,6 V14 H-9 V6Z\" fill=\"#fff\"/><circle cx=\"-6\" cy=\"-2\" r=\"4.6\" fill=\"#24105a\"/><circle cx=\"6\" cy=\"-2\" r=\"4.6\" fill=\"#24105a\"/>",
+     "idle": {
+      "x": 0,
+      "y": 2,
+      "r": 3
+     },
+     "depth": 0,
+     "in": {
+      "type": "pop",
+      "at": 15.7,
+      "d": 0.35
+     }
+    },
+    {
+     "type": "text",
+     "text": "فوق ٥٠٪ من الوفيات",
+     "x": 1094,
+     "y": 476,
+     "size": 26,
+     "color": "#ffd9a0",
+     "depth": 0,
+     "idle": 0,
+     "in": {
+      "type": "rise",
+      "at": 15.75,
+      "d": 0.35
+     }
+    },
+    {
+     "type": "glow",
+     "x": 690,
+     "y": 640,
+     "w": 420,
+     "color": "#e8ff3ac0",
+     "idle": 0,
+     "in": {
+      "type": "grow",
+      "at": 18.9,
+      "d": 0.5
+     }
+    },
+    {
+     "type": "glow",
+     "x": 690,
+     "y": 640,
+     "w": 150,
+     "color": "#ffffffd0",
+     "idle": 0,
+     "in": {
+      "type": "grow",
+      "at": 19.2,
+      "d": 0.8
+     }
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "s": 1,
+     "r": 0
+    },
+    {
+     "t": 10,
+     "x": 650,
+     "s": 0.985,
+     "r": -0.4,
+     "e": "lin"
+    },
+    {
+     "t": 20.2,
+     "x": 660,
+     "s": 0.95,
+     "r": -0.6,
+     "e": "lin"
+    }
+   ],
+   "join": {
+    "type": "whip-down",
+    "d": 0.5
+   },
+   "world": "space",
+   "before": 0
+  },
+  {
+   "id": "s03",
+   "sec": 15.9,
+   "lines": [],
+   "why": "it takes the old, the parents, then the smallest in the dark",
+   "layers": [
+    {
+     "type": "shade",
+     "depth": 0,
+     "css": "radial-gradient(ellipse 80% 90% at 50% 42%, #054048 0%, #022630 50%, #010b1c 100%)"
+    },
+    {
+     "type": "object",
+     "kind": "smokehills",
+     "w": 1280,
+     "id": "h1",
+     "depth": 0,
+     "color": "#0c5c60",
+     "color2": "#03222b",
+     "soft": 9,
+     "bright": [
+      {
+       "t": 0,
+       "o": 1
+      },
+      {
+       "t": 6.85,
+       "o": 1
+      },
+      {
+       "t": 7.15,
+       "o": 0.34
+      },
+      {
+       "t": 15.9,
+       "o": 0.3
+      }
+     ],
+     "puffs": [
+      [
+       190,
+       60,
+       1.0,
+       5,
+       0.6
+      ],
+      [
+       1090,
+       40,
+       1.1,
+       -6,
+       0.55
+      ],
+      [
+       120,
+       520,
+       1.0,
+       4,
+       0.35
+      ],
+      [
+       1180,
+       430,
+       1.1,
+       -4,
+       0.4
+      ]
+     ],
+     "x": 640,
+     "y": 360,
+     "idle": 0,
+     "change": "smoke takes the colour of its place"
+    },
+    {
+     "type": "object",
+     "kind": "smoketail",
+     "w": 1280,
+     "id": "tl",
+     "depth": 0,
+     "fat": 92,
+     "pts": [
+      [
+       600,
+       330
+      ],
+      [
+       440,
+       390
+      ],
+      [
+       540,
+       478
+      ],
+      [
+       730,
+       436
+      ],
+      [
+       778,
+       530
+      ],
+      [
+       690,
+       600
+      ]
+     ],
+     "color": "#33169a",
+     "color2": "#0f8f8a",
+     "in": {
+      "type": "grow",
+      "at": 0.12,
+      "d": 0.45
+     },
+     "out": {
+      "type": "fade",
+      "at": 6.85,
+      "d": 0.3
+     },
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "object",
+     "kind": "scythe",
+     "id": "sc",
+     "w": 430,
+     "depth": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 560,
+       "y": 420,
+       "s": 0.7,
+       "r": 10
+      },
+      {
+       "t": 0.3,
+       "x": 520,
+       "y": 350,
+       "s": 0.8,
+       "r": 4
+      },
+      {
+       "t": 1.0,
+       "x": 452,
+       "y": 262,
+       "s": 1,
+       "r": 0
+      },
+      {
+       "t": 2.2,
+       "x": 440,
+       "y": 255,
+       "s": 1,
+       "r": -3
+      },
+      {
+       "t": 3.6,
+       "x": 436,
+       "y": 262,
+       "s": 1,
+       "r": 2
+      },
+      {
+       "t": 5.2,
+       "x": 420,
+       "y": 268,
+       "s": 1,
+       "r": -4
+      },
+      {
+       "t": 6.8,
+       "x": 452,
+       "y": 264,
+       "s": 1,
+       "r": 0
+      }
+     ],
+     "in": {
+      "type": "grow",
+      "at": 0.12,
+      "d": 0.45
+     },
+     "out": {
+      "type": "fade",
+      "at": 6.85,
+      "d": 0.3
+     },
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "object",
+     "kind": "murk",
+     "id": "vm",
+     "w": 300,
+     "tail": 0,
+     "tip": "#2a0a5c",
+     "track": {
+      "id": "r1.looms-over.head",
+      "s": 0.92,
+      "dy": -26,
+      "at": 0.16
+     },
+     "depth": 0,
+     "in": {
+      "type": "grow",
+      "at": 0.12,
+      "d": 0.45
+     },
+     "out": {
+      "type": "fade",
+      "at": 6.75,
+      "d": 0.35
+     },
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "rig",
+     "rig": "villain",
+     "id": "v",
+     "idle": 0,
+     "do": [
+      {
+       "act": "roar",
+       "from": 0.5,
+       "to": 1.6
+      },
+      {
+       "act": "roar",
+       "from": 2.0,
+       "to": 3.0
+      },
+      {
+       "act": "roar",
+       "from": 3.6,
+       "to": 4.6
+      },
+      {
+       "act": "roar",
+       "from": 5.2,
+       "to": 6.4
+      }
+     ],
+     "track": {
+      "id": "r1.looms-over.head",
+      "s": 0.92,
+      "dy": -26
+     },
+     "depth": 0,
+     "in": {
+      "type": "grow",
+      "at": 0.12,
+      "d": 0.45
+     },
+     "out": {
+      "type": "fade",
+      "at": 6.75,
+      "d": 0.35
+     }
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "hs",
+     "s": 1.05,
+     "idle": {
+      "x": 8,
+      "y": 6,
+      "r": 4,
+      "rate": 1.6
+     },
+     "depth": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 560,
+       "y": 400,
+       "r": 20
+      },
+      {
+       "t": 0.3,
+       "x": 520,
+       "y": 340,
+       "r": 16
+      },
+      {
+       "t": 1.0,
+       "x": 462,
+       "y": 270,
+       "r": 10
+      },
+      {
+       "t": 2.2,
+       "x": 452,
+       "y": 262,
+       "r": 4
+      },
+      {
+       "t": 3.6,
+       "x": 448,
+       "y": 270,
+       "r": 12
+      },
+      {
+       "t": 5.2,
+       "x": 432,
+       "y": 276,
+       "r": 2
+      },
+      {
+       "t": 6.8,
+       "x": 462,
+       "y": 270,
+       "r": 10
+      }
+     ],
+     "in": {
+      "type": "grow",
+      "at": 0.12,
+      "d": 0.45
+     },
+     "out": {
+      "type": "fade",
+      "at": 6.8,
+      "d": 0.3
+     }
+    },
+    {
+     "type": "glow",
+     "x": 640,
+     "y": 650,
+     "w": 620,
+     "color": "#0c7a7a66",
+     "idle": 0,
+     "depth": 0
+    },
+    {
+     "type": "object",
+     "kind": "folk",
+     "id": "old",
+     "v": "elder",
+     "x": 640,
+     "y": 572,
+     "w": 136,
+     "depth": 0,
+     "in": {
+      "type": "fade",
+      "at": -0.3,
+      "d": 0.2
+     },
+     "out": {
+      "type": "pop",
+      "at": 2.75,
+      "d": 0.25
+     },
+     "idle": 0
+    },
+    {
+     "type": "object",
+     "kind": "folk",
+     "id": "fam",
+     "v": "family",
+     "x": 650,
+     "y": 548,
+     "w": 172,
+     "depth": 0,
+     "in": {
+      "type": "pop",
+      "at": 3.0,
+      "d": 0.35
+     },
+     "out": {
+      "type": "fade",
+      "at": 6.9,
+      "d": 0.25
+     },
+     "idle": 0
+    },
+    {
+     "type": "glow",
+     "x": 650,
+     "y": 400,
+     "w": 900,
+     "color": "#ff1408",
+     "idle": 0,
+     "depth": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 650,
+       "y": 250,
+       "s": 0.4,
+       "r": 0,
+       "o": 0
+      },
+      {
+       "t": 9.9,
+       "x": 650,
+       "y": 250,
+       "s": 0.4,
+       "r": 0,
+       "o": 0
+      },
+      {
+       "t": 10.6,
+       "x": 650,
+       "y": 280,
+       "s": 0.55,
+       "r": 0,
+       "o": 0.22
+      },
+      {
+       "t": 11.2,
+       "x": 650,
+       "y": 340,
+       "s": 0.6,
+       "r": 0,
+       "o": 0.3
+      },
+      {
+       "t": 11.7,
+       "x": 620,
+       "y": 400,
+       "s": 1,
+       "r": 0,
+       "o": 1
+      },
+      {
+       "t": 13.6,
+       "x": 620,
+       "y": 420,
+       "s": 1,
+       "r": 0,
+       "o": 1
+      },
+      {
+       "t": 14.3,
+       "x": 650,
+       "y": 300,
+       "s": 0.8,
+       "r": 0,
+       "o": 0.75
+      },
+      {
+       "t": 15.0,
+       "x": 650,
+       "y": 270,
+       "s": 0.6,
+       "r": 0,
+       "o": 0.25
+      },
+      {
+       "t": 15.7,
+       "x": 650,
+       "y": 240,
+       "s": 0.4,
+       "r": 0,
+       "o": 0
+      }
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "folk",
+     "id": "kid",
+     "v": "kid",
+     "w": 78,
+     "bright": [
+      {
+       "t": 0,
+       "o": 1.25
+      }
+     ],
+     "depth": 0,
+     "look": [
+      [
+       7.2,
+       -1
+      ],
+      [
+       7.9,
+       -1
+      ],
+      [
+       8.2,
+       1
+      ],
+      [
+       9.0,
+       1
+      ],
+      [
+       9.3,
+       -0.6
+      ],
+      [
+       10.2,
+       0
+      ]
+     ],
+     "up": [
+      [
+       10.6,
+       0
+      ],
+      [
+       11.2,
+       1
+      ]
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 650,
+       "y": 640,
+       "s": 1,
+       "r": 0,
+       "o": 0
+      },
+      {
+       "t": 7.1,
+       "x": 650,
+       "y": 640,
+       "s": 1,
+       "r": 0,
+       "o": 0
+      },
+      {
+       "t": 7.2,
+       "x": 650,
+       "y": 640,
+       "s": 1,
+       "r": 0,
+       "o": 1
+      },
+      {
+       "t": 13.0,
+       "x": 650,
+       "y": 640,
+       "s": 1,
+       "r": 0,
+       "o": 1
+      },
+      {
+       "t": 13.25,
+       "x": 655,
+       "y": 640,
+       "s": 1,
+       "r": -6
+      },
+      {
+       "t": 13.5,
+       "x": 655,
+       "y": 630,
+       "s": 1,
+       "r": -4
+      },
+      {
+       "t": 14.1,
+       "x": 655,
+       "y": 370,
+       "s": 0.9,
+       "r": 14
+      },
+      {
+       "t": 14.45,
+       "x": 655,
+       "y": 60,
+       "s": 0.8,
+       "r": -8,
+       "o": 1
+      },
+      {
+       "t": 14.6,
+       "x": 655,
+       "y": 10,
+       "s": 0.8,
+       "r": 0,
+       "o": 0
+      }
+     ],
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "svg",
+     "id": "z1",
+     "x": 486,
+     "y": 560,
+     "w": 86,
+     "box": [
+      0,
+      0,
+      86,
+      60
+     ],
+     "draw": "<path d=\"M4,30 L30,6 L34,34 L62,20 L48,48 L82,52\" fill=\"none\" stroke=\"#e9e4ff\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "depth": 0,
+     "r": -10,
+     "in": {
+      "type": "pop",
+      "at": 7.25,
+      "d": 0.15
+     },
+     "out": {
+      "type": "fade",
+      "at": 7.75,
+      "d": 0.25
+     }
+    },
+    {
+     "type": "svg",
+     "id": "z2",
+     "x": 800,
+     "y": 552,
+     "w": 86,
+     "box": [
+      0,
+      0,
+      86,
+      60
+     ],
+     "draw": "<path d=\"M4,30 L30,6 L34,34 L62,20 L48,48 L82,52\" fill=\"none\" stroke=\"#e9e4ff\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "depth": 0,
+     "r": 8,
+     "in": {
+      "type": "pop",
+      "at": 7.3,
+      "d": 0.15
+     },
+     "out": {
+      "type": "fade",
+      "at": 7.8,
+      "d": 0.25
+     }
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "g1",
+     "s": 1.7,
+     "idle": {
+      "x": 8,
+      "y": 6,
+      "r": 4,
+      "rate": 1.6
+     },
+     "depth": 0,
+     "filter": "drop-shadow(3px 0 0 #ff2414) drop-shadow(-1px -3px 0 #ff2414)",
+     "bright": [
+      {
+       "t": 0,
+       "o": 0.8
+      }
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 470,
+       "y": -260,
+       "r": -12
+      },
+      {
+       "t": 11.1,
+       "x": 470,
+       "y": -260,
+       "r": -12
+      },
+      {
+       "t": 11.8,
+       "x": 480,
+       "y": 430,
+       "r": -6
+      },
+      {
+       "t": 12.5,
+       "x": 470,
+       "y": 410,
+       "r": -14
+      },
+      {
+       "t": 13.05,
+       "x": 560,
+       "y": 600,
+       "r": -26
+      },
+      {
+       "t": 13.4,
+       "x": 566,
+       "y": 600,
+       "r": -30
+      },
+      {
+       "t": 14.1,
+       "x": 566,
+       "y": 330,
+       "r": -22
+      },
+      {
+       "t": 14.45,
+       "x": 540,
+       "y": -160,
+       "r": -8
+      }
+     ]
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "g2",
+     "s": 1.7,
+     "idle": {
+      "x": 8,
+      "y": 6,
+      "r": 4,
+      "rate": 1.6
+     },
+     "depth": 0,
+     "filter": "drop-shadow(3px 0 0 #ff2414) drop-shadow(-1px -3px 0 #ff2414)",
+     "bright": [
+      {
+       "t": 0,
+       "o": 0.8
+      }
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 850,
+       "y": -260,
+       "r": 16
+      },
+      {
+       "t": 11.2,
+       "x": 850,
+       "y": -260,
+       "r": 16
+      },
+      {
+       "t": 11.9,
+       "x": 850,
+       "y": 440,
+       "r": 8
+      },
+      {
+       "t": 12.55,
+       "x": 870,
+       "y": 410,
+       "r": 18
+      },
+      {
+       "t": 13.05,
+       "x": 756,
+       "y": 600,
+       "r": 30
+      },
+      {
+       "t": 13.4,
+       "x": 748,
+       "y": 604,
+       "r": 34
+      },
+      {
+       "t": 14.1,
+       "x": 744,
+       "y": 330,
+       "r": 24
+      },
+      {
+       "t": 14.45,
+       "x": 780,
+       "y": -160,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "smokehills",
+     "w": 1280,
+     "id": "h2",
+     "depth": 0,
+     "color": "#0c5c60",
+     "color2": "#03222b",
+     "soft": 11,
+     "bright": [
+      {
+       "t": 0,
+       "o": 1
+      },
+      {
+       "t": 6.85,
+       "o": 1
+      },
+      {
+       "t": 7.15,
+       "o": 0.34
+      },
+      {
+       "t": 15.9,
+       "o": 0.3
+      }
+     ],
+     "puffs": [
+      [
+       60,
+       690,
+       1.2,
+       4,
+       0.6
+      ],
+      [
+       1230,
+       700,
+       1.2,
+       -5,
+       0.6
+      ]
+     ],
+     "x": 640,
+     "y": 360,
+     "idle": 0,
+     "change": "smoke takes the colour of its place"
+    },
+    {
+     "type": "shade",
+     "depth": 0,
+     "css": "radial-gradient(ellipse 60% 70% at 50% 70%, transparent 20%, #00030dd8 100%)",
+     "in": {
+      "type": "fade",
+      "at": 6.85,
+      "d": 0.35
+     }
+    },
+    {
+     "type": "shade",
+     "css": "radial-gradient(ellipse at 50% 50%, transparent 48%, #02010ac0 100%)",
+     "depth": 0
+    }
+   ],
+   "join": {
+    "type": "portal",
+    "d": 0.7,
+    "at": [
+     640,
+     400
+    ]
+   },
+   "world": "void",
+   "before": 0
+  },
+  {
+   "id": "s04",
+   "sec": 3.56,
+   "lines": [],
+   "why": "first name: the pain",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "sickroom",
+     "w": 1280,
+     "id": "w",
+     "lightAt": 1.15,
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "label",
+     "text": "الوجع الشديد",
+     "x": 640,
+     "y": 616,
+     "color": "#fa1a08",
+     "border": "#ff9a1c",
+     "size": 30,
+     "depth": 0,
+     "in": {
+      "type": "wide",
+      "at": 0.1,
+      "d": 0.4
+     },
+     "point": 1,
+     "ink": "#ffd9c0"
+    },
+    {
+     "type": "text",
+     "text": "اللي ياكل الجسم من جوه",
+     "x": 640,
+     "y": 668,
+     "size": 28,
+     "color": "#ff6a50",
+     "depth": 0,
+     "idle": 0,
+     "in": {
+      "type": "rise",
+      "at": 1.1,
+      "d": 0.35
+     }
+    },
+    {
+     "type": "text",
+     "text": "*من أسماء الناس للمرض",
+     "x": 1130,
+     "y": 34,
+     "size": 20,
+     "color": "#c01a24",
+     "depth": 0,
+     "idle": 0,
+     "leaves": 1,
+     "in": {
+      "type": "fade",
+      "at": -1,
+      "d": 0.2
+     }
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "s": 1
+    },
+    {
+     "t": 3.6,
+     "s": 1.012,
+     "e": "lin"
+    }
+   ],
+   "world": "blood",
+   "before": 0
+  },
+  {
+   "id": "s05",
+   "sec": 4.94,
+   "lines": [],
+   "why": "second name: it wipes out everyone, the row falls",
+   "layers": [
+    {
+     "type": "shade",
+     "depth": 0,
+     "css": "radial-gradient(ellipse 70% 90% at 45% 50%, #5a0a2c 0%, #33061c 55%, #12020e 100%)"
+    },
+    {
+     "type": "glow",
+     "x": 700,
+     "y": 420,
+     "w": 1500,
+     "color": "#c8141cc0",
+     "idle": 0,
+     "in": {
+      "type": "grow",
+      "at": 1.05,
+      "d": 0.8
+     }
+    },
+    {
+     "type": "glow",
+     "x": 720,
+     "y": 430,
+     "w": 860,
+     "color": "#ffb01e",
+     "idle": 0,
+     "in": {
+      "type": "grow",
+      "at": 1.2,
+      "d": 0.7
+     }
+    },
+    {
+     "type": "glow",
+     "x": 735,
+     "y": 430,
+     "w": 420,
+     "color": "#ffd23a",
+     "idle": 0,
+     "in": {
+      "type": "grow",
+      "at": 1.3,
+      "d": 0.7
+     }
+    },
+    {
+     "type": "object",
+     "kind": "murk",
+     "id": "vm",
+     "w": 300,
+     "tail": -1,
+     "tip": "#2a0a5c",
+     "bright": [
+      {
+       "t": 0,
+       "o": 0.12
+      },
+      {
+       "t": 0.8,
+       "o": 0.18
+      },
+      {
+       "t": 1.2,
+       "o": 0.34
+      },
+      {
+       "t": 1.6,
+       "o": 1
+      }
+     ],
+     "track": {
+      "id": "r1.warns.head",
+      "at": 1.16,
+      "s": 0.98,
+      "dx": -40,
+      "dy": 34
+     },
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "rig",
+     "rig": "villain",
+     "id": "v",
+     "idle": 0,
+     "bright": [
+      {
+       "t": 0,
+       "o": 0.12
+      },
+      {
+       "t": 0.8,
+       "o": 0.18
+      },
+      {
+       "t": 1.2,
+       "o": 0.34
+      },
+      {
+       "t": 1.6,
+       "o": 1
+      }
+     ],
+     "do": [
+      {
+       "act": "roar",
+       "from": 1.0,
+       "to": 2.0
+      },
+      {
+       "act": "roar",
+       "from": 2.4,
+       "to": 3.3
+      },
+      {
+       "act": "roar",
+       "from": 3.5,
+       "to": 4.8
+      }
+     ],
+     "track": {
+      "id": "r1.warns.head",
+      "at": 1.0,
+      "s": 0.98,
+      "dx": -40,
+      "dy": 34
+     }
+    },
+    {
+     "type": "svg",
+     "id": "tun",
+     "x": 980,
+     "y": 610,
+     "w": 760,
+     "box": [
+      0,
+      0,
+      760,
+      330
+     ],
+     "draw": "<defs><linearGradient id=\"tu\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#e0141c\"/><stop offset=\"1\" stop-color=\"#7a0a18\"/></linearGradient></defs><path d=\"M60,0 H900 V330 H60 Q0,300 0,165 Q0,30 60,0Z\" fill=\"url(#tu)\" opacity=\".85\"/>",
+     "idle": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 1700,
+       "y": 615
+      },
+      {
+       "t": 3.0,
+       "x": 1700,
+       "y": 615
+      },
+      {
+       "t": 3.55,
+       "x": 1040,
+       "y": 615
+      },
+      {
+       "t": 4.9,
+       "x": 960,
+       "y": 615
+      }
+     ]
+    },
+    {
+     "type": "svg",
+     "id": "rg0",
+     "x": 0,
+     "y": 610,
+     "w": 120,
+     "box": [
+      0,
+      0,
+      120,
+      300
+     ],
+     "draw": "<ellipse cx=\"60\" cy=\"150\" rx=\"58\" ry=\"150\" fill=\"none\" stroke=\"#ff2418\" stroke-width=\"8\" opacity=\".85\"/>",
+     "idle": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 1500,
+       "y": 610,
+       "s": 1,
+       "r": 0,
+       "o": 0
+      },
+      {
+       "t": 3.1,
+       "x": 1420,
+       "y": 610,
+       "s": 1,
+       "r": 0,
+       "o": 0
+      },
+      {
+       "t": 3.2,
+       "x": 1330,
+       "y": 610,
+       "s": 1,
+       "r": 0,
+       "o": 1
+      },
+      {
+       "t": 4.2,
+       "x": 640,
+       "y": 610,
+       "s": 1,
+       "r": 0,
+       "o": 1
+      },
+      {
+       "t": 4.7,
+       "x": 420,
+       "y": 610,
+       "s": 1,
+       "r": 0,
+       "o": 0
+      }
+     ]
+    },
+    {
+     "type": "svg",
+     "id": "rg1",
+     "x": 0,
+     "y": 610,
+     "w": 120,
+     "box": [
+      0,
+      0,
+      120,
+      300
+     ],
+     "draw": "<ellipse cx=\"60\" cy=\"150\" rx=\"58\" ry=\"150\" fill=\"none\" stroke=\"#ff2418\" stroke-width=\"8\" opacity=\".85\"/>",
+     "idle": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 1500,
+       "y": 610,
+       "s": 1,
+       "r": 0,
+       "o": 0
+      },
+      {
+       "t": 3.3200000000000003,
+       "x": 1420,
+       "y": 610,
+       "s": 1,
+       "r": 0,
+       "o": 0
+      },
+      {
+       "t": 3.4200000000000004,
+       "x": 1330,
+       "y": 610,
+       "s": 1,
+       "r": 0,
+       "o": 1
+      },
+      {
+       "t": 4.42,
+       "x": 640,
+       "y": 610,
+       "s": 1,
+       "r": 0,
+       "o": 1
+      },
+      {
+       "t": 4.92,
+       "x": 420,
+       "y": 610,
+       "s": 1,
+       "r": 0,
+       "o": 0
+      }
+     ]
+    },
+    {
+     "type": "svg",
+     "id": "rg2",
+     "x": 0,
+     "y": 610,
+     "w": 120,
+     "box": [
+      0,
+      0,
+      120,
+      300
+     ],
+     "draw": "<ellipse cx=\"60\" cy=\"150\" rx=\"58\" ry=\"150\" fill=\"none\" stroke=\"#ff2418\" stroke-width=\"8\" opacity=\".85\"/>",
+     "idle": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 1500,
+       "y": 610,
+       "s": 1,
+       "r": 0,
+       "o": 0
+      },
+      {
+       "t": 3.54,
+       "x": 1420,
+       "y": 610,
+       "s": 1,
+       "r": 0,
+       "o": 0
+      },
+      {
+       "t": 3.64,
+       "x": 1330,
+       "y": 610,
+       "s": 1,
+       "r": 0,
+       "o": 1
+      },
+      {
+       "t": 4.640000000000001,
+       "x": 640,
+       "y": 610,
+       "s": 1,
+       "r": 0,
+       "o": 1
+      },
+      {
+       "t": 5.140000000000001,
+       "x": 420,
+       "y": 610,
+       "s": 1,
+       "r": 0,
+       "o": 0
+      }
+     ]
+    },
+    {
+     "type": "svg",
+     "id": "rg3",
+     "x": 0,
+     "y": 610,
+     "w": 120,
+     "box": [
+      0,
+      0,
+      120,
+      300
+     ],
+     "draw": "<ellipse cx=\"60\" cy=\"150\" rx=\"58\" ry=\"150\" fill=\"none\" stroke=\"#ff2418\" stroke-width=\"8\" opacity=\".85\"/>",
+     "idle": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 1500,
+       "y": 610,
+       "s": 1,
+       "r": 0,
+       "o": 0
+      },
+      {
+       "t": 3.7600000000000002,
+       "x": 1420,
+       "y": 610,
+       "s": 1,
+       "r": 0,
+       "o": 0
+      },
+      {
+       "t": 3.8600000000000003,
+       "x": 1330,
+       "y": 610,
+       "s": 1,
+       "r": 0,
+       "o": 1
+      },
+      {
+       "t": 4.86,
+       "x": 640,
+       "y": 610,
+       "s": 1,
+       "r": 0,
+       "o": 1
+      },
+      {
+       "t": 5.36,
+       "x": 420,
+       "y": 610,
+       "s": 1,
+       "r": 0,
+       "o": 0
+      }
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "dominoes",
+     "id": "row",
+     "x": 930,
+     "y": 690,
+     "w": 200,
+     "n": 9,
+     "at": 3.35,
+     "step": 0.1,
+     "bright": [
+      {
+       "t": 0,
+       "o": 0.2
+      },
+      {
+       "t": 1.1,
+       "o": 0.4
+      },
+      {
+       "t": 1.6,
+       "o": 1
+      }
+     ],
+     "hits": [
+      {
+       "at": 3.4,
+       "px": 4
+      }
+     ],
+     "idle": 0
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "h1",
+     "s": 1.15,
+     "idle": {
+      "x": 8,
+      "y": 6,
+      "r": 4,
+      "rate": 1.6
+     },
+     "bright": [
+      {
+       "t": 0,
+       "o": 0.12
+      },
+      {
+       "t": 0.8,
+       "o": 0.18
+      },
+      {
+       "t": 1.2,
+       "o": 0.34
+      },
+      {
+       "t": 1.6,
+       "o": 1
+      }
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 330,
+       "y": 600,
+       "r": 16
+      },
+      {
+       "t": 0.9,
+       "x": 350,
+       "y": 600,
+       "r": 16
+      },
+      {
+       "t": 1.6,
+       "x": 340,
+       "y": 570,
+       "r": 30
+      },
+      {
+       "t": 2.4,
+       "x": 300,
+       "y": 600,
+       "r": 24
+      },
+      {
+       "t": 3.2,
+       "x": 380,
+       "y": 600,
+       "r": 16
+      },
+      {
+       "t": 3.9,
+       "x": 330,
+       "y": 610,
+       "r": 34
+      },
+      {
+       "t": 4.9,
+       "x": 360,
+       "y": 600,
+       "r": 18
+      }
+     ]
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "h2",
+     "s": 1.15,
+     "idle": {
+      "x": 8,
+      "y": 6,
+      "r": 4,
+      "rate": 1.6
+     },
+     "bright": [
+      {
+       "t": 0,
+       "o": 0.12
+      },
+      {
+       "t": 0.8,
+       "o": 0.18
+      },
+      {
+       "t": 1.2,
+       "o": 0.34
+      },
+      {
+       "t": 1.6,
+       "o": 1
+      }
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 680,
+       "y": 470,
+       "r": -4
+      },
+      {
+       "t": 0.9,
+       "x": 690,
+       "y": 460,
+       "r": -4
+      },
+      {
+       "t": 1.5,
+       "x": 730,
+       "y": 440,
+       "r": 6
+      },
+      {
+       "t": 2.3,
+       "x": 820,
+       "y": 270,
+       "r": 34
+      },
+      {
+       "t": 3.0,
+       "x": 790,
+       "y": 330,
+       "r": 14
+      },
+      {
+       "t": 3.7,
+       "x": 780,
+       "y": 470,
+       "r": -6
+      },
+      {
+       "t": 4.4,
+       "x": 840,
+       "y": 440,
+       "r": 14
+      },
+      {
+       "t": 4.9,
+       "x": 850,
+       "y": 430,
+       "r": 8
+      }
+     ]
+    },
+    {
+     "type": "label",
+     "text": "ماحي الكل",
+     "x": 640,
+     "y": 76,
+     "color": "#fa1a08",
+     "border": "#ff9a1c",
+     "size": 30,
+     "depth": 0,
+     "in": {
+      "type": "wide",
+      "at": 0.05,
+      "d": 0.4
+     },
+     "point": 1,
+     "ink": "#ffd9c0"
+    },
+    {
+     "type": "text",
+     "text": "إنذار كارثة ما تخلي أحد",
+     "x": 640,
+     "y": 126,
+     "size": 28,
+     "color": "#ff6a50",
+     "depth": 0,
+     "idle": 0,
+     "in": {
+      "type": "rise",
+      "at": 1.0,
+      "d": 0.35
+     }
+    },
+    {
+     "type": "text",
+     "text": "*من أسماء الناس للمرض",
+     "x": 1130,
+     "y": 34,
+     "size": 20,
+     "color": "#c01a24",
+     "depth": 0,
+     "idle": 0,
+     "leaves": 1,
+     "in": {
+      "type": "fade",
+      "at": -1,
+      "d": 0.2
+     }
+    },
+    {
+     "type": "shade",
+     "css": "radial-gradient(ellipse at 50% 50%, transparent 48%, #02010ac0 100%)",
+     "depth": 0
+    }
+   ],
+   "join": {
+    "type": "fade",
+    "d": 0.12
+   },
+   "world": "blood",
+   "before": 0
+  },
+  {
+   "id": "s06",
+   "sec": 3.86,
+   "lines": [],
+   "why": "third name: one small person under the whole face",
+   "layers": [
+    {
+     "type": "shade",
+     "depth": 0,
+     "css": "radial-gradient(ellipse 60% 70% at 50% 45%, #041a20 0%, #021016 55%, #01050a 100%)"
+    },
+    {
+     "type": "rig",
+     "rig": "villain",
+     "id": "v",
+     "idle": 0,
+     "bright": [
+      {
+       "t": 0,
+       "o": 0.1
+      },
+      {
+       "t": 0.7,
+       "o": 0.22
+      },
+      {
+       "t": 1.15,
+       "o": 1
+      }
+     ],
+     "do": [
+      {
+       "act": "roar",
+       "from": 1.0,
+       "to": 2.0
+      },
+      {
+       "act": "roar",
+       "from": 2.5,
+       "to": 3.7
+      }
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 640,
+       "y": 60,
+       "s": 1.72,
+       "r": 0
+      },
+      {
+       "t": 0.75,
+       "x": 640,
+       "y": 120,
+       "s": 1.72,
+       "r": 0
+      },
+      {
+       "t": 1.2,
+       "x": 640,
+       "y": 282,
+       "s": 1.56,
+       "r": 0
+      },
+      {
+       "t": 1.7,
+       "x": 636,
+       "y": 290,
+       "s": 1.56,
+       "r": 2
+      },
+      {
+       "t": 2.55,
+       "x": 606,
+       "y": 282,
+       "s": 1.58,
+       "r": -15
+      },
+      {
+       "t": 2.9,
+       "x": 612,
+       "y": 288,
+       "s": 1.58,
+       "r": -13
+      },
+      {
+       "t": 3.45,
+       "x": 690,
+       "y": 296,
+       "s": 1.56,
+       "r": 14
+      },
+      {
+       "t": 3.86,
+       "x": 684,
+       "y": 290,
+       "s": 1.56,
+       "r": 12
+      }
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "smokehills",
+     "w": 1280,
+     "id": "h2t",
+     "color": "#0c5c60",
+     "color2": "#03222b",
+     "soft": 8,
+     "puffs": [
+      [
+       40,
+       760,
+       0.85,
+       5,
+       0.95
+      ],
+      [
+       1250,
+       770,
+       0.9,
+       -5,
+       0.9
+      ]
+     ],
+     "x": 640,
+     "y": 360,
+     "idle": 0,
+     "change": "smoke takes the colour of its place"
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "h1",
+     "s": 1.5,
+     "idle": {
+      "x": 8,
+      "y": 6,
+      "r": 4,
+      "rate": 1.6
+     },
+     "filter": "drop-shadow(3px 0 0 #ff2414) drop-shadow(-1px -3px 0 #ff2414)",
+     "keys": [
+      {
+       "t": 0,
+       "x": -150,
+       "y": 700,
+       "r": 10
+      },
+      {
+       "t": 0.8,
+       "x": -100,
+       "y": 660,
+       "r": 10
+      },
+      {
+       "t": 1.3,
+       "x": 130,
+       "y": 640,
+       "r": 14
+      },
+      {
+       "t": 2.5,
+       "x": 150,
+       "y": 690,
+       "r": 20
+      },
+      {
+       "t": 3.4,
+       "x": 170,
+       "y": 640,
+       "r": 8
+      },
+      {
+       "t": 3.86,
+       "x": 166,
+       "y": 646,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "h2",
+     "s": 1.5,
+     "idle": {
+      "x": 8,
+      "y": 6,
+      "r": 4,
+      "rate": 1.6
+     },
+     "filter": "drop-shadow(3px 0 0 #ff2414) drop-shadow(-1px -3px 0 #ff2414)",
+     "keys": [
+      {
+       "t": 0,
+       "x": 1430,
+       "y": 700,
+       "r": -10
+      },
+      {
+       "t": 0.8,
+       "x": 1400,
+       "y": 660,
+       "r": -10
+      },
+      {
+       "t": 1.35,
+       "x": 1140,
+       "y": 630,
+       "r": -14
+      },
+      {
+       "t": 2.5,
+       "x": 1070,
+       "y": 660,
+       "r": -6
+      },
+      {
+       "t": 3.4,
+       "x": 1040,
+       "y": 650,
+       "r": -20
+      },
+      {
+       "t": 3.86,
+       "x": 1046,
+       "y": 650,
+       "r": -18
+      }
+     ]
+    },
+    {
+     "type": "svg",
+     "id": "hl",
+     "x": 640,
+     "y": 744,
+     "w": 420,
+     "box": [
+      0,
+      0,
+      420,
+      120
+     ],
+     "draw": "<path d=\"M0,120 L190,22 Q210,14 230,22 L420,120Z\" fill=\"#c8401c\"/><path d=\"M190,22 Q210,14 230,22 L420,120 H260Z\" fill=\"#8a2414\"/>",
+     "idle": 0
+    },
+    {
+     "type": "object",
+     "kind": "folk",
+     "id": "me",
+     "v": "back",
+     "x": 640,
+     "y": 628,
+     "w": 112,
+     "fear": [
+      [
+       1.0,
+       0
+      ],
+      [
+       1.5,
+       1
+      ],
+      [
+       2.2,
+       0.6
+      ],
+      [
+       2.6,
+       1
+      ],
+      [
+       3.4,
+       0.7
+      ]
+     ],
+     "idle": 0
+    },
+    {
+     "type": "label",
+     "text": "المرعب",
+     "x": 640,
+     "y": 62,
+     "color": "#fa1a08",
+     "border": "#ff9a1c",
+     "size": 30,
+     "depth": 0,
+     "in": {
+      "type": "wide",
+      "at": 0.05,
+      "d": 0.4
+     },
+     "point": 1,
+     "ink": "#ffd9c0"
+    },
+    {
+     "type": "text",
+     "text": "اللي يزرع الخوف بكل بيت",
+     "x": 640,
+     "y": 112,
+     "size": 28,
+     "color": "#ff6a50",
+     "depth": 0,
+     "idle": 0,
+     "in": {
+      "type": "rise",
+      "at": 0.95,
+      "d": 0.35
+     }
+    },
+    {
+     "type": "text",
+     "text": "*من أسماء الناس للمرض",
+     "x": 1130,
+     "y": 34,
+     "size": 20,
+     "color": "#c01a24",
+     "depth": 0,
+     "idle": 0,
+     "leaves": 1,
+     "in": {
+      "type": "fade",
+      "at": -1,
+      "d": 0.2
+     }
+    },
+    {
+     "type": "shade",
+     "css": "radial-gradient(ellipse at 50% 50%, transparent 48%, #02010ac0 100%)",
+     "depth": 0
+    }
+   ],
+   "join": {
+    "type": "cut",
+    "d": 0
+   },
+   "world": "void",
+   "before": 0
+  },
+  {
+   "id": "s07",
+   "sec": 5.2,
+   "lines": [],
+   "why": "the real name wakes up in the dark",
+   "layers": [
+    {
+     "type": "shade",
+     "depth": 0,
+     "css": "radial-gradient(ellipse 70% 80% at 50% 48%, #04303a 0%, #021820 60%, #01050e 100%)"
+    },
+    {
+     "type": "glow",
+     "x": 640,
+     "y": 350,
+     "w": 860,
+     "color": "#ff0a1a",
+     "idle": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 640,
+       "y": 350,
+       "s": 0.6,
+       "r": 0,
+       "o": 0
+      },
+      {
+       "t": 2.0,
+       "x": 640,
+       "y": 350,
+       "s": 0.6,
+       "r": 0,
+       "o": 0
+      },
+      {
+       "t": 2.5,
+       "x": 640,
+       "y": 350,
+       "s": 0.9,
+       "r": 0,
+       "o": 0.45
+      },
+      {
+       "t": 3.1,
+       "x": 640,
+       "y": 350,
+       "s": 1.05,
+       "r": 0,
+       "o": 1
+      },
+      {
+       "t": 3.6,
+       "x": 640,
+       "y": 350,
+       "s": 1,
+       "r": 0,
+       "o": 0.9
+      }
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "smokehills",
+     "w": 1280,
+     "id": "hh",
+     "color": "#0c5c60",
+     "color2": "#03222b",
+     "soft": 9,
+     "puffs": [
+      [
+       90,
+       30,
+       0.85,
+       -9,
+       1
+      ],
+      [
+       1160,
+       40,
+       0.95,
+       10,
+       1
+      ],
+      [
+       70,
+       620,
+       1.05,
+       -8,
+       1
+      ],
+      [
+       1200,
+       680,
+       1.05,
+       9,
+       1
+      ]
+     ],
+     "x": 640,
+     "y": 360,
+     "idle": 0,
+     "change": "smoke takes the colour of its place"
+    },
+    {
+     "type": "object",
+     "kind": "virus",
+     "id": "v0",
+     "w": 368,
+     "n": 13,
+     "color": "#5a1ea8",
+     "tip": "#e0142c",
+     "turn": 5,
+     "mood": "none",
+     "keys": [
+      {
+       "t": 0,
+       "x": 640,
+       "y": 342,
+       "s": 1
+      },
+      {
+       "t": 2.4,
+       "x": 638,
+       "y": 336,
+       "s": 0.98
+      },
+      {
+       "t": 3.0,
+       "x": 640,
+       "y": 346,
+       "s": 1.04
+      }
+     ],
+     "bright": [
+      {
+       "t": 0,
+       "o": 0.3
+      },
+      {
+       "t": 1.9,
+       "o": 0.34
+      },
+      {
+       "t": 2.6,
+       "o": 0.7
+      },
+      {
+       "t": 2.9,
+       "o": 0.8
+      }
+     ],
+     "out": {
+      "type": "fade",
+      "at": 2.75,
+      "d": 0.2
+     },
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "object",
+     "kind": "virus",
+     "id": "v1",
+     "w": 368,
+     "n": 13,
+     "color": "#5a1ea8",
+     "tip": "#e0142c",
+     "turn": 5,
+     "keys": [
+      {
+       "t": 0,
+       "x": 640,
+       "y": 344,
+       "s": 1.02
+      },
+      {
+       "t": 2.7,
+       "x": 640,
+       "y": 344,
+       "s": 1.02
+      },
+      {
+       "t": 3.0,
+       "x": 640,
+       "y": 346,
+       "s": 1.16
+      },
+      {
+       "t": 3.3,
+       "x": 640,
+       "y": 344,
+       "s": 1.02
+      },
+      {
+       "t": 4.5,
+       "x": 640,
+       "y": 346,
+       "s": 1.0
+      },
+      {
+       "t": 4.95,
+       "x": 640,
+       "y": 340,
+       "s": 1.5
+      },
+      {
+       "t": 5.35,
+       "x": 650,
+       "y": 330,
+       "s": 3.6
+      }
+     ],
+     "in": {
+      "type": "fade",
+      "at": 2.7,
+      "d": 0.2
+     },
+     "hits": [
+      {
+       "at": 2.85,
+       "px": 9
+      }
+     ],
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "label",
+     "text": "الفيروس",
+     "x": 640,
+     "y": 618,
+     "color": "#fa1a08",
+     "border": "#ff9a1c",
+     "size": 30,
+     "depth": 0,
+     "in": {
+      "type": "wide",
+      "at": 2.85,
+      "d": 0.4
+     },
+     "point": 1,
+     "ink": "#ffd9c0"
+    },
+    {
+     "type": "text",
+     "text": "يدخل ساكت",
+     "x": 640,
+     "y": 668,
+     "size": 27,
+     "color": "#e8203a",
+     "depth": 0,
+     "idle": 0,
+     "in": {
+      "type": "rise",
+      "at": 3.5,
+      "d": 0.35
+     }
+    },
+    {
+     "type": "shade",
+     "css": "radial-gradient(ellipse at 50% 50%, transparent 48%, #02010ac0 100%)",
+     "depth": 0
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "s": 1
+    },
+    {
+     "t": 1.9,
+     "s": 1.02,
+     "e": "lin"
+    },
+    {
+     "t": 2.9,
+     "s": 1.1
+    },
+    {
+     "t": 4.6,
+     "s": 1.06,
+     "e": "lin"
+    }
+   ],
+   "shakes": [
+    {
+     "at": 2.85,
+     "px": 8
+    }
+   ],
+   "join": {
+    "type": "cut",
+    "d": 0
+   },
+   "world": "void",
+   "before": 0
+  },
+  {
+   "id": "s08",
+   "sec": 5.77,
+   "lines": [],
+   "why": "a known face makes the world look, one word stays",
+   "layers": [
+    {
+     "type": "shade",
+     "depth": 0,
+     "css": "radial-gradient(ellipse 75% 85% at 52% 50%, #0a3440 0%, #061a30 55%, #040a1c 100%)"
+    },
+    {
+     "type": "glow",
+     "x": 760,
+     "y": 400,
+     "w": 1100,
+     "color": "#1c30c0a0",
+     "idle": 0,
+     "in": {
+      "type": "fade",
+      "at": 2.9,
+      "d": 0.5
+     }
+    },
+    {
+     "type": "object",
+     "kind": "paper",
+     "id": "np",
+     "w": 212,
+     "keys": [
+      {
+       "t": 0,
+       "x": 810,
+       "y": 420,
+       "s": 0.96,
+       "r": 13
+      },
+      {
+       "t": 2.75,
+       "x": 800,
+       "y": 414,
+       "s": 0.98,
+       "r": 12.4
+      },
+      {
+       "t": 3.15,
+       "x": 730,
+       "y": 500,
+       "s": 1.42,
+       "r": 9
+      },
+      {
+       "t": 3.45,
+       "x": 722,
+       "y": 470,
+       "s": 1.7,
+       "r": 8
+      }
+     ],
+     "out": {
+      "type": "fade",
+      "at": 3.05,
+      "d": 0.3
+     },
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "object",
+     "kind": "singer",
+     "id": "ph",
+     "bust": 1,
+     "w": 176,
+     "filter": "grayscale(1) contrast(1.05)",
+     "keys": [
+      {
+       "t": 0,
+       "x": 896,
+       "y": 470,
+       "s": 0.92,
+       "r": 13
+      },
+      {
+       "t": 2.75,
+       "x": 888,
+       "y": 464,
+       "s": 0.94,
+       "r": 12.4
+      },
+      {
+       "t": 3.15,
+       "x": 850,
+       "y": 560,
+       "s": 1.36,
+       "r": 9
+      },
+      {
+       "t": 3.45,
+       "x": 860,
+       "y": 560,
+       "s": 1.6,
+       "r": 8
+      }
+     ],
+     "out": {
+      "type": "fade",
+      "at": 3.05,
+      "d": 0.3
+     },
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "object",
+     "kind": "mobile",
+     "id": "mb",
+     "w": 370,
+     "actor": [
+      -4,
+      66,
+      0.74
+     ],
+     "x": 724,
+     "y": 440,
+     "r": 8,
+     "keys": [
+      {
+       "t": 0,
+       "x": 724,
+       "y": 470,
+       "s": 0.9,
+       "r": 8
+      },
+      {
+       "t": 3.0,
+       "x": 724,
+       "y": 470,
+       "s": 0.9,
+       "r": 8
+      },
+      {
+       "t": 3.5,
+       "x": 724,
+       "y": 440,
+       "s": 1,
+       "r": 8
+      },
+      {
+       "t": 5.7,
+       "x": 716,
+       "y": 446,
+       "s": 1.01,
+       "r": 7
+      }
+     ],
+     "in": {
+      "type": "fade",
+      "at": 3.0,
+      "d": 0.35
+     },
+     "idle": 0
+    },
+    {
+     "type": "object",
+     "kind": "thumb",
+     "id": "th",
+     "w": 230,
+     "keys": [
+      {
+       "t": 0,
+       "x": 1010,
+       "y": 480,
+       "s": 0.82,
+       "r": -6
+      },
+      {
+       "t": 2.75,
+       "x": 1004,
+       "y": 470,
+       "s": 0.82,
+       "r": -6
+      },
+      {
+       "t": 3.2,
+       "x": 940,
+       "y": 610,
+       "s": 1.0,
+       "r": -8
+      },
+      {
+       "t": 3.6,
+       "x": 960,
+       "y": 560,
+       "s": 1.18,
+       "r": -10
+      },
+      {
+       "t": 4.6,
+       "x": 966,
+       "y": 572,
+       "s": 1.18,
+       "r": -7
+      },
+      {
+       "t": 5.7,
+       "x": 958,
+       "y": 560,
+       "s": 1.18,
+       "r": -10
+      }
+     ],
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "svg",
+     "id": "bl",
+     "x": 0,
+     "y": 360,
+     "w": 140,
+     "box": [
+      0,
+      0,
+      140,
+      760
+     ],
+     "draw": "<rect width=\"140\" height=\"760\" fill=\"#e00a1c\"/>",
+     "idle": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 60,
+       "y": 360
+      },
+      {
+       "t": 0.45,
+       "x": 40,
+       "y": 360
+      },
+      {
+       "t": 0.9,
+       "x": -90,
+       "y": 360
+      }
+     ]
+    },
+    {
+     "type": "svg",
+     "id": "bR",
+     "x": 0,
+     "y": 360,
+     "w": 140,
+     "box": [
+      0,
+      0,
+      140,
+      760
+     ],
+     "draw": "<rect width=\"140\" height=\"760\" fill=\"#e00a1c\"/>",
+     "idle": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 1220,
+       "y": 360
+      },
+      {
+       "t": 0.45,
+       "x": 1250,
+       "y": 360
+      },
+      {
+       "t": 0.9,
+       "x": 1370,
+       "y": 360
+      }
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "scrap",
+     "id": "c1",
+     "x": 650,
+     "y": 92,
+     "wide": 740,
+     "high": 152,
+     "size": 58,
+     "ink": "#4a1238",
+     "hot": "المرض",
+     "lines": [
+      "مغني الملايين يعلن",
+      [
+       "المرض",
+       "صار بيّه"
+      ]
+     ],
+     "paperOut": 2.68,
+     "keys": [
+      {
+       "t": 0,
+       "x": 650,
+       "y": 92,
+       "s": 1,
+       "r": -1
+      },
+      {
+       "t": 2.8,
+       "x": 652,
+       "y": 88,
+       "s": 1,
+       "r": 0
+      }
+     ],
+     "in": {
+      "type": "drop",
+      "at": -0.1,
+      "d": 0.3
+     },
+     "w": 200,
+     "idle": 0
+    },
+    {
+     "type": "object",
+     "kind": "scrap",
+     "id": "c2",
+     "x": 276,
+     "y": 376,
+     "wide": 480,
+     "high": 230,
+     "size": 56,
+     "ink": "#4a1238",
+     "hot": "المرض",
+     "lines": [
+      "نجم المسرح",
+      "يرحل بعد",
+      [
+       "بيان",
+       "المرض"
+      ]
+     ],
+     "paperOut": 2.76,
+     "keys": [
+      {
+       "t": 0,
+       "x": 270,
+       "y": 376,
+       "s": 1,
+       "r": 1
+      },
+      {
+       "t": 2.8,
+       "x": 276,
+       "y": 374,
+       "s": 1,
+       "r": 0
+      }
+     ],
+     "in": {
+      "type": "left",
+      "at": -0.1,
+      "d": 0.35
+     },
+     "w": 200,
+     "idle": 0
+    },
+    {
+     "type": "object",
+     "kind": "scrap",
+     "id": "c3",
+     "x": 770,
+     "y": 652,
+     "wide": 800,
+     "high": 124,
+     "size": 58,
+     "ink": "#4a1238",
+     "hot": "المرض",
+     "lines": [
+      [
+       "المرض",
+       "يطفي صوت المسرح"
+      ]
+     ],
+     "paperOut": 2.84,
+     "keys": [
+      {
+       "t": 0,
+       "x": 782,
+       "y": 652,
+       "s": 1,
+       "r": 0.6
+      },
+      {
+       "t": 2.8,
+       "x": 776,
+       "y": 654,
+       "s": 1,
+       "r": 0
+      }
+     ],
+     "in": {
+      "type": "up",
+      "at": -0.1,
+      "d": 0.35
+     },
+     "w": 200,
+     "idle": 0
+    },
+    {
+     "type": "shade",
+     "css": "radial-gradient(ellipse at 50% 50%, transparent 48%, #02010ac0 100%)",
+     "depth": 0
+    }
+   ],
+   "join": {
+    "type": "through",
+    "d": 0.4
+   },
+   "world": "night",
+   "before": 0
+  },
+  {
+   "id": "s09",
+   "sec": 3.77,
+   "lines": [],
+   "why": "and then we swipe on",
+   "layers": [
+    {
+     "type": "shade",
+     "depth": 0,
+     "css": "radial-gradient(ellipse 60% 80% at 58% 48%, #10246a 0%, #0a1236 45%, #04081a 100%)"
+    },
+    {
+     "type": "svg",
+     "id": "sh",
+     "x": 980,
+     "y": 300,
+     "w": 900,
+     "box": [
+      0,
+      0,
+      900,
+      900
+     ],
+     "draw": "<path d=\"M240,-60 L520,300 L880,240 L900,900 H0Z\" fill=\"#0a0626\" opacity=\".55\"/>",
+     "idle": 0,
+     "depth": 0.5
+    },
+    {
+     "type": "glow",
+     "x": 830,
+     "y": 440,
+     "w": 760,
+     "color": "#2a4cff66",
+     "idle": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 830,
+       "y": 440,
+       "s": 1,
+       "r": 0,
+       "o": 1
+      },
+      {
+       "t": 2.2,
+       "x": 830,
+       "y": 440,
+       "s": 1,
+       "r": 0,
+       "o": 1
+      },
+      {
+       "t": 2.5,
+       "x": 830,
+       "y": 440,
+       "s": 1,
+       "r": 0,
+       "o": 0.0
+      }
+     ]
+    },
+    {
+     "type": "glow",
+     "x": 830,
+     "y": 440,
+     "w": 760,
+     "color": "#1fe0c866",
+     "idle": 0,
+     "in": {
+      "type": "fade",
+      "at": 2.3,
+      "d": 0.4
+     }
+    },
+    {
+     "type": "svg",
+     "id": "fg0",
+     "x": 0,
+     "y": 0,
+     "w": 130,
+     "box": [
+      0,
+      0,
+      130,
+      60
+     ],
+     "draw": "<rect x=\"4\" y=\"6\" width=\"122\" height=\"50\" rx=\"25\" fill=\"#a83c50\"/><rect x=\"4\" y=\"6\" width=\"122\" height=\"22\" rx=\"11\" fill=\"#c4505c\"/>",
+     "idle": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 960,
+       "y": 520,
+       "s": 1,
+       "r": -24
+      },
+      {
+       "t": 2.1,
+       "x": 966,
+       "y": 510,
+       "s": 1,
+       "r": -24
+      },
+      {
+       "t": 2.5,
+       "x": 962,
+       "y": 530,
+       "s": 1,
+       "r": -24
+      },
+      {
+       "t": 3.7,
+       "x": 956,
+       "y": 540,
+       "s": 1,
+       "r": -24
+      }
+     ]
+    },
+    {
+     "type": "svg",
+     "id": "fg1",
+     "x": 0,
+     "y": 0,
+     "w": 130,
+     "box": [
+      0,
+      0,
+      130,
+      60
+     ],
+     "draw": "<rect x=\"4\" y=\"6\" width=\"122\" height=\"50\" rx=\"25\" fill=\"#a83c50\"/><rect x=\"4\" y=\"6\" width=\"122\" height=\"22\" rx=\"11\" fill=\"#c4505c\"/>",
+     "idle": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 963,
+       "y": 568,
+       "s": 1,
+       "r": -24
+      },
+      {
+       "t": 2.1,
+       "x": 969,
+       "y": 558,
+       "s": 1,
+       "r": -24
+      },
+      {
+       "t": 2.5,
+       "x": 965,
+       "y": 578,
+       "s": 1,
+       "r": -24
+      },
+      {
+       "t": 3.7,
+       "x": 959,
+       "y": 588,
+       "s": 1,
+       "r": -24
+      }
+     ]
+    },
+    {
+     "type": "svg",
+     "id": "fg2",
+     "x": 0,
+     "y": 0,
+     "w": 130,
+     "box": [
+      0,
+      0,
+      130,
+      60
+     ],
+     "draw": "<rect x=\"4\" y=\"6\" width=\"122\" height=\"50\" rx=\"25\" fill=\"#a83c50\"/><rect x=\"4\" y=\"6\" width=\"122\" height=\"22\" rx=\"11\" fill=\"#c4505c\"/>",
+     "idle": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 960,
+       "y": 616,
+       "s": 1,
+       "r": -24
+      },
+      {
+       "t": 2.1,
+       "x": 966,
+       "y": 606,
+       "s": 1,
+       "r": -24
+      },
+      {
+       "t": 2.5,
+       "x": 962,
+       "y": 626,
+       "s": 1,
+       "r": -24
+      },
+      {
+       "t": 3.7,
+       "x": 956,
+       "y": 636,
+       "s": 1,
+       "r": -24
+      }
+     ]
+    },
+    {
+     "type": "svg",
+     "id": "fg3",
+     "x": 0,
+     "y": 0,
+     "w": 130,
+     "box": [
+      0,
+      0,
+      130,
+      60
+     ],
+     "draw": "<rect x=\"4\" y=\"6\" width=\"122\" height=\"50\" rx=\"25\" fill=\"#a83c50\"/><rect x=\"4\" y=\"6\" width=\"122\" height=\"22\" rx=\"11\" fill=\"#c4505c\"/>",
+     "idle": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 951,
+       "y": 664,
+       "s": 1,
+       "r": -24
+      },
+      {
+       "t": 2.1,
+       "x": 957,
+       "y": 654,
+       "s": 1,
+       "r": -24
+      },
+      {
+       "t": 2.5,
+       "x": 953,
+       "y": 674,
+       "s": 1,
+       "r": -24
+      },
+      {
+       "t": 3.7,
+       "x": 947,
+       "y": 684,
+       "s": 1,
+       "r": -24
+      }
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "mobile",
+     "id": "mb",
+     "w": 232,
+     "actor": [
+      0,
+      24,
+      0.94
+     ],
+     "swipeAt": 1.95,
+     "joke": [
+      "وين صار",
+      "العشا؟"
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 800,
+       "y": 452,
+       "s": 1,
+       "r": 28
+      },
+      {
+       "t": 1.6,
+       "x": 806,
+       "y": 440,
+       "s": 1,
+       "r": 27
+      },
+      {
+       "t": 2.1,
+       "x": 806,
+       "y": 440,
+       "s": 1,
+       "r": 28.5
+      },
+      {
+       "t": 2.45,
+       "x": 812,
+       "y": 456,
+       "s": 1,
+       "r": 26.5
+      },
+      {
+       "t": 3.45,
+       "x": 806,
+       "y": 466,
+       "s": 1,
+       "r": 27
+      },
+      {
+       "t": 3.77,
+       "x": 980,
+       "y": 490,
+       "s": 1,
+       "r": 23
+      }
+     ],
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "object",
+     "kind": "thumb",
+     "id": "th",
+     "w": 140,
+     "keys": [
+      {
+       "t": 0,
+       "x": 922,
+       "y": 566,
+       "s": 1,
+       "r": -4
+      },
+      {
+       "t": 1.7,
+       "x": 928,
+       "y": 556,
+       "s": 1,
+       "r": -4
+      },
+      {
+       "t": 1.9,
+       "x": 926,
+       "y": 590,
+       "s": 1,
+       "r": -8
+      },
+      {
+       "t": 2.12,
+       "x": 912,
+       "y": 486,
+       "s": 1,
+       "r": -2
+      },
+      {
+       "t": 2.7,
+       "x": 932,
+       "y": 570,
+       "s": 1,
+       "r": -5
+      },
+      {
+       "t": 3.45,
+       "x": 926,
+       "y": 578,
+       "s": 1,
+       "r": -4
+      },
+      {
+       "t": 3.77,
+       "x": 1100,
+       "y": 600,
+       "s": 1,
+       "r": -6
+      }
+     ],
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "object",
+     "kind": "boy",
+     "w": 1280,
+     "id": "boy",
+     "keys": [
+      {
+       "t": 0,
+       "x": 640,
+       "y": 360,
+       "e": "away"
+      },
+      {
+       "t": 3.45,
+       "x": 640,
+       "y": 360,
+       "e": "away"
+      },
+      {
+       "t": 3.77,
+       "x": 520,
+       "y": 364,
+       "e": "away"
+      }
+     ],
+     "bob": [
+      [
+       0,
+       70
+      ],
+      [
+       0.9,
+       0
+      ],
+      [
+       1.9,
+       4
+      ],
+      [
+       2.3,
+       16
+      ],
+      [
+       3.0,
+       4
+      ],
+      [
+       3.7,
+       10
+      ]
+     ],
+     "blinks": [
+      2.3,
+      2.55
+     ],
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "shade",
+     "css": "radial-gradient(ellipse at 50% 50%, transparent 48%, #02010ac0 100%)",
+     "depth": 0
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "s": 1.03,
+     "r": -1.5
+    },
+    {
+     "t": 3.77,
+     "s": 1,
+     "r": 1,
+     "e": "lin"
+    }
+   ],
+   "join": {
+    "type": "cut",
+    "d": 0
+   },
+   "world": "night",
+   "before": 0
+  },
+  {
+   "id": "s10",
+   "sec": 8.63,
+   "lines": [],
+   "why": "up, a peak, down - and hands that take the line back",
+   "layers": [
+    {
+     "type": "shade",
+     "depth": 0,
+     "css": "radial-gradient(ellipse 60% 70% at 50% 45%, #0a0a1e 0%, #050812 55%, #010205 100%)"
+    },
+    {
+     "type": "object",
+     "kind": "smokehills",
+     "w": 1280,
+     "id": "hb",
+     "color": "#0c5c60",
+     "color2": "#03222b",
+     "soft": 10,
+     "puffs": [
+      [
+       160,
+       640,
+       1.2,
+       2,
+       0.22
+      ],
+      [
+       1130,
+       650,
+       1.2,
+       -2,
+       0.2
+      ]
+     ],
+     "x": 640,
+     "y": 360,
+     "idle": 0,
+     "change": "smoke takes the colour of its place"
+    },
+    {
+     "type": "rig",
+     "rig": "villain",
+     "id": "v",
+     "idle": 0,
+     "bright": [
+      {
+       "t": 0,
+       "o": 0.0
+      },
+      {
+       "t": 5.0,
+       "o": 0.05
+      },
+      {
+       "t": 5.5,
+       "o": 0.35
+      },
+      {
+       "t": 5.95,
+       "o": 1
+      },
+      {
+       "t": 8.63,
+       "o": 1
+      }
+     ],
+     "do": [
+      {
+       "act": "roar",
+       "from": 5.6,
+       "to": 6.6
+      },
+      {
+       "act": "roar",
+       "from": 7.4,
+       "to": 8.0
+      },
+      {
+       "act": "sleep",
+       "from": 8.1,
+       "to": 8.7
+      }
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 700,
+       "y": 150,
+       "s": 1.7,
+       "r": 0
+      },
+      {
+       "t": 5.0,
+       "x": 760,
+       "y": 130,
+       "s": 1.7,
+       "r": 8
+      },
+      {
+       "t": 5.9,
+       "x": 752,
+       "y": 190,
+       "s": 1.72,
+       "r": 13
+      },
+      {
+       "t": 6.5,
+       "x": 700,
+       "y": 170,
+       "s": 1.72,
+       "r": 3
+      },
+      {
+       "t": 7.2,
+       "x": 652,
+       "y": 190,
+       "s": 1.72,
+       "r": -3
+      },
+      {
+       "t": 7.7,
+       "x": 670,
+       "y": 180,
+       "s": 1.72,
+       "r": 2
+      },
+      {
+       "t": 8.2,
+       "x": 720,
+       "y": 236,
+       "s": 1.74,
+       "r": 13
+      },
+      {
+       "t": 8.63,
+       "x": 724,
+       "y": 230,
+       "s": 1.74,
+       "r": 14
+      }
+     ],
+     "in": {
+      "type": "fade",
+      "at": 5.0,
+      "d": 0.6
+     }
+    },
+    {
+     "type": "object",
+     "kind": "deathcurve",
+     "w": 1280,
+     "id": "dc",
+     "drawAt": 0.35,
+     "drawD": 2.2,
+     "pts": [
+      [
+       1980,
+       0.05
+      ],
+      [
+       1985,
+       0.12
+      ],
+      [
+       1990,
+       0.35
+      ],
+      [
+       1995,
+       0.95
+      ],
+      [
+       2000,
+       1.5
+      ],
+      [
+       2002.6,
+       1.68
+      ],
+      [
+       2006,
+       1.55
+      ],
+      [
+       2012,
+       1.12
+      ],
+      [
+       2018,
+       0.92
+      ],
+      [
+       2025,
+       0.8
+      ]
+     ],
+     "peak": [
+      2002.6,
+      1.68,
+      2.2,
+      "حوالي ١٫٧ مليون"
+     ],
+     "years": [
+      1930,
+      1940,
+      1950,
+      1960,
+      1970,
+      1980,
+      1990,
+      2000,
+      2010,
+      2020
+     ],
+     "unit": [
+      "وفيات بالسنة",
+      "(بالملايين)"
+     ],
+     "slideAt": 4.95,
+     "slide": [
+      [
+       4.9,
+       0
+      ],
+      [
+       6.0,
+       230
+      ],
+      [
+       7.2,
+       575
+      ],
+      [
+       8.63,
+       800
+      ]
+     ],
+     "pull": [
+      [
+       5.7,
+       0
+      ],
+      [
+       6.2,
+       60
+      ],
+      [
+       7.3,
+       -50
+      ],
+      [
+       8.0,
+       20
+      ],
+      [
+       8.63,
+       0
+      ]
+     ],
+     "pullX": 640,
+     "out": {
+      "type": "fade",
+      "at": 8.0,
+      "d": 0.5
+     },
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "label",
+     "text": "الوفيات بالعالم",
+     "x": 640,
+     "y": 98,
+     "color": "#b0084c",
+     "border": "#e0206a",
+     "size": 30,
+     "depth": 0,
+     "in": {
+      "type": "wide",
+      "at": 0.15,
+      "d": 0.4
+     },
+     "out": {
+      "type": "wide",
+      "at": 4.9,
+      "d": 0.35
+     }
+    },
+    {
+     "type": "label",
+     "text": "أرقام الفيديو الأصلي",
+     "x": 1140,
+     "y": 693,
+     "color": "#5a10c8",
+     "border": "#5a10c8",
+     "size": 17,
+     "depth": 0,
+     "in": {
+      "type": "wide",
+      "at": 0.4,
+      "d": 0.4
+     },
+     "out": {
+      "type": "wide",
+      "at": 4.9,
+      "d": 0.3
+     }
+    },
+    {
+     "type": "object",
+     "kind": "smokehills",
+     "w": 1280,
+     "id": "hf",
+     "color": "#0c5c60",
+     "color2": "#03222b",
+     "soft": 9,
+     "puffs": [
+      [
+       60,
+       720,
+       0.95,
+       8,
+       0.8
+      ],
+      [
+       1230,
+       730,
+       0.9,
+       -5,
+       0.6
+      ]
+     ],
+     "in": {
+      "type": "fade",
+      "at": 5.3,
+      "d": 0.8
+     },
+     "x": 640,
+     "y": 360,
+     "idle": 0,
+     "change": "smoke takes the colour of its place"
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "h1",
+     "s": 1.6,
+     "idle": {
+      "x": 8,
+      "y": 6,
+      "r": 4,
+      "rate": 1.6
+     },
+     "filter": "drop-shadow(3px 0 0 #ff2414) drop-shadow(-1px -3px 0 #ff2414)",
+     "keys": [
+      {
+       "t": 0,
+       "x": 1500,
+       "y": 560,
+       "r": -10
+      },
+      {
+       "t": 4.8,
+       "x": 1500,
+       "y": 560,
+       "r": -10
+      },
+      {
+       "t": 5.25,
+       "x": 1150,
+       "y": 520,
+       "r": -16
+      },
+      {
+       "t": 5.75,
+       "x": 560,
+       "y": 470,
+       "r": 6
+      },
+      {
+       "t": 6.1,
+       "x": 540,
+       "y": 450,
+       "r": 14
+      },
+      {
+       "t": 6.7,
+       "x": 470,
+       "y": 480,
+       "r": 4
+      },
+      {
+       "t": 7.2,
+       "x": 400,
+       "y": 470,
+       "r": 12
+      },
+      {
+       "t": 7.7,
+       "x": 360,
+       "y": 520,
+       "r": 4
+      },
+      {
+       "t": 8.2,
+       "x": 250,
+       "y": 620,
+       "r": -10
+      },
+      {
+       "t": 8.63,
+       "x": 230,
+       "y": 650,
+       "r": -14
+      }
+     ]
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "h2",
+     "s": 1.6,
+     "idle": {
+      "x": 8,
+      "y": 6,
+      "r": 4,
+      "rate": 1.6
+     },
+     "filter": "drop-shadow(3px 0 0 #ff2414) drop-shadow(-1px -3px 0 #ff2414)",
+     "keys": [
+      {
+       "t": 0,
+       "x": 1560,
+       "y": 660,
+       "r": -6
+      },
+      {
+       "t": 4.9,
+       "x": 1560,
+       "y": 660,
+       "r": -6
+      },
+      {
+       "t": 5.4,
+       "x": 1230,
+       "y": 640,
+       "r": -12
+      },
+      {
+       "t": 5.9,
+       "x": 960,
+       "y": 460,
+       "r": -10
+      },
+      {
+       "t": 6.4,
+       "x": 920,
+       "y": 440,
+       "r": -18
+      },
+      {
+       "t": 7.0,
+       "x": 860,
+       "y": 470,
+       "r": -8
+      },
+      {
+       "t": 7.5,
+       "x": 870,
+       "y": 450,
+       "r": -16
+      },
+      {
+       "t": 8.0,
+       "x": 960,
+       "y": 540,
+       "r": -6
+      },
+      {
+       "t": 8.63,
+       "x": 1080,
+       "y": 640,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "type": "shade",
+     "depth": 0,
+     "css": "radial-gradient(ellipse 60% 80% at 58% 48%, #10246a 0%, #0a1236 45%, #04081a 100%)",
+     "keys": [
+      {
+       "t": 0,
+       "x": 640,
+       "y": 360,
+       "s": 1,
+       "r": 0,
+       "o": 1
+      },
+      {
+       "t": 0.55,
+       "x": 640,
+       "y": 360,
+       "s": 1,
+       "r": 0,
+       "o": 0
+      }
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "boy",
+     "w": 1280,
+     "id": "boy2",
+     "depth": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 520,
+       "y": 364
+      },
+      {
+       "t": 0.2,
+       "x": 240,
+       "y": 374
+      },
+      {
+       "t": 0.55,
+       "x": -420,
+       "y": 390
+      }
+     ],
+     "out": {
+      "type": "cut",
+      "at": 0.55,
+      "d": 0.01
+     },
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "object",
+     "kind": "mobile",
+     "id": "mb2",
+     "w": 232,
+     "depth": 0,
+     "swipeAt": -1,
+     "joke": [
+      "وين صار",
+      "العشا؟"
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 980,
+       "y": 490,
+       "s": 1,
+       "r": 23
+      },
+      {
+       "t": 0.2,
+       "x": 1280,
+       "y": 540,
+       "s": 1,
+       "r": 20
+      },
+      {
+       "t": 0.45,
+       "x": 1640,
+       "y": 560,
+       "s": 1,
+       "r": 18
+      }
+     ],
+     "out": {
+      "type": "cut",
+      "at": 0.5,
+      "d": 0.01
+     },
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "shade",
+     "css": "radial-gradient(ellipse at 50% 50%, transparent 48%, #02010ac0 100%)",
+     "depth": 0
+    }
+   ],
+   "join": {
+    "type": "cut",
+    "d": 0
+   },
+   "world": "void",
+   "before": 0
+  },
+  {
+   "id": "s11",
+   "sec": 3.27,
+   "lines": [],
+   "why": "it plays with one of us",
+   "layers": [
+    {
+     "type": "shade",
+     "depth": 0,
+     "css": "radial-gradient(ellipse 60% 70% at 50% 60%, #04161c 0%, #010608 60%, #000 100%)"
+    },
+    {
+     "type": "rig",
+     "rig": "villain",
+     "id": "v",
+     "idle": 0,
+     "bright": [
+      {
+       "t": 0,
+       "o": 0.7
+      },
+      {
+       "t": 0.6,
+       "o": 0.62
+      },
+      {
+       "t": 3.3,
+       "o": 0.62
+      }
+     ],
+     "do": [
+      {
+       "act": "roar",
+       "from": 1.0,
+       "to": 2.1
+      }
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 640,
+       "y": 250,
+       "s": 2.3,
+       "r": 0
+      },
+      {
+       "t": 0.5,
+       "x": 640,
+       "y": 262,
+       "s": 2.3,
+       "r": -2
+      },
+      {
+       "t": 1.4,
+       "x": 640,
+       "y": 200,
+       "s": 2.55,
+       "r": 1
+      },
+      {
+       "t": 2.7,
+       "x": 645,
+       "y": 214,
+       "s": 2.55,
+       "r": -1
+      },
+      {
+       "t": 3.27,
+       "x": 642,
+       "y": 206,
+       "s": 2.55,
+       "r": 0
+      }
+     ]
+    },
+    {
+     "type": "shade",
+     "depth": 0,
+     "css": "linear-gradient(#000 0%, #000000e0 18%, transparent 46%)"
+    },
+    {
+     "type": "svg",
+     "id": "ey",
+     "x": 640,
+     "y": 360,
+     "w": 120,
+     "box": [
+      -60,
+      -60,
+      120,
+      120
+     ],
+     "draw": "<defs><radialGradient id=\"ey\"><stop offset=\"0\" stop-color=\"#ff3a1c\" stop-opacity=\".95\"/><stop offset=\"1\" stop-color=\"#ff1a10\" stop-opacity=\"0\"/></radialGradient></defs><circle r=\"150\" fill=\"url(#ey)\"/><circle r=\"47\" fill=\"#ffd21e\"/><circle cx=\"-3\" cy=\"-4\" r=\"38\" fill=\"#ffe96a\"/><ellipse rx=\"9\" ry=\"33\" fill=\"#3a0a10\"/><circle cx=\"-17\" cy=\"-19\" r=\"8\" fill=\"#fff\"/>",
+     "s": 2.3,
+     "idle": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 640,
+       "y": 250,
+       "s": 1.8399999999999999,
+       "r": 0
+      },
+      {
+       "t": 0.5,
+       "x": 640,
+       "y": 262,
+       "s": 1.8399999999999999,
+       "r": -2
+      },
+      {
+       "t": 1.4,
+       "x": 640,
+       "y": 200,
+       "s": 2.04,
+       "r": 1
+      },
+      {
+       "t": 2.7,
+       "x": 645,
+       "y": 214,
+       "s": 2.04,
+       "r": -1
+      },
+      {
+       "t": 3.27,
+       "x": 642,
+       "y": 206,
+       "s": 2.04,
+       "r": 0
+      }
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "smokehills",
+     "w": 1280,
+     "id": "hf",
+     "color": "#0c5c60",
+     "color2": "#03222b",
+     "soft": 8,
+     "puffs": [
+      [
+       110,
+       740,
+       1.0,
+       6,
+       0.8
+      ],
+      [
+       1190,
+       745,
+       1.05,
+       -6,
+       0.8
+      ]
+     ],
+     "x": 640,
+     "y": 360,
+     "idle": 0,
+     "change": "smoke takes the colour of its place"
+    },
+    {
+     "type": "object",
+     "kind": "threads",
+     "w": 1280,
+     "id": "pp",
+     "a": [
+      [
+       0,
+       360,
+       440
+      ],
+      [
+       0.7,
+       300,
+       400
+      ],
+      [
+       1.4,
+       120,
+       330
+      ],
+      [
+       2.7,
+       50,
+       220
+      ],
+      [
+       3.3,
+       30,
+       210
+      ]
+     ],
+     "b": [
+      [
+       0,
+       930,
+       400
+      ],
+      [
+       0.7,
+       980,
+       330
+      ],
+      [
+       1.4,
+       1180,
+       250
+      ],
+      [
+       2.7,
+       1190,
+       120
+      ],
+      [
+       3.3,
+       1200,
+       110
+      ]
+     ],
+     "p": [
+      [
+       0,
+       650,
+       780
+      ],
+      [
+       0.35,
+       650,
+       740
+      ],
+      [
+       1.4,
+       668,
+       560
+      ],
+      [
+       2.0,
+       640,
+       520
+      ],
+      [
+       2.7,
+       652,
+       440
+      ],
+      [
+       3.3,
+       650,
+       450
+      ]
+     ],
+     "size": 1,
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "h1",
+     "s": 1.5,
+     "idle": {
+      "x": 8,
+      "y": 6,
+      "r": 4,
+      "rate": 1.6
+     },
+     "filter": "drop-shadow(3px 0 0 #ff2414) drop-shadow(-1px -3px 0 #ff2414)",
+     "keys": [
+      {
+       "t": 0,
+       "x": 330,
+       "y": 480,
+       "r": 4
+      },
+      {
+       "t": 0.7,
+       "x": 270,
+       "y": 440,
+       "r": 10
+      },
+      {
+       "t": 1.4,
+       "x": 90,
+       "y": 370,
+       "r": 22
+      },
+      {
+       "t": 2.7,
+       "x": 20,
+       "y": 260,
+       "r": 30
+      },
+      {
+       "t": 3.3,
+       "x": 0,
+       "y": 250,
+       "r": 26
+      }
+     ]
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "h2",
+     "s": 1.5,
+     "idle": {
+      "x": 8,
+      "y": 6,
+      "r": 4,
+      "rate": 1.6
+     },
+     "filter": "drop-shadow(3px 0 0 #ff2414) drop-shadow(-1px -3px 0 #ff2414)",
+     "keys": [
+      {
+       "t": 0,
+       "x": 960,
+       "y": 440,
+       "r": -6
+      },
+      {
+       "t": 0.7,
+       "x": 1010,
+       "y": 370,
+       "r": -12
+      },
+      {
+       "t": 1.4,
+       "x": 1210,
+       "y": 290,
+       "r": -20
+      },
+      {
+       "t": 2.7,
+       "x": 1220,
+       "y": 160,
+       "r": -30
+      },
+      {
+       "t": 3.3,
+       "x": 1230,
+       "y": 150,
+       "r": -26
+      }
+     ]
+    },
+    {
+     "type": "shade",
+     "css": "radial-gradient(ellipse at 50% 50%, transparent 48%, #02010ac0 100%)",
+     "depth": 0
+    }
+   ],
+   "join": {
+    "type": "cut",
+    "d": 0
+   },
+   "world": "void",
+   "before": 0
+  },
+  {
+   "id": "s12",
+   "sec": 8.56,
+   "lines": [],
+   "why": "a very different morning than you think",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "girl",
+     "w": 1280,
+     "id": "gl",
+     "filter": "contrast(1.12) saturate(1.3) brightness(.84)",
+     "tilt": [
+      [
+       0,
+       -13
+      ],
+      [
+       2.6,
+       -12
+      ],
+      [
+       3.2,
+       -9
+      ],
+      [
+       4.4,
+       -6
+      ],
+      [
+       5.6,
+       -3
+      ],
+      [
+       6.6,
+       0
+      ]
+     ],
+     "wakeAt": 3.0,
+     "lightAt": 3.5,
+     "dryAt": 4.5,
+     "mouth": [
+      [
+       2.9,
+       0.3
+      ],
+      [
+       3.2,
+       1
+      ],
+      [
+       5.0,
+       0.6
+      ],
+      [
+       6.4,
+       0.9
+      ],
+      [
+       7.4,
+       0.2
+      ]
+     ],
+     "gape": [
+      [
+       2.9,
+       0.25
+      ],
+      [
+       3.15,
+       0.9
+      ],
+      [
+       4.4,
+       0.5
+      ],
+      [
+       6.3,
+       0.35
+      ],
+      [
+       6.6,
+       0.8
+      ],
+      [
+       7.4,
+       0.35
+      ],
+      [
+       7.5,
+       0.7
+      ],
+      [
+       8.2,
+       0.4
+      ]
+     ],
+     "look": [
+      [
+       3.1,
+       -0.6
+      ],
+      [
+       4.0,
+       -0.6
+      ],
+      [
+       4.3,
+       0.7
+      ],
+      [
+       5.2,
+       0.2
+      ],
+      [
+       6.4,
+       0
+      ]
+     ],
+     "sleepy": [
+      [
+       7.0,
+       0
+      ],
+      [
+       7.4,
+       1
+      ]
+     ],
+     "cover": [
+      [
+       6.0,
+       0
+      ],
+      [
+       6.7,
+       1
+      ],
+      [
+       7.4,
+       0.4
+      ]
+     ],
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "svg",
+     "id": "zz",
+     "x": 300,
+     "y": 180,
+     "w": 130,
+     "box": [
+      0,
+      0,
+      86,
+      60
+     ],
+     "draw": "<path d=\"M4,30 L30,6 L34,34 L62,20 L48,48 L82,52\" fill=\"none\" stroke=\"#e9e4ff\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "depth": 0,
+     "idle": 0,
+     "r": -60,
+     "in": {
+      "type": "pop",
+      "at": 3.05,
+      "d": 0.15
+     },
+     "out": {
+      "type": "fade",
+      "at": 3.7,
+      "d": 0.35
+     }
+    },
+    {
+     "type": "svg",
+     "id": "br",
+     "x": 430,
+     "y": 512,
+     "w": 110,
+     "box": [
+      -60,
+      -50,
+      120,
+      100
+     ],
+     "draw": "<g fill=\"#fff\"><circle cx=\"-14\" cy=\"6\" r=\"25\"/><circle cx=\"14\" cy=\"14\" r=\"22\"/><circle cx=\"2\" cy=\"-14\" r=\"22\"/><path d=\"M20,-8 L50,-16 L30,12Z\"/></g>",
+     "depth": 0,
+     "idle": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 520,
+       "y": 490,
+       "s": 0.2,
+       "r": 0,
+       "o": 0
+      },
+      {
+       "t": 7.45,
+       "x": 520,
+       "y": 490,
+       "s": 0.2,
+       "r": 0,
+       "o": 0
+      },
+      {
+       "t": 7.6,
+       "x": 500,
+       "y": 496,
+       "s": 0.6,
+       "r": 0,
+       "o": 1
+      },
+      {
+       "t": 8.0,
+       "x": 430,
+       "y": 508,
+       "s": 1,
+       "r": -6,
+       "o": 1
+      },
+      {
+       "t": 8.45,
+       "x": 390,
+       "y": 500,
+       "s": 1.15,
+       "r": -10,
+       "o": 0.85
+      }
+     ]
+    },
+    {
+     "type": "shade",
+     "css": "radial-gradient(ellipse at 50% 50%, transparent 60%, #0a0428a0 100%)",
+     "depth": 0
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "x": 620.3,
+     "y": 237.9,
+     "s": 2.03,
+     "r": -7
+    },
+    {
+     "t": 1.4,
+     "x": 612.5,
+     "y": 231.1,
+     "s": 1.82,
+     "r": -7
+    },
+    {
+     "t": 2.5,
+     "x": 626.0,
+     "y": 227.2,
+     "s": 1.72,
+     "r": -6
+    },
+    {
+     "t": 3.5,
+     "x": 652.0,
+     "y": 290.3,
+     "s": 1.5,
+     "r": -5
+    },
+    {
+     "t": 4.2,
+     "x": 632.9,
+     "y": 294.1,
+     "s": 1.4,
+     "r": -4
+    },
+    {
+     "t": 5.4,
+     "x": 645.0,
+     "y": 260.3,
+     "s": 1.2,
+     "r": -2
+    },
+    {
+     "t": 6.5,
+     "x": 658.2,
+     "y": 335.4,
+     "s": 0.99,
+     "r": 0
+    },
+    {
+     "t": 7.6,
+     "x": 648.9,
+     "y": 234.8,
+     "s": 0.9,
+     "r": 0
+    },
+    {
+     "t": 8.56,
+     "x": 644.6,
+     "y": 251.0,
+     "s": 0.87,
+     "r": 0
+    }
+   ],
+   "join": {
+    "type": "cut",
+    "d": 0
+   },
+   "world": "night",
+   "before": 0
+  },
+  {
+   "id": "s13",
+   "sec": 8.77,
+   "lines": [],
+   "why": "old plagues lost to medicine, this one stands behind the hospital",
+   "layers": [
+    {
+     "type": "shade",
+     "depth": 0,
+     "css": "linear-gradient(#04040e 0%, #0a0824 52%, #2a0a52 80%, #0a0420 100%)"
+    },
+    {
+     "type": "object",
+     "kind": "smokehills",
+     "w": 1280,
+     "id": "hb",
+     "colors": [
+      "#0c3a44",
+      "#141a40",
+      "#0c2c3c"
+     ],
+     "color2": "#060818",
+     "soft": 7,
+     "depth": 0.5,
+     "puffs": [
+      [
+       330,
+       330,
+       1.3,
+       3,
+       0.8
+      ],
+      [
+       900,
+       240,
+       1.6,
+       -3,
+       0.6
+      ],
+      [
+       1420,
+       380,
+       1.4,
+       2,
+       0.8
+      ],
+      [
+       1900,
+       300,
+       1.6,
+       -2,
+       0.5
+      ]
+     ],
+     "x": 640,
+     "y": 360,
+     "idle": 0,
+     "change": "smoke takes the colour of its place"
+    },
+    {
+     "type": "glow",
+     "x": 700,
+     "y": 470,
+     "w": 900,
+     "color": "#8a14c8a0",
+     "idle": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 292.0,
+       "y": 500,
+       "s": 1,
+       "r": 0,
+       "o": 0
+      },
+      {
+       "t": 0.9,
+       "x": 129.80645161290317,
+       "y": 470,
+       "s": 1,
+       "r": 0,
+       "o": 0.7
+      },
+      {
+       "t": 2.0,
+       "x": 764.0,
+       "y": 440,
+       "s": 1,
+       "r": 0,
+       "o": 1
+      }
+     ]
+    },
+    {
+     "type": "glow",
+     "x": 200,
+     "y": 420,
+     "w": 1000,
+     "color": "#d814c8b0",
+     "idle": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": -208.0,
+       "y": 400,
+       "s": 1,
+       "r": 0,
+       "o": 0
+      },
+      {
+       "t": 1.7,
+       "x": 69.0,
+       "y": 380,
+       "s": 1,
+       "r": 0,
+       "o": 0.4
+      },
+      {
+       "t": 2.6,
+       "x": 354.0,
+       "y": 380,
+       "s": 1,
+       "r": 0,
+       "o": 1
+      }
+     ]
+    },
+    {
+     "type": "glow",
+     "x": 980,
+     "y": 300,
+     "w": 620,
+     "color": "#0a9ac0a0",
+     "idle": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": -8.0,
+       "y": 300
+      },
+      {
+       "t": 1.2,
+       "x": 744.0,
+       "y": 300
+      },
+      {
+       "t": 2.0,
+       "x": 1074.0,
+       "y": 300
+      }
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "coughcloud",
+     "id": "tb",
+     "w": 335,
+     "coughAt": [
+      2.3,
+      3.0,
+      4.3
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": -428.0,
+       "y": 210,
+       "s": 1
+      },
+      {
+       "t": 1.45,
+       "x": -363.5,
+       "y": 210,
+       "s": 1
+      },
+      {
+       "t": 2.0,
+       "x": 194.0,
+       "y": 226,
+       "s": 1,
+       "r": 4
+      },
+      {
+       "t": 2.4,
+       "x": 334.0,
+       "y": 224,
+       "s": 1,
+       "r": -2
+      },
+      {
+       "t": 2.8,
+       "x": 364.0,
+       "y": 250,
+       "s": 1.03,
+       "r": 4
+      },
+      {
+       "t": 3.6,
+       "x": 458.0,
+       "y": 240,
+       "s": 1,
+       "r": -2
+      },
+      {
+       "t": 4.4,
+       "x": 520.0,
+       "y": 226,
+       "s": 1,
+       "r": 3
+      }
+     ],
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "object",
+     "kind": "pox",
+     "id": "px",
+     "w": 320,
+     "keys": [
+      {
+       "t": 0,
+       "x": -308.0,
+       "y": 430,
+       "s": 1
+      },
+      {
+       "t": 0.7,
+       "x": -219.6559139784946,
+       "y": 430,
+       "s": 1
+      },
+      {
+       "t": 1.2,
+       "x": 174.0,
+       "y": 410,
+       "s": 1,
+       "r": 3
+      },
+      {
+       "t": 2.0,
+       "x": 744.0,
+       "y": 404,
+       "s": 1,
+       "r": -3
+      },
+      {
+       "t": 2.4,
+       "x": 794.0,
+       "y": 410,
+       "s": 1,
+       "r": 0
+      },
+      {
+       "t": 3.6,
+       "x": 888.0,
+       "y": 404,
+       "s": 1,
+       "r": 2
+      },
+      {
+       "t": 4.4,
+       "x": 950.0,
+       "y": 408,
+       "s": 1,
+       "r": -1
+      }
+     ],
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "object",
+     "kind": "gnat",
+     "id": "gn",
+     "w": 215,
+     "keys": [
+      {
+       "t": 0,
+       "x": -128.0,
+       "y": 280,
+       "s": 1,
+       "r": 6
+      },
+      {
+       "t": 0.27,
+       "x": 60.0,
+       "y": 300,
+       "s": 1,
+       "r": 8
+      },
+      {
+       "t": 1.2,
+       "x": 744.0,
+       "y": 320,
+       "s": 1,
+       "r": -3
+      },
+      {
+       "t": 1.7,
+       "x": 969.0,
+       "y": 290,
+       "s": 1,
+       "r": 4
+      },
+      {
+       "t": 2.0,
+       "x": 1074.0,
+       "y": 316,
+       "s": 1,
+       "r": 0
+      },
+      {
+       "t": 2.8,
+       "x": 1124.0,
+       "y": 300,
+       "s": 1,
+       "r": 3
+      },
+      {
+       "t": 3.6,
+       "x": 1188.0,
+       "y": 322,
+       "s": 1,
+       "r": -2
+      },
+      {
+       "t": 4.4,
+       "x": 1240.0,
+       "y": 304,
+       "s": 1,
+       "r": 2
+      }
+     ],
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "object",
+     "kind": "oldtimes",
+     "w": 1280,
+     "id": "ot",
+     "mummyAt": 0.75,
+     "word": "قبل آلاف السنين",
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "label",
+     "text": "الملاريا",
+     "color": "#067a86",
+     "border": "#2fc0c0",
+     "size": 30,
+     "idle": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": -128.0,
+       "y": 128
+      },
+      {
+       "t": 0.27,
+       "x": 60.0,
+       "y": 138
+      },
+      {
+       "t": 1.2,
+       "x": 748.0,
+       "y": 138
+      },
+      {
+       "t": 2.0,
+       "x": 1074.0,
+       "y": 138
+      },
+      {
+       "t": 3.6,
+       "x": 1184.0,
+       "y": 138
+      }
+     ],
+     "in": {
+      "type": "wide",
+      "at": 0.2,
+      "d": 0.35
+     }
+    },
+    {
+     "type": "label",
+     "text": "الجدري",
+     "color": "#8a1cd8",
+     "border": "#c878ff",
+     "size": 30,
+     "idle": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": -248.0,
+       "y": 118
+      },
+      {
+       "t": 1.2,
+       "x": 154.0,
+       "y": 118
+      },
+      {
+       "t": 2.0,
+       "x": 734.0,
+       "y": 118
+      },
+      {
+       "t": 2.6,
+       "x": 804.0,
+       "y": 118
+      },
+      {
+       "t": 3.6,
+       "x": 874.0,
+       "y": 118
+      }
+     ],
+     "in": {
+      "type": "wide",
+      "at": 1.15,
+      "d": 0.35
+     }
+    },
+    {
+     "type": "label",
+     "text": "السل",
+     "color": "#d808d8",
+     "border": "#ff8af8",
+     "size": 30,
+     "idle": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": -308.0,
+       "y": 150
+      },
+      {
+       "t": 1.9,
+       "x": 59.0,
+       "y": 150
+      },
+      {
+       "t": 2.5,
+       "x": 259.0,
+       "y": 150
+      },
+      {
+       "t": 3.6,
+       "x": 338.0,
+       "y": 150
+      }
+     ],
+     "in": {
+      "type": "wide",
+      "at": 2.0,
+      "d": 0.35
+     }
+    },
+    {
+     "type": "glow",
+     "x": -40,
+     "y": 330,
+     "w": 1300,
+     "color": "#1fd09ad0",
+     "idle": 0,
+     "depth": 0,
+     "out": {
+      "type": "fade",
+      "at": 0.3,
+      "d": 1.4
+     }
+    },
+    {
+     "type": "glow",
+     "x": 2340,
+     "y": 270,
+     "w": 1500,
+     "color": "#d42c08",
+     "idle": 0,
+     "in": {
+      "type": "grow",
+      "at": 6.65,
+      "d": 0.55
+     }
+    },
+    {
+     "type": "glow",
+     "x": 2340,
+     "y": 270,
+     "w": 900,
+     "color": "#e83a0acc",
+     "idle": 0,
+     "in": {
+      "type": "grow",
+      "at": 6.7,
+      "d": 0.6
+     }
+    },
+    {
+     "type": "object",
+     "kind": "murk",
+     "idle": 0,
+     "id": "mk",
+     "w": 250,
+     "tail": -1,
+     "keys": [
+      {
+       "t": 6.6,
+       "x": 2240,
+       "y": 470,
+       "s": 0.6,
+       "o": 0
+      },
+      {
+       "t": 6.85,
+       "o": 1
+      },
+      {
+       "t": 7.5,
+       "x": 2285,
+       "y": 205,
+       "s": 1,
+       "e": "out"
+      },
+      {
+       "t": 8.35,
+       "x": 2310,
+       "y": 190
+      },
+      {
+       "t": 9.75,
+       "x": 2305,
+       "y": 196
+      }
+     ]
+    },
+    {
+     "type": "rig",
+     "rig": "villain",
+     "id": "v",
+     "idle": 0,
+     "s": 0.72,
+     "keys": [
+      {
+       "t": 6.6,
+       "x": 2240,
+       "y": 440,
+       "r": -14,
+       "s": 0.5,
+       "o": 0
+      },
+      {
+       "t": 6.85,
+       "o": 1
+      },
+      {
+       "t": 7.35,
+       "x": 2340,
+       "y": 205,
+       "r": 6,
+       "s": 0.72,
+       "e": "out"
+      },
+      {
+       "t": 7.7,
+       "x": 2310,
+       "y": 170,
+       "r": -6,
+       "s": 0.76
+      },
+      {
+       "t": 8.15,
+       "x": 2375,
+       "y": 182,
+       "r": 15,
+       "s": 0.75
+      },
+      {
+       "t": 8.75,
+       "x": 2332,
+       "y": 196,
+       "r": 2
+      },
+      {
+       "t": 9.35,
+       "x": 2368,
+       "y": 176,
+       "r": 14
+      },
+      {
+       "t": 9.75,
+       "x": 2355,
+       "y": 186,
+       "r": 9
+      }
+     ],
+     "do": [
+      {
+       "act": "roar",
+       "from": 7.75,
+       "to": 8.55
+      },
+      {
+       "act": "roar",
+       "from": 8.85,
+       "to": 9.65
+      }
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "street",
+     "w": 1280,
+     "id": "st",
+     "x": 2180,
+     "planes": [
+      1
+     ],
+     "strip": [
+      [
+       230,
+       "القرن ١٩"
+      ],
+      [
+       735,
+       "١٩٢٠"
+      ]
+     ],
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "g1",
+     "s": 1.25,
+     "idle": {
+      "x": 4,
+      "y": 3,
+      "r": 4,
+      "rate": 1.6
+     },
+     "keys": [
+      {
+       "t": 7.05,
+       "x": 2240,
+       "y": 420,
+       "r": -20,
+       "o": 0
+      },
+      {
+       "t": 7.15,
+       "o": 1
+      },
+      {
+       "t": 7.5,
+       "x": 2352,
+       "y": 338,
+       "r": 4,
+       "e": "back"
+      },
+      {
+       "t": 7.95,
+       "x": 2330,
+       "y": 300,
+       "r": -14
+      },
+      {
+       "t": 8.2,
+       "x": 2362,
+       "y": 352,
+       "r": 8,
+       "e": "in"
+      },
+      {
+       "t": 8.75,
+       "x": 2356,
+       "y": 346,
+       "r": 3
+      },
+      {
+       "t": 9.05,
+       "x": 2336,
+       "y": 312,
+       "r": -10
+      },
+      {
+       "t": 9.3,
+       "x": 2366,
+       "y": 354,
+       "r": 9,
+       "e": "in"
+      },
+      {
+       "t": 9.75,
+       "x": 2362,
+       "y": 350,
+       "r": 6
+      }
+     ]
+    },
+    {
+     "type": "svg",
+     "id": "lo",
+     "x": 1290,
+     "y": 744,
+     "w": 4200,
+     "box": [
+      0,
+      0,
+      4200,
+      160
+     ],
+     "draw": "<rect width=\"4200\" height=\"160\" fill=\"#060410\"/>",
+     "idle": 0
+    },
+    {
+     "type": "label",
+     "text": "بداية الطب الحديث",
+     "x": 1850,
+     "y": 270,
+     "color": "#078a68",
+     "border": "#12c49a",
+     "size": 30,
+     "idle": 0,
+     "in": {
+      "type": "wide",
+      "at": 5.7,
+      "d": 0.35
+     }
+    },
+    {
+     "type": "label",
+     "text": "الفيروس",
+     "x": 2635,
+     "y": 76,
+     "color": "#fa1a08",
+     "border": "#ff2a2a",
+     "size": 30,
+     "idle": 0,
+     "in": {
+      "type": "wide",
+      "at": 6.6,
+      "d": 0.35
+     }
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "x": 632,
+     "y": 360,
+     "s": 1,
+     "e": "lin"
+    },
+    {
+     "t": 0.27,
+     "x": 640,
+     "y": 360,
+     "s": 1,
+     "e": "lin"
+    },
+    {
+     "t": 1.2,
+     "x": 684,
+     "y": 360,
+     "s": 1,
+     "e": "lin"
+    },
+    {
+     "t": 2.0,
+     "x": 724,
+     "y": 360,
+     "s": 1,
+     "e": "lin"
+    },
+    {
+     "t": 2.8,
+     "x": 764,
+     "y": 360,
+     "s": 1,
+     "e": "lin"
+    },
+    {
+     "t": 3.6,
+     "x": 808,
+     "y": 360,
+     "s": 1,
+     "e": "lin"
+    },
+    {
+     "t": 4.4,
+     "x": 850,
+     "y": 360,
+     "s": 1,
+     "e": "lin"
+    },
+    {
+     "t": 4.85,
+     "x": 872,
+     "y": 360,
+     "s": 1,
+     "e": "lin"
+    },
+    {
+     "t": 5.0,
+     "x": 1000,
+     "y": 360,
+     "s": 1,
+     "e": "lin"
+    },
+    {
+     "t": 5.17,
+     "x": 1233,
+     "y": 360,
+     "s": 1,
+     "e": "lin"
+    },
+    {
+     "t": 5.3,
+     "x": 1350,
+     "y": 360,
+     "s": 1,
+     "e": "lin"
+    },
+    {
+     "t": 5.8,
+     "x": 2010,
+     "y": 360,
+     "s": 1,
+     "e": "way"
+    },
+    {
+     "t": 6.5,
+     "x": 2180,
+     "y": 360,
+     "s": 1,
+     "e": "way"
+    },
+    {
+     "t": 8.77,
+     "x": 2184,
+     "y": 360,
+     "s": 1,
+     "e": "way"
+    }
+   ],
+   "join": {
+    "type": "fade",
+    "d": 0.2
+   },
+   "world": "space",
+   "before": 0
+  },
+  {
+   "id": "s14",
+   "sec": 4.03,
+   "lines": [],
+   "why": "no cure since we know it",
+   "layers": [
+    {
+     "type": "shade",
+     "depth": 0,
+     "css": "radial-gradient(ellipse 70% 80% at 50% 50%, #2a1258 0%, #1c1048 60%, #150c3a 100%)"
+    },
+    {
+     "type": "glow",
+     "x": 640,
+     "y": 350,
+     "w": 900,
+     "color": "#f00a18",
+     "idle": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 640,
+       "y": 350,
+       "s": 1
+      },
+      {
+       "t": 1,
+       "x": 640,
+       "y": 336,
+       "s": 1.03
+      },
+      {
+       "t": 2,
+       "x": 640,
+       "y": 356,
+       "s": 0.98
+      },
+      {
+       "t": 3.1,
+       "x": 640,
+       "y": 326,
+       "s": 1
+      },
+      {
+       "t": 4,
+       "x": 640,
+       "y": 360,
+       "s": 1
+      }
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "swarm",
+     "id": "sw",
+     "of": "dot",
+     "n": 16,
+     "color": "#5a2a9a",
+     "size": 0.4,
+     "x": 640,
+     "y": 360,
+     "w": 200,
+     "idle": 0
+    },
+    {
+     "type": "object",
+     "kind": "virus",
+     "id": "v1",
+     "w": 368,
+     "n": 13,
+     "color": "#5a1ea8",
+     "tip": "#e0142c",
+     "turn": 5,
+     "keys": [
+      {
+       "t": 0,
+       "x": 640,
+       "y": 352,
+       "s": 0.9,
+       "r": 0
+      },
+      {
+       "t": 0.4,
+       "x": 640,
+       "y": 350,
+       "s": 1.06,
+       "r": 0
+      },
+      {
+       "t": 0.6,
+       "x": 640,
+       "y": 350,
+       "s": 1,
+       "r": 0
+      },
+      {
+       "t": 1.3,
+       "x": 640,
+       "y": 336,
+       "s": 1,
+       "r": -3
+      },
+      {
+       "t": 2.1,
+       "x": 640,
+       "y": 360,
+       "s": 1,
+       "r": 2
+      },
+      {
+       "t": 3.1,
+       "x": 640,
+       "y": 318,
+       "s": 1.02,
+       "r": -4
+      },
+      {
+       "t": 4.03,
+       "x": 640,
+       "y": 366,
+       "s": 0.99,
+       "r": 4
+      }
+     ],
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    }
+   ],
+   "join": {
+    "type": "portal",
+    "d": 1.4,
+    "at": [
+     640,
+     360
+    ]
+   },
+   "world": "night",
+   "before": 0
+  },
+  {
+   "id": "s15",
+   "sec": 8.3,
+   "lines": [],
+   "why": "a person who cleans it cell by cell",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "lab",
+     "w": 1280,
+     "id": "lb",
+     "popAt": 0.14,
+     "shift": [
+      [
+       0,
+       86
+      ],
+      [
+       0.5,
+       0
+      ],
+      [
+       1.5,
+       0
+      ],
+      [
+       4.5,
+       46
+      ],
+      [
+       6.5,
+       82
+      ],
+      [
+       8.3,
+       104
+      ]
+     ],
+     "head": [
+      [
+       0,
+       880,
+       232,
+       -6
+      ],
+      [
+       0.5,
+       890,
+       230,
+       -5
+      ],
+      [
+       0.85,
+       955,
+       200,
+       6
+      ],
+      [
+       1.1,
+       985,
+       190,
+       12
+      ],
+      [
+       1.75,
+       985,
+       190,
+       14
+      ],
+      [
+       2.2,
+       925,
+       232,
+       -5
+      ],
+      [
+       3.6,
+       912,
+       238,
+       -4
+      ],
+      [
+       4.4,
+       912,
+       226,
+       0
+      ],
+      [
+       5.0,
+       960,
+       214,
+       8
+      ],
+      [
+       5.6,
+       980,
+       208,
+       8
+      ],
+      [
+       6.6,
+       1002,
+       200,
+       10
+      ],
+      [
+       7.0,
+       960,
+       214,
+       3
+      ],
+      [
+       7.4,
+       912,
+       232,
+       -3
+      ],
+      [
+       8.3,
+       912,
+       230,
+       -2
+      ]
+     ],
+     "look": [
+      [
+       0.6,
+       -1
+      ],
+      [
+       0.9,
+       -1.4
+      ],
+      [
+       1.8,
+       -1.4
+      ],
+      [
+       2.2,
+       -0.6
+      ],
+      [
+       4.4,
+       -0.8
+      ],
+      [
+       5.2,
+       -1.2
+      ],
+      [
+       7,
+       -1.2
+      ]
+     ],
+     "down": [
+      [
+       0.4,
+       1
+      ],
+      [
+       0.8,
+       -0.3
+      ],
+      [
+       1.8,
+       -0.3
+      ],
+      [
+       2.2,
+       1
+      ],
+      [
+       4.2,
+       1
+      ],
+      [
+       4.6,
+       0
+      ],
+      [
+       6.9,
+       0
+      ],
+      [
+       7.3,
+       0.8
+      ]
+     ],
+     "sad": [
+      [
+       0,
+       0.1
+      ],
+      [
+       0.8,
+       0
+      ],
+      [
+       1.2,
+       0.9
+      ],
+      [
+       1.9,
+       0.9
+      ],
+      [
+       2.2,
+       0.3
+      ],
+      [
+       4.6,
+       0.3
+      ],
+      [
+       5.2,
+       1
+      ],
+      [
+       6.8,
+       1
+      ],
+      [
+       7.3,
+       0.2
+      ]
+     ],
+     "tube": [
+      [
+       0,
+       640,
+       520,
+       0
+      ],
+      [
+       0.55,
+       640,
+       440,
+       0
+      ],
+      [
+       1.0,
+       596,
+       130,
+       4
+      ],
+      [
+       1.8,
+       604,
+       126,
+       2
+      ],
+      [
+       2.2,
+       670,
+       420,
+       -30
+      ],
+      [
+       2.9,
+       690,
+       400,
+       -60
+      ],
+      [
+       3.7,
+       640,
+       340,
+       -70
+      ],
+      [
+       4.4,
+       600,
+       330,
+       0
+      ],
+      [
+       5.1,
+       618,
+       370,
+       -20
+      ],
+      [
+       5.6,
+       630,
+       350,
+       -16
+      ],
+      [
+       6.0,
+       690,
+       260,
+       -6
+      ],
+      [
+       6.5,
+       806,
+       170,
+       5
+      ],
+      [
+       6.9,
+       740,
+       300,
+       0
+      ],
+      [
+       7.3,
+       606,
+       390,
+       2
+      ],
+      [
+       8.3,
+       600,
+       394,
+       0
+      ]
+     ],
+     "hand": [
+      [
+       0,
+       870,
+       610
+      ],
+      [
+       0.5,
+       890,
+       600
+      ],
+      [
+       1.0,
+       940,
+       470
+      ],
+      [
+       1.8,
+       944,
+       462
+      ],
+      [
+       2.2,
+       832,
+       548
+      ],
+      [
+       6.7,
+       832,
+       556
+      ],
+      [
+       7.1,
+       900,
+       400
+      ],
+      [
+       7.7,
+       905,
+       380
+      ],
+      [
+       8.0,
+       836,
+       552
+      ]
+     ],
+     "cleanAt": 4.3,
+     "cleanD": 3.4,
+     "dotAt": 7.85,
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    }
+   ],
+   "join": {
+    "type": "cut",
+    "d": 0
+   },
+   "world": "clinic",
+   "before": 0
+  },
+  {
+   "id": "s16",
+   "sec": 6.64,
+   "lines": [],
+   "why": "daylight burns it off the globe",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "skyglow",
+     "id": "sky",
+     "depth": 0.4,
+     "haze": "#8a0a3a",
+     "haze2": "#2a0c74",
+     "x": 640,
+     "y": 360,
+     "w": 200,
+     "idle": 0
+    },
+    {
+     "type": "glow",
+     "x": 60,
+     "y": 470,
+     "w": 700,
+     "color": "#c8101c66",
+     "idle": 0,
+     "depth": 0.4
+    },
+    {
+     "type": "glow",
+     "x": 1220,
+     "y": 430,
+     "w": 760,
+     "color": "#5a1cb044",
+     "idle": 0,
+     "depth": 0.4
+    },
+    {
+     "type": "glow",
+     "x": 700,
+     "y": 250,
+     "w": 800,
+     "color": "#ff200ab0",
+     "idle": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 670,
+       "y": 430,
+       "s": 1,
+       "r": 14
+      },
+      {
+       "t": 0.3,
+       "x": 670,
+       "y": 290,
+       "s": 1,
+       "r": 12
+      },
+      {
+       "t": 0.9,
+       "x": 750,
+       "y": 140,
+       "s": 1,
+       "r": 24
+      },
+      {
+       "t": 1.7,
+       "x": 735,
+       "y": 156,
+       "s": 1,
+       "r": 18
+      },
+      {
+       "t": 2.4,
+       "x": 710,
+       "y": 230,
+       "s": 1,
+       "r": 4
+      },
+      {
+       "t": 3.2,
+       "x": 732,
+       "y": 270,
+       "s": 1,
+       "r": 8
+      },
+      {
+       "t": 3.9,
+       "x": 710,
+       "y": 180,
+       "s": 1,
+       "r": -2
+      },
+      {
+       "t": 4.7,
+       "x": 630,
+       "y": 136,
+       "s": 1,
+       "r": 4
+      },
+      {
+       "t": 5.3,
+       "x": 510,
+       "y": 160,
+       "s": 1,
+       "r": -2
+      },
+      {
+       "t": 5.8,
+       "x": 440,
+       "y": 174,
+       "s": 1,
+       "r": 3
+      },
+      {
+       "t": 6.6,
+       "x": 410,
+       "y": 160,
+       "s": 1,
+       "r": 0
+      }
+     ],
+     "out": {
+      "type": "fade",
+      "at": 4.2,
+      "d": 1.2
+     }
+    },
+    {
+     "type": "object",
+     "kind": "murk",
+     "id": "vm",
+     "w": 330,
+     "tail": 1,
+     "tip": "#2a0a5c",
+     "bright": [
+      {
+       "t": 0,
+       "o": 0.5
+      },
+      {
+       "t": 0.5,
+       "o": 0.8
+      },
+      {
+       "t": 1,
+       "o": 1
+      },
+      {
+       "t": 4.4,
+       "o": 1
+      },
+      {
+       "t": 5.6,
+       "o": 1.5
+      }
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 560,
+       "y": 470,
+       "s": 0.75,
+       "r": 14
+      },
+      {
+       "t": 0.3,
+       "x": 560,
+       "y": 330,
+       "s": 0.8,
+       "r": 12
+      },
+      {
+       "t": 0.9,
+       "x": 640,
+       "y": 180,
+       "s": 0.92,
+       "r": 24
+      },
+      {
+       "t": 1.7,
+       "x": 625,
+       "y": 196,
+       "s": 0.93,
+       "r": 18
+      },
+      {
+       "t": 2.4,
+       "x": 600,
+       "y": 270,
+       "s": 0.93,
+       "r": 4
+      },
+      {
+       "t": 3.2,
+       "x": 622,
+       "y": 310,
+       "s": 0.93,
+       "r": 8
+      },
+      {
+       "t": 3.9,
+       "x": 600,
+       "y": 220,
+       "s": 0.93,
+       "r": -2
+      },
+      {
+       "t": 4.7,
+       "x": 520,
+       "y": 176,
+       "s": 0.93,
+       "r": 4
+      },
+      {
+       "t": 5.3,
+       "x": 400,
+       "y": 200,
+       "s": 0.94,
+       "r": -2
+      },
+      {
+       "t": 5.8,
+       "x": 330,
+       "y": 214,
+       "s": 0.95,
+       "r": 3
+      },
+      {
+       "t": 6.6,
+       "x": 300,
+       "y": 200,
+       "s": 0.95,
+       "r": 0
+      }
+     ],
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "rig",
+     "rig": "villain",
+     "id": "v",
+     "idle": 0,
+     "bright": [
+      {
+       "t": 0,
+       "o": 0.5
+      },
+      {
+       "t": 0.5,
+       "o": 0.8
+      },
+      {
+       "t": 1,
+       "o": 1
+      },
+      {
+       "t": 4.4,
+       "o": 1
+      },
+      {
+       "t": 5.6,
+       "o": 1.5
+      }
+     ],
+     "do": [
+      {
+       "act": "roar",
+       "from": 1.2,
+       "to": 2.1
+      },
+      {
+       "act": "roar",
+       "from": 3.0,
+       "to": 3.8
+      },
+      {
+       "act": "roar",
+       "from": 4.6,
+       "to": 6.2
+      }
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 560,
+       "y": 470,
+       "s": 0.75,
+       "r": 14
+      },
+      {
+       "t": 0.3,
+       "x": 560,
+       "y": 330,
+       "s": 0.8,
+       "r": 12
+      },
+      {
+       "t": 0.9,
+       "x": 640,
+       "y": 180,
+       "s": 0.92,
+       "r": 24
+      },
+      {
+       "t": 1.7,
+       "x": 625,
+       "y": 196,
+       "s": 0.93,
+       "r": 18
+      },
+      {
+       "t": 2.4,
+       "x": 600,
+       "y": 270,
+       "s": 0.93,
+       "r": 4
+      },
+      {
+       "t": 3.2,
+       "x": 622,
+       "y": 310,
+       "s": 0.93,
+       "r": 8
+      },
+      {
+       "t": 3.9,
+       "x": 600,
+       "y": 220,
+       "s": 0.93,
+       "r": -2
+      },
+      {
+       "t": 4.7,
+       "x": 520,
+       "y": 176,
+       "s": 0.93,
+       "r": 4
+      },
+      {
+       "t": 5.3,
+       "x": 400,
+       "y": 200,
+       "s": 0.94,
+       "r": -2
+      },
+      {
+       "t": 5.8,
+       "x": 330,
+       "y": 214,
+       "s": 0.95,
+       "r": 3
+      },
+      {
+       "t": 6.6,
+       "x": 300,
+       "y": 200,
+       "s": 0.95,
+       "r": 0
+      }
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "globe",
+     "id": "g",
+     "y": 1716,
+     "w": 2580,
+     "turn": 0.05,
+     "red": 0,
+     "cities": [
+      [
+       0,
+       -1
+      ],
+      [
+       3,
+       -1
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       4,
+       -1
+      ],
+      [
+       2,
+       -1
+      ]
+     ],
+     "healAt": 4.2,
+     "x": 640,
+     "idle": 0
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "h1",
+     "s": 1,
+     "idle": {
+      "x": 8,
+      "y": 6,
+      "r": 4,
+      "rate": 1.6
+     },
+     "keys": [
+      {
+       "t": 0,
+       "x": 420,
+       "y": 470,
+       "r": 30
+      },
+      {
+       "t": 0.8,
+       "x": 400,
+       "y": 330,
+       "r": 40
+      },
+      {
+       "t": 2.2,
+       "x": 470,
+       "y": 320,
+       "r": 30
+      },
+      {
+       "t": 3.2,
+       "x": 540,
+       "y": 250,
+       "r": 60
+      },
+      {
+       "t": 4.2,
+       "x": 620,
+       "y": 390,
+       "r": 10
+      }
+     ],
+     "out": {
+      "type": "fade",
+      "at": 4.1,
+      "d": 0.3
+     }
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "h2",
+     "s": 1,
+     "idle": {
+      "x": 8,
+      "y": 6,
+      "r": 4,
+      "rate": 1.6
+     },
+     "keys": [
+      {
+       "t": 0,
+       "x": 700,
+       "y": 430,
+       "r": -10
+      },
+      {
+       "t": 0.9,
+       "x": 770,
+       "y": 330,
+       "r": -10
+      },
+      {
+       "t": 2.0,
+       "x": 740,
+       "y": 340,
+       "r": 0
+      },
+      {
+       "t": 3.2,
+       "x": 850,
+       "y": 330,
+       "r": 14
+      },
+      {
+       "t": 4.2,
+       "x": 800,
+       "y": 240,
+       "r": 24
+      }
+     ],
+     "out": {
+      "type": "fade",
+      "at": 4.1,
+      "d": 0.3
+     }
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "w1",
+     "s": 1,
+     "idle": {
+      "x": 8,
+      "y": 6,
+      "r": 4,
+      "rate": 1.6
+     },
+     "filter": "drop-shadow(3px 0 0 #d8fff6) drop-shadow(-1px -3px 0 #d8fff6)",
+     "bright": [
+      {
+       "t": 0,
+       "o": 1.3
+      }
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 620,
+       "y": 390,
+       "r": 10
+      },
+      {
+       "t": 4.1,
+       "x": 620,
+       "y": 390,
+       "r": 10
+      },
+      {
+       "t": 4.8,
+       "x": 630,
+       "y": 370,
+       "r": -10
+      },
+      {
+       "t": 5.5,
+       "x": 540,
+       "y": 300,
+       "r": 20
+      },
+      {
+       "t": 6.0,
+       "x": 240,
+       "y": 330,
+       "r": 30
+      },
+      {
+       "t": 6.6,
+       "x": 220,
+       "y": 320,
+       "r": 24
+      }
+     ],
+     "in": {
+      "type": "fade",
+      "at": 4.0,
+      "d": 0.4
+     }
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "w2",
+     "s": 1,
+     "idle": {
+      "x": 8,
+      "y": 6,
+      "r": 4,
+      "rate": 1.6
+     },
+     "filter": "drop-shadow(3px 0 0 #d8fff6) drop-shadow(-1px -3px 0 #d8fff6)",
+     "bright": [
+      {
+       "t": 0,
+       "o": 1.3
+      }
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 800,
+       "y": 240,
+       "r": 24
+      },
+      {
+       "t": 4.1,
+       "x": 800,
+       "y": 240,
+       "r": 24
+      },
+      {
+       "t": 4.8,
+       "x": 690,
+       "y": 230,
+       "r": 30
+      },
+      {
+       "t": 5.5,
+       "x": 650,
+       "y": 290,
+       "r": 10
+      },
+      {
+       "t": 6.0,
+       "x": 560,
+       "y": 220,
+       "r": 26
+      },
+      {
+       "t": 6.6,
+       "x": 540,
+       "y": 214,
+       "r": 20
+      }
+     ],
+     "in": {
+      "type": "fade",
+      "at": 4.0,
+      "d": 0.4
+     }
+    },
+    {
+     "type": "rays",
+     "id": "ry",
+     "x": 900,
+     "y": 1320,
+     "n": 8,
+     "len": 1900,
+     "spread": 74,
+     "color": "#9affe6",
+     "at": 4.6,
+     "d": 1.2,
+     "depth": 0
+    },
+    {
+     "type": "rays",
+     "id": "ry2",
+     "x": 760,
+     "y": 1320,
+     "n": 6,
+     "len": 1900,
+     "spread": 80,
+     "color": "#f4fff0",
+     "at": 4.6,
+     "d": 1.2,
+     "depth": 0
+    },
+    {
+     "type": "shade",
+     "depth": 0,
+     "css": "radial-gradient(ellipse 90% 90% at 55% 80%, #ffffff 0%, #e8fff6 60%, #c8fff0 100%)",
+     "keys": [
+      {
+       "t": 0,
+       "x": 640,
+       "y": 360,
+       "s": 1,
+       "r": 0,
+       "o": 0
+      },
+      {
+       "t": 4.4,
+       "x": 640,
+       "y": 360,
+       "s": 1,
+       "r": 0,
+       "o": 0
+      },
+      {
+       "t": 5.6,
+       "x": 640,
+       "y": 360,
+       "s": 1,
+       "r": 0,
+       "o": 0.12
+      },
+      {
+       "t": 6.0,
+       "x": 640,
+       "y": 360,
+       "s": 1,
+       "r": 0,
+       "o": 0.34
+      },
+      {
+       "t": 6.35,
+       "x": 640,
+       "y": 360,
+       "s": 1,
+       "r": 0,
+       "o": 0.8
+      },
+      {
+       "t": 6.6,
+       "x": 640,
+       "y": 360,
+       "s": 1,
+       "r": 0,
+       "o": 1
+      }
+     ]
+    }
+   ],
+   "join": {
+    "type": "iris",
+    "d": 0.45
+   },
+   "world": "space",
+   "before": 0
+  },
+  {
+   "id": "s17",
+   "sec": 7.06,
+   "lines": [],
+   "why": "nobody looked behind",
+   "layers": [
+    {
+     "type": "shade",
+     "depth": 0,
+     "css": "linear-gradient(#0a0208 0%, #20040a 45%, #5a0c14 80%, #8a1c20 83%)"
+    },
+    {
+     "type": "object",
+     "kind": "smokehills",
+     "w": 1280,
+     "id": "hb",
+     "depth": 0,
+     "colors": [
+      "#3a0a18",
+      "#4a1420"
+     ],
+     "color2": "#1a040c",
+     "soft": 9,
+     "puffs": [
+      [
+       200,
+       240,
+       2,
+       3,
+       0.4
+      ],
+      [
+       1100,
+       160,
+       2.2,
+       -3,
+       0.4
+      ]
+     ],
+     "x": 640,
+     "y": 360,
+     "idle": 0,
+     "change": "smoke takes the colour of its place"
+    },
+    {
+     "type": "object",
+     "kind": "murk",
+     "id": "vm",
+     "w": 360,
+     "tail": 1,
+     "tip": "#2a0a5c",
+     "bright": [
+      {
+       "t": 0,
+       "o": 0.12
+      },
+      {
+       "t": 1.2,
+       "o": 0.18
+      },
+      {
+       "t": 5.4,
+       "o": 0.2
+      },
+      {
+       "t": 6.2,
+       "o": 0.27
+      }
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 1080,
+       "y": 690,
+       "s": 1.75,
+       "r": 20
+      },
+      {
+       "t": 0.7,
+       "x": 1060,
+       "y": 650,
+       "s": 1.8,
+       "r": 14
+      },
+      {
+       "t": 1.6,
+       "x": 930,
+       "y": 450,
+       "s": 1.95,
+       "r": 7
+      },
+      {
+       "t": 2.3,
+       "x": 905,
+       "y": 470,
+       "s": 1.95,
+       "r": 4
+      },
+      {
+       "t": 3.3,
+       "x": 900,
+       "y": 470,
+       "s": 1.95,
+       "r": 7
+      },
+      {
+       "t": 4.2,
+       "x": 850,
+       "y": 468,
+       "s": 1.8,
+       "r": -4
+      },
+      {
+       "t": 4.9,
+       "x": 815,
+       "y": 430,
+       "s": 1.66,
+       "r": -12
+      },
+      {
+       "t": 5.4,
+       "x": 748,
+       "y": 300,
+       "s": 1.5,
+       "r": -6
+      },
+      {
+       "t": 6.0,
+       "x": 735,
+       "y": 330,
+       "s": 1.42,
+       "r": 7
+      },
+      {
+       "t": 7.06,
+       "x": 730,
+       "y": 322,
+       "s": 1.38,
+       "r": 5
+      }
+     ],
+     "depth": 0,
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "rig",
+     "rig": "villain",
+     "id": "v",
+     "idle": 0,
+     "bright": [
+      {
+       "t": 0,
+       "o": 0.12
+      },
+      {
+       "t": 1.2,
+       "o": 0.18
+      },
+      {
+       "t": 5.4,
+       "o": 0.2
+      },
+      {
+       "t": 6.2,
+       "o": 0.27
+      }
+     ],
+     "do": [
+      {
+       "act": "roar",
+       "from": 5.6,
+       "to": 7.1
+      }
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 1080,
+       "y": 690,
+       "s": 1.75,
+       "r": 20
+      },
+      {
+       "t": 0.7,
+       "x": 1060,
+       "y": 650,
+       "s": 1.8,
+       "r": 14
+      },
+      {
+       "t": 1.6,
+       "x": 930,
+       "y": 450,
+       "s": 1.95,
+       "r": 7
+      },
+      {
+       "t": 2.3,
+       "x": 905,
+       "y": 470,
+       "s": 1.95,
+       "r": 4
+      },
+      {
+       "t": 3.3,
+       "x": 900,
+       "y": 470,
+       "s": 1.95,
+       "r": 7
+      },
+      {
+       "t": 4.2,
+       "x": 850,
+       "y": 468,
+       "s": 1.8,
+       "r": -4
+      },
+      {
+       "t": 4.9,
+       "x": 815,
+       "y": 430,
+       "s": 1.66,
+       "r": -12
+      },
+      {
+       "t": 5.4,
+       "x": 748,
+       "y": 300,
+       "s": 1.5,
+       "r": -6
+      },
+      {
+       "t": 6.0,
+       "x": 735,
+       "y": 330,
+       "s": 1.42,
+       "r": 7
+      },
+      {
+       "t": 7.06,
+       "x": 730,
+       "y": 322,
+       "s": 1.38,
+       "r": 5
+      }
+     ],
+     "depth": 0
+    },
+    {
+     "type": "svg",
+     "id": "ey",
+     "x": 640,
+     "y": 360,
+     "w": 120,
+     "box": [
+      -60,
+      -60,
+      120,
+      120
+     ],
+     "draw": "<defs><radialGradient id=\"ey\"><stop offset=\"0\" stop-color=\"#ff3a1c\" stop-opacity=\".95\"/><stop offset=\"1\" stop-color=\"#ff1a10\" stop-opacity=\"0\"/></radialGradient></defs><circle r=\"150\" fill=\"url(#ey)\"/><circle r=\"47\" fill=\"#ffd21e\"/><circle cx=\"-3\" cy=\"-4\" r=\"38\" fill=\"#ffe96a\"/><ellipse rx=\"9\" ry=\"33\" fill=\"#3a0a10\"/><circle cx=\"-17\" cy=\"-19\" r=\"8\" fill=\"#fff\"/>",
+     "s": 1.9,
+     "idle": 0,
+     "depth": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 1080,
+       "y": 690,
+       "s": 1.75,
+       "r": 20
+      },
+      {
+       "t": 0.7,
+       "x": 1060,
+       "y": 650,
+       "s": 1.8,
+       "r": 14
+      },
+      {
+       "t": 1.6,
+       "x": 930,
+       "y": 450,
+       "s": 1.95,
+       "r": 7
+      },
+      {
+       "t": 2.3,
+       "x": 905,
+       "y": 470,
+       "s": 1.95,
+       "r": 4
+      },
+      {
+       "t": 3.3,
+       "x": 900,
+       "y": 470,
+       "s": 1.95,
+       "r": 7
+      },
+      {
+       "t": 4.2,
+       "x": 850,
+       "y": 468,
+       "s": 1.8,
+       "r": -4
+      },
+      {
+       "t": 4.9,
+       "x": 815,
+       "y": 430,
+       "s": 1.66,
+       "r": -12
+      },
+      {
+       "t": 5.4,
+       "x": 748,
+       "y": 300,
+       "s": 1.5,
+       "r": -6
+      },
+      {
+       "t": 6.0,
+       "x": 735,
+       "y": 330,
+       "s": 1.42,
+       "r": 7
+      },
+      {
+       "t": 7.06,
+       "x": 730,
+       "y": 322,
+       "s": 1.38,
+       "r": 5
+      }
+     ],
+     "in": {
+      "type": "pop",
+      "at": 1.0,
+      "d": 0.35
+     }
+    },
+    {
+     "type": "rig",
+     "rig": "hand",
+     "id": "h1",
+     "s": 1.7,
+     "idle": {
+      "x": 8,
+      "y": 6,
+      "r": 4,
+      "rate": 1.6
+     },
+     "depth": 0,
+     "bright": [
+      {
+       "t": 0,
+       "o": 0.2
+      }
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 780,
+       "y": 760,
+       "r": 0
+      },
+      {
+       "t": 0.9,
+       "x": 760,
+       "y": 700,
+       "r": 0
+      },
+      {
+       "t": 1.7,
+       "x": 560,
+       "y": 350,
+       "r": -16
+      },
+      {
+       "t": 3.0,
+       "x": 520,
+       "y": 380,
+       "r": -10
+      },
+      {
+       "t": 4.6,
+       "x": 560,
+       "y": 430,
+       "r": -20
+      },
+      {
+       "t": 5.6,
+       "x": 340,
+       "y": 300,
+       "r": -14
+      },
+      {
+       "t": 6.4,
+       "x": 330,
+       "y": 210,
+       "r": -26
+      },
+      {
+       "t": 7.06,
+       "x": 340,
+       "y": 220,
+       "r": -20
+      }
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "smokehills",
+     "w": 1280,
+     "id": "hf",
+     "depth": 0,
+     "colors": [
+      "#7a3a44",
+      "#5a2434"
+     ],
+     "color2": "#4a0c18",
+     "soft": 5,
+     "puffs": [
+      [
+       330,
+       570,
+       0.95,
+       -6,
+       0.75
+      ],
+      [
+       90,
+       540,
+       1.15,
+       -6,
+       0.75
+      ],
+      [
+       640,
+       640,
+       0.75,
+       -6,
+       0.7
+      ],
+      [
+       1010,
+       660,
+       0.7,
+       -7,
+       0.5
+      ]
+     ],
+     "x": 640,
+     "y": 360,
+     "idle": 0,
+     "change": "smoke takes the colour of its place"
+    },
+    {
+     "type": "svg",
+     "id": "gd",
+     "x": 640,
+     "y": 660,
+     "w": 1500,
+     "box": [
+      0,
+      0,
+      1500,
+      170
+     ],
+     "draw": "<defs><linearGradient id=\"gd\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d0303a\"/><stop offset=\".06\" stop-color=\"#8a1424\"/><stop offset=\"1\" stop-color=\"#2a0412\"/></linearGradient></defs><rect width=\"1500\" height=\"170\" fill=\"url(#gd)\"/>",
+     "idle": 0,
+     "depth": 0,
+     "h": 170
+    },
+    {
+     "type": "glow",
+     "x": 640,
+     "y": 590,
+     "w": 1500,
+     "color": "#ff4a3a55",
+     "idle": 0,
+     "flat": 0.08,
+     "depth": 0
+    },
+    {
+     "type": "object",
+     "kind": "desk",
+     "id": "dk",
+     "w": 196,
+     "depth": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 214,
+       "y": 494,
+       "s": 1
+      },
+      {
+       "t": 1.5,
+       "x": 234,
+       "y": 496,
+       "s": 1
+      },
+      {
+       "t": 3.2,
+       "x": 240,
+       "y": 496,
+       "s": 0.98
+      },
+      {
+       "t": 4.6,
+       "x": 330,
+       "y": 516,
+       "s": 0.76
+      },
+      {
+       "t": 5.4,
+       "x": 392,
+       "y": 532,
+       "s": 0.62
+      },
+      {
+       "t": 7.06,
+       "x": 414,
+       "y": 536,
+       "s": 0.57
+      }
+     ],
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "specks",
+     "n": 26,
+     "color": "#ff7a4a",
+     "depth": 0
+    },
+    {
+     "type": "shade",
+     "css": "radial-gradient(ellipse at 50% 50%, transparent 48%, #02010ac0 100%)",
+     "depth": 0
+    },
+    {
+     "type": "shade",
+     "depth": 0,
+     "css": "linear-gradient(#8a5a58, #b04a4a)",
+     "keys": [
+      {
+       "t": 0,
+       "x": 640,
+       "y": 360,
+       "s": 1,
+       "r": 0,
+       "o": 0.32
+      },
+      {
+       "t": 0.6,
+       "x": 640,
+       "y": 360,
+       "s": 1,
+       "r": 0,
+       "o": 0
+      }
+     ]
+    }
+   ],
+   "join": {
+    "type": "fade",
+    "d": 0.6
+   },
+   "world": "blood",
+   "before": 0
+  },
+  {
+   "id": "s18",
+   "sec": 1.72,
+   "lines": [],
+   "why": "its true name",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "cracktitle",
+     "w": 1280,
+     "id": "tt",
+     "text": "الوحش الصامت",
+     "size": 128,
+     "x": 640,
+     "y": 360,
+     "idle": 0
+    },
+    {
+     "type": "shade",
+     "depth": 0,
+     "css": "#000",
+     "in": {
+      "type": "fade",
+      "at": 1.45,
+      "d": 0.25
+     }
+    }
+   ],
+   "shakes": [
+    {
+     "at": 0.28,
+     "px": 14
+    }
+   ],
+   "join": {
+    "type": "cut",
+    "d": 0
+   },
+   "world": "blood",
+   "before": 0
+  }
+ ]
+}

@@ -44,7 +44,7 @@ For the checks only (never drawn): `cause` = id of the layer that touches this o
 | tentacles | n, core, len, w, colors, ring, eye, open:[{t,o}] 0 = rolled up, 1 = open: round cell with living arms |
 | rays | n, len, spread, color, at, d: light beams from x,y |
 
-`crowd` also has `sweep:{at,d,color}`: colour runs from one corner to the other. `blur` with `sharpAt`: the thing gets sharp at that time.
+`crowd` also has `sweep:{at,d,color}`: colour runs from one corner to the other. `blur` with `sharpAt`: the thing gets sharp at that time. `bright:[{t,o}]` = brightness over time (1 = as drawn, .2 = a shape in the dark, 1.4 = burning out); works on every layer, also with `filter`.
 
 ## Rigs: one character, any movement
 `parts:[{id,img,w,on,x,y,ax,ay,r,z,flip,act}]`. A part hangs `on` another; `x,y` = its joint measured from the parent's joint; `ax,ay` (0-1) = the point of the picture that sits on the joint (upper arm: .5,.08). `z<0` = behind the parent.

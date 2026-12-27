@@ -13,3 +13,13 @@ export const blob=(r:number,id:string,t:number,hi=.08,n=14,sp=1)=>smooth(new Arr
 /** round thing with 4 tones: body, shade crescent, light, small shine */
 export const Ball=({r,c,id,shine=true,x=0,y=0}:any)=><g transform={`translate(${x},${y})`}><clipPath id={id}><circle r={r}/></clipPath><circle r={r} fill={tone(c,-.42)}/><g clipPath={`url(#${id})`}><circle cx={-r*.13} cy={-r*.15} r={r*.93} fill={c}/><circle cx={-r*.3} cy={-r*.34} r={r*.58} fill={tone(c,.16)}/></g>{shine&&<ellipse cx={-r*.42} cy={-r*.48} rx={r*.17} ry={r*.11} fill={tone(c,.7)} transform={`rotate(-40 ${-r*.42} ${-r*.48})`}/>}</g>;
 export const blinkK=(t:number,id:string,e=3.4)=>{const u=(t+R(id+'b')*e)%e;return u<.16?Math.max(.06,Math.abs(u-.08)/.08):1};
+/** value over time inside a thing: [[t,v],...], measured middle curve */
+export const kf=(k:any,t:number,d=0)=>{if(!k||!k.length)return d;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<k[i][0]){const u=(t-k[i-1][0])/(k[i][0]-k[i-1][0]);return k[i-1][1]+(k[i][1]-k[i-1][1])*u*u*(3-2*u)}return k[k.length-1][1]};
+/** whole picture in stage pixels: use with x:640,y:360,w:1280 */
+export const Full=({children}:any)=><g transform="scale(.15625) translate(-640,-360)">{children}</g>;
+/** up-down gradient */
+export const LG=({id,c,x=0}:any)=><linearGradient id={id} x1="0" y1="0" x2={x} y2={x?0:1}>{c.map((q:any,i:number)=><stop key={i} offset={Array.isArray(q)?q[1]:i/(c.length-1)} stopColor={Array.isArray(q)?q[0]:q} stopOpacity={Array.isArray(q)?q[2]??1:1}/>)}</linearGradient>;
+/** Arabic word inside a drawing */
+export const Say=({x=0,y=0,s=30,c='#fff',children,a='middle',w=700,...q}:any)=><text x={x} y={y} fontSize={s} fill={c} textAnchor={a} fontWeight={w} fontFamily="'IBM Plex Sans Arabic'" direction="rtl" {...q}>{children}</text>;
+/** tapering limb through two joints */
+export const Limb=({p,w,c}:any)=><path d={`M${p[0]} Q${p[1]} ${p[2]}`} stroke={c} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" fill="none"/>;
