@@ -1,7 +1,7 @@
 // The cross-section set: air, cream layer, pink tissue, red and blue vessel, fat.
 import { T, V, C, noise, fbm, lerp, ss, clamp, tex, once, mat, mesh, tube, tissueBump, tissueMap, skinBump, streakBump, rng } from './kit.js';
 const fatTex = () => once('fat', () => { const r = rng(5), pts = [], n = 19; for (let j = 0; j < 6; j++) for (let i = 0; i < n; i++) pts.push([(i + .15 + r() * .7) / n, (j + .15 + r() * .7) / 6]);
-  return tex(1024, 256, (u, v) => { let a = 9, b = 9; u += (fbm(u * 30, v * 8, 3, 2) - .5) * .012; for (const p of pts) { let dx = Math.abs(p[0] - u); dx = Math.min(dx, 1 - dx); const d = Math.hypot(dx * 19, (p[1] - v) * 6); if (d < a) { b = a; a = d; } else if (d < b) b = d; } const e = b - a, k = ss(.05, .17, e), s = .9 + .16 * fbm(u * 70, v * 20, 1, 3); return [lerp(.70, .97, k) * s, lerp(.47, .82, k) * s, lerp(.13, .42, k) * s].map(x => clamp(x)); }, { mirror: false }); });
+  return tex(1024, 256, (u, v) => { let a = 9, b = 9; u += (fbm(u * 30, v * 8, 3, 2) - .5) * .012; for (const p of pts) { let dx = Math.abs(p[0] - u); dx = Math.min(dx, 1 - dx); const d = Math.hypot(dx * 19, (p[1] - v) * 6); if (d < a) { b = a; a = d; } else if (d < b) b = d; } const e = b - a, k = ss(.03, .2, e), s = .9 + .16 * fbm(u * 70, v * 20, 1, 3); return [lerp(.76, .97, k) * s, lerp(.53, .82, k) * s, lerp(.18, .45, k) * s].map(x => clamp(x)); }, { mirror: false }); });
 export const PINK = C(0xeea69b), CREAM = C(0xf0d3bf), OCHRE = C(0xc98a66), HOT = C(0xc9211c);
 
 export class Section {
@@ -18,8 +18,8 @@ export class Section {
     for (let i = 0; i < uvF.count; i++) uvF.setXY(i, uvF.getX(i) * 1.5, uvF.getY(i) * .62);
     scene.add(this.topM, this.frontM);
     const w = dy => Array.from({ length: 41 }, (_, i) => { const x = lerp(-half, half, i / 40); return V(x, yv + dy + this.wave(x), .1); });
-    this.red = mesh(tube(w(0), .105, { seg: 200, rad: 16 }), mat({ color: 0xd3252c, roughness: .3, clearcoat: .5, clearcoatRoughness: .3 }));
-    this.blue = mesh(tube(w(-.34), .105, { seg: 200, rad: 16 }), mat({ color: 0x4a5fc4, roughness: .32, clearcoat: .5, clearcoatRoughness: .3 }));
+    this.red = mesh(tube(w(0), .118, { seg: 200, rad: 16 }), mat({ color: 0xdc2830, roughness: .28, clearcoat: .5, clearcoatRoughness: .3 }));
+    this.blue = mesh(tube(w(-.34), .118, { seg: 200, rad: 16 }), mat({ color: 0x4c62cc, roughness: .32, clearcoat: .5, clearcoatRoughness: .3 }));
     scene.add(this.red, this.blue);
     if (fat) { const m = fatTex(); this.fatM = mesh(new T.PlaneGeometry(half * 2, 1.9), mat({ map: m, bumpMap: m, bumpScale: 3, roughness: .6 }), { cast: false, pos: [0, yv - 1.0, -.16] }); scene.add(this.fatM); }
     this.update();
@@ -41,13 +41,13 @@ export class Section {
   }
 }
 // ---------- hair with root in a see-through sleeve. path: from root (0) to tip (1); split: share of the length inside the tissue
-export const barkMat = (o = {}) => mat({ vertexColors: true, roughness: .5, bumpMap: streakBump(), bumpScale: 1.3, clearcoat: .25, clearcoatRoughness: .4, ...o });
-export function hairGeo(pts, { r = .092, bulb = 2.2, split = .5, dark = 0x33241c, inside = 0x6b342e, tip = 1, seg = 90, bulbLen = .2, taper = .75 } = {}) {
+export const barkMat = (o = {}) => mat({ vertexColors: true, roughness: .46, bumpMap: streakBump(), bumpScale: 1.3, clearcoat: .55, clearcoatRoughness: .3, ...o });
+export function hairGeo(pts, { r = .1, bulb = 2.2, split = .5, dark = 0x3a281e, inside = 0x6e2f27, tip = 1, seg = 90, bulbLen = .25, taper = .75 } = {}) {
   const c = pts.getPoint ? pts : new T.CatmullRomCurve3(pts), L = c.getLength(), bl = bulbLen * 2 / L;
-  const rf = u => { const s = u * L, b = s < bulbLen * 2.4 ? 1 + (bulb - 1) * Math.pow(Math.sin(clamp(s / (bulbLen * 2.4)) ** .62 * Math.PI), 1) : 1; const cap = Math.sqrt(clamp(s / .08)); const end = tip < 1 ? lerp(1, tip, ss(L - taper, L, s)) : 1; const e2 = u > 1 - .05 / L ? Math.sqrt(clamp((1 - u) * L / .05)) : 1; return r * b * cap * end * e2 + 1e-4; };
+  const rf = u => { const s = u * L, b = s < bulbLen * 2.4 ? 1 + (bulb - 1) * Math.sin(clamp(s / (bulbLen * 2.4)) ** .8 * Math.PI) : 1; const cq = clamp(s / .2), cap = Math.sqrt(cq * (2 - cq)); const end = tip < 1 ? lerp(1, tip, ss(L - taper, L, s)) : 1; const e2 = u > 1 - .05 / L ? Math.sqrt(clamp((1 - u) * L / .05)) : 1; return r * b * cap * end * e2 + 1e-4; };
   const g = tube(c, rf, { seg, rad: 14 }), p = g.attributes.position, col = new Float32Array(p.count * 3), a = C(dark), b = C(inside), q = new T.Color(), rad = 14;
   for (let i = 0, k = 0; i <= seg; i++) for (let j = 0; j <= rad; j++, k++) { q.copy(i / seg < split ? b : a); col.set([q.r, q.g, q.b], k * 3); }
-  g.setAttribute('color', new T.BufferAttribute(col, 3)); const uv = g.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getY(i) * 1.5, uv.getX(i) * L * .35); return g;
+  g.setAttribute('color', new T.BufferAttribute(col, 3)); const uv = g.attributes.uv; for (let i = 0; i < uv.count; i++) { const s = uv.getX(i) * L; if (s < bulbLen * 2.6) uv.setXY(i, .5, bulbLen * 2.6 * .35); else uv.setXY(i, uv.getY(i) * 1.5, s * .35); } return g;
 }
 export const sleeveMat = () => { const m = new T.MeshPhysicalMaterial({ color: 0xffe6dc, transparent: true, opacity: 1, roughness: .3, depthWrite: false }); m.onBeforeCompile = s => { s.fragmentShader = s.fragmentShader.replace('#include <opaque_fragment>', `float fr = 1. - abs(dot(normalize(vViewPosition), normal)); diffuseColor.a = .12 + .7 * pow(fr, 2.6); outgoingLight = mix(outgoingLight, vec3(1., .86, .8), .35);\n#include <opaque_fragment>`); }; return m; };
-export function sleeveGeo(pts, { r = .15, bulb = 1.75, flare = 1.25 } = {}) { const c = new T.CatmullRomCurve3(pts), L = c.getLength(); return tube(c, u => { const s = u * L; return r * (1 + (bulb - 1) * Math.sin(clamp(s / .62) ** .6 * Math.PI)) * Math.sqrt(clamp(s / .12)) * lerp(1, flare, ss(.7, 1, u)) + 1e-4; }, { seg: 60, rad: 24 }); }
+export function sleeveGeo(pts, { r = .15, bulb = 1.75, flare = 1.25 } = {}) { const c = new T.CatmullRomCurve3(pts), L = c.getLength(); return tube(c, u => { const s = u * L; return r * (1 + (bulb * 1.12 - 1) * Math.sin(clamp(s / .84) ** .8 * Math.PI)) * Math.sqrt(clamp(s / .16) * (2 - clamp(s / .16))) * lerp(1, flare, ss(.7, 1, u)) + 1e-4; }, { seg: 60, rad: 24 }); }

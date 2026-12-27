@@ -4,7 +4,7 @@ import { Section, sleeveGeo, sleeveMat } from './section.js';
 import { surfer, GrowHair, March, ring, razorFront, razorSide, foamMat } from './parts.js';
 const RED = 0xd22430, BLUE = 0x3b87cf;
 function inside(side) {
-  const bad = side === 'bad', scene = new T.Scene(); scene.background = bg(bad ? 'red' : 'blue'); lights(scene); const camera = cam({ elev: 14 }), S = new Section(scene, { y0: .7, yv: -2.7, seed: 9 }), sm = sleeveMat(), R = rng(3);
+  const bad = side === 'bad', scene = new T.Scene(); scene.background = bg(bad ? 'red' : 'blue'); lights(scene); const camera = cam({ elev: 14 }), S = new Section(scene, { y0: .64, yv: -2.56, seed: 9 }), sm = sleeveMat(), R = rng(3);
   const bulbs = [-3.55, -.92, 1.93, 4.75], hy = -1.5, sl = .36, hairs = bulbs.map((x, i) => {
     const curl = bad && i < 2, sx = x + (.72 - hy) * sl, pts = [V(x, hy, .12), V(x + .8 * sl, hy + .8, .12), V(x + 1.6 * sl, hy + 1.6, .12), V(sx, .72, .12)];
     if (curl) { const r = .62, cx = sx + .75, cy = .82; for (let a = 165; a >= -85; a -= 21) pts.push(V(cx + Math.cos(a * Math.PI / 180) * r * (a < 30 ? 1.02 : 1), cy + Math.sin(a * Math.PI / 180) * r, .14)); } else pts.push(V(sx + .7, 2.65, .12), V(sx + 1.5, 4.9, .12));

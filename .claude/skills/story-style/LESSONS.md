@@ -84,3 +84,12 @@ Add one line per lesson. Delete a line that proves wrong.
 | the judge's list is long and every point is small | faults were fixed one at a time | write all corrections of one film as one script, check with one sheet of the marked seconds, then render once |
 | a rebuilt film carries a brand | sign copied from the reference | invented names only |
 | a second look finds what the first missed | the maker sees the plan, not the picture | independent judge with no opinion given |
+| the same fault marked in five films | the fault sits in a shared part (tissue, bulbs, vessels) | correct the shared part first, then look at each film again |
+| cutting a hair reads as pulling it | the whole hair rises with its root | the cut piece shows a clean end, the stub stays in the skin; a root is shown only on the pulled hair |
+| the closed blade misses the hair | only the open position was checked | check the tool in three seconds: open, touching, closed |
+| the yellow film sits in the wrong place | drawn as an even band | the crest goes to the hair, the low part to the skin between hairs |
+| a crust jumps in | one element faded in | cracks first, then the white crust about one second later |
+| rain in front of the lens looks like plastic rods | solid tubes near the camera | soft textured planes, no shadow |
+| flutes on a hair bulb | bark texture stretched round a wide shape | hold the texture's side coordinate constant at the bulb |
+| the last seconds feel flat | the climax reaches its end value too early | let two or three values keep growing until the cut |
+| the wash looks like fog | streams too wide and too many | few streams with clear gaps, drops on top |

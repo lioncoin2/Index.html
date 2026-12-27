@@ -40,13 +40,13 @@ export function canvasTex(c, { srgb = true, repeat = [1, 1], mirror = true } = {
 }
 const memo = {}; export const once = (k, fn) => memo[k] ??= fn();
 export const skinBump = () => once('skinBump', () => tex(512, 512, (u, v) => .5 + .5 * (fbm(u * 60, v * 60, 0, 3) - .5) + .35 * (fbm(u * 14, v * 14, 4, 3) - .5), { srgb: false }));
-export const tissueBump = () => once('tissueBump', () => tex(1024, 1024, (u, v) => { const w = fbm(u * 4, v * 4, 9, 2) * .8; const a = fbm(u * 40 + w, v * 66 + w * 2, 1, 2), b = noise(u * 95 + w * 3, v * 140 + w * 3, 5); return clamp(.72 * a + .28 * b); }, { srgb: false }));
-export const tissueMap = () => once('tissueMap', () => tex(1024, 1024, (u, v) => { const w = fbm(u * 5, v * 5, 9, 2) * 1.2, n = fbm(u * 40 + w, v * 66 + w * 2, 1, 3); const k = clamp((n - .3) * 2.1); return [lerp(.97, 1, k), lerp(.9, 1.02, k), lerp(.89, 1.02, k)]; }));
+export const tissueBump = () => once('tissueBump', () => tex(1024, 1024, (u, v) => { const w = fbm(u * 4, v * 4, 9, 2) * .8; const a = fbm(u * 52 + w, v * 70 + w * 1.4, 1, 2), b = noise(u * 130 + w * 3, v * 150 + w * 3, 5); return clamp(.56 * a + .44 * b); }, { srgb: false }));
+export const tissueMap = () => once('tissueMap', () => tex(1024, 1024, (u, v) => { const w = fbm(u * 5, v * 5, 9, 2) * 1.2, n = fbm(u * 52 + w, v * 70 + w * 1.4, 1, 3); const k = clamp((n - .3) * 2.1); return [lerp(.97, 1, k), lerp(.9, 1.02, k), lerp(.89, 1.02, k)]; }));
 export const streakBump = () => once('streakBump', () => tex(256, 512, (u, v) => fbm(u * 40, v * 6, 2, 3), { srgb: false }));
 
 export function bg(kind) { // radial gradient background
   const c = document.createElement('canvas'); c.width = 360; c.height = 318; const g = c.getContext('2d');
-  const G = { red: ['#96332a', '#7a271e', '#4a1511'], blue: ['#2a7db6', '#1c639a', '#0d3a63'] }[kind] || kind;
+  const G = { red: ['#9c382c', '#822b20', '#4e1711'], blue: ['#2a7db6', '#1c639a', '#0d3a63'] }[kind] || kind;
   const r = g.createRadialGradient(205, 125, 10, 190, 140, 265); r.addColorStop(0, G[0]); r.addColorStop(.45, G[1]); r.addColorStop(1, G[2]);
   g.fillStyle = r; g.fillRect(0, 0, 360, 318); const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace; return t;
 }
@@ -84,9 +84,9 @@ export class Crowd {
   set(i, p, s = 1, r = [0, 0, 0]) { const o = this.o; o.position.copy(p); typeof s === 'number' ? o.scale.setScalar(Math.max(s, 1e-5)) : o.scale.set(...s); o.rotation.set(...r); o.updateMatrix(); this.m.setMatrixAt(i, o.matrix); }
   done() { this.m.instanceMatrix.needsUpdate = true; }
 }
-export const crumple = () => once('crumple', () => tex(512, 256, (u, v) => { const a = Math.abs(fbm(u * 15, v * 7.5, 3, 3) - .5) * 2.6, b = noise(u * 26, v * 13, 8); return clamp(.65 * a + .35 * b); }, { srgb: false }));
+export const crumple = () => once('crumple', () => tex(512, 256, (u, v) => { const a = Math.abs(fbm(u * 10, v * 5, 3, 2) - .5) * 2.4, b = noise(u * 20, v * 10, 8); return clamp(.65 * a + .35 * b); }, { srgb: false }));
 export const germs = (n, sc) => new Crowd(new T.CapsuleGeometry(.08, .15, 6, 16), mat({ color: 0x55d238, roughness: .36, emissive: 0x2c7a1c, emissiveIntensity: .35 }), n, sc);
-export const cells = (n, sc) => new Crowd(lumpy(.17, .09, 4.2, 3, 5), mat({ color: 0xdfe9f5, roughness: .42, emissive: 0x7f93b4, emissiveIntensity: .16, bumpMap: crumple(), bumpScale: 6 }), n, sc);
+export const cells = (n, sc) => new Crowd(lumpy(.17, .09, 4.2, 3, 5), mat({ color: 0xdfe9f5, roughness: .42, emissive: 0x7f93b4, emissiveIntensity: .16, bumpMap: crumple(), bumpScale: 3.4 }), n, sc);
 export const pus = (n, sc) => new Crowd(new T.SphereGeometry(.1, 24, 18), mat({ color: 0xf2dfa0, roughness: .38, emissive: 0x6b5a28, emissiveIntensity: .25 }), n, sc);
 
 // ---------- sculpting: smooth union of solids -> smooth mesh
