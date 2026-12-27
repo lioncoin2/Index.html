@@ -19,4 +19,6 @@ You did not make this video. Judge only what you see in frames, hear or measure.
 - FIX: right idea, visible difference. Give the time, the difference and the direction of the correction.
 - FAIL: wrong style, looks cheap, or copied content.
 
+**If the new video is a rebuild made to learn** (the maker says so), skip check 5: closeness is the goal. Look at both at the same second, at least every 1.5 s, both panels. For each part give a mark from 0 to 10, where 10 means a viewer cannot tell which is the original. Run `lab/tools/score.py` and look hardest at the moments it lists.
+
 **Report:** table `part | verdict | time | what is wrong | what to change`, then the three differences a normal viewer notices first. Edit nothing except your own sheets.

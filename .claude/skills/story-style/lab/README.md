@@ -1,0 +1,43 @@
+# Lab: the 3D film engine
+
+three.js scenes rendered frame by frame in headless Chromium. No generation credits. About 0.2 to 0.3 s per frame on 4 cores with 3 workers, so 2.5 to 4 minutes for 24 s.
+
+**Set up once:** node, Playwright with Chromium, ffmpeg, python3 with numpy. Then in this folder: `npm i three@0.170.0 @fontsource/poppins` (both open source; not stored here).
+
+## Make a film
+```bash
+node --check src/ID.js                                   # copy to .mjs first if node complains about import
+tools/shots.sh ID sheet.png 0.5,2.2,4,7,10,14,18,23      # quick look, PW=300 tile width, WORKERS=3
+tools/film.sh ID OUT                                     # all frames and OUT/ID.mp4 (SKIP=1 continues, SEC=24)
+python3 tools/sound.py OUT/ID.mp4 cues/ID.json OUT/ID_sound.mp4
+```
+## Learn from a reference
+```bash
+tools/ref.sh REF.mp4 out.png 0.5,2,4                     # frames of the reference
+tools/pairs.sh REF.mp4 ID out.png 0.5,2,4                # reference above, ours below
+tools/big.sh REF.mp4 ID out.png 16.8                    # one moment, full size: use it for every new object
+python3 tools/ab.py REF.mp4 ID SECOND out.png CROP       # one moment, big
+tools/beside.sh REF.mp4 OURS.mp4 out.mp4                 # film: ours left, original right. Study only, never publish
+python3 tools/score.py REF.mp4 OURS.mp4                  # colour and shape distance, the eight worst moments
+python3 tools/bands.py REF.mp4 OURS.mp4                  # sound: share per band and level
+tools/finish.sh ID OUT [REF.mp4]                         # sound, side by side, loop and flicker checks in one go
+```
+
+## How a film file looks
+`export default { dur: 24, acts: [{ from, to, share, build }] }`. `build(side)` gets `'bad'` (top) or `'good'` (bottom) and returns `{ scene, camera, update(t), over? }`. Acts with the same `share` use one scene. `over(ctx, y0, t)` draws flat text.
+One unit is 100 px of the panel at z = 0. The panel is 720 x 637, so x runs from -3.6 to 3.6 and y from -3.2 to 3.2.
+
+## Parts
+| file | gives |
+|---|---|
+| `src/kit.js` | numbers (`keys ss lin outC inC rng noise fbm`), `sculpt paint warp sd smin smax`, `tube lumpy Crowd`, `germs cells pus`, `bg lights cam mat skinMat`, textures |
+| `src/section.js` | `Section` (skin cut open; `update({bump, red, tint, topTint, side})`), hair with root and sleeve |
+| `src/parts.js` | `surfer` (find the surface), `GrowHair`, `March` (white cells), razor, foam, rounded box |
+| `src/tools.js`, `src/face.js`, `src/nose.js` | scissors, tweezers, finger with nail, nose seen from below |
+| `src/start.js` | a small running film to copy for each new topic |
+| `src/v7.js` | `voro Steam Rain Splash` |
+| `src/ear.js` | ear, swab, dropper, canal with eardrum and small bones, oil, sound rings |
+| `src/v1.js` | bedroom, window, curtains, head in profile with open skull, portrait with lids and mouth |
+| `src/v3.js` | house, garden, signs, banknotes, phone screen, counter |
+
+`v1` to `v7` are rebuilds made to learn. Do not publish them: their topics and framing belong to the references. New films use the parts, not these scenes.

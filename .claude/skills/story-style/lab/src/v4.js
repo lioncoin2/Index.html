@@ -1,0 +1,81 @@
+// v4: grey hair plucked again and again (bad) against cut (good)
+import { T, V, C, rng, lerp, ss, lin, clamp, keys, inC, outC, bg, lights, cam, mat, mesh, tube, cells, noise, fbm, skinMat, SKIN, streakBump, once } from './kit.js';
+import { Section, hairGeo, barkMat, sleeveGeo, sleeveMat } from './section.js';
+import { scissors, tweezers } from './tools.js';
+
+const whiteMat = () => mat({ color: 0xe9ebee, roughness: .4, clearcoat: .3, emissive: 0x8899aa, emissiveIntensity: .08 });
+function inside(side) {
+  const bad = side === 'bad', scene = new T.Scene(); scene.background = bg(bad ? 'red' : 'blue'); lights(scene);
+  const camera = cam({ elev: 15 }), S = new Section(scene, { y0: .26, yv: -2.3, seed: 4 }), X = -.02, bot = -1.82, sm = sleeveMat(), bm = barkMat();
+  const roots = [V(-2.93, -1.72, .08), V(2.9, -1.82, .08)], tips = [V(-3.12, 4.2, .1), V(3.18, 4.2, .1)], R = rng(5);
+  const dots = new T.Group(); scene.add(dots);
+  roots.forEach((a, i) => { const b = tips[i], sp = (.26 - a.y) / (b.y - a.y), pt = k => a.clone().lerp(b, k); scene.add(mesh(hairGeo([0, .33, .66, 1].map(pt), { split: sp }), bm), mesh(sleeveGeo([a.clone().add(V(0, -.17, .05)), pt(sp * .5).add(V(0, 0, .05)), pt(sp).add(V(0, 0, .05))]), sm, { cast: false }));
+    const dm = mat({ color: 0x5a2a24, roughness: .35, clearcoat: .5 }); for (let k = 0; k < 34; k++) { const q = k < 20 ? R() * .22 : R(), p = pt(q * sp * .95), s = (.018 + R() * .03) * (q < .22 ? 1.25 : .8); dots.add(mesh(new T.SphereGeometry(s, 10, 8), dm, { pos: [p.x + (R() - .5) * (q < .2 ? .24 : .1), p.y + (R() - .5) * .1, .2 + R() * .06] })); } });
+  const SL = mesh(sleeveGeo([V(X, bot - .17, .14), V(X, -.8, .14), V(X, .28, .14)], { r: .19 }), sm, { cast: false }); scene.add(SL);
+  // the white hair is one unit-long tube with its own bulb; length and thickness change
+  const full = 6.1, wm = whiteMat(), hairOf = r => mesh(hairGeo([V(X, bot, .1), V(X, bot + 2, .1), V(X, bot + 4, .1), V(X, bot + full, .1)], { r, dark: 0xffffff, inside: 0xf6efec, split: .33, bulb: 1.8, bulbLen: .2 }), mat({ vertexColors: true, color: 0xeceef1, roughness: .4, clearcoat: .3 }));
+  const clipP = new T.Plane(V(0, -1, 0), 9); // the cut or growing end
+  const set = (o, len) => { o.material.clippingPlanes = [clipP]; clipP.constant = bot + len; };
+  const tipBall = mesh(new T.SphereGeometry(1, 16, 10, 0, 6.3, 0, 1.6), wm); scene.add(tipBall);
+  const zoom = t => keys(t, 2.7, 1, 6, 1.02, 9, 1.07, 12.5, 1.16, 16.6, 1.2);
+  if (bad) {
+    const H = [.1, .078, .052].map(hairOf); H.forEach(h => scene.add(h)); const rr = [.1, .078, .052];
+    const tw = tweezers({ len: 5, w: .17, open: .05, color: 0x9db2b9, z: .2 }); scene.add(tw);
+    const plug = mesh(tube([V(X, bot - .05, .16), V(X, -1.5, .16), V(X, -1, .16), V(X, .3, .16)], u => .15 * (1 + .35 * Math.exp(-(((u - .12) / .12) ** 2)) + .55 * ss(.93, 1, u)) * Math.sqrt(clamp(u / .05 + .12)), { rad: 24, seg: 80 }), mat({ color: 0xb8232a, roughness: .4, clearcoat: .4 })); scene.add(plug);
+    const M = 24, K = cells(M, scene), kk = Array.from({ length: M }, (_, i) => { const lf = i < 9, a = R() * 6.28, rad = .35 + R() * .5; return { t0: lf ? 10.2 + i * .07 : 11.0 + Math.floor((i - 9) / 4) * .36 + (i % 4) * .1, from: lf ? -4.3 : 4.3, slot: V(X - .05 + Math.cos(a) * rad * 1.15, -.75 + Math.sin(a) * rad * 1.75, .42 + R() * .25), rot: [R() * 6, R() * 6, R() * 6], s: .95 + R() * .35, turn: X + (lf ? -.8 : 1.1) + (R() - .5) * .4, out: 13.9 + R() * 1.1 }; });
+    const NF = 130, fib = new T.InstancedMesh(new T.CapsuleGeometry(.026, .4, 4, 8), mat({ color: 0xf1e2cf, roughness: .6 }), NF); fib.castShadow = fib.receiveShadow = true; fib.frustumCulled = false; scene.add(fib); const o = new T.Object3D(), F = Array.from({ length: NF }, () => ({ p: V(X + (R() + R() - 1) * .52, lerp(-1.85, .1, R()), .05 + R() * .16), r: R() * 6.28, y: R() * .8 - .4, t0: 12.2 + R() * 2, s: .7 + R() * .8 }));
+    const pl = [4.72, 8.3, 10.65], grow0 = [0, 5.0, 8.6];
+    return { scene, camera, update(t) {
+      camera.aim(zoom(t), [lerp(0, -.06, ss(4, 13, t)), 0, 0]);
+      const c = t < pl[0] ? 0 : t < pl[1] ? 1 : t < pl[2] ? 2 : 3; const near = pl[Math.min(c, 2)], strain = c < 3 ? ss(near - 1.0, near - .12, t) : 0, out = c < 3 ? inC(lin(near - .16, near, t)) : 0, lift = strain * .42 + out * 6;
+      const len = c === 0 ? full : c < 3 ? keys(t, grow0[c], .04, grow0[c] + 1.9, full * .72, grow0[c] + 2.2, full) : 0;
+      H.forEach((h, i) => { h.visible = i === c && len > .05; h.position.y = lift; }); if (c < 3) { set(H[c], len + lift); tipBall.visible = len > .3 && len < full; tipBall.scale.setScalar(rr[c]); tipBall.position.set(X, bot + len + lift - .01, .1); } else tipBall.visible = false;
+      const tin = c < 3 ? ss(near - 1.25, near - .75, t) : 0; tw.visible = c < 3 && (c === 0 || tin > 0); tw.userData.pose(V(X + (c === 0 ? 0 : (1 - tin) * 2.4), 2.45 + lift + (c === 0 ? 0 : (1 - tin) * 2.4), .15), 56, .02 + (1 - (c === 0 ? 1 : tin)) * .05);
+      const hump = strain * (1 - ss(near, near + .3, t)) * [.2, .32, .5, 0][c], red = [.06, .22, .5][Math.min(c, 2)] * 1, sw = ss(10.6, 11.3, t) * (1 - ss(12.6, 13.8, t));
+      const scar = ss(12.6, 15, t), R0 = keys(t, 4, 0, 5, .16, 8, .3, 9, .48, 10.7, .5, 11.4, .95, 12.6, .95, 14.8, 0);
+      S.update({ bump: (x, z) => { const d = x - X; return (hump + sw * .24) * Math.exp(-(d * d) / (.12 + sw * .5) - z * z * 1.1); }, red: (x, y) => { const d = x - X; return 1.45 * R0 * Math.exp(-(d * d) / (1.1 + 1.6 * R0) - ((y + .75) ** 2) / 3.2); }, tint: (x, y, col) => { const d = x - X; col.lerp(C1, .7 * scar * Math.exp(-(d * d) / .34) * (1 - ss(-1.7, -2.1, y))); }, topTint: (x, z, col) => col.lerp(C2, .8 * scar * Math.exp(-((x - X) ** 2) / .16)) });
+      const p1 = [[4.7, 4.88, 5.2, 5.5], [8.28, 8.45, 8.75, 9.0], [10.6, 10.85, 11.9, 12.5]].map(k => ss(k[0], k[1], t) * (1 - ss(k[2], k[3], t))); const pi = p1.indexOf(Math.max(...p1)), pv = p1[pi]; plug.visible = pv > .02; const pw = pi === 2 ? 1.35 : 1; plug.scale.set(pv * pw, 1 + sw * .06, pv * pw); plug.position.x = X * (1 - pv * pw); plug.position.y = sw * .1 + (pi === 2 ? .3 * pv : 0);
+      const sl = 1 + ss(8.5, 9.2, t) * .35 + sw * .25; SL.visible = scar < .6; SL.scale.x = sl; SL.position.x = X * (1 - sl); SL.position.z = sw * .06; SL.position.y = strain * .06;
+      kk.forEach((q, i) => { const k = lin(q.t0, q.t0 + 1.7, t); if (k <= 0) return K.set(i, V(0, -20), 0); const p = V(0, 0), y = -2.2 + S.wave(q.from); if (k < .5) p.set(lerp(q.from, q.turn, k / .5), lerp(y, -1.7, k / .5) + .06 * Math.sin(i + k * 12), .4); else { const e = ss(.5, 1, k); p.set(lerp(q.turn, q.slot.x, e), lerp(-1.7, q.slot.y, e), lerp(.4, q.slot.z, e)); } p.x += .02 * Math.sin(t * 3 + i * 1.7); K.set(i, p, q.s * ss(0, .12, k) * (1 - ss(q.out, q.out + 1, t)), [q.rot[0] + t * .4, q.rot[1] + k * 4, q.rot[2]]); }); K.done();
+      F.forEach((q, i) => { const k = ss(q.t0, q.t0 + .8, t); o.position.copy(q.p); o.rotation.set(0, q.y, q.r); o.scale.set(Math.max(k, 1e-4), q.s * Math.max(k, 1e-4), Math.max(k, 1e-4)); o.updateMatrix(); fib.setMatrixAt(i, o.matrix); }); fib.instanceMatrix.needsUpdate = true;
+    } };
+  }
+  const h = hairOf(.11); scene.add(h); const sc = scissors({ color: 0xc3d0d1, ball: true, w: .3, cut: 1.2 }); scene.add(sc);
+  const cuts = [3.9, 8.05, 10.5], cl = 3.15, piece = mesh(tube([V(0, 0, .1), V(0, 3, .1)], .095, { rad: 14 }), wm); scene.add(piece);
+  return { scene, camera, update(t) {
+    camera.aim(zoom(t), [lerp(0, -.06, ss(4, 13, t)), 0, 0]); S.update({});
+    let len = full, last = -9, next = 99; for (const q of cuts) if (t >= q) last = q; else { next = q; break; }
+    if (last > 0) len = keys(t, last + .15, cl, last + 2.1, cl + 1.5, last + 3, full); set(h, len); tipBall.visible = len < full; tipBall.scale.setScalar(.11); tipBall.position.set(X, bot + len - .01, .1);
+    const k = t - last; piece.visible = last > 0 && k < .5; piece.position.set(X + k * .6, bot + cl + k * 5, .02); piece.rotation.z = -k * .5;
+    const n = next < 99 ? ss(next - 1.05, next - .55, t) : 0, away = last > 0 ? ss(last + .05, last + .45, t) : 1, on = Math.max(n, 1 - away), dist = Math.min(Math.abs(t - next), Math.abs(t - last)); sc.visible = on > .01; sc.userData.pose(V(X + (1 - on) * 4, bot + cl + (1 - on) * 2.6, .5), 33, lerp(1.2, 14, clamp(dist / .3)));
+  } };
+}
+const C1 = C(0xf3dcc8), C2 = C(0xfffaf2);
+
+// ---------- outside: top of the head with a parting
+const hy = (x, z) => .62 - .108 * x * x + .0008 * x * x * x * x - .125 * z * z - .08 * Math.exp(-x * x / .16) * ss(3.4, -2.5, z) - .03 * Math.exp(-x * x / .02), MID = 1.0;
+function strands(bald) {
+  const R = rng(31), N = 1500, S = 16, Q = 4, pos = new Float32Array(N * (S + 1) * (Q + 1) * 3), col = new Float32Array(pos.length), idx = [], c = new T.Color(), A = C(0x050404), B = C(0x23150e), G = C(0x8f98a2); let v = 0;
+  for (let i = 0; i < N; i++) { const s = i % 2 ? 1 : -1, z0 = lerp(-3.4, 3.0, (i + R()) / N) + (R() - .5) * .08, jag = .1 + Math.pow(R(), 3) * .2, dz = z0 - MID, hole = bald && Math.abs(dz) < .72 ? Math.sqrt(.72 ** 2 - dz * dz) * (.86 + R() * .4) : 0, x0 = Math.max(jag, hole), L = 5.4, r = .018 + R() * .017, gx = .1 + R() * 3.6, gray = Math.abs(dz) < .62 + (R() - .5) * .34, wig = R() * 6, lift = R() * .035, shade = R(), sweep = .05 + R() * .03;
+    for (let k = 0; k <= S; k++) { const u = k / S, x = s * (x0 + (L - x0) * Math.pow(u, 1.35)), a = Math.abs(x), z = z0 + (z0 - .6) * .045 * a - .022 * a * a * .9 + .04 * Math.sin(a * 1.4 + wig), y = hy(x, z) + .02 + lift * ss(0, .1, u); const taper = r * (u < .04 ? .5 : 1);
+      c.copy(A).lerp(B, shade * .75); if (gray) c.lerp(G, 1 - ss(gx + 1.2, gx + 1.35, a)); c.multiplyScalar(.85 + .3 * shade);
+      for (let q = 0; q <= Q; q++, v++) { const w = q / Q * 6.2832; pos[v * 3] = x; pos[v * 3 + 1] = y + Math.cos(w) * taper; pos[v * 3 + 2] = z + Math.sin(w) * taper; col.set([c.r, c.g, c.b], v * 3); if (k < S && q < Q) { const b = v + Q + 1; s > 0 ? idx.push(v, v + 1, b, b, v + 1, b + 1) : idx.push(v, b, v + 1, b, b + 1, v + 1); } } } }
+  const g = new T.BufferGeometry(); g.setAttribute('position', new T.BufferAttribute(pos, 3)); g.setAttribute('color', new T.BufferAttribute(col, 3)); g.setIndex(idx); g.computeVertexNormals(); return g;
+}
+function outside(side) {
+  const bad = side === 'bad', scene = new T.Scene(); scene.background = bg(bad ? 'red' : 'blue'); lights(scene, { area: 6, dir: [-3, 7, 6], key: 2.3, sky: 1.35 }); const camera = cam({ fov: 28 });
+  const under = new T.PlaneGeometry(13, 6.75, 160, 90); under.rotateX(-Math.PI / 2); const up = under.attributes.position; for (let i = 0; i < up.count; i++) { const z = up.getZ(i) - .02; up.setXYZ(i, up.getX(i), hy(up.getX(i), z) - .012, z); } under.computeVertexNormals(); const uc = new T.Color(), HOT2 = C(0xe9a08c), K1 = C(0x1a1410), K2 = C(0xe9b9a3);
+  const paintU = b => { const c = under.attributes.color ??= new T.BufferAttribute(new Float32Array(up.count * 3), 3); for (let i = 0; i < up.count; i++) { const x = up.getX(i), z = up.getZ(i), a = Math.abs(x), d = Math.hypot(x, z - MID); uc.copy(K2).lerp(K1, ss(.3, .55, a) * (1 - ss(2.75, 2.95, z)) * (1 - b * (1 - ss(.72, 1.0, d)))); uc.lerp(HOT2, b * .85 * (1 - ss(.45, 1.0, d + .5 * (noise(x * 7, z * 7) - .5) + .22 * (noise(x * 19, z * 15) - .5)))); c.setXYZ(i, uc.r, uc.g, uc.b); } c.needsUpdate = true; }; scene.add(mesh(under, skinMat({ side: T.DoubleSide })));
+  const fg = new T.PlaneGeometry(13, 3.4, 120, 40); fg.rotateX(-Math.PI / 2); const fp = fg.attributes.position, fc = new Float32Array(fp.count * 3); for (let i = 0; i < fp.count; i++) { const x = fp.getX(i), z = fp.getZ(i) + 4.3; const h = .62 - .12 * x * x + .0008 * x * x * x * x - .125 * z * z - .05; fp.setXYZ(i, x, h, z); uc.copy(K2).multiplyScalar(1.02); fc.set([uc.r, uc.g, uc.b], i * 3); } fg.setAttribute('color', new T.BufferAttribute(fc, 3)); fg.computeVertexNormals(); scene.add(mesh(fg, skinMat()));
+  const g0 = strands(false), g1 = bad ? strands(true) : null, a0 = g0.attributes.position.array.slice(), a1 = g1 && g1.attributes.position.array, hair = mesh(g0, mat({ vertexColors: true, roughness: .5, clearcoat: .12, clearcoatRoughness: .5 })); scene.add(hair);
+  const base = V(-.1, hy(.1, MID) + .02, MID), wpts = [V(0, 0, 0), V(.02, .75, 0), V(.05, 1.45, 0), V(-.12, 2.2, 0), V(-.02, 3.0, 0), V(.12, 3.75, 0)], wg = tube(wpts, u => .05 * (u > .98 ? .8 : 1), { seg: 70, rad: 10 }), white = new T.Group(), wm = whiteMat(), gm = whiteMat(), gp = new T.Plane(V(0, -1, 0), 99); gm.clippingPlanes = [gp]; white.add(mesh(wg, gm)); white.add(mesh(new T.SphereGeometry(.075, 14, 10), mat({ color: 0xf2e2d2 }), { scale: [1, 1.5, 1] })); scene.add(white); const stub = mesh(tube([V(0, 0, 0), V(.02, .42, 0)], .05, { rad: 10, seg: 6 }), wm, { pos: base.toArray() }); scene.add(stub);
+  const tool = bad ? tweezers({ len: 7, w: .27, open: .012, color: 0x7d9fae, z: .24, end: 3.6, inn: .35 }) : scissors({ len: 7, color: 0x5d676c, ball: true, w: .3, cut: 3.1 }); scene.add(tool); let lb = -1;
+  return { scene, camera, update(t0) { const t = t0 > 12 ? t0 - 24 : t0;
+    camera.aim(keys(t, -7.4, 1, -1, .98, 1.2, 1, 2.7, 1.04), [keys(t, -7.4, .1, 0, .25, 2.7, .2), keys(t, -7.4, .42, -2, .7, 0, .82, 1.4, .86, 2.7, .95), .5], 38, keys(t, -7.4, -18, -4.5, -3, -1.5, 13, 0, 15, 2.7, 21), 0);
+    const b = bad ? 1 - ss(-2.6, -1.7, t) : 0; if (b !== lb) { paintU(b); if (bad) { const p = g0.attributes.position; for (let i = 0; i < p.array.length; i++) p.array[i] = a0[i] + (a1[i] - a0[i]) * b; p.needsUpdate = true; } lb = b; }
+    if (t > 0 && bad) b;
+    if (bad) { const g = ss(-2.1, -1.75, t), k = lin(1.68, 2.3, t), e = k * k, come = 1 - ss(-1.2, -.4, t); white.visible = t > -2.1 && t < 2.5; gp.constant = t < -1.7 ? base.y + g * 3.8 : 99; const st = .1 * ss(.6, 1.7, t); white.position.copy(base).add(V(e * .5, st + e * 5.5, 0)); stub.visible = false; tool.visible = t > -1.2 && t < 2.5; tool.userData.pose(base.clone().add(V(.02 + e * .5 + come * 4, 1.12 + st + e * 5.5 + come * 2.4, .1)), 28, .006 + come * .05); }
+    else { const cut = 1.45, k = clamp(t - cut, 0, 2); white.visible = t < 0 || t < 2.4; white.position.copy(base).add(V(-k * 2.2 * (k > 0), .42 * (k > 0) + k * 1.2 - k * k * 3, k * .6)); white.rotation.z = k * 1.5; white.scale.y = k > 0 ? .88 : 1; stub.visible = t >= cut; const come = 1 - ss(-1.6, -.7, t), go = ss(2.0, 2.75, t); tool.visible = t > -1.65; tool.userData.pose(base.clone().add(V(.22 + come * 4 + go * 3.2, .42 + come * 1.4 + go * .9, .3)), 31, t < 0 ? 15 : keys(t, 0, 15, .8, 15, cut, 1, 1.8, 3, 2.3, 11)); }
+  } };
+}
+export default { dur: 24, acts: [{ from: 0, to: 2.7, share: 'out', build: outside }, { from: 2.7, to: 16.6, build: inside }, { from: 16.6, to: 24, share: 'out', build: outside }] };

@@ -1,0 +1,134 @@
+"""sound.py FILM.mp4 CUES.json OUT.mp4 : our own music bed + effects, mixed to -14.1 LUFS, put under the film.
+Everything is synthesised here from sine waves and noise: no samples, no licence.
+CUES: {"dur": 24, "dip": [21, 22], "cues": [["snip", 1.18, 0.8], ["water", 0, 0.5, {"d": 24}], ...]}  [name, second, gain, options]
+Needs only numpy and ffmpeg."""
+import json, subprocess, sys, tempfile, os
+import numpy as np
+SR = 44100
+rs = np.random.RandomState(7)
+
+
+def tt(d): return np.arange(int(d * SR)) / SR
+def noise(d): return rs.randn(int(d * SR)).astype(np.float64)
+def band(x, lo, hi, soft=.25):
+    """band-pass with soft edges (in the frequency domain)"""
+    X = np.fft.rfft(x); f = np.fft.rfftfreq(len(x), 1 / SR) + 1e-6
+    g = 1 / (1 + (lo / f) ** (1 / soft)) / (1 + (f / hi) ** (1 / soft))
+    return np.fft.irfft(X * g, len(x))
+def env(d, a, r, p=2):
+    t = tt(d); return np.minimum(t / max(a, 1e-4), 1) * np.clip((d - t) / max(r, 1e-4), 0, 1) ** p
+def norm(x): return x / (np.abs(x).max() + 1e-9)
+def sweep(f0, f1, d, p=1.): t = tt(d); f = f0 * (f1 / f0) ** ((t / d) ** p); return np.sin(2 * np.pi * np.cumsum(f) / SR)
+def add(a, b, at):
+    i = int(at * SR); j = 0
+    if i < 0: j = -i; i = 0
+    n = min(len(b) - j, len(a) - i)
+    if n > 0: a[i:i + n] += b[j:j + n]
+def grains(d, rate, one, seed=1, dens=lambda u: 1.):
+    """many small random sounds: rate per second, one(r) returns a grain"""
+    r = np.random.RandomState(seed); x = np.zeros(int(d * SR) + SR)
+    for _ in range(int(rate * d)):
+        u = r.rand()
+        if r.rand() < dens(u): add(x, one(r) * (.4 + .6 * r.rand()), u * d)
+    return x[:int(d * SR)]
+def click(f, d): t = tt(d); return np.sin(2 * np.pi * f * t) * np.exp(-t * 5 / d)
+
+
+# ---------- effects: each returns one mono array with a peak of 1
+def snip(**o):  # scissors: two metal edges, then the close
+    x = np.zeros(int(.3 * SR)); add(x, band(noise(.09), 2500, 9000) * env(.09, .03, .06), 0)
+    add(x, sum(click(f, .12) for f in (3150, 4720, 7010)) * .4, .085); add(x, band(noise(.03), 1500, 9000) * env(.03, .001, .03) * 1.5, .085); return norm(x)
+def pluck(**o):  # a hair leaving the skin: stretch, then a soft pop
+    x = np.zeros(int(.7 * SR)); add(x, band(sweep(180, 420, .35) + .5 * noise(.35), 150, 1600) * env(.35, .3, .04) * .35, 0); add(x, sweep(620, 130, .11) * env(.11, .002, .1), .35); add(x, band(noise(.05), 800, 5000) * env(.05, .001, .05) * .5, .35); return norm(x)
+def pop(f=500, **o): x = sweep(f, f * 2.1, .07) * env(.07, .003, .06); return norm(x)
+def plop(**o): x = sweep(380, 90, .16, .6) * env(.16, .002, .15); return norm(x)
+def whoosh(d=.6, lo=250, hi=3500, **o):
+    n = noise(d); t = tt(d) / d; b = band(n, lo, hi * .4) * (1 - t) + band(n, lo * 2, hi) * t; return norm(b * np.sin(np.pi * t) ** 2)
+def thud(**o): x = sweep(120, 42, .4, .5) * env(.4, .003, .39) + band(noise(.4), 60, 500) * env(.4, .002, .1) * .3; return norm(x)
+def boom(**o): x = sweep(75, 34, 1.4, .6) * env(1.4, .006, 1.39) + .25 * band(noise(1.4), 40, 220) * env(1.4, .01, 1.); return norm(x)
+def riser(d=1.5, **o): t = tt(d) / d; return norm(band(noise(d), 200, 2600) * t ** 2.5 * np.clip((1 - t) * 30, 0, 1) + .35 * sweep(90, 300, d) * t ** 2 * np.clip((1 - t) * 30, 0, 1))
+def squish(d=.5, seed=2, **o): return norm(band(grains(d, 70, lambda r: sweep(160 + 300 * r.rand(), 90 + 700 * r.rand(), .05) * env(.05, .008, .04), seed) + .35 * noise(d) * env(d, .05, d * .8), 120, 2400) * env(d, .04, d * .5))
+def scrape(d=.8, **o): t = tt(d); return norm(band(noise(d), 1800, 8000) * (.55 + .45 * np.abs(np.sin(2 * np.pi * 23 * t))) * env(d, .1, .2) + .8 * grains(d, 90, lambda r: click(1500 + 4000 * r.rand(), .012), 5))
+def crackle(d=2., rate=40, seed=3, **o): return norm(grains(d, rate, lambda r: band(noise(.03), 1200, 9000) * env(.03, .001, .025), seed) * env(d, .2, .4))
+def germs(d=4., rate=9, seed=4, **o): return norm(grains(d, rate, lambda r: sweep(300 + 500 * r.rand(), 700 + 900 * r.rand(), .05) * env(.05, .004, .045), seed, lambda u: .25 + .75 * u))
+def cells(d=3., rate=6, seed=6, **o): return norm(grains(d, rate, lambda r: sweep(240 + 120 * r.rand(), 90, .13, .6) * env(.13, .003, .12), seed))
+def sizzle(d=3., **o): return norm(band(noise(d), 3000, 10000) * .3 * env(d, .4, .8) + grains(d, 60, lambda r: band(noise(.02), 2500, 9000) * env(.02, .001, .018), 9) * env(d, .4, .8))
+def water(d=5., fade=.15, **o):
+    x = band(noise(d), 500, 4200) * .3 + band(noise(d), 120, 500) * .5 + .5 * grains(d, 170, lambda r: sweep(700 + 1500 * r.rand(), 1600 + 2400 * r.rand(), .018) * env(.018, .002, .015), 8); return norm(x * env(d, fade, fade, 1))
+def drip(**o): return norm(sweep(620, 1700, .06, .5) * env(.06, .002, .055))
+def chime(notes=(880, 1318.5, 1760), **o):
+    x = np.zeros(int(1.6 * SR))
+    for i, f in enumerate(notes): add(x, sum(a * click(f * k, 1.2) for k, a in ((1, 1), (2.0, .35), (3.01, .15))), i * .09)
+    return norm(x * env(1.6, .002, .8))
+def shimmer(d=4., seed=5, **o): return norm(grains(d, 9, lambda r: click(float(r.choice([1174.7, 1396.9, 1760, 2093, 2349.3, 2793.8])), .5), seed) * env(d, .5, 1.) + .12 * band(noise(d), 5000, 11000) * env(d, 1., 1.))
+def heart(**o): x = np.zeros(int(.7 * SR)); add(x, sweep(95, 42, .16) * env(.16, .004, .15), 0); add(x, .7 * sweep(85, 40, .16) * env(.16, .004, .15), .24); return norm(x)
+def buzz(d=1., f=110, **o): t = tt(d); return norm(band(np.sign(np.sin(2 * np.pi * f * t)) * (1 + .4 * np.sin(2 * np.pi * 13 * t)), 80, 1400) * env(d, .1, .2))
+def motor(d=1.2, up=True, **o):
+    t = tt(d); f = np.interp(t / d, [0, .3, 1], [38, 52, 66 if up else 44]); p = np.cumsum(f) / SR; x = np.sin(2 * np.pi * p) + .7 * np.sign(np.sin(2 * np.pi * p * 2)) * .5 + band(noise(d), 200, 1800) * .5 * (.5 + .5 * np.sin(2 * np.pi * p)); return norm(x * env(d, .12, .5))
+def flutter(d=1., **o): return norm(grains(d, 16, lambda r: band(noise(.07), 700, 6000) * env(.07, .02, .05), 12) * env(d, .05, .2))
+def tick(**o): return norm(click(1900, .025) + .5 * band(noise(.025), 1500, 7000) * env(.025, .001, .02))
+def cash(**o): x = np.zeros(int(1.1 * SR)); add(x, band(noise(.06), 1500, 8000) * env(.06, .001, .05), 0); add(x, chime((2093, 2637)), .07); return norm(x)
+def fail(**o): x = np.zeros(int(1.1 * SR)); [add(x, buzz(.34, f) * .8, i * .3) for i, f in enumerate((196, 155.6))]; return norm(x)
+def smack(**o): return norm(band(noise(.12), 300, 3500) * env(.12, .001, .11) + .6 * sweep(260, 90, .12) * env(.12, .001, .11))
+def yawn(**o): t = tt(1.3); f = np.interp(t, [0, .35, 1.3], [170, 235, 105]); p = np.cumsum(f) / SR; return norm(band(sum(np.sin(2 * np.pi * p * k) / k for k in range(1, 9)) + .3 * noise(1.3), 150, 1100) * env(1.3, .2, .8))
+def crickets(d=6., **o): t = tt(d); return norm(np.sin(2 * np.pi * 4300 * t) * np.clip(np.sin(2 * np.pi * 26 * t), 0, 1) * (np.sin(2 * np.pi * 1.4 * t) > .35) * env(d, .5, .8, 1))
+FX = {k: v for k, v in globals().items() if callable(v) and k in 'snip pluck pop plop whoosh thud boom riser squish scrape crackle germs cells sizzle water drip chime shimmer heart buzz motor flutter tick cash fail smack yawn crickets'.split()}
+
+
+# ---------- the bed: 100 beats a minute, ten bars = 24.0 s, so it loops without a seam
+def bed(dur=24., bpm=100, key=0, seed=0):
+    n = int(dur * SR); x = np.zeros(n * 2); b = 60 / bpm; k = 2 ** (key / 12)
+    chords = [(55.0, (0, 3, 7)), (55.0, (0, 3, 7)), (43.65, (0, 4, 7)), (43.65, (0, 4, 7)), (73.42 / 2 * 2, (0, 3, 7)), (73.42, (0, 3, 7)), (41.2, (0, 4, 7)), (41.2, (0, 4, 10)), (55.0, (0, 3, 7)), (55.0, (0, 3, 10))]
+    bars = int(round(dur / (4 * b)))
+    for i in range(bars):
+        root, tri = chords[i % 10]; root *= k; t0 = i * 4 * b; d = 4 * b
+        t = tt(d + .5); e = np.minimum(t / .35, 1) * np.clip((d + .5 - t) / .5, 0, 1)
+        pad = sum(np.sin(2 * np.pi * root * 4 * 2 ** (s / 12) * (1 + dt) * t + s) for s in tri for dt in (-.003, .003)) * .05
+        add(x, (pad + .1 * np.sin(2 * np.pi * root * 2 * t) * (1 + .25 * np.sin(2 * np.pi * .8 * t))) * e, t0)
+        for j in range(8):  # eighth-note bass pulse
+            u = tt(.29); f = root * 2 * (2 if j in (3, 6) else 1)
+            p = np.tanh(1.8 * np.sin(2 * np.pi * f * u) + .5 * np.sin(2 * np.pi * f * 2 * u)) * np.exp(-u * 9) * np.minimum(u / .004, 1)
+            add(x, p * (.42 if j % 2 == 0 else .27), t0 + j * b / 2)
+        for j in range(4): add(x, thud()[:int(.3 * SR)] * (.4 if j % 2 == 0 else .16), t0 + j * b)
+        for j in range(8):  # soft pizzicato figure
+            s = (tri[0], tri[2], tri[1] + 12, tri[2], 12, tri[2], tri[1], tri[0] + 12)[j]; u = tt(.4); f = root * 8 * 2 ** (s / 12)
+            while f > 700: f /= 2
+            add(x, (np.sin(2 * np.pi * f * u) + .4 * np.sin(4 * np.pi * f * u)) * np.exp(-u * 11) * (.1 if (j + i) % 3 else .15), t0 + j * b / 2)
+            if j % 2: add(x, band(noise(.04), 5000, 11000) * env(.04, .001, .035) * .035, t0 + j * b / 2)
+    x[:n] += x[n:2 * n]; return x[:n]
+
+
+def lufs(p):
+    e = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', p, '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    s = e[e.rindex('Summary'):]; return float(s.split('I:')[1].split()[0]), float(s.split('Peak:')[1].split()[0])
+
+
+def shape(x):  # tone balance measured on the references: more at 120-250 Hz, less at 250-500 Hz
+    X = np.fft.rfft(x); f = np.fft.rfftfreq(len(x), 1 / SR) + 1e-6; o = lambda c, w: np.exp(-(np.log2(f / c) / w) ** 2)
+    return np.fft.irfft(X * 10 ** ((4.5 * o(180, .5) - 7 * o(350, .5)) / 20), len(x))
+def hit(x):  # the first moment of every effect stands out more
+    k = lambda n: np.sqrt(np.convolve(x ** 2, np.ones(n) / n, 'same')) + 1e-5
+    return x * np.clip(k(600) / k(9000), .8, 1.7)
+
+
+def build(c):
+    dur = c.get('dur', 24); n = int(dur * SR); t = tt(dur); g = np.ones(n)
+    a, z = c.get('dip', [dur - 3.6, dur - 2]); g = 1 - .8 * np.clip((t - a) / .25, 0, 1) * np.clip((z + .1 - t) / .2, 0, 1)  # hush before the loop
+    fx = np.zeros(n * 2)
+    for q in c['cues']:
+        name, at, vol, o = q[0], q[1], q[2], (q[3] if len(q) > 3 else {}); add(fx, FX[name](**o) * vol, at)
+    fx[:n] += fx[n:2 * n]; fx = band(fx[:n], 55, 16000, .15) * (.35 + .65 * (g - .2) / .8)  # tails wrap to the start: the loop has no seam
+    e = np.sqrt(np.convolve(fx ** 2, np.ones(4410) / 4410, 'same')); duck = 1 - .4 * np.clip(e / .2, 0, 1)
+    b = bed(dur, c.get('bpm', 100), c.get('key', 0)); return shape(b / np.sqrt((b ** 2).mean()) * .15 * c.get('bed', 1) * g * duck + hit(fx) * 1.3 * c.get('fx', 1))
+
+
+if __name__ == '__main__':
+    film, cues, out = sys.argv[1:4]; x = build(json.load(open(cues))); target = -14.1
+    tmp = tempfile.mkdtemp(); w = os.path.join(tmp, 'a.wav'); gain = 1.
+    for _ in range(4):
+        y = np.tanh(x * gain * 1.1) / 1.1 * .86; pcm = (np.clip(y, -1, 1) * 32767).astype('<i2').tobytes()
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-', '-ac', '2', w], input=pcm, check=True)
+        L, pk = lufs(w); gain *= 10 ** ((target - L) / 20)
+        if abs(target - L) < .15: break
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', film, '-i', w, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', out], check=True)
+    print(os.path.basename(out), 'LUFS', L, 'peak dB', pk)

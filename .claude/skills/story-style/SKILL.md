@@ -1,13 +1,22 @@
 ---
 name: story-style
-description: Learns the visual and storytelling style of reference videos (drawing, colours, shapes, animation, sound, mystery) and makes new, original videos in that same style. The first learned style is the silent 3D split-screen comparison: wrong way on red above, right way on blue below, with a look inside the body. Use when the user sends a video whose style they want to reuse, asks for a new story or mystery video in a saved style, or says "نفس الأسلوب", "نفس ستايل الفيديو", "حلل أسلوب الفيديو", "سوي قصة جديدة", "فيديو مقارنة", "الشاشة المقسومة". Not for ads that sell a product (use s3 for those).
+description: Learns the visual and storytelling style of reference videos (drawing, colours, shapes, animation, sound, mystery) and makes new, original videos in that same style. The first learned style is the silent 3D split-screen comparison: wrong way on red above, right way on blue below, with a look inside the body. Use when the user sends a video whose style they want to reuse, asks for a new story or mystery video in a saved style, gives only a topic name and wants the film made, or says "نفس الأسلوب", "نفس ستايل الفيديو", "حلل أسلوب الفيديو", "سوي قصة جديدة", "فيديو مقارنة", "الشاشة المقسومة". Not for ads that sell a product (use s3 for those).
 ---
 # Story style
 
-Reference video -> measured style recipe -> short test -> full original video -> independent judge.
+Reference video -> measured style recipe -> rebuild side by side -> original video from a topic name -> independent judge -> lessons.
 Reply in the user's language. Everything technical is done by Claude, not handed to the user.
 
-**Start:** read `styles/README.md`. If no style has status `approved`, do job 1 and then job 2 before any full video.
+**Start:** read `styles/README.md`, `BRAIN.md` and `LESSONS.md`. If no style has status `approved`, do job 1 and then job 2 before any full video.
+
+| the user says | do |
+|---|---|
+| a topic name, "make one about ..." | job 3 with `BRAIN.md`, from step 2 if the topic is fixed |
+| "give me ideas" | `BRAIN.md` section 1, three ideas with sources, wait for the pick |
+| sends a video | job 1, then rebuild its hardest seconds (job 2) |
+| "it is not the same", a correction | fix, then write the lesson in `LESSONS.md` and their words in the style file |
+
+**What is where:** `BRAIN.md` how to invent, design, draw, move and check. `LESSONS.md` faults and cures. `lab/` the 3D engine, its parts and finished scenes (`lab/README.md`). `styles/` one file per style. `scripts/` measuring. `agents/` the judge.
 
 ## Rules
 - **Do not guess.** Tag each fact in a style file `[measured]` (a script), `[read]` (seen in frames, heard, or transcribed) or `[unknown]`. A production rule enters a style file only from the reference or from a test the user accepted.
@@ -36,10 +45,12 @@ Look at every sheet. Stills do not show how things move: extract consecutive fra
 2. **Look:** make 3-4 stills, put them beside reference frames, and fix until they match. Write the prompt that worked into the style file.
 3. **Characters:** a sheet for each (front, side, back, face, expressions), used as reference in every later image.
 4. **Voice, only if the style has one:** see `references/voiceover.md`. Voice before animation, so scenes are cut to it.
-5. Build 15 s, then run the judge (`agents/style-judge.md`). Fix, two rounds at most.
-6. Show the user reference and test side by side. Status becomes `approved` only when the user says so. Record what they rejected and why.
+5. For a code-made style, rebuild the reference itself in `lab/`: exact frames beside ours with `tools/pairs.sh`, then the whole film with `tools/beside.sh` (ours left, original right). Rebuilds are for study and are never published. Otherwise build 15 s.
+6. Run the judge (`agents/style-judge.md`). Fix and judge again until no part is FAIL and the user has what they asked for.
+7. Show the user reference and test side by side. Status becomes `approved` only when the user says so. Record what they rejected and why.
 
 ## Job 3: new video in an approved style
+0. For the split-screen 3D style follow `BRAIN.md` from topic to film; the steps below are the frame.
 1. **Three ideas**, clearly different, one line each plus the question that holds the viewer and a source that supports it. The user picks one, unless they brought their own idea.
 2. **Script** on the style's own structure (sections 8 to 10 of the style file); for a silent style this is the action of each panel, second by second. Show it before spending.
 3. **Shot list**: time | words | picture | movement | sound. Every line gets a picture that shows it.
@@ -47,7 +58,7 @@ Look at every sheet. Stills do not show how things move: extract consecutive fra
 5. Voice, if any -> transcribe for word times -> stills -> animation -> edit -> music and effects.
 6. **Checks:** `scripts/blink_check.py`, `scripts/loop_check.py` if the style loops, one sheet of all scenes, spelling of on-screen Arabic, words against pictures, same face in every scene.
 7. **Judge**, fix, deliver the MP4 with what is unverified or still weak.
-8. Add what was learned to the style file.
+8. **Learn** (`BRAIN.md` section 9): new faults to `LESSONS.md`, new shapes to the parts list, the user's verdict to the style file. A film is not finished before this step.
 
 ## Agents
 Only one, the judge, because the maker must not pass its own work. Run it as a fresh agent and do not tell it your opinion. Add others only when a real need shows.

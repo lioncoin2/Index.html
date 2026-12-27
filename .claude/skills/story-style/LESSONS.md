@@ -1,0 +1,86 @@
+# Lessons (faults that really happened, with the cure)
+
+Add one line per lesson. Delete a line that proves wrong.
+
+## Shape
+| symptom | cause | cure |
+|---|---|---|
+| back muscles read as breasts or buttocks | two round bumps and a deep groove between | flatten, wide smooth join (`smin` 1.5), shallow groove; look at the picture with fresh eyes for a wrong meaning |
+| face looks like a mask, features too low | eyes, nose, mouth placed by feeling | measure the reference: eyes at half of the head, mouth at a third of the face; compress the lower part |
+| curved rim looks like a polygon | few capsules between key points | sample a smooth curve into about 26 capsules |
+| tips of hairs and hooks vanish | taper over the whole length | taper only the last part (`taper`), long taper only for hairs that are fine points in the reference |
+| brain or tissue looks like broken plastic | folds from thresholded noise | folds from sine bands bent by noise, smooth edge |
+| skull opening looks like a perfect ring | circle | add waves of 1, 2, 3 and 5 turns to the radius |
+| flakes look like shards of glass | too many, standing up | fewer, flat, small tilt |
+| a round spot looks stamped | same distance in all directions | noise on the edge, softer falloff |
+| a face does not look like its model though each part is right | distances between the parts are off | set half the face width to 1 and write eye, brow, fringe, nose, mouth, chin as multiples in both pictures; move the largest error first |
+| lips look like a sticker | separate tube laid on the face | join the lips to the face solid (`smin` .22), only paint them |
+| hair looks like a hat | cap wider than the head, straight lower edge | cap follows the skull (about 6 percent wider), fringe high in the middle and low at the ears |
+| a dot on a swelling floats or hides behind it | placed at a fixed point | take a point of the resting surface and move it with the same formula as the swelling |
+| hairs that are cut show the bend they will have later | one curve for the whole story | straight hair until the cut, bent hair after it |
+| a swelling becomes a horn, a saddle, or a torn flap | points of the skin pushed outwards | join a ball to the solid with `smin` and sculpt that small box again for every step (`nose.js`), about 0.2 s a frame |
+| skin shows between the hairs of a head | bare skin under the strands | paint the scalp dark, then many thin strands (9000, radius .024) instead of few thick ones |
+| garden looks like a toy | big round leaves, noisy grass | small leaves in uneven clumps at the sides, calm lawn, few blades |
+| fingertips look like claws | grey wide nail tip, both nails face the camera | nail edge white and thin (5 percent), one finger turned away, both beside the tool, not tip to tip |
+| a face passes in the small sheet and fails in the film (peg nose, eye on the cheek, "lip print") | thumbnails hide faults of shape | `tools/big.sh` for every new object: one moment at full size, reference left, ours right, before any judging |
+| nose looks like a separate stick or three balls | parts joined to the face one after the other | join bridge and nostrils to each other first (`smin` .2), then the nose to the face (.2) |
+| mouth has rough, broken lines | the whole figure is sculpted at .07, a lip needs .026 | a second small `sculpt` of the same solid only around the mouth, fine step, same paint, pushed out .006 |
+| tiny dots drawn as short dashes | the hair is shorter than it is wide | keep length above twice the width, or draw a dot |
+| bumps on skin look like glued pearls, or vanish when they shrink | fixed depth in the skin | sink them by a share of their size, more than half inside |
+| cloth over a body hangs like a plank | the sheet falls straight down | slant it with the depth, start it close to the neck, next layer covers most of it |
+
+## Camera and light
+| symptom | cause | cure |
+|---|---|---|
+| the scene turns the wrong way | sign of the azimuth | positive azimuth moves the camera to +x; check against two frames, not one |
+| skin looks like plastic | clearcoat and highlight too strong | clearcoat .1 to .2, roughness above .4, streaks lighter |
+| shadow of a small thing reads as a hole | dark sharp shadow on skin | soften, or lift the thing away from the surface |
+| all of it yellow | coloured light too strong | light nearly white, colour from the surfaces |
+| all films a little too colourful, though each colour was picked from the reference | light adds its own saturation | measure the ratio of chroma over whole frames and correct it once for the engine (`film.sat`, .89 by default, in `page.html`); a daylight scene without skin (v3) needed 1.04 |
+| a light beam has hard edges and draws an arc in the window | the cone ends inside the picture, same opacity to the rim | make the cone longer than the picture, fade it by the angle to the camera |
+| reference looks pink next to ours, or the reverse | one file read as bt601, the other as bt709 | tag and convert to bt709 (`film.sh`, `beside.sh`, `score.py` do it) before any colour is judged |
+
+## Motion
+| symptom | cause | cure |
+|---|---|---|
+| late by 0.3 s against the reference | timing read from sheets with one frame per half second | read exact frames around the event |
+| growth looks like a switch | all items start together | start times spread over 3 to 4 s |
+| the tool leaves by the wrong way, or its handle covers the picture | only the arrival was compared | compare arrival and exit frame by frame: `pairs.sh` at 1.5 to 2.7 and 22 to 24 in steps of 0.2 to 0.3 s |
+| a material change does nothing | the value is set again in every frame | search the `update` function for the same property first |
+| good panel looks frozen | nothing left to happen | drift, bubbles, light, slow growth |
+| rain, steam or drops jump at second 24 | their period does not divide 24 | feed them the shared clock that runs from -7.4 to 2.7, never the film second |
+| an object comes back the wrong way | assumed that it returns as it left | look at the reference: in v3 it leaves to the right and drops back from above |
+| a hair that grows looks crumpled | it was squeezed in height | keep its shape and uncover it with a clipping plane that moves up |
+| the crowd of white cells arrives as a train of beads | equal delays and one path height | groups of 3 to 5 with a pause between groups, path height shifted per item |
+
+## Camera and skin (round 3)
+| symptom | cause | cure |
+|---|---|---|
+| the face never matches although each part is right | wrong side of the camera, corrected by moving parts | first find the angle: which nostril and which cheek edge are visible; only then move parts |
+| nail looks like a sticker with grey rings | the thin shell throws a shadow on itself | nail `cast: false`, and sink it into the bed of the finger |
+| clear drops look like oil or wax | one amber for liquid and for wax | one colour, one meaning: liquid pale blue, wax amber |
+| things that must be seen in a hollow are missing | they run behind the skin or the organ | raise their depth at that part of the path, look at one big frame |
+| an effect fades out in the result shot | fade planned for the loop starts too early | keep at least 85 percent until second 21, then return |
+
+## Story
+| symptom | cause | cure |
+|---|---|---|
+| the result reads the wrong way round: the harmful habit looks clean, the good one dirty | the damage sits inside, where the outside view does not show it | the last act must show the damage on the bad side for the whole hold, and the good side clean within 2 s; ask a judge who does not know the topic which side looks better |
+
+## Sound
+| symptom | cause | cure |
+|---|---|---|
+| effects cannot be heard | bed too loud in the mix | bed ducks 40 percent under effects; compare with `tools/bands.py` |
+| no hush before the loop | loudness step flattened it | hush of 11 dB in the bed, effects lowered with it |
+| the mix is boxy next to the reference | too much at 250 to 500 Hz | +4.5 dB at 180 Hz, -7 dB at 350 Hz (`shape` in `sound.py`), checked with `bands.py` |
+
+## Work
+| symptom | cause | cure |
+|---|---|---|
+| hours spent on what was already good | faults chosen by taste | `tools/score.py` lists the eight worst moments; start there |
+| an hour lost on a render with a typing error | long render started without a test | `node --check` on every source, then one sheet, then the full render |
+| the sheet did not change after a fix | the old picture was still there | tools delete their output first |
+| the maker calls it very close, the judge gives 5.5 | the maker looked at the same few seconds again and again | give the judge both films, sheets every 1.5 s, before saying it is close |
+| the judge's list is long and every point is small | faults were fixed one at a time | write all corrections of one film as one script, check with one sheet of the marked seconds, then render once |
+| a rebuilt film carries a brand | sign copied from the reference | invented names only |
+| a second look finds what the first missed | the maker sees the plan, not the picture | independent judge with no opinion given |

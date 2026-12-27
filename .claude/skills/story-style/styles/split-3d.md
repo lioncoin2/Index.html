@@ -72,7 +72,17 @@ Never: their topics as they are, their music, v3's brands and signs, their exact
 Be better than them: put sources behind each claim. The references exaggerate (v1 shows lumps growing on a brain).
 
 ## 14 Working recipe
-Empty until the test passes.
+Found by rebuilding all seven (`lab/src/v1.js` to `v7.js`) and one new topic (`lab/src/ear.js`).
+1. Engine: `lab/`, three.js, 720x1280, 30 fps, 720 frames, one function of time per panel.
+2. Shared set for the inside: `Section`: cream layer about 0.6 units thick, pink tissue, red vessel above blue, yellow cells at the bottom. The same set in five of seven films; only what lives in it changes.
+3. Grade: whole picture at 89 percent of the engine's saturation. Backgrounds `bg('red')`, `bg('blue')`: lightest behind the edge of the skin, darker to the corners.
+4. Light: one large soft key from upper left or right, warm white, soft shadow falling on the skin; sky light strong enough that no shadow is black.
+5. Skin outside: sculpted solid, colour noise 5 to 9 percent, one broad highlight, roughness about .42.
+6. Hair: single bent cones for a beard, tapered tubes with a bulb for the inside, a cap with grooves for a head.
+7. Particles: germs 34 to 120, white cells 16 to 34, arriving one after another along the vessel and out of it.
+8. Clock: outside 0 to 2.7, inside to 16.6, outside to 24. The tool acts between 0.5 and 2.3. The result is held from 17 to 21. It shrinks away by 21.5, the tool is back by 23.8.
+9. Sound: `tools/sound.py`, bed at 100 bpm, one effect for each visible event, hush 20.5 to 22, -14.1 LUFS.
+10. Order of checks: `pairs.sh`, `score.py`, `finish.sh`, then the judge.
 
 ## 15 User's verdicts
 None yet.
