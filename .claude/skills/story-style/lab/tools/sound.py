@@ -106,6 +106,13 @@ def lufs(p):
 def shape(x):  # tone balance measured on the references: more at 120-250 Hz, less at 250-500 Hz
     X = np.fft.rfft(x); f = np.fft.rfftfreq(len(x), 1 / SR) + 1e-6; o = lambda c, w: np.exp(-(np.log2(f / c) / w) ** 2)
     return np.fft.irfft(X * 10 ** ((4.5 * o(180, .5) - 7 * o(350, .5)) / 20), len(x))
+def tone(x, eq):  # eq: {octave centre in Hz: dB}; above 9 kHz the family is silent
+    X = np.fft.rfft(x); f = np.fft.rfftfreq(len(x), 1 / SR) + 1; c = sorted((float(k), v) for k, v in eq.items()) or [(1000., 0.)]
+    g = np.interp(np.log2(f), [np.log2(k) for k, _ in c], [v for _, v in c]); return np.fft.irfft(X * 10 ** (g / 20) / np.sqrt(1 + (f / 9000) ** 12), len(x))
+def wide(x, db=-3.):  # stereo: a short smeared copy, opposite in the two ears; it disappears in mono, bass stays in the centre
+    r = np.random.RandomState(4); k = r.randn(int(.028 * SR)) * np.exp(-np.arange(int(.028 * SR)) / (.009 * SR)); n = len(x)
+    S = np.fft.rfft(x) * np.fft.rfft(k, n); f = np.fft.rfftfreq(n, 1 / SR) + 1; s = np.fft.irfft(S / np.sqrt(1 + (110 / f) ** 4), n)
+    s *= np.sqrt((x ** 2).mean() / (s ** 2).mean()) * 10 ** (db / 20); return np.stack([x + s, x - s], 1)
 def hit(x):  # the first moment of every effect stands out more
     k = lambda n: np.sqrt(np.convolve(x ** 2, np.ones(n) / n, 'same')) + 1e-5
     return x * np.clip(k(600) / k(9000), .8, 1.7)
@@ -113,13 +120,13 @@ def hit(x):  # the first moment of every effect stands out more
 
 def build(c):
     dur = c.get('dur', 24); n = int(dur * SR); t = tt(dur); g = np.ones(n)
-    a, z = c.get('dip', [dur - 3.6, dur - 2]); g = 1 - .8 * np.clip((t - a) / .25, 0, 1) * np.clip((z + .1 - t) / .2, 0, 1)  # hush before the loop
+    a, z = c.get('dip', [dur - 3.6, dur - 2]); g = 1 - .68 * np.clip((t - a) / .25, 0, 1) * np.clip((z + .1 - t) / .2, 0, 1)  # hush before the loop
     fx = np.zeros(n * 2)
     for q in c['cues']:
         name, at, vol, o = q[0], q[1], q[2], (q[3] if len(q) > 3 else {}); add(fx, FX[name](**o) * vol, at)
-    fx[:n] += fx[n:2 * n]; fx = band(fx[:n], 55, 16000, .15) * (.35 + .65 * (g - .2) / .8)  # tails wrap to the start: the loop has no seam
+    fx[:n] += fx[n:2 * n]; fx = band(fx[:n], 55, 16000, .15) * (.45 + .55 * (g - .32) / .68)  # tails wrap to the start: the loop has no seam
     e = np.sqrt(np.convolve(fx ** 2, np.ones(4410) / 4410, 'same')); duck = 1 - .4 * np.clip(e / .2, 0, 1)
-    b = bed(dur, c.get('bpm', 100), c.get('key', 0)); return shape(b / np.sqrt((b ** 2).mean()) * .15 * c.get('bed', 1) * g * duck + hit(fx) * 1.3 * c.get('fx', 1))
+    b = bed(dur, c.get('bpm', 100), c.get('key', 0)); return wide(tone(shape(b / np.sqrt((b ** 2).mean()) * .15 * c.get('bed', 1) * g * duck + hit(fx) * 1.3 * c.get('fx', 1)), c.get('eq', {})), c.get('width', -3.))
 
 
 if __name__ == '__main__':
@@ -127,7 +134,7 @@ if __name__ == '__main__':
     tmp = tempfile.mkdtemp(); w = os.path.join(tmp, 'a.wav'); gain = 1.
     for _ in range(4):
         y = np.tanh(x * gain * 1.1) / 1.1 * .86; pcm = (np.clip(y, -1, 1) * 32767).astype('<i2').tobytes()
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-', '-ac', '2', w], input=pcm, check=True)
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 's16le', '-ar', str(SR), '-ac', '2', '-i', '-', w], input=pcm, check=True)
         L, pk = lufs(w); gain *= 10 ** ((target - L) / 20)
         if abs(target - L) < .15: break
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', film, '-i', w, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', out], check=True)
