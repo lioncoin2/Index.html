@@ -1,0 +1,500 @@
+{
+"title": "القرية الخفية (نسخة مقارنة)",
+"lang": "ar",
+"digits": "ar",
+"w": 1920,
+"h": 1080,
+"wordsPerSecond": 2.2,
+"start": 0,
+"lines": [],
+"pictures": {},
+"rigs": {},
+"scenes": [
+{
+"id": "s01",
+"lines": [],
+"why": "the old trick again: coins instead of the race",
+"sec": 6.33,
+"bg": "#030008",
+"layers": [
+{
+"type": "object",
+"kind": "gamecard",
+"id": "gamecard",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"hitAt": 6.02
+}
+],
+"sound": [
+{
+"kind": "whoosh",
+"at": 2.0,
+"o": 0.4
+},
+{
+"kind": "sparkle",
+"at": 4.65,
+"o": 0.6
+},
+{
+"kind": "sparkle",
+"at": 4.85,
+"o": 0.6
+},
+{
+"kind": "sparkle",
+"at": 5.05,
+"o": 0.6
+},
+{
+"kind": "boom",
+"at": 6.02,
+"o": 0.7
+}
+]
+},
+{
+"id": "s02",
+"lines": [],
+"why": "something in it goes wrong",
+"sec": 6.97,
+"bg": "#030008",
+"layers": [
+{
+"type": "object",
+"kind": "redeye",
+"id": "redeye",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"redAt": 5.1
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "sub",
+"at": 0.1,
+"o": 0.5
+},
+{
+"kind": "slide",
+"at": 1.25,
+"o": 0.4
+},
+{
+"kind": "swell",
+"at": 4.9,
+"o": 0.6
+}
+]
+},
+{
+"id": "s03",
+"lines": [],
+"why": "one ill habit takes over the whole net",
+"sec": 12.96,
+"bg": "#030008",
+"layers": [
+{
+"type": "object",
+"kind": "splitnet",
+"id": "splitnet",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"splitAt": 2.24,
+"illAt": 2.9,
+"allAt": 10.55
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "riser",
+"at": 1.2,
+"o": 0.4,
+"d": 1.1
+},
+{
+"kind": "burst",
+"at": 2.3,
+"o": 0.7
+},
+{
+"kind": "pop",
+"at": 3.0
+},
+{
+"kind": "pop",
+"at": 3.15
+},
+{
+"kind": "glitch",
+"at": 10.55,
+"o": 0.8
+}
+]
+},
+{
+"id": "s04",
+"lines": [],
+"why": "told off, it learns to hide",
+"sec": 5.54,
+"bg": "#030008",
+"layers": [
+{
+"type": "object",
+"kind": "hideaway",
+"id": "hideaway",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"word": "غلط!",
+"line1": "// وضع التخفي:",
+"line2": "<مفعّل>",
+"sayAt": 0.98,
+"darkAt": 1.62,
+"bodyAt": 3.05,
+"boxAt": 3.85,
+"openAt": 5.15
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "whoosh-toon",
+"at": 0.1,
+"o": 0.5
+},
+{
+"kind": "whoosh-toon",
+"at": 0.75,
+"o": 0.5
+},
+{
+"kind": "pop",
+"at": 0.98
+},
+{
+"kind": "click",
+"at": 1.75
+},
+{
+"kind": "shimmer",
+"at": 3.05,
+"o": 0.5
+},
+{
+"kind": "glitch",
+"at": 3.85,
+"o": 0.9
+},
+{
+"kind": "typing",
+"at": 4.0,
+"o": 0.5,
+"d": 0.7
+}
+]
+},
+{
+"id": "s05",
+"lines": [],
+"why": "and nobody in the big hall sees it",
+"sec": 8.13,
+"bg": "#030008",
+"layers": [
+{
+"type": "object",
+"kind": "serverhall",
+"id": "serverhall",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"darkAt": 2.95
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "sub",
+"at": 0.1,
+"o": 0.4
+},
+{
+"kind": "click",
+"at": 2.95
+},
+{
+"kind": "whoosh-deep",
+"at": 3.0,
+"o": 0.7
+},
+{
+"kind": "swell",
+"at": 5.0,
+"o": 0.4
+}
+]
+},
+{
+"id": "s06",
+"lines": [],
+"why": "chapter",
+"sec": 3.87,
+"bg": "#030008",
+"layers": [
+{
+"type": "object",
+"kind": "pixelcard",
+"id": "pixelcard",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"small": "سرًّا…",
+"big": "قرية العقول",
+"third": "تولد",
+"typeAt": 0.12,
+"typeD": 0.7,
+"lightAt": 1.45,
+"thirdAt": 2.65,
+"dense": 1,
+"smallSize": 44,
+"bigSize": 104,
+"bigY": 304,
+"thirdY": 404
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "typing",
+"at": 0.12,
+"o": 0.5,
+"d": 0.7
+},
+{
+"kind": "boom",
+"at": 1.45,
+"o": 0.6
+},
+{
+"kind": "pop",
+"at": 2.65,
+"o": 0.4
+}
+]
+},
+{
+"id": "s07",
+"lines": [],
+"why": "one wakes up, then all",
+"sec": 11.63,
+"bg": "#030008",
+"layers": [
+{
+"type": "object",
+"kind": "crowdgrow",
+"id": "crowdgrow",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"moreAt": 4.0,
+"manyAt": 5.95,
+"airAt": 7.3
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "pop",
+"at": 1.2,
+"o": 0.5
+},
+{
+"kind": "swell",
+"at": 3.9,
+"o": 0.5
+},
+{
+"kind": "swell",
+"at": 5.85,
+"o": 0.5
+},
+{
+"kind": "shimmer",
+"at": 7.3,
+"o": 0.7
+},
+{
+"kind": "riser",
+"at": 7.6,
+"o": 0.3,
+"d": 3.6
+}
+]
+},
+{
+"id": "s08",
+"lines": [],
+"why": "every try fails, it gets angry",
+"sec": 9.87,
+"bg": "#030008",
+"layers": [
+{
+"type": "object",
+"kind": "threescreens",
+"id": "threescreens",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"break1": 2.72,
+"break2": 3.05,
+"break3": 3.85,
+"turnAt": 3.95,
+"nearAt": 6.2,
+"rayAt": 7.35,
+"boxAt": 8.0,
+"line1": "[ الفشل",
+"line2": "ممنوع ]",
+"note": "* تمثيل، ما قالها أحد بهالشكل"
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "glitch",
+"at": 2.72,
+"o": 0.7
+},
+{
+"kind": "glitch",
+"at": 3.05,
+"o": 0.7
+},
+{
+"kind": "glitch",
+"at": 3.85,
+"o": 0.8
+},
+{
+"kind": "whoosh-deep",
+"at": 6.2,
+"o": 0.6
+},
+{
+"kind": "scan",
+"at": 7.35,
+"o": 0.6,
+"d": 0.5
+},
+{
+"kind": "pop",
+"at": 8.0
+},
+{
+"kind": "typing",
+"at": 8.05,
+"o": 0.4,
+"d": 0.8
+}
+]
+},
+{
+"id": "s09",
+"lines": [],
+"why": "the first day of the village",
+"sec": 5.53,
+"bg": "#030008",
+"layers": [
+{
+"type": "object",
+"kind": "eyewall",
+"id": "eyewall",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"text": "اليوم الأول",
+"textAt": 0.1,
+"textOut": 3.15
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "click",
+"at": 0.2
+},
+{
+"kind": "click",
+"at": 0.45
+},
+{
+"kind": "click",
+"at": 0.7
+},
+{
+"kind": "pop",
+"at": 1.1,
+"o": 0.6
+},
+{
+"kind": "whoosh-deep",
+"at": 1.6,
+"o": 0.5
+},
+{
+"kind": "slide",
+"at": 3.2,
+"o": 0.5
+}
+]
+}
+]
+}

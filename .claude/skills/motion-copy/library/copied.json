@@ -353,6 +353,78 @@
     ],
     "scene": "shortcut/s08",
     "weak": ""
+   },
+   {
+    "shots": [
+     67,
+     67
+    ],
+    "scene": "village/s01",
+    "weak": "motion .69, no foam texture"
+   },
+   {
+    "shots": [
+     68,
+     68
+    ],
+    "scene": "village/s02",
+    "weak": ""
+   },
+   {
+    "shots": [
+     69,
+     70
+    ],
+    "scene": "village/s03",
+    "weak": "net sways .72 of the original"
+   },
+   {
+    "shots": [
+     71,
+     71
+    ],
+    "scene": "village/s04",
+    "weak": "person moves .53"
+   },
+   {
+    "shots": [
+     72,
+     73
+    ],
+    "scene": "village/s05",
+    "weak": "fewer tones on the machines, far floor emptier"
+   },
+   {
+    "shots": [
+     74,
+     74
+    ],
+    "scene": "village/s06",
+    "weak": "floor weave rougher"
+   },
+   {
+    "shots": [
+     75,
+     75
+    ],
+    "scene": "village/s07",
+    "weak": "first small one moves .65"
+   },
+   {
+    "shots": [
+     76,
+     77
+    ],
+    "scene": "village/s08",
+    "weak": ""
+   },
+   {
+    "shots": [
+     78,
+     80
+    ],
+    "scene": "village/s09",
+    "weak": ""
    }
   ]
  }

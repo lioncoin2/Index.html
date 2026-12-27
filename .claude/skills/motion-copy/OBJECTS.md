@@ -154,6 +154,20 @@ Parts for new pictures in `things/arena.tsx`: `SideBoat`, `Wee` (small mind: tea
 
 `Judge` takes hot:0-1 (green to red) and up (eye lifted). `mk(W,H,entry row,seed)` in `things/tricks.tsx` makes any small maze with ways and dead ends.
 
+## Village of the small ones (whole pictures: `x:640,y:360,w:1280`, `depth:0`; times are scene times)
+| thing | what it is | how it lives | own fields |
+|---|---|---|---|
+| **gamecard** | the harbour game as a card on a dark floor | boats come, coins, crash | hitAt starts card |
+| **redeye** | violet body with arms, near | lid half over the eye, eye turns red | redAt |
+| **splitnet** | a small one splits, a net opens between its halves | grows in 1 s, some points ill, then all | splitAt illAt allAt |
+| **hideaway** | somebody points, light out, eye in the dark, green body, torn box with two lines | camera goes to the small one | word sayAt darkAt bodyAt boxAt openAt, line1 line2 |
+| **serverhall** | rows of machines in real perspective | camera goes back 8 s, light out, one red | darkAt |
+| **crowdgrow** | one, five, eleven, then a cloud of pixels | lid opens, camera back | moreAt manyAt airAt |
+| **threescreens** | small one with three screens on wires | screens break, it turns red, near, ray, sentence | break1 break2 break3 turnAt nearAt rayAt boxAt, line1 line2 note |
+| **eyewall** | wall of small eyes with a word | camera back in steps, word drops in as bars, melts | text textAt textOut |
+
+`Imp` in `things/village.tsx` draws any small one: form (bean crown bell hex leaf bowl pair snail seed), pal (teal pink violet night blue cup mad ice), look, open, slit, light, bits, glow. `pixelcard` has `third thirdAt thirdY` (third line) and `dense:1` (woven floor).
+
 ## Minds and tales (whole pictures: `x:640,y:360,w:1280`, `depth:0`; times are scene times)
 | thing | what it is | how it lives | own fields |
 |---|---|---|---|
