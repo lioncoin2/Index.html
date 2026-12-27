@@ -1,6 +1,6 @@
 """track_eye_pair.py FRAMES_DIR OUT.json : position, size and tilt of a face from its two bright pupils in dark sockets"""
 import sys,cv2,numpy as np,json,glob,math
-fs=sorted(glob.glob(sys.argv[1]+'/f_*.jpg')); prev=None; out=[]
+fs=sorted(glob.glob(sys.argv[1]+'/f_*.jpg'),key=lambda p:(len(p),p)); prev=None; out=[]
 for i,p in enumerate(fs):
     im=cv2.imread(p).astype(int); b,g,r=im[...,0],im[...,1],im[...,2]
     m=((r>195)&(g>135)&(b>135)&(r-g<95)).astype(np.uint8)

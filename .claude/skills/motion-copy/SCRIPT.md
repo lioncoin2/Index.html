@@ -43,6 +43,14 @@ Studied films are in `library/scripts/`. What is written there as "why" is our r
 - An end has five steps: honest limit, warning for today, short look back at what was achieved, the villain contained in a small thing, and the first picture of the film turned round. The call to act is one sentence, not a scene.
 (R1-R4 are chapters of one film: these are its habits; they become rules when other films show them too.)
 
+### What a second film (R5, an essay) confirms and what it corrects
+Confirmed: one graph or picture that returns and grows · from one person to everybody · the light answer after the dark stretch · the first picture comes back at the end · middle pause .62 s · about 10 words a sentence · honest admission before the request.
+Corrected:
+- The opening need not be a danger. A joke that already contains the claim works as well. Common to both: a small scene, no greeting, no announcement.
+- Speed depends on the form: explaining 2.0-2.1 words a second with pauses, essay 2.5. Shots: explaining 3.5-3.8 s, essay 2.9.
+- Red = bad, green = good is not a law. Each film fixes its own enemy colour first.
+Choose the form first: **explaining** (a mechanism, a villain, numbers) or **essay** (a feeling, a hero, a comparison, a confession, one request).
+
 ## Long films
 | length | parts | words (about 2.1 a second with pauses) |
 |---|---|---|

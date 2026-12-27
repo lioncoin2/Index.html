@@ -10,6 +10,8 @@ A scene does not choose colours, it stands in a **world**: `"world":"flesh"` in 
 - Red = danger, everywhere and only that. Teal/blue-green = healthy, people in general. Yellow = lit up, important. Violet = the body as a subject; the villain is violet + red.
 - Getting sick = the same drawing changes from teal to orange-red, the spot under it turns red. Never a new drawing.
 
+- A second film (R5, `library/look/r5.json`) by the same makers: again 7-8 worlds and dark by default (27% of the seconds are light), but more colourful (saturation 52 against 31-39) and with acid green as the enemy, gold as success. Fix the colour of the enemy per film and write it into `cast.json`.
+
 ## Shape
 - Flat areas, **no outlines**. Volume = 3-5 tones of one colour: base, darker crescent at the lower right, lighter area at the upper left, one small shine.
 - Shadows go towards violet-blue, lights towards cream, never towards black or white.

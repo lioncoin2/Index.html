@@ -4,13 +4,14 @@ import sys,os,subprocess as sp,json,glob,cv2,numpy as np
 from concurrent.futures import ThreadPoolExecutor as X
 from PIL import Image,ImageDraw
 V,O=sys.argv[1],sys.argv[2]; L=sys.argv[3] if len(sys.argv)>3 else None; os.makedirs(O+'/frames',exist_ok=True)
-def frames(): sp.run(['ffmpeg','-v','error','-y','-i',V,'-vf','fps=30,scale=854:-2','-q:v','3',O+'/frames/f_%04d.jpg'],check=True)
+def frames(): os.path.exists(O+'/frames/f_0001.jpg') or sp.run(['ffmpeg','-v','error','-y','-i',V,'-vf','fps=30,scale=854:-2','-q:v','3',O+'/frames/f_%04d.jpg'],check=True)
 def words():
+    if os.path.exists(O+'/words.json'): return json.load(open(O+'/words.json')) # a second run only measures again
     from faster_whisper import WhisperModel
     sp.run(['ffmpeg','-v','error','-y','-i',V,'-ac','1','-ar','16000','-bitexact','-map_metadata','-1',O+'/a.wav'],check=True)
     seg,info=WhisperModel(os.environ.get('WHISPER','small'),device='cpu',compute_type='int8',cpu_threads=3).transcribe(np.frombuffer(open(O+'/a.wav','rb').read()[44:],np.int16).astype(np.float32)/32768,language=L,word_timestamps=True,vad_filter=True); return [dict(from_=round(s.start,2),to=round(s.end,2),text=s.text.strip(),words=[[w.word.strip(),round(w.start,2),round(w.end,2)] for w in s.words]) for s in seg]
 with X(2) as e: a,b=e.submit(frames),e.submit(words); a.result(); S=b.result()
-fs=sorted(glob.glob(O+'/frames/f_*.jpg')); n=len(fs)
+fs=sorted(glob.glob(O+'/frames/f_*.jpg'),key=lambda p:(len(p),p)); n=len(fs) # f_10000 comes after f_9999: films over 333 s
 def small(p): return cv2.resize(cv2.imread(p,cv2.IMREAD_REDUCED_COLOR_4),(96,54)).astype(np.float32)
 with X(4) as e: G=list(e.map(small,fs))
 d=np.array([0]+[np.abs(G[i]-G[i-1]).mean() for i in range(1,n)]); far=np.array([np.abs(G[min(n-1,i+12)]-G[max(0,i-12)]).mean() for i in range(n)])
