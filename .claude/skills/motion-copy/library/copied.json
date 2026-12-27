@@ -289,6 +289,70 @@
     ],
     "scene": "prize/s11",
     "weak": "a little less even dark at the sides"
+   },
+   {
+    "shots": [
+     58,
+     58
+    ],
+    "scene": "shortcut/s01",
+    "weak": "heads move a little less"
+   },
+   {
+    "shots": [
+     59,
+     59
+    ],
+    "scene": "shortcut/s02",
+    "weak": "small movements .35-.65 of the original"
+   },
+   {
+    "shots": [
+     60,
+     61
+    ],
+    "scene": "shortcut/s03",
+    "weak": ""
+   },
+   {
+    "shots": [
+     62,
+     62
+    ],
+    "scene": "shortcut/s04",
+    "weak": "lines take other ways, small mind enters larger"
+   },
+   {
+    "shots": [
+     63,
+     63
+    ],
+    "scene": "shortcut/s05",
+    "weak": "fewer colours in the glow"
+   },
+   {
+    "shots": [
+     64,
+     64
+    ],
+    "scene": "shortcut/s06",
+    "weak": ""
+   },
+   {
+    "shots": [
+     65,
+     65
+    ],
+    "scene": "shortcut/s07",
+    "weak": "mazes fly flatter"
+   },
+   {
+    "shots": [
+     66,
+     66
+    ],
+    "scene": "shortcut/s08",
+    "weak": ""
    }
   ]
  }

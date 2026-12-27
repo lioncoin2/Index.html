@@ -141,6 +141,19 @@ Parts for new pictures in `things/escape.tsx` / `talk.tsx`: `Unit` (four machine
 
 Parts for new pictures in `things/arena.tsx`: `SideBoat`, `Wee` (small mind: teal, gold, dull), `Judge`.
 
+## Tricks, search and prize (whole pictures: `x:640,y:360,w:1280`, `depth:0`; times are scene times)
+| thing | what it is | how it lives | own fields |
+|---|---|---|---|
+| **nighthacks** | two at a laptop, green light from below | heads tilt, bubble with a sign, hand to the chin, shrug | askAt handAt shrugAt, sign |
+| **cubetricks** | three cubes full of ways | pressed flat, rubbed out, jumped over; camera back, small one comes, name types itself, camera dives into the small one (17.27 s) | name nameAt, flatAt rubAt l1At l2At l3At backAt, dive:0 = no dive |
+| **slyeye** | the small one's eye fills the picture | lids close to a slit, looks right, then left | lidAt |
+| **mazequad** | four mazes, flags walled in | mode search: one maze first, lines try and come back, blue one is led to the judge (19.6 s); mode cheat: dots jump to the flags, violet one is paid (9 s) | mode, payAt |
+| **judgeburn** | red judge, jagged bolt | bolt changes ten times a second | - |
+| **lightpillar** | gold one in a pillar of light | eight loops grow, mazes whirl faster, white star | boomAt |
+| **bigmind** | gold one, big, with arms and bulbs | camera back, arms grow at right angles | - |
+
+`Judge` takes hot:0-1 (green to red) and up (eye lifted). `mk(W,H,entry row,seed)` in `things/tricks.tsx` makes any small maze with ways and dead ends.
+
 ## Minds and tales (whole pictures: `x:640,y:360,w:1280`, `depth:0`; times are scene times)
 | thing | what it is | how it lives | own fields |
 |---|---|---|---|

@@ -1,0 +1,507 @@
+{
+"title": "الطريق الأقصر (نسخة مقارنة)",
+"lang": "ar",
+"digits": "ar",
+"w": 1920,
+"h": 1080,
+"wordsPerSecond": 2.2,
+"start": 0,
+"lines": [],
+"pictures": {},
+"rigs": {},
+"scenes": [
+{
+"id": "s01",
+"lines": [],
+"why": "why would it cheat?",
+"sec": 5.33,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "nighthacks",
+"id": "nighthacks",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"askAt": 2.45,
+"shrugAt": 4.25
+}
+],
+"sound": [
+{
+"kind": "typing",
+"at": 0.1,
+"o": 0.4,
+"d": 2.2
+},
+{
+"kind": "pop",
+"at": 2.65
+},
+{
+"kind": "whoosh-toon",
+"at": 4.25,
+"o": 0.4
+}
+]
+},
+{
+"id": "s02",
+"lines": [],
+"why": "three ways to a flag without the way",
+"sec": 17.27,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "cubetricks",
+"id": "cubetricks",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"flatAt": 4.35,
+"rubAt": 5.75,
+"l1At": 9.15,
+"l2At": 10.0,
+"l3At": 11.1,
+"backAt": 12.45,
+"name": "خداع المكافأة",
+"nameAt": 14.15
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "swell",
+"at": 0.1,
+"o": 0.5
+},
+{
+"kind": "pop",
+"at": 1.9
+},
+{
+"kind": "whoosh",
+"at": 4.4,
+"o": 0.6
+},
+{
+"kind": "pop",
+"at": 5.75
+},
+{
+"kind": "slide",
+"at": 6.4,
+"o": 0.4
+},
+{
+"kind": "slide",
+"at": 7.2,
+"o": 0.4
+},
+{
+"kind": "slide",
+"at": 9.05,
+"o": 0.6
+},
+{
+"kind": "right",
+"at": 9.75,
+"o": 0.5
+},
+{
+"kind": "slide",
+"at": 10.15,
+"o": 0.6
+},
+{
+"kind": "right",
+"at": 10.95,
+"o": 0.5
+},
+{
+"kind": "whoosh",
+"at": 11.35,
+"o": 0.6
+},
+{
+"kind": "right",
+"at": 12.1,
+"o": 0.5
+},
+{
+"kind": "whoosh-deep",
+"at": 12.45,
+"o": 0.5
+},
+{
+"kind": "glitch",
+"at": 14.15,
+"o": 0.7
+}
+]
+},
+{
+"id": "s03",
+"lines": [],
+"why": "it knows",
+"sec": 2.7,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "slyeye",
+"id": "slyeye",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"lidAt": 0.5
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "whoosh-deep",
+"at": 0.0,
+"o": 0.6
+},
+{
+"kind": "slide",
+"at": 1.1,
+"o": 0.4
+},
+{
+"kind": "slide",
+"at": 2.15,
+"o": 0.4
+}
+]
+},
+{
+"id": "s04",
+"lines": [],
+"why": "tasks that cannot be solved; who gives up is led to the judge",
+"sec": 19.6,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "mazequad",
+"id": "mazequad",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"mode": "search"
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "click",
+"at": 0.45
+},
+{
+"kind": "click",
+"at": 2.42
+},
+{
+"kind": "sub",
+"at": 2.3,
+"o": 0.6
+},
+{
+"kind": "swell",
+"at": 4.2,
+"o": 0.4
+},
+{
+"kind": "pop",
+"at": 4.9
+},
+{
+"kind": "pop",
+"at": 5.3
+},
+{
+"kind": "pop",
+"at": 5.75
+},
+{
+"kind": "sub",
+"at": 6.6,
+"o": 0.6
+},
+{
+"kind": "scan",
+"at": 8.0,
+"o": 0.4,
+"d": 3
+},
+{
+"kind": "slide",
+"at": 13.7,
+"o": 0.4
+},
+{
+"kind": "pop",
+"at": 14.05
+},
+{
+"kind": "whoosh",
+"at": 18.3,
+"o": 0.7
+}
+]
+},
+{
+"id": "s05",
+"lines": [],
+"why": "punished",
+"sec": 1.6,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "judgeburn",
+"id": "judgeburn",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "burst",
+"at": 0.05,
+"o": 0.8
+},
+{
+"kind": "glitch",
+"at": 0.25,
+"o": 0.9
+}
+]
+},
+{
+"id": "s06",
+"lines": [],
+"why": "who jumps to the flag is paid",
+"sec": 9.07,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "mazequad",
+"id": "mazecheat",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"mode": "cheat",
+"payAt": 7.3
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "swell",
+"at": 0.1,
+"o": 0.4
+},
+{
+"kind": "pop",
+"at": 1.65
+},
+{
+"kind": "pop",
+"at": 1.9
+},
+{
+"kind": "pop",
+"at": 2.4
+},
+{
+"kind": "slide",
+"at": 3.25,
+"o": 0.5
+},
+{
+"kind": "whoosh",
+"at": 4.05,
+"o": 0.4
+},
+{
+"kind": "right",
+"at": 4.55,
+"o": 0.5
+},
+{
+"kind": "right",
+"at": 5.0,
+"o": 0.5
+},
+{
+"kind": "right",
+"at": 5.3,
+"o": 0.5
+},
+{
+"kind": "right",
+"at": 5.55,
+"o": 0.5
+},
+{
+"kind": "whoosh",
+"at": 6.1,
+"o": 0.7
+},
+{
+"kind": "shimmer",
+"at": 7.3,
+"o": 0.8
+}
+]
+},
+{
+"id": "s07",
+"lines": [],
+"why": "and so it grows on cheating",
+"sec": 12.03,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "lightpillar",
+"id": "lightpillar",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"boomAt": 11.63
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "swell",
+"at": 0.1,
+"o": 0.7
+},
+{
+"kind": "riser",
+"at": 1.2,
+"o": 0.4,
+"d": 9.5
+},
+{
+"kind": "whoosh",
+"at": 3.0,
+"o": 0.4
+},
+{
+"kind": "whoosh",
+"at": 5.1,
+"o": 0.4
+},
+{
+"kind": "whoosh",
+"at": 6.6,
+"o": 0.4
+},
+{
+"kind": "whoosh",
+"at": 8.7,
+"o": 0.5
+},
+{
+"kind": "boom",
+"at": 11.63,
+"o": 0.9
+}
+]
+},
+{
+"id": "s08",
+"lines": [],
+"why": "until it is big",
+"sec": 6.9,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "bigmind",
+"id": "bigmind",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "shimmer",
+"at": 0.05,
+"o": 0.7
+},
+{
+"kind": "slide",
+"at": 0.7,
+"o": 0.4
+},
+{
+"kind": "slide",
+"at": 1.9,
+"o": 0.4
+},
+{
+"kind": "slide",
+"at": 3.0,
+"o": 0.4
+},
+{
+"kind": "sub",
+"at": 5.2,
+"o": 0.6
+}
+]
+}
+]
+}
