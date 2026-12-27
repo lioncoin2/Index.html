@@ -6,72 +6,62 @@
   "head_up": {
    "label": "head_up",
    "file": "head_up.png",
-   "ratio": 1
+   "ratio": 1,
+   "prompt": "Part 'head_up' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
   },
   "shut_up": {
    "label": "shut_up",
    "file": "shut_up.png",
-   "ratio": 1
+   "ratio": 1,
+   "prompt": "Part 'shut_up' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
   },
   "jaw": {
    "label": "jaw",
    "file": "jaw.png",
-   "ratio": 1
+   "ratio": 1,
+   "prompt": "Part 'jaw' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
   },
   "palm": {
    "label": "palm",
    "file": "palm.png",
-   "ratio": 1
+   "ratio": 1,
+   "prompt": "Part 'palm' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
   },
   "tip0": {
    "label": "tip0",
    "file": "tip0.png",
-   "ratio": 1
+   "ratio": 1,
+   "prompt": "Part 'tip0' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
   },
   "tip1": {
    "label": "tip1",
    "file": "tip1.png",
-   "ratio": 1
+   "ratio": 1,
+   "prompt": "Part 'tip1' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
   },
   "tip2": {
    "label": "tip2",
    "file": "tip2.png",
-   "ratio": 1
+   "ratio": 1,
+   "prompt": "Part 'tip2' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
   },
   "tip3": {
    "label": "tip3",
    "file": "tip3.png",
-   "ratio": 1
+   "ratio": 1,
+   "prompt": "Part 'tip3' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
   },
   "smoke": {
    "label": "smoke",
    "file": "smoke.png",
-   "ratio": 1
-  },
-  "grave": {
-   "label": "grave",
-   "file": "grave.png",
-   "ratio": 1
-  },
-  "city": {
-   "label": "city",
-   "file": "city.png",
-   "ratio": 1
-  },
-  "planet": {
-   "label": "planet",
-   "file": "planet.png",
-   "ratio": 1
-  },
-  "yard": {
-   "label": "yard",
-   "file": "yard.jpg",
-   "ratio": 1
+   "ratio": 1,
+   "prompt": "Part 'smoke' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
   },
   "space": {
    "label": "space",
    "file": "space.jpg",
-   "ratio": 1
+   "ratio": 1,
+   "prompt": "Part 'space' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
   }
  },
  "rigs": {
