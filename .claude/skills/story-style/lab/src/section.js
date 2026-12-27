@@ -12,7 +12,7 @@ export class Section {
     const nz = 44, ny = 60; this.nx = nx; this.nz = nz; this.ny = ny;
     // surface seen from slightly above, with a small rounded lip in front
     this.top = new T.PlaneGeometry(1, 1, nx, nz); this.topM = mesh(this.top, mat({ vertexColors: true, roughness: .62, bumpMap: skinBump(), bumpScale: 1.4 }));
-    this.front = new T.PlaneGeometry(1, 1, nx, ny); this.frontM = mesh(this.front, mat({ vertexColors: true, roughness: .68, map: tissueMap(), bumpMap: tissueBump(), bumpScale: 4 }), { cast: false });
+    this.front = new T.PlaneGeometry(1, 1, nx, ny); this.frontM = mesh(this.front, mat({ vertexColors: true, roughness: .68, map: tissueMap(), bumpMap: tissueBump(), bumpScale: 3.4 }), { cast: false });
     const uvT = this.top.attributes.uv, uvF = this.front.attributes.uv;
     for (let i = 0; i < uvT.count; i++) uvT.setXY(i, uvT.getX(i) * 2.6, uvT.getY(i) * .7);
     for (let i = 0; i < uvF.count; i++) uvF.setXY(i, uvF.getX(i) * 1.5, (1 - Math.pow(1 - uvF.getY(i), 1.5)) * .62);
@@ -33,11 +33,11 @@ export class Section {
       let z = -depth * (1 - q), b = bump(x, z), y = this.y0 + this.rough(x, z) + b; const lip = ss(-.5, 0, z); y = lerp(y, this.edge(x, b), lip); p.setXYZ(i, x + (side ? side(x, z) : 0), y, z + .02);
       const n = fbm(x * 3, z * 5, 2, 3); col.copy(this.cream).multiplyScalar(.93 + .14 * n); col.lerp(HOT, clamp(red(x, this.y0)) * .28); topTint && topTint(x, z, col); c.setXYZ(i, col.r, col.g, col.b); }
     p.needsUpdate = c.needsUpdate = true; this.top.computeVertexNormals();
-    const g = this.front.attributes.position, d = (this.front.attributes.color ??= new T.BufferAttribute(new Float32Array(g.count * 3), 3));
+    const uv = this.front.attributes.uv, g = this.front.attributes.position, d = (this.front.attributes.color ??= new T.BufferAttribute(new Float32Array(g.count * 3), 3));
     for (let j = 0, i = 0; j <= ny; j++) for (let k = 0; k <= nx; k++, i++) { const x = lerp(-half, half, k / nx), v = Math.pow(j / ny, 1.5), b = bump(x, 0), yt = this.edge(x, b), yb = this.yv + this.wave(x) - .28, y = lerp(yt, yb, v), rest = lerp(this.y0, yb, v);
-      g.setXYZ(i, x + (side ? side(x, 0) * (1 - v) : 0), y, 0); const h = yt - y, nn = fbm(x * 4, 3, 1, 2) * .1;
+      g.setXYZ(i, x + (side ? side(x, 0) * (1 - v) : 0), y, 0); uv.setY(i, 3 + rest * .2); const h = yt - y, nn = fbm(x * 4, 3, 1, 2) * .1;
       col.copy(PINK).lerp(OCHRE, .7 * (1 - ss(.1, .34 + nn, h))).lerp(this.cream, 1 - ss(.02, .07 + nn * .5, h)); col.multiplyScalar(.95 + .1 * fbm(x * 1.7, y * 1.7, 6, 2)); col.lerp(HOT, clamp(red(x, rest)) * .85); tint && tint(x, y, col, h); d.setXYZ(i, col.r, col.g, col.b); }
-    g.needsUpdate = d.needsUpdate = true; this.front.computeVertexNormals();
+    g.needsUpdate = d.needsUpdate = uv.needsUpdate = true; this.front.computeVertexNormals();
   }
 }
 // ---------- hair with root in a see-through sleeve. path: from root (0) to tip (1); split: share of the length inside the tissue

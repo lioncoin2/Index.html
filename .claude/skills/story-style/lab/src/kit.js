@@ -40,7 +40,7 @@ export function canvasTex(c, { srgb = true, repeat = [1, 1], mirror = true } = {
 }
 const memo = {}; export const once = (k, fn) => memo[k] ??= fn();
 export const skinBump = () => once('skinBump', () => tex(512, 512, (u, v) => .5 + .5 * (fbm(u * 60, v * 60, 0, 3) - .5) + .35 * (fbm(u * 14, v * 14, 4, 3) - .5), { srgb: false }));
-export const tissueBump = () => once('tissueBump', () => tex(1024, 1024, (u, v) => { const w = fbm(u * 4, v * 4, 9, 2) * .8; const a = fbm(u * 52 + w, v * 70 + w * 1.4, 1, 2), b = noise(u * 130 + w * 3, v * 150 + w * 3, 5); return clamp(.56 * a + .44 * b); }, { srgb: false }));
+export const tissueBump = () => once('tissueBump', () => tex(1024, 1024, (u, v) => { const w = fbm(u * 4, v * 4, 9, 2) * .3; const a = fbm(u * 52 + w, v * 70 + w * 1.4, 1, 2), b = noise(u * 130 + w * 3, v * 150 + w * 3, 5); return clamp(.56 * a + .44 * b); }, { srgb: false }));
 export const tissueMap = () => once('tissueMap', () => tex(1024, 1024, (u, v) => { const w = fbm(u * 5, v * 5, 9, 2) * 1.2, n = fbm(u * 52 + w, v * 70 + w * 1.4, 1, 3); const k = clamp((n - .3) * 2.1); return [lerp(.97, 1, k), lerp(.9, 1.02, k), lerp(.89, 1.02, k)]; }));
 export const streakBump = () => once('streakBump', () => tex(256, 512, (u, v) => fbm(u * 40, v * 6, 2, 3), { srgb: false }));
 
@@ -86,7 +86,9 @@ export class Crowd {
 }
 export const crumple = () => once('crumple', () => tex(512, 256, (u, v) => { const a = Math.abs(fbm(u * 10, v * 5, 3, 2) - .5) * 2.4, b = noise(u * 20, v * 10, 8); return clamp(.65 * a + .35 * b); }, { srgb: false }));
 export const germs = (n, sc) => new Crowd(new T.CapsuleGeometry(.08, .15, 6, 16), mat({ color: 0x68da48, roughness: .36, emissive: 0x3a8626, emissiveIntensity: .35 }), n, sc);
-export const cells = (n, sc) => new Crowd(lumpy(.17, .09, 4.2, 3, 5), mat({ color: 0xdfe9f5, roughness: .42, emissive: 0x7f93b4, emissiveIntensity: .16, bumpMap: crumple(), bumpScale: 3.4 }), n, sc);
+// a ball of crumpled paper: folds come from the solid itself, so there is no pole with a star
+const cellGeo = () => once('cell', () => { const g = new T.SphereGeometry(.19, 72, 54), p = g.attributes.position; for (let i = 0; i < p.count; i++) { const x = p.getX(i) / .19, y = p.getY(i) / .19, z = p.getZ(i) / .19, a = fbm(x * 3 + 7, y * 3 + 7, z * 3 + 7, 2), b = Math.abs(noise(x * 5.2 + 3, y * 5.2 + 5, z * 5.2 + 9) - .5) * 2, c = Math.abs(noise(x * 9 + 13, y * 9 + 5, z * 9 + 2) - .5) * 2, k = .19 * (1 + .1 * (a - .5) + .085 * (b - .4) + .04 * (c - .4)); p.setXYZ(i, x * k, y * k, z * k); } g.computeVertexNormals(); return g; });
+export const cells = (n, sc) => new Crowd(cellGeo(), mat({ color: 0xdde9f1, roughness: .5, emissive: 0x7f97ae, emissiveIntensity: .14 }), n, sc);
 export const pus = (n, sc) => new Crowd(new T.SphereGeometry(.1, 24, 18), mat({ color: 0xf2dfa0, roughness: .38, emissive: 0x6b5a28, emissiveIntensity: .25 }), n, sc);
 
 // ---------- sculpting: smooth union of solids -> smooth mesh
