@@ -201,6 +201,94 @@
     ],
     "scene": "agents/s16",
     "weak": "foam simpler"
+   },
+   {
+    "shots": [
+     41,
+     41
+    ],
+    "scene": "prize/s01",
+    "weak": ""
+   },
+   {
+    "shots": [
+     42,
+     42
+    ],
+    "scene": "prize/s02",
+    "weak": "yacht simpler"
+   },
+   {
+    "shots": [
+     43,
+     43
+    ],
+    "scene": "prize/s03",
+    "weak": "boats keep closer together than in the original"
+   },
+   {
+    "shots": [
+     44,
+     44
+    ],
+    "scene": "prize/s04",
+    "weak": "smoke thinner"
+   },
+   {
+    "shots": [
+     45,
+     46
+    ],
+    "scene": "prize/s05",
+    "weak": "folder flies half as high"
+   },
+   {
+    "shots": [
+     47,
+     47
+    ],
+    "scene": "prize/s06",
+    "weak": "movement .66-.74 of the original"
+   },
+   {
+    "shots": [
+     48,
+     52
+    ],
+    "scene": "prize/s07",
+    "weak": ""
+   },
+   {
+    "shots": [
+     53,
+     53
+    ],
+    "scene": "prize/s08",
+    "weak": "fewer lights behind the judge"
+   },
+   {
+    "shots": [
+     54,
+     54
+    ],
+    "scene": "prize/s09",
+    "weak": "gold paler"
+   },
+   {
+    "shots": [
+     55,
+     55
+    ],
+    "scene": "prize/s10",
+    "weak": ""
+   },
+   {
+    "shots": [
+     56,
+     57
+    ],
+    "scene": "prize/s11",
+    "weak": "a little less even dark at the sides"
    }
   ]
  }

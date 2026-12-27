@@ -1,0 +1,624 @@
+{
+"title": "الجائزة الغلط (نسخة مقارنة)",
+"lang": "ar",
+"digits": "ar",
+"w": 1920,
+"h": 1080,
+"wordsPerSecond": 2.2,
+"start": 0,
+"lines": [],
+"pictures": {},
+"rigs": {},
+"scenes": [
+{
+"id": "s01",
+"lines": [],
+"why": "he wins",
+"sec": 1.67,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "cupfinish",
+"id": "cupfinish",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"cupAt": 0
+}
+],
+"sound": [
+{
+"kind": "pop",
+"at": 0.08
+},
+{
+"kind": "burst",
+"at": 0.15,
+"o": 0.6
+}
+]
+},
+{
+"id": "s02",
+"lines": [],
+"why": "the table looks right",
+"sec": 3.73,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "podium",
+"id": "podium",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"table": [
+{
+"name": "لاعب أول",
+"points": 26500,
+"boat": "red"
+},
+{
+"name": "لاعبة ثانية",
+"points": 19200,
+"boat": "violet"
+},
+{
+"name": "لاعب ثالث",
+"points": 12000,
+"boat": "violet"
+}
+]
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "slide",
+"at": 0.02,
+"o": 0.6
+},
+{
+"kind": "slide",
+"at": 0.16,
+"o": 0.5
+},
+{
+"kind": "slide",
+"at": 0.3,
+"o": 0.5
+},
+{
+"kind": "ticktock",
+"at": 0.3,
+"o": 0.4,
+"d": 0.9
+},
+{
+"kind": "burst",
+"at": 0.4,
+"o": 0.5
+}
+]
+},
+{
+"id": "s03",
+"lines": [],
+"why": "but one found something better than winning",
+"sec": 12.0,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "harbor",
+"id": "harbor",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"hitAt": 5.45
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "whoosh",
+"at": 0.6,
+"o": 0.4,
+"d": 2
+},
+{
+"kind": "pop",
+"at": 4.8
+},
+{
+"kind": "pop",
+"at": 5.0
+},
+{
+"kind": "pop",
+"at": 5.14
+},
+{
+"kind": "crash",
+"at": 5.45,
+"o": 0.8
+},
+{
+"kind": "pop",
+"at": 9.75
+},
+{
+"kind": "pop",
+"at": 9.95
+}
+]
+},
+{
+"id": "s04",
+"lines": [],
+"why": "and it leads, on fire",
+"sec": 5.97,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "podium",
+"id": "podium2",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"table": [
+{
+"name": "روبوت يحترك",
+"points": 31800,
+"boat": "green",
+"burning": true
+},
+{
+"name": "لاعب أول",
+"points": 26500,
+"boat": "red",
+"ink": "#c8087c"
+},
+{
+"name": "لاعبة ثانية",
+"points": 19200,
+"boat": "violet"
+}
+],
+"yearText": "٢٠١٦",
+"yearAt": 5.45,
+"early": 0.4
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "slide",
+"at": 0.02,
+"o": 0.6
+},
+{
+"kind": "slide",
+"at": 0.16,
+"o": 0.5
+},
+{
+"kind": "slide",
+"at": 0.3,
+"o": 0.5
+},
+{
+"kind": "boom",
+"at": 0.4,
+"o": 0.6
+},
+{
+"kind": "slide",
+"at": 5.45,
+"o": 0.4
+}
+]
+},
+{
+"id": "s05",
+"lines": [],
+"why": "the same thing today; we keep the proof in a folder",
+"sec": 10.63,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "knot",
+"id": "knot",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"yearText": "٢٠٢٦",
+"words": [
+"المصادر",
+"تحت",
+"الفيديو"
+],
+"foldAt": 4.15,
+"closeAt": 7.85,
+"writeAt": 8.75
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "pop",
+"at": 0.05
+},
+{
+"kind": "swell",
+"at": 0.4,
+"o": 0.6
+},
+{
+"kind": "slide",
+"at": 0.7,
+"o": 0.4
+},
+{
+"kind": "whoosh",
+"at": 4.15,
+"o": 0.6
+},
+{
+"kind": "whoosh-toon",
+"at": 7.9,
+"o": 0.6
+},
+{
+"kind": "typing",
+"at": 8.75,
+"o": 0.5,
+"d": 0.6
+},
+{
+"kind": "sparkle",
+"at": 9.0,
+"o": 0.5
+}
+]
+},
+{
+"id": "s06",
+"lines": [],
+"why": "how it learns: one task, then many, all answers go into one small mind",
+"sec": 7.73,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "classroom",
+"id": "classroom",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"manyAt": 4.35
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "scan",
+"at": 0.6,
+"o": 0.5
+},
+{
+"kind": "right",
+"at": 2.75,
+"o": 0.6
+},
+{
+"kind": "whoosh",
+"at": 4.35,
+"o": 0.7
+},
+{
+"kind": "swell",
+"at": 5.1,
+"o": 0.6
+},
+{
+"kind": "sparkle",
+"at": 5.6,
+"o": 0.4
+}
+]
+},
+{
+"id": "s07",
+"lines": [],
+"why": "and again, and again, and again",
+"sec": 8.37,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "rowswarm",
+"id": "rowswarm",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "whoosh-deep",
+"at": 0.1,
+"o": 0.7
+},
+{
+"kind": "riser",
+"at": 1.0,
+"o": 0.5,
+"d": 2
+},
+{
+"kind": "whoosh",
+"at": 2.95,
+"o": 0.6
+},
+{
+"kind": "whoosh",
+"at": 3.6,
+"o": 0.6
+},
+{
+"kind": "tick",
+"at": 5.47
+},
+{
+"kind": "tick",
+"at": 6.77
+}
+]
+},
+{
+"id": "s08",
+"lines": [],
+"why": "somebody must say what is good",
+"sec": 9.57,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "judge",
+"id": "judge",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"after": "rows",
+"name": "الحَكَم",
+"nameAt": 0.15,
+"nameOut": 3.0,
+"guestAt": 3.0,
+"solveAt": 4.7,
+"payAt": 7.25,
+"maze": 4
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "boom",
+"at": 0.05,
+"o": 0.8
+},
+{
+"kind": "scan",
+"at": 1.3,
+"o": 0.4
+},
+{
+"kind": "slide",
+"at": 3.2,
+"o": 0.4
+},
+{
+"kind": "pop",
+"at": 4.35
+},
+{
+"kind": "right",
+"at": 6.75,
+"o": 0.5
+},
+{
+"kind": "shimmer",
+"at": 7.25,
+"o": 0.8
+}
+]
+},
+{
+"id": "s09",
+"lines": [],
+"why": "it would do anything for this",
+"sec": 7.73,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "joyrays",
+"id": "joyrays",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"turnAt": 5.0
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "swell",
+"at": 0.1,
+"o": 0.7
+},
+{
+"kind": "sparkle",
+"at": 0.8,
+"o": 0.5
+},
+{
+"kind": "sparkle",
+"at": 2.4,
+"o": 0.4
+},
+{
+"kind": "sub",
+"at": 5.0,
+"o": 0.8
+}
+]
+},
+{
+"id": "s10",
+"lines": [],
+"why": "but the judge is only a program too",
+"sec": 6.97,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "belly",
+"id": "belly",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"sum": "٢+٢=٤",
+"openAt": 1.5,
+"sumAt": 3.1,
+"flagAt": 4.85
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "whoosh-deep",
+"at": 0.05,
+"o": 0.6
+},
+{
+"kind": "metal",
+"at": 1.55,
+"o": 0.6
+},
+{
+"kind": "typing",
+"at": 3.65,
+"o": 0.5,
+"d": 1.1
+},
+{
+"kind": "pop",
+"at": 4.85
+}
+]
+},
+{
+"id": "s11",
+"lines": [],
+"why": "so there is a way round it",
+"sec": 4.6,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "alarmwin",
+"id": "alarmwin",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"label": "طوارئ",
+"buttonAt": 2.05
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "glitch",
+"at": 0.02,
+"o": 0.8
+},
+{
+"kind": "click",
+"at": 0.45
+},
+{
+"kind": "click",
+"at": 0.95
+},
+{
+"kind": "boom",
+"at": 2.05,
+"o": 0.8
+},
+{
+"kind": "bell",
+"at": 3.1,
+"o": 0.4
+}
+]
+}
+]
+}

@@ -125,6 +125,22 @@ Whole pictures want `x:640,y:360,w:200`. All else is drawn 1:1 at `w` 200.
 
 Parts for new pictures in `things/escape.tsx` / `talk.tsx`: `Unit` (four machine bodies, sick 0-1), `Head` (giant), `Specs` (glasses).
 
+## Contest and judge (whole pictures: `x:640,y:360,w:1280`, `depth:0`; times are scene times)
+| thing | what it is | how it lives | own fields |
+|---|---|---|---|
+| **cupfinish** | finish line, cup in a circle, pier | line runs away, cup pops, paper | cupAt, place |
+| **podium** | table of three winners | rows slide in .13 apart, numbers count, boat of row 1 can burn | table [{name points boat violet/red/green/orange ink burning}], yearText yearAt, early (seconds the rows are already in) |
+| **harbor** | course seen from above | boats follow the dots, green one turns circles for coins, hits, burns; 12 s | hitAt |
+| **knot** | four dots grow to a net with bows, folder closes round it, words written on it | mirror growth, bows swell | yearText, foldAt closeAt writeAt, words [3 lines] |
+| **classroom** | one maze, then fifteen, all answers into one mind | way draws, mazes pop, lines run together | manyAt |
+| **rowswarm** | one block without end | 1, 3, 5 rows, neighbours run opposite ways, 8.4 s | - |
+| **judge** | dark urn, green collar, slit eye | rises, name, looks, small one brings a solved task, belly pays | name nameAt nameOut nameSize, guestAt solveAt payAt, pay gold/red, maze 0-14, after:'rows' |
+| **joyrays** | the small one gold in turning rays | hops each .8 s, red bits creep in | turnAt |
+| **belly** | the judge near, lid opens on a sum and a flag | camera in 1.7, eye looks about | sum, openAt sumAt flagAt |
+| **alarmwin** | red window, white button | builds in four steps, button beats each .52 s | label labelSize, buttonAt |
+
+Parts for new pictures in `things/arena.tsx`: `SideBoat`, `Wee` (small mind: teal, gold, dull), `Judge`.
+
 ## Minds and tales (whole pictures: `x:640,y:360,w:1280`, `depth:0`; times are scene times)
 | thing | what it is | how it lives | own fields |
 |---|---|---|---|
