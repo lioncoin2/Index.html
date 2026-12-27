@@ -40,7 +40,7 @@ function inside(side) {
     } };
   }
   // good: one cut per hair, stubs stay, germs only stick to the tips
-  const cutAt = [5.05, 3.75, 6.55], stubLen = [.56, .56, .56], stub = [0, 1, 2].map(i => { const o = mesh(hairGeo(path(i, stubLen[i]), { split: sp(i) / stubLen[i] }), bm); scene.add(o); return o; });
+  const cutAt = [4.8, 3.75, 6.28], stubLen = [.56, .56, .56], stub = [0, 1, 2].map(i => { const o = mesh(hairGeo(path(i, stubLen[i]), { split: sp(i) / stubLen[i] }), bm); scene.add(o); return o; });
   const off = [0, 1, 2].map(i => { const a = roots[i].clone().lerp(tips[i], stubLen[i]), b = tips[i].clone(), g = new T.Group(), c = a.clone().add(b).multiplyScalar(.5); const o = mesh(hairGeo([a, a.clone().lerp(b, .33), a.clone().lerp(b, .66), b].map(p => p.clone().sub(c)), { split: 0, bulb: 1 }), bm); g.add(o); g.position.copy(c); g.userData.c = c; scene.add(g); return g; });
   const sc = scissors({ len: 9, cut: 1.55, color: 0x7d989f, glass: .8, ball: .12, tipC: 0xb4c0c4, w: .58, th: .11, pivot: false }); scene.add(sc);
   const tipP = i => roots[i].clone().lerp(tips[i], stubLen[i]), R = rng(9), N = 34, G = germs(N, scene);
@@ -48,7 +48,7 @@ function inside(side) {
   return { scene, camera, update(t) {
     camera.aim(keys(t, 2.7, 1, 6, 1.02, 9, 1.05, 12.5, 1.17, 16.6, 1.19), [lerp(.0, -.12, ss(4, 13, t)), 0, 0], 15, lerp(8.6, -2.9, (t - 3) / 12)); put(t); S.update({});
     const grow = ss(9, 16, t) * .1; for (const i of [0, 1, 2]) { H[i].visible = t < cutAt[i]; stub[i].visible = !H[i].visible; stub[i].scale.y = 1; off[i].visible = t >= cutAt[i] && t < cutAt[i] + .8; const k = t - cutAt[i]; off[i].position.copy(off[i].userData.c).add(V(k * 1.6, k * 5.2, .3)); off[i].rotation.z = -k * .9; }
-    const a = tipP(1), b = tipP(0), c = tipP(2), at = keys(t, 0, 0, 4.15, 0, 5.0, 1, 5.35, 1, 6.05, 1.9, 6.45, 2, 6.7, 2, 7.05, 3), p = at <= 1 ? a.clone().lerp(b, at) : at <= 2 ? b.clone().lerp(c, at - 1) : c.clone().lerp(V(7, 4), at - 2); p.y += (at > 1 && at < 2 ? 2.4 : .75) * Math.sin(clamp(at % 1) * Math.PI); { const w = 1 - ss(3.25, 3.7, t); p.x -= .45 * w; p.y += .85 * w; const o2 = ss(4.0, 4.4, t) * (1 - ss(4.75, 5.0, t)); p.x -= .3 * o2; p.y += .35 * o2; } p.z = .5; let open = 1; for (const q of cutAt) open = Math.min(open, clamp(Math.abs(t - q) / .32)); sc.visible = t < 7.05; sc.userData.pose(p, 33, lerp(1.5, 17, open));
+    const a = tipP(1), b = tipP(0), c = tipP(2), at = keys(t, 0, 0, 4.05, 0, 4.75, 1, 5.1, 1, 5.8, 1.9, 6.18, 2, 6.42, 2, 6.77, 3), p = at <= 1 ? a.clone().lerp(b, at) : at <= 2 ? b.clone().lerp(c, at - 1) : c.clone().lerp(V(7, 4), at - 2); p.y += (at > 1 && at < 2 ? 2.4 : .75) * Math.sin(clamp(at % 1) * Math.PI); { const w = 1 - ss(3.25, 3.7, t); p.x -= .45 * w; p.y += .85 * w; const o2 = ss(3.95, 4.25, t) * (1 - ss(4.5, 4.75, t)); p.x -= .3 * o2; p.y += .35 * o2; } p.z = .5; let open = 1; for (const q of cutAt) open = Math.min(open, clamp(Math.abs(t - q) / .32)); sc.visible = t < 6.77; sc.userData.pose(p, 33, lerp(1.5, 17, open));
     g.forEach((q, i) => { const k = lin(q.t0, q.t0 + 1.3, t), e = 1 - Math.pow(1 - k, 1.6); if (k <= 0) return G.set(i, V(0, -20), 0); const e2 = tipP(q.h).add(q.d), p = q.s.clone().lerp(e2, e); p.x += .02 * Math.sin(t * 3 + i) + (1 - e) * .25 * Math.sin(t * 2 + i); p.y += .02 * Math.cos(t * 2.4 + i * 2); G.set(i, p, 1, [q.rot[0], q.rot[1] + (1 - e) * 5, q.rot[2] + .1 * Math.sin(t + i)]); }); G.done();
   } };
 }

@@ -71,7 +71,7 @@ def beat(**o):  # the drum of the tense part: sudden, low, short, and a second, 
 def buzz(d=1., f=110, **o): t = tt(d); return norm(band(np.sign(np.sin(2 * np.pi * f * t)) * (1 + .4 * np.sin(2 * np.pi * 13 * t)), 80, 1400) * env(d, .1, .2))
 def motor(d=1.2, up=True, **o):
     t = tt(d); f = np.interp(t / d, [0, .3, 1], [38, 52, 66 if up else 44]); p = np.cumsum(f) / SR; x = np.sin(2 * np.pi * p) + .7 * np.sign(np.sin(2 * np.pi * p * 2)) * .5 + band(noise(d), 200, 1800) * .5 * (.5 + .5 * np.sin(2 * np.pi * p)); return norm(x * env(d, .12, .5))
-def flutter(d=1., **o): return norm(grains(d, 16, lambda r: band(noise(.07), 700, 6000) * env(.07, .02, .05), 12) * env(d, .05, .2))
+def flutter(d=1., rate=16, g=.07, **o): return norm(grains(d, rate, lambda r: band(noise(g), 700, 6000) * env(g, g * .28, g * .7), 12) * env(d, .05, .2))
 def tick(**o): return norm(click(1900, .025) + .5 * band(noise(.025), 1500, 7000) * env(.025, .001, .02))
 def cash(**o): x = np.zeros(int(1.1 * SR)); add(x, band(noise(.06), 1500, 8000) * env(.06, .001, .05), 0); add(x, chime((2093, 2637)), .07); return norm(x)
 def fail(**o): x = np.zeros(int(1.1 * SR)); [add(x, buzz(.34, f) * .8, i * .3) for i, f in enumerate((196, 155.6))]; return norm(x)

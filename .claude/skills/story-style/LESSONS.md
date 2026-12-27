@@ -184,3 +184,15 @@ Add one line per lesson. Delete a line that proves wrong.
 | a closed mouth turns into a hole or loses its line | the groove between the lips is cut deeper than the lips are thick | a groove of negative radius plus a painted dark line; the lips stay apart at the corners |
 | a correction makes it worse | the judge named a direction, the amount was guessed | measure the same spot in both pictures before and after; go half way, look, go on |
 | an old check picture is taken for the new one | the render failed or the file name was different | delete old pictures first, and stop when the expected file is missing |
+
+## Round 8 (two independent judges)
+| symptom | cause | cure |
+|---|---|---|
+| a steep wall made from a stretched grid shows regular pleats, like a curtain | too few rows across the steep part | more rows in depth (`nz: 120` in `Section`), and an outline that wavers a little |
+| blue water in a pink hole turns grey | a pale see-through blue mixes with its opposite colour | deeper, purer blue (0x2f9fe6) at .5 opacity |
+| fingers look like a hose | even ring folds, one flat tone | folds at .15 of their depth, a third thicker, soft light and dark blotches (`finger({ fold: .15 })`) |
+| white cells or bills melt into one lump | places drawn at random | give each its own slot with a gap of at least its own width, then add a little chance |
+| a streak of hair looks like a leaf | every strand ends in a long soft point at about the same place | blunt ends (last fifth only), very different lengths, black strands between them |
+| a flight of things is there too early or too long | the time was read from one picture | look at six frames of the reference round the event before setting start, number and duration |
+| a spot is asked to be larger and becomes one red cloud | spots touch when the radius grows | grow by a sixth, look, stop when neighbours still have skin between them |
+| a judge's number leads past the goal | it was applied in full | half the step, then the same spot in both pictures side by side |

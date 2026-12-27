@@ -6,10 +6,10 @@ export const PINK = C(0xeea69b), CREAM = C(0xf0d3bf), OCHRE = C(0xc98a66), HOT =
 
 export class Section {
   // y0: front edge of the surface; yv: height of the red vessel; waveX: shift of the vessel wave
-  constructor(scene, { y0 = .1, yv = -2.22, waveX = 0, half = 5, depth = 2.6, cream = CREAM, seed = 0, fat = true, nx = 200 } = {}) {
+  constructor(scene, { y0 = .1, yv = -2.22, waveX = 0, half = 5, depth = 2.6, cream = CREAM, seed = 0, fat = true, nx = 200, nz = 44 } = {}) {
     Object.assign(this, { scene, y0, yv, half, depth, cream, seed });
     this.wave = x => .17 * Math.sin((x + waveX) * Math.PI * 2 / 2.95 + 4.85);
-    const nz = 44, ny = 60; this.nx = nx; this.nz = nz; this.ny = ny;
+    const ny = 60; this.nx = nx; this.nz = nz; this.ny = ny;
     // surface seen from slightly above, with a small rounded lip in front
     this.top = new T.PlaneGeometry(1, 1, nx, nz); this.topM = mesh(this.top, mat({ vertexColors: true, roughness: .62, bumpMap: skinBump(), bumpScale: .8 }));
     this.front = new T.PlaneGeometry(1, 1, nx, ny); this.frontM = mesh(this.front, mat({ vertexColors: true, roughness: .68, map: tissueMap(), bumpMap: tissueBump(), bumpScale: 2.6 }), { cast: false });
