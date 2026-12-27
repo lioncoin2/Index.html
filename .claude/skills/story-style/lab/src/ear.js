@@ -1,5 +1,6 @@
 // ear: cotton swab (bad) against oil drops (good). First film made from a topic name only, not from a reference.
-// Sources: AAFP 2017;96(4):263 (guideline summary), enthealth.org/conditions/earwax-cerumen-impaction, nhs.uk/conditions/earwax-build-up
+// Sources: AAFP 2017;96(4):263 (guideline summary), enthealth.org/conditions/earwax-cerumen-impaction, nhs.uk/conditions/earwax-build-up;
+// swabs scratch the canal and push wax inward, which holds water and lets bacteria in: merckmanuals.com, professional, "External Otitis (Acute)"
 import { T, V, C, rng, lerp, ss, lin, clamp, keys, outC, inC, bg, lights, cam, mat, mesh, tube, sd, smin, smax, sculpt, paint, noise, fbm, skinMat, Crowd, once, lumpy, crumple, cells, germs } from './kit.js';
 import { Section, hairGeo, barkMat } from './section.js';
 import { surfer } from './parts.js';

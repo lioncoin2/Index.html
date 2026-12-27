@@ -109,3 +109,9 @@ Add one line per lesson. Delete a line that proves wrong.
 | foam looks like plaster | even surface, straight walls beside the shaved strip, no hair in it | slope the edge down to the skin, a few soft diagonal folds, single hairs coming through |
 | hairs under the chin look like scribbles | they lie along the surface that faces away | on surfaces seen from below, stubble points at the viewer and is sparse |
 | signs in a yard look pasted on | they stand perfectly still | slow turn and lean of 1-3 degrees, a different phase for each |
+| a brain looks like cut wood or cracked stone | folds made from sine waves or from cell borders | build it from many long bent pads and keep the highest pad at every point; the creases then come by themselves, narrow and one-sided |
+| a tool goes through a finger | hand and tool turn round different points | give the hand the turn of the tool; its place is measured along the tool |
+| water looks like a cord with beads | a tube and balls laid over the surface | copy the surface itself, lift it a hair, and let transparency spread outwards from the opening |
+| something hidden shows as loose discs before its time | it is only scaled flat, not switched off | switch it off until the thing covering it has left |
+| our film is loud where the reference is quiet | only the average loudness was matched | `tools/level.py` writes the rise and fall per second into the cues; run it before the tone fit |
+| the topic film has idle white cells | no enemy, so nothing to do | the cause must be seen: germs, dirt or acid first, then the cells attack it; look for a source that the cause is true |
