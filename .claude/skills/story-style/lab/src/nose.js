@@ -10,17 +10,17 @@ export const faceSdf = (up = 0) => { // up: mouth raised by this much
   return all;
 };
 const faceGeo = () => once('faceGeo', () => { const f = faceSdf(), q = x => { const a = Math.abs(x); return a < 2 ? x : Math.sign(x) * (2 + (a - 2) * .62); }; return sculpt((x, y, z) => f(q(x), y, z), [-6.4, -4.6, -4.4], [6.4, 6.2, 3], .09); });
-const LIP = C(0xc9605f), NOSE = C(0xdd8c76), BASE = C(0xf5c6ad), HOTC = C(0xcf4632), IN = C(0x6e3a30);
+const LIP = C(0xc9605f), NOSE = C(0xdd8c76), BASE = C(0xf5c6ad), HOTC = C(0xc63026), IN = C(0x6e3a30);
 export const faceTone = (x, y, z, c, up = 0) => { c.copy(BASE).multiplyScalar(.95 + .09 * fbm(x * 1.3, y * 1.3, z, 3)); c.lerp(NOSE, .62 * ss(.9, 2.2, z) * ss(-1.6, -.3, y) * (1 - ss(1.7, 3.2, y))); const q = Math.hypot((Math.abs(x) - .7) / .75, (y + .55) / .8, (z - .8) / .9); c.lerp(IN, .95 * (1 - ss(.5, 1.05, q)) * (z < 1.35 ? 1 : .3)); const l = Math.min(Math.hypot((Math.abs(x) - .72) / 1.3, (y + 3.73 - up) / .42), Math.hypot(x / 1.65, (y + 4.6 - up) / .45)); c.lerp(LIP, .85 * (1 - ss(.82, 1.02, l)) * ss(.2, .45, z)); return c; };
 export function noseAct(side) {
   const bad = side === 'bad', scene = new T.Scene(); scene.background = bg(bad ? 'red' : 'blue'); lights(scene, { dir: [2.4, 6, 8], area: 6.5, key: 2.5, sky: 1.05, fill: .15, keyC: 0xfff1e4 });
   const camera = cam({ fov: 30 }), g = faceGeo().clone(), face = mesh(g, skinMat({ bumpScale: .5, roughness: .46, clearcoat: .16 })); scene.add(face); const col = new T.Color(), ctr = [1.05, -.2, .85];
   // swelling: a ball joined to the face solid; only the box around it is sculpted again, for every step of s
-  const base = faceSdf(), SW = skinMat({ bumpScale: .5, roughness: .4, clearcoat: .3 }); let ball = null; const ballAt = s => [lerp(1.15, 1.45, s), lerp(-.1, -.12, s), lerp(.9, 1.22, s), lerp(.72, 1.2, s)];
-  const HOTB = (x, y, z, s) => { const [a, b, d] = ballAt(1); return clamp(.9 * ss(.25, .9, z) * ss(.05, .75, s) * Math.exp(-Math.pow(((x - a - .25) ** 2 + (y - b) ** 2 + (z - d) ** 2) / 2.5, 1.7))); };
+  const base = faceSdf(), SW = skinMat({ bumpScale: .5, roughness: .4, clearcoat: .3 }); let ball = null; const ballAt = s => [lerp(1.15, 1.42, s), lerp(-.1, -.14, s), lerp(.9, 1.2, s), lerp(.72, 1.24, s)];
+  const HOTB = (x, y, z, s) => { const [a, b, d] = ballAt(1); return clamp(1.05 * ss(.25, .9, z) * ss(.05, .75, s) * Math.exp(-Math.pow(((x - a - .25) ** 2 + (y - b) ** 2 + (z - d) ** 2) / 2.5, 1.7))); };
   let last = -1; const shape = s0 => { const s = Math.round(s0 * 48) / 48; if (s === last) return; last = s; if (ball) { scene.remove(ball); ball.geometry.dispose(); ball = null; }
     paint(g, (x, y, z) => { faceTone(x, y, z, col); return s > 0 ? col.lerp(HOTC, HOTB(x, y, z, s)) : col; });
-    if (s <= 0) return; const [a, b, d, r] = ballAt(s), f = (x, y, z) => smin(base(x, y, z), Math.hypot(x - a, y - b, z - d) - r, .55) - .004, q = sculpt(f, [-.4, -2.1, -.4], [3.4, 1.9, 3.1], .075); paint(q, (x, y, z) => { faceTone(x, y, z, col); return col.lerp(HOTC, HOTB(x, y, z, s)); }); ball = mesh(q, SW); scene.add(ball); };
+    if (s <= 0) return; const [a, b, d, r] = ballAt(s), hole = sd.cap([.8, -1.6, 1.3], [.66, .5, 1.0], .5, .34), f = (x, y, z) => smax(smin(base(x, y, z), Math.hypot(x - a, y - b, z - d) - r, .95), -hole(x, y, z), .2) - .004, q = sculpt(f, [-.4, -2.1, -.4], [3.4, 1.9, 3.1], .075); paint(q, (x, y, z) => { faceTone(x, y, z, col); return col.lerp(HOTC, HOTB(x, y, z, s)); }); ball = mesh(q, SW); scene.add(ball); };
   // hairs
   const R = rng(21), hm = mat({ color: 0x4a3d33, roughness: .5, clearcoat: .3 }), hairs = [], one = (sx, i, cut) => { const a = R() * 6.28, q = Math.sqrt(R()) * .3, bx = sx * .7 + Math.cos(a) * q, bz = 1.08 + Math.sin(a) * q * .9, len = 1.02 + R() * .5, dx = (R() - .5) * .2 + Math.cos(a) * .04; return tube([V(bx, .05, bz - .1), V(bx + dx * .3, -.45, bz + .1), V(bx + dx, -.1 - len, bz + .32 + R() * .22)], u => .032 * (u > .97 ? .7 : 1), { seg: 10, rad: 6 }); };
   for (const sx of [-1, 1]) for (let i = 0; i < 26; i++) hairs.push(mesh(one(sx, i, !bad), hm)); const tuft = new T.Group(); tuft.add(...hairs); hairs.forEach((h, i) => h.castShadow = i % 4 === 0); scene.add(tuft);
