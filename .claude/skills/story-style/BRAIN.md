@@ -39,7 +39,7 @@ Two acts share one scene (outside), one act is the hidden place.
 | 16.6-21.5 | outside | the visible result | the visible good result |
 | 21.5-24 | outside | everything returns to second 0 | same |
 
-Rules measured in the references: both panels do comparable things at the same second; something new at least every 2 s in the bad panel; the good panel is calmer, but never frozen; the camera only creeps (zoom 1 to 1.2 over the act) and swings slowly outside.
+Rules measured in the references: both panels do comparable things at the same second; something new at least every 2 s in the bad panel; the good panel is calmer, but never frozen; the camera only creeps (it also turns slowly round the inside scene, from about 7 degrees on one side to 3 on the other; zoom 1 to 1.2 over the act) and swings slowly outside.
 
 **Start from a running film, not from an empty file:** `cp lab/src/start.js lab/src/ID.js`. It already has both places, the clock, the loop, the tool that comes and goes, growth, white cells and redness. Replace in this order: outside object, tool, hero inside, what grows.
 
