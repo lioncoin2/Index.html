@@ -1,7 +1,7 @@
 // The cross-section set: air, cream layer, pink tissue, red and blue vessel, fat.
 import { T, V, C, noise, fbm, lerp, ss, clamp, tex, once, mat, mesh, tube, tissueBump, tissueMap, skinBump, streakBump, rng } from './kit.js';
 const fatTex = () => once('fat', () => { const r = rng(5), pts = [], n = 19; for (let j = 0; j < 6; j++) for (let i = 0; i < n; i++) pts.push([(i + .15 + r() * .7) / n, (j + .15 + r() * .7) / 6]);
-  return tex(1024, 256, (u, v) => { let a = 9, b = 9; u += (fbm(u * 30, v * 8, 3, 2) - .5) * .012; for (const p of pts) { let dx = Math.abs(p[0] - u); dx = Math.min(dx, 1 - dx); const d = Math.hypot(dx * 19, (p[1] - v) * 6); if (d < a) { b = a; a = d; } else if (d < b) b = d; } const e = b - a, k = ss(.03, .2, e), s = .9 + .16 * fbm(u * 70, v * 20, 1, 3); return [lerp(.76, .97, k) * s, lerp(.53, .82, k) * s, lerp(.18, .45, k) * s].map(x => clamp(x)); }, { mirror: false }); });
+  return tex(1024, 256, (u, v) => { let a = 9, b = 9; u += (fbm(u * 30, v * 8, 3, 2) - .5) * .012; for (const p of pts) { let dx = Math.abs(p[0] - u); dx = Math.min(dx, 1 - dx); const d = Math.hypot(dx * 19, (p[1] - v) * 6); if (d < a) { b = a; a = d; } else if (d < b) b = d; } const e = b - a, k = ss(.03, .2, e), s = .9 + .16 * fbm(u * 70, v * 20, 1, 3); return [lerp(.76, .97, k) * s, lerp(.55, .86, k) * s, lerp(.18, .45, k) * s].map(x => clamp(x)); }, { mirror: false }); });
 export const PINK = C(0xeea69b), CREAM = C(0xf0d3bf), OCHRE = C(0xc98a66), HOT = C(0xc9211c);
 
 export class Section {
