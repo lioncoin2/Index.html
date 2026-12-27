@@ -5,5 +5,4 @@ Status: `draft` (analysed only) -> `testing` (15 s test made) -> `approved` (the
 
 | name | reference | format | status | file |
 |---|---|---|---|---|
-
-No style has been learned yet.
+| split-3d | 7 silent 3D split-screen comparisons | 9:16, 24 s, loop | draft | split-3d.md |

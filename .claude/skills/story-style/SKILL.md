@@ -1,6 +1,6 @@
 ---
 name: story-style
-description: Learns the visual and storytelling style of a reference video (drawing, colours, shapes, animation, narration, mystery) and makes new, original story videos in that same style. Use when the user sends a video whose style they want to reuse, asks for a new story or mystery video in a saved style, or says "نفس الأسلوب", "نفس ستايل الفيديو", "حلل أسلوب الفيديو", "سوي قصة جديدة". Not for ads that sell a product (use s3 for those).
+description: Learns the visual and storytelling style of reference videos (drawing, colours, shapes, animation, sound, mystery) and makes new, original videos in that same style. The first learned style is the silent 3D split-screen comparison: wrong way on red above, right way on blue below, with a look inside the body. Use when the user sends a video whose style they want to reuse, asks for a new story or mystery video in a saved style, or says "نفس الأسلوب", "نفس ستايل الفيديو", "حلل أسلوب الفيديو", "سوي قصة جديدة", "فيديو مقارنة", "الشاشة المقسومة". Not for ads that sell a product (use s3 for those).
 ---
 # Story style
 
@@ -13,7 +13,7 @@ Reply in the user's language. Everything technical is done by Claude, not handed
 - **Do not guess.** Tag each fact in a style file `[measured]` (a script), `[read]` (seen in frames, heard, or transcribed) or `[unknown]`. A production rule enters a style file only from the reference or from a test the user accepted.
 - **Style, not content.** Reuse palette, line, shape language, pacing, structure and tone. Never reuse the reference's characters, story, script, logo, channel name or footage, and never clone its narrator's voice.
 - **Each story is new.** The style stays; story, scenes and script change. YouTube can remove monetization from a whole channel for templated, mass-produced videos: https://support.google.com/youtube/answer/1311392 (re-check when publishing there).
-- **True stories need sources.** If a story is told as real, check its facts and keep the links. Otherwise present it as fiction.
+- **Facts need sources.** Check every health or how-it-works claim before drawing it, and keep the links with the video. Do not show harm that no source supports. A story that is not true is presented as fiction.
 - **Ask before spending.** Get a cost estimate and a yes before generating images, voice or video, and before uploading the reference to an outside service. Local analysis is free.
 - A downloaded video goes in its own empty folder, away from the scripts.
 
@@ -27,23 +27,25 @@ VENV/bin/python -I scripts/transcribe.py OUT/audio.f32   # words with times (set
 ```
 Needs ffmpeg, numpy, opencv-python-headless and pillow. If the video is longer than 180 s, cut out the opening, a middle part and the reveal, and profile each.
 
+Whisper invents sentences ("subscribe", "see you next time") over music. Before writing down any narration, check that there is speech at all.
+
 Look at every sheet. Stills do not show how things move: extract consecutive frames around at least five movements and step through them. Then copy `styles/_template.md` to `styles/<name>.md`, fill **every** section, and add a line to the index.
 
 ## Job 2: prove it with 15 seconds
-1. **Pick the route** by what the reference is, per element: flat shapes, text, maps, diagrams -> code (Remotion); drawn characters and places -> generated images, animated by image-to-video or as cut-out layers in code.
+1. **Pick the route** by what the reference is, per element: flat shapes, text, maps, diagrams -> code (Remotion); simple 3D solids, cross-sections, particles -> code (three.js), no credits; drawn characters and places -> generated images, animated by image-to-video or as cut-out layers in code.
 2. **Look:** make 3-4 stills, put them beside reference frames, and fix until they match. Write the prompt that worked into the style file.
 3. **Characters:** a sheet for each (front, side, back, face, expressions), used as reference in every later image.
-4. **Voice:** see `references/voiceover.md`. Voice before animation, so scenes are cut to it.
+4. **Voice, only if the style has one:** see `references/voiceover.md`. Voice before animation, so scenes are cut to it.
 5. Build 15 s, then run the judge (`agents/style-judge.md`). Fix, two rounds at most.
 6. Show the user reference and test side by side. Status becomes `approved` only when the user says so. Record what they rejected and why.
 
 ## Job 3: new video in an approved style
-1. **Three ideas**, clearly different, one line each plus the question that holds the viewer. The user picks one, unless they brought their own idea.
-2. **Script** on the style's own structure and speech rate (sections 9 and 10 of the style file). Show it before spending.
+1. **Three ideas**, clearly different, one line each plus the question that holds the viewer and a source that supports it. The user picks one, unless they brought their own idea.
+2. **Script** on the style's own structure (sections 8 to 10 of the style file); for a silent style this is the action of each panel, second by second. Show it before spending.
 3. **Shot list**: time | words | picture | movement | sound. Every line gets a picture that shows it.
 4. **Cost estimate -> yes.**
-5. Voice -> transcribe for word times -> stills -> animation -> edit -> music and effects.
-6. **Checks:** `scripts/blink_check.py`, one sheet of all scenes, spelling of on-screen Arabic, words against pictures, same face in every scene.
+5. Voice, if any -> transcribe for word times -> stills -> animation -> edit -> music and effects.
+6. **Checks:** `scripts/blink_check.py`, `scripts/loop_check.py` if the style loops, one sheet of all scenes, spelling of on-screen Arabic, words against pictures, same face in every scene.
 7. **Judge**, fix, deliver the MP4 with what is unverified or still weak.
 8. Add what was learned to the style file.
 
