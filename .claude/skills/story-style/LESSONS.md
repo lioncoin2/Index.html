@@ -105,7 +105,7 @@ Add one line per lesson. Delete a line that proves wrong.
 | lips with torn edges | two solids joined with too small a blend for the mesh size | blend at least twice the mesh step |
 | a light shaft draws a circle on the window | the cone cuts through the window plane | start the shaft's brightness only in front of that plane |
 | a queued render stops half way | the background job reached its time limit while it waited | one script for the whole queue, with a long limit |
-| the music feels chopped, the reference feels soft | bass, drum and effects all start within 4 ms | count hits with `tools/strikes.py`; swell every sound in over 20-45 ms, only impacts, scissors and heartbeats may strike |
+| the music feels chopped, the reference feels soft | bass, drum and effects all start within 4 ms | count hits with `tools/strikes.py`; swell every sound in over 20-45 ms, only the drum (`"beats"`) and one or two impacts may strike |
 | foam looks like plaster | even surface, straight walls beside the shaved strip, no hair in it | slope the edge down to the skin, a few soft diagonal folds, single hairs coming through |
 | hairs under the chin look like scribbles | they lie along the surface that faces away | on surfaces seen from below, stubble points at the viewer and is sparse |
 | signs in a yard look pasted on | they stand perfectly still | slow turn and lean of 1-3 degrees, a different phase for each |
@@ -115,3 +115,9 @@ Add one line per lesson. Delete a line that proves wrong.
 | something hidden shows as loose discs before its time | it is only scaled flat, not switched off | switch it off until the thing covering it has left |
 | our film is loud where the reference is quiet | only the average loudness was matched | `tools/level.py` writes the rise and fall per second into the cues; run it before the tone fit |
 | the topic film has idle white cells | no enemy, so nothing to do | the cause must be seen: germs, dirt or acid first, then the cells attack it; look for a source that the cause is true |
+| the drum hits are as many as in the reference but feel wrong | they sit at our own times | `tools/strikes.py` prints the seconds: the references beat every 0.8 s (75 a minute) in the tense part only, each film with its own start; write `"beats": [first, last, gain]` in the cues, and nothing else may strike there |
+| a close-up face made from the general head never matches | the general head has other proportions than the crop shows | build the close-up as its own small solid (cheek, nose wing, lips) in the units of the panel |
+| a sign that turns shows an ugly edge | real rotation of a flat board | squeeze its width instead; the reference does the same |
+| moving the whole picture up spoils the perspective | the camera was moved | shift the image in the projection matrix (`elements[9]`), set to a fixed value, never added per frame |
+| a liquid glow burns out to white | wide streams with added light | colour by thickness: violet edge, blue middle, white only in the core |
+| lower jaw becomes a V | chin solid narrower than the jaw with a wide blend | chin about two thirds of the jaw width, jaw corners as own solids at mouth height |

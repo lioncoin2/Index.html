@@ -77,7 +77,7 @@ Order of work for a new body part: silhouette first, then big hollows, then fold
 - Outside acts use `t = t0 > 12 ? t0 - 24 : t0`, so second 24 and second 0 are the same moment.
 
 ## 7 Sound
-Write `lab/cues/ID.json`: name, second, loudness. One sound for each visible event, on its frame. Effects list in `lab/tools/sound.py`. Mix to -14.1 LUFS, hush from 20.5 to 22, then the cut back to the start. The bed is our own; change `key` or `bpm` (100, 110, 120 close the loop) between films.
+Write `lab/cues/ID.json`: name, second, loudness. One sound for each visible event, on its frame. `"beats": [first, last, gain]` puts the drum every 0.8 s under the tense part (from the first white cells to the peak); copy the `eq` and `width` of the closest film. Effects list in `lab/tools/sound.py`. Mix to -14.1 LUFS, hush from 20.5 to 22, then the cut back to the start. The bed is our own; change `key` or `bpm` (75, 90, 105, 120 close the loop; the references are on 75) between films.
 Copy the `eq` line of `cues/ear.json` (the middle balance of four references) into a new cue file; the mixer makes the stereo width itself. Check with `lab/tools/tone.py`.
 
 ## 8 Check, in this order

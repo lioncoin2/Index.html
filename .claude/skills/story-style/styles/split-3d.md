@@ -81,7 +81,7 @@ Found by rebuilding all seven (`lab/src/v1.js` to `v7.js`) and one new topic (`l
 6. Hair: single bent cones for a beard, tapered tubes with a bulb for the inside, a cap with grooves for a head.
 7. Particles: germs 34 to 120, white cells 16 to 34, arriving one after another along the vessel and out of it.
 8. Clock: outside 0 to 2.7, inside to 16.6, outside to 24. The tool acts between 0.5 and 2.3. The result is held from 17 to 21. It shrinks away by 21.5, the tool is back by 23.8.
-9. Sound: `tools/sound.py`, bed at 100 bpm, one effect for each visible event, hush 20.5 to 22, -14.1 LUFS.
+9. Sound: `tools/sound.py`, bed at 75 beats a minute (one beat = 0.8 s, measured), drum hits only in the tense part (`"beats"` in the cues, about second 8 to 15) plus one at the start, every other sound swells in, one effect for each visible event, hush 20.5 to 22, -14.1 LUFS.
 10. Order of checks: `pairs.sh`, `score.py`, `finish.sh`, then the judge.
 
 ## 15 User's verdicts
