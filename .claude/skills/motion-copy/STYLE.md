@@ -15,14 +15,16 @@ Write the form into `NOTES.md`. It decides speed, music level and share of light
 2. **Recipe.** `tools/recipe.py find JOB [WORLD]`. Finished ones first: `recipe.py take ID FILM NEW_ID` copies a working scene. Not built yet: the row says from which layers. No recipe fits: take the nearest and change the subject; only then invent. Write `"recipe":"ID"` on the scene.
 3. **World.** One colour world by the feeling (`LOOK.md`, `library/worlds.json`), `"world":"..."` on the scene. The neighbour before it must differ in light or hue.
 4. **Subject.** One thing, 40-60% of the height, from `OBJECTS.md`. The subject changes with the topic, its construction does not: simple body, 3-5 tones, one part that never stops, one colour that means bad.
-5. **Planes.** Haze, far things, middle, subject, things on it, near blurred shapes, light. Say what stands on each. A recipe keeps its planes when its subject is exchanged: whoever takes them out gets the cheap look back.
+5. **Light, view, acting** (`HAND.md`): where the light comes from and on whom it lands, from which angle the room is seen, who does what with which feeling. Write it on the scene: `"hand":{"light":,"view":,"acting":}`.
+   **Planes.** Haze, far things, middle, subject, things on it, near blurred shapes, light. Say what stands on each. A recipe keeps its planes when its subject is exchanged: whoever takes them out gets the cheap look back.
 6. **Event.** Start state -> cause that is seen -> change within .2 s -> 1 s of rest. Movement from `MOVES.md`, each change on its word.
 7. **Way out.** Join by meaning: `through` = go inside, `portal` = another place at once, `bolt` = torn in two, `fade` = time, `whip` = jump, `slant` = next chapter.
 
 ## Rhythm of a whole film
 Shots: half of all between 2.2 and 7 s, middle 4.1 (570 shots; the length by kind is in the camera table of `MOVES.md`), scenes 5-14 s. Something sudden every 7-15 s. Never the same recipe twice in a row; a recipe that returns on purpose (graph, map, three equal scenes) returns to the same place. Dark, dark, dark, light. Feeling changes every 20-30 s. The villain is rationed. `tools/recipe.py plan FILM` shows the row of jobs, recipes and worlds: read it as a sentence; three times the same job in a row is a list, not a story.
 
-## Two gates, both needed
+## Three gates, all needed
+**Hand:** `tools/exam.py plan FILM` (every scene names light, view, acting), then `tools/exam.py mix` and a fresh `hand-judge`. `HAND.md`. The two gates below passed a film that a blind judge put aside picture by picture.
 **Numbers:** `tools/style.py check FILM video.mp4`. The whole film must be as rich, dark and lively as the studied films (R1-R7; learned again after R7: the early weak film is still refused, three rows below); the lines per scene say what to change. What it can and cannot do was tested: it refuses our early "too simple" films and lets the rebuilt scenes through, but it cannot see whether a thing is well drawn or whether the story is understood.
 `tools/lively.py check FILM video.mp4`: how many things go their own way at once, second by second, against 3091 measured seconds. It lets the sun journey through and refuses the germ secret (2 things in place of 4, a quarter of the flowing background).
 **Eyes**, on a sheet of all scenes; one "no" = repair:

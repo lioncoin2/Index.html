@@ -10,7 +10,8 @@ You see only the result: the video, `film.json`, and the reference if there is o
 3. First watch without the words: write one sentence for each scene, what happens. Only then read `why`. Different = the scene fails, however beautiful.
 4. Each scene: cut off, overlapping, empty, still over 2.5 s, jumping, shown before its word, effect without visible cause, thing that leaves by half, light not on its source, name over an arm or face?
 5. Characters: gaps at joints, sliding feet, order of parts, frozen while standing, same look as in the other scenes (`film.py cast`)?
-6. Style: `tools/style.py check F film.mp4`, then the seven questions of `STYLE.md`; also outlines, side of the light, one world per scene, red only for danger, a picture that looks foreign beside engine things.
+6. Hand: `tools/exam.py plan F`, then look for the wrong side of every pair in `HAND.md`.
+   Style: `tools/style.py check F film.mp4`, then the seven questions of `STYLE.md`; also outlines, side of the light, one world per scene, red only for danger, a picture that looks foreign beside engine things.
 7. Reference given: the same moments beside each other. `tools/match.py` for richness, light, movement; `tools/verify_eye.py`, `track_flow.py` on both for tracks. State numbers AND what the eye says; when they disagree, the eye decides and you say so.
 8. Boxes with names are pictures not made yet: judge place, size and movement only.
 

@@ -20,6 +20,6 @@ export const Full=({children}:any)=><g transform="scale(.15625) translate(-640,-
 /** up-down gradient */
 export const LG=({id,c,x=0}:any)=><linearGradient id={id} x1="0" y1="0" x2={x} y2={x?0:1}>{c.map((q:any,i:number)=><stop key={i} offset={Array.isArray(q)?q[1]:i/(c.length-1)} stopColor={Array.isArray(q)?q[0]:q} stopOpacity={Array.isArray(q)?q[2]??1:1}/>)}</linearGradient>;
 /** Arabic word inside a drawing */
-export const Say=({x=0,y=0,s=30,c='#fff',children,a='middle',w=700,...q}:any)=><text x={x} y={y} fontSize={s} fill={c} textAnchor={a} fontWeight={w} fontFamily="'IBM Plex Sans Arabic'" direction="rtl" {...q}>{children}</text>;
+export const Say=({x=0,y=0,s=30,c='#fff',children,a='middle',w=700,...q}:any)=>(globalThis as any).__mute?null:<text x={x} y={y} fontSize={s} fill={c} textAnchor={a} fontWeight={w} fontFamily="'IBM Plex Sans Arabic'" direction="rtl" {...q}>{children}</text>;
 /** tapering limb through two joints */
 export const Limb=({p,w,c}:any)=><path d={`M${p[0]} Q${p[1]} ${p[2]}`} stroke={c} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" fill="none"/>;

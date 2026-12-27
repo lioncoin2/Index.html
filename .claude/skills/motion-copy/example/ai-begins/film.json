@@ -154,7 +154,12 @@
      "at": 4.55,
      "o": 0.8
     }
-   ]
+   ],
+   "hand": {
+    "light": "low sun behind the mind",
+    "view": "angle",
+    "acting": "she types, waits, is startled by the list"
+   }
   },
   {
    "id": "s2",
@@ -301,7 +306,12 @@
      "at": 7.15,
      "o": 0.5
     }
-   ]
+   ],
+   "hand": {
+    "light": "window left, screen light right",
+    "view": "angle",
+    "acting": "he bites his teeth and pushes the shapes in"
+   }
   },
   {
    "id": "s3",
@@ -416,7 +426,19 @@
      "at": 3.95,
      "o": 0.7
     }
-   ]
+   ],
+   "light": {
+    "x": 640,
+    "y": 300,
+    "c": "#ff9a6a",
+    "sh": "#1c0650",
+    "k": 0.6
+   },
+   "hand": {
+    "light": "the cinema screen",
+    "view": "front",
+    "acting": "the row in the dark flinches"
+   }
   },
   {
    "id": "s4",
@@ -498,7 +520,19 @@
      "at": 3.2,
      "o": 0.7
     }
-   ]
+   ],
+   "light": {
+    "x": 560,
+    "y": 250,
+    "c": "#ffe0a0",
+    "sh": "#2a0c60",
+    "k": 0.7
+   },
+   "hand": {
+    "light": "window and a lamp on the paper",
+    "view": "angle",
+    "acting": "two hands type"
+   }
   },
   {
    "id": "s5",
@@ -659,7 +693,12 @@
      "at": 6.85,
      "o": 0.8
     }
-   ]
+   ],
+   "hand": {
+    "light": "lamp over the table",
+    "view": "angle",
+    "acting": "four opinions: shows, leans in, doubts, thinks; all turn grey"
+   }
   },
   {
    "id": "s6",
@@ -895,7 +934,12 @@
      "at": 10.8,
      "o": 0.7
     }
-   ]
+   ],
+   "hand": {
+    "light": "high windows",
+    "view": "angle",
+    "acting": "she feeds the machine and cheers"
+   }
   },
   {
    "id": "s7",
@@ -1196,7 +1240,12 @@
      "at": 14.75,
      "o": 0.7
     }
-   ]
+   ],
+   "hand": {
+    "light": "the answer itself: red wrong, gold right",
+    "view": "angle",
+    "acting": "nobody: the net works"
+   }
   },
   {
    "id": "s8",
@@ -1376,7 +1425,20 @@
      "at": 6.05,
      "o": 0.6
     }
-   ]
+   ],
+   "light": {
+    "x": 640,
+    "y": 300,
+    "c": "#a0f0ff",
+    "sh": "#140a70",
+    "k": 0.6,
+    "l": 0.2
+   },
+   "hand": {
+    "light": "bright day from above",
+    "view": "front",
+    "acting": "the mind chooses with its eye"
+   }
   },
   {
    "id": "s9",
@@ -1508,7 +1570,19 @@
      "at": 7.5,
      "o": 0.9
     }
-   ]
+   ],
+   "light": {
+    "x": 640,
+    "y": 300,
+    "c": "#ffe0a0",
+    "sh": "#140a60",
+    "k": 0.6
+   },
+   "hand": {
+    "light": "the gold plate",
+    "view": "front",
+    "acting": "nobody: a number grows"
+   }
   },
   {
    "id": "s10",
@@ -1697,7 +1771,19 @@
      "at": 5.35,
      "o": 0.8
     }
-   ]
+   ],
+   "light": {
+    "x": 640,
+    "y": 330,
+    "c": "#ffe0a0",
+    "sh": "#0c0850",
+    "k": 0.55
+   },
+   "hand": {
+    "light": "a torch",
+    "view": "wide",
+    "acting": "somebody small searches with a torch"
+   }
   },
   {
    "id": "s11",
@@ -1869,7 +1955,12 @@
      "at": 6.0,
      "o": 0.4
     }
-   ]
+   ],
+   "hand": {
+    "light": "the mind as a sun",
+    "view": "low",
+    "acting": "a crowd gives, two near ones in the dark"
+   }
   },
   {
    "id": "s12",
@@ -1976,7 +2067,19 @@
      "at": 5.5,
      "o": 0.4
     }
-   ]
+   ],
+   "light": {
+    "x": 640,
+    "y": 330,
+    "c": "#ffe0c0",
+    "sh": "#0c0850",
+    "k": 0.6
+   },
+   "hand": {
+    "light": "the pupil",
+    "view": "close",
+    "acting": "people in the eye lift their arms"
+   }
   }
  ]
 }

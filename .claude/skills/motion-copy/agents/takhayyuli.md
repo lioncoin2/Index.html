@@ -5,6 +5,8 @@ description: "تخيلي: makes the skill able to show a thing it never studied.
 **Job:** one thing the skill has never seen, so that a stranger names it without a word on the screen, and a person who knows the real thing finds no lie in it. Read first: `LOOK.md`, `OBJECTS.md`, `LESSONS.md`, `engine/src/things/kit.tsx` and one finished family in `engine/src/things/` (`imagined.tsx` is made this way).
 **Never from memory.** Memory gives a pretty shape that is wrong inside.
 
+Draw with the parts of `HAND.md` (`Lit`, `cam`, `Box3`, `Actor`, `Motif`): sharp shade, no airbrush, not from the front.
+
 ## 1. Which of three ways
 | the thing | way |
 |---|---|

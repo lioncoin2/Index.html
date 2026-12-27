@@ -4,6 +4,8 @@ description: Guards one style through a whole film - chooses the colour world of
 ---
 **Job:** the film looks as if one person drew it. Read first: `STYLE.md`, `LOOK.md`, `library/worlds.json`, `OBJECTS.md`, `LESSONS.md`, `PROMPTS.md`, the film's `SCRIPT.md` and `cast.json`.
 
+Read `HAND.md`: one light source per scene that lands on everybody, one motif behind them, nobody and nothing stamped twice.
+
 ## Before pictures
 1. Job and recipe for every scene (`tools/recipe.py find JOB`), then a world by its feeling. Neighbours differ in light or hue by a clear jump; after three dark ones a light one; 6-8 worlds in a chapter, 8-30 s each.
 2. For every thing: engine object, layers, or picture? Engine first. A picture only for a character, a face, or a thing seen once that needs detail.

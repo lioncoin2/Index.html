@@ -55,3 +55,11 @@ A part may carry a `layer` instead of or on top of its picture (lamp, glow, svg)
 `do` acts: talk walk wave nod roar sleep. Walking also needs `keys` that move x (about 120 px/s at height 400).
 
 Keys: a field holds its first given value before that key. A thing that only fades out at the end needs `o:1` in its first key, else it is hidden from the start (`check` reports it).
+
+## Light, view, acting
+| in film.json | does |
+|---|---|
+| scene `"light":{"x":640,"y":200,"r":820,"c":"#ffd27a","sh":"#2a1a80","k":.6,"l":.2,"keys":[...]}` | last layer: far from x,y everything sinks into `sh`; captions stay clear |
+| object layer `"lit":{"to":[-.7,-.7],"c":"#ffb43c","sh":"#2a0a6e","w":3,"s":14,"k":.5}` | cut shade and rim on any thing |
+| scene `"hand":{"light":,"view":,"acting":}` | said in words, read by `tools/exam.py plan` |
+`MUTE=1` before any `film.py` command leaves captions and writing out (for the blind exam). Drawing kit for own scenes: `engine/src/things/hand.tsx`, rules in `HAND.md`.

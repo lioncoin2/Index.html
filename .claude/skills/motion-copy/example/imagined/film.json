@@ -34,7 +34,17 @@
      "idle": 0.3,
      "depth": 0.5,
      "sickAt": 3.7,
-     "cause": "inside: illness, shown as a state of the drawing"
+     "cause": "inside: illness, shown as a state of the drawing",
+     "lit": {
+      "to": [
+       -0.7,
+       -0.7
+      ],
+      "c": "#ffd0c0",
+      "sh": "#4a0a6e",
+      "w": 3,
+      "s": 16
+     }
     },
     {
      "type": "label",
@@ -68,7 +78,20 @@
      "o": 0.8
     }
    ],
-   "recipe": "inside-of-an-organ"
+   "recipe": "inside-of-an-organ",
+   "light": {
+    "x": 520,
+    "y": 300,
+    "c": "#ffd0a0",
+    "sh": "#1c0670",
+    "k": 0.75,
+    "l": 0.25
+   },
+   "hand": {
+    "light": "from the upper left",
+    "view": "close",
+    "acting": "nobody: blood and waste flow"
+   }
   },
   {
    "id": "m2",
@@ -98,7 +121,17 @@
      "fireAt": 1.5,
      "idle": 0.4,
      "depth": 0.5,
-     "boostAt": 3.8
+     "boostAt": 3.8,
+     "lit": {
+      "to": [
+       0.6,
+       -0.8
+      ],
+      "c": "#ffe8b0",
+      "sh": "#1c0c7c",
+      "w": 3,
+      "s": 14
+     }
     },
     {
      "type": "label",
@@ -137,7 +170,21 @@
      "o": 1
     }
    ],
-   "recipe": "machine-cut-open"
+   "recipe": "machine-cut-open",
+   "light": {
+    "x": 900,
+    "y": 180,
+    "r": 900,
+    "c": "#ffd890",
+    "sh": "#1c1080",
+    "k": 0.6,
+    "l": 0.25
+   },
+   "hand": {
+    "light": "sun right behind",
+    "view": "angle",
+    "acting": "nobody: the blades turn"
+   }
   },
   {
    "id": "m3",
@@ -167,7 +214,18 @@
      "changeAt": 2.9,
      "color2": "#6a5ad8",
      "idle": 0.5,
-     "depth": 0.5
+     "depth": 0.5,
+     "lit": {
+      "to": [
+       -0.35,
+       -1
+      ],
+      "c": "#b8fff4",
+      "sh": "#4a1470",
+      "w": 3,
+      "s": 18,
+      "k": 0.55
+     }
     },
     {
      "type": "label",
@@ -196,7 +254,21 @@
      "o": 0.8
     }
    ],
-   "recipe": "animal-hides"
+   "recipe": "animal-hides",
+   "light": {
+    "x": 520,
+    "y": 140,
+    "r": 860,
+    "c": "#b0fff0",
+    "sh": "#0a1470",
+    "k": 0.75,
+    "l": 0.22
+   },
+   "hand": {
+    "light": "surface of the sea",
+    "view": "close",
+    "acting": "it curls its arms, changes its skin"
+   }
   },
   {
    "id": "m4",
@@ -273,7 +345,12 @@
      "o": 0.8
     }
    ],
-   "recipe": "same-thing-costs-more"
+   "recipe": "same-thing-costs-more",
+   "hand": {
+    "light": "lamp over the scale",
+    "view": "angle",
+    "acting": "a buyer sees the price climb"
+   }
   },
   {
    "id": "m5",
@@ -336,7 +413,21 @@
      "o": 0.8
     }
    ],
-   "recipe": "small-thing-giant-shadow"
+   "recipe": "small-thing-giant-shadow",
+   "light": {
+    "x": 230,
+    "y": 520,
+    "r": 1050,
+    "c": "#ffb84a",
+    "sh": "#1c0660",
+    "k": 0.8,
+    "l": 0.35
+   },
+   "hand": {
+    "light": "night lamp on the floor",
+    "view": "wide",
+    "acting": "a child hides, then laughs"
+   }
   }
  ],
  "w": 1920,

@@ -4,6 +4,8 @@ description: Turns an approved script into film.json - scenes, camera, movements
 ---
 **Job:** `film.json` that already works as a film with the sound off. Read first: `STYLE.md`, `ENGINE.md`, `MOVES.md`, `LOOK.md`, `OBJECTS.md`, `PROMPTS.md`, `LESSONS.md` (all of it), then the film's `SCRIPT.md`, `RESEARCH.md`, `cast.json` and the art-director's table.
 
+Read `HAND.md` first: every scene gets `"hand":{"light":,"view":,"acting":}` and is planned from it; `tools/exam.py plan FILM` must say PASS.
+
 ## Steps
 1. For every scene one event: start state -> something happens -> end state. Write it in `why`. No event = no scene.
 2. Take the art-director's recipe: `recipe.py take ID F NEW_ID`, then change subject, names and words, keep its planes. Not built yet: follow its `build` and `beats`. Never start from an empty scene.
