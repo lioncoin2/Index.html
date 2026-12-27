@@ -93,3 +93,15 @@ Add one line per lesson. Delete a line that proves wrong.
 | flutes on a hair bulb | bark texture stretched round a wide shape | hold the texture's side coordinate constant at the bulb |
 | the last seconds feel flat | the climax reaches its end value too early | let two or three values keep growing until the cut |
 | the wash looks like fog | streams too wide and too many | few streams with clear gaps, drops on top |
+| the sound is flat next to the reference though the loudness matches | mono, and the octave balance is off | measure with `tools/tone.py REF OURS`; put the measured balance in the cue file's `eq`; keep the side signal near -3 dB |
+| the camera move stutters | one speed key too many in the middle | key the logarithm of the zoom at the start and the end only; make the camera's centre a function of the zoom, not of time |
+| the good side solves the problem without a cause | things leave by themselves | show the force: liquid rises, spills over the rim and carries the waste away |
+| flat signs (sound rings, arrows) look foreign in the scene | a symbol stands in for an event | move the real part: the drum and its bones shake |
+| several seconds in the middle with nothing new | the state only gets stronger | bring in a new element every 2-3 s (fibres stay behind, then white cells arrive, then the throb) |
+| cells or germs form a ring or a diamond | places dealt out by angle | random places with one heavier side and gaps |
+| hair on the head is one black mass | strands too dark and all alike | near-black base, some brown and a few blue-grey strands, uneven parting |
+| a drawn person's cheek ends inside the frame | the head solid is too narrow for a close-up | widen the solid behind the cheek; let skin fill the frame to the edge |
+| skin looks like plastic | one even colour | pores weaker, larger soft patches of lighter and darker skin, one clear highlight |
+| lips with torn edges | two solids joined with too small a blend for the mesh size | blend at least twice the mesh step |
+| a light shaft draws a circle on the window | the cone cuts through the window plane | start the shaft's brightness only in front of that plane |
+| a queued render stops half way | the background job reached its time limit while it waited | one script for the whole queue, with a long limit |

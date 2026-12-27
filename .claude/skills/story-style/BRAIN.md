@@ -78,6 +78,7 @@ Order of work for a new body part: silhouette first, then big hollows, then fold
 
 ## 7 Sound
 Write `lab/cues/ID.json`: name, second, loudness. One sound for each visible event, on its frame. Effects list in `lab/tools/sound.py`. Mix to -14.1 LUFS, hush from 20.5 to 22, then the cut back to the start. The bed is our own; change `key` or `bpm` (100, 110, 120 close the loop) between films.
+Copy the `eq` line of `cues/ear.json` (the middle balance of four references) into a new cue file; the mixer makes the stereo width itself. Check with `lab/tools/tone.py`.
 
 ## 8 Check, in this order
 1. `tools/shots.sh ID sheet.png 0.5,2.2,4,7,10,14,18,23` after each change. Look, list the three worst faults, fix them, repeat until none stands out.

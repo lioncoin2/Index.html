@@ -41,7 +41,7 @@ function inside(side) {
   // good: one cut per hair, stubs stay, germs only stick to the tips
   const cutAt = [5.05, 3.75, 6.55], stubLen = [.56, .56, .56], stub = [0, 1, 2].map(i => { const o = mesh(hairGeo(path(i, stubLen[i]), { split: sp(i) / stubLen[i] }), bm); scene.add(o); return o; });
   const off = [0, 1, 2].map(i => { const a = roots[i].clone().lerp(tips[i], stubLen[i]), b = tips[i].clone(), g = new T.Group(), c = a.clone().add(b).multiplyScalar(.5); const o = mesh(hairGeo([a, a.clone().lerp(b, .33), a.clone().lerp(b, .66), b].map(p => p.clone().sub(c)), { split: 0, bulb: 1 }), bm); g.add(o); g.position.copy(c); g.userData.c = c; scene.add(g); return g; });
-  const sc = scissors({ color: 0x9fb2b6, glass: .55, ball: true }); scene.add(sc);
+  const sc = scissors({ color: 0x9fb2b6, glass: .55, ball: .12, w: .4, th: .11, pivot: false }); scene.add(sc);
   const tipP = i => roots[i].clone().lerp(tips[i], stubLen[i]), R = rng(9), N = 34, G = germs(N, scene);
   const g = Array.from({ length: N }, (_, i) => { const h = [1, 2, 0][i % 3], n = (i / 3 | 0), side = R() < .5 ? -1 : 1; return { h, t0: 6.1 + n * .16 + R() * .25, s: V((R() - .5) * 8, 4.6, .5), d: V(side * (.05 + .1 * R()), .14 - n * .075, .1 + R() * .12), rot: [R() * 6, R() * 6, R() * 6] }; });
   return { scene, camera, update(t) {
