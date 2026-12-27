@@ -126,6 +126,8 @@ def check(quiet=False):
                 if a['t']<=t<b['t']: return a[p]+(b[p]-a[p])*(t-a['t'])/(b['t']-a['t'])
             return k[0][p] if t<k[0]['t'] else k[-1][p]
         for l in s['layers']:
+            ok=[k['o'] for k in l.get('keys',[]) if 'o' in k]
+            if ok and not any(ok): E.append(f"{s['id']}: {l.get('id',l['type'])} is never visible: every key with o is 0; give the first key o 1")
             if l['type'] not in('label','text','count','bar','icons','chart') or l.get('track') or l.get('keys'): continue
             d=l.get('depth',1); hw=(l.get('w',300)*l.get('s',1)/2 if l['type'] in('bar','chart') else l.get('cols',7)*l.get('gap',40)/2 if l['type']=='icons' else len(str(l.get('text',l.get('to'))))*l.get('size',32 if l['type']=='label' else 44)*.26*l.get('s',1)); t0=max(0,(l.get('in') or {}).get('at',l.get('at',0)) or 0)+.4; t1=min(L,(l.get('out') or {}).get('at',L)); t=t0
             while t<=t1:

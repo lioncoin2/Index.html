@@ -52,3 +52,5 @@ A part may carry a `layer` instead of or on top of its picture (lamp, glow, svg)
 `act.plumb` deg: the part always hangs or stands at this angle, whatever its parent does (string, lamp, medal).
 **Measured whole body**: `"body":{"id":"r3.puppet-on-strings","at":0,"rate":1,"loop":"back"}` on a rig whose parts are called torso head upL loL upR loR thL shL thR shR (other names: `map:{part:column}`; `flip` mirrors). All limbs drawn hanging straight down, head and torso upright; upper arms, thighs and head hang on the torso. `loop:"back"` runs forth and back without a jump. It moves the joints only: the way over the ground needs `keys`. See `python3 -c "import json;print(json.load(open('library/bodies.json'))['bodies'].keys())"`.
 `do` acts: talk walk wave nod roar sleep. Walking also needs `keys` that move x (about 120 px/s at height 400).
+
+Keys: a field holds its first given value before that key. A thing that only fades out at the end needs `o:1` in its first key, else it is hidden from the start (`check` reports it).
