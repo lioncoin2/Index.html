@@ -25,6 +25,10 @@ python3 tools/fit.py REF.mp4 OUT/ID.mp4 cues/ID.json     # sound: finds the "eq"
 python3 tools/level.py REF.mp4 OURS.mp4 cues/ID.json     # sound: rise and fall per second as in the reference (mix once without "level" first)
 python3 tools/strikes.py REF.mp4 OURS.mp4                # sound: how many sudden hits; the references have 1 to 10
 python3 tools/bands.py REF.mp4 OURS.mp4                  # sound: share per band and level
+python3 tools/tiles.py OURS.mp4 cues/ID.json REF.mp4...  # sound: level of nine octaves in every second, written into the cues; repeat mix and tiles 3 times (replaces fit, level, bands)
+python3 tools/align.py REF.mp4 OURS.mp4                  # is the picture only shifted, too large or too dark? run it before touching any part
+tools/quick.sh ID OUT.mp4                                # test film from 48 pictures, one each half second, under a minute; good enough for score and align
+tools/fit_all.sh REF.mp4 ID 2.7,16.6 WORK_DIR            # writes src/fit/ID.json: smooth zoom and shift per act (cuts as in the film, "" for none). Last step, after all drawing
 tools/finish.sh ID OUT [REF.mp4]                         # sound, side by side, loop and flicker checks in one go
 ```
 
@@ -37,7 +41,8 @@ One unit is 100 px of the panel at z = 0. The panel is 720 x 637, so x runs from
 |---|---|
 | `src/kit.js` | numbers (`keys ss lin outC inC rng noise fbm`), `sculpt paint warp sd smin smax`, `tube lumpy Crowd`, `germs cells pus`, `bg lights cam mat skinMat`, textures |
 | `src/section.js` | `Section` (skin cut open; `update({bump, red, tint, topTint, side})`), hair with root and sleeve |
-| `src/parts.js` | `surfer` (find the surface), `GrowHair`, `March` (white cells), razor, foam, rounded box |
+| `src/fit/ID.json` | zoom and shift of the finished picture over time, `[second, zoom, dx, dy]` per act and side; read by `page.html`, may be missing (the page then prints a harmless 404) |
+| `src/parts.js` | `surfer` (find the surface), `GrowHair`, `March` (white cells), `stream` (cells born at one point that runs along the vessel), razor, foam, rounded box |
 | `src/tools.js`, `src/face.js`, `src/nose.js` | scissors, tweezers, finger with nail, nose seen from below |
 | `src/start.js` | a small running film to copy for each new topic |
 | `src/v7.js` | `voro Steam Rain Splash` |

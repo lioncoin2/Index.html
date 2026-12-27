@@ -78,7 +78,7 @@ Order of work for a new body part: silhouette first, then big hollows, then fold
 
 ## 7 Sound
 Write `lab/cues/ID.json`: name, second, loudness. One sound for each visible event, on its frame. `"beats": [first, last, gain]` puts the drum every 0.8 s under the tense part (from the first white cells to the peak); copy the `eq` and `width` of the closest film. Effects list in `lab/tools/sound.py`. Mix to -14.1 LUFS, hush from 20.5 to 22, then the cut back to the start. The bed is our own; change `key` or `bpm` (75, 90, 105, 120 close the loop; the references are on 75) between films.
-Copy the `eq` line of `cues/ear.json` (the middle balance of four references) into a new cue file; the mixer makes the stereo width itself. Check with `lab/tools/tone.py`.
+Copy the `eq` line of `cues/ear.json` (the middle balance of four references) into a new cue file; the mixer makes the stereo width itself. Then balance every second against the family: three rounds of `sound.py` and `tiles.py OURS.mp4 cues/ID.json REF1.mp4 REF2.mp4 ...`. Without references, copy `tiles` from `cues/ear.json`. Check with `lab/tools/tone.py`.
 
 ## 8 Check, in this order
 1. `tools/shots.sh ID sheet.png 0.5,2.2,4,7,10,14,18,23` after each change. Look, list the three worst faults, fix them, repeat until none stands out.
@@ -91,6 +91,7 @@ Copy the `eq` line of `cues/ear.json` (the middle balance of four references) in
 measure -> build -> put side by side -> name the difference -> fix -> write the rule -> use the rule next time
 ```
 - A new reference video: rebuild its hardest 3 s next to the original with `tools/pairs.sh`. Rebuilding teaches more than describing. `tools/score.py` then names the worst moments; repeat until the eye agrees and the numbers stop falling.
+- Order for a rebuild: place and size of the whole picture (`tools/align.py`), then light, then silhouettes, then parts, then timing, then the automatic fit, then sound (`tools/tiles.py`).
 - Every fault found twice becomes one line in `LESSONS.md`: symptom, cause, cure.
 - Every new shape or effect that passed the judge goes into `parts.js` or is listed in section 5.
 - Every verdict of the user goes into the style file, section 15, in their words. It outranks the judge and this file.

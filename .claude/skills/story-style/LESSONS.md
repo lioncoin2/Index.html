@@ -135,3 +135,16 @@ Add one line per lesson. Delete a line that proves wrong.
 | drum hits feel early | the cue was set before the measured time to allow for the attack | a hit with a 1 ms attack belongs exactly on the measured time |
 | the heartbeat sounds like a drum | one hard hit | two soft thumps below 150 Hz, 0.2 s apart |
 | the tone fits over the whole film but not in one part | one tone curve for 24 seconds | `"bands": [[from, to, low, high, dB]]` in the cues corrects a stretch of time |
+| all parts were corrected and the likeness hardly rose | the whole picture sat 20-40 px off, or 6 % too large | measure place, size and light first with `tools/align.py`; shift the picture, not the parts |
+| the automatic fit makes a part too large | soft surfaces score better when enlarged | after `fit_all.sh` look at one sheet; where heads or hands are too large, bring the zoom back towards 1 in `src/fit/ID.json` |
+| the fit must be made again and again | parts were redrawn after it | drawing first, fit last |
+| flesh over a swelling is stretched into stripes | texture coordinates move with the surface | tie the texture to the place in the world, not to the height of the mesh |
+| white cells arrive from everywhere like snow | every cell has its own start | one birth point runs along the vessel; cells are born small there and climb a curve to their place (`stream` in `parts.js`) |
+| a crowd of cells becomes a pile on one side | places drawn at random | deal places round the target in even steps, with a small random part |
+| the skin is a grid of thick dots | few roots, each too large | three times more roots at a third of the size; long hair and stubble mixed near the border |
+| a steel tool looks like grey plastic | one colour on all faces | dark flat faces, bright narrow edges (`edge` in `tools.js`) |
+| fingers too brown beside pale skin | the shared finger colour | tint the finger for each film against the reference, in light and in shade |
+| liquid in front turns amber wax green | blue transparency drawn over yellow | draw the wax after the liquid |
+| the sound matches in total but not from second to second | one tone curve and one level curve | `tools/tiles.py`: nine octaves in every second; three rounds of mix and measure |
+| quiet seconds sound empty | our sounds stand alone with nothing between | held bass louder, plucked bass weaker, gentle levelling (`"even"`, .3) |
+| a film without a reference has an unbalanced sound | nothing to measure against | give `tiles.py` several references of the family; it uses their mean |

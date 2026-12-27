@@ -48,6 +48,7 @@ def whoosh(d=.6, lo=250, hi=3500, **o):
     n = noise(d); t = tt(d) / d; b = band(n, lo, hi * .4) * (1 - t) + band(n, lo * 2, hi) * t; return norm(b * np.sin(np.pi * t) ** 2)
 def thud(**o): x = sweep(120, 42, .4, .5) * env(.4, .003, .39) + band(noise(.4), 60, 500) * env(.4, .002, .1) * .3; return norm(x)
 def boom(**o): x = sweep(75, 34, 1.4, .6) * env(1.4, .006, 1.39) + .25 * band(noise(1.4), 40, 220) * env(1.4, .01, 1.); return norm(x)
+def breath(d=1.3, **o): return norm(band(noise(d), 480, 1700) * np.sin(np.pi * tt(d) / d) ** 2)  # someone asleep
 def riser(d=1.5, **o): t = tt(d) / d; return norm(band(noise(d), 200, 2600) * t ** 2.5 * np.clip((1 - t) * 30, 0, 1) + .35 * sweep(90, 300, d) * t ** 2 * np.clip((1 - t) * 30, 0, 1))
 def squish(d=.5, seed=2, **o): return norm(band(grains(d, 70, lambda r: sweep(160 + 300 * r.rand(), 90 + 700 * r.rand(), .05) * env(.05, .008, .04), seed) + .35 * noise(d) * env(d, .05, d * .8), 120, 2400) * env(d, .04, d * .5))
 def scrape(d=.8, **o): t = tt(d); return norm(band(noise(d), 1800, 8000) * (.55 + .45 * np.abs(np.sin(2 * np.pi * 23 * t))) * env(d, .1, .2) + .8 * grains(d, 90, lambda r: click(1500 + 4000 * r.rand(), .012), 5))
@@ -65,7 +66,7 @@ def chime(notes=(880, 1318.5, 1760), **o):
 def shimmer(d=4., seed=5, **o): return norm(grains(d, 9, lambda r: click(float(r.choice([1174.7, 1396.9, 1760, 2093, 2349.3, 2793.8])), .5), seed) * env(d, .5, 1.) + .12 * band(noise(d), 5000, 11000) * env(d, 1., 1.))
 def heart(**o): x = np.zeros(int(.7 * SR)); add(x, sweep(95, 42, .2) * env(.2, .035, .16), 0); add(x, .5 * sweep(85, 40, .2) * env(.2, .035, .16), .2); return norm(x)
 def beat(**o):  # the drum of the tense part: sudden, low, short
-    x = sweep(150, 46, .5, .35) * env(.5, .001, .49, 3) + .5 * band(noise(.5), 90, 900) * env(.5, .001, .06); return norm(np.tanh(1.6 * x))
+    x = sweep(150, 46, .5, .35) * env(.5, .001, .49, 3) + .5 * band(noise(.5), 90, 450) * env(.5, .001, .06); return norm(np.tanh(1.6 * x))
 def buzz(d=1., f=110, **o): t = tt(d); return norm(band(np.sign(np.sin(2 * np.pi * f * t)) * (1 + .4 * np.sin(2 * np.pi * 13 * t)), 80, 1400) * env(d, .1, .2))
 def motor(d=1.2, up=True, **o):
     t = tt(d); f = np.interp(t / d, [0, .3, 1], [38, 52, 66 if up else 44]); p = np.cumsum(f) / SR; x = np.sin(2 * np.pi * p) + .7 * np.sign(np.sin(2 * np.pi * p * 2)) * .5 + band(noise(d), 200, 1800) * .5 * (.5 + .5 * np.sin(2 * np.pi * p)); return norm(x * env(d, .12, .5))
@@ -76,7 +77,7 @@ def fail(**o): x = np.zeros(int(1.1 * SR)); [add(x, buzz(.34, f) * .8, i * .3) f
 def smack(**o): return norm(band(noise(.12), 300, 3500) * env(.12, .001, .11) + .6 * sweep(260, 90, .12) * env(.12, .001, .11))
 def yawn(**o): t = tt(1.3); f = np.interp(t, [0, .35, 1.3], [170, 235, 105]); p = np.cumsum(f) / SR; return norm(band(sum(np.sin(2 * np.pi * p * k) / k for k in range(1, 9)) + .3 * noise(1.3), 150, 1100) * env(1.3, .2, .8))
 def crickets(d=6., **o): t = tt(d); return norm(np.sin(2 * np.pi * 4300 * t) * np.clip(np.sin(2 * np.pi * 26 * t), 0, 1) * (np.sin(2 * np.pi * 1.4 * t) > .35) * env(d, .5, .8, 1))
-FX = {k: v for k, v in globals().items() if callable(v) and k in 'snip pluck glide pop plop whoosh thud boom riser squish scrape crackle germs cells sizzle water drip chime shimmer heart beat buzz motor flutter tick cash fail smack yawn crickets'.split()}
+FX = {k: v for k, v in globals().items() if callable(v) and k in 'snip pluck glide pop plop whoosh thud boom riser squish breath scrape crackle germs cells sizzle water drip chime shimmer heart beat buzz motor flutter tick cash fail smack yawn crickets'.split()}
 
 HARD = {'beat', 'thud'}  # only these may strike; everything else swells in, as in the references
 SOFT = {'boom': .28, 'heart': .05, 'snip': .03, 'smack': .03, 'cash': .03, 'plop': .06, 'pop': .03}  # seconds of swelling; .02 for the rest
@@ -91,10 +92,10 @@ def bed(dur=24., bpm=75, key=0, tune=1., pulse=1.):  # tune: how loud the plucke
         root, tri = chords[i % 10]; root *= k; t0 = i * 3 * b; d = 3 * b
         t = tt(d + .5); e = np.minimum(t / .35, 1) * np.clip((d + .5 - t) / .5, 0, 1)
         pad = sum(np.sin(2 * np.pi * root * 4 * 2 ** (s / 12) * (1 + dt) * t + s) for s in tri for dt in (-.003, .003)) * .05
-        add(x, (pad + .1 * np.sin(2 * np.pi * root * 2 * t) * (1 + .25 * np.sin(2 * np.pi * .8 * t))) * e, t0)
+        add(x, (pad + .19 * np.sin(2 * np.pi * root * 2 * t) * (1 + .25 * np.sin(2 * np.pi * .8 * t))) * e, t0)
         for j in range(6):  # half-beat bass pulse
             u = tt(.42); f = root * 2 * (2 if j in (3, 5) else 1)
-            p = np.tanh(1.8 * np.sin(2 * np.pi * f * u) + .5 * np.sin(2 * np.pi * f * 2 * u)) * np.exp(-u * 3.6) * np.sin(np.minimum(u / .1, 1) * np.pi / 2) ** 2 * np.clip((.42 - u) / .16, 0, 1)
+            p = np.tanh(1.8 * np.sin(2 * np.pi * f * u) + .5 * np.sin(2 * np.pi * f * 2 * u)) * np.exp(-u * 3.6) * np.sin(np.minimum(u / .16, 1) * np.pi / 2) ** 2 * np.clip((.42 - u) / .16, 0, 1)
             add(x, pulse * p * (.42 if j % 2 == 0 else .27), t0 + j * b / 2)
         for j in range(3): add(x, soft(thud(), .05)[:int(.3 * SR)] * pulse * (.2 if j == 0 else .1), t0 + j * b)
         for j in range(6):  # soft pizzicato figure
@@ -125,6 +126,13 @@ def hit(x):  # the first moment of every effect stands out more
     return x * np.clip(k(600) / k(9000), .85, 1.15)
 
 
+def tiles(y, G):  # G: dB per second and octave (45 Hz to 11 kHz), from tiles.py; the nine bands add up to exactly the whole
+    X = np.fft.rfft(y); f = np.log2(np.fft.rfftfreq(len(y), 1 / SR) + 1); c = np.log2([45, 90, 180, 355, 710, 1400, 2800, 5600, 11200]); t = tt(len(y) / SR)[:len(y)]; o = np.zeros(len(y)); T = np.arange(-1, len(G) + 1) + .5
+    for j in range(9):
+        w = np.interp(f, np.stack([c - .4, c + .4], 1).ravel(), np.repeat(np.eye(9)[j], 2)); g = np.concatenate([G[-1:, j], G[:, j], G[:1, j]]); o += np.fft.irfft(X * w, len(y)) * 10 ** (np.interp(t, T, g) / 20)
+    return o
+
+
 def build(c):
     dur = c.get('dur', 24); n = int(dur * SR); t = tt(dur); g = np.ones(n)
     a, z = c.get('dip', [dur - 3.6, dur - 2]); g = 1 - c.get('hush', .55) * np.clip((t - a) / .25, 0, 1) * np.clip((z + .1 - t) / .2, 0, 1)  # hush before the loop
@@ -137,8 +145,11 @@ def build(c):
     fx[:n] += fx[n:2 * n]; fx = band(fx[:n], 55, 16000, .15) * (.45 + .55 * (g - g.min()) / (1 - g.min() + 1e-9))  # tails wrap to the start: the loop has no seam
     e = np.sqrt(np.convolve(fx ** 2, np.ones(4410) / 4410, 'same')); duck = 1 - .4 * np.clip(e / .2, 0, 1)
     lv = c.get('level', []); q = 10 ** (np.interp(t, [p[0] for p in lv], [p[1] for p in lv]) / 20) if lv else 1.; fx = fx * q; g = g * q  # level: [[second, dB], ...] from tone of the reference
-    b = bed(dur, c.get('bpm', 75), c.get('key', 0), c.get('tune', 1.), c.get('pulse', 1.)); y = tone(shape(b / np.sqrt((b ** 2).mean()) * .15 * c.get('bed', 1) * g * duck + hit(fx) * 1.3 * c.get('fx', 1)), c.get('eq', {}))
+    b = bed(dur, c.get('bpm', 75), c.get('key', 0), c.get('tune', 1.), c.get('pulse', .5)); y = tone(shape(b / np.sqrt((b ** 2).mean()) * .15 * c.get('bed', 1) * g * duck + hit(fx) * 1.3 * c.get('fx', 1)), c.get('eq', {}))
     for a, z, lo, hi, db in c.get('bands', []): y = y + np.clip((t - a) / .4 + .5, 0, 1) * np.clip((z - t) / .4 + .5, 0, 1) * (10 ** (db / 20) - 1) * band(y, lo, hi, .12)  # [from, to, low Hz, high Hz, dB]
+    if 'tiles' in c: y = tiles(y, np.array(c['tiles']))
+    k = c.get('even', .3)  # quiet moments come up, loud ones go down a little: the references breathe over 8 to 10 dB only
+    s = np.cumsum(np.concatenate([[0], y[-4410:], y, y[:4410]]) ** 2); e = np.sqrt((s[8820:8820 + n] - s[:n]) / 8820) + 1e-4; q = (e / np.median(e)) ** -k; y = y * np.clip(q, .5, 2) * np.where((t > a) & (t < z), np.minimum(1, 1 / q), 1)
     return wide(y, c.get('width', -3.))
 
 
