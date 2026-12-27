@@ -1,0 +1,39 @@
+# The style brain: read this first, decide with it, check with it
+Everything learned lies in many files. This page is the way through them: how one sentence becomes one scene in the studied style, without a reference video beside it.
+
+## From a sentence to a scene: seven decisions, in this order
+1. **Job.** What must this sentence do? (hook number compare cause mechanism spread person history places role turn loss victory hope access joke meaning door end) A sentence with two jobs is two sentences.
+2. **Recipe.** `tools/recipe.py find JOB [WORLD]`. Finished ones first: `recipe.py take ID FILM NEW_ID` copies a working scene. Not built yet: the row says from which layers. No recipe fits: take the nearest and change the subject; only then invent. Write `"recipe":"ID"` on the scene.
+3. **World.** One colour world by the feeling (`LOOK.md`, `library/worlds.json`), `"world":"..."` on the scene. The neighbour before it must differ in light or hue.
+4. **Subject.** One thing, 40-60% of the height, from `OBJECTS.md`. The subject changes with the topic, its construction does not: simple body, 3-5 tones, one part that never stops, one colour that means bad.
+5. **Planes.** Haze, far things, middle, subject, things on it, near blurred shapes, light. Say what stands on each. A recipe keeps its planes when its subject is exchanged: whoever takes them out gets the cheap look back.
+6. **Event.** Start state -> cause that is seen -> change within .2 s -> 1 s of rest. Movement from `MOVES.md`, each change on its word.
+7. **Way out.** Join by meaning: `through` = go inside, `portal` = another place at once, `bolt` = torn in two, `fade` = time, `whip` = jump, `slant` = next chapter.
+
+## Rhythm of a whole film
+Shots: middle 3.5-5 s, scenes 5-14 s. Never the same recipe twice in a row; a recipe that returns on purpose (graph, map, three equal scenes) returns to the same place. Dark, dark, dark, light. Feeling changes every 20-30 s. The villain is rationed. `tools/recipe.py plan FILM` shows the row of jobs, recipes and worlds: read it as a sentence; three times the same job in a row is a list, not a story.
+
+## Two gates, both needed
+**Numbers:** `tools/style.py check FILM video.mp4`. The whole film must be as rich, dark and lively as the four studied chapters; the lines per scene say what to change. What it can and cannot do was tested: it refuses our early "too simple" films and lets the rebuilt scenes through, but it cannot see whether a thing is well drawn or whether the story is understood.
+**Eyes**, on a sheet of all scenes; one "no" = repair:
+1. Is there an outline anywhere that is not a light rim? Any thing with fewer than three tones?
+2. Is red somewhere where nothing is dangerous? Does the danger look the same everywhere?
+3. Is anything standing alone on an empty field without a reason in the story?
+4. Can the scenes be told apart by colour alone, squinting?
+5. Without the words: what happens in each scene? One sentence. Does the picture contradict the words (mother green, "children like her" red)?
+6. Does an ordered picture look foreign beside engine things?
+7. Would the studied film have shown this sentence like that, or did we fall back on "thing in the middle with a label"?
+
+## What the brain needs around it
+| part | where | without it |
+|---|---|---|
+| Rules | this page, `LOOK.md`, `SCRIPT.md`, `MOVES.md`, `SOUND.md` | taste changes with every session |
+| Recipes that can be copied | `library/recipes.json`, `example/*/film.json` | every scene starts from nothing and gets poor |
+| A kit of things | `engine/src/things/`, `OBJECTS.md` | pictures of ten styles in one film |
+| Measured movement | `library/tracks/`, `library/bodies.json` | things slide like paper |
+| One cast | the film's `cast.json` | the hero changes his face |
+| Measure and judge | `tools/style.py`, `tools/film.py motion`, `film-judge` | "looks good" from the one who made it |
+| Memory of faults | wrong / right lines in `agents/*.md`, "What went wrong" in `BRAIN.md` | the same mistake in every film |
+| The user's verdict | `NOTES.md` of the film; what holds for all films goes into the brief that could have prevented it | we learn the reference, not the user |
+
+After every film: which scene did the user like least? Repair its recipe, not only the scene. Which new scene was good? It becomes a recipe with `scene` in `library/recipes.json` and a copy in `example/`.

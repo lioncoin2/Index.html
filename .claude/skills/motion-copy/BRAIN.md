@@ -1,4 +1,5 @@
 # Brain: from a topic to a film
+**`STYLE.md` first**: it turns each sentence into a scene in the studied style. This file says who does what and when.
 The main session is the director. It talks with the user, keeps the plan, starts the agents and decides. Agents do not see the conversation: write every needed fact in their prompt. Start: `Read <skill>/agents/<role>.md and follow it. Film folder: ... Skill folder: ...`
 Agents use much of the user's plan. Start only the roles below, and for a film under 60 s do steps 2-4 yourself and use only the critic and the judge.
 
@@ -9,7 +10,7 @@ Agents use much of the user's plan. Start only the roles below, and for a film u
 | 3 script | scriptwriter | `SCRIPT.md`, second by second | - |
 | 4 attack | script-critic (fresh) | verdict and repairs | PASS, or one rewrite and again |
 | 5a cast | continuity-keeper | `cast.json`: one look, name and habit for everything that comes back | complete |
-| 5a style | art-director | colour world, things and source (engine or picture) for every scene | neighbours differ |
+| 5a style | art-director | job, recipe, colour world, things and source (engine or picture) for every scene | `recipe.py plan` = PASS, neighbours differ |
 | 5b things | object-maker, only if `OBJECTS.md` lacks one | new thing in the engine | seen small, large, healthy, sick |
 | 5c plan | storyboarder | `film.json` with picture prompts and rigs | `film.py check`, `cast` and `motion` = PASS |
 | 6 moving storyboard | director, then motion-director | `film.py render F draft.mp4 --draft`: whole film with boxes in place of pictures; `film.py motion F draft.mp4` | motion-director PASS, judge, then the user says yes |
@@ -17,7 +18,7 @@ Agents use much of the user's plan. Start only the roles below, and for a film u
 | 8 pictures and voice arrive | animator | `pics.py`, rigs fitted, `film.py voice` | every picture looked at |
 | 8b pictures checked | art-director, continuity-keeper | use / repair / again, per picture | one style, same faces |
 | 8c sound | sound-designer | sounds on events, music prompts | levels measured |
-| 8d richness | director | every scene against the studied scene of the same colour world: `match.py` | no row FAR without a reason |
+| 8d style gate | director | `style.py check F film.mp4`, then the seven questions of `STYLE.md` | PASS and seven times yes; rebuilt scenes also `match.py` |
 | 8e movement | motion-director | every scene watched moving, repairs with layer, key, from -> to | PASS |
 | 9 film | animator | parts of 30-60 s | film-judge PASS; at most two rounds, then tell the user what stays weak |
 | 10 end | director | film, sources, and what is weak | - |

@@ -36,6 +36,13 @@ Studied films are in `library/scripts/`. What is written there as "why" is our r
 - Before the end one picture of 10-20 s that adds no fact, only what it all means.
 - Explaining chapters may have longer sentences (12) and shots (5 s) than telling chapters (8 and 3.5).
 
+- Every victory is followed by a "but" within 10 s, except the last one.
+- Let the viewer own the simple answer first, then take it away.
+- The enemy may change in a long film (fear, disease, injustice): one enemy is used up after about four minutes.
+- The same fact in four sizes: number, thing, map, one person.
+- An end has five steps: honest limit, warning for today, short look back at what was achieved, the villain contained in a small thing, and the first picture of the film turned round. The call to act is one sentence, not a scene.
+(R1-R4 are chapters of one film: these are its habits; they become rules when other films show them too.)
+
 ## Long films
 | length | parts | words (about 2.1 a second with pauses) |
 |---|---|---|

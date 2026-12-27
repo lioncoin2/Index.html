@@ -32,7 +32,7 @@ def moment(v,sc,T,where):
         if q<0: raise SystemExit(f'{where}: "{m[3]}" is not in line {m[1]}')
         k=nw(tx[:q]); t=a+(w[k] if w and k<len(w) else (b-a)*q/len(tx))
     return round(t+float((m[4] or '0').replace(' ',''))-sc['_from'],3)
-TK={'t','sickAt','sharpAt','labelAt','at','from','to','partAt','hotAt','lossAt'}
+TK={'t','sickAt','sharpAt','labelAt','at','from','to','partAt','hotAt','lossAt','raysAt','safeAt','healAt','netAt','lightAt','jamAt','openAt','capAt','endAt'}
 def walk(o,sc,T,w):
     if isinstance(o,dict): return {k:(moment(v,sc,T,w) if k in TK else walk(v,sc,T,w)) for k,v in o.items()}
     return [walk(x,sc,T,w) for x in o] if isinstance(o,list) else o
@@ -73,9 +73,9 @@ def events(sc):
         if l.get('sweep'): E+=[l['sweep']['at']+x for x in range(int(l['sweep'].get('d',3))+1)]
         if isinstance(l.get('fill'),dict): E+=[(l['fill'].get('at') or 0)+x for x in range(int(l['fill'].get('d',3))+1)]
         if isinstance(l.get('sickAt'),(int,float)): E+=[l['sickAt']+x for x in range(int(l.get('sickD',1.2))+1)] # spreads: new spots all the time
-        E+=[p[3] for p in l.get('spots',[]) if len(p)>3]
+        E+=[p[-1] for p in l.get('spots',[])+l.get('patches',[]) if len(p)>3]+[p[3] for p in l.get('items',[]) if len(p)>3]
         if l.get('type')=='ribbon': E+=[(l.get('at') or 0)+x for x in range(int(l.get('d',2))+1)]
-        E+=[l[k] for k in ('at','partAt','hotAt','lossAt','sickAt') if isinstance(l.get(k),(int,float))]
+        E+=[l[k] for k in ('at','partAt','hotAt','lossAt','sickAt','raysAt','safeAt','healAt','lightAt','jamAt','openAt','capAt') if isinstance(l.get(k),(int,float))]
         for K in [l.get('keys',[])]+list((l.get('pose') or {}).values()): E+=[k['t'] for k,j in zip(K,K[1:]) if any(k.get(p)!=j.get(p) for p in 'xysro' if p in j)]
         if l.get('track'): E+=[x*1.5 for x in range(int((sc['to']-sc['from'])/1.5)+1)]
     c=sc.get('camera',[]); E+=[k['t'] for k,j in zip(c,c[1:]) if any(abs((k.get(p) or 0)-(j.get(p) or 0))>(.04 if p=='s' else 25) for p in 'xys' if p in j)]
@@ -88,7 +88,7 @@ def resolve():
         if q.get('world') in worlds(): q.setdefault('bg',worlds()[q['world']]['bg'])
     out[-1]['to']=round(end+P.get('tail',.6),2); return T,out,out[-1]['to']
 KINDS={'image','rig','label','text','count','icons','bar','chart','line','ring','glow','shade','specks','clouds','row','lens','svg','window','crowd','ribbon','lines','tentacles','rays','object','speech'}
-MOVES={'fade','pop','rise','drop','up','left','right','swing','zoom','grow','wide','cut'}; JOINS={'cut','fade','whip-down','whip-up','whip-left','whip-right','through','iris','slant'}
+MOVES={'fade','pop','rise','drop','up','left','right','swing','zoom','grow','wide','cut'}; JOINS={'cut','fade','whip-down','whip-up','whip-left','whip-right','through','iris','slant','portal','bolt'}
 def check(quiet=False):
     E,W=[],[]; T,sc,end=resolve(); K=tracks(); seen=[i for s in P['scenes'] for i in s['lines']]
     if seen!=ORDER: E.append('scenes must use every line once, in order; differs near '+str(next((a,b) for a,b in zip(seen+[None],ORDER+[None]) if a!=b)))
@@ -130,7 +130,7 @@ def check(quiet=False):
         for l in s['layers']:
             ok=[k['o'] for k in l.get('keys',[]) if 'o' in k]
             if ok and not any(ok): E.append(f"{s['id']}: {l.get('id',l['type'])} is never visible: every key with o is 0; give the first key o 1")
-            if l['type'] not in('label','text','count','bar','icons','chart') or l.get('track') or l.get('keys'): continue
+            if l['type'] not in('label','text','count','bar','icons','chart') or l.get('track') or l.get('keys') or l.get('leaves'): continue
             d=l.get('depth',1); hw=(l.get('w',300)*l.get('s',1)/2 if l['type'] in('bar','chart') else l.get('cols',7)*l.get('gap',40)/2 if l['type']=='icons' else len(str(l.get('text',l.get('to'))))*l.get('size',32 if l['type']=='label' else 44)*.26*l.get('s',1)); t0=max(0,(l.get('in') or {}).get('at',l.get('at',0)) or 0)+.4; t1=min(L,(l.get('out') or {}).get('at',L)); t=t0
             while t<=t1:
                 z=1+(cam(t,'s',1)-1)*d; x=640+(l.get('x',640)-640-(cam(t,'x',640)-640)*d)*z; y=360+(l.get('y',360)-360-(cam(t,'y',360)-360)*d)*z; h=l.get('h',340 if l['type']=='chart' else 28)/2*z
@@ -279,6 +279,8 @@ def render():
 def status():
     q=pics(); m=[n for n,p in q.items() if not p['ready']]; print('plan:','passes' if not check(True) else 'has errors'); print(f'pictures: {len(q)-len(m)} of {len(q)}'+(' | missing: '+', '.join(m) if m else '')); print('voice:','placed' if MEAS else 'missing (planned timing)'); print('music:','own file' if glob.glob(D+'/music/*') else 'temporary drone'); 
     if os.path.exists(D+'/NOTES.md'): print(open(D+'/NOTES.md').read())
+def times():
+    _,sc,_=resolve(); print(json.dumps([{k:s.get(k) for k in('id','from','to','lead','world')} for s in sc]))
 def at(l,t):
     """where a layer is at second t of its scene: x, y, half width, opacity; None when a measured track moves it"""
     if l.get('track'): return None
@@ -361,4 +363,4 @@ def cast():
     for w in W: print('look at',w)
     print('PASS' if not E else f'{len(E)} errors'); sys.exit(1 if E else 0)
 if cmd=='check': sys.exit(1 if check() else 0)
-dict(assets=assets,voice=voice,build=build,still=still,render=render,status=status,motion=motion,cast=cast)[cmd]()
+dict(assets=assets,voice=voice,build=build,still=still,render=render,status=status,motion=motion,cast=cast,times=times)[cmd]()

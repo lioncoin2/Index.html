@@ -75,3 +75,24 @@ Tracks (`library/tracks/r3.json`): `r3.villain-owns-world.head` 12 s, looks over
 | Villain behind the numbers (G) | same graph, face at 20% and blurred behind it | rig with `o`, `blur` |
 | Light pushes back (M head, G rest) | dome pops .45 with green rings; 4.7 s later rays shoot out in .8, villain gets pale and shakes behind them | `svg` dome, `rays`, track `r3.villain-recoils.head` |
 | Old video game (G) | square pixels, health bars, text box typed letter by letter, moves in steps | `svg`, `bar`, `text`; not built as one layer yet |
+
+## From R4 (last chapter, 257 s of story; px of a 960x540 frame)
+Tracks (`library/tracks/r4.json`): `r4.villain-bottled.head` 6.8 s, weighs left and right 3.7 s, is pulled up, then shrinks from 1 to .2 in 3 s (M; 16% of the frames had low certainty and were checked by eye) · `r4.villain-returns.head` 4.1 s, attacks over a horizon (M) · `r4.parachute.box` 1.9 s, falls and swings, getting smaller (M). Mean change of a frame .84; one window of .8 s in 18 is nearly still.
+
+| move | how it goes | engine |
+|---|---|---|
+| Three cards (G) | card slides in from the right .5; the earlier ones shrink and move aside in the same .5; camera goes into the last one .8 | `window` keys, join `through` |
+| Portal (G) | small white ring at the point of interest grows over the picture in .4-.5 | join `portal` |
+| Torn picture (G) | zigzag line from top to bottom, halves go on separately | join `bolt` |
+| Plug sticks (G) | drifts in for 3.7 s turning, last 20 px in .15, white zigzag marks .25, word, machine shakes .35 and stops | `wedge`, `enzyme` jamAt, `svg`, `speech` |
+| Machine scene lives (G) | two near strands, blurred, turn; far plugs drift across in 5 s; nothing cuts | `helix` depth 1.15 blur 4.5, `wedge` depth .4 blur 5 |
+| Wheel breaks (G) | dashed links crumble 1.2, then frames and names turn red one after another | `line`, `lens`, `label` keys color |
+| Sheets fly (G) | one calendar sheet each .4 | `calendar` |
+| Number from behind an edge (G) | rises out of a hidden line .5, a red glow grows behind it 2.5 | `text` in rise, `glow` |
+| Arm as a wipe (G) | a huge arm sweeps over the picture in 1.0, new place behind it | `image` keys, join fade under it |
+| Map fills (G) | the map stands 3.5 s with one sentence; patches fade in 1.3 while the words name them | `worldmap` |
+| Second villain (G) | comes up behind the horizon in .4, exactly on its word | rig keys y |
+| Ride of years (G) | axis and camera run together; stem .3, year, picture pops, words; next one 1-1.5 s later, every stem another height | `timeline`, camera keys x |
+| Into the bottle (M head, G rest) | bottle rises .8 under it; cone of smoke; faster and faster; quiet .4; lid drops, violet light | track, `suction`, `bottle` twice |
+| Parcels (M one, G rest) | nine in 7 s, each falls about 3 s and shrinks with distance, near ones pass the camera; under them the land changes colour in 2.4 | `parcel` keys, `globe` healAt healLand |
+| Domes (G) | one large, then three small .5 apart, then a shield from the top to both sides | `bubble`, `shield` |

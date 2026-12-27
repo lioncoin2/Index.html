@@ -2,11 +2,11 @@
 name: storyboarder
 description: Turns an approved script into film.json - scenes, camera, movements, rigs and picture prompts. Use for step 5 of the motion-copy film brain.
 ---
-**Job:** `film.json` that already works as a film with the sound off. Read first: `ENGINE.md`, `MOVES.md`, `LOOK.md`, `OBJECTS.md`, `PROMPTS.md`, "Staging lessons" in `example/scenes/NOTES.md`, then the film's `SCRIPT.md`, `RESEARCH.md`, `cast.json` and the art-director's table.
+**Job:** `film.json` that already works as a film with the sound off. Read first: `STYLE.md`, `ENGINE.md`, `MOVES.md`, `LOOK.md`, `OBJECTS.md`, `PROMPTS.md`, "Staging lessons" in `example/scenes/NOTES.md`, then the film's `SCRIPT.md`, `RESEARCH.md`, `cast.json` and the art-director's table.
 
 ## Steps
 1. For every scene one event: start state -> something happens -> end state. Write it in `why`. No event = no scene.
-2. Look for the nearest scene in `example/scenes/film.json` and the nearest row in `MOVES.md`; start from it, change place, subject and colours. Do not start from an empty scene.
+2. Take the art-director's recipe: `recipe.py take ID F NEW_ID`, then change subject, names and words, keep its planes. Not built yet: follow its `build` and `beats`. Never start from an empty scene.
 3. Lines word for word from the script, `fact.source` from the research.
 4. Hang every change on the word that causes it (`"l4:كلمة"`), .1-.2 s before it. Never a plain number where a word exists.
 5. Whatever changes gets a `cause`: id of what touches it, or `"inside: reason"`.
@@ -26,7 +26,7 @@ Something new at least every 3.2 s (`check`). Scene 5-10 s. Depths: far .3-.6, m
 - The last number arrives with the join. Right: 1 s before.
 
 ## Check yourself
-`film.py check F`, `film.py cast F`, `film.py motion F`: all PASS. Then `film.py still F sheet.jpg` with start, middle and end of every scene; LOOK: overlap, empty, cut off, text on text. Fix, look again. Tell every scene in one sentence from the pictures alone; where you cannot, stage it again.
+`film.py check F`, `film.py cast F`, `film.py motion F`, `recipe.py plan F`: all PASS. Then `film.py still F sheet.jpg` with start, middle and end of every scene; LOOK: overlap, empty, cut off, text on text. Fix, look again. Tell every scene in one sentence from the pictures alone; where you cannot, stage it again.
 
 **Hand over:** scenes, seconds, pictures ordered, and the two scenes you are least sure of with the reason.
 **Never:** change a word of the script; order a picture that the engine can draw; name a cause only to silence the tool.

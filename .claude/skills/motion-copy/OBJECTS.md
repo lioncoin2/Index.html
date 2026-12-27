@@ -1,7 +1,7 @@
 # Things: what appears in such films, how it is built, how it lives
-First column in **bold** = the engine draws it: `{"type":"object","kind":"virus",...}`; no picture is needed. The rest is ordered as a picture or built from layers. Designs are our own; construction and behaviour are learned from R1-R3 (G).
+First column in **bold** = the engine draws it: `{"type":"object","kind":"virus",...}`; no picture is needed. The rest is ordered as a picture or built from layers. Designs are our own; construction and behaviour are learned from R1-R4 (G).
 
-**A scene is made of planes, not of things**: one whole-picture plane far (tissue, skyglow, hills, cavity), middle things, subject, a swarm over it, haze or near leaves. Working scenes to copy: `example/scenes/`.
+**A scene is made of planes, not of things**: one whole-picture plane far (tissue, skyglow, hills, cavity), middle things, subject, a swarm over it, haze or near leaves. Working scenes to copy: `tools/recipe.py find WORD`.
 
 Common fields: `w` (radius 100 of the drawing = w/2), `color`, `sick` 0-1 or `sickAt` + `sickD` (turns red), `glow` colour, `spots:[[x,y,size,t]]` = many copies, each pops up at t (then `x:0,y:0`), all fields of any layer (`keys in out track depth blur sharpAt`).
 
@@ -18,7 +18,7 @@ Common fields: `w` (radius 100 of the drawing = w/2), `color`, `sick` 0-1 or `si
 | **swarm** | many small drifting ones | drifts dx dy | `burst:{at,x,y,d}` flies out of a point | of virus/dot/spark/cell, n, wide, high, size, glow |
 | `tentacles` | cell with long arms | every arm on its own phase | arms droop, colour | see ENGINE |
 | **bacterium** | capsule, hairs, angry eyes | hairs beat, rocks | bursts, or shrinks | mood none |
-| **globe** | real ball in perspective, seas in 4 tones, block cities, clouds with shadows, halo | turns, clouds faster | red pools under one city after another; the fire passes and all turn red; healed again | `w` 2580 `y` 1806 (flat horizon) or `w` 1900 `y` 1330; `cities:[[n,t]]` (0 left 1 top 2 middle 3 right), `front:{at,d}`, `red` 0-1, `safe:[n]`+`safeAt`, `healAt`, clouds, land, air, turn |
+| **globe** | real ball in perspective, seas in 4 tones, block cities, clouds with shadows, halo | turns, clouds faster | red pools under one city after another; the fire passes and all turn red; healed again | `w` 2580 `y` 1806 (flat horizon) or `w` 1900 `y` 1330; `cities:[[n,t]]` (0 left 1 top 2 middle 3 right), `front:{at,d}`, `red` 0-1, `safe:[n]`+`safeAt`, `healAt` (`healLand:1` = land and sea too), clouds, land, air, turn |
 | **skyglow** | whole background: haze at the horizon, smoke, stars | drifts, twinkles | - | `w` 200, `depth` .4; haze, haze2, hx -1/1, stars, smoke |
 | **murk** | smoke body behind a villain | bulges | - | give it the villain's track .16 s later; tail -1/0/1, tip |
 | **fire** | wall of flame balls, wind arcs in front | runs over the globe | cities redden where it passed | same x y w at d as the globe and its `front`; n |
@@ -34,6 +34,18 @@ Common fields: `w` (radius 100 of the drawing = w/2), `color`, `sick` 0-1 or `si
 | **ward** | whole picture: beds, drips, lamps, curtains | drips, lamp flickers on | redder light | `x:640,y:360,w:1280`; lightAt, dark, lamp, color2, frame, planes [0 room 1 beds 2 curtains] |
 | **hills** | whole picture: sky, far graves, bushes, ground, near leaves | grass, leaves | - | same place; planes [0 sky 1 far 2 middle 3 near 4 leaves], one layer for each depth, city between them |
 | **pill** | two colours, shine | rocks | - | color2 |
+| **helix** | two strings of balls with rungs along any path, or one string with half rungs | twists, sways | - | `pts:[[x,y]..]` from x y, rad (half width), step, single:1, dot, twist, turn, sway, color2, rung |
+| **enzyme** | nine lumps in three colours, bright heart | lumps work | at jamAt it shakes, stops, gets grey | jamAt, color2, core; w 262 |
+| **wedge** | body and two fingers | fingers feel | sticks in the enzyme (white marks, word) | color2 |
+| **capsid** | cross-section: shell with knobs, cone, two strands, parts | parts turn | puts itself together from `at` | at, color2, core |
+| **bottle** | glass, label, neck, lid | shine | lid falls at capAt; `cap:1` closed; draw it twice: behind the villain and `front:1` before it | capAt, cap, pills, pillColors, tag, rim, label; mouth at y - w/2 |
+| **suction** | cone of smoke from the villain to the mouth | flows | ends at endAt | `x:640,y:360,w:200`, `from:[{t,x,y,w}]` on the stage, `to:[x,y]`, at, endAt |
+| **parcel** | box in perspective, sign, parachute | swings | opens at openAt; far = smaller | chute:1, openAt, sign cross/heart/none, flip, halo |
+| **worldmap** | flat land with light edge | dots send rings | patches fade in | `patches:[[x,y,r,colour,t]]` and `dots:[[x,y,t]]` in fields of 160x80 |
+| **timeline** | one axis with arrow, stems, years | runs on with the camera | - | `items:[[x,year,height,t]]`, `end:[[t,x]]`, x0, ar:1; pictures and words are own layers, camera keys follow the end |
+| **calendar** | sheet with rings | one sheet each `d` seconds | - | year, from, to, at, d, ar:1 |
+| **shield** | bands of light over the globe | grows from the top to both sides | - | at; same x y w as the globe |
+| **bubble** | glass dome, shine, sparks | pops, breathes | - | at |
 | Villain | skull or horned mask in a cloud of smoke, separate hands | measured tracks (`MOVES.md`), hands never rest | pales behind light | picture + rig |
 | Vessel, tissue | row of long cells as wall above and below, dark mouth | small things drift to one side | wall cells redden | `row` of cells + `clouds` |
 | Person | parts sheet | rig, `body` | red face, sweat, eyes closed | picture |

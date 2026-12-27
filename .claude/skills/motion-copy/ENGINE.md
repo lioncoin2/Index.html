@@ -10,7 +10,7 @@ Stage 1280x720, origin top left, `x,y` = centre of the thing. Every time (`t at 
 ```
 `ratio` = height/width, used until the picture exists. `from` = this part is cut out of another ordered picture (no prompt of its own). First scene starts at 0; its first line starts at `start`.
 `world` = measured colours from `library/worlds.json`, sets `bg` when none is given.
-**joins** (into this scene): cut fade whip-down whip-up whip-left whip-right through iris slant (white leaning line). **camera** `x,y` = the point looked at, `s` zoom, `r` tilt.
+**joins** (into this scene): cut fade whip-down whip-up whip-left whip-right through iris slant (white leaning line) portal (white ring grows from `at:[x,y]`, new place inside) bolt (zigzag line tears the picture). **camera** `x,y` = the point looked at, `s` zoom, `r` tilt.
 
 ## Every layer
 `type`, `id`, `x y s r o` (o = opacity), `depth` (0 glued to the screen, .3 far, 1 main plane, 1.6 near), `keys:[{t,x,y,s,r,o,e}]` (e: io out in lin back soft), `in`/`out` `{type,at,d}` with fade pop rise drop up left right swing zoom grow wide cut, `idle:{x,y,r,s,rate}` (small drift; on by default, `0` = off), `hits:[{at,px}]` shake, `blur`, `filter`, `quiet` (no automatic sound), `track:{id,at,rate,dx,dy,s,flip}` = a measured movement from `library/tracks/` in place of keys.

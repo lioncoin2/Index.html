@@ -7,7 +7,7 @@ description: Make animated explainer films from a topic, and learn from films th
 | the user... | do |
 |---|---|
 | sends a film | **Learn**, below |
-| gives a topic | `BRAIN.md` from step 1 |
+| gives a topic | `STYLE.md`, then `BRAIN.md` from step 1 |
 | sends pictures or voice | `BRAIN.md` step 8 |
 | comes back later | `film.py status FOLDER`, then `NOTES.md` |
 
@@ -17,7 +17,7 @@ First use on a machine: `tools/setup.sh` (then always `~/.cache/motion-copy/venv
 **Never guess.** Movement is measured on every frame, facts come from opened pages, results are looked at. Tell the user what was measured, what was read by eye, what is weak.
 
 ## Files
-`BRAIN.md` steps and agents · `SCRIPT.md` how to write · `ENGINE.md` film.json, layers, rigs · `MOVES.md` learned moves · `LOOK.md` colours and drawing style · `OBJECTS.md` every thing (virus, globe, cell, city...) and how it lives · `SOUND.md` · `PROMPTS.md` picture prompts · `library/scripts/` studied stories · `library/tracks/` measured movements · `library/bodies.json` measured whole bodies · `agents/` 16 briefs, one job each (also linked in `.claude/agents/`) · `tools/` · `engine/` · `example/` first film: exact copy of a shot by hand-written scene, used where the engine is not exact enough; `example/scenes/` nine rebuilt scenes, the standard for richness; `example/dreams/` second film: every step from topic to picture order, copy the folder to continue it.
+`STYLE.md` the style brain: sentence -> recipe -> scene, and its two gates · `BRAIN.md` steps and agents · `SCRIPT.md` how to write · `ENGINE.md` film.json, layers, rigs · `MOVES.md` learned moves · `LOOK.md` colours and drawing style · `OBJECTS.md` every thing (virus, globe, cell, city...) and how it lives · `SOUND.md` · `PROMPTS.md` picture prompts · `library/recipes.json` 39 scene recipes (14 ready to copy) · `library/style.json` measured ranges · `library/scripts/` studied stories · `library/tracks/` measured movements · `library/bodies.json` measured whole bodies · `agents/` 16 briefs, one job each (also linked in `.claude/agents/`) · `tools/` · `engine/` · `example/` first film: exact copy of a shot by hand-written scene, used where the engine is not exact enough; `example/scenes/` nine and `example/last-chapter/` five rebuilt scenes, the standard for richness; `example/germs/` a new subject made from recipes only; `example/dreams/` second film: every step from topic to picture order, copy the folder to continue it.
 
 ## Learn from a film
 1. `tools/study.py VIDEO STUDY_DIR LANG`: frames, words with times, shots, sheets, numbers. Look at every sheet. The shot list is a first guess: slow fades are missed and big camera moves are taken for cuts.
@@ -32,7 +32,7 @@ First use on a machine: `tools/setup.sh` (then always `~/.cache/motion-copy/venv
    | `grid.py` | reading by eye where all fail | - |
    Low certainty or a fit error above 4 px is a wrong track, not a track.
 4. Same movement with other pictures: `"track":{"id":"r1.villain-rise.head"}` on any layer.
-5. Rebuild the richest scenes and pass `tools/match.py` (`BRAIN.md`, "Learned = rebuilt").
+5. Rebuild the richest scenes and pass `tools/match.py` (`BRAIN.md`, "Learned = rebuilt"); `tools/style.py learn VIDEO=rN` after the new seconds are in `library/worlds.json`; every scene form that is new becomes a recipe.
 6. Exact copy of a film asked for: build it beside the original, prove it (`verify_eye.py`, or `track_flow.py` on both films and compare), aim under 2 px of 854, send a side-by-side.
 
 ## Make a film

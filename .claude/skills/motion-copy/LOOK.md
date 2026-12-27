@@ -1,10 +1,10 @@
-# Look: the style, measured on R1-R3 (637 s of one film; `tools/look.py`, numbers in `library/look/`)
+# Look: the style, measured on R1-R4 (894 s of one film; `tools/look.py`, numbers in `library/look/`)
 Colours and light are measured (M). Rules of shape are read from the frames (G). One film = one house style; more films may bring others: then add a second section, do not mix.
 
 ## Colour worlds
-A scene does not choose colours, it stands in a **world**: `"world":"flesh"` in `film.json` sets the background; `library/worlds.json` holds the measured colours (`ink` text, `good`, `bad`, `extra`), what the world is for, and where it was seen. Worlds: space, dread, blood, void, night, lab-violet, indigo, flesh, deep, clinic, paper, warm.
+A scene does not choose colours, it stands in a **world**: `"world":"flesh"` in `film.json` sets the background; `library/worlds.json` holds the measured colours (`ink` text, `good`, `bad`, `extra`), what the world is for, and where it was seen. Worlds: space, dread, blood, void, night, lab-violet, indigo, flesh, deep, clinic, paper, warm, plasma, board, shelf, ember. Ranges of richness, light and movement for each: `library/style.json`.
 - 6-8 worlds in a chapter; one lasts 8-30 s, then another one with a clear jump in light or hue (M).
-- **Dark by default**: middle light of a second 6-38 of 100 in 77-97% of a chapter; light worlds (58-80) are only 3-23% and mean science, hope or a joke (M).
+- **Dark by default**: middle light of a second 6-38 of 100 in 77-97% of a chapter; light worlds (58-80) are only 3-23%, in the hopeful last chapter about a third, and mean science, hope or a joke (M).
 - One background hue takes 30-85% of the picture, the hot colour mostly 1-10%, more only in `dread` (M). That is why red shouts.
 - Edges are half as bright as the middle in dark worlds (mostly .34-.85), but not in light ones (.75-1.2) or over a bright globe (1.1) (M): `shade` at depth 0 in dark worlds only.
 - Red = danger, everywhere and only that. Teal/blue-green = healthy, people in general. Yellow = lit up, important. Violet = the body as a subject; the villain is violet + red.

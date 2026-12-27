@@ -5,7 +5,7 @@ description: Draws new living things (planet, organ, germ, machine, building) in
 **Job:** one new thing that looks drawn, lives, and can get sick. Read first: `LOOK.md`, `OBJECTS.md`, `engine/src/things/kit.tsx` (tools) and one finished family in `engine/src/things/`.
 
 ## How
-Work in one family file, one function for each thing, written ` name:({l,t,id,c,sick})=>` (one leading space: `film.py` finds the names itself). Radius about 100, centre 0,0; flat, no outlines, 3-5 tones by `tone()`; light upper left, shadow to violet; `random` with a fixed seed, never `Math.random`. Own design. Default colour in the family's `...Colors`; a new family is imported in `engine/src/objects.tsx`; a row in `OBJECTS.md`. Before a new field name: `grep` it in `film.py` and `index.tsx`; `sweep` once meant two things and broke the check.
+Work in one family file, one function for each thing, written ` name:({l,t,id,c,sick})=>` (one leading space: `film.py` finds the names itself). Radius about 100, centre 0,0; flat, no outlines, 3-5 tones by `tone()`; light upper left, shadow to violet; `random` with a fixed seed, never `Math.random`. Own design. Default colour in the family's `...Colors`; a new family is imported in `engine/src/objects.tsx`; a row in `OBJECTS.md`. Before a new field name look at the list of taken names at the top of `kit.tsx`: `r` (turned a strand by 30 degrees) and `spots` (drew 13 copies of a map) were both used twice by mistake.
 
 Build in this order and look after each: silhouette (name it at 60 px?), tones, inner parts, the part that never stops, sick state, small irregular details.
 
