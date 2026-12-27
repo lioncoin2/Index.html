@@ -22,6 +22,11 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md`; change them there. R
 9. Captions without a voice: 46 px of 1280, box ends at least 6 % above the edge, and .7 + .3 s for every word; the scene is as long as its captions, not the other way round.
 10. Big numbers: show ONE digit first, fall back to the wall, then let somebody count: 1, 2, 3, and then years.
 11. A dark hole that means "nobody knows" needs somebody who looks into it.
+12. "Forget it" needs the thing to GO: the monster stood there glowing while the words sent it away. Now it shrinks onto a cinema screen and is switched off.
+13. An arm that works needs a shoulder it never leaves: sleeve path from a fixed point through an elbow to the hand, and the hand's way is one list of points for the whole job. Pieces wait beside the body, never before the face.
+14. "A little" must be a little: numbers move by .03-.08 with a small arrow; only the million rounds bring them far. Random numbers told the opposite of the sentence.
+15. A choice of three words needs .9 s at full size. Three choices that can be read beat five that cannot.
+16. A thing that goes into a slot is cut off at the edge of the slot (clip), else it lies on top of the machine.
 
 ## board
 1. Inside of a head = one body cut in two halves that run to the edges in .4 s, the words stand between them. Violet woven light above and below, black band in the middle: the viewer knows "this is only thought" without a sound.

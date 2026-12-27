@@ -1,6 +1,6 @@
 # What is AI and where does it begin: a whole film from a topic alone
-100 s, twelve scenes, captions only, no picture ordered, own simple music. Form explaining. Facts in RESEARCH.md, words in SCRIPT.md, voice text in ORDER.md.
-Way: facts from opened pages, script, critic (four sentences were not true enough, all changed), scenes from recipes, two scenes failed with the judge and were drawn anew, second judge.
+99 s, twelve scenes, captions only, no picture ordered, own simple music. Form explaining. Facts in RESEARCH.md, words in SCRIPT.md, voice text in ORDER.md.
+Way: facts from opened pages, script, critic (four sentences were not true enough, all changed), scenes from recipes, two scenes failed with the judge and were drawn anew, the second judge found twelve faults, all repaired.
 
 ## What the comparison taught
 1. The first picture must SHOW the first sentence. "It writes and answers you" over a dark machine that did nothing lost the judge in two seconds; a chat that answers from frame 1 needs no word.
@@ -14,3 +14,8 @@ Way: facts from opened pages, script, critic (four sentences were not true enoug
 9. Captions without a voice: 46 px of 1280, box ends at least 6 % above the edge, and .7 + .3 s for every word; the scene is as long as its captions, not the other way round.
 10. Big numbers: show ONE digit first, fall back to the wall, then let somebody count: 1, 2, 3, and then years.
 11. A dark hole that means "nobody knows" needs somebody who looks into it.
+12. "Forget it" needs the thing to GO: the monster stood there glowing while the words sent it away. Now it shrinks onto a cinema screen and is switched off.
+13. An arm that works needs a shoulder it never leaves: sleeve path from a fixed point through an elbow to the hand, and the hand's way is one list of points for the whole job. Pieces wait beside the body, never before the face.
+14. "A little" must be a little: numbers move by .03-.08 with a small arrow; only the million rounds bring them far. Random numbers told the opposite of the sentence.
+15. A choice of three words needs .9 s at full size. Three choices that can be read beat five that cannot.
+16. A thing that goes into a slot is cut off at the edge of the slot (clip), else it lies on top of the machine.

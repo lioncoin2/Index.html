@@ -306,24 +306,25 @@
   {
    "id": "s3",
    "lines": [],
-   "why": "the fear everybody has, sent away",
-   "sec": 4.8,
-   "recipe": "not-this-monster",
+   "why": "the fear everybody has: only a film, switched off",
+   "sec": 4.4,
+   "recipe": "monster-on-the-screen",
    "world": "data-green",
    "bg": "#05043c",
    "layers": [
     {
      "type": "object",
-     "kind": "beast",
-     "id": "beast",
+     "kind": "moviemonster",
+     "id": "moviemonster",
      "x": 640,
      "y": 360,
      "w": 1280,
      "idle": 0,
      "depth": 0,
      "quiet": true,
-     "darkAt": 2.35,
-     "ask": 1
+     "shrinkAt": 0.95,
+     "offAt": 1.9,
+     "dropAt": 3.95
     },
     {
      "type": "label",
@@ -341,12 +342,12 @@
      "border": "#0b0624",
      "in": {
       "type": "pop",
-      "at": 0.2,
+      "at": 0.1,
       "d": 0.22
      },
      "out": {
       "type": "fade",
-      "at": 2.27,
+      "at": 1.8699999999999999,
       "d": 0.18
      }
     },
@@ -366,12 +367,12 @@
      "border": "#0b0624",
      "in": {
       "type": "pop",
-      "at": 2.5,
+      "at": 2.1,
       "d": 0.22
      },
      "out": {
       "type": "fade",
-      "at": 5.220000000000001,
+      "at": 4.82,
       "d": 0.18
      }
     }
@@ -387,33 +388,33 @@
     },
     {
      "kind": "metal",
-     "at": 0.4,
+     "at": 0.35,
      "o": 0.6
     },
     {
-     "kind": "tick",
-     "at": 0.8,
-     "o": 1
+     "kind": "whoosh",
+     "at": 0.95,
+     "o": 0.8
     },
     {
-     "kind": "tick",
-     "at": 1.6,
+     "kind": "click",
+     "at": 1.9,
      "o": 1
     },
     {
      "kind": "sub",
-     "at": 2.35,
-     "o": 0.7
+     "at": 1.95,
+     "o": 0.5
     },
     {
      "kind": "pop",
-     "at": 2.75,
+     "at": 2.2,
      "o": 1
     },
     {
      "kind": "whoosh",
-     "at": 4.4,
-     "o": 0.6
+     "at": 3.95,
+     "o": 0.7
     }
    ]
   },
@@ -576,7 +577,7 @@
     {
      "type": "label",
      "id": "cap10",
-     "text": "وبعدنا نشتغل... فوگ سبعين سنة!",
+     "text": "وبعد العالم يشتغل... فوگ سبعين سنة!",
      "color": "#0b0624",
      "ink": "#ffffff",
      "size": 46,
@@ -921,7 +922,7 @@
      "fixAt": 6.8,
      "rushAt": 9.0,
      "rushEnd": 12.7,
-     "againAt": 13.1,
+     "againAt": 12.75,
      "knowAt": 14.6
     },
     {
@@ -1045,14 +1046,14 @@
      },
      "out": {
       "type": "fade",
-      "at": 12.620000000000001,
+      "at": 12.67,
       "d": 0.18
      }
     },
     {
      "type": "label",
      "id": "cap20",
-     "text": "لحد ما تعرفها.",
+     "text": "هسه صورة جديدة:",
      "color": "#0b0624",
      "ink": "#ffffff",
      "size": 46,
@@ -1062,6 +1063,31 @@
      "idle": 0,
      "quiet": true,
      "role": "caption 20",
+     "border": "#0b0624",
+     "in": {
+      "type": "pop",
+      "at": 12.9,
+      "d": 0.22
+     },
+     "out": {
+      "type": "fade",
+      "at": 14.42,
+      "d": 0.18
+     }
+    },
+    {
+     "type": "label",
+     "id": "cap21",
+     "text": "لحد ما تعرفها.",
+     "color": "#0b0624",
+     "ink": "#ffffff",
+     "size": 46,
+     "x": 640,
+     "y": 638,
+     "depth": 0,
+     "idle": 0,
+     "quiet": true,
+     "role": "caption 21",
      "border": "#0b0624",
      "in": {
       "type": "pop",
@@ -1152,7 +1178,7 @@
     },
     {
      "kind": "slide",
-     "at": 13.15,
+     "at": 12.8,
      "o": 0.8
     },
     {
@@ -1204,8 +1230,8 @@
        "win": 1
       },
       {
-       "t": 3.0,
-       "d": 0.85,
+       "t": 2.75,
+       "d": 1.6,
        "w": [
         "وتغيب",
         "وتطبخ",
@@ -1214,40 +1240,20 @@
        "win": 0
       },
       {
-       "t": 3.95,
-       "d": 0.7,
+       "t": 4.55,
+       "d": 1.5,
        "w": [
         "بالشرق",
         "بالبيت",
         "بالغرب"
        ],
        "win": 2
-      },
-      {
-       "t": 4.75,
-       "d": 0.6,
-       "w": [
-        "وتضحك",
-        "وترجع",
-        "وتركض"
-       ],
-       "win": 1
-      },
-      {
-       "t": 5.45,
-       "d": 0.55,
-       "w": [
-        "باچر",
-        "أمس",
-        "أبد"
-       ],
-       "win": 0
       }
      ]
     },
     {
      "type": "label",
-     "id": "cap21",
+     "id": "cap22",
      "text": "واللي يحچي وياك؟ تدرّب يطلّع كلمة.",
      "color": "#0b0624",
      "ink": "#ffffff",
@@ -1257,7 +1263,7 @@
      "depth": 0,
      "idle": 0,
      "quiet": true,
-     "role": "caption 21",
+     "role": "caption 22",
      "border": "#0b0624",
      "in": {
       "type": "pop",
@@ -1272,7 +1278,7 @@
     },
     {
      "type": "label",
-     "id": "cap22",
+     "id": "cap23",
      "text": "وبعدها كلمة. وبعدها كلمة.",
      "color": "#0b0624",
      "ink": "#ffffff",
@@ -1282,7 +1288,7 @@
      "depth": 0,
      "idle": 0,
      "quiet": true,
-     "role": "caption 22",
+     "role": "caption 23",
      "border": "#0b0624",
      "in": {
       "type": "pop",
@@ -1322,28 +1328,33 @@
     },
     {
      "kind": "whoosh",
-     "at": 2.1,
+     "at": 2.05,
      "o": 0.5
     },
     {
      "kind": "pop",
-     "at": 3.0,
+     "at": 2.8,
      "o": 0.8
     },
     {
+     "kind": "pop",
+     "at": 2.95,
+     "o": 0.8
+    },
+    {
+     "kind": "right",
+     "at": 3.75,
+     "o": 0.6
+    },
+    {
      "kind": "whoosh",
-     "at": 3.65,
+     "at": 4.0,
      "o": 0.5
     },
     {
      "kind": "pop",
-     "at": 3.95,
+     "at": 4.6,
      "o": 0.8
-    },
-    {
-     "kind": "whoosh",
-     "at": 4.5,
-     "o": 0.5
     },
     {
      "kind": "pop",
@@ -1351,18 +1362,18 @@
      "o": 0.8
     },
     {
+     "kind": "right",
+     "at": 5.5,
+     "o": 0.6
+    },
+    {
      "kind": "whoosh",
-     "at": 5.2,
+     "at": 5.7,
      "o": 0.5
     },
     {
-     "kind": "pop",
-     "at": 5.45,
-     "o": 0.8
-    },
-    {
      "kind": "sparkle",
-     "at": 5.95,
+     "at": 6.05,
      "o": 0.6
     }
    ]
@@ -1393,7 +1404,7 @@
     },
     {
      "type": "label",
-     "id": "cap23",
+     "id": "cap24",
      "text": "شبكة وحدة من سنة ٢٠٢٠: ١٧٥ مليار رقم.",
      "color": "#0b0624",
      "ink": "#ffffff",
@@ -1403,7 +1414,7 @@
      "depth": 0,
      "idle": 0,
      "quiet": true,
-     "role": "caption 23",
+     "role": "caption 24",
      "border": "#0b0624",
      "in": {
       "type": "pop",
@@ -1418,7 +1429,7 @@
     },
     {
      "type": "label",
-     "id": "cap24",
+     "id": "cap25",
      "text": "تعدّهم، رقم بالثانية؟ فوگ ٥٥٠٠ سنة.",
      "color": "#0b0624",
      "ink": "#ffffff",
@@ -1428,7 +1439,7 @@
      "depth": 0,
      "idle": 0,
      "quiet": true,
-     "role": "caption 24",
+     "role": "caption 25",
      "border": "#0b0624",
      "in": {
       "type": "pop",
@@ -1589,9 +1600,9 @@
      "text": "شركة Anthropic، ٢٠٢٥",
      "color": "#2a0c78",
      "ink": "#c8f4ff",
-     "size": 32,
-     "x": 1070,
-     "y": 56,
+     "size": 42,
+     "x": 1040,
+     "y": 62,
      "depth": 0,
      "idle": 0,
      "quiet": true,
@@ -1603,7 +1614,7 @@
     },
     {
      "type": "label",
-     "id": "cap25",
+     "id": "cap26",
      "text": "ووحدة من الشركات اللي تبنيه تعترف:",
      "color": "#0b0624",
      "ink": "#ffffff",
@@ -1613,7 +1624,7 @@
      "depth": 0,
      "idle": 0,
      "quiet": true,
-     "role": "caption 25",
+     "role": "caption 26",
      "border": "#0b0624",
      "in": {
       "type": "pop",
@@ -1628,7 +1639,7 @@
     },
     {
      "type": "label",
-     "id": "cap26",
+     "id": "cap27",
      "text": "«ما نفهم شلون النماذج تسوي أغلب شغلها»",
      "color": "#0b0624",
      "ink": "#ffffff",
@@ -1638,7 +1649,7 @@
      "depth": 0,
      "idle": 0,
      "quiet": true,
-     "role": "caption 26",
+     "role": "caption 27",
      "border": "#0b0624",
      "in": {
       "type": "pop",
@@ -1715,7 +1726,7 @@
     },
     {
      "type": "label",
-     "id": "cap27",
+     "id": "cap28",
      "text": "زين، منين يبدي؟",
      "color": "#0b0624",
      "ink": "#ffffff",
@@ -1725,7 +1736,7 @@
      "depth": 0,
      "idle": 0,
      "quiet": true,
-     "role": "caption 27",
+     "role": "caption 28",
      "border": "#0b0624",
      "in": {
       "type": "pop",
@@ -1740,7 +1751,7 @@
     },
     {
      "type": "label",
-     "id": "cap28",
+     "id": "cap29",
      "text": "من كلامنا.",
      "color": "#0b0624",
      "ink": "#ffffff",
@@ -1750,7 +1761,7 @@
      "depth": 0,
      "idle": 0,
      "quiet": true,
-     "role": "caption 28",
+     "role": "caption 29",
      "border": "#0b0624",
      "in": {
       "type": "pop",
@@ -1765,7 +1776,7 @@
     },
     {
      "type": "label",
-     "id": "cap29",
+     "id": "cap30",
      "text": "من كتبنا.",
      "color": "#0b0624",
      "ink": "#ffffff",
@@ -1775,7 +1786,7 @@
      "depth": 0,
      "idle": 0,
      "quiet": true,
-     "role": "caption 29",
+     "role": "caption 30",
      "border": "#0b0624",
      "in": {
       "type": "pop",
@@ -1790,7 +1801,7 @@
     },
     {
      "type": "label",
-     "id": "cap30",
+     "id": "cap31",
      "text": "من صورنا.",
      "color": "#0b0624",
      "ink": "#ffffff",
@@ -1800,7 +1811,7 @@
      "depth": 0,
      "idle": 0,
      "quiet": true,
-     "role": "caption 30",
+     "role": "caption 31",
      "border": "#0b0624",
      "in": {
       "type": "pop",
@@ -1864,7 +1875,7 @@
    "id": "s12",
    "lines": [],
    "why": "the first eye again, now we stand in it",
-   "sec": 8.0,
+   "sec": 7.4,
    "recipe": "the-eye-mirrors-us",
    "world": "gold",
    "bg": "#05043c",
@@ -1882,7 +1893,7 @@
     },
     {
      "type": "label",
-     "id": "cap31",
+     "id": "cap32",
      "text": "السؤال مو: شگد راح يصير ذكي؟",
      "color": "#0b0624",
      "ink": "#ffffff",
@@ -1892,7 +1903,7 @@
      "depth": 0,
      "idle": 0,
      "quiet": true,
-     "role": "caption 31",
+     "role": "caption 32",
      "border": "#0b0624",
      "in": {
       "type": "pop",
@@ -1907,7 +1918,7 @@
     },
     {
      "type": "label",
-     "id": "cap32",
+     "id": "cap33",
      "text": "السؤال: شنو راح نعلّمه؟",
      "color": "#ffcf3a",
      "ink": "#2a0648",
@@ -1917,7 +1928,7 @@
      "depth": 0,
      "idle": 0,
      "quiet": true,
-     "role": "caption 32",
+     "role": "caption 33",
      "border": "#ffcf3a",
      "in": {
       "type": "pop",

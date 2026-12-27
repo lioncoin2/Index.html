@@ -221,6 +221,7 @@ A red glow under soft smoke must lie BELOW the smoke in the list, else the rende
 |---|---|---|---|
 | **firsttalk** | small hero beside a chat, then a page of steps | bubbles type, page falls in, lines struck, stamp | chat [[me,text,at,sec]], stepsAt, title steps stamp |
 | **sametask** | picture split: machine and human at the same board | pieces fly in, two stamps | name, splitAt doAt manAt stampAt, stamp |
+| **moviemonster** | the machine monster, a cinema | picture shrinks onto the screen, screen off, question mark drops | shrinkAt offAt dropAt |
 | **typepage** | typewriter and page | keys flash, letters come, red line, push in | text typeAt cps name pushAt |
 | **digitwall** | wall of digits, number, counter with a clock | camera falls back, rows drift, seconds then years | number numAt countAt years |
 | **twomonths** | four people at a desk, board, calendar | they blink, nod; sheets fly, hair turns white, beards grow | title titleAt, monthsAt, runAt runD |
