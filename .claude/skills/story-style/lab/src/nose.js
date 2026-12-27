@@ -11,10 +11,10 @@ export const faceSdf = (up = 0, lip = 0) => { // up: mouth raised by this much
   return all;
 };
 const faceGeo = () => once('faceGeo14', () => { const f = faceSdf(0, .12), q = x => { const a = Math.abs(x); const w = .5 * (a - 2 + Math.sqrt((a - 2) ** 2 + .6)); return Math.sign(x) * (a - .38 * w); }; return sculpt((x, y, z) => f(q(x), y, z), [-6.4, -4.6, -4.4], [6.4, 7.6, 3], .09); });
-const LIP = C(0xc9605f), NOSE = C(0xd5836a), BASE = C(0xeeb894), HOTC = C(0xcf3a2c), IN = C(0x6e3a30);
+const LIP = C(0xc9605f), NOSE = C(0xdb7f6a), BASE = C(0xeeb894), HOTC = C(0xcf3a2c), IN = C(0x6e3a30);
 export const faceTone = (x, y, z, c, up = 0) => { c.copy(BASE).multiplyScalar(.8 + .32 * fbm(x * 1.7, y * 1.7, z * 1.7, 4)); c.lerp(NOSE, .66 * ss(.9, 2.2, z) * ss(-1.6, -.3, y) * (1 - ss(1.7, 3.2, y))); const q = Math.hypot((Math.abs(x) - .7) / .75, (y + .3) / .6, (z - .7) / .8); { const h = HOLE(x, y, z); c.lerp(FLOOR, .9 * ss(.12, -.02, h) * ss(-1.75, -1.2, y)); } c.lerp(IN, .95 * (1 - ss(.45, .95, q)) * (1 - ss(.75, 1.25, z)) * ss(-1.2, -.5, y)); const l = Math.min(Math.hypot((Math.abs(x) - .72) / 1.3, (y + 3.73 - up) / .42), Math.hypot(x / 1.65, (y + 4.6 - up) / .45)); c.lerp(LIP, .85 * (1 - ss(.86, .97, l)) * ss(.2, .45, z)); return c; };
 export function noseAct(side) {
-  const bad = side === 'bad', scene = new T.Scene(); scene.background = bg(bad ? 'red' : 'blue'); lights(scene, { dir: [2.4, 6, 8], area: 6.5, key: 2.5, sky: .84, gndC: 0xffe0d2, fill: .6, keyC: 0xfff1e4 }); scene.children.forEach(q => { if (q.isDirectionalLight && q.castShadow) { q.shadow.intensity = .95; q.shadow.radius = 12; } });
+  const bad = side === 'bad', scene = new T.Scene(); scene.background = bg(bad ? 'red' : 'blue'); lights(scene, { dir: [2.4, 6, 8], area: 6.5, key: 2.5, sky: .94, gndC: 0xffe0d2, fill: .6, keyC: 0xfff1e4 }); scene.children.forEach(q => { if (q.isDirectionalLight && q.castShadow) { q.shadow.intensity = .95; q.shadow.radius = 12; } });
   const camera = cam({ fov: 30 }), g = faceGeo().clone(), face = mesh(g, skinMat({ bumpScale: .3, roughness: bad ? .47 : .42, clearcoat: bad ? .24 : .38 })); scene.add(face); face.material.color.setRGB(1.05, 1.05, 1.09); const col = new T.Color(), ctr = [1.05, -.2, .85];
   // swelling: a ball joined to the face solid; only the box around it is sculpted again, for every step of s
   const base = faceSdf(0, .12), SW = face.material; let ball = null; const ballAt = s => [lerp(1.2, 1.58, s), lerp(-.1, -.12, s), lerp(.9, 1.16, s), lerp(.62, 1.03, s)];

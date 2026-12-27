@@ -196,3 +196,6 @@ Add one line per lesson. Delete a line that proves wrong.
 | a flight of things is there too early or too long | the time was read from one picture | look at six frames of the reference round the event before setting start, number and duration |
 | a spot is asked to be larger and becomes one red cloud | spots touch when the radius grows | grow by a sixth, look, stop when neighbours still have skin between them |
 | a judge's number leads past the goal | it was applied in full | half the step, then the same spot in both pictures side by side |
+| an event that was right becomes wrong after a correction | a judge read the time from sheets 1.3 s apart; the claim was off by .5 s | a time claim counts only after a strip of the original, one frame every .13 s round the event, shows it |
+| a plaster floats over the skin | only the plaster was raised | raise the skin itself (`bump`) and lay the plaster on it with a gap of .06; the hump gets lower and wider as the spot heals |
+| liquid streams look like fog | the opacity faded evenly from the middle to the rim | thinner tubes, and a steep step in opacity near the rim (`smoothstep(.3, .62, f)`), so that each stream has an edge |
