@@ -215,3 +215,16 @@ Add one line per lesson. Delete a line that proves wrong.
 | hair ends as a solid slab | equal density along the whole streak | fewer strands, very different lengths in fine clusters, a few strands across the parting |
 | things pop up in place (germs in the ear film) | only their size was animated | let every new thing travel a short way from where it comes from, slowing down as it arrives |
 | a part that should be healthy draws the eye | it shakes with a large, fast movement | movement of healthy parts: small (under 8 px) and slow |
+
+## Round 10 (corrections after two judges on the full films)
+| symptom | cause | cure |
+|---|---|---|
+| a seam runs round a swelling | the patch that is sculpted again was made from the plain shape, the base from a squeezed one | the same deformation function for both |
+| nails float over the fingertip | the nail was moved, the flesh was not | lower the nail and let it lie in the flesh (`finger({ sit: 1 })`); keep the gap between the fingers, not between nail and finger |
+| a correction from the last round looks worse | it was only compared with the original, not with our own last film | keep the last round's films and compare three ways: original, last round, now |
+| something is missing in one panel only (a mouth), although both share one model | `tools/align.py` had moved the camera of that panel to fit another part (the foam) | if both panels of the original show the same view, both get the same row in `src/fit/ID.json`; then correct the part, not the camera |
+| a comb of fine stripes on the rim of a hole | the depth function jumps at the rim, so one row of the grid spans a cliff | make the function continuous (a funnel); more rows, less bump and other shadows did not help |
+| skin looks like hammered leather | bump of 1.8 on a large, evenly lit face | .4 on smooth skin; texture belongs to pores in close-up only |
+| the last picture of an act contradicts the first of the next | the action was finished before the cut | cut while it is still going on: water still in the canal, then water running out |
+| water sinks through a closed skin | the level was lowered because the scene had to end | leave it full, let it run over the rim, or cut |
+| an inflamed place looks pale | one wide, soft cloud of red | a narrow, strong edge beside the wound on top of the cloud |
