@@ -9,7 +9,7 @@ Common fields: `w` (radius 100 of the drawing = w/2), `color`, `sick` 0-1 or `si
 |---|---|---|---|---|
 | **virus** | ball, 11-15 stalks with knobs, face in the middle | turns 9 deg/s, stalks pump, blinks | glows red; appears with pop, attacks by growing to 40% of the height | mood evil/cute/none, tip, n, turn |
 | **cell** | ring of bumps in two tones, inner discs, bright nucleus | edge breathes | blue -> red | core, inner, bad |
-| **dendritic** | ball, eye-like nucleus, 25 branching arms in two tones, germs riding on them | every arm on its own phase | darker, arms shorter | n, n2, reach, look [x,y], dots, core, color2 |
+| **dendritic** | ball, eye-like nucleus, 25 branching arms in two tones, germs riding on them | every arm on its own phase | darker, arms shorter | n, n2, reach, look [x,y], dots, core, color2, pace (.55 = calm), curl 0-1 (all arms bend upwards), fork 0-1 |
 | **helper**, **killer** | bumpy or spiked rim, bright heart, arms left and right | arms wave | orange-red with glow | wake+wakeD (pale one lights up and grows arms), reach, arms, core, inner, halo, tips |
 | **bcell** | purple bean, forked receptors | rocks | alarm: shakes and throws antibodies | alarm, dots, core, inner |
 | **tissue** | whole picture of sleeping cells in depth, haze | slow drift | `spread:{at,x,y,v}` cell by cell | plane: `x:640,y:360,w:200`, depth .5-.8; n, haze, base, deep |
@@ -22,13 +22,15 @@ Common fields: `w` (radius 100 of the drawing = w/2), `color`, `sick` 0-1 or `si
 | **skyglow** | whole background: haze at the horizon, smoke, stars | drifts, twinkles | - | `w` 200, `depth` .4; haze, haze2, hx -1/1, stars, smoke |
 | **murk** | smoke body behind a villain | bulges | - | give it the villain's track .16 s later; tail -1/0/1, tip |
 | **fire** | wall of flame balls, wind arcs in front | runs over the globe | cities redden where it passed | same x y w at d as the globe and its `front`; n |
-| **dome** | half ball of light, ground rings, beams | rings run outwards | beams burst at raysAt, villain pales | y = base line; raysAt, rays, ring |
+| **dome** | half ball of light, ground rings, beams | rings run outwards | beams burst at raysAt, villain pales | y = base line; raysAt, beams [[from,to,strength]] in degrees, ring |
 | **dna** | pairs of balls with rungs | turns for ever | rungs hot[a,b] turn red and get 18% thicker at hotAt | n, tall, hot, hotAt |
 | **body** | side-view head with brain, teeth, neck bones; ribs, lungs, heart, bowel; green net with nodes | light runs in the net, heart beats, germs travel | red branches in the vessels, halo, red rises from the feet | net, netAt, netD, spread, n, halo, fill, fade:0; `w` 590, camera up to 1.8 |
 | **grave** | 4 stone forms with thickness, crack, moss, vine, grass | grass moves | `spots`, then `crowd` with `hill` | v 0-3, vine, color2, mini |
 | **skull** | head, sockets, teeth | jaw taps | eyes lit; one -> thousands (`crowd` img) | eyes, fast |
 | **leaves** | 22 large leaves and ferns round the picture | sway | part at partAt | n, partAt, partD |
 | **city** | hospital, three kinds of towers, far skyline, lamps, bushes | windows go on and off | red, windows go dark | y = ground; n, old, color2, color3; a villain or virus behind it at depth .7 |
+| **sickroom** | whole picture, the reference's own look: three beds, two lamps in dark frames, nothing else | breath, drips, lamp flicker | lamps come on, room turns red | `x:640,y:360,w:1280`; lightAt, color2, frame. First choice; `ward` is the crowded version |
+| **street** | whole picture: old clinic, stones, big modern hospital, blue time strip | windows, leaves | villain rises between planes | planes [0 haze 1 houses], strip [[x,text]], ground; villain and red `glow` go between two `street` layers |
 | **ward** | whole picture: beds, drips, lamps, curtains | drips, lamp flickers on | redder light | `x:640,y:360,w:1280`; lightAt, dark, lamp, color2, frame, planes [0 room 1 beds 2 curtains] |
 | **hills** | whole picture: sky, far graves, bushes, ground, near leaves | grass, leaves | - | same place; planes [0 sky 1 far 2 middle 3 near 4 leaves], one layer for each depth, city between them |
 | **pill** | two colours, shine | rocks | - | color2 |

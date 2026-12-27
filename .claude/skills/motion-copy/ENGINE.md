@@ -21,7 +21,7 @@ Order in the list = order on screen, last on top.
 | image | img, w, flip |
 | rig | rig, do:[{act,from,to}], pose:{part:[{t,x,y,r,s}]} |
 | row | img or imgs, n, w, gap, at, step, jitter: many copies popping up |
-| label | text, color, ink, border, size (box; in.type `wide`) |
+| label | text, color, ink, border, size, point 1 = pointed ends (box; in.type `wide`) |
 | text | text, color, size, w |
 | count | from, to (plain numbers), at, d, dec, pre, post, size: a running number |
 | icons | n, cols, gap, hot, hotAt, step, color, hotColor: people, some change colour |
