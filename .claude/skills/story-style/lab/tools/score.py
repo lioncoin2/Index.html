@@ -25,4 +25,5 @@ def main():
             rows.append((i * step, name, float(np.mean(np.linalg.norm(la - lb, axis=2))), ssim(cv2.cvtColor(a, cv2.COLOR_BGR2GRAY), cv2.cvtColor(b, cv2.COLOR_BGR2GRAY))))
     c, q = np.array([r[2] for r in rows]), np.array([r[3] for r in rows]); print(f'mean colour {c.mean():.1f}  mean shape {q.mean():.2f}  ({len(rows)} panels)')
     for t, n, x, y in sorted(rows, key=lambda r: r[2] / 10 - r[3] * 2, reverse=True)[:8]: print(f'  {t:5.1f} s {n:4s} colour {x:5.1f}  shape {y:.2f}')
-main()
+try: main()
+except BrokenPipeError: sys.stderr.close()  # output cut by head
