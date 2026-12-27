@@ -59,3 +59,26 @@ Choose the form first: **explaining** (a mechanism, a villain, numbers) or **ess
 | 16 min | intro 120 s, 5-6 chapters of 2-2.5 min, end 60 s | 2000 |
 
 Each chapter is a small film: own question, own colour world, own peak, and it ends by opening the next. Joint between chapters as measured in R1/R2: question, title card 1.5 s, tune with pictures 5 s, then a calm start far away from the last scene. A chapter that can be removed without anyone noticing is removed.
+
+### What films six and seven add (R6 report, 22 min; R7 journey, 14 min)
+Two more forms, so four in all. **Report:** a real event, day by day. **Journey:** "you" go through one place, each stop a chapter.
+| | explaining (R1-R4) | essay (R5) | report (R6) | journey (R7) |
+|---|---|---|---|---|
+| words a second with pauses | 2.0-2.1 | 2.5 | 2.5 | 2.3 |
+| words a sentence | 10 | 10 | 8.5 | 10 |
+| middle pause | .6 | .62 | .5 | .64 |
+| middle shot | 3.5-3.8 s | 2.9 s | 3.9 s | 3.6 s |
+| nearly still | - | - | 27% | 12% |
+| opening | danger | joke | whole story in 30 s | "you know nothing" |
+
+- Now seen in all three later films: honest doubt is said aloud, and it is placed at the point of highest trust, not in a footnote.
+- **Vocabulary first** (R6): 3-4 simple things (who acts, task, goal, place), each shown alone once and named; from then on they are only combined. The way to stay clear over 20 minutes.
+- **Trap before crime:** show the rule that makes the wrong act sensible, then the act.
+- **Answer the objection where it arises,** in 30 s, in another place and light, then go back.
+- **Quotes have one frame** (same picture, letter by letter, "direct quote" above, name below). Invented speech never stands in it; if we need it for something imagined, it says so.
+- **A fork** (R7): two explanations = two roads with the same start. Second time the shared part takes a third of the time.
+- **Slow the best second down:** 35 s for one flash of lightning, in five pictures.
+- **Ear first:** pause, sound, only then its cause. The voice may be silent 4-8 s if something is to be heard.
+- **Rest every 90-120 s** in films over 10 minutes: a bright place, a parable, a joke.
+- One long case first, many short ones after it.
+Tables: `library/scripts/r6.md`, `library/scripts/r7.md`.

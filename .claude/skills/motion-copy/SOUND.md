@@ -6,3 +6,5 @@
 - Not measurable from a finished mix: which instruments, which effects were used for what. Describe only what is clearly heard; do not copy a melody.
 In the engine: automatic sounds follow entrances, waves and joins; `sound:[{kind,at}]` on a scene adds one; `quiet` takes one away; the user's own music goes in `music/`.
 - Second film (R5): again no silence over .3 s in the story. The music lies lower (12 dB under the voice) and the hits are denser (33 a minute, 41% of the cuts against 27% by chance): a quick essay with jokes carries more effects than an explanation.
+- R6 (report): music 9 dB under the voice, 22 hits a minute, 24% of the cuts have one (chance 19%). R7 (journey): only 6 dB under, 12 hits a minute, 15% (chance 10%): music carries the journey, effects are rare and large. Silences over .3 s: none in the story of R6; R7 has one of .54 s right before the great strike (182 s) and one at the end of a part. **So one real silence in a film, before its loudest moment.**
+- In numbers for ours: report -9 dB, journey -6 dB, explanation -7 dB, essay -12 dB.

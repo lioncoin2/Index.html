@@ -63,3 +63,29 @@ Common fields: `w` (radius 100 of the drawing = w/2), `color`, `sick` 0-1 or `si
 | Newspaper, phone | paper with torn edges; screen with light | photo starts to live | screen gets dark | picture + `window` |
 
 **Same thing, other film** (volcano, money, sleep): keep the construction: a simple round or square body, 3-5 tones, one part that never stops, one colour that means "bad", one way to multiply. Write the new thing into a family file in `engine/src/things/` (agent `object-maker`) if it is simple and returns often; order it as a picture if it is a character or a place.
+
+## From R6 and R7 (`engine/src/things/voyage.tsx`, `machines.tsx`; example/sun-journey, example/germ-secret)
+Whole pictures want `x:640,y:360,w:200`. All else is drawn 1:1 at `w` 200.
+| thing | built from | always moves | fields |
+|---|---|---|---|
+| **flow** | noise pushed by noise, read as lines through a ring of colours | folds wander | ramp opal deep lava acid gold sky or a list; size of a fold, speed, gain (.7 soft - 1.5 many lines), edgeKeys [[t,yl,yr]], bubbles, stars, rise. About .1 s a frame at 1080p |
+| **bokeh** | soft discs | rise | n, vy, color2 |
+| **pod** | our own explorer: round pod, window, face of light, side engines | rocks, looks | tail, hotAt hotEnd (trail of balls), fat, look |
+| **storm** | pillars of light, bolts, torn clouds, cloud walls | everything | strikes [[t,x,y,length,degrees,width]], planes [0 pillars,1 bolts and clouds,2 walls], vy, torn, wall, wallColor |
+| **cloudgate** | rings of cloud round a hole, wind streaks, curls | wind, breath | hole, colors near to far, sky [top,bottom,floor], band, streaks (a number), winds [colours], windN, mass |
+| **cutball** | ball with an open side, rings, moons | moons, glow | shells [[colour,share]], inner, core, ramp (marble inside), rings, moons, sign signAt, openAt |
+| **strata** | quarter of a ball, very near | slow turn | mid, shells [[radius,colour,flat dash lumps glow]], names, way, here hereAt, drift |
+| **soundwave** | button, line, wave | writes itself | at, d, shape crack or wall, long, n |
+| **crystals** | prisms over cut stones, pale haze | glints | n, m, haze, crackAt |
+| **board** | cards on a wall of circuits | frame light runs | cards [[x,y,w,h,title a|b,open closed done,t,colour]], titleSize |
+| **visor** | helmet from inside, lines on glass | arrows, dust | marks [[x,y,t,name,size]], specks, color2; last in the list |
+| **critter** | our own small figure: one simple body, dark band with two eyes, feet, squares over the head | looks round, hops | v 0-7, color2, look, bits, floor, sickAt; mixed:1 with `spots` |
+| **horde** | critters in rows | each for itself | cols rows gap size (.42), at step, badAt badStep badFrom, frame |
+| **maze** | walls from a seed, plate, disc of light | light on the way | n, seed, iso, go [t0,t1], goodAt, flagAt, glitch, spot |
+| **net** | branches in four mirrored corners | light runs | n, at, d, holeAt holeR, hot, seed |
+| **store** | six-cornered window, pieces, beams, crowd of dots | crowd | pieces, item page or ring, crowd, badAt badD, beamsAt |
+| **islands** | lying plates on two floors, strings | dots on strings | hitList [[col,row,t]], size, vx vy |
+| **bitfield**, **bitcloud** | squares, full and empty | rise | n, raster, bands; at, d, wide, high |
+| **thought** | two halves of a figure, light branches, words | flicker | text a|b, at, cps, note |
+
+**The same thing for another topic:** maze = any task; store = market, bloodstream, class room; islands = shops, hospitals, countries; critter = germ, coin, voter, cell; strata and cutball = earth, tooth, skin, onion, company; board = any choice.

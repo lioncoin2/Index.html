@@ -249,5 +249,203 @@
   ],
   "for": "cold work at a machine, no other colour than blue and one green light",
   "seen": "r5 153-161 174-192"
+ },
+ "swarm-dark": {
+  "bg": "radial-gradient(ellipse 70% 40% at 50% 78%,#06283f,#020812 60%,#010208)",
+  "ink": "#ffffff",
+  "good": "#18c8a8",
+  "bad": "#ff1d5e",
+  "extra": [
+   "#7a22f0",
+   "#2a6ae8",
+   "#ffb62a"
+  ],
+  "for": "many small actors on an almost black stage, each with its own pool of light",
+  "seen": "r6 398-412 416-432 500-508 590-602 886-906 940-955"
+ },
+ "maze-night": {
+  "bg": "linear-gradient(#02040c,#041a30)",
+  "ink": "#ffffff",
+  "good": "#2ee04a",
+  "bad": "#ff2a4a",
+  "extra": [
+   "#ff0a8a",
+   "#ffb62a",
+   "#0a2a5a"
+  ],
+  "for": "a task, a rule, a goal: thin bright lines on a dark plate",
+  "seen": "r6 145-158 286-300 308-332 606-616 1137-1146"
+ },
+ "data-green": {
+  "bg": "radial-gradient(circle,#063a28,#010a08 75%)",
+  "ink": "#eafff2",
+  "good": "#17e07a",
+  "bad": "#ff1d4a",
+  "extra": [
+   "#8a2ad8",
+   "#ff3aa8",
+   "#0a6a5a"
+  ],
+  "for": "shared store, messages, code; turns into data-red when it goes wrong",
+  "seen": "r6 470-500 510-540 646-658 988-996 1046-1066"
+ },
+ "data-red": {
+  "bg": "radial-gradient(circle,#5a0420,#0a0004 78%)",
+  "ink": "#ffffff",
+  "good": "#ffb62a",
+  "bad": "#ff0a4a",
+  "extra": [
+   "#a80a5a",
+   "#3a0a2a"
+  ],
+  "for": "the same store after the turn; alarm",
+  "seen": "r6 746-756 866-874 1166-1172 1186-1194"
+ },
+ "thought-violet": {
+  "bg": "linear-gradient(#1c1238,#04020a 26%,#020106 70%,#1e1440)",
+  "ink": "#ffffff",
+  "good": "#18c8a8",
+  "bad": "#ff1d5e",
+  "extra": [
+   "#5a2ad8",
+   "#e8d8ff"
+  ],
+  "for": "a quotation or a thought, letter by letter, empty middle",
+  "seen": "r6 670-684 764-782 796-806 876-886"
+ },
+ "net-cyan": {
+  "bg": "radial-gradient(circle,#04304a,#01040c 80%)",
+  "ink": "#e8faff",
+  "good": "#7dffb0",
+  "bad": "#e01a90",
+  "extra": [
+   "#12a8d8",
+   "#0a4a7a"
+  ],
+  "for": "something grows by itself: nerves, roots, a network",
+  "seen": "r6 55-62 126-138"
+ },
+ "isles-blue": {
+  "bg": "linear-gradient(#01020a,#03101c)",
+  "ink": "#ffffff",
+  "good": "#4ae0e8",
+  "bad": "#f00a58",
+  "extra": [
+   "#2a6ae0",
+   "#a8d0ff"
+  ],
+  "for": "many places linked by cables, seen from above; hit ones turn bright and red-rimmed",
+  "seen": "r6 836-846 1036-1044 1074-1086 1156-1164"
+ },
+ "teal-surface": {
+  "bg": "linear-gradient(#0a0430 0,#2a1a8a 22%,#7af0e8 30%,#12c8c0 60%,#4ae86a)",
+  "ink": "#ffffff",
+  "good": "#7dffb0",
+  "bad": "#ff2a8a",
+  "extra": [
+   "#0a2a7a",
+   "#e8fffa"
+  ],
+  "for": "first sight of a strange place: bright, wide, tiny traveller",
+  "seen": "r7 36-46 58-67 70-88 100-106"
+ },
+ "storm-violet": {
+  "bg": "linear-gradient(#0a0838,#120848 50%,#08041c)",
+  "ink": "#e8f8ff",
+  "good": "#9ff4ff",
+  "bad": "#ff2a78",
+  "extra": [
+   "#5a18c8",
+   "#1c1cd8",
+   "#c81a98"
+  ],
+  "for": "weather, noise, force: torn clouds, bolts, pillars of light",
+  "seen": "r7 110-124 140-148 158-164 188-206 208-223 238-244"
+ },
+ "chart-black": {
+  "bg": "linear-gradient(#01010a,#02021a 60%,#0a0648)",
+  "ink": "#ffffff",
+  "good": "#4ae8d8",
+  "bad": "#ff8a1c",
+  "extra": [
+   "#ffd23a",
+   "#5a2ad8"
+  ],
+  "for": "the map of the film: cut ball, layers, field lines; fine grid at the lower edge",
+  "seen": "r7 263-280 490-496 502-514 538-572 592-598 706-712"
+ },
+ "fire-haze": {
+  "bg": "radial-gradient(circle at 40% 40%,#ff7a0a,#d81414 55%,#7a0a3a)",
+  "ink": "#fff2b0",
+  "good": "#ffd23a",
+  "bad": "#5a0a4a",
+  "extra": [
+   "#ff4a0a",
+   "#ffb62a"
+  ],
+  "for": "hot and soft, no edge anywhere, traveller as two dots",
+  "seen": "r7 392-412 416-430 616-622 734-742"
+ },
+ "honey": {
+  "bg": "linear-gradient(#ffb01a,#ffe04a 60%,#fff2a0)",
+  "ink": "#7a2a0a",
+  "good": "#4ae8d8",
+  "bad": "#e83a1a",
+  "extra": [
+   "#ff8a1c",
+   "#fffbe0"
+  ],
+  "for": "hot, bright, lonely",
+  "seen": "r7 442-452 460-478"
+ },
+ "white-ice": {
+  "bg": "linear-gradient(#ffffff,#eafff8 50%,#f4f0ff)",
+  "ink": "#2a1a8a",
+  "good": "#8af0e8",
+  "bad": "#ff5ac8",
+  "extra": [
+   "#fff48a",
+   "#c8b0ff",
+   "#5a2ad8"
+  ],
+  "for": "the wonder in the middle of a dark film: nearly white, pastel splinters, violet edges",
+  "seen": "r7 482-489 496-501 514-536 574-590"
+ },
+ "acid-dust": {
+  "bg": "linear-gradient(200deg,#2f6a10,#6ab81a 70%,#8ae02a)",
+  "ink": "#ffffff",
+  "good": "#4af0b0",
+  "bad": "#ff8a1c",
+  "extra": [
+   "#fff48a",
+   "#2a7a1a"
+  ],
+  "for": "fine dust in light, large soft discs",
+  "seen": "r7 626-645 656-669"
+ },
+ "marble": {
+  "bg": "#1a2a9a",
+  "ink": "#ffffff",
+  "good": "#9ff0ff",
+  "bad": "#ff0a8a",
+  "extra": [
+   "#ff8a3a",
+   "#ffb0d8",
+   "#0a1a6a"
+  ],
+  "for": "things that become one: endless folds of every colour",
+  "seen": "r7 670-676 692-704 712-734"
+ },
+ "console": {
+  "bg": "linear-gradient(#0a8a84,#04106a 50%,#040660)",
+  "ink": "#ffffff",
+  "good": "#1ae8a0",
+  "bad": "#ff2a8a",
+  "extra": [
+   "#c810d8",
+   "#22c8d8"
+  ],
+  "for": "choice between roads, state of the journey",
+  "seen": "r7 280-285 598-608 741-747"
  }
 }

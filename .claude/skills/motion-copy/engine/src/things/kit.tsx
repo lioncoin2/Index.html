@@ -1,5 +1,5 @@
 /** Tools for drawing things. Flat shapes, 3-5 tones, no outlines, light from top left. Radius about 100, centre 0,0. Own designs. */
-/* Names that every layer already owns, never use them for something else in a thing: type id x y s r o w depth keys in out idle hits blur sharpAt filter quiet track spots glow glowSize flip color kind sick sickAt sickD cause role change leaves */
+/* Names that every layer already owns, never use them for something else in a thing: type id x y s r o w depth keys in out idle hits blur sharpAt filter quiet track spots glow glowSize flip color kind sick sickAt sickD cause role change leaves layers items sweep */
 import React from 'react';
 import {random} from 'remotion';
 export const hex=(c:string)=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16));

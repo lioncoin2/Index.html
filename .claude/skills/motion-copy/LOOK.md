@@ -26,3 +26,19 @@ Box, straight corners, 1 px lighter border, white bold round-ish type, 1-3 words
 
 ## Style line for every ordered picture (word for word, only the world changes)
 `Flat vector illustration for a 2D animated explainer, no outlines, volume from 3-5 flat tones of the same colour, darker crescent lower right, lighter area upper left, one small highlight, shadows shift toward deep violet, highlights toward cream, rounded simple shapes, saturated accents on a dark [WORLD COLOURS] palette, soft glow only on [WHAT GLOWS]. Original design, not resembling any existing character, logo or channel.`
+
+## What R6 and R7 add (1080p; `library/look/r6.json`, `r7.json`)
+| | R1-R4 | R5 | R6 report | R7 journey |
+|---|---|---|---|---|
+| middle light of a second | 6-38 | - | 13 | 35 |
+| middle richness of colour | 31-39 | 52 | 18 (few, burning spots on black) | 38 |
+| light seconds | 3-23% | 27% | 7% | 43% |
+- **Darkness is a choice per form.** Report: black stage, colour only in the figures and lines. Journey: every stop its own full-screen colour, dark and light in turn.
+- **No colour world twice in a journey** unless the place is the same. Order in R7: black, turquoise, blue-violet, violet with bolts, black map, red-orange, honey, white, green dust, marble. The jump is always in hue AND light.
+- **White is a climax**: 50 s of nearly white in the middle of a dark film.
+- **Marble** (endless folds of all colours, `flow`) = things that become one; soft red-orange blobs without an edge (`flow`, low gain) = hot and thick.
+- **Glow with a body** (R6): figure = one simple outline, gradient from its colour to a second one (teal to lime, violet to magenta), a pool of its own colour under it. The floor light says where it stands; no other ground.
+- **Thin line on dark plate** (maze, board, net): line 3-5 px, bright, slight glow; the plate has a visible edge.
+- Small squares, full and empty, that rise = machine air. Always the same size family, never round.
+- Readouts stand in one corner, two or three short lines, in a colour of the world.
+- R6 paints the enemy in magenta-red `#ff1d5e`, calm in teal, the store in green; R7 has no enemy, so red only means hot.

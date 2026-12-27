@@ -121,3 +121,23 @@ Tracks (`library/tracks/r5.json`): `r5.person-floats.body` 4.4 s, body hangs in 
 | Statue (G) | cloud of dust hides it 2 s, out of it comes the good version | `clouds`, two pictures |
 
 **How this film is drawn (seen at 1080p)**: no outlines; every part has one soft gradient from its own colour into the colour of the room (legs fade into violet, hands into red), that is what makes a flat figure sit in the light. One rim or cheek takes the colour of the lamp. Eyes are large, white and never empty: a cut-out shine, looking at the thing. Hands have four fingers, thick and round. Near sheets are plain dark and a little blurred, far ones have a drawing on them. Gradients are smooth, edges sharp, no texture except in the picture inside the picture.
+
+## From R6 and R7 (1080p; times read from strips of 10-30 frames a second, not tracked: all G)
+| move | how it goes | engine |
+|---|---|---|
+| Bolt | grows in .13 s from the root, arms at the same time; stands .55 with small flicker, goes in .25; the next one before the last is gone: 2-3 stand at once; the light behind jumps with it | `storm` strikes |
+| Bolt in slow time | the same root again every .5 s, each time 40-50 px longer, whole scene 6 s | `storm`, twelve strikes at one x y |
+| Fall into marble | small figures over haze; the border rises 500 px in 3 s and tilts; hard cut into the deep; figures shoot in .45 s from the top edge to their place, then brake; behind them a trail of balls that goes from white-cyan over yellow to pink in 1.5 s and stays behind when they slow down | `flow` edgeKeys, `pod` hotAt hotEnd fat |
+| Folds of marble | never stop, never repeat: 1.4-1.7 folds pass a point in a second near the border, .4 as background of a title | `flow` speed |
+| Way on the map | dots run inwards at even speed for 7 s, ring closes round the end, words "we are here" beside it; the map itself turns .7 degrees a second | `strata` way here drift |
+| Map becomes ball | near quarter shrinks to .42 in .85 s (in) and fades while the whole ball comes from 1.9 to 1 (out) | `strata` keys, `cutball` keys |
+| Card opens, camera goes in | stands 1.9 s, then x3.1 in .55 s (in) into the open card, cut, its title fills the picture and grows 10% in 3 s | `board`, camera keys |
+| Found through the glass | ring closes .45, four arrows step outwards 12 px in turn, name plate opens wide .35, letters after it | `visor` marks |
+| Wave of sound | one line; wave writes itself from the left, as fast as the sound; short bang = high then long tail, endless bang = equally high | `soundwave` |
+| One becomes many | one figure alone 3 s; camera back x.6 in 1 s while the others drop in .1 apart, near ones cut by the edge; a cloud of squares rises between them and spreads in 4 s | camera keys, `critter` in, `bitcloud` |
+| Army | camera back all the time at even speed; the turn to red runs outwards from one figure, .16 s for each place | `horde` badAt badStep |
+| Way through a maze | red and torn for .8 s, squares fall off; turns green as the light starts; light runs without stopping, corners sharp, 2.4 s for the whole way; flag waves last | `maze` goodAt go flagAt |
+| Net grows | from four knots outwards, each generation .35 s after the last, camera back at the same time; hole opens in the middle .5 s, then the eye | `net` at d holeAt |
+| Store turns | single things turn first, one every .5 s; then frame, beams, crowd, all within .6 s | `store` badAt badD |
+| Thought | halves slide apart .5, light branches jump out .2, letters 20 a second, everything else is still | `thought` |
+| Place is hit | flickers three times in .4 s, turns bright, ragged red edge pops, squares rise, name comes .4 s later | `islands` hitList, `label` |

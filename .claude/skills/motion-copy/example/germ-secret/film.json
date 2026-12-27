@@ -1,0 +1,841 @@
+{
+ "title": "سر الجراثيم",
+ "lines": [],
+ "pictures": {},
+ "rigs": {},
+ "scenes": [
+  {
+   "id": "a",
+   "lines": [],
+   "sec": 11.5,
+   "why": "one small figure wakes, then we see how many they are, then their secret flies between them",
+   "bg": "#010104",
+   "camera": [
+    {
+     "t": 0,
+     "x": 640,
+     "y": 378,
+     "s": 2.05
+    },
+    {
+     "t": 3.3,
+     "x": 640,
+     "y": 384,
+     "s": 1.9,
+     "e": "lin"
+    },
+    {
+     "t": 5.6,
+     "x": 640,
+     "y": 384,
+     "s": 1.62,
+     "e": "lin"
+    },
+    {
+     "t": 8,
+     "x": 640,
+     "y": 366,
+     "s": 1.12,
+     "e": "io"
+    },
+    {
+     "t": 11.5,
+     "x": 640,
+     "y": 350,
+     "s": 1.0,
+     "e": "lin"
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "critter",
+     "idle": 0,
+     "id": "k1",
+     "x": 462,
+     "y": 262,
+     "w": 101,
+     "v": 3,
+     "color": "#a02cff",
+     "color2": "#4a10d0",
+     "light": "#06418a",
+     "role": "k1",
+     "in": {
+      "type": "fade",
+      "at": 3.6,
+      "d": 0.5
+     },
+     "look": [
+      0.5,
+      0.1
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "critter",
+     "idle": 0,
+     "id": "k2",
+     "x": 802,
+     "y": 248,
+     "w": 91,
+     "v": 1,
+     "color": "#ff2a86",
+     "color2": "#7a1ca0",
+     "light": "#06418a",
+     "role": "k2",
+     "in": {
+      "type": "fade",
+      "at": 3.7,
+      "d": 0.5
+     },
+     "look": [
+      0,
+      0.4
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "critter",
+     "idle": 0,
+     "id": "k6",
+     "x": 290,
+     "y": 300,
+     "w": 76,
+     "v": 0,
+     "color": "#26e0a0",
+     "color2": "#9af04a",
+     "light": "#06418a",
+     "role": "k6",
+     "in": {
+      "type": "fade",
+      "at": 5.6,
+      "d": 0.5
+     }
+    },
+    {
+     "type": "object",
+     "kind": "critter",
+     "idle": 0,
+     "id": "k7",
+     "x": 1010,
+     "y": 322,
+     "w": 114,
+     "v": 7,
+     "color": "#5a2cff",
+     "color2": "#b41ce8",
+     "light": "#06418a",
+     "role": "k7",
+     "in": {
+      "type": "fade",
+      "at": 5.5,
+      "d": 0.5
+     },
+     "look": [
+      0.7,
+      -0.2
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "critter",
+     "idle": 0,
+     "id": "hero",
+     "x": 640,
+     "y": 362,
+     "w": 128,
+     "v": 0,
+     "color": "#12b8a8",
+     "color2": "#b4f04a",
+     "light": "#06418a",
+     "role": "hero",
+     "keys": [
+      {
+       "t": 0,
+       "y": 372,
+       "r": 5
+      },
+      {
+       "t": 0.7,
+       "y": 364,
+       "r": 0
+      },
+      {
+       "t": 1.4,
+       "y": 366,
+       "r": 0
+      }
+     ],
+     "look": [
+      0,
+      0.1
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "critter",
+     "idle": 0,
+     "id": "k3",
+     "x": 408,
+     "y": 430,
+     "w": 133,
+     "v": 5,
+     "color": "#7a1cff",
+     "color2": "#c42cff",
+     "light": "#06418a",
+     "role": "k3",
+     "in": {
+      "type": "fade",
+      "at": 3.6,
+      "d": 0.5
+     },
+     "look": [
+      0.4,
+      0.2
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "critter",
+     "idle": 0,
+     "id": "k4",
+     "x": 858,
+     "y": 428,
+     "w": 128,
+     "v": 1,
+     "color": "#ff2070",
+     "color2": "#a01c9c",
+     "light": "#06418a",
+     "role": "k4",
+     "in": {
+      "type": "fade",
+      "at": 3.8,
+      "d": 0.5
+     },
+     "look": [
+      0.6,
+      0.5
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "critter",
+     "idle": 0,
+     "id": "k5",
+     "x": 236,
+     "y": 560,
+     "w": 124,
+     "v": 1,
+     "color": "#ff2070",
+     "color2": "#a01c9c",
+     "light": "#06418a",
+     "role": "k5",
+     "in": {
+      "type": "fade",
+      "at": 5.7,
+      "d": 0.5
+     },
+     "look": [
+      0.3,
+      0.2
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "critter",
+     "idle": 0,
+     "id": "k8",
+     "x": 1112,
+     "y": 500,
+     "w": 138,
+     "v": 4,
+     "color": "#2a7cff",
+     "color2": "#4a2cf0",
+     "light": "#06418a",
+     "role": "k8",
+     "in": {
+      "type": "fade",
+      "at": 5.8,
+      "d": 0.5
+     },
+     "look": [
+      -0.9,
+      0
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "critter",
+     "idle": 0,
+     "id": "k9",
+     "x": 610,
+     "y": 604,
+     "w": 143,
+     "v": 2,
+     "color": "#ff2060",
+     "color2": "#a81ca0",
+     "light": "#06418a",
+     "role": "k9",
+     "in": {
+      "type": "fade",
+      "at": 5.6,
+      "d": 0.5
+     },
+     "look": [
+      0.7,
+      0.4
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "critter",
+     "idle": 0,
+     "id": "k10",
+     "x": 920,
+     "y": 596,
+     "w": 176,
+     "v": 5,
+     "color": "#6a14f0",
+     "color2": "#d01cf0",
+     "light": "#06418a",
+     "role": "k10",
+     "in": {
+      "type": "fade",
+      "at": 5.7,
+      "d": 0.5
+     },
+     "look": [
+      0.8,
+      0
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "bitcloud",
+     "idle": 0,
+     "id": "secret",
+     "x": 640,
+     "y": 330,
+     "w": 200,
+     "at": 6.9,
+     "d": 4,
+     "n": 640,
+     "cause": "inside: they talk"
+    }
+   ],
+   "world": "swarm-dark",
+   "recipe": "one-becomes-many"
+  },
+  {
+   "id": "f",
+   "lines": [],
+   "sec": 6,
+   "why": "thousands of small connections, and in the middle something opens its eyes",
+   "bg": "radial-gradient(ellipse at 50% 50%,#03263e,#010a14 60%,#010308)",
+   "camera": [
+    {
+     "t": 0,
+     "s": 1
+    },
+    {
+     "t": 6,
+     "s": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "net",
+     "idle": 0,
+     "id": "net",
+     "x": 640,
+     "y": 360,
+     "w": 600,
+     "n": 7,
+     "fade": 300,
+     "color": "#12b8d8",
+     "keys": [
+      {
+       "t": 0,
+       "s": 1.9
+      },
+      {
+       "t": 1.4,
+       "s": 1.12,
+       "e": "out"
+      },
+      {
+       "t": 6,
+       "s": 0.98,
+       "e": "lin"
+      }
+     ],
+     "at": -3,
+     "d": 3.6,
+     "holeAt": 2.6,
+     "holeR": 30
+    },
+    {
+     "type": "object",
+     "kind": "critter",
+     "idle": 0,
+     "id": "born",
+     "x": 640,
+     "y": 362,
+     "w": 96,
+     "v": 0,
+     "color": "#9a3cff",
+     "color2": "#4a10c0",
+     "floor": 0,
+     "bits": 0,
+     "feet": 0,
+     "keys": [
+      {
+       "t": 0,
+       "s": 0,
+       "o": 1
+      },
+      {
+       "t": 3.05,
+       "s": 0
+      },
+      {
+       "t": 3.45,
+       "s": 1.1,
+       "e": "out"
+      },
+      {
+       "t": 3.7,
+       "s": 1
+      }
+     ],
+     "look": [
+      0,
+      0
+     ]
+    }
+   ],
+   "world": "net-cyan",
+   "recipe": "net-opens-an-eye"
+  },
+  {
+   "id": "b",
+   "lines": [],
+   "sec": 3.4,
+   "why": "the way out is found: red becomes green",
+   "bg": "linear-gradient(#010206,#02101c 60%,#052a4a)",
+   "camera": [
+    {
+     "t": 0,
+     "s": 1
+    },
+    {
+     "t": 3.4,
+     "s": 1.03,
+     "e": "lin"
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "maze",
+     "idle": 0,
+     "id": "way",
+     "x": 640,
+     "y": 410,
+     "w": 820,
+     "n": 11,
+     "seed": "w3",
+     "color": "#ff1c44",
+     "go": [
+      0.05,
+      3.05
+     ],
+     "goodAt": 0.75,
+     "flagAt": 0.95,
+     "glitch": 1,
+     "plateColor": "#0c3864",
+     "spot": [
+      -14,
+      -22,
+      104,
+      56,
+      "#ff0a90"
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "critter",
+     "idle": 0,
+     "id": "hero",
+     "x": 676,
+     "y": 96,
+     "w": 86,
+     "v": 0,
+     "color": "#9a3cff",
+     "color2": "#4a10c0",
+     "look": [
+      -0.2,
+      1
+     ],
+     "floor": 0,
+     "feet": 0,
+     "bits": 0
+    }
+   ],
+   "world": "maze-night",
+   "recipe": "task-as-maze"
+  },
+  {
+   "id": "g",
+   "lines": [],
+   "sec": 7,
+   "why": "all of them turn, one after the other, from one single place",
+   "bg": "#020614",
+   "camera": [
+    {
+     "t": 0,
+     "s": 1.5
+    },
+    {
+     "t": 4,
+     "s": 0.8,
+     "e": "lin"
+    },
+    {
+     "t": 7,
+     "s": 0.74,
+     "e": "lin"
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "horde",
+     "idle": 0,
+     "id": "army",
+     "x": 640,
+     "y": 360,
+     "w": 200,
+     "cols": 33,
+     "rows": 17,
+     "gap": [
+      78,
+      76
+     ],
+     "size": 0.37,
+     "at": -3,
+     "step": 0.1,
+     "badAt": 3.2,
+     "badStep": 0.16,
+     "badFrom": [
+      10,
+      6
+     ]
+    }
+   ],
+   "world": "swarm-dark",
+   "recipe": "all-of-them-turn"
+  },
+  {
+   "id": "d",
+   "lines": [],
+   "sec": 6,
+   "why": "what it thinks, in its own words",
+   "bg": "linear-gradient(#1c1238,#04020a 26%,#020106 70%,#1e1440)",
+   "camera": [
+    {
+     "t": 0,
+     "s": 1
+    },
+    {
+     "t": 6,
+     "s": 1.02,
+     "e": "lin"
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "bitfield",
+     "idle": 0,
+     "x": 640,
+     "y": 360,
+     "w": 200,
+     "id": "ras",
+     "depth": 0,
+     "color": "#6a24c8",
+     "light": 0,
+     "n": 1,
+     "raster": 0,
+     "bands": 1,
+     "mid": [
+      640,
+      360
+     ],
+     "role": "air of d"
+    },
+    {
+     "type": "object",
+     "kind": "thought",
+     "idle": 0,
+     "x": 640,
+     "y": 360,
+     "w": 200,
+     "id": "mind",
+     "at": 0,
+     "text": "إذا كل وحدة بينا|تنطي سرها لجارتها|محد يكدر علينا",
+     "cps": 20,
+     "color": "#ff1c6c",
+     "color2": "#5a1ab8",
+     "note": "كلام متخيل، مو اقتباس"
+    }
+   ],
+   "world": "thought-violet",
+   "recipe": "thought-between-halves"
+  },
+  {
+   "id": "c",
+   "lines": [],
+   "sec": 8.5,
+   "why": "the store all of them use, one poisoned piece after the other",
+   "bg": "#010403",
+   "camera": [
+    {
+     "t": 0,
+     "x": 640,
+     "y": 360,
+     "s": 1.0
+    },
+    {
+     "t": 8.5,
+     "x": 640,
+     "y": 360,
+     "s": 1.12,
+     "e": "lin"
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "bitfield",
+     "idle": 0,
+     "x": 640,
+     "y": 360,
+     "w": 200,
+     "id": "air",
+     "depth": 0,
+     "color": "#0b6a48",
+     "light": 0.3,
+     "n": 40,
+     "role": "air of c"
+    },
+    {
+     "type": "object",
+     "kind": "store",
+     "idle": 0,
+     "id": "pool",
+     "x": 640,
+     "y": 372,
+     "w": 820,
+     "color": "#17e07a",
+     "pieces": 92,
+     "crowd": 2600,
+     "at": -3,
+     "item": "ring",
+     "badAt": 0.9,
+     "badD": 5.2,
+     "cause": "inside: poisoned rings are laid in"
+    }
+   ],
+   "world": "data-green",
+   "recipe": "store-turns-red"
+  },
+  {
+   "id": "e",
+   "lines": [],
+   "sec": 4.8,
+   "why": "it is not one place: one hospital after the other",
+   "bg": "linear-gradient(#010208,#020814 60%,#03201c)",
+   "camera": [
+    {
+     "t": 0,
+     "x": 640,
+     "y": 360,
+     "s": 1
+    },
+    {
+     "t": 4.8,
+     "x": 660,
+     "y": 352,
+     "s": 1.0,
+     "e": "lin"
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "islands",
+     "idle": 0,
+     "x": 640,
+     "y": 360,
+     "w": 200,
+     "id": "map",
+     "color": "#2f6fe8",
+     "size": 226,
+     "vx": -9,
+     "vy": 6,
+     "hitList": [
+      [
+       -2,
+       0,
+       1.4
+      ],
+      [
+       0,
+       1,
+       -1
+      ],
+      [
+       1,
+       0,
+       0.2
+      ],
+      [
+       1,
+       -1,
+       -1
+      ],
+      [
+       0,
+       -1,
+       0.7
+      ],
+      [
+       1,
+       1,
+       2.9
+      ]
+     ]
+    },
+    {
+     "type": "label",
+     "id": "n1",
+     "x": 400,
+     "y": 470,
+     "text": "مستشفى المدينة",
+     "size": 34,
+     "color": "#e8104a",
+     "border": "none",
+     "idle": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 400,
+       "y": 470
+      },
+      {
+       "t": 4.8,
+       "x": 357,
+       "y": 499,
+       "e": "lin"
+      }
+     ],
+     "in": {
+      "type": "wide",
+      "at": 0.1,
+      "d": 0.3
+     }
+    },
+    {
+     "type": "label",
+     "id": "n2",
+     "x": 880,
+     "y": 240,
+     "text": "قسم الأطفال",
+     "size": 34,
+     "color": "#e8104a",
+     "border": "none",
+     "idle": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 880,
+       "y": 240
+      },
+      {
+       "t": 4.8,
+       "x": 837,
+       "y": 269,
+       "e": "lin"
+      }
+     ],
+     "in": {
+      "type": "wide",
+      "at": 0.75,
+      "d": 0.3
+     }
+    },
+    {
+     "type": "label",
+     "id": "n3",
+     "x": 230,
+     "y": 118,
+     "text": "العيادة القديمة",
+     "size": 34,
+     "color": "#e8104a",
+     "border": "none",
+     "idle": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 230,
+       "y": 118
+      },
+      {
+       "t": 4.8,
+       "x": 187,
+       "y": 147,
+       "e": "lin"
+      }
+     ],
+     "in": {
+      "type": "wide",
+      "at": 1.5,
+      "d": 0.3
+     }
+    },
+    {
+     "type": "label",
+     "id": "n4",
+     "x": 700,
+     "y": 640,
+     "text": "غرفة العمليات",
+     "size": 34,
+     "color": "#e8104a",
+     "border": "none",
+     "idle": 0,
+     "keys": [
+      {
+       "t": 0,
+       "x": 700,
+       "y": 640
+      },
+      {
+       "t": 4.8,
+       "x": 657,
+       "y": 669,
+       "e": "lin"
+      }
+     ],
+     "in": {
+      "type": "wide",
+      "at": 3.0,
+      "d": 0.3
+     }
+    }
+   ],
+   "world": "isles-blue",
+   "recipe": "places-hit-one-by-one"
+  }
+ ]
+}
