@@ -46,7 +46,7 @@ export const streakBump = () => once('streakBump', () => tex(256, 512, (u, v) =>
 
 export function bg(kind) { // radial gradient background
   const c = document.createElement('canvas'); c.width = 360; c.height = 318; const g = c.getContext('2d');
-  const G = { red: ['#9b3628', '#7c2519', '#350b07'], blue: ['#2479b3', '#155c94', '#072a4c'] }[kind] || kind;
+  const G = { red: ['#9b3628', '#7c2519', '#3f100a'], blue: ['#2479b3', '#155c94', '#0a3259'] }[kind] || kind;
   const r = g.createRadialGradient(205, 125, 10, 190, 140, 265); r.addColorStop(0, G[0]); r.addColorStop(.45, G[1]); r.addColorStop(1, G[2]);
   g.fillStyle = r; g.fillRect(0, 0, 360, 318); const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace; return t;
 }
@@ -85,7 +85,7 @@ export class Crowd {
   done() { this.m.instanceMatrix.needsUpdate = true; }
 }
 export const crumple = () => once('crumple', () => tex(512, 256, (u, v) => { const a = Math.abs(fbm(u * 10, v * 5, 3, 2) - .5) * 2.4, b = noise(u * 20, v * 10, 8); return clamp(.65 * a + .35 * b); }, { srgb: false }));
-export const germs = (n, sc) => new Crowd(new T.CapsuleGeometry(.08, .15, 6, 16), mat({ color: 0x55d238, roughness: .36, emissive: 0x2c7a1c, emissiveIntensity: .35 }), n, sc);
+export const germs = (n, sc) => new Crowd(new T.CapsuleGeometry(.08, .15, 6, 16), mat({ color: 0x68da48, roughness: .36, emissive: 0x3a8626, emissiveIntensity: .35 }), n, sc);
 export const cells = (n, sc) => new Crowd(lumpy(.17, .09, 4.2, 3, 5), mat({ color: 0xdfe9f5, roughness: .42, emissive: 0x7f93b4, emissiveIntensity: .16, bumpMap: crumple(), bumpScale: 3.4 }), n, sc);
 export const pus = (n, sc) => new Crowd(new T.SphereGeometry(.1, 24, 18), mat({ color: 0xf2dfa0, roughness: .38, emissive: 0x6b5a28, emissiveIntensity: .25 }), n, sc);
 
