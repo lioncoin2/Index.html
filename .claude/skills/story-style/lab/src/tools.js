@@ -8,9 +8,9 @@ export function tweezers({ len = 6, w = .22, open = .06, color = 0x75858b, edge 
   g.userData.pose = (p, deg, op = open) => { g.position.copy(p); g.rotation.z = deg * Math.PI / 180; a.rotation.z = op; b.rotation.z = -op; }; return g;
 }
 // crossing point of the edges near the origin, handles along +x
-export function scissors({ len = 4.2, color = 0x7f8d92, glass = 0, ball = false, w = .34, cut = 1.15, th = .07, pivot = true, edge = 0, tipC = 0xc9d0d2 } = {}) {
+export function scissors({ len = 4.2, color = 0x7f8d92, glass = 0, ball = false, w = .34, cut = 1.15, th = .07, pivot = true, edge = 0, tipC = 0xc9d0d2, pivC } = {}) {
   const g = new T.Group(), m = edge ? [steel(color), steel(edge)] : steel(color, glass), sm = steel(tipC);
   const arm = s => { const h = new T.Group(); const o = mesh(blade([[-cut, -.03], [-cut * .97, .05], [-cut * .4, w * .62], [0, w * .6], [cut * .8, w * .42], [len, w * .55], [len, -w * .1], [cut * .8, -w * .1], [0, -w * .32], [-cut * .5, -w * .1]], th), m); o.position.z = s * th * .6; if (s < 0) o.scale.y = -1; h.add(o); if (ball) h.add(mesh(new T.SphereGeometry(ball === true ? .07 : ball, 20, 14), sm, { pos: [-cut, 0, s * th * .6] })); g.add(h); return h; };
-  const a = arm(1), b = arm(-1); if (pivot) g.add(mesh(new T.CylinderGeometry(pivot === true ? .085 : pivot, pivot === true ? .085 : pivot, th * 3.2, 24), steel(edge || 0x59636a), { rot: [Math.PI / 2, 0, 0], pos: [.1, 0, 0] }));
+  const a = arm(1), b = arm(-1); if (pivot) g.add(mesh(new T.CylinderGeometry(pivot === true ? .085 : pivot, pivot === true ? .085 : pivot, th * 3.2, 24), steel(pivC || edge || 0x59636a), { rot: [Math.PI / 2, 0, 0], pos: [.1, 0, 0] }));
   g.userData.pose = (p, deg, open) => { const r = Math.PI / 180, d = deg * r; g.position.set(p.x + Math.cos(d) * cut * .55, p.y + Math.sin(d) * cut * .55, p.z); g.rotation.z = d; a.rotation.z = -open * r; b.rotation.z = open * r; }; return g;
 }

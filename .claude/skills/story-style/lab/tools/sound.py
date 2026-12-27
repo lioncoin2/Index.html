@@ -57,7 +57,7 @@ def germs(d=4., rate=9, seed=4, **o): return norm(grains(d, rate, lambda r: swee
 def cells(d=3., rate=9, seed=6, **o): return norm(grains(d, rate, lambda r: sweep(240 + 120 * r.rand(), 90, .2, .6) * env(.2, .08, .12), seed))
 def sizzle(d=3., **o): return norm(band(noise(d), 3000, 10000) * .3 * env(d, .4, .8) + grains(d, 60, lambda r: band(noise(.02), 2500, 9000) * env(.02, .001, .018), 9) * env(d, .4, .8))
 def water(d=5., fade=.15, **o):
-    x = band(noise(d), 500, 4200) * .3 + band(noise(d), 120, 500) * .5 + .5 * grains(d, 170, lambda r: sweep(700 + 1500 * r.rand(), 1600 + 2400 * r.rand(), .018) * env(.018, .002, .015), 8); return norm(x * env(d, fade, fade, 1))
+    x = band(noise(d), 500, 4200) * .3 + band(noise(d), 120, 500) * .5 + o.get('drops', .1) * grains(d, 170, lambda r: sweep(700 + 1500 * r.rand(), 1600 + 2400 * r.rand(), .018) * env(.018, .002, .015), 8); return norm(x * env(d, fade, fade, 1))
 def drip(**o): return norm(sweep(620, 1700, .06, .5) * env(.06, .002, .055))
 def chime(notes=(880, 1318.5, 1760), **o):
     x = np.zeros(int(1.6 * SR))
@@ -153,6 +153,9 @@ def build(c):
     on = np.zeros(n)
     for a1, z1 in c.get('sub', [[6, 18]]): on = np.maximum(on, np.clip((t - a1) / .5 + .5, 0, 1) * np.clip((z1 - t) / .5 + .5, 0, 1))
     X = np.fft.rfft(y); f = np.fft.rfftfreq(n, 1 / SR) + 1e-6; low = np.fft.irfft(X / (1 + (f / 97) ** 30), n); y = y - low * (1 - on)
+    for a1, z1, hz, v in c.get('hold', []):  # one held low note [from, to, Hz, loudness against the whole film]: the references keep one note under the quiet half and across the loop
+        for w in ((0, dur) if z1 > dur else (0,)): y = y + v * 2 ** .5 * np.sqrt((y ** 2).mean()) * np.sin(2 * np.pi * hz * t) * np.clip((t + w - a1) / .12, 0, 1) * np.clip((z1 - t - w) / .25, 0, 1)
+    for a1, z1, lo, hi, db in c.get('last', []): y = y + np.clip((t - a1) / .16 + .5, 0, 1) * np.clip((z1 - t) / .16 + .5, 0, 1) * (10 ** (db / 20) - 1) * band(y, lo, hi, .12)  # like bands, after the tiles
     k = c.get('even', .45)  # quiet moments come up, loud ones go down a little: the references breathe over 8 to 10 dB only
     s = np.cumsum(np.concatenate([[0], y[-4410:], y, y[:4410]]) ** 2); e = np.sqrt((s[8820:8820 + n] - s[:n]) / 8820) + 1e-4; q = (e / np.median(e)) ** -k; y = y * np.clip(q, .5, 2) * np.where((t > a) & (t < z), np.minimum(1, 1 / q), 1)
     rd = c.get('ride')  # one dB value per second, from tiles.py: the last hand on the fader, so loud and quiet seconds lie where they do in the reference
