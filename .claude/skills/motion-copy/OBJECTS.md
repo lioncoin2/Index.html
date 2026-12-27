@@ -46,6 +46,13 @@ Common fields: `w` (radius 100 of the drawing = w/2), `color`, `sick` 0-1 or `si
 | **calendar** | sheet with rings | one sheet each `d` seconds | - | year, from, to, at, d, ar:1 |
 | **shield** | bands of light over the globe | grows from the top to both sides | - | at; same x y w as the globe |
 | **bubble** | glass dome, shine, sparks | pops, breathes | - | at |
+| **braid** | two glowing lines from one point, field between them, figures at their ends, star where they meet | lines run on, fields fill, shapes swim in them | field changes colour when the other line is ahead | x y = first point, `w` 200; step [dx,dy,dy2..], go, go2 (second line on its own clock), fills, heads [svg,svg], headsOut, names [[text,colour,dx,dy,in,out]], axis [w,h], thick, marks 1, flash |
+| **flash** | four-pointed star, warm glow, rose beams up left, green beams down | beams breathe | stays | at, beam; put it BEHIND the thing that shines |
+| **swamp** | flat sky bands, wide flat mud plates, green arms with rolled tips, bubbles | arms sway and grow, bubbles rise | everything turns acid green at litAt | `x:640,y:360,w:200`; planes [0 sky,1 mud,2 arms] in three layers, the sinking thing between 0 and 1; arms [[x,y,length,width,side]], line, bubbles |
+| **islet** | hospital, trees, treehouse, mast, water tower with a cross | flags, wheel, blinking lamp | tower tilts | y = ground; lean [at,d,degrees] |
+| **fog** | three sheets of colour, square pixels | rises, pixels fly up 80-230 px/s | - | `x:640,y:360,w:200`; at, d, high, n |
+| **lightfloor** | heaps of sheets left and right, shaft of light, round pool, sheets and paper balls on the floor | sheets fall and turn | room turns gold at goldAt, sheets stop | `x:640,y:360,w:200`; light [x,y], color2, goldAt, goldD, dark, n |
+| **nightclouds** | flat violet clouds in rings, dots, small planets | drift past with vx vy | - | `x:640,y:360,w:200,depth:0`; n, dots, planets |
 | Villain | skull or horned mask in a cloud of smoke, separate hands | measured tracks (`MOVES.md`), hands never rest | pales behind light | picture + rig |
 | Vessel, tissue | row of long cells as wall above and below, dark mouth | small things drift to one side | wall cells redden | `row` of cells + `clouds` |
 | Person | parts sheet | rig, `body` | red face, sweat, eyes closed | picture |

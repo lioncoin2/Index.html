@@ -186,5 +186,68 @@
   ],
   "for": "the villain is weak or caught, quiet danger, a row of the same thing",
   "seen": "r4 51-62 227-239"
+ },
+ "gap": {
+  "bg": "radial-gradient(ellipse 62% 74% at 50% 55%,#8a08ee,#6a04cc 45%,#3a04a4 72%,#04046e)",
+  "ink": "#ffffff",
+  "good": "#12f0ff",
+  "bad": "#ff00f0",
+  "extra": [
+   "#ffb01c",
+   "#170d72",
+   "#c67cff"
+  ],
+  "for": "one graph or idea alone in the picture, glowing lines",
+  "seen": "r5 85-93 131-141 218-222"
+ },
+ "swamp": {
+  "bg": "linear-gradient(#190033,#1a0038 60%,#150030)",
+  "ink": "#ffffff",
+  "good": "#ffc83c",
+  "bad": "#1fff24",
+  "extra": [
+   "#17451f",
+   "#27cf73",
+   "#20105c"
+  ],
+  "for": "a loved place goes under; acid green is the enemy",
+  "seen": "r5 40-54 263-272"
+ },
+ "studio": {
+  "bg": "radial-gradient(circle at 50% 66%,#6d0a86,#4a0870 55%,#1c0440)",
+  "ink": "#ffffff",
+  "good": "#1fc79c",
+  "bad": "#c01c5a",
+  "extra": [
+   "#0d63b4",
+   "#2a0f7c",
+   "#ffd860"
+  ],
+  "for": "one person alone, a shaft of teal light, night of failed attempts",
+  "seen": "r5 57-61 64-66 69-72 77-82 256-258"
+ },
+ "gold": {
+  "bg": "linear-gradient(160deg,#ff9a1c,#ffc81c 45%,#fff08a)",
+  "ink": "#5a2a7c",
+  "good": "#fff8d0",
+  "bad": "#d0401c",
+  "extra": [
+   "#1fc79c",
+   "#c04a1c"
+  ],
+  "for": "it works: relief, light out of the thing itself",
+  "seen": "r5 115-117 121-124 126-131 170-173 249-256 258-262"
+ },
+ "screens": {
+  "bg": "radial-gradient(circle at 50% 45%,#10107c,#06063c 70%)",
+  "ink": "#c8d0ff",
+  "good": "#4a6aff",
+  "bad": "#1fff46",
+  "extra": [
+   "#2a36d8",
+   "#0c5a6a"
+  ],
+  "for": "cold work at a machine, no other colour than blue and one green light",
+  "seen": "r5 153-161 174-192"
  }
 }

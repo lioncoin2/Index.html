@@ -96,3 +96,28 @@ Tracks (`library/tracks/r4.json`): `r4.villain-bottled.head` 6.8 s, weighs left 
 | Into the bottle (M head, G rest) | bottle rises .8 under it; cone of smoke; faster and faster; quiet .4; lid drops, violet light | track, `suction`, `bottle` twice |
 | Parcels (M one, G rest) | nine in 7 s, each falls about 3 s and shrinks with distance, near ones pass the camera; under them the land changes colour in 2.4 | `parcel` keys, `globe` healAt healLand |
 | Domes (G) | one large, then three small .5 apart, then a shield from the top to both sides | `bubble`, `shield` |
+
+## From R5 (opinion film, 1080p60, 291 s of story; px of the 1280x720 stage)
+Tracks (`library/tracks/r5.json`): `r5.person-floats.body` 4.4 s, body hangs in the air and rises and sinks (M).
+
+| move | how it goes | engine |
+|---|---|---|
+| Place sinks (M) | exactly 15 px a second for 8 s, no easing at all; the tall part tilts, slow at first; nothing else happens, that is the weight of it | keys y with e `lin`, `islet` lean, `swamp` |
+| Person floats (M) | up and down 26 px each way, one round in 2.4 s (sine); knees and arms follow a little later; camera moves back 1.6 -> 1 in 3 s | track, camera s |
+| Lights on the body (G) | brain, hands, eyes: each lights in .3 exactly on its word, the last one goes out as the next comes; the halo behind grows with each | rig parts with `layer` glow |
+| Two lines race (M) | first: .8 of its height after 1 s, then flatter and flatter; second: flat, only a third of the way after 2.5 s, then steep; both arrive at 5.8 s | `braid` go / go2 |
+| Name box (G) | opens as a thin line, .35 to full width, rides on the head of the line, closes the same way | `names` of `braid`, label in wide |
+| Star at the meeting (G) | warm glow 1.5 s before, figures get pale, star .2, beams breathe on | `flash` in `braid` |
+| Graph becomes a road (M path, G rest) | camera stands 7.9 s, starts slowly for 1.7 s, then 310 px/s right and 200 up for the rest; background changes twice by slow fades (night, clouds) under the running line | camera keys, `shade` in fade |
+| Four distances (G) | over the shoulder 3.5 s, face 2.5 s, body among sheets 2.5 s, face closer and red 1.5 s, tiny in the room 4 s, mouth and eyes fill the picture 3.7 s; hard cuts | one scene each |
+| Face under strain (G) | brows come down, sweat pearls appear one by one, one eye twitches wider than the other, white scratch marks at the pencil; the skin gets redder from picture to picture, not inside one | rig pose, `svg` marks |
+| Collapse (G) | falls on the hands .5, stays down 2 s, lifts only the head 1; at the end colour leaves the picture in .3 (all violet-grey) | rig pose, `shade` |
+| Success (G) | the sheet shines first, light on the face, eyes turn gold, room turns gold 1.4, sheet is lifted 1, circle closes on the person | `lightfloor` goldAt, `flash`, join `iris` |
+| Fog with pixels (G) | green rises from the ground .8 while the figure comes up in front of it .75; square pixels fly | `fog` |
+| Noise closes in (G) | hundreds of small green pages leave three holes with three people; a white line cuts them free, dark squares fly off | `swarm` or `fog`, join `slant` |
+| Light from the screen (G) | green on chin and one cheek only while the key is down, .3 | `glow` clipped by the part |
+| Years (G) | one picture every 1.6 s, hard cuts, date label never moves | short scenes |
+| Three faces in a row (G) | each pops up from a small square in .3, the older ones move aside in the same time | `window` keys |
+| Statue (G) | cloud of dust hides it 2 s, out of it comes the good version | `clouds`, two pictures |
+
+**How this film is drawn (seen at 1080p)**: no outlines; every part has one soft gradient from its own colour into the colour of the room (legs fade into violet, hands into red), that is what makes a flat figure sit in the light. One rim or cheek takes the colour of the lamp. Eyes are large, white and never empty: a cut-out shine, looking at the thing. Hands have four fingers, thick and round. Near sheets are plain dark and a little blurred, far ones have a drawing on them. Gradients are smooth, edges sharp, no texture except in the picture inside the picture.
