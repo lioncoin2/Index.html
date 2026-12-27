@@ -12,7 +12,7 @@ export class Section {
     const nz = 44, ny = 60; this.nx = nx; this.nz = nz; this.ny = ny;
     // surface seen from slightly above, with a small rounded lip in front
     this.top = new T.PlaneGeometry(1, 1, nx, nz); this.topM = mesh(this.top, mat({ vertexColors: true, roughness: .62, bumpMap: skinBump(), bumpScale: 1.4 }));
-    this.front = new T.PlaneGeometry(1, 1, nx, ny); this.frontM = mesh(this.front, mat({ vertexColors: true, roughness: .68, map: tissueMap(), bumpMap: tissueBump(), bumpScale: 3.4 }), { cast: false });
+    this.front = new T.PlaneGeometry(1, 1, nx, ny); this.frontM = mesh(this.front, mat({ vertexColors: true, roughness: .68, map: tissueMap(), bumpMap: tissueBump(), bumpScale: 2.6 }), { cast: false });
     const uvT = this.top.attributes.uv, uvF = this.front.attributes.uv;
     for (let i = 0; i < uvT.count; i++) uvT.setXY(i, uvT.getX(i) * 2.6, uvT.getY(i) * .7);
     for (let i = 0; i < uvF.count; i++) uvF.setXY(i, uvF.getX(i) * 1.5, (1 - Math.pow(1 - uvF.getY(i), 1.5)) * .62);
@@ -24,7 +24,7 @@ export class Section {
     if (fat) { const m = fatTex(); this.fatM = mesh(new T.PlaneGeometry(half * 2, 1.9), mat({ map: m, bumpMap: m, bumpScale: 3, roughness: .6 }), { cast: false, pos: [0, yv - 1.0, -.16] }); scene.add(this.fatM); }
     this.update();
   }
-  rough(x, z) { const s = this.seed; const a = x + z * 1.25, b = x - z; return .4 * (noise(a * 1.15 + 3 + s, b * .3 + 2, 1) - .5) + .16 * (noise(a * 2.3 + s, b * .55 + 8, 4) - .5) + .012 * (noise(x * 6 + s, z * 5, 2) - .5); /* smooth folds that run away to the right */ }
+  rough(x, z) { const s = this.seed; const a = x + z * 1.25, b = x - z; return .24 * (noise(a * 1.15 + 3 + s, b * .3 + 2, 1) - .5) + .15 * (noise(a * 2.3 + s, b * .55 + 8, 4) - .5) + .012 * (noise(x * 6 + s, z * 5, 2) - .5); /* smooth folds that run away to the right */ }
   edge(x, bump = 0) { return this.y0 + this.rough(x, 0) * .75 + bump; }
   // bump(x, z): lift of the surface; red(x, y): 0..1 inflammation; tint(x, y, color): free recolouring; topTint(x, z, color)
   update({ bump = () => 0, red = () => 0, tint, topTint, side } = {}) {
@@ -41,12 +41,12 @@ export class Section {
   }
 }
 // ---------- hair with root in a see-through sleeve. path: from root (0) to tip (1); split: share of the length inside the tissue
-export const barkMat = (o = {}) => mat({ vertexColors: true, roughness: .46, bumpMap: streakBump(), bumpScale: 1.3, clearcoat: .55, clearcoatRoughness: .3, ...o });
+export const barkMat = (o = {}) => mat({ vertexColors: true, roughness: .4, bumpMap: streakBump(), bumpScale: .6, clearcoat: .55, clearcoatRoughness: .3, ...o });
 export function hairGeo(pts, { r = .1, bulb = 2.2, split = .5, dark = 0x3a281e, inside = 0x5c2620, tip = 1, seg = 90, bulbLen = .25, taper = .75 } = {}) {
   const c = pts.getPoint ? pts : new T.CatmullRomCurve3(pts), L = c.getLength(), bl = bulbLen * 2 / L;
   const rf = u => { const s = u * L, b = s < bulbLen * 2.4 ? 1 + (bulb - 1) * Math.sin(clamp(s / (bulbLen * 2.4)) ** .8 * Math.PI) : 1; const cq = clamp(s / .2), cap = Math.sqrt(cq * (2 - cq)); const end = tip < 1 ? lerp(1, tip, ss(L - taper, L, s)) : 1; const e2 = u > 1 - .05 / L ? Math.sqrt(clamp((1 - u) * L / .05)) : 1; return r * b * cap * end * e2 + 1e-4; };
   const g = tube(c, rf, { seg, rad: 14 }), p = g.attributes.position, col = new Float32Array(p.count * 3), a = C(dark), b = C(inside), q = new T.Color(), rad = 14;
-  for (let i = 0, k = 0; i <= seg; i++) for (let j = 0; j <= rad; j++, k++) { q.copy(i / seg < split ? b : a); col.set([q.r, q.g, q.b], k * 3); }
+  for (let i = 0, k = 0; i <= seg; i++) for (let j = 0; j <= rad; j++, k++) { q.copy(i / seg < split ? b : a).multiplyScalar(.82 + .36 * fbm(i * .35, j * .5, 5, 2)); col.set([q.r, q.g, q.b], k * 3); }
   g.setAttribute('color', new T.BufferAttribute(col, 3)); const uv = g.attributes.uv; for (let i = 0; i < uv.count; i++) { const s = uv.getX(i) * L; if (s < bulbLen * 2.6) uv.setXY(i, .5, bulbLen * 2.6 * .35); else uv.setXY(i, uv.getY(i) * 1.5, s * .35); } return g;
 }
 export const sleeveMat = () => { const m = new T.MeshPhysicalMaterial({ color: 0xffe6dc, transparent: true, opacity: 1, roughness: .3, depthWrite: false }); m.onBeforeCompile = s => { s.fragmentShader = s.fragmentShader.replace('#include <opaque_fragment>', `float fr = 1. - abs(dot(normalize(vViewPosition), normal)); diffuseColor.a = .1 + .9 * pow(fr, 2.3); outgoingLight = mix(outgoingLight, vec3(1., .9, .86), .42);\n#include <opaque_fragment>`); }; return m; };
