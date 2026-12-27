@@ -46,4 +46,17 @@ The light is an actor too: when the story turns, move it, change its colour (gre
 
 ## Gate
 1. `tools/exam.py plan FILM`: every scene has `"hand":{"light":"lamp over the table","view":"angle","acting":"she feeds the machine, he doubts"}`; at most one in four `front`; people not in the same pose twice.
-2. `tools/exam.py mix ...` with a new seed, then a fresh judge (`agents/hand-judge.md`). Compare with the last results below; lower than the last one = not finished.
+2. `tools/exam.py mix ...` with a new seed, then a fresh judge (`agents/hand-judge.md`). Two judges, two seeds. Compare with the results below; lower than the last one = not finished.
+
+## Results (blind judges, likeness of our pictures to the studied films, 100 = same hand)
+| what was changed before it | total | shapes | light, colour | detail | people | depth | finish | told apart |
+|---|---|---|---|---|---|---|---|---|
+| nothing (first exam: captions still visible, one judge) | 50 | 62 | 58 | 52 | 32 | 45 | 50 | all |
+| people act, rooms at an angle, light with rims; captions and writing out | 46, 45 | 47 | 57 | 48 | 31 | 50 | 43 | 45 of 46 |
+| shade cut, simpler people, one motif behind them | 48, 51 | 52 | 55 | 52 | 37 | 55 | 46 | all |
+| lit plane in place of the rim, exam pictures in full size | 50, 50 | 57 | 54 | 47 | 37 | 60 | 49 | all |
+| shade and light change each material by itself | 53, 58 | 58 | 59 | 58 | 42 | 56 | 62 | 47 of 48 |
+
+One judge differs from another by about 5, so a step counts only when two judges agree. The first row was an easier exam and cannot be compared exactly.
+**What still gives us away, in the order of the last judges:** one head for everybody; arms like tubes with hands that do not grip; shade in straight pieces over a face; shelves and plates without an idea; everything whole and at middle distance.
+**Do next:** three or four different skulls and bodies; body, shoulder and arm as ONE outline; hands that close round the thing; a head that is squeezed and stretched by the feeling; one picture in four cropped hard. If people drawn by code stay under 60, order people as pictures (`PROMPTS.md`) and move them with rigs.

@@ -19,3 +19,8 @@ Way: facts from opened pages, script, critic (four sentences were not true enoug
 14. "A little" must be a little: numbers move by .03-.08 with a small arrow; only the million rounds bring them far. Random numbers told the opposite of the sentence.
 15. A choice of three words needs .9 s at full size. Three choices that can be read beat five that cannot.
 16. A thing that goes into a slot is cut off at the edge of the slot (clip), else it lies on top of the machine.
+17. A gate by numbers said PASS while blind judges put every picture of ours aside. Numbers see colour and density, not light, acting or view. Both gates are needed.
+18. Light laid over a person as a see-through film looks like dirty glass. Shade and light must change the colour of skin, hair and cloth each by itself, with a sharp edge: this one change lifted the likeness more than all new scenes.
+19. A bright line round everybody is a sticker. Only light from behind gives a rim.
+20. Test pictures must have the full size of the film. Ours were made at half size and lost points for a softness that the film does not have.
+21. The same shelf of small things in four scenes was named by every judge. One motif per scene, and never the same twice.
