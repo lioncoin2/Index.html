@@ -5,72 +5,56 @@
   "head_up": {
    "label": "head_up",
    "file": "head_up.png",
-   "ratio": 1
+   "ratio": 1,
+   "prompt": "Part 'head_up' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
   },
   "shut_up": {
    "label": "shut_up",
    "file": "shut_up.png",
-   "ratio": 1
+   "ratio": 1,
+   "prompt": "Part 'shut_up' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
   },
   "jaw": {
    "label": "jaw",
    "file": "jaw.png",
-   "ratio": 1
+   "ratio": 1,
+   "prompt": "Part 'jaw' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
   },
   "palm": {
    "label": "palm",
    "file": "palm.png",
-   "ratio": 1
+   "ratio": 1,
+   "prompt": "Part 'palm' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
   },
   "tip0": {
    "label": "tip0",
    "file": "tip0.png",
-   "ratio": 1
+   "ratio": 1,
+   "prompt": "Part 'tip0' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
   },
   "tip1": {
    "label": "tip1",
    "file": "tip1.png",
-   "ratio": 1
+   "ratio": 1,
+   "prompt": "Part 'tip1' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
   },
   "tip2": {
    "label": "tip2",
    "file": "tip2.png",
-   "ratio": 1
+   "ratio": 1,
+   "prompt": "Part 'tip2' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
   },
   "tip3": {
    "label": "tip3",
    "file": "tip3.png",
-   "ratio": 1
+   "ratio": 1,
+   "prompt": "Part 'tip3' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
   },
   "smoke": {
    "label": "smoke",
    "file": "smoke.png",
-   "ratio": 1
-  },
-  "grave": {
-   "label": "grave",
-   "file": "grave.png",
-   "ratio": 1
-  },
-  "city": {
-   "label": "city",
-   "file": "city.png",
-   "ratio": 1
-  },
-  "planet": {
-   "label": "planet",
-   "file": "planet.png",
-   "ratio": 1
-  },
-  "yard": {
-   "label": "yard",
-   "file": "yard.jpg",
-   "ratio": 1
-  },
-  "space": {
-   "label": "space",
-   "file": "space.jpg",
-   "ratio": 1
+   "ratio": 1,
+   "prompt": "Part 'smoke' of our own villain (horned one-eyed smoke creature), made earlier by the user and not stored here. For a new film write a new prompt from PROMPTS.md."
   }
  },
  "rigs": {
@@ -211,231 +195,6 @@
      "act": {
       "claw": 1,
       "phase": 0.51
-     }
-    }
-   ]
-  },
-  "man": {
-   "parts": [
-    {
-     "id": "torso",
-     "layer": {
-      "type": "svg",
-      "box": [
-       -100,
-       -100,
-       200,
-       200
-      ],
-      "w": 200,
-      "draw": "<path d=\"M-20,4 Q-25,-40 -19,-78 Q0,-92 19,-78 Q24,-40 19,4 Q0,14 -20,4Z\" fill=\"#e8622c\"/><path d=\"M-9,-84 Q0,-70 9,-84\" stroke=\"#fff\" stroke-width=\"4\" fill=\"none\"/>",
-      "idle": 0
-     }
-    },
-    {
-     "id": "head",
-     "on": "torso",
-     "y": -82,
-     "z": 1,
-     "layer": {
-      "type": "svg",
-      "box": [
-       -100,
-       -100,
-       200,
-       200
-      ],
-      "w": 200,
-      "draw": "<rect x=\"-6\" y=\"-12\" width=\"12\" height=\"18\" fill=\"#d99a6c\"/><circle cx=\"0\" cy=\"-32\" r=\"25\" fill=\"#d99a6c\"/><path d=\"M-26,-30 Q-28,-62 2,-61 Q29,-59 25,-36 Q14,-46 -4,-44 Q-14,-42 -17,-22 Q-24,-22 -26,-30Z\" fill=\"#2b1b16\"/><circle cx=\"13\" cy=\"-32\" r=\"3.4\" fill=\"#20120e\"/><path d=\"M8,-17 q7,-5 12,0\" stroke=\"#20120e\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M25,-29 q8,4 0,8\" fill=\"#d99a6c\"/>",
-      "idle": 0
-     }
-    },
-    {
-     "id": "upL",
-     "on": "torso",
-     "x": 0,
-     "y": -74,
-     "z": -1,
-     "layer": {
-      "type": "svg",
-      "box": [
-       -100,
-       -100,
-       200,
-       200
-      ],
-      "w": 200,
-      "draw": "<line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"40\" stroke=\"#c44f20\" stroke-width=\"19\" stroke-linecap=\"round\"/>",
-      "idle": 0
-     }
-    },
-    {
-     "id": "loL",
-     "on": "upL",
-     "y": 40,
-     "z": 1,
-     "layer": {
-      "type": "svg",
-      "box": [
-       -100,
-       -100,
-       200,
-       200
-      ],
-      "w": 200,
-      "draw": "<line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"30\" stroke=\"#c44f20\" stroke-width=\"16\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"41\" r=\"9.5\" fill=\"#d99a6c\"/>",
-      "idle": 0
-     }
-    },
-    {
-     "id": "stringL",
-     "on": "loL",
-     "y": 41,
-     "z": -1,
-     "act": {
-      "plumb": -24
-     },
-     "layer": {
-      "type": "svg",
-      "box": [
-       -10,
-       -900,
-       20,
-       1800
-      ],
-      "w": 20,
-      "idle": 0,
-      "draw": "<line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"-900\" stroke=\"#a86bff\" stroke-width=\"2.6\"/>"
-     }
-    },
-    {
-     "id": "upR",
-     "on": "torso",
-     "x": 0,
-     "y": -74,
-     "z": 2,
-     "layer": {
-      "type": "svg",
-      "box": [
-       -100,
-       -100,
-       200,
-       200
-      ],
-      "w": 200,
-      "draw": "<line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"40\" stroke=\"#e8622c\" stroke-width=\"19\" stroke-linecap=\"round\"/>",
-      "idle": 0
-     }
-    },
-    {
-     "id": "loR",
-     "on": "upR",
-     "y": 40,
-     "z": 1,
-     "layer": {
-      "type": "svg",
-      "box": [
-       -100,
-       -100,
-       200,
-       200
-      ],
-      "w": 200,
-      "draw": "<line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"30\" stroke=\"#e8622c\" stroke-width=\"16\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"41\" r=\"9.5\" fill=\"#d99a6c\"/>",
-      "idle": 0
-     }
-    },
-    {
-     "id": "stringR",
-     "on": "loR",
-     "y": 41,
-     "z": -1,
-     "act": {
-      "plumb": 26
-     },
-     "layer": {
-      "type": "svg",
-      "box": [
-       -10,
-       -900,
-       20,
-       1800
-      ],
-      "w": 20,
-      "idle": 0,
-      "draw": "<line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"-900\" stroke=\"#a86bff\" stroke-width=\"2.6\"/>"
-     }
-    },
-    {
-     "id": "thL",
-     "on": "torso",
-     "y": 0,
-     "z": -1,
-     "layer": {
-      "type": "svg",
-      "box": [
-       -100,
-       -100,
-       200,
-       200
-      ],
-      "w": 200,
-      "draw": "<line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"46\" stroke=\"#1d3158\" stroke-width=\"25\" stroke-linecap=\"round\"/>",
-      "idle": 0
-     }
-    },
-    {
-     "id": "shL",
-     "on": "thL",
-     "y": 46,
-     "z": 1,
-     "layer": {
-      "type": "svg",
-      "box": [
-       -100,
-       -100,
-       200,
-       200
-      ],
-      "w": 200,
-      "draw": "<line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"42\" stroke=\"#1d3158\" stroke-width=\"19\" stroke-linecap=\"round\"/><path d=\"M-9,46 h16 q13,3 14,12 h-30z\" fill=\"#f3f0e6\"/>",
-      "idle": 0
-     }
-    },
-    {
-     "id": "thR",
-     "on": "torso",
-     "y": 0,
-     "z": 1,
-     "layer": {
-      "type": "svg",
-      "box": [
-       -100,
-       -100,
-       200,
-       200
-      ],
-      "w": 200,
-      "draw": "<line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"46\" stroke=\"#27406e\" stroke-width=\"25\" stroke-linecap=\"round\"/>",
-      "idle": 0
-     }
-    },
-    {
-     "id": "shR",
-     "on": "thR",
-     "y": 46,
-     "z": 1,
-     "layer": {
-      "type": "svg",
-      "box": [
-       -100,
-       -100,
-       200,
-       200
-      ],
-      "w": 200,
-      "draw": "<line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"42\" stroke=\"#27406e\" stroke-width=\"19\" stroke-linecap=\"round\"/><path d=\"M-9,46 h16 q13,3 14,12 h-30z\" fill=\"#f3f0e6\"/>",
-      "idle": 0
      }
     }
    ]
