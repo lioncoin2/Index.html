@@ -155,6 +155,8 @@ def build(c):
     X = np.fft.rfft(y); f = np.fft.rfftfreq(n, 1 / SR) + 1e-6; low = np.fft.irfft(X / (1 + (f / 97) ** 30), n); y = y - low * (1 - on)
     k = c.get('even', .45)  # quiet moments come up, loud ones go down a little: the references breathe over 8 to 10 dB only
     s = np.cumsum(np.concatenate([[0], y[-4410:], y, y[:4410]]) ** 2); e = np.sqrt((s[8820:8820 + n] - s[:n]) / 8820) + 1e-4; q = (e / np.median(e)) ** -k; y = y * np.clip(q, .5, 2) * np.where((t > a) & (t < z), np.minimum(1, 1 / q), 1)
+    rd = c.get('ride')  # one dB value per second, from tiles.py: the last hand on the fader, so loud and quiet seconds lie where they do in the reference
+    if rd: y = y * 10 ** (np.interp(t, np.arange(len(rd)) + .5, rd) / 20)
     return wide(y, c.get('width', -3.))
 
 

@@ -159,3 +159,16 @@ Add one line per lesson. Delete a line that proves wrong.
 | a nose in close-up has a notch between tip and wing | tip and wing blended too tightly | blend the tip about as wide as half its radius; one soft wing below, one nostril |
 | the second heartbeat counts as a strike of its own | both hits start equally hard | second hit at half the strength, rising over 0.1 s, without noise |
 | small cues turn into strikes after `tiles.py` | the level fit lifts a quiet second and the sharp sound in it | give drops, pops and plops a slower start in `SOFT` |
+| a correction round takes an hour | every round drew all 720 pictures | `tools/fast.sh`: every 5th picture, with sound; judge and correct on that copy, draw all 720 once at the end |
+| a checking picture shows the old state | the render failed and the old picture stayed | delete the old picture first and read the error; `node tools/render.js ID DIR 24` prints it |
+| "darker than the original" was wrong | judged by eye beside another colour | read the median colour of a 40 px patch in both films before naming a difference |
+| goose bumps look like glued discs in clumps | single balls on the skin | draw round dots with a smallest distance into the height texture; colour stays that of the skin |
+| a face has volume but not the right one | key light from the wrong side | look first which cheek and which side of the nose is dark in the reference |
+| a sick face has a flat line as a mouth | lips blended into the face | push both lips forward (.07) and make the lower one thicker |
+| a box looks matt although the material shines | only the edges in one plane are round | `rbox()`: all edges round; the light band sits on the edge |
+| a head of hair is a smooth carpet | strands evenly spread | clump by noise: groups with one length, one lift and one brightness |
+| swelling rises smoothly and says nothing | one slow curve | let it step up on the drum hits |
+| rain falls through the body | streaks end at a fixed height | search the surface height for every streak and stop there |
+| the redness stays full until the swelling is gone | one value drives size and colour | colour fades about 2 s earlier than the size |
+| sound breathes more than the reference (LRA 8 against 4) | octave levels fitted before the levelling step | `"ride"`: one dB value per second as the last step, written by `tiles.py`; `tools/balance.sh` runs the whole loop |
+| the film hums from the first second | sub-bass everywhere | under 80 Hz only in the tense part, second 6 to 18 (`"sub"`) |

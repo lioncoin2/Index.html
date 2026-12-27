@@ -13,4 +13,6 @@ def grid(p, dur=24):
 if __name__ == '__main__':
     ours, cues, refs = sys.argv[1], sys.argv[2], sys.argv[3:]; c = json.load(open(cues)); A = np.mean([grid(r) for r in refs], 0); B = grid(ours); old = np.array(c.get('tiles', np.zeros((24, 9))))
     loud = np.maximum(A, B) > max(A.max(), B.max()) - 62; D = np.where(loud, A - B, 0)  # what nobody hears is left alone
-    print('mean difference %.1f dB' % np.abs(A - B)[loud].mean()); c['tiles'] = np.clip(old + .8 * D, -60, 24).round(1).tolist(); json.dump(c, open(cues, 'w'))
+    print('mean difference %.1f dB' % np.abs(A - B)[loud].mean()); c['tiles'] = np.clip(old + .8 * D, -60, 24).round(1).tolist(); 
+    lv = lambda p: (lambda x: 10 * np.log10((x[:24 * SR].reshape(24, SR, -1) ** 2).mean((1, 2)) + 1e-7))(np.pad(load(p), ((0, 24 * SR), (0, 0))))
+    a, b = np.mean([lv(r) for r in refs], 0), lv(ours); d = (a - a.mean()) - (b - b.mean()); c['ride'] = np.clip(np.array(c.get('ride', np.zeros(24))) + .9 * d, -7, 7).round(1).tolist(); print('level per second off by %.1f dB' % np.abs(d).mean()); json.dump(c, open(cues, 'w'))
