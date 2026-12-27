@@ -63,7 +63,7 @@ def chime(notes=(880, 1318.5, 1760), **o):
     for i, f in enumerate(notes): add(x, sum(a * click(f * k, 1.2) for k, a in ((1, 1), (2.0, .35), (3.01, .15))), i * .09)
     return norm(x * env(1.6, .002, .8))
 def shimmer(d=4., seed=5, **o): return norm(grains(d, 9, lambda r: click(float(r.choice([1174.7, 1396.9, 1760, 2093, 2349.3, 2793.8])), .5), seed) * env(d, .5, 1.) + .12 * band(noise(d), 5000, 11000) * env(d, 1., 1.))
-def heart(**o): x = np.zeros(int(.7 * SR)); add(x, sweep(95, 42, .2) * env(.2, .035, .16), 0); add(x, .7 * sweep(85, 40, .2) * env(.2, .035, .16), .2); return norm(x)
+def heart(**o): x = np.zeros(int(.7 * SR)); add(x, sweep(95, 42, .2) * env(.2, .035, .16), 0); add(x, .5 * sweep(85, 40, .2) * env(.2, .035, .16), .2); return norm(x)
 def beat(**o):  # the drum of the tense part: sudden, low, short
     x = sweep(150, 46, .5, .35) * env(.5, .001, .49, 3) + .5 * band(noise(.5), 90, 900) * env(.5, .001, .06); return norm(np.tanh(1.6 * x))
 def buzz(d=1., f=110, **o): t = tt(d); return norm(band(np.sign(np.sin(2 * np.pi * f * t)) * (1 + .4 * np.sin(2 * np.pi * 13 * t)), 80, 1400) * env(d, .1, .2))
