@@ -1,0 +1,914 @@
+{
+"title": "عقل صغير يكبر (نسخة مقارنة)",
+"lang": "ar",
+"digits": "ar",
+"w": 1920,
+"h": 1080,
+"wordsPerSecond": 2.2,
+"start": 0,
+"lines": [],
+"pictures": {},
+"rigs": {},
+"scenes": [
+{
+"id": "s01",
+"lines": [],
+"why": "a drop of light becomes a small mind with hands",
+"sec": 18.5,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "grower",
+"id": "grower",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"name": "وكيل ذكي",
+"nameAt": 2.6,
+"nameOut": 5.75,
+"lidAt": 14.4
+}
+],
+"sound": [
+{
+"kind": "whoosh-deep",
+"at": 0.05
+},
+{
+"kind": "swell",
+"at": 0.3,
+"o": 0.5
+},
+{
+"kind": "pop",
+"at": 2.6
+},
+{
+"kind": "pop",
+"at": 5.5
+},
+{
+"kind": "slide",
+"at": 6.3,
+"o": 0.6
+},
+{
+"kind": "pop",
+"at": 6.5
+},
+{
+"kind": "slide",
+"at": 7.1,
+"o": 0.6
+},
+{
+"kind": "whoosh-toon",
+"at": 7.9,
+"o": 0.6
+},
+{
+"kind": "slide",
+"at": 8.6,
+"o": 0.5
+},
+{
+"kind": "shimmer",
+"at": 14.4,
+"o": 0.4
+}
+]
+},
+{
+"id": "s02",
+"lines": [],
+"why": "like the machines in films",
+"sec": 3.0,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "beast",
+"id": "beast",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "boom",
+"at": 0.02,
+"o": 0.8
+},
+{
+"kind": "metal",
+"at": 0.4,
+"o": 0.6
+},
+{
+"kind": "tick",
+"at": 0.8
+},
+{
+"kind": "tick",
+"at": 1.6
+},
+{
+"kind": "tick",
+"at": 2.4
+}
+]
+},
+{
+"id": "s03",
+"lines": [],
+"why": "but not that far",
+"sec": 3.4,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "beast",
+"id": "beast2",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"side": 1,
+"darkAt": 2.75
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "metal",
+"at": 0.1,
+"o": 0.5
+},
+{
+"kind": "scan",
+"at": 0.8,
+"o": 0.5
+},
+{
+"kind": "sub",
+"at": 2.8,
+"o": 0.8
+}
+]
+},
+{
+"id": "s04",
+"lines": [],
+"why": "nobody is at home in it, as far as we know",
+"sec": 5.2,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "hollow",
+"id": "hollow",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"windAt": 0.02
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "whoosh",
+"at": 0.4,
+"o": 0.7,
+"d": 2
+}
+]
+},
+{
+"id": "s05",
+"lines": [],
+"why": "where it stands: a scale that is a joke",
+"sec": 5.97,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "fakescale",
+"id": "fakescale",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"title": "المقياس العادي جداً",
+"titleSize": 60,
+"lineAt": -0.12,
+"marks": [
+{
+"x": 0,
+"t": 0.95,
+"word": "حجر",
+"face": "stone"
+},
+{
+"x": 1,
+"t": 1.38,
+"word": "إنسان",
+"face": "human"
+},
+{
+"x": 0.5,
+"t": 4.1,
+"word": "حجر متعلّم"
+}
+],
+"slide": [
+[
+2.3,
+0.31
+],
+[
+4.05,
+0.31
+],
+[
+4.45,
+0.7
+],
+[
+4.7,
+0.665
+],
+[
+5.97,
+0.685
+]
+]
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "slide",
+"at": 0.05,
+"o": 0.6
+},
+{
+"kind": "pop",
+"at": 1.15
+},
+{
+"kind": "pop",
+"at": 1.75
+},
+{
+"kind": "pop",
+"at": 2.7
+},
+{
+"kind": "whoosh-toon",
+"at": 4.05
+},
+{
+"kind": "right",
+"at": 4.5,
+"o": 0.5
+}
+]
+},
+{
+"id": "s06",
+"lines": [],
+"why": "how young all this is",
+"sec": 7.5,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "flagline",
+"id": "flagline",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"pan": [
+[
+1.3,
+0
+],
+[
+2.0,
+-14
+],
+[
+2.4,
+-48
+],
+[
+2.8,
+-94
+],
+[
+3.3,
+-180
+],
+[
+3.8,
+-196
+],
+[
+5,
+-199
+]
+],
+"flags": [
+{
+"x": 0,
+"t": 0.05,
+"text": "يحچي بس",
+"color": "#20dc28",
+"year": "٢٠١٨",
+"yearAt": 0.4,
+"tag": "أول النماذج",
+"tagAt": 1.2,
+"hotAt": 1.7
+},
+{
+"x": 5,
+"t": 3.55,
+"text": "يشتغل بإيده",
+"color": "#a80c94",
+"w": 300,
+"year": "٢٠٢٣",
+"yearAt": 4.3,
+"yearColor": "#f07ad0",
+"tag": "أول وكيل",
+"tagAt": 5.2,
+"burst": 3.95
+}
+]
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "pop",
+"at": 0.08
+},
+{
+"kind": "pop",
+"at": 1.2
+},
+{
+"kind": "slide",
+"at": 1.6,
+"o": 0.5
+},
+{
+"kind": "pop",
+"at": 3.65
+},
+{
+"kind": "sparkle",
+"at": 4,
+"o": 0.5
+},
+{
+"kind": "pop",
+"at": 5.2
+}
+]
+},
+{
+"id": "s07",
+"lines": [],
+"why": "it is not built, it grows; and then it looks at you",
+"sec": 15.4,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "mirrorweb",
+"id": "mirrorweb",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"eyeAt": 7.05
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "pop",
+"at": 0.45
+},
+{
+"kind": "pop",
+"at": 0.55
+},
+{
+"kind": "swell",
+"at": 1.3,
+"o": 0.6
+},
+{
+"kind": "sparkle",
+"at": 2.6,
+"o": 0.4
+},
+{
+"kind": "whoosh-deep",
+"at": 4,
+"o": 0.7
+},
+{
+"kind": "sub",
+"at": 6.7,
+"o": 0.8
+},
+{
+"kind": "scan",
+"at": 7.3,
+"o": 0.7
+},
+{
+"kind": "click",
+"at": 7.8
+}
+]
+},
+{
+"id": "s08",
+"lines": [],
+"why": "he writes it himself",
+"sec": 2.63,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "coder",
+"id": "coder",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"typeAt": 0.35
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "typing",
+"at": 0.1,
+"o": 0.7,
+"d": 2.4
+}
+]
+},
+{
+"id": "s09",
+"lines": [],
+"why": "a small eye, a task, a goal; it tries every way; the same thing that is a tool can be a blade",
+"sec": 24.7,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "quest",
+"id": "quest",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"tag": "وكيل",
+"tagAt": 1.3,
+"mazeAt": 4.7,
+"flagAt": 8.6,
+"goAt": 11.3,
+"foundAt": 14.25,
+"toolAt": 15.1,
+"armsAt": 17.82,
+"foldAt": 20.7,
+"badAt": 21.55
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "pop",
+"at": 1.3
+},
+{
+"kind": "slide",
+"at": 4.7,
+"o": 0.6
+},
+{
+"kind": "pop",
+"at": 9.35
+},
+{
+"kind": "scan",
+"at": 11.4,
+"o": 0.6
+},
+{
+"kind": "right",
+"at": 14.3,
+"o": 0.7
+},
+{
+"kind": "sparkle",
+"at": 15.3,
+"o": 0.5
+},
+{
+"kind": "whoosh-toon",
+"at": 15.9
+},
+{
+"kind": "metal",
+"at": 17.82,
+"o": 0.6
+},
+{
+"kind": "whoosh",
+"at": 20.75,
+"o": 0.6
+},
+{
+"kind": "metal",
+"at": 21.55,
+"o": 0.9
+},
+{
+"kind": "sub",
+"at": 21.6,
+"o": 0.8
+}
+]
+},
+{
+"id": "s10",
+"lines": [],
+"why": "chapter card",
+"sec": 3.27,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "pixelcard",
+"id": "pixelcard",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"small": "شلون تكبّر",
+"big": "عقل صناعي؟",
+"typeAt": 0.12,
+"lightAt": 1.35
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "typing",
+"at": 0.12,
+"o": 0.6,
+"d": 1.1
+},
+{
+"kind": "boom",
+"at": 1.38,
+"o": 0.7
+}
+]
+},
+{
+"id": "s11",
+"lines": [],
+"why": "you ask for one thing, you get it to the letter",
+"sec": 10.77,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "dollroom",
+"id": "dollroom",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"ask": "نظّف غرفتي!",
+"askAt": 1.5,
+"askOut": 3.75,
+"reply": "صار، تدلل!",
+"replyAt": 3.9,
+"replyOut": 6.35,
+"sweepAt": 6.1,
+"sweepD": 0.75,
+"done": "خلص!",
+"doneAt": 8.2
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "pop",
+"at": 0.05
+},
+{
+"kind": "pop",
+"at": 0.5
+},
+{
+"kind": "pop",
+"at": 1.5
+},
+{
+"kind": "pop",
+"at": 3.75
+},
+{
+"kind": "pop",
+"at": 3.95
+},
+{
+"kind": "sparkle",
+"at": 6.0,
+"o": 0.7
+},
+{
+"kind": "sparkle",
+"at": 6.7,
+"o": 0.6
+},
+{
+"kind": "pop",
+"at": 8.2
+}
+]
+},
+{
+"id": "s12",
+"lines": [],
+"why": "the old story knew it: he asked for a gift",
+"sec": 4.57,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "kneel",
+"id": "kneel",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"handAt": 0.75,
+"touchAt": 3.85
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "whoosh-deep",
+"at": 0.8,
+"o": 0.7
+},
+{
+"kind": "shimmer",
+"at": 3.4,
+"o": 0.6
+},
+{
+"kind": "shimmer",
+"at": 3.85,
+"o": 0.8
+}
+]
+},
+{
+"id": "s13",
+"lines": [],
+"why": "the fruit",
+"sec": 1.47,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "goldfruit",
+"id": "goldfruit",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"goldAt": 0.78
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "slide",
+"at": 0.1,
+"o": 0.5
+},
+{
+"kind": "shimmer",
+"at": 0.78,
+"o": 0.7
+}
+]
+},
+{
+"id": "s14",
+"lines": [],
+"why": "and the child",
+"sec": 1.1,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "goldhug",
+"id": "goldhug",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"goldAt": -0.1
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "shimmer",
+"at": 0.05,
+"o": 0.7
+}
+]
+},
+{
+"id": "s15",
+"lines": [],
+"why": "and yet we get on board; next: a game shows the same thing",
+"sec": 11.6,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "seatrip",
+"id": "seatrip",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"say": [
+"نصعد وياه",
+"حتى لو",
+"يحترك!"
+],
+"sayAt": 0.08,
+"title": "سباق القوارب",
+"titleAt": 8.75,
+"note": "لعبة سباق قديمة، مو أكثر"
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "pop",
+"at": 0.1
+},
+{
+"kind": "typing",
+"at": 0.5,
+"o": 0.5,
+"d": 1.7
+},
+{
+"kind": "whoosh-deep",
+"at": 2.6,
+"o": 0.7
+},
+{
+"kind": "crumple",
+"at": 3.2,
+"o": 0.4,
+"d": 4
+},
+{
+"kind": "whoosh",
+"at": 7.6,
+"o": 0.8
+},
+{
+"kind": "slide",
+"at": 8.75,
+"o": 0.6
+},
+{
+"kind": "pop",
+"at": 8.35
+}
+]
+},
+{
+"id": "s16",
+"lines": [],
+"why": "three boats, one line",
+"sec": 1.6,
+"bg": "#05043c",
+"layers": [
+{
+"type": "object",
+"kind": "race",
+"id": "race",
+"x": 640,
+"y": 360,
+"w": 1280,
+"idle": 0,
+"depth": 0,
+"quiet": true,
+"lineAt": 0.72
+}
+],
+"join": {
+"type": "cut"
+},
+"sound": [
+{
+"kind": "whoosh",
+"at": 0.05,
+"o": 0.6
+},
+{
+"kind": "whoosh",
+"at": 1.0,
+"o": 0.8
+}
+]
+}
+]
+}

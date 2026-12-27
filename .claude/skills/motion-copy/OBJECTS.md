@@ -125,6 +125,26 @@ Whole pictures want `x:640,y:360,w:200`. All else is drawn 1:1 at `w` 200.
 
 Parts for new pictures in `things/escape.tsx` / `talk.tsx`: `Unit` (four machine bodies, sick 0-1), `Head` (giant), `Specs` (glasses).
 
+## Minds and tales (whole pictures: `x:640,y:360,w:1280`, `depth:0`; times are scene times)
+| thing | what it is | how it lives | own fields |
+|---|---|---|---|
+| **grower** | drop of light becomes a small one-eyed mind | camera falls out 1.5 s, knobs, arms and six limbs grow, body sways, lid smiles | name nameAt nameOut, growAt, lidAt, from |
+| **hollow** | same body, its eye is a hole | wind blows through | windAt |
+| **beast** | green machine with many eyes in hard light | treads, eyes flare; side:1 = on its cables | side, darkAt |
+| **fakescale** | joke scale | line runs, faces pop, the mind is pushed along | title, marks [{x 0-1,t,word,face stone human mind}], slide [[t,x]], lineAt |
+| **flagline** | flags on a time line | flags pop, line runs, camera slides, bits burst | flags [{x,t,text,color,w,year,yearAt,tag,tagAt,burst}], pan, lineAt lineD steps step |
+| **mirrorweb** | web in mirror order, eye in its middle | grows, camera backs off, eye opens, web turns | eyeAt, zoom, turn, look |
+| **coder** | two hands on keys, coloured lines | a line every .125 s | typeAt |
+| **quest** | small eye, maze, flag; then a golden tool that becomes a blade | hand brings each thing; all ways tried; 24.7 s, can be cut before toolAt | tag tagAt mazeAt flagAt goAt foundAt toolAt armsAt foldAt badAt |
+| **pixelcard** | chapter card over a floor of pixels | types, lights up | small big typeAt typeD lightAt color smallSize bigSize |
+| **dollroom** | room cut open, somebody, the web with glasses | eleven things vanish in stars | ask askAt askOut, reply replyAt replyOut, sweepAt sweepD, done doneAt |
+| **kneel** | king on a cloud, giant hand | hand dips, light passes | handAt touchAt |
+| **goldfruit / goldhug** | fruit, child turns to gold | touch, flash; gold climbs | goldAt, goldD |
+| **seatrip** | sky with a balloon, then a boat with a burning barrel and a cat, empty sea, plate | one take 11.6 s, sea never stops | say [lines] sayAt, title titleAt, note |
+| **race** | three boats, trail, finish | leader runs away | lineAt |
+
+Parts for new pictures: `Bits` (rising squares), `along`/`dl` (smooth line through points, cut at k), `Tag`, in `things/minds.tsx`; `Hand`, `Tool`, `Puff` (cloud), `Pill` (column), `Crown`, `Face` in `things/tales.tsx`.
+
 A red glow under soft smoke must lie BELOW the smoke in the list, else the renderer can draw a bright square round the thing above it.
 
 **The same thing for another topic:** maze = any task; store = market, bloodstream, class room; islands = shops, hospitals, countries; critter = germ, coin, voter, cell; strata and cutball = earth, tooth, skin, onion, company; board = any choice.

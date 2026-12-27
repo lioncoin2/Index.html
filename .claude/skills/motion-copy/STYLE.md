@@ -46,4 +46,5 @@ Shots: half of all between 2.2 and 7 s, middle 4.1 (570 shots; the length by kin
 | Memory of faults | wrong / right lines in `agents/*.md`, "What went wrong" in `BRAIN.md` | the same mistake in every film |
 | The user's verdict | `NOTES.md` of the film; what holds for all films goes into the brief that could have prevented it | we learn the reference, not the user |
 
+Copying teaches more than measuring: `tools/copied.py status` says which studied shots are copied, `next FILM` which come next; every copied shot is kept with `add` and what is still weaker.
 After every film: which scene did the user like least? Repair its recipe, not only the scene. Which new scene was good? It becomes a recipe with `scene` in `library/recipes.json` and a copy in `example/`.

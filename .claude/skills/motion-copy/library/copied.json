@@ -1,0 +1,207 @@
+{
+ "about": "Studied shot (index in library/shots/FILM.json) -> scene that copies its movement, layout, light and rhythm with our own things and words. weak = where the copy still falls short.",
+ "films": {
+  "r6": [
+   {
+    "shots": [
+     0,
+     1
+    ],
+    "scene": "escape/s01",
+    "weak": "the dark opening moves half as much"
+   },
+   {
+    "shots": [
+     2,
+     8
+    ],
+    "scene": "escape/s02",
+    "weak": ""
+   },
+   {
+    "shots": [
+     9,
+     9
+    ],
+    "scene": "escape/s03",
+    "weak": "bolt and shadows simpler"
+   },
+   {
+    "shots": [
+     10,
+     10
+    ],
+    "scene": "escape/s04",
+    "weak": ""
+   },
+   {
+    "shots": [
+     11,
+     11
+    ],
+    "scene": "escape/s05",
+    "weak": "heap less detailed, fold of the arms simpler"
+   },
+   {
+    "shots": [
+     12,
+     13
+    ],
+    "scene": "escape/s06",
+    "weak": "dark blue room moves half as much"
+   },
+   {
+    "shots": [
+     14,
+     14
+    ],
+    "scene": "escape/s07",
+    "weak": "motion .76 of the studied shot"
+   },
+   {
+    "shots": [
+     15,
+     15
+    ],
+    "scene": "escape/s08",
+    "weak": ""
+   },
+   {
+    "shots": [
+     16,
+     17
+    ],
+    "scene": "escape/s09",
+    "weak": ""
+   },
+   {
+    "shots": [
+     18,
+     19
+    ],
+    "scene": "agents/s01",
+    "weak": ""
+   },
+   {
+    "shots": [
+     20,
+     20
+    ],
+    "scene": "agents/s02",
+    "weak": ""
+   },
+   {
+    "shots": [
+     21,
+     21
+    ],
+    "scene": "agents/s03",
+    "weak": ""
+   },
+   {
+    "shots": [
+     22,
+     22
+    ],
+    "scene": "agents/s04",
+    "weak": "hole turns less in depth"
+   },
+   {
+    "shots": [
+     23,
+     23
+    ],
+    "scene": "agents/s05",
+    "weak": ""
+   },
+   {
+    "shots": [
+     24,
+     24
+    ],
+    "scene": "agents/s06",
+    "weak": "motion .73"
+   },
+   {
+    "shots": [
+     25,
+     25
+    ],
+    "scene": "agents/s07",
+    "weak": ""
+   },
+   {
+    "shots": [
+     26,
+     26
+    ],
+    "scene": "agents/s08",
+    "weak": "motion .71, code shorter"
+   },
+   {
+    "shots": [
+     27,
+     27
+    ],
+    "scene": "agents/s09",
+    "weak": "motion .62, the way through the maze is another one"
+   },
+   {
+    "shots": [
+     28,
+     28
+    ],
+    "scene": "agents/s10",
+    "weak": "floor grid less fine"
+   },
+   {
+    "shots": [
+     29,
+     29
+    ],
+    "scene": "agents/s11",
+    "weak": "motion .63, person moves less"
+   },
+   {
+    "shots": [
+     30,
+     30
+    ],
+    "scene": "agents/s12",
+    "weak": "motion .79"
+   },
+   {
+    "shots": [
+     31,
+     31
+    ],
+    "scene": "agents/s13",
+    "weak": "arm does not reach the mouth, motion .68"
+   },
+   {
+    "shots": [
+     32,
+     32
+    ],
+    "scene": "agents/s14",
+    "weak": "child turns to gold a little early"
+   },
+   {
+    "shots": [
+     33,
+     39
+    ],
+    "scene": "agents/s15",
+    "weak": "motion .72, spray simpler"
+   },
+   {
+    "shots": [
+     40,
+     40
+    ],
+    "scene": "agents/s16",
+    "weak": "foam simpler"
+   }
+  ]
+ }
+}

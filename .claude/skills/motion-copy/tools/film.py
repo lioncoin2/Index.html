@@ -80,8 +80,10 @@ def events(sc):
         if l.get('kind')=='flow': E+=[k[0] for k in l.get('edgeKeys',[])]
         # whole pictures that carry their own story: the times are those at which they are drawn to change
         E+={'cellwall':[.93,3.08,3.78,5.23,6.28,7.23,8.23],'colossus':[.35,1.43,3,4.3,6.3,8.3,9.4,11.4,14,17,19.6]}.get(l.get('kind'),[])
-        if l.get('kind') in('niche','council','shaft','laptop','nerves','askbar','chatty'):
-            E+=[l[a] for a in('lightAt','burstAt','climbAt','sayAt','whiteAt','nameAt','nameOut','typeAt','pressAt','breakAt') if isinstance(l.get(a),(int,float))]+l.get('strikes',[])+l.get('winAt',[])+[x['at']+i for x in l.get('says',[]) for i in(0,x.get('d',1.4))]
+        E+={'grower':[.3,1.3,2,5.5,6.3,7.1,8,9.5,11.5,13,16],'beast':[1,2],'hollow':[1.4,3.4],'coder':[1,1.7],'quest':[.6,2.4,5.9,7.6,12.4,13.4,19.7,22.5],'dollroom':[.45,8.2],'kneel':[.75,2.8,3.85],'goldfruit':[.45,.72],'goldhug':[.5],'seatrip':[.1,2.6,3.8,4.8,6.2,7.6,8.3,9.6,11],'race':[.3,.8,1.1],'mirrorweb':[.45,1.3,2.5,4,5,6,7.8,9.2,10.5,12.5,14]}.get(l.get('kind'),[])
+        E+=[x[a] for x in l.get('flags',[])+l.get('marks',[]) for a in('t','yearAt','tagAt','burst') if a in x]+([x[0] for x in l.get('slide',[])] if l.get('kind')=='fakescale' else [])
+        if l.get('kind') in('niche','council','shaft','laptop','nerves','askbar','chatty','grower','hollow','beast','fakescale','flagline','mirrorweb','coder','quest','pixelcard','dollroom','kneel','goldfruit','goldhug','seatrip','race'):
+            E+=[l[a] for a in('lightAt','burstAt','climbAt','sayAt','whiteAt','nameAt','nameOut','typeAt','pressAt','breakAt','lidAt','windAt','darkAt','lineAt','eyeAt','tagAt','mazeAt','flagAt','goAt','foundAt','toolAt','armsAt','foldAt','badAt','askAt','askOut','replyAt','replyOut','sweepAt','doneAt','handAt','touchAt','goldAt','titleAt') if isinstance(l.get(a),(int,float))]+l.get('strikes',[])+l.get('winAt',[])+[x['at']+i for x in l.get('says',[]) for i in(0,x.get('d',1.4))]
             if l['kind']=='council' and 'burstAt' in l: E+=[l['burstAt']+.7,l['burstAt']+2.6] # floods with light, the last lumps grow
             if l['kind']=='shaft' and 'climbAt' in l: E+=[l['climbAt']+x for x in(1.1,1.7,3.5)]
             if l['kind']=='chatty': E+=[6.35]+[x['at']-.3 for x in l.get('says',[])[1:]] # happy eyes; the old answer is pushed up
