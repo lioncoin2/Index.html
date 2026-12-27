@@ -1,0 +1,16 @@
+# What is AI and where does it begin: a whole film from a topic alone
+100 s, twelve scenes, captions only, no picture ordered, own simple music. Form explaining. Facts in RESEARCH.md, words in SCRIPT.md, voice text in ORDER.md.
+Way: facts from opened pages, script, critic (four sentences were not true enough, all changed), scenes from recipes, two scenes failed with the judge and were drawn anew, second judge.
+
+## What the comparison taught
+1. The first picture must SHOW the first sentence. "It writes and answers you" over a dark machine that did nothing lost the judge in two seconds; a chat that answers from frame 1 needs no word.
+2. A definition is two things beside each other, not a character who grows. "Would be called smart in a human" became one board, solved twice, and one stamp used twice.
+3. A recipe that fits the mood but not the sentence is the wrong recipe. Four of seven borrowed scenes were replaced for that reason.
+4. A flag on a time line with one flag stood still for 2.6 s; four faces that turn grey while the calendar flies say the same and live.
+5. Rule first, then the mistake: show the big card with its mark ringed BEFORE the machine answers, else nobody knows why it is wrong.
+6. Bars, ticks and pictures of one moment come from ONE number. When each was random the net said cat over a dog and won with the shorter bar.
+7. Numbers on links: eight, none touching, never under 20 px of 540. More of them is dirt.
+8. A real number beside an invented example needs the word "example" on the example, else the picture claims what the source does not say.
+9. Captions without a voice: 46 px of 1280, box ends at least 6 % above the edge, and .7 + .3 s for every word; the scene is as long as its captions, not the other way round.
+10. Big numbers: show ONE digit first, fall back to the wall, then let somebody count: 1, 2, 3, and then years.
+11. A dark hole that means "nobody knows" needs somebody who looks into it.

@@ -216,4 +216,20 @@ Parts for new pictures: `Bits` (rising squares), `along`/`dl` (smooth line throu
 
 A red glow under soft smoke must lie BELOW the smoke in the list, else the renderer can draw a bright square round the thing above it.
 
+## Learning (own designs, whole pictures: `x:640,y:360,w:1280`, `depth:0`; times are scene times)
+| thing | what it is | how it lives | own fields |
+|---|---|---|---|
+| **firsttalk** | small hero beside a chat, then a page of steps | bubbles type, page falls in, lines struck, stamp | chat [[me,text,at,sec]], stepsAt, title steps stamp |
+| **sametask** | picture split: machine and human at the same board | pieces fly in, two stamps | name, splitAt doAt manAt stampAt, stamp |
+| **typepage** | typewriter and page | keys flash, letters come, red line, push in | text typeAt cps name pushAt |
+| **digitwall** | wall of digits, number, counter with a clock | camera falls back, rows drift, seconds then years | number numAt countAt years |
+| **twomonths** | four people at a desk, board, calendar | they blink, nod; sheets fly, hair turns white, beards grow | title titleAt, monthsAt, runAt runD |
+| **cardlesson** | machine as big as a room, one with cards | tape reels, lamps, eye looks at the card; counter, arrows red and green | cardsAt [[t,side,guess]], rush [from,to,n0,n1] |
+| **trainer** | net of balls with numbers on its links, picture left, two answers right | light runs forward, red runs back, numbers change, gold at the end | zoomAt inAt wrongAt fixAt rushAt rushEnd againAt knowAt, note |
+| **nextword** | line of words, three offers with bars, small mind | offers pop, one flies into the line | start, steps [{t,d,w[3],win}] |
+| **feeders** | crowd from behind, small mind over them in the sun | bits rise from each hand; talk, book, picture | gifts [t,t,t] |
+| **mirroreye** | the big eye, a crowd in its pupil | pupil breathes, arms wave | askAt |
+
+`mirrorweb` with `noEye:1` keeps its middle dark; `beast` with `ask:1` ends in a big question mark after `darkAt`; `mirrorweb` with `torchAt` lets somebody shine into the dark hole; `from` skips its black start; `niche` with `awake:1` has light running in its cables. Parts: `Mind` (small one-eyed hero), `Cat`, `Dog` in `things/learn.tsx`, also `Man` (somebody at a desk, `old` 0-1 turns grey).
+
 **The same thing for another topic:** maze = any task; store = market, bloodstream, class room; islands = shops, hospitals, countries; critter = germ, coin, voter, cell; strata and cutball = earth, tooth, skin, onion, company; board = any choice.

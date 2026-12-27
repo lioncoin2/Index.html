@@ -10,6 +10,19 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md`; change them there. R
 6. A web that grows looks alive when branches leave their point outwards and arrive outwards; straight or square joins look like a street map.
 7. Look at .1 s steps wherever a thing changes; times read from 1 s steps were wrong by up to .8 s.
 
+## ai-begins
+1. The first picture must SHOW the first sentence. "It writes and answers you" over a dark machine that did nothing lost the judge in two seconds; a chat that answers from frame 1 needs no word.
+2. A definition is two things beside each other, not a character who grows. "Would be called smart in a human" became one board, solved twice, and one stamp used twice.
+3. A recipe that fits the mood but not the sentence is the wrong recipe. Four of seven borrowed scenes were replaced for that reason.
+4. A flag on a time line with one flag stood still for 2.6 s; four faces that turn grey while the calendar flies say the same and live.
+5. Rule first, then the mistake: show the big card with its mark ringed BEFORE the machine answers, else nobody knows why it is wrong.
+6. Bars, ticks and pictures of one moment come from ONE number. When each was random the net said cat over a dog and won with the shorter bar.
+7. Numbers on links: eight, none touching, never under 20 px of 540. More of them is dirt.
+8. A real number beside an invented example needs the word "example" on the example, else the picture claims what the source does not say.
+9. Captions without a voice: 46 px of 1280, box ends at least 6 % above the edge, and .7 + .3 s for every word; the scene is as long as its captions, not the other way round.
+10. Big numbers: show ONE digit first, fall back to the wall, then let somebody count: 1, 2, 3, and then years.
+11. A dark hole that means "nobody knows" needs somebody who looks into it.
+
 ## board
 1. Inside of a head = one body cut in two halves that run to the edges in .4 s, the words stand between them. Violet woven light above and below, black band in the middle: the viewer knows "this is only thought" without a sound.
 2. A crowd gets human through NAMES: they float loose .7 s, then jump into rows one by one (arrivals spread over 1 s, in no order), the name is typed only after landing.
