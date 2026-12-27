@@ -1,0 +1,101 @@
+[
+ {
+  "kind": "kidney",
+  "way": "look up",
+  "signs": [
+   "bean with a notch",
+   "dark striped pyramids round a pale middle",
+   "middle runs into one yellow tube down",
+   "red vessel in, thicker blue one out, both at the notch",
+   "small cap on top"
+  ],
+  "flows": "dirt in with the blood, clean blood out, drops down",
+  "pages": [
+   "https://wellcomecollection.org/images?query=kidney%20section",
+   "https://wellcomecollection.org/images?query=kidney%20anatomy"
+  ],
+  "never": "blood running into the middle",
+  "stranger": "kidney, 98 sure, 7 (second stranger)",
+  "tries": 2,
+  "weak": "waste dots are drawn in the pyramids, filtering really happens in the outer layer; simplification"
+ },
+ {
+  "kind": "jetengine",
+  "way": "look up",
+  "signs": [
+   "white shell round it, open in front and behind",
+   "big fan with a pointed nose",
+   "wheels that get smaller, fire, wheels again",
+   "one line through the middle",
+   "air streaks past the core"
+  ],
+  "flows": "air in, a little through the fire, most of it round",
+  "pages": [
+   "https://www.grc.nasa.gov/www/k-12/airplane/aturbf.html",
+   "https://images.nasa.gov (turbofan)"
+  ],
+  "never": "rocket flame",
+  "stranger": "first round 93 sure, 6; second round 97 sure, 7",
+  "tries": 2,
+  "weak": "one shaft, real ones have two or three"
+ },
+ {
+  "kind": "octopus",
+  "way": "look up",
+  "signs": [
+   "bag behind the head",
+   "raised eyes with lying pupils",
+   "eight arms with two rows of suckers",
+   "skin that changes colour"
+  ],
+  "flows": "arms wave from root to tip, bag breathes, funnel blows",
+  "pages": [
+   "https://www.inaturalist.org/observations/299781028",
+   "https://www.inaturalist.org/observations/310744284",
+   "https://www.inaturalist.org/observations/104823203",
+   "https://www.inaturalist.org/observations/183899201",
+   "https://www.inaturalist.org/observations/108899266"
+  ],
+  "never": "mouth in the face; seven arms; air bubbles from the funnel (it blows water)",
+  "stranger": "99 sure, 7; 99 sure, 6.5; third round 98 sure, 7.5",
+  "tries": 3,
+  "weak": "seen only from the front; it cannot walk or swim away"
+ },
+ {
+  "kind": "priceweight",
+  "way": "compare",
+  "signs": [
+   "the same loaf",
+   "a scale",
+   "notes"
+  ],
+  "idea": "inflation: the same loaf needs more and more notes",
+  "losers": [
+   "banknote as a balloon: pretty, says nothing about bread",
+   "loaf that shrinks under one note: true too, but reads as hunger"
+  ],
+  "never": "two different loaves",
+  "stranger": "first round 78 sure, 7; second round 88 sure, 7.5",
+  "tries": 2,
+  "weak": "one single moment reads as trade; it needs its time"
+ },
+ {
+  "kind": "fearshadow",
+  "way": "compare",
+  "signs": [
+   "small cat",
+   "lamp behind it",
+   "giant shadow",
+   "somebody under a blanket"
+  ],
+  "idea": "fear makes a small thing big; light shows it",
+  "losers": [
+   "fist round a heart: worn out",
+   "eyes in the dark: says danger, not fear"
+  ],
+  "never": "a monster without its cat",
+  "stranger": "first round 85 sure; second round 90 sure, 7.5",
+  "tries": 2,
+  "weak": "without the end it reads as a real monster"
+ }
+]

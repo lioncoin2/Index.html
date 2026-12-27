@@ -60,6 +60,17 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md`; change them there. R
 3. The name "one survived" stood there before the others had died: start the sentence later (`before`), not the label.
 4. Busy: the three scenes have fewer empty fields (.07) than any studied chapter (.40-.45). In a real film calm scenes must stand between such ones.
 
+## imagined
+1. Three things drawn from pictures had their signs right at once; what was wrong was always a FLOW: where the tube starts, where the air leaves, where the blood stops. Follow every flow to its end.
+2. An idea without a picture is said by a movement, not by a symbol: the loaf drops, notes lift it, it drops again. One still of it reads as trade.
+3. A shadow, a scale or a mirror shows two sizes of one thing at once: good for fear, prices, rumours.
+4. Turning wheels from the side: a drum of leaning bands, narrow at the edges; single blades look like torn cards.
+5. Searching pictures: two words, one library that fits the subject, one call at a time. The big common library refused or was too busy most of the time.
+6. A thing needs its own place at once (folds of the body, floor of the sea, rushing clouds). On a plain colour the same drawing looked half finished.
+7. A mirrored limb needs its side mirrored too: the left arms were sheared and their suckers swam beside them, seen only by the second stranger. Count the limbs in three moments.
+8. Repairs can make a thing worse (octopus 7, then 6.5): after a repair the exam is taken again, never assumed.
+9. A small habit of drawing teaches a lie: bubbles for everything under water. Ask of each moving part what it is made of.
+
 ## prize
 1. The same table twice is the proof: first the honest list, then the same rows with a burning boat on top. Second time the rows are already half in at the cut, nobody has to read them again.
 2. Show the cheat from above and at rest: one still camera for 12 s, honest boats every 2 s, one boat that leaves the course, eats, hits, burns and goes round again. The loop is the explanation.

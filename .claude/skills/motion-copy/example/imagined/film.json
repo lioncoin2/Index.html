@@ -1,0 +1,346 @@
+{
+ "title": "imagined",
+ "start": 0,
+ "lines": [],
+ "pictures": {},
+ "rigs": {},
+ "scenes": [
+  {
+   "id": "m1",
+   "lines": [],
+   "sec": 6,
+   "world": "indigo",
+   "why": "the filter that never stops: dirt in, clean out, yellow down; then it falls ill",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "bodycave",
+     "id": "cave",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    },
+    {
+     "type": "object",
+     "kind": "kidney",
+     "id": "kid",
+     "x": 600,
+     "y": 322,
+     "w": 440,
+     "cutAt": 1.3,
+     "idle": 0.3,
+     "depth": 0.5,
+     "sickAt": 3.7,
+     "cause": "inside: illness, shown as a state of the drawing"
+    },
+    {
+     "type": "label",
+     "id": "nm",
+     "text": "الكلية",
+     "color": "#0b0624",
+     "ink": "#ffffff",
+     "size": 46,
+     "x": 640,
+     "y": 660,
+     "depth": 0,
+     "idle": 0,
+     "quiet": true,
+     "border": "#0b0624",
+     "in": {
+      "type": "pop",
+      "at": 0.3,
+      "d": 0.25
+     }
+    }
+   ],
+   "sound": [
+    {
+     "at": 1.3,
+     "kind": "shimmer",
+     "o": 0.8
+    },
+    {
+     "at": 3.7,
+     "kind": "swell",
+     "o": 0.8
+    }
+   ],
+   "recipe": "inside-of-an-organ"
+  },
+  {
+   "id": "m2",
+   "lines": [],
+   "sec": 6,
+   "world": "plasma",
+   "why": "air goes in, wheels turn, fire, push",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "skyrush",
+     "id": "sky",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    },
+    {
+     "type": "object",
+     "kind": "jetengine",
+     "id": "jet",
+     "x": 590,
+     "y": 372,
+     "w": 470,
+     "fireAt": 1.5,
+     "idle": 0.4,
+     "depth": 0.5,
+     "boostAt": 3.8
+    },
+    {
+     "type": "label",
+     "id": "nm",
+     "text": "محرك الطائرة",
+     "color": "#0b0624",
+     "ink": "#ffffff",
+     "size": 46,
+     "x": 640,
+     "y": 660,
+     "depth": 0,
+     "idle": 0,
+     "quiet": true,
+     "border": "#0b0624",
+     "in": {
+      "type": "pop",
+      "at": 0.3,
+      "d": 0.25
+     }
+    }
+   ],
+   "sound": [
+    {
+     "at": 1.4,
+     "kind": "swell",
+     "o": 0.8
+    },
+    {
+     "at": 1.7,
+     "kind": "whoosh-deep",
+     "o": 0.8
+    },
+    {
+     "at": 3.8,
+     "kind": "whoosh-deep",
+     "o": 1
+    }
+   ],
+   "recipe": "machine-cut-open"
+  },
+  {
+   "id": "m3",
+   "lines": [],
+   "sec": 6,
+   "world": "deep",
+   "why": "it is there, then it is a stone",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "seabed",
+     "id": "sea",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    },
+    {
+     "type": "object",
+     "kind": "octopus",
+     "id": "oct",
+     "x": 630,
+     "y": 362,
+     "w": 385,
+     "changeAt": 2.9,
+     "color2": "#6a5ad8",
+     "idle": 0.5,
+     "depth": 0.5
+    },
+    {
+     "type": "label",
+     "id": "nm",
+     "text": "الأخطبوط",
+     "color": "#0b0624",
+     "ink": "#ffffff",
+     "size": 46,
+     "x": 640,
+     "y": 660,
+     "depth": 0,
+     "idle": 0,
+     "quiet": true,
+     "border": "#0b0624",
+     "in": {
+      "type": "pop",
+      "at": 0.3,
+      "d": 0.25
+     }
+    }
+   ],
+   "sound": [
+    {
+     "at": 2.9,
+     "kind": "shimmer",
+     "o": 0.8
+    }
+   ],
+   "recipe": "animal-hides"
+  },
+  {
+   "id": "m4",
+   "lines": [],
+   "sec": 8.2,
+   "world": "indigo",
+   "why": "inflation: the same loaf, more and more notes",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "priceweight",
+     "id": "pw",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    },
+    {
+     "type": "label",
+     "id": "nm",
+     "text": "التضخم",
+     "color": "#0b0624",
+     "ink": "#ffffff",
+     "size": 46,
+     "x": 640,
+     "y": 660,
+     "depth": 0,
+     "idle": 0,
+     "quiet": true,
+     "border": "#0b0624",
+     "in": {
+      "type": "pop",
+      "at": 0.3,
+      "d": 0.25
+     }
+    }
+   ],
+   "sound": [
+    {
+     "at": 1.95,
+     "kind": "boom",
+     "o": 0.8
+    },
+    {
+     "at": 2.2,
+     "kind": "flutter",
+     "o": 0.8
+    },
+    {
+     "at": 3.45,
+     "kind": "boom",
+     "o": 0.8
+    },
+    {
+     "at": 3.7,
+     "kind": "flutter",
+     "o": 0.8
+    },
+    {
+     "at": 5.25,
+     "kind": "boom",
+     "o": 0.8
+    },
+    {
+     "at": 5.5,
+     "kind": "flutter",
+     "o": 0.8
+    },
+    {
+     "at": 7,
+     "kind": "flip",
+     "o": 0.8
+    }
+   ],
+   "recipe": "same-thing-costs-more"
+  },
+  {
+   "id": "m5",
+   "lines": [],
+   "sec": 7.4,
+   "world": "warm",
+   "why": "fear makes a small thing big",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "fearshadow",
+     "id": "fs",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "seeAt": 5.0
+    },
+    {
+     "type": "label",
+     "id": "nm",
+     "text": "الخوف",
+     "color": "#0b0624",
+     "ink": "#ffffff",
+     "size": 46,
+     "x": 640,
+     "y": 660,
+     "depth": 0,
+     "idle": 0,
+     "quiet": true,
+     "border": "#0b0624",
+     "in": {
+      "type": "pop",
+      "at": 0.3,
+      "d": 0.25
+     }
+    }
+   ],
+   "sound": [
+    {
+     "at": 1.0,
+     "kind": "riser",
+     "o": 0.8
+    },
+    {
+     "at": 3.9,
+     "kind": "swell",
+     "o": 0.8
+    },
+    {
+     "at": 5.0,
+     "kind": "click",
+     "o": 0.8
+    },
+    {
+     "at": 5.3,
+     "kind": "sparkle",
+     "o": 0.8
+    }
+   ],
+   "recipe": "small-thing-giant-shadow"
+  }
+ ],
+ "w": 1920,
+ "h": 1080,
+ "digits": "ar",
+ "lang": "ar"
+}

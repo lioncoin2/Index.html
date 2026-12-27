@@ -62,7 +62,7 @@ Common fields: `w` (radius 100 of the drawing = w/2), `color`, `sick` 0-1 or `si
 | Laboratory | microscope, glasses, round window beside it | glass bubbles | what the window shows gets clean | picture + `lens` |
 | Newspaper, phone | paper with torn edges; screen with light | photo starts to live | screen gets dark | picture + `window` |
 
-**Same thing, other film** (volcano, money, sleep): keep the construction: a simple round or square body, 3-5 tones, one part that never stops, one colour that means "bad", one way to multiply. Write the new thing into a family file in `engine/src/things/` (agent `object-maker`) if it is simple and returns often; order it as a picture if it is a character or a place.
+**Same thing, other film** (volcano, money, sleep): keep the construction: a simple round or square body, 3-5 tones, one part that never stops, one colour that means "bad", one way to multiply. Write the new thing into a family file in `engine/src/things/` (agent `takhayyuli`) if it is simple and returns often; order it as a picture if it is a character or a place.
 
 ## From R6 and R7 (`engine/src/things/voyage.tsx`, `machines.tsx`; example/sun-journey, example/germ-secret)
 Whole pictures want `x:640,y:360,w:200`. All else is drawn 1:1 at `w` 200.
@@ -221,6 +221,12 @@ A red glow under soft smoke must lie BELOW the smoke in the list, else the rende
 |---|---|---|---|
 | **firsttalk** | small hero beside a chat, then a page of steps | bubbles type, page falls in, lines struck, stamp | chat [[me,text,at,sec]], stepsAt, title steps stamp |
 | **sametask** | picture split: machine and human at the same board | pieces fly in, two stamps | name, splitAt doAt manAt stampAt, stamp |
+| **kidney** | bean cut open: striped pyramids, pale middle, tube, two vessels, cap | blood in with dirt, clean out, drops down; beats | cutAt sickAt |
+| **jetengine** | shell cut open, fan, wheels, fire, tail, pylon | fan and wheels turn, air streaks round and through | fireAt boostAt bare |
+| **octopus** | bag, raised eyes, eight arms with suckers, funnel | arms wave root to tip, breathes, bubbles, changes skin | color2 changeAt look |
+| **priceweight** | scale, same loaf, notes from a wallet, window with day and night | loaf gets heavier, more notes lift it, at last a moth | rounds emptyAt |
+| **fearshadow** | cat, lamp, giant shadow, child in bed | shadow grows and reaches out, heartbeat in red; light on: only a cat | growAt seeAt |
+| **bodycave**, **seabed**, **skyrush** | whole pictures, places for an organ, a sea animal, something that flies | folds breathe; light shafts, weed, fish; clouds rush | speed (skyrush) |
 | **moviemonster** | the machine monster, a cinema | picture shrinks onto the screen, screen off, question mark drops | shrinkAt offAt dropAt |
 | **typepage** | typewriter and page | keys flash, letters come, red line, push in | text typeAt cps name pushAt |
 | **digitwall** | wall of digits, number, counter with a clock | camera falls back, rows drift, seconds then years | number numAt countAt years |

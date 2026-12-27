@@ -1,1 +1,0 @@
-../skills/motion-copy/agents/object-maker.md
