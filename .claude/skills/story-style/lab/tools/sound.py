@@ -52,7 +52,7 @@ def squish(d=.5, seed=2, **o): return norm(band(grains(d, 70, lambda r: sweep(16
 def scrape(d=.8, **o): t = tt(d); return norm(band(noise(d), 1800, 8000) * (.55 + .45 * np.abs(np.sin(2 * np.pi * 23 * t))) * env(d, .1, .2) + .8 * grains(d, 90, lambda r: click(1500 + 4000 * r.rand(), .012), 5))
 def crackle(d=2., rate=40, seed=3, **o): return norm(grains(d, rate, lambda r: band(noise(.03), 1200, 9000) * env(.03, .001, .025), seed) * env(d, .2, .4))
 def germs(d=4., rate=9, seed=4, **o): return norm(grains(d, rate, lambda r: sweep(300 + 500 * r.rand(), 700 + 900 * r.rand(), .05) * env(.05, .004, .045), seed, lambda u: .25 + .75 * u))
-def cells(d=3., rate=6, seed=6, **o): return norm(grains(d, rate, lambda r: sweep(240 + 120 * r.rand(), 90, .13, .6) * env(.13, .003, .12), seed))
+def cells(d=3., rate=6, seed=6, **o): return norm(grains(d, rate, lambda r: sweep(240 + 120 * r.rand(), 90, .13, .6) * env(.13, .03, .1), seed))
 def sizzle(d=3., **o): return norm(band(noise(d), 3000, 10000) * .3 * env(d, .4, .8) + grains(d, 60, lambda r: band(noise(.02), 2500, 9000) * env(.02, .001, .018), 9) * env(d, .4, .8))
 def water(d=5., fade=.15, **o):
     x = band(noise(d), 500, 4200) * .3 + band(noise(d), 120, 500) * .5 + .5 * grains(d, 170, lambda r: sweep(700 + 1500 * r.rand(), 1600 + 2400 * r.rand(), .018) * env(.018, .002, .015), 8); return norm(x * env(d, fade, fade, 1))
@@ -62,7 +62,7 @@ def chime(notes=(880, 1318.5, 1760), **o):
     for i, f in enumerate(notes): add(x, sum(a * click(f * k, 1.2) for k, a in ((1, 1), (2.0, .35), (3.01, .15))), i * .09)
     return norm(x * env(1.6, .002, .8))
 def shimmer(d=4., seed=5, **o): return norm(grains(d, 9, lambda r: click(float(r.choice([1174.7, 1396.9, 1760, 2093, 2349.3, 2793.8])), .5), seed) * env(d, .5, 1.) + .12 * band(noise(d), 5000, 11000) * env(d, 1., 1.))
-def heart(**o): x = np.zeros(int(.7 * SR)); add(x, sweep(95, 42, .16) * env(.16, .004, .15), 0); add(x, .7 * sweep(85, 40, .16) * env(.16, .004, .15), .24); return norm(x)
+def heart(**o): x = np.zeros(int(.7 * SR)); add(x, sweep(95, 42, .2) * env(.2, .035, .16), 0); add(x, .7 * sweep(85, 40, .2) * env(.2, .035, .16), .24); return norm(x)
 def buzz(d=1., f=110, **o): t = tt(d); return norm(band(np.sign(np.sin(2 * np.pi * f * t)) * (1 + .4 * np.sin(2 * np.pi * 13 * t)), 80, 1400) * env(d, .1, .2))
 def motor(d=1.2, up=True, **o):
     t = tt(d); f = np.interp(t / d, [0, .3, 1], [38, 52, 66 if up else 44]); p = np.cumsum(f) / SR; x = np.sin(2 * np.pi * p) + .7 * np.sign(np.sin(2 * np.pi * p * 2)) * .5 + band(noise(d), 200, 1800) * .5 * (.5 + .5 * np.sin(2 * np.pi * p)); return norm(x * env(d, .12, .5))
@@ -89,10 +89,10 @@ def bed(dur=24., bpm=100, key=0, seed=0):
         pad = sum(np.sin(2 * np.pi * root * 4 * 2 ** (s / 12) * (1 + dt) * t + s) for s in tri for dt in (-.003, .003)) * .05
         add(x, (pad + .1 * np.sin(2 * np.pi * root * 2 * t) * (1 + .25 * np.sin(2 * np.pi * .8 * t))) * e, t0)
         for j in range(8):  # eighth-note bass pulse
-            u = tt(.29); f = root * 2 * (2 if j in (3, 6) else 1)
-            p = np.tanh(1.8 * np.sin(2 * np.pi * f * u) + .5 * np.sin(2 * np.pi * f * 2 * u)) * np.exp(-u * 5.5) * np.sin(np.minimum(u / .045, 1) * np.pi / 2) ** 2 * np.clip((.29 - u) / .06, 0, 1)
+            u = tt(.42); f = root * 2 * (2 if j in (3, 6) else 1)
+            p = np.tanh(1.8 * np.sin(2 * np.pi * f * u) + .5 * np.sin(2 * np.pi * f * 2 * u)) * np.exp(-u * 3.6) * np.sin(np.minimum(u / .07, 1) * np.pi / 2) ** 2 * np.clip((.42 - u) / .16, 0, 1)
             add(x, p * (.42 if j % 2 == 0 else .27), t0 + j * b / 2)
-        for j in range(4): add(x, soft(thud(), .03)[:int(.3 * SR)] * (.26 if j % 2 == 0 else .1), t0 + j * b)
+        for j in range(4): add(x, soft(thud(), .05)[:int(.3 * SR)] * (.2 if j % 2 == 0 else .08), t0 + j * b)
         for j in range(8):  # soft pizzicato figure
             s = (tri[0], tri[2], tri[1] + 12, tri[2], 12, tri[2], tri[1], tri[0] + 12)[j]; u = tt(.4); f = root * 8 * 2 ** (s / 12)
             while f > 700: f /= 2
@@ -123,12 +123,13 @@ def hit(x):  # the first moment of every effect stands out more
 
 def build(c):
     dur = c.get('dur', 24); n = int(dur * SR); t = tt(dur); g = np.ones(n)
-    a, z = c.get('dip', [dur - 3.6, dur - 2]); g = 1 - .55 * np.clip((t - a) / .25, 0, 1) * np.clip((z + .1 - t) / .2, 0, 1)  # hush before the loop
+    a, z = c.get('dip', [dur - 3.6, dur - 2]); g = 1 - c.get('hush', .55) * np.clip((t - a) / .25, 0, 1) * np.clip((z + .1 - t) / .2, 0, 1)  # hush before the loop
     fx = np.zeros(n * 2)
     for q in c['cues']:
-        name, at, vol, o = q[0], q[1], q[2], (q[3] if len(q) > 3 else {}); add(fx, (FX[name](**o) if name in HARD else soft(FX[name](**o), .02)) * vol, at)
-    fx[:n] += fx[n:2 * n]; fx = band(fx[:n], 55, 16000, .15) * (.45 + .55 * (g - .45) / .55)  # tails wrap to the start: the loop has no seam
+        name, at, vol, o = q[0], q[1], q[2], (q[3] if len(q) > 3 else {}); add(fx, (FX[name](**o) if name in HARD else soft(FX[name](**o), .02)) * vol * {'cells': .55, 'heart': .75}.get(name, 1), at)
+    fx[:n] += fx[n:2 * n]; fx = band(fx[:n], 55, 16000, .15) * (.45 + .55 * (g - g.min()) / (1 - g.min() + 1e-9))  # tails wrap to the start: the loop has no seam
     e = np.sqrt(np.convolve(fx ** 2, np.ones(4410) / 4410, 'same')); duck = 1 - .4 * np.clip(e / .2, 0, 1)
+    lv = c.get('level', []); q = 10 ** (np.interp(t, [p[0] for p in lv], [p[1] for p in lv]) / 20) if lv else 1.; fx = fx * q; g = g * q  # level: [[second, dB], ...] from tone of the reference
     b = bed(dur, c.get('bpm', 100), c.get('key', 0)); return wide(tone(shape(b / np.sqrt((b ** 2).mean()) * .15 * c.get('bed', 1) * g * duck + hit(fx) * 1.3 * c.get('fx', 1)), c.get('eq', {})), c.get('width', -3.))
 
 
