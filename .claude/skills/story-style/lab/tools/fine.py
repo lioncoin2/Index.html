@@ -9,4 +9,4 @@ def grid(p, dur=24):
 if __name__ == '__main__':
     ours, cues, ref = sys.argv[1:4]; c = json.load(open(cues)); A, B = grid(ref), grid(ours); old = np.array(c.get('fine', np.zeros(A.shape)))
     loud = np.maximum(A, B) > A.max(0) - 34; D = np.where(loud, A - B, 0)
-    print('mean difference per layer', *('%.1f' % np.abs(D[:, j])[loud[:, j]].mean() for j in range(4)), 'dB'); c['fine'] = np.clip(old + .85 * D, -26, 14).round(1).tolist(); json.dump(c, open(cues, 'w'))
+    print('mean difference per layer', *('%.1f' % np.abs(D[:, j])[loud[:, j]].mean() for j in range(4)), 'dB'); c['fine'] = np.clip(old + .85 * D, -26, 20).round(1).tolist(); json.dump(c, open(cues, 'w'))

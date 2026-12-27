@@ -205,3 +205,13 @@ Add one line per lesson. Delete a line that proves wrong.
 | a sheet or cloth ends in mid-air | its lower edge lies inside the picture | let it run on far below the frame, and lean it the way the reference leans |
 | a swollen ball melts into the nose and loses its shape | the join was blended over more than half of its radius | blend over about .7 of the smaller radius: the ball stays round, the crease goes |
 | a pout looks like a beak | deep groove, dark line, wide joins | shallow groove, half the line colour, both lips nearly as wide as each other |
+
+## Round 9 (two more independent judges)
+| symptom | cause | cure |
+|---|---|---|
+| new stubble lies sideways like splinters | short hairs were turned along the skin normal, and perspective tips them outwards | only dots use the normal; from the first visible length on, hairs lie along their growth direction |
+| a swelling shows a sharp arc across the nose | the patch that is sculpted again ended while its blend was still changing the skin | let the blend reach at least as far as the swelling's radius, and sink the patch under the skin only where the blend has ended |
+| fingertips close the gap that the nails should leave | the flesh is as long as the nail | shorten the flesh under the nail (`finger({ tp: .2 })`), so that the nail stands free |
+| hair ends as a solid slab | equal density along the whole streak | fewer strands, very different lengths in fine clusters, a few strands across the parting |
+| things pop up in place (germs in the ear film) | only their size was animated | let every new thing travel a short way from where it comes from, slowing down as it arrives |
+| a part that should be healthy draws the eye | it shakes with a large, fast movement | movement of healthy parts: small (under 8 px) and slow |
