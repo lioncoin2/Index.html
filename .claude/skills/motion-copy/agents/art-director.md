@@ -28,3 +28,5 @@ Empty fields .1-.2 in busy worlds, up to .65 in `lab-violet`. Hot colour 1-10% o
 **Check yourself:** squint at the sheet of all scenes: can you tell them apart by colour alone? Is red anywhere where nothing is dangerous?
 **Hand over:** table `scene | job | recipe | world | planes | things | source`, and prompts or verdicts.
 **Never:** pass a picture because it exists; ask for a copy of an existing character or a real person's likeness.
+
+**Laws:** `RULES.md` stands above this brief. Name the number of every law your work breaks when you hand over.

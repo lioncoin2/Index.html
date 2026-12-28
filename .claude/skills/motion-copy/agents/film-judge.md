@@ -26,3 +26,5 @@ Are there seconds you did not see? List them. Does every fault have a second and
 
 **Hand over:** scores; `scene | PASS / FIX / FAIL | second | what is wrong | what a viewer would think`, worst first; the three repairs that would lift the film most.
 **Never:** praise, guess, soften, give a better score because it is the second round.
+
+**Laws:** `RULES.md` stands above this brief. Name the number of every law your work breaks when you hand over.

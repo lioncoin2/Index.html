@@ -64,10 +64,10 @@ After every film: which scene did the user like least? Repair its recipe, not on
 
 ## The colour law and the frame law (799 measured pictures of the three sharpest films, `library/cards/all.json`)
 Two blind judges gave new scenes 38 and 36 of 100 although each thing was drawn well: blue sky, green grass, whole animal from the side in the middle, a post card. The studied films do this:
-1. **One ruling hue per picture**, in 4 to 6 steps from near black to light: 63 of 100 pictures hold one hue almost purely. Blue, teal and violet lead, then red and orange; green is rare and never the green of grass.
+1. **One ruling hue per picture**, in 4 to 6 steps from near black to light: 63 of 100 pictures hold one hue almost purely. Blue, teal and violet lead, then red and orange; green as ruling hue is rare.
 2. **One small clashing colour on the subject**: middle value 3 of 100 parts of the picture, seldom over 8.
 3. **Dark**: middle lightness 20 of 100, 71 of 100 parts dark, 3 of 100 very bright. Strength of colour 77 of 100.
 4. **Forms:** 2 big, 9 middle, 42 small ones; 17 light rims, 4.6 px wide on the 1280 stage; edges only 29 of 100 straight.
-5. **The biggest form stands off the middle** by about half of the half width; whole side views in the centre are the exception.
+5. **The biggest form** stands a quarter of the half width beside the middle (middle value; upright films nearly in the middle). It is a habit, not a law.
 How: `tools/cards.py find WORD` gives the numbers of the shots nearest to the subject BEFORE drawing. `tools/grade.py auto FILM` puts the measured ladder of a studied shot over scenes in natural colours and keeps the colour of the subject; `fit` for one scene by hand. The camera goes in: `s` 1.3-1.8, `r` 3-8 degrees, subject cut by the edge. Then LOOK, then `tools/cards.py compare`.
 Proof: the same drawings went from 38 to 53 of 100 with ladder and camera alone (other judge, other moments). Do not tilt every scene and do not put dust dots into every scene: the judge names both as a give-away. What still separates most: faces and outlines.

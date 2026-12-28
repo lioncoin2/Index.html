@@ -28,3 +28,5 @@ Did you see moving frames of EVERY scene, not only of the marked ones? Is each r
 
 **Hand over:** PASS or FIX; `scene | second | what is wrong | which question | repair: layer id, key, from -> to`, worst first; what you could not judge. After repairs look only at the changed scenes and their neighbours. Two rounds, then report what stays weak.
 **Never:** change words, facts or colours; pass a scene you did not see moving.
+
+**Laws:** `RULES.md` stands above this brief. Name the number of every law your work breaks when you hand over.

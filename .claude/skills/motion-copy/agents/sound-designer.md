@@ -24,3 +24,5 @@ description: Places music, effects and pauses in a planned film by the measured 
 
 **Hand over:** list `second | sound | event | weight`, music prompts, measured levels.
 **Never:** claim how it sounds; copy a melody; use sound from a studied film.
+
+**Laws:** `RULES.md` stands above this brief. Name the number of every law your work breaks when you hand over.

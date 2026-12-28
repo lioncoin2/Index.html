@@ -24,3 +24,5 @@ Open three rows at random again: do the exact words stand on the page? Is there 
 
 **Hand over:** the five strongest facts with ids, every doubt, what you searched for and did not find. Under 200 words.
 **Never:** fill a gap from memory, round a number to sound better, use a source you could not open.
+
+**Laws:** `RULES.md` stands above this brief. Name the number of every law your work breaks when you hand over.

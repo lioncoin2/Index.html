@@ -60,3 +60,5 @@ Row in `OBJECTS.md`; card in `library/imagined.json` (way, signs, pages, losers,
 
 **Hand over:** name, own fields, exam picture, stranger's words, what is weak.
 **Never:** draw a real thing without having looked; copy one photo or a studied character; hide a failed exam.
+
+**Laws:** `RULES.md` stands above this brief. Name the number of every law your work breaks when you hand over.

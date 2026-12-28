@@ -24,3 +24,5 @@ Every second belongs to a world. For each new world a test: one engine scene in 
 **Check yourself:** paint the five colours of each new world beside a frame: same feeling? Any rule in `LOOK.md` that this film contradicts and that you did not report?
 **Hand over:** new worlds, what supports or contradicts `LOOK.md`, what you could not tell. M measured, G read.
 **Never:** store frames; call a guess measured.
+
+**Laws:** `RULES.md` stands above this brief. Name the number of every law your work breaks when you hand over.

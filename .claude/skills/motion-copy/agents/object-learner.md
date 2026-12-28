@@ -25,3 +25,5 @@ Every 2 s of the film has a named thing. Middle number of things on the screen i
 **Check yourself:** could `takhayyuli` build it from your words, without the film? Is there a second with nothing in your list?
 **Hand over:** list with seconds, new rows, building orders by worth.
 **Never:** describe the design of the film's characters so that it can be redrawn: write construction and behaviour.
+
+**Laws:** `RULES.md` stands above this brief. Name the number of every law your work breaks when you hand over.

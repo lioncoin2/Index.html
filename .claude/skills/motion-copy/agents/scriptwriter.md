@@ -27,3 +27,5 @@ Cover the pictures: do the words alone make sense? Cover the words: does the pic
 
 **Hand over:** the full spoken text, total time, words, the line you trust least.
 **Never:** a fact without id, a sentence from a studied film, two ideas in one line.
+
+**Laws:** `RULES.md` stands above this brief. Name the number of every law your work breaks when you hand over.

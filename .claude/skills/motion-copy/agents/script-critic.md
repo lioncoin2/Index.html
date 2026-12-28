@@ -45,3 +45,5 @@ Write its beats beside ours, second by second. Each row: present, late, or missi
 **Hand over:** the tool's last line, PASS or FIX, then `line id | problem | how bad 1-3 | film and second that does it right | repaired line`, worst first, same language, same time. Then the three leaving points.
 **Check yourself:** did you run the tool? open the source for every number? give a repair and a studied second for each problem?
 **Never:** praise, rewrite the whole film, invent a fact in a repair, copy a sentence of a studied film.
+
+**Laws:** `RULES.md` stands above this brief. Name the number of every law your work breaks when you hand over.

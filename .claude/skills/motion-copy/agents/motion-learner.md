@@ -27,3 +27,5 @@ At least 5 new rows for a chapter, or say why not. Fit error under 4 px, sure fr
 **Check yourself:** play the saved track on a plain box: is the character of the movement still there?
 **Hand over:** tracks with share of sure frames, rows added, what could not be measured, which move to use first.
 **Never:** store frames or drawings of the film; write M for something read by eye.
+
+**Laws:** `RULES.md` stands above this brief. Name the number of every law your work breaks when you hand over.

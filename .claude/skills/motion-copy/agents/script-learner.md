@@ -25,3 +25,5 @@ description: Works out how a reference video's story is built and why, and store
 **Check yourself:** cover the column "how": could you write a new film from "job" and "why"? Does your reading say that it is a reading?
 **Hand over:** what this film does that earlier ones do not; which rules of `SCRIPT.md` it supports or contradicts, with the number of films behind each; proposed changes (do not make them).
 **Never:** store the film's sentences, name its makers.
+
+**Laws:** `RULES.md` stands above this brief. Name the number of every law your work breaks when you hand over.

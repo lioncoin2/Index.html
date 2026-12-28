@@ -1,0 +1,96 @@
+"""THE LAWS OF THE STYLE, checked by machine. The words stand in RULES.md, the limits in library/rules.json; no limit is a guess, all come from the measured cards of the studied films.
+rules.py learn                 limits from library/cards (after every new film), and the proof: how many stretches of the studied films keep them
+rules.py learned [rN ..]       L-laws: is everything stored of every studied film?
+rules.py check FILM_DIR        P-laws from film.json, C-laws from one still of every scene; writes FILM_DIR/laws.json; ends with an error when a law is broken
+rules.py judge FILM_DIR LIKENESS "main fault"   writes down what the blind judge gave (J-law)
+rules.py user FILM_DIR "words of the user"      the user wants the film although a J-law is not met; only after they said so
+An exception for one scene: "law":{"C2":"reason"} in the scene. film.py render (not --draft) refuses a film whose laws are not kept."""
+import sys,json,os,glob,hashlib,subprocess as sp,colorsys,numpy as np
+S=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0,S+'/tools'); G=S+'/library/rules.json'; W=np.array([.299,.587,.114]); GOAL=65
+LAW=dict(pure=('C1','one ruling hue','mean','take a ladder: grade.py fit FILM SCENE rN I'),clash=('C2','share of the clashing colour','mean','one small spot on the subject, no more; or none at all: grade.py --keep='),
+ col=('C3','strength of colour 0-100','med','colours are washed out: no grey, no white haze, no cream over everything; choose a pure ladder'),grey=('C4','share of grey','mean','tint greys and whites with the ruling hue'),
+ light=('C5','lightness 0-100','med','too light: dark field, light only from the source; too dark: let the source reach the subject'),mid=('C6','middle forms','med','too many things of equal weight: join them, let some sink into the ruling hue'),small=('C7','small forms','med','too much small stuff: cluster it in one place, leave the rest calm'),
+ rims=('C8','light rims','med','a rim only on the subject and only on the side of the light'))
+rgb=lambda h:np.array([int(h[k:k+2],16) for k in(1,3,5)])/255
+far=lambda x,y:abs((x-y+180)%360-180)
+def feat(c):
+    p=[(rgb(h),s) for h,s in c['palette']]; H=[(colorsys.rgb_to_hsv(*x),x,s) for x,s in p]; z=sum(s*h[1]*h[2]*np.exp(2j*np.pi*h[0]) for h,x,s in H); n=sum(s*h[1]*h[2] for h,x,s in H); hue=float(np.degrees(np.angle(z))%360)
+    return dict(hue=hue,pure=float(abs(z)/max(1e-6,n)),clash=sum(s for h,x,s in H if max(x)-min(x)>.25 and far(h[0]*360,hue)>60),col=100*n/max(.01,sum(s*h[2] for h,x,s in H)),grey=sum(s for h,x,s in H if h[1]<.25 and h[2]>.25),light=c['light'],mid=c['forms'][1],small=c['forms'][2],rims=c['rims'])
+val=lambda L,k:float((np.mean if LAW[k][2]=='mean' else np.median)([x[k] for x in L]))
+def studied():
+    R={}
+    for f in sorted(glob.glob(S+'/library/cards/r*.json')): R[os.path.basename(f)[:-5]]=[feat(cs[0]) for i,cs in sorted(json.load(open(f))['shots'].items(),key=lambda x:int(x[0]))]
+    return R
+def change(L): return float(np.mean([far(a['hue'],b['hue'])>25 or abs(a['light']-b['light'])>10 for a,b in zip(L,L[1:])])) if len(L)>1 else 1.
+def broken(L,T): return [k for k in LAW if not T[k][0]<=val(L,k)<=T[k][1]]+(['change'] if change(L)<T['change'][0] else [])
+def learn():
+    R=studied(); win=[L[i:i+9] for L in R.values() for i in range(0,max(1,len(L)-8),3)]; T={}
+    for k in LAW: v=[val(w,k) for w in win]; T[k]=[round(float(np.percentile(v,10)),2) if k in('pure','col','light') else 0,round(float(np.percentile(v,90)),2) if k not in('pure','col') else 1 if k=='pure' else 100]
+    T['change']=[round(float(np.percentile([change(w) for w in win],10)),2),1]; b=[len(broken(w,T)) for w in win]
+    T['whole_films']={r:broken(L,T) for r,L in R.items()}; T['allowed']=max(len(x) for x in T['whole_films'].values()); T['windows']=len(win); T['kept']=round(float(np.mean([x<=T['allowed'] for x in b])),2); json.dump(T,open(G,'w'),indent=1); print(json.dumps(T,indent=1))
+def learned(q):
+    bad=0
+    for r in q or [f'r{i}' for i in range(1,len(glob.glob(S+'/library/shots/r*.json'))+1)]:
+        E=[]; L=json.load(open(f'{S}/library/shots/{r}.json')); L=L if isinstance(L,list) else L['shots']
+        for d,x in (('motion','json'),('cards','json'),('look','json'),('sound','json'),('scripts','md')):
+            if not os.path.exists(f'{S}/library/{d}/{r}.{x}'): E.append('L1 nothing stored in library/'+d)
+        n=[i for i,s in enumerate(L) if not str(s.get('see','')).strip()]; 
+        if n: E.append(f'L2 shots without a note: {n}')
+        if os.path.exists(f'{S}/library/cards/{r}.json'):
+            c=json.load(open(f'{S}/library/cards/{r}.json'))['shots']; n=[i for i,s in enumerate(L) if str(i) not in c and not {'ad','advert','sponsor','shop'}&set(s.get('tags') or [])]
+            if n: E.append(f'L3 shots without a card: {n}')
+        C=json.load(open(S+'/library/copied.json'))['films'].get(r,[]); m=len({i for e in C for i in range(e['shots'][0],e['shots'][1]+1)}); bad+=len(E); print(f'{r}: {len(L)} shots, {m} rebuilt beside the original','' if E else '| everything measured is stored'); [print('  ',e) for e in E]
+    return bad
+def plan(F,d):
+    E=[]; sc=F['scenes']; low=lambda s,k:k in (s.get('law') or {})
+    if '/motion-copy/example/' not in os.path.abspath(d)+'/' and not F.get('before_parts'):
+        import parts; E+=['P1 '+e for e in parts.gate(d)]
+    for s in sc:
+        if not s.get('why') and not low(s,'P2'): E.append(f"P2 scene {s['id']}: no why")
+        for k,v in (s.get('law') or {}).items():
+            if len(str(v))<12: E.append(f"scene {s['id']}: exception {k} without a real reason")
+    t=[s['id'] for s in sc if any(abs(k.get('r',0))>2 for k in s.get('camera') or [])]
+    if len(t)>max(2,len(sc)/3): E.append(f'P3 {len(t)} of {len(sc)} scenes are tilted, one in three at most: '+' '.join(t))
+    big=lambda s:next((l.get('kind') for l in s['layers'] if l.get('type')=='object'),None)
+    E+=[f"P4 scenes {a['id']} and {b['id']}: same main thing twice running" for a,b in zip(sc,sc[1:]) if big(a) and big(a)==big(b) and not low(b,'P4')]
+    return E
+def job(f):
+    import cv2,cards; cv2.setNumThreads(1); I=cv2.imread(f); return f,feat(cards.card(cv2.resize(I,(1280,720) if I.shape[1]>=I.shape[0] else (720,1280),interpolation=cv2.INTER_AREA)))
+stamp=lambda d:hashlib.sha1(open(d+'/film.json','rb').read()).hexdigest()[:12]
+def check(d):
+    from multiprocessing import Pool
+    F=json.load(open(d+'/film.json')); E=plan(F,d); T=json.load(open(G)); py=sys.executable; tm=json.loads(sp.run([py,S+'/tools/film.py','times',d],capture_output=True,text=True,check=True).stdout.strip().splitlines()[-1])
+    if len(tm)>24: tm=[tm[round(i*(len(tm)-1)/23)] for i in range(24)]
+    ts=[round(s['from']+(s['to']-s['from'])*.6,2) for s in tm]; r=sp.run([py,S+'/tools/film.py','still',d,d+'/.laws.jpg']+[str(t) for t in ts],env=dict(os.environ,SHARP='1',MUTE='1'),capture_output=True,text=True)
+    if r.returncode: sys.exit('no stills: '+(r.stdout+r.stderr)[-600:])
+    os.remove(d+'/.laws.jpg'); fs=[f'{d}/.work/s{t}.jpg' for t in ts]
+    with Pool(3) as p: C=dict(p.map(job,fs))
+    A=[C[f] for f in fs]; ex={s['id']:s.get('law') or {} for s in F['scenes']}; n=0; out={}; print(f"{'law':5}{'':32}{'ours':>7}  studied")
+    for k,(c,name,_,how) in LAW.items():
+        L=[x for x,s in zip(A,tm) if c not in ex[s['id']]] or A; v=val(L,k); lo,hi=T[k]; bad=not lo<=v<=hi; n+=bad; out[c]=round(v,2); print(f"{c:5}{name:32}{v:7.2f}  {lo} - {hi}  {'BROKEN' if bad else 'kept'}")
+        if bad: w=sorted(zip(A,tm),key=lambda x:x[0][k],reverse=v>hi)[:6]; print('       worst:',' '.join(f"{s['id']}={x[k]:.2f}" for x,s in w),'->',how); 
+    v=change(A); bad=v<T['change'][0]; n+=bad; out['C9']=round(v,2); print(f"{'C9':5}{'neighbours differ in hue or light':32}{v:6.2f}  {T['change'][0]} - 1  {'BROKEN' if bad else 'kept'}")
+    [print('BROKEN',e) for e in E]; ok=not E and n<=T['allowed']; J={}
+    if os.path.exists(d+'/laws.json'): J={k:v for k,v in json.load(open(d+'/laws.json')).items() if k in('judge','user')}
+    json.dump(dict(film=stamp(d),numbers=out,broken=n,plan=E,ok=ok,**J),open(d+'/laws.json','w'),ensure_ascii=False,indent=1); print(f"{n} colour and form laws broken ({T['allowed']} allowed: no studied film breaks more), {len(E)} plan laws broken:",'PASS' if ok else 'FAIL'); return ok
+def gate(d):
+    """called by film.py before the last render: list of what is missing"""
+    F=json.load(open(d+'/film.json'))
+    if '/motion-copy/example/' in os.path.abspath(d)+'/' or F.get('before_parts'): return []
+    f=d+'/laws.json'
+    if not os.path.exists(f): return ['the laws were never checked: rules.py check FILM']
+    J=json.load(open(f)); E=[]
+    if J.get('film')!=stamp(d): E.append('film.json was changed after the laws were checked: rules.py check FILM')
+    elif not J['ok']: E.append(f"{J['broken']} colour and form laws and {len(J['plan'])} plan laws are broken: rules.py check FILM")
+    j=J.get('judge')
+    if not j: E.append('J1 no blind judge has seen it: exam.py mix, hand-judge, then rules.py judge')
+    elif j['likeness']<GOAL and not J.get('user'): E.append(f"J2 the blind judge gave {j['likeness']}, {GOAL} is the goal ({j['fault']}): repair, or show the user the number and write down their yes with rules.py user")
+    return E
+if __name__=='__main__':
+    a=sys.argv[1:]
+    if not a: sys.exit(__doc__)
+    if a[0]=='learn': learn()
+    elif a[0]=='learned': sys.exit(1 if learned(a[1:]) else 0)
+    elif a[0]=='check': sys.exit(0 if check(a[1].rstrip('/')) else 1)
+    elif a[0] in('judge','user'):
+        f=a[1].rstrip('/')+'/laws.json'; J=json.load(open(f)) if os.path.exists(f) else {}; J[a[0]]=dict(likeness=float(a[2]),fault=a[3]) if a[0]=='judge' else a[2]; J.pop('user',None) if a[0]=='judge' else None; json.dump(J,open(f,'w'),ensure_ascii=False,indent=1); print('written')

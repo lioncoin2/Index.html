@@ -1,0 +1,66 @@
+# The laws
+Short, numbered, each with a proof and a check. They stand above every other page of the skill: where another page says something else, this one counts. A law without a check is only a wish, so the machine checks what can be counted, and eyes get a list for the rest.
+
+**A new law** needs one of three proofs: measured in the studied films, named by a blind judge twice, or said by the user. Write it here with its proof and its check. A law is taken out only when a measurement speaks against it.
+
+## L Learning (`tools/rules.py learned`)
+| law | check |
+|---|---|
+| L1 A film is learned only when shots, movement, cards, colours, sound and script are all stored | machine |
+| L2 Every shot has a note of what is seen and how it moves | machine |
+| L3 Every shot has a card: colours of each form, size, place, bend, light. What was only seen is lost with the session | machine |
+| L4 What was not rebuilt beside the original is called "measured", never "learned" | the count stands beside each film |
+
+## P Plan (before drawing)
+| law | proof | check |
+|---|---|---|
+| P1 No scene from an empty page: each names its studied shot (`from`) and is built from pieces of the store | new things drawn from rules alone got 49-60 of 100 | machine |
+| P2 Every scene has a reason (`why`): what is understood or felt here | studied scripts | machine |
+| P3 At most one scene in three is tilted | judge named it a give-away | machine |
+| P4 Never the same main thing in two scenes running | judge: repeated stock parts | machine, objects only |
+| P5 No fact without an opened page | user must be able to trust the film | machine (`film.py check`) |
+
+## C Colour and form (one still of every scene; limits in `library/rules.json`)
+Limits = where the middle 80 of 100 stretches of nine shots of the eleven studied films lie. A film may break as many as the worst studied film does, and that is one.
+Honest limit of the check: all eleven whole films pass, but of 196 short stretches (nine shots) cut out of them only 72 of 100 do. So with a film under ten scenes a FAIL by one law is a reason to look, and an exception with its reason is allowed.
+| law | limit |
+|---|---|
+| C1 one ruling hue in each picture | purity over .62 |
+| C2 the clashing colour is a small spot | under 14 of 100 |
+| C3 strong colour | over 56 of 100 |
+| C4 little grey | under 18 of 100 |
+| C5 lightness | 12 to 61 |
+| C6 few middle forms | under 21 |
+| C7 small stuff does not cover everything | under 76 |
+| C8 rims only where the light falls | under 27 |
+| C9 neighbours differ in hue or light | over 44 of 100 joins |
+
+## E Eyes (one "no" = repair; the machine cannot see these)
+1. Does each person have a head, face and feeling of their own? (faces 25-38 of 100: our weakest point)
+2. Do outlines swell and taper, or are they ruler and circle? No seams at the joints.
+3. Is each shadow drawn after its own form, on the side away from the light? No equal strip on everything.
+4. Does the light come from a thing in the picture, and does it colour what it hits?
+5. Is somebody or something DOING something? No neutral stand from the side.
+6. Is any part repeated unchanged (tree, window, dust)?
+
+## M Movement, S Story, T Sound
+| law | check |
+|---|---|
+| M1 movement comes from a measured track or a row of `MOVES.md` | motion-director |
+| M2 cause is seen, effect within .2 s | `film.py motion` and eyes |
+| M3 as much is alive at once as in the studied films | `lively.py check` |
+| S1 script meets the numbers of its form | `script.py check` |
+| S2 first 5 seconds: danger, contradiction or a strange picture, no greeting | script-critic |
+| T1 the music never stops; every effect belongs to an event | sound-designer |
+
+## J Judge and user
+J1 No last render before a blind judge has sorted it (`exam.py mix`, fresh `hand-judge`).
+J2 Goal 65 of 100 (set by us, not measured; the record is 53). Below it: repair, or show the user the number and write down their yes (`rules.py user`). Never write that yes without their words.
+J3 Tell the user the defects first, with the number.
+J4 Never the channel's characters, faces, logo, music or sentences.
+
+## How they work
+1. Learn: `rules.py learned` must be clean, then `rules.py learn` sets the limits anew.
+2. Plan: P-laws. 3. Stills: `rules.py check FILM` names the broken law, the worst scenes and the repair. 4. Repair, check again. 5. Blind judge, `rules.py judge`. 6. `film.py render` refuses the last render until all this is kept; `--draft` is always free.
+An exception stands in the scene with its reason: `"law":{"C2":"the flag of the enemy fills the picture"}`.
+**What the laws cannot do:** a film can keep every C-law and still be drawn badly. They stop known faults; E and J decide about beauty.

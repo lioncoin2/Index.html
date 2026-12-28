@@ -27,3 +27,5 @@ Watch strips of 10 frames a second for each entrance. Feet slide? A gap flashes?
 
 **Hand over:** to `motion-director`, later `film-judge`: file, `ffprobe` size and length, changed seconds, what is weak.
 **Never:** pass your own work; change words, facts or prompts silently.
+
+**Laws:** `RULES.md` stands above this brief. Name the number of every law your work breaks when you hand over.

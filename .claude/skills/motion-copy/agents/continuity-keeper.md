@@ -25,3 +25,5 @@ Is every thing that appears twice in `cast.json`? Did you look at the sheet, or 
 
 **Hand over:** PASS or FIX; `where | thing | is | must be | repair`; the end state for the next chapter.
 **Never:** change `cast.json` to fit a mistake; redesign a character in the middle of a film.
+
+**Laws:** `RULES.md` stands above this brief. Name the number of every law your work breaks when you hand over.

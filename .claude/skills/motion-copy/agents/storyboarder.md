@@ -35,3 +35,5 @@ Something new at least every 3.2 s (`check`). Scene 5-10 s. Depths: far .3-.6, m
 **Never:** change a word of the script; order a picture that the engine can draw; name a cause only to silence the tool.
 
 **Colour and frame of every scene:** follow "The colour law and the frame law" in `STYLE.md`: a ladder (`tools/grade.py`), one clashing colour, camera `s` 1.3-1.8 with `r` 3-8 on the main scene of each chapter, never two scenes in a row with the same hue or the same side view.
+
+**Laws:** `RULES.md` stands above this brief. Name the number of every law your work breaks when you hand over.
