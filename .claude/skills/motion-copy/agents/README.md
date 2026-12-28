@@ -21,6 +21,7 @@ The director is the main session. Drawers never judge, judges never repair.
 | | sound-designer | music and effects |
 | check | eye-keeper | E-laws on stills |
 | | body-keeper | B-laws on strips of movement |
+| | stranger | U-laws: sees the draft without sound or topic and says what it understood |
 | | motion-director | cause and effect, dead stretches, readable |
 | | hand-judge | blind: ours or studied? |
 | | film-judge | the whole film against its plan |

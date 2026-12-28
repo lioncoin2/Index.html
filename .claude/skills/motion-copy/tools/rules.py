@@ -6,6 +6,8 @@ rules.py look FILM_DIR         puts one picture of every scene, named by the sce
 rules.py eyes FILM_DIR ANSWERS.txt   E-laws: stores the lines of the eye-keeper; a scene falls with a no in E1 or two other no
 rules.py strips FILM_DIR DRAFT.mp4 [scene ..]   twelve frames of every scene (six .12 s apart, six over the rest) in FILM_DIR/bodies for the body-keeper
 rules.py bodies FILM_DIR ANSWERS.txt  B-laws: stores the lines of the body-keeper; one no refuses the scene
+rules.py seen FILM_DIR DRAFT.mp4 [scene ..]     six frames of every scene without captions, numbered, in FILM_DIR/told for the stranger; the spoken lines lie in FILM_DIR/told_lines.txt and are given only after part 1
+rules.py told FILM_DIR ANSWERS.txt    U-laws: stores part 2 of the stranger; a scene is refused by a no in U4 or by two other no
 rules.py measure_eyes KEY.json ANSWERS.txt   how well the keeper tells studied pictures from ours (test of the agent)
 rules.py judge FILM_DIR LIKENESS "main fault"   writes down what the blind judge gave (J-law)
 rules.py user FILM_DIR "words of the user"      the user wants the film although a J-law is not met; only after they said so
@@ -46,6 +48,7 @@ def learned(q):
             if n: E.append(f'L3 shots without a card: {n}')
         C=json.load(open(S+'/library/copied.json'))['films'].get(r,[]); m=len({i for e in C for i in range(e['shots'][0],e['shots'][1]+1)}); bad+=len(E); print(f'{r}: {len(L)} shots, {m} rebuilt beside the original','' if E else '| everything measured is stored'); [print('  ',e) for e in E]
     return bad
+HID=__import__('re').compile(r"\b(cells?|virus(?:es)?|proteins?|molecules?|receptors?|bowels?|guts?|intestines?|colon|growths?|polyps?|tumou?rs?|vessels?|nerves?|neurons?|dna|genes?|genomes?|bacteri\w*|hormones?|enzymes?|antibod\w+|atoms?|electrons?|photons?|quantum|neural|algorithms?|marrow|embryos?|magnetic|radiation|خلي[ةه]|خلايا|فيروس\w*|بروتين\w*|جزيئ\w*|أمعاء|عصب\w*|جين\w*|بكتيريا|هرمون\w*|ذر[ةه]|إلكترون\w*)\b",2)
 def plan(F,d):
     E=[]; sc=F['scenes']; low=lambda s,k:k in (s.get('law') or {})
     if '/motion-copy/example/' not in os.path.abspath(d)+'/' and not F.get('before_parts'):
@@ -54,6 +57,13 @@ def plan(F,d):
         if not s.get('why') and not low(s,'P2'): E.append(f"P2 scene {s['id']}: no why")
         for k,v in (s.get('law') or {}).items():
             if len(str(v))<12: E.append(f"scene {s['id']}: exception {k} without a real reason")
+    if '/motion-copy/example/' not in os.path.abspath(d)+'/' and not F.get('before_parts'):
+        T={l['id']:l.get('text','') for l in F.get('lines',[])}
+        for s in sc:
+            if low(s,'U'): continue
+            if len(str(s.get('tells','')).split())<4: E.append(f"U5 scene {s['id']}: no `tells`: the one sentence a viewer without sound should be able to say")
+            w=HID.findall(' '.join(T.get(i,'') for i in s.get('lines',[]))); h=s.get('hidden') or {}; m=[k for k in('known','way','name') if not str(h.get(k,'')).strip()]
+            if w and m: E.append(f"U1 scene {s['id']} speaks of something no eye sees ({w[0]}): `hidden` lacks {', '.join(m)} (known thing first, way into it, everyday name written on it)")
     t=[s['id'] for s in sc if any(abs(k.get('r',0))>2 for k in s.get('camera') or [])]
     if len(t)>max(2,len(sc)/3): E.append(f'P3 {len(t)} of {len(sc)} scenes are tilted, one in three at most: '+' '.join(t))
     big=lambda s:next((l.get('kind') for l in s['layers'] if l.get('type')=='object'),None)
@@ -68,6 +78,7 @@ def answers(f,k='E',n=6):
         m=re.match(r'\W*([\w-]+)\W*\|',z); q=dict(re.findall(rf'({k}[1-{n}])\s*=\s*(yes|no|na)\b',z,re.I))
         if m and len(q)==n: A[m.group(1)]=(q:={k:v.lower() for k,v in q.items()},z.split('|')[-1].strip())
     return A
+puzzled=lambda q:q['U4']=='no' or sum(v=='no' for v in q.values())>1
 falls=lambda q:q['E1']=='no' or sum(q[k]=='no' for k in('E2','E3','E4','E5','E6'))>1
 def times(d): return json.loads(sp.run([sys.executable,S+'/tools/film.py','times',d],capture_output=True,text=True,check=True).stdout.strip().splitlines()[-1])
 def strip(video,a,b,out):
@@ -84,6 +95,24 @@ def strips(d,v,only):
     D=d+'/bodies'; shutil.rmtree(D,ignore_errors=True); os.makedirs(D); tm=[s for s in times(d) if not only or s['id'] in only]; n=cv2.VideoCapture(v); T=n.get(7)/(n.get(5) or 30); end=max(s['to'] for s in times(d))
     if abs(T-end)>1: sys.exit(f'{v} has {T:.1f} s, the film {end:.1f} s: render the whole film as a draft first')
     [strip(v,s['from'],s['to'],f"{D}/{s['id']}.jpg") for s in tm]; print(len(tm),'strips in',D)
+def seen(d,v,only):
+    """for the stranger: numbered, shuffled, captions (lowest sixth) cut off"""
+    import shutil,cv2,random
+    D=d+'/told'; shutil.rmtree(D,ignore_errors=True); os.makedirs(D); F=json.load(open(d+'/film.json')); T={l['id']:l.get('text','') for l in F.get('lines',[])}; tm=[s for s in times(d) if not only or s['id'] in only]; random.Random(7).shuffle(tm); c=cv2.VideoCapture(v); fps=c.get(5) or 30; O=[]; ln={s['id']:' '.join(T.get(i,'') for i in s.get('lines',[])) for s in F['scenes']}
+    if abs(c.get(7)/fps-max(s['to'] for s in times(d)))>1: sys.exit(f'{v} is not as long as the film: render the whole film as a draft first')
+    for n,s in enumerate(tm,1):
+        R=[]; a,b=s['from'],s['to']
+        for i in range(6):
+            c.set(1,round((a+.25+(b-a-.5)*i/5)*fps)); ok,I=c.read()
+            if not ok: sys.exit(f"no frame in {s['id']}")
+            h,w=I.shape[:2]; I=I[:int(h*.83)]; k=(720 if w>h else 420)/w; R.append(cv2.resize(I,None,fx=k,fy=k,interpolation=cv2.INTER_AREA))
+        m=3 if w>h else 6; cv2.imwrite(f'{D}/{n:02}.jpg',np.vstack([np.hstack(R[i:i+m]) for i in range(0,6,m)]),[1,88]); O.append((f'{n:02}',s['id'],ln[s['id']]))
+    json.dump({n:i for n,i,_ in O},open(d+'/told_key.json','w')); open(d+'/told_lines.txt','w').write('\n'.join(f'{n} | {t}' for n,_,t in O)+'\n'); print(len(O),'sheets in',D)
+def told(d,f):
+    F=json.load(open(d+'/film.json')); K=json.load(open(d+'/told_key.json')); A={K.get(k,k):x for k,x in answers(f,'U',4).items()}; L=d+'/laws.json'; J=json.load(open(L)) if os.path.exists(L) else {}; ids=[s['id'] for s in F['scenes']]; miss=[i for i in ids if i not in A]
+    if miss: sys.exit(f'no answer for {miss}')
+    ex={s['id']:s.get('law') or {} for s in F['scenes']}; bad=[i for i in ids if 'U' not in ex[i] and puzzled(A[i][0])]; [print('NOT UNDERSTOOD',i,' '.join(k for k,v in A[i][0].items() if v=='no'),'|',A[i][1]) for i in bad]
+    J['told']=dict(film=stamp(d),fall=bad); json.dump(J,open(L,'w'),ensure_ascii=False,indent=1); print(f'{len(bad)} of {len(ids)} scenes not understood:','PASS' if not bad else 'FAIL'); return not bad
 def bodies(d,f):
     F=json.load(open(d+'/film.json')); A=answers(f,'B',7); ids=[s['id'] for s in F['scenes']]; miss=[i for i in ids if i not in A]
     if miss: sys.exit(f'no answer for {miss}')
@@ -117,7 +146,7 @@ def check(d):
         if bad: w=sorted(zip(A,tm),key=lambda x:x[0][k],reverse=v>hi)[:6]; print('       worst:',' '.join(f"{s['id']}={x[k]:.2f}" for x,s in w),'->',how); 
     v=change(A); bad=v<T['change'][0]; n+=bad; out['C9']=round(v,2); print(f"{'C9':5}{'neighbours differ in hue or light':32}{v:6.2f}  {T['change'][0]} - 1  {'BROKEN' if bad else 'kept'}")
     [print('BROKEN',e) for e in E]; ok=not E and n<=T['allowed']; J={}
-    if os.path.exists(d+'/laws.json'): J={k:v for k,v in json.load(open(d+'/laws.json')).items() if k in('judge','user','eyes','bodies')}
+    if os.path.exists(d+'/laws.json'): J={k:v for k,v in json.load(open(d+'/laws.json')).items() if k in('judge','user','eyes','bodies','told')}
     json.dump(dict(film=stamp(d),numbers=out,broken=n,plan=E,ok=ok,**J),open(d+'/laws.json','w'),ensure_ascii=False,indent=1); print(f"{n} colour and form laws broken ({T['allowed']} allowed: no studied film breaks more), {len(E)} plan laws broken:",'PASS' if ok else 'FAIL'); return ok
 def gate(d):
     """called by film.py before the last render: list of what is missing"""
@@ -134,6 +163,9 @@ def gate(d):
     e=J.get('bodies')
     if not e or e['film']!=stamp(d): E.append('B the body-keeper has not seen this state of the film: rules.py strips, body-keeper, rules.py bodies')
     elif e['fall']: E.append('B scenes the body-keeper refused: '+' '.join(e['fall']))
+    e=J.get('told')
+    if not e or e['film']!=stamp(d): E.append('U no stranger has seen this state of the film: rules.py seen, stranger, rules.py told')
+    elif e['fall']: E.append('U scenes the stranger did not understand: '+' '.join(e['fall']))
     j=J.get('judge')
     if not j: E.append('J1 no blind judge has seen it: exam.py mix, hand-judge, then rules.py judge')
     elif j['likeness']<GOAL and not J.get('user'): E.append(f"J2 the blind judge gave {j['likeness']}, {GOAL} is the goal ({j['fault']}): repair, or show the user the number and write down their yes with rules.py user")
@@ -146,6 +178,8 @@ if __name__=='__main__':
     elif a[0]=='check': sys.exit(0 if check(a[1].rstrip('/')) else 1)
     elif a[0]=='eyes': sys.exit(0 if eyes(a[1].rstrip('/'),a[2]) else 1)
     elif a[0]=='strips': strips(a[1].rstrip('/'),a[2],a[3:])
+    elif a[0]=='seen': seen(a[1].rstrip('/'),a[2],a[3:])
+    elif a[0]=='told': sys.exit(0 if told(a[1].rstrip('/'),a[2]) else 1)
     elif a[0]=='bodies': sys.exit(0 if bodies(a[1].rstrip('/'),a[2]) else 1)
     elif a[0]=='measure_eyes': measure_eyes(a[1],a[2])
     elif a[0]=='look':

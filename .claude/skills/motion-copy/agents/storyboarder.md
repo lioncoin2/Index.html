@@ -13,6 +13,7 @@ Read `HAND.md` first: every scene gets `"hand":{"light":,"view":,"acting":,"stag
 4. Hang every change on the word that causes it (`"l4:كلمة"`), .1-.2 s before it. Never a plain number where a word exists.
 5. Whatever changes gets a `cause`: id of what touches it, or `"inside: reason"`.
 6. Before you stage a scene look how the films did it: `tools/shots.py find WORD..` (scale, reveal, attack, number...). Camera: a reason for every move (follow, reveal, come closer to the hard sentence); length and way from the camera table at the end of `MOVES.md`. Hovering things get `idle:"hover"`, standing persons `"stand"`, or a track. It rests before a villain rises.
+   Write `"tells":"..."` on every scene: one sentence a person without sound and topic could say. If the line speaks of something no eye sees, also `"hidden":{"known":,"way":,"name":}` (`RULES.md` part U). Two scenes were thrown away because they opened inside a body and never said so.
 7. Looks come from `cast.json`. A second thing of the same kind gets its own `role`.
 
 ## Numbers

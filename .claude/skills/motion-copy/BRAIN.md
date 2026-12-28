@@ -18,6 +18,7 @@ Agents use much of the user's plan. Start only the roles below, and for a film u
 | 5e bodies | body-drawer, if a person shows more than the head | recorded movement first, drawing on top (`engine/src/things/bodies.tsx`) | fresh body-keeper: B1-B7 without a no |
 | 5f eyes | eye-keeper (fresh, sees only pictures) | `rules.py look F` -> answers -> `rules.py eyes F answers.txt` | no scene falls |
 | 6 moving storyboard | director, then motion-director | `film.py render F draft.mp4 --draft`: whole film with boxes in place of pictures; `film.py motion F draft.mp4` | motion-director PASS, judge, then the user says yes |
+| 6a understood | stranger (fresh, sees only pictures, then the spoken lines) | `rules.py seen F draft.mp4` -> part 1 blind -> part 2 -> `rules.py told F answers.txt` | no scene refused |
 | 6b bodies in motion | body-keeper (fresh, sees only strips) | `rules.py strips F draft.mp4` -> answers -> `rules.py bodies F answers.txt` | no scene refused |
 | 7 order | director | `film.py assets F` -> `ORDER.md`: pictures and voice text, one list | the user makes them |
 | 8 pictures and voice arrive | animator | `pics.py`, rigs fitted, `film.py voice` | every picture looked at |

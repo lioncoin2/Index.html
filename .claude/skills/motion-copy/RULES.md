@@ -58,6 +58,20 @@ Test of the keeper (21 strips, two fresh keepers, blind): refused 0 of 8 studied
 | B6 contact | hands hold, feet stand, riders sit |
 | B7 life | recorded movement, opposite arm and leg, nothing frozen, nothing jumps |
 
+## U Understood (keeper: `agents/stranger.md`)
+Proof: the user watched two scenes running (a protein; a ride through a bowel) and said "I did not understand what this drawing is, it should be made clear". Drawer, eye-keeper and director had called both clean: they knew the script. Nobody asked a person who does not.
+Something **hidden** is everything no eye has seen: inside of a body, cell, virus, molecule, atom, a computer's inside, an idea. For it:
+| law | proof | check |
+|---|---|---|
+| U1 Known thing first: person, organ, room, machine, in the first second or in the scene before | notes of the studied films: at least 18 of 28 visits to the hidden world begin so | machine wants `hidden.known` |
+| U2 A way in that is seen: lens growing out of the organ, body cut open, camera into the head, window beside a microscope | r9 2-9, r10 6-8, r3 24, r1 20 | machine wants `hidden.way` |
+| U3 Its everyday name is WRITTEN on it, with a line, on the spoken word | 9 of 9 sheets opened for this law carry a name; in the notes at least 17 of 28 visits | machine wants `hidden.name` |
+| U4 At most three roles in the picture, each with one job; nothing that could be taken for a fourth | sheets as above | stranger |
+| U5 Every scene says in the plan what a viewer without sound should be able to tell: `"tells":"..."`, one sentence with somebody or something DOING | user | machine wants it, stranger proves it |
+| U6 What cannot be recognised even so gets a comparison from daily life (lock and key, beads on a string) and says by its plate what it stands for | r8 1-2 | stranger |
+In film.json: `"tells":"...", "hidden":{"known":"...","way":"...","name":"..."}` on the scene. After the draft: `rules.py seen FILM DRAFT.mp4`, a fresh `stranger` writes part 1 blind, gets `told_lines.txt`, writes part 2, `rules.py told FILM answers.txt`. The last render waits for it.
+Test of the keeper: `agents/stranger.md`, "Your record". It refused one of the two scenes the user had not understood; the machine check on `hidden` stopped both. So the plan check comes first, the stranger second, the user last.
+
 ## M Movement, S Story, T Sound
 | law | check |
 |---|---|
