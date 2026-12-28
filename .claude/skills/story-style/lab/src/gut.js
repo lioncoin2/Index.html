@@ -2,7 +2,7 @@
 // s = 1: the stomach lies above the gullet (right side down, seen from the front); s = -1: below it (left side down, seen from the back). l = s * y is the way to the body's own left.
 import { T, V, C, clamp, lerp, ss, noise, fbm, rng, glide, smin, once, mat, mesh, tissueBump, tissueMap, Crowd, lumpy } from './kit.js';
 import { voro } from './v7.js';
-const X0 = -4.7, X1 = 4.7, NX = 720, NY = 500, G = (a, w) => Math.exp(-((a / w) ** 2));
+const X0 = -4.7, X1 = 4.7, NX = 900, NY = 624, G = (a, w) => Math.exp(-((a / w) ** 2));
 export const half = x => glide(x, -4.7, .95, -3.75, 1.0, -3.2, 1.55, -2.65, 2.25, -1.9, 2.42, -.8, 2.36, .6, 2.28, 2.1, 2.05, 3.2, 2.12, 4.7, 2.5);
 const room = x => glide(x, -4.7, .3, -2.75, .3, -2.35, .85, -1.7, 1.42, -.9, 1.66, .4, 1.72, 1.6, 1.6, 2.6, 1.5, 4.7, 1.7);
 const dome = l => .02 + 1.0 * Math.pow(Math.abs(l + .1) / 1.62, 2.5); // midriff
@@ -31,7 +31,7 @@ export class Gut {
           else if (chest > .05) { mix(c, K.pink, .85); mix(c, K.meatL, .5 * noise(x * 4, l * 14, 3)); z = -.03; }
           else if (chest > -.07) { mix(c, K.meat, 1); mix(c, K.meatL, .7 * ss(.4, .8, noise(l * 9, x * 3, 5))); z = .09 * hp(clamp(1 - ((chest + .01) / .065) ** 2)); }
           else { const lv = LIVER(x, l), a = Math.min(q, -chest - .07); mix(c, K.pink, .9); mix(c, K.dark, .5 * ss(.12, 0, a)); z = -.06; 
-            if (lv < 0) { const k = ss(0, -.05, lv); mix(c, K.liver, k); mix(c, K.liverL, k * .6 * ss(.4, .75, fbm(x * 5, l * 5, 3, 3))); z = lerp(z, .02 + .16 * hp(clamp(-lv / .45)), k); } else mix(c, K.dark, .45 * ss(.09, 0, lv));
+            if (lv < 0) { const k = ss(0, -.05, lv); mix(c, K.liver, k); mix(c, K.liverL, k * .6 * ss(.4, .75, fbm(x * 4 + 1.6 * noise(x * 2.3, l * 2.3, 8) + l, l * 4 + 1.6 * noise(x * 2.3, l * 2.3, 4) - .6 * x, 3, 3))); z = lerp(z, .02 + .22 * hp(clamp(-lv / .84)), k); } else mix(c, K.dark, .45 * ss(.09, 0, lv));
             const ix = x - 3.35 - .1 * Math.sin(l * 3); if (ix > -.1) { const u = l * 1.9 + .35 * Math.sin(x * 3.1 + Math.floor(l * 1.9) * 2), f = Math.abs(u - Math.floor(u) - .5) * 2, k = ss(-.1, .05, ix) * ss(0, .08, q); mix(c, K.gut, k); mix(c, K.dark, k * .75 * ss(.74, 1, f)); z = lerp(z, -.02 + .2 * hp(clamp(1 - f * f)), k); } }
           // big vessels beside the gullet
           for (const [vl, vc, a, b] of [[.74, K.red, -3.0, 1.2], [-.7, K.blue, -3.0, .75]]) { const vy = vl + .05 * Math.sin(x * 1.7 + vl * 4), d = Math.abs(l - vy) / .115; if (x > a && x < b && d < 1.5) { const k = ss(1.05, .95, d) * ss(a, a + .3, x) * (vl > 0 ? 1 : ss(-.02, .02, LIVER(x, l))); mix(c, K.dark, .5 * ss(1.5, 1.05, d) * (1 - k)); mix(c, vc, k); z = lerp(z, .0 + .11 * hp(clamp(1 - d * d)), k); } } }
