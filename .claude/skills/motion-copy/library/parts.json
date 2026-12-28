@@ -9962,7 +9962,7 @@
 "what": "small far walkers, each other clothes",
 "words": "walk street far crowd",
 "mark": "good",
-"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"fault": "rebuilt on Folk after the user refused the old bodies; not yet seen by the user",
 "props": "id,t,x,y,k=1,c,ph=0,bag=0,sh='#a41c54',lx=1",
 "from": []
 },
@@ -9971,7 +9971,7 @@
 "what": "market people: bearded man, woman with basket, old man with cane",
 "words": "market people walk crowd",
 "mark": "good",
-"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"fault": "rebuilt on Folk after the user refused the old bodies; not yet seen by the user",
 "props": "id,t,x,y,k=1,kind='cap',ph=0,f=1,sh='#ec8c30',c",
 "from": []
 },
@@ -11075,6 +11075,42 @@
 2
 ]
 ]
+},
+"Limb": {
+"file": "bodies.tsx",
+"what": "one arm or leg as one smooth tube from the shoulder to the wrist or hip to ankle, three tones, no mark at the joint",
+"words": "arm leg sleeve trousers limb elbow knee body",
+"mark": "good",
+"fault": "",
+"props": "id,a,e,b,w=[shoulder,elbow,wrist],s=.55,c=[light,body,shade],l=[-.6,-.8],g,rim=0",
+"from": []
+},
+"Shoe": {
+"file": "bodies.tsx",
+"what": "plain shoe along the real line from heel to toe with a coloured sole",
+"words": "shoe foot boot walk",
+"mark": "good",
+"fault": "turned steeply on the push-off it looks pointed",
+"props": "h,t,an,k=1,c,sole",
+"from": []
+},
+"Mitten": {
+"file": "bodies.tsx",
+"what": "hanging mitten hand with thumb for small people",
+"words": "hand mitten small",
+"mark": "good",
+"fault": "only for small people",
+"props": "e,b,k=1,m=1,c",
+"from": []
+},
+"Folk": {
+"file": "bodies.tsx",
+"what": "whole small person of the second row or far away, moved by a recorded move, own head, hat, things in the hands, dress",
+"words": "person people crowd walk stand market street far man woman old body",
+"mark": "good",
+"fault": "for people up to half the height of the picture; larger ones need a trunk of their own",
+"props": "id,t,x,y,k=1,f=1,move='walk',speed,phase,yaw,c=[top,legs,skin,hair,lit side],hand={},dress=0,head,held,back,trim,shadow,age,wide=1",
+"from": []
 }
 }
 }
