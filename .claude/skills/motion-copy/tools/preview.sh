@@ -2,6 +2,7 @@
 # preview.sh OUT.jpg COLS FILE kind@second [kind@second ...]     FILM=folder in front gives the moments of the spoken words
 # Pictures of whole-picture kinds straight from engine/src/things/FILE.tsx in seconds, without building a film. For drawers: look at 8 moments, large.
 # MUTE=1 in front: without writing, one file per moment (OUT_1.jpg ..), for rules.py picture
+# MARKUP=file.json in front: also keeps the drawn svg text, for experiments
 # preview.sh ba OUT.jpg OLD.jpg NEW.jpg [OLD NEW ...]            before / after, side by side, for the user
 S="$(cd "$(dirname "$0")/.." && pwd)"; C="$HOME/.cache/motion-copy"; PY="$C/venv/bin/python"
 if [ "$1" = ba ]; then shift; exec "$PY" - "$@" <<'P'
@@ -12,13 +13,13 @@ for i,f in enumerate(L):
 O.save(o,quality=90)
 P
 fi
-[ $# -ge 4 ] || { sed -n 2,6p "$0"; exit 2; }
-O="$(realpath -m "$1")"; N=$2; F=$3; shift 3; W="$(mktemp -d "$C/pv.XXXX")"; ln -s "$S/engine/src" "$W/src"; ln -s "$C/node_modules" "$W/node_modules"
+[ $# -ge 4 ] || { sed -n 2,7p "$0"; exit 2; }
+O="$(realpath -m "$1")"; N=$2; F=$3; shift 3; W="$(mktemp -d "$C/pv.XXXX")" || exit 1; ln -s "$S/engine/src" "$W/src"; ln -s "$C/node_modules" "$W/node_modules"
 [ -n "$FILM" ] && "$PY" "$S/tools/film.py" cues "$FILM" > "$W/cues.json" || echo '{}' > "$W/cues.json"
 cat > "$W/a.tsx" <<'T'
 import React from 'react';import {renderToStaticMarkup as R} from 'react-dom/server';import {writeFileSync,readFileSync} from 'fs';
 const C=JSON.parse(readFileSync('cues.json','utf8')),[file,...a]=process.argv.slice(2),M:any=await import('./src/things/'+file),G=M[file]||M.default;(globalThis as any).__mute=!!process.env.MUTE;
-writeFileSync('o.json',JSON.stringify(a.map((q,i)=>{const [k,t]=q.split('@');if(!G[k])throw 'no kind '+k+' in '+file;return R(<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="-100 -56.25 200 112.5">{G[k]({t:+t,id:'z'+i,l:{...(C[k]||{}),kind:k}})}</svg>)})));
+const O=JSON.stringify(a.map((q,i)=>{const [k,t]=q.split('@');if(!G[k])throw 'no kind '+k+' in '+file;return R(<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="-100 -56.25 200 112.5">{G[k]({t:+t,id:'z'+i,l:{...(C[k]||{}),kind:k}})}</svg>)}));writeFileSync('o.json',O);if(process.env.MARKUP)writeFileSync(process.env.MARKUP,O);
 T
 cat > "$W/b.js" <<'T'
 const {chromium}=require('playwright'),fs=require('fs');(async()=>{const [out,cols]=process.argv.slice(2),L=JSON.parse(fs.readFileSync('o.json')),n=+cols||2,D='node_modules/@fontsource/ibm-plex-sans-arabic/files/';

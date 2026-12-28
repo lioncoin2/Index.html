@@ -6,9 +6,9 @@ The redrawn scenes have the right colours but too many equal small things, light
 **In this order, look after each step:**
 1. Sink: things behind the subject go to two near tones of the ground (contrast under a tenth), soft where far. They stay, they only step back.
 2. Join: leaves become a clump, bricks and boards a field with three marks, windows a few large ones, papers one heap with four sheets on top.
-3. Take the light rim off everything but the subject, and there only on the side of the light. On round things a soft run of colour in place of a white line.
+3. Take the light rim off everything but the subject, and there only on the side of the light. No white line on round things: the cut shade alone makes them round.
 4. Thick for thin: spokes, strings, lines, bars: fewer, thicker, nearer in tone.
-5. A shade inside a form is a soft run, not a second hard field; one hard shade at most on the subject.
+5. One cut shade per form (`Cut`), near in tone on everything but the subject. Never a run of colour in its place.
 6. Last: small sparks, dust, rivets, stars: half of them.
 
 **Never:** take away a sign the story needs, a joke, a colour family, a word; blur the subject; grey anything. If a number cannot be met without hurting the picture, stop and say so.

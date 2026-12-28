@@ -44,6 +44,7 @@ Proof: two blind judges found all 24 of 24 pictures of the film `hundred-years` 
 | H2 shade turns to violet, indigo or deep teal, never to brown or wine | under 10.3 % of the picture | machine |
 | H3 green, mint or cyan somewhere | at least 25 of 100 scenes, half is usual | machine |
 | H4 no cream over everything | under 3.3 % | machine |
+| H11 a form is flat with ONE opaque shade cut along its outline (`Cut`); runs of colour only in sky, ground, light and at most one big round hero; no gloss | `ORIGINALS.md` 2 | eyes, blind judge |
 | H5 few cut facets, rich small stuff in NEAR tones of the ground | hard edges under .143 | machine |
 | H6 the fourth colour is a thing, no speck | over 2.8 % of all strong colour | machine |
 | H7a Large faces (over a fifteenth of the picture) are drawn like the eight approved ones (`things/faces.tsx`, `FaceBig`) and the FEELING OF THE EVENT gives the colour of skin, room and light: `library/face_worlds.json`. The scene says it: `"face":"fear"` | said by the user on seeing the eight: "I like the colours of the faces for each event, we adopt them" | machine (`face` is one of the eight), eyes |

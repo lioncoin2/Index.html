@@ -19,7 +19,9 @@ The look the user has already approved in other pictures (`library/look_lock.jso
 | pose | exaggerated: hangs over the table, throws both arms up, crouches. Never upright beside the thing |
 
 ## 2. Things
-Every corner round, plates thick like toys, legs and beams swell or taper. Two or three tones that go coral -> crimson -> violet or mint -> teal -> navy. The run inside a form is SOFT between two neighbouring hues and there is ONE shade form. No cream edge round everything; a light edge only where a strong light stands, in the colour of that light. Household things get one odd idea (a machine with a face, a drawer that peeps).
+Every corner round, plates thick like toys, legs and beams swell or taper. Two or three tones: coral, crimson; mint, teal; violet, indigo. **A form is FLAT: one clean colour, ONE opaque darker tone cut along its own outline on the far side (a sixth to a third of the form), on a large thing one flat lighter form too.** Same hue family for all three. Piece: `Cut` in `bright.tsx`. A run of colour belongs to sky, ground, light and glow, and to at most ONE big round hero (a ball, an animal's body). No white pill highlights, no gloss, no orange-to-pink-to-violet inside one thing. No cream edge round everything; a light edge only where a strong light stands, in the colour of that light. Household things get one odd idea (a machine with a face, a drawer that peeps).
+
+This page once said "the run inside a form is soft". That was wrong: both blind judges of draft 9 of `hundred-years` (likeness 46 and 48) named airbrushed, glossy volume first, and frames of six studied films laid side by side show flat forms. Share of bright pixels in a soft run, flat ones left over: four tall films .18-.33, ours .83; the wide films .76-.82 only because light and haze lie over the picture.
 
 ## 3. Light
 The thing itself shines: white heart, its colour, a long soft tail, and that colour lies on faces and things near it. Beams are coloured (mint on violet, green on blue) and fade out; the floor under them turns into that hue with a soft edge. At most one dark floor oval.
