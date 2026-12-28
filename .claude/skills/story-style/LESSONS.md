@@ -945,3 +945,17 @@ The blind viewer named stomach and gullet with 93 of 100 and gave the script's c
 | a hand cut by the blanket | wrist went straight from pose to pose | the hand is lifted on its way |
 
 Rules: a strange mark along the middle line of a body is a sign error in the formula, not a problem of the mesh. On the good side of a comparison not one drop may do what it does on the bad side.
+
+### `side`, fifth version (judge on version 4: 7.5/10; story 8.5, loop 9, suffering face 6)
+
+| what was seen | real cause | what was done |
+|---|---|---|
+| "duck or ape" mouth in pain | stretch, frown and lower lip all at nearly full strength add up in width | `narrow` pulls the mouth together; stretch .8 to .2, frown .55 to .4; jaw drops when he coughs, brows and eyes carry the pain |
+| inflated body | head too small for the shoulders | head 1.27, chest .86 wide, sharper folds (`fold`), arms near the body |
+| straight seams and a dark square on the liver | shading of a vessel was painted where the vessel had already ended; and the noise net shows on large plain faces | shading gets the same limits as the thing itself; `mott()` turns every layer of noise |
+| saw teeth on all cut edges | the squares of the net were cut across the edge | each square is cut along the edge that runs through it, chosen new in every frame |
+| splash looked like grapes | many equal balls | one tongue of the liquid itself jumps and falls back, a few drops of mixed size |
+| the climax left the picture | camera pushed in while the front ran out | hold the push and drift with the front, push in after it |
+| food slides into a closed mouth | nothing showed eating | he chews while the food goes down |
+
+Rule: face shifts add up. Look at the strongest second of every feeling at 1000 px, not only at the resting face.
