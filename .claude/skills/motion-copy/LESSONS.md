@@ -41,6 +41,20 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md`; change them there. R
 5. Cables: slack bows that swing 24 px and arrive .06 s apart from all sides; the plug turns to its hole.
 6. Big calm face: only eyes and mouth move while the open forehead works. The more happens inside, the less the face may do.
 
+## ball
+1. Loss in a crowd: the wall never reacts. The first one burns ALONE for 1 s, nearly 1 s of nothing passes, then three together, then two or three every .6 s; the holes stay open to the end. Fifteen of ninety-one are enough.
+2. A flash that means death lasts 1.0-1.5 s, not .2: grows in .16 s, stands, shrinks in .2 s. Bars above and below change twelve times a second, the ball itself hardly.
+3. From wall to cause by a cut: same bodies, a third of the size, hung on threads to one flag. The eye understands "they all worked for this" without a word; 3.3 s still, then the camera goes up 286 px in .8 s.
+4. A judge from above is shown only as chin, eye band and mouth of light: less of it is more threat. It looks left, right, then at us, .3 s a move.
+5. New person in the same place = straight wipe from the left in .36 s, no cut. Cut = new place. Three wipes and three cuts in this part follow it.
+6. The same tower three chapters later in red says "gone bad" in 2.5 s because its shape is known. Build things so that only colours change (`red`).
+7. Name of a part need not end with a cut: the words leave upwards, the judge comes up behind them in the same camera move.
+8. Depth in a rain of bodies: ten small ones at 330 px a second and ONE eight times as big, blurred, just before the camera drops. The big one hides the drop.
+9. Scattered things become one body in 3 s along a slow curve (.94 .67 .39 .22 .09 0), black shapes behind fill the gaps; without the black ones it stays a heap of single things. White rim from above only after it has become one.
+10. Questions as a picture: lines grow .95 s on both sides of the head, question marks pop .07 s apart, light runs on the lines while the face stays still.
+11. A long shot (18 s) holds because its subject changes five times: name, judge, rain, ball, face.
+12. Living at rest: a lean of 6 degrees and a hop of 3 px per body. With 2.5 degrees only .44 of the studied fields moved.
+
 ## board
 1. Inside of a head = one body cut in two halves that run to the edges in .4 s, the words stand between them. Violet woven light above and below, black band in the middle: the viewer knows "this is only thought" without a sound.
 2. A crowd gets human through NAMES: they float loose .7 s, then jump into rows one by one (arrivals spread over 1 s, in no order), the name is typed only after landing.

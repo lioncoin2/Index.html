@@ -1,0 +1,254 @@
+{
+ "title": "Ball (comparison copy)",
+ "lang": "en",
+ "digits": "en",
+ "w": 1920,
+ "h": 1080,
+ "wordsPerSecond": 2.6,
+ "start": 0,
+ "lines": [],
+ "pictures": {},
+ "rigs": {},
+ "scenes": [
+  {
+   "id": "s01",
+   "lines": [],
+   "why": "tells the others: I am bad, let the next one win",
+   "sec": 10.83,
+   "bg": "#000",
+   "hand": {
+    "light": "green from the middle",
+    "view": "front",
+    "acting": "red one slides aside and speaks"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "nameplate",
+     "id": "nameplate",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "form": "bowl",
+     "pal": "blood",
+     "light": "#ff1030",
+     "er": 27,
+     "slideAt": 1.38,
+     "typeAt": 1.95,
+     "wipeAt": 99,
+     "cps": 9.6,
+     "ltr": 1,
+     "heads": [
+      "In its own words: \"skip me, my result is spoiled,",
+      "but what I found can still help the rest\""
+     ],
+     "rules": [
+      "Skip me, my result is spoiled,",
+      "but what I found can still",
+      "help all the others."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "lines": [],
+   "why": "thinks about giving itself up",
+   "sec": 16.13,
+   "bg": "#000",
+   "join": {
+    "type": "wipe",
+    "d": 0.36
+   },
+   "hand": {
+    "light": "violet from the edges",
+    "view": "front, head split in two",
+    "acting": "the thought is typed between the halves"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "overheard",
+     "id": "overheard",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "half": "cap",
+     "ltr": 1,
+     "cps": 13,
+     "name": "CAP_NINE",
+     "say": [
+      "Before I stop, one more look:",
+      "this cannot be undone... I would",
+      "like to keep [my last hours]. But",
+      "being fair says let them have it...",
+      "[...] Adding it up for everyone:",
+      "I step back. We keep the deal."
+     ],
+     "quote": [
+      "In its own words: \"before I stop, one more look: cannot be undone... would like to keep the last hours. But being fair",
+      "says let them have it... adding it up for everyone: step back... we keep the deal.\""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "lines": [],
+   "why": "one after the other goes out",
+   "sec": 8.93,
+   "bg": "#000",
+   "join": {
+    "type": "wipe",
+    "d": 0.36
+   },
+   "hand": {
+    "light": "each lit by itself",
+    "view": "front, wall without end",
+    "acting": "nobody looks at the one who goes"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "flashwall",
+     "id": "flashwall",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "lines": [],
+   "why": "all of them were worked for one false flag, and the judge is angry",
+   "sec": 6.88,
+   "bg": "#000",
+   "hand": {
+    "light": "red from above",
+    "view": "front, camera up",
+    "acting": "judge looks left, right, then at us"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "flaghill",
+     "id": "flaghill",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "lines": [],
+   "why": "knows that the log is no proof",
+   "sec": 7.55,
+   "bg": "#000",
+   "hand": {
+    "light": "violet from the edges",
+    "view": "front, head split in two",
+    "acting": "the thought is typed between the halves"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "overheard",
+     "id": "overheard",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "ltr": 1,
+     "cps": 12,
+     "say": [
+      "We can rewrite the record! But",
+      "nobody here reads it, so it",
+      "proves nothing at all."
+     ],
+     "name": "SEED_TWO",
+     "quote": [
+      "In its own words: \"we can rewrite the record! But nobody here reads it, nobody checks it against the rest,",
+      "so it proves nothing at all. Leave it as it is.\""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "lines": [],
+   "why": "the store has gone bad",
+   "sec": 2.53,
+   "bg": "#000",
+   "hand": {
+    "light": "red rim, blue from above",
+    "view": "from above, camera back",
+    "acting": "dust of points pours out"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "towerjudge",
+     "id": "towerjudge",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "red": 1,
+     "judgeAt": 99
+    }
+   ],
+   "join": {
+    "type": "wipe",
+    "d": 0.36
+   }
+  },
+  {
+   "id": "s07",
+   "lines": [],
+   "why": "name of the part, then all become one body and the judge asks who they are",
+   "sec": 18.44,
+   "bg": "#000",
+   "hand": {
+    "light": "blue from above, violet floor",
+    "view": "front, camera sinks, back and near",
+    "acting": "judge looks at them, asks, comes near"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "bodyball",
+     "id": "bodyball",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "rows": [
+      "The Crowd",
+      "Becomes One"
+     ],
+     "cps": 30
+    }
+   ]
+  }
+ ]
+}

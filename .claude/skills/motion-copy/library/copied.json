@@ -713,6 +713,62 @@
     ],
     "scene": "crowd/s08",
     "weak": "see example/crowd/NOTES.md"
+   },
+   {
+    "shots": [
+     137,
+     137
+    ],
+    "scene": "ball/s01",
+    "weak": "see example/ball/NOTES.md"
+   },
+   {
+    "shots": [
+     138,
+     138
+    ],
+    "scene": "ball/s02",
+    "weak": "see example/ball/NOTES.md"
+   },
+   {
+    "shots": [
+     139,
+     139
+    ],
+    "scene": "ball/s03",
+    "weak": "see example/ball/NOTES.md"
+   },
+   {
+    "shots": [
+     140,
+     140
+    ],
+    "scene": "ball/s04",
+    "weak": "see example/ball/NOTES.md"
+   },
+   {
+    "shots": [
+     141,
+     141
+    ],
+    "scene": "ball/s05",
+    "weak": "see example/ball/NOTES.md"
+   },
+   {
+    "shots": [
+     142,
+     142
+    ],
+    "scene": "ball/s06",
+    "weak": "see example/ball/NOTES.md"
+   },
+   {
+    "shots": [
+     143,
+     145
+    ],
+    "scene": "ball/s07",
+    "weak": "see example/ball/NOTES.md"
    }
   ]
  }

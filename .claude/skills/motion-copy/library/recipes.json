@@ -3944,6 +3944,86 @@
    "shows": "six-sided gate among a thousand points; folders turn to skulls one by one, then all turns red",
    "beats": "first skull 2.6, twelve till 9.2, red from 3.7",
    "swap": "infected store, poisoned well, bad data"
+  },
+  {
+   "id": "lights-go-out",
+   "job": [
+    "loss",
+    "number"
+   ],
+   "world": [
+    "swarm-dark"
+   ],
+   "sec": [
+    8,
+    10
+   ],
+   "scene": "ball/s03",
+   "seen": "r6 780.7-789.7",
+   "shows": "wall of ninety small ones, single ones burst to white and leave holes, nobody reacts",
+   "beats": "first alone .72, then three 1.6-2.1, more till 7",
+   "swap": "dead cells, closed shops, species, lost jobs"
+  },
+  {
+   "id": "all-for-one-flag",
+   "job": [
+    "cause",
+    "person",
+    "turn"
+   ],
+   "world": [
+    "net-red",
+    "dread"
+   ],
+   "sec": [
+    6,
+    8
+   ],
+   "scene": "ball/s04",
+   "seen": "r6 789.7-796.6",
+   "shows": "rows of small ones hang on threads from one false flag; camera goes up to a red judge",
+   "beats": "still 3.3, up .8, judge looks 3 times",
+   "swap": "company and its number, nerves and one signal, soldiers and order"
+  },
+  {
+   "id": "same-tower-gone-bad",
+   "job": [
+    "turn",
+    "loss"
+   ],
+   "world": [
+    "night-gate"
+   ],
+   "sec": [
+    2,
+    3
+   ],
+   "scene": "ball/s06",
+   "seen": "r6 804.1-806.6",
+   "shows": "a known tower of circuits comes back in red",
+   "beats": "camera back 2.5",
+   "swap": "infected store, sick organ, fallen city"
+  },
+  {
+   "id": "crowd-becomes-one",
+   "job": [
+    "turn",
+    "mechanism",
+    "reveal"
+   ],
+   "world": [
+    "net-cyan",
+    "swarm-dark"
+   ],
+   "sec": [
+    14,
+    19
+   ],
+   "scene": "ball/s07",
+   "seen": "r6 806.6-825.1",
+   "shows": "name goes up, judge rises, small ones rain past it, press into a ball; question marks grow beside the judge",
+   "beats": "judge 2.8, rain 3-5.5, ball by 8.9, both 10.4, questions 11-13, face 15.4",
+   "swap": "virus and cells that join, firms that merge, swarm, tumour"
   }
  ]
 }

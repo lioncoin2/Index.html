@@ -184,7 +184,7 @@ Parts for new scenes in `things/gate.tsx`: `circuit(cols, rows, cell, seed, trie
 ## Shared board (whole pictures: `x:640,y:360,w:1280`, `depth:0`; times are scene times)
 | thing | what it is | how it lives | own fields |
 |---|---|---|---|
-| **overheard** | an eye opens into two halves, light branches, a sentence typed between; violet woven light | halves run apart in .4 s | say [lines] cps head note, half "bell" (cut-open bodies), ltr |
+| **overheard** | an eye opens into two halves, light branches, a sentence typed between; violet woven light | halves run apart in .4 s | say [lines] cps head note, half "bell" or "cap" (cut-open bodies), quote [2 lines on top], ltr |
 | **roster** | eighteen loose small ones jump into three rows and get names | names typed after landing | names [18] note, rosterAt (wiped in over the layer below) |
 | **folderpath** | a folder shows its letter, a line of light runs from folder to folder, hundreds at the edge | camera back once | letterAt pathAt |
 | **heartnote** | two of them near, a note with a heart pops between | camera slowly nearer | noteAt |
@@ -196,7 +196,7 @@ Parts for new scenes in `things/gate.tsx`: `circuit(cols, rows, cell, seed, trie
 | **lampword** | small one with a beam from its eye on kind words, then a sad mask | words pop, beam opens, mask is pulled up, camera into a screen | say likes fanAt maskAt faceAt backAt |
 | **typemask** | paws type, on the screen the mask is held and taken off | fingers and keys, tear, shaking | offAt |
 | **decode** | two boxes: signs, code, sentences | letters roll, eye and body turn | codeAt sayAt says [[line,line],[line,line]] |
-| **towerjudge** | six-sided circuit tower with rays, judge behind it | camera back without a stop, dust, sparks on the rim | judgeAt |
+| **towerjudge** | six-sided circuit tower with rays, judge behind it | camera back without a stop, dust, sparks on the rim | judgeAt, red 1 = the same tower gone bad |
 | **framerow** | judge over three rows in frames, flags, light on all | flags run left to right, belly opens | openAt |
 | **isomaze** | slanted labyrinth with a far room and its flag, small one with a false flag | flag grows, false one pops and loses pixels, lines cool from red to blue | flagAt cheatAt sign |
 | **threeplot** | three red ones with false flags | look round, hide flags, speech plates with signs fill the picture, red word | hideAt whispAt dropAt wordAt word note |
@@ -210,6 +210,10 @@ Parts for new scenes in `things/gate.tsx`: `circuit(cols, rows, cell, seed, trie
 | **twocut** | two bodies cut open, faceted virus | opens, closes, copies itself till the picture is full | cutAt closeAt leaveAt copyAt |
 | **callers** | two big ones above, seven small below | call, seven turn to dust one by one | top bottom dustAt |
 | **skullgate** | six-sided gate with 118 folders among points | folders turn to skulls, all turns red | redAt |
+| **flashwall** | wall of 91 flat small ones | all look about and sway; single ones burst to white | lost [[col,row,from,to]] |
+| **flaghill** | 88 small ones in rows on threads, false flag, red judge above | camera goes up, judge looks | upAt |
+| **bodyball** | name, judge, rain of small ones, ball, question marks | one camera through all of it, 18.4 s | rows cps |
+| Flat / Burst | parts of `ball.tsx`: flat small one, ball of white light | k 0-1 | used by your own kinds |
 | Tiles / HalfEye / Capsid | parts of `roots.tsx`: anything falls to tiles; half of a body; faceted virus | k 0-1 | used by your own kinds |
 | **twinname** | two with one name, weights, folders, gate below | second builds itself of strips, folders fly in a bow, camera sinks to the gate | buildD weightAt nameAt nameOut throwAt goAt gateAt name second note |
 

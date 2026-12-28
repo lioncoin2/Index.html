@@ -16,4 +16,4 @@ s01 a thought between two halves · s02 tree of red lines, false flag, labyrinth
 11. A place that loses its points when the event starts looks switched off: the outflow must go on until the cut.
 
 ## Against the studied film (match.py, 13 pieces x 9 rows)
-First render 96 of 117 rows inside, after one repair 100 of 117. Still off: s04 first half (motion .56, moving .52: the studied camera grows stronger and its bodies move more), s08 tones .73, motion .65, edge 1.49, s01 edge .62, s03 judge moving 1.30, edge .61, s05 colour .76, s06 motion .75. Read by eye, not measured: poses. Sound not listened to.
+First render 96 of 117 rows inside, after one repair 100 of 117, after the quiet ground of s01 101 of 117. Still off: s04 first half (motion .56, moving .52: the studied camera grows stronger and its bodies move more), s08 tones .73, motion .65, edge 1.49, s01 edge .67, s03 judge moving 1.30, edge .61, s05 colour .76, s06 motion .75. Read by eye, not measured: poses. Sound not listened to.
