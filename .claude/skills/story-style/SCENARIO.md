@@ -130,7 +130,7 @@ Look at a pattern: `tools/make.sh p_repeat OUT rough` (add `FORCE=1`: a pattern 
 Two tests before drawing: cover the lower panel, is the upper story whole? Cover the clock and put the rows in a wrong order, does somebody notice?
 
 ## 5 The stage: acts that play by themselves
-In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both`, `bad`, `good`: lists of acts. Any value may be a number or keys `[second, value, second, value, ...]`. Inside: x -3.6 to 3.6, y -3.2 to 3.2, skin at `y0` (0.1 to 0.6), vessels at -2.3, seconds 2.7 to 16.6. Outside: the chosen spot of the body is 0,0, z goes out of the skin, seconds run from -7.4 (= 16.6) over 0 to 2.7; a result starts at -7.4 and must be gone by -2.
+In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both`, `bad`, `good`: lists of acts. Any value may be a number or keys `[second, value, second, value, ...]`. Inside: x -3.6 to 3.6, y -3.2 to 3.2, skin at `y0` (0.1 to 0.6), vessels at -2.3, seconds 2.7 to 16.6. Outside: the chosen spot of the body is 0,0, z goes out of the skin, seconds run from -7.4 (= 16.6) over 0 to 2.7; a result starts at -7.4 and must be gone by -2. The result has to be readable on its first frame, only its last detail grows. Light outside: `key` (lamp with shadow, 1.9; `scratch` uses 3.0), `soft` (lamp without shadow, 1.7; `scratch` uses .6), `light` (direction): more key and less soft gives the skin more form.
 | inside | values |
 |---|---|
 | `swell` | **x**, w, **h** (h minus = dent, for a finger that presses) |
@@ -140,8 +140,8 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | `pocket` | room under the skin: x, w, **h**, **fill** 1 to 0, **mend** 0 to 1 (new skin creeps from both edges to the middle; 2 = healed and gone), color |
 | `hair` | x, lean, **len** above the skin, **lift**, **curl** 0 to 1, side, **tip** (.1 = sharp), cuts [seconds], color `white`, thick, root, sleeve |
 | `plug` | blood in a root channel: x, **k**, **wide**, **tan** 0 to 1 |
-| `germs` `balls` `flakes` | n, from, spread, to, r [x, y], t [first, last], travel, via [x, y] (through an opening), on `"skin"` or on `"sheet"` (they lie on the plaster and leave with it), flat (.4 = pressed flat), die [first, last], keep (share that stays), arc, color, size, seed |
-| `jet` | liquid that shoots out of an opening, falls at once and lies flat and wet on the skin: x, y (over the skin), t [first, last], up (speed), g, out (half width of the landing), n, color. For every liquid that leaves a wound: balls that float are read as bubbles |
+| `germs` `balls` `flakes` | n, from, spread, to, r [x, y], t [first, last], travel, via [x, y] (through an opening), on `"skin"` or on `"sheet"` (they lie on the plaster and leave with it), flat (.4 = pressed flat), die [first, last], keep (share that stays), arc, color, size, seed; germs also **under** [from, to, half width] (hidden while a cloth lies on them) |
+| `jet` | liquid that shoots out of an opening, falls at once and lies flat and wet on the skin: x, y (over the skin), t [first, last], up (speed), g, out (half width of the landing), n, color, small (.5 = half as big drops). For every liquid that leaves a wound: balls that float are read as bubbles |
 | `cells` | n, to, r [in, out], sy, t, side (-1 left, 1 right), leave [first, last] |
 | `blob` | x, y, r [x, y, z], **k**, color, on, lump (.4 = uneven lump, not a smooth ball) |
 | `sheet` `layer` | plaster, gel, foam, oil on the skin: x, w, **th**, **up**, **dx**, color, opacity, gloss |
@@ -158,7 +158,7 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | place | `part` foot, hand, arm, head, back, leg (real shapes, CC0); `at` + `dir`: the skin point nearest to `at` seen from `dir`; `scale`; `rings` 4 (four times finer skin for fine marks) with `crop` 6.4 (throws away what lies farther than that); `camera` {**zoom**, **az**, **elev**, look} |
 | `bump` `dome` | x, y, w, **h** (dome: a full blister) |
 | `red` `paint` | x, y, r, **k**, color |
-| `blob` `drops` | x, y, r, **k** / n, t, color |
+| `blob` `drops` | x, y, r, **k** / n, t, color; blob also z, lump, opacity, soft (colour of the spots in it; its rim then thins out). A blob in a hole must be smaller than the hole, otherwise its walls cut it flat |
 | `trickle` | wet trace that runs down over the skin: path [[x, y], ...], **k** 0 to 1, w, color, opacity, **fade** |
 | `plaster` | w, h, deg, t [on, off], **up**, **dx**, **dy** |
 | `scratch` | red lines that nails leave: lines [[x0, y0, x1, y1], ...], w, **k** 0 to 1 drawn, **fade** 1 to 0, raw (colour of the line), opacity: light scratches and deep ones are two acts; broken 1 = grazes with gaps |
