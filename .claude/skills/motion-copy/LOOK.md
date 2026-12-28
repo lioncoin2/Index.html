@@ -42,3 +42,12 @@ Box, straight corners, 1 px lighter border, white bold round-ish type, 1-3 words
 - Small squares, full and empty, that rise = machine air. Always the same size family, never round.
 - Readouts stand in one corner, two or three short lines, in a colour of the world.
 - R6 paints the enemy in magenta-red `#ff1d5e`, calm in teal, the store in green; R7 has no enemy, so red only means hot.
+
+## Upright pictures (R8, 1080x1920; `library/look/r8.json`; px of a 540x960 frame)
+- **Title:** three lines, middle of the lines at 150, 210, 270 (16-28% of the height), about 47 high, white, inner rim magenta 10 px, outer rim yellow 8 px. Stands from frame 0 and leaves with the first cut.
+- **Subject** between 15% and 65% of the height; under 73% nothing important: only ground, water, clouds.
+- **Spoken words** at 73% of the height, two or three at a time, 27 high, white with a thin dark edge, no plate, change on the word (`words:[[t,"two words"]]`, part `Cap`).
+- **Names** in pills of one full colour, 22-26 high, white or dark ink, with a small pointer; they open from the middle in .25 s and go when the next thing comes.
+- Middle light 35, richness of colour 53, the highest of all films; half of the seconds dark. Ten worlds in 71 s: each shot its own full-screen colour.
+- A landscape scene does not become upright by cutting its sides. What was beside each other goes above each other (signs over the person, words over and under the hole).
+- People are one body in five flat colours without a rim: far arm and leg one tone darker, limbs bend like hoses, head a sixth of the body.

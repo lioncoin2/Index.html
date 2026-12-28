@@ -82,3 +82,18 @@ Two more forms, so four in all. **Report:** a real event, day by day. **Journey:
 - **Rest every 90-120 s** in films over 10 minutes: a bright place, a parable, a joke.
 - One long case first, many short ones after it.
 Tables: `library/scripts/r6.md`, `library/scripts/r7.md`.
+
+### The short (R8, 71 s, upright)
+A fifth form, for the phone.
+| | short | the others |
+|---|---|---|
+| words a second with pauses | 2.9 | 2.0-2.5 |
+| words a sentence | 13 | 8.5-10 |
+| middle pause, longest | .45, .64 | .5-.64, several seconds |
+| middle shot, longest | 2.9 s, 5.7 | 2.9-3.9, 36 |
+
+Order for 60-75 s (208 words): question 2.5 s · how it works 14 s in four pictures · **the pleasure 6 s, without explanation** · the turn 5 s · three prices of 5-9 s, each in another drawing form · the fair exception 4 s · last line 6 s that ends on the first frame.
+- The question is spoken AND stands as a title on frame 0. No greeting, no "in this video", no request at the end.
+- One person is in half of all pictures; things explain, the person feels.
+- No number is spoken. Steps on a chart have names, not figures.
+- Loop: the last frame is the first frame; the last sentence must lead back into the question.

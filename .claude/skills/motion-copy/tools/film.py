@@ -13,6 +13,7 @@ P=json.load(open(D+'/film.json')); FPS=30; LINES={l['id']:l for l in P['lines']}
 MF=D+'/voice/lines.json'; MEAS=json.load(open(MF)) if os.path.exists(MF) else {}
 nw=lambda t:len(re.findall(r'\w+',re.sub('[\u064b-\u0652]','',t)))
 RATE=P.get('wordsPerSecond',2.2)
+TALL=P.get('h',1080)>P.get('w',1920); SW,SH=(720,1280) if TALL else (1280,720); CX,CY=SW//2,SH//2      # stage: 9:16 when h > w
 SFX=json.load(open(S+'/library/sfx/sfx.json')) if os.path.exists(S+'/library/sfx/sfx.json') else {}
 def dur(l): return MEAS[l['id']]['len'] if l['id'] in MEAS else l.get('sec') or max(1.0,nw(l['text'])/RATE)
 def timeline():
@@ -80,7 +81,7 @@ def events(sc):
         if l.get('kind')=='flow': E+=[k[0] for k in l.get('edgeKeys',[])]
         # whole pictures that carry their own story: the times are those at which they are drawn to change
         E+={'cellwall':[.93,3.08,3.78,5.23,6.28,7.23,8.23],'colossus':[.35,1.43,3,4.3,6.3,8.3,9.4,11.4,14,17,19.6]}.get(l.get('kind'),[])
-        E+={'isomaze':[.3,.85,3.0,5.4,5.75,8.1],'threeplot':[1.1,1.9,2.6,3.7,5.0,5.35,7.6,8.33,8.9,9.4,9.8,10.55,11.4],'hushcrowd':[1.8,3.75,5.0,5.95,7.3],'foldercard':[.22,1.2,3.1,3.95,4.3],'gatenight':[1.05,2.0],'twinname':[1,2,3,4.0,4.75,5.9,6.7,7.35,8.45,9.9,10.7,11.85,12.7,13.95,15.0],'flagrow':[1.5,3.55,4.9,6.5,8.0,10.1,11.95,14.6],'peekback':[.4,2.2],'bookhall':[1],'lampword':[.72,1.2,2,3.95,4.75,5.95],'typemask':[2,4.1,6.5],'decode':[1.5,2.7,5.2,6.4,7.2,9.6],'towerjudge':[2.2,3.1,5.0],'framerow':[1.25,2.9,4.4],'grower':[.3,1.3,2,5.5,6.3,7.1,8,9.5,11.5,13,16],'beast':[1,2],'hollow':[1.4,3.4],'coder':[1,1.7],'quest':[.6,2.4,5.9,7.6,12.4,13.4,19.7,22.5],'dollroom':[.45,8.2],'kneel':[.75,2.8,3.85],'goldfruit':[.45,.72],'goldhug':[.5],'seatrip':[.1,2.6,3.8,4.8,6.2,7.6,8.3,9.6,11],'race':[.3,.8,1.1],'cupfinish':[.06,.7],'podium':[.13,.35,1,2.6,3.9],'harbor':[1.3,2.9,4.8,7,8.4,9.8,11],'knot':[.3,.55,1.1,2.6,5.9,8.9,9.5],'classroom':[.6,1.6,2.75,5.1,5.6,6.2],'rowswarm':[.2,.5,2,2.95,3.6,4.3,5.47,6.77],'judge':[1.3,2.6,4.3,6.7,8.5],'joyrays':[.4,1.6,2.8,4],'belly':[.9,2.4,3.7,6],'alarmwin':[.12,.45,.95,2.9,3.5],'nighthacks':[.6,.9,3.0],'cubetricks':[.3,1.35,1.9,2.1,8.6,12.65],'slyeye':[.3,1.1,2.3],'mazequad':[.45,.95,2.4,4.1,5.3,6.6,7.65,10.2,12.4,14,16.2,18.3,19.2],'mazequadcheat':[.3,1.0,1.65,1.9,2.9,3.4,4.05,4.6,5.3,6.1],'judgeburn':[.1,.2,.5],'lightpillar':[.3,.8,1.7,3,5.1,6.6,7.9,8.7,10.4],'bigmind':[.1,.7,1.3,2.4,3.6,4.0,5.2],'mirrorweb':[.45,1.3,2.5,4,5,6,7.8,9.2,10.5,12.5,14],'gamecard':[.9,2.0,2.9,4.6,5.45,6.0],'redeye':[.9,1.5,2.4,3.4,4.4,5.3],'splitnet':[.5,1.95,2.5,3.1,3.6,5.5,7.6,9.4],'hideaway':[.1,.36,.76,2.2,2.45,4.0,4.3],'sixpick':[1.35,4.3,4.5,4.8,5.2],'hexgate':[.6,1.4,2.7,4.0,5.2,6.5,8],'rulebox':[.8,2.8,4.2,5.6],'goldrain':[1.3,2.0],'mazewatch':[.9,1.55,2.2,2.85,3.6,4.6,6.6,7.4,8.2],'tether':[1.2,2.4,3.5,4.3,5.2,5.8,6.4,7.3,10,11,12,13,14,15],'overheard':[.1,.5,1.0,2.0,3.2],'roster':[],'folderpath':[.05,1.2,2.0,2.5,3.3,4.5,5.6],'heartnote':[.9,1.1,2.2],'postbox':[.4,.9,1.05,1.2,1.5,2.6,3.7,4.4,4.7,6.75,7.4,8.0,9.6,11.0],'checklist':[.9,2.0],'nameplate':[.4,2.6,5.0,7.5,9,10.5,12,13.4,14.6,16,17.2],'serverhall':[.6,1.4,2.8,3.5,4.4,5.4,6.4,7.4],'crowdgrow':[.7,1.25,1.7,2.6,4.2,7.6,8.6,9.6,10.4],'threescreens':[.6,1.5,2.4,6.4,8.4],'eyewall':[.5,1.1,1.7,2.4,4.2]}.get(l.get('kind'),[])
+        E+={'tablehook':[.15,.5,.95,1.75,2.35],'starnet':[.42,.86,1.2,1.62,1.9],'driftoff':[.5,.8,1.6,2.6,3.6,4.6,5.6],'dropwhirl':[.05,.35,1.25,2.5,3.67],'tripdive':[.5,1.17,1.5,2.3,3.4,4.0,4.5,5.35,6.5,7.5],'ballmix':[.75,1.05,1.3,2.6,3.05],'isomaze':[.3,.85,3.0,5.4,5.75,8.1],'threeplot':[1.1,1.9,2.6,3.7,5.0,5.35,7.6,8.33,8.9,9.4,9.8,10.55,11.4],'hushcrowd':[1.8,3.75,5.0,5.95,7.3],'foldercard':[.22,1.2,3.1,3.95,4.3],'gatenight':[1.05,2.0],'twinname':[1,2,3,4.0,4.75,5.9,6.7,7.35,8.45,9.9,10.7,11.85,12.7,13.95,15.0],'flagrow':[1.5,3.55,4.9,6.5,8.0,10.1,11.95,14.6],'peekback':[.4,2.2],'bookhall':[1],'lampword':[.72,1.2,2,3.95,4.75,5.95],'typemask':[2,4.1,6.5],'decode':[1.5,2.7,5.2,6.4,7.2,9.6],'towerjudge':[2.2,3.1,5.0],'framerow':[1.25,2.9,4.4],'grower':[.3,1.3,2,5.5,6.3,7.1,8,9.5,11.5,13,16],'beast':[1,2],'hollow':[1.4,3.4],'coder':[1,1.7],'quest':[.6,2.4,5.9,7.6,12.4,13.4,19.7,22.5],'dollroom':[.45,8.2],'kneel':[.75,2.8,3.85],'goldfruit':[.45,.72],'goldhug':[.5],'seatrip':[.1,2.6,3.8,4.8,6.2,7.6,8.3,9.6,11],'race':[.3,.8,1.1],'cupfinish':[.06,.7],'podium':[.13,.35,1,2.6,3.9],'harbor':[1.3,2.9,4.8,7,8.4,9.8,11],'knot':[.3,.55,1.1,2.6,5.9,8.9,9.5],'classroom':[.6,1.6,2.75,5.1,5.6,6.2],'rowswarm':[.2,.5,2,2.95,3.6,4.3,5.47,6.77],'judge':[1.3,2.6,4.3,6.7,8.5],'joyrays':[.4,1.6,2.8,4],'belly':[.9,2.4,3.7,6],'alarmwin':[.12,.45,.95,2.9,3.5],'nighthacks':[.6,.9,3.0],'cubetricks':[.3,1.35,1.9,2.1,8.6,12.65],'slyeye':[.3,1.1,2.3],'mazequad':[.45,.95,2.4,4.1,5.3,6.6,7.65,10.2,12.4,14,16.2,18.3,19.2],'mazequadcheat':[.3,1.0,1.65,1.9,2.9,3.4,4.05,4.6,5.3,6.1],'judgeburn':[.1,.2,.5],'lightpillar':[.3,.8,1.7,3,5.1,6.6,7.9,8.7,10.4],'bigmind':[.1,.7,1.3,2.4,3.6,4.0,5.2],'mirrorweb':[.45,1.3,2.5,4,5,6,7.8,9.2,10.5,12.5,14],'gamecard':[.9,2.0,2.9,4.6,5.45,6.0],'redeye':[.9,1.5,2.4,3.4,4.4,5.3],'splitnet':[.5,1.95,2.5,3.1,3.6,5.5,7.6,9.4],'hideaway':[.1,.36,.76,2.2,2.45,4.0,4.3],'sixpick':[1.35,4.3,4.5,4.8,5.2],'hexgate':[.6,1.4,2.7,4.0,5.2,6.5,8],'rulebox':[.8,2.8,4.2,5.6],'goldrain':[1.3,2.0],'mazewatch':[.9,1.55,2.2,2.85,3.6,4.6,6.6,7.4,8.2],'tether':[1.2,2.4,3.5,4.3,5.2,5.8,6.4,7.3,10,11,12,13,14,15],'overheard':[.1,.5,1.0,2.0,3.2],'roster':[],'folderpath':[.05,1.2,2.0,2.5,3.3,4.5,5.6],'heartnote':[.9,1.1,2.2],'postbox':[.4,.9,1.05,1.2,1.5,2.6,3.7,4.4,4.7,6.75,7.4,8.0,9.6,11.0],'checklist':[.9,2.0],'nameplate':[.4,2.6,5.0,7.5,9,10.5,12,13.4,14.6,16,17.2],'serverhall':[.6,1.4,2.8,3.5,4.4,5.4,6.4,7.4],'crowdgrow':[.7,1.25,1.7,2.6,4.2,7.6,8.6,9.6,10.4],'threescreens':[.6,1.5,2.4,6.4,8.4],'eyewall':[.5,1.1,1.7,2.4,4.2]}.get(l.get('kind'),[])
         if l.get('kind')=='cardlesson': E+=[c[0]+d for c in l.get('cardsAt',[[.5],[2.3],[6.0]]) for d in(0,.45,1.05)]+[l.get('rush',[3.9,5.9])[0]+x*.5 for x in range(5)]
         if l.get('kind')=='firsttalk': p=l.get('stepsAt',2.7); E+=[max(0,q[2]) for q in l.get('chat',[])]+[p,p+.75,p+1.07,p+1.39,p+1.75]
         if l.get('kind')=='kidney': E+=[v for v in(l.get('cutAt'),l.get('sickAt')) if v is not None]
@@ -98,7 +99,7 @@ def events(sc):
         if l.get('kind')=='feeders': E+=[q+d for q in l.get('gifts',[1.3,2.7,4.1]) for d in(0,1.05)]
         if l.get('kind')=='mirroreye': E+=[.35,1.0,2.0,l.get('askAt',3.4),l.get('askAt',3.4)+.6,l.get('askAt',3.4)+2.1]
         E+=[x[a] for q in('flags','marks') if isinstance(l.get(q),list) for x in l[q] if isinstance(x,dict) for a in('t','yearAt','tagAt','burst') if a in x]+([x[0] for x in l.get('slide',[])] if l.get('kind')=='fakescale' else [])
-        if l.get('kind') in('isomaze','threeplot','hushcrowd','foldercard','gatenight','twinname','flagrow','peekback','bookhall','lampword','typemask','decode','towerjudge','framerow','niche','council','shaft','laptop','nerves','askbar','chatty','grower','hollow','beast','fakescale','flagline','mirrorweb','coder','quest','pixelcard','dollroom','kneel','goldfruit','goldhug','seatrip','race','cupfinish','podium','harbor','knot','classroom','rowswarm','judge','joyrays','belly','alarmwin','nighthacks','cubetricks','slyeye','mazequad','judgeburn','lightpillar','bigmind','gamecard','redeye','splitnet','hideaway','serverhall','crowdgrow','threescreens','eyewall','sixpick','hexgate','rulebox','goldrain','mazewatch','tether','nameplate','overheard','roster','folderpath','heartnote','postbox','checklist'):
+        if l.get('kind') in('tablehook','starnet','driftoff','dropwhirl','tripdive','ballmix','isomaze','threeplot','hushcrowd','foldercard','gatenight','twinname','flagrow','peekback','bookhall','lampword','typemask','decode','towerjudge','framerow','niche','council','shaft','laptop','nerves','askbar','chatty','grower','hollow','beast','fakescale','flagline','mirrorweb','coder','quest','pixelcard','dollroom','kneel','goldfruit','goldhug','seatrip','race','cupfinish','podium','harbor','knot','classroom','rowswarm','judge','joyrays','belly','alarmwin','nighthacks','cubetricks','slyeye','mazequad','judgeburn','lightpillar','bigmind','gamecard','redeye','splitnet','hideaway','serverhall','crowdgrow','threescreens','eyewall','sixpick','hexgate','rulebox','goldrain','mazewatch','tether','nameplate','overheard','roster','folderpath','heartnote','postbox','checklist'):
             E+=[l[a] for a in('lightAt','burstAt','climbAt','sayAt','whiteAt','nameAt','nameOut','typeAt','pressAt','breakAt','lidAt','windAt','darkAt','lineAt','eyeAt','tagAt','mazeAt','flagAt','goAt','foundAt','toolAt','armsAt','foldAt','badAt','askAt','askOut','replyAt','replyOut','sweepAt','doneAt','handAt','touchAt','goldAt','titleAt','cupAt','hitAt','yearAt','foldAt','closeAt','writeAt','manyAt','guestAt','solveAt','payAt','turnAt','openAt','sumAt','buttonAt','shrugAt','flatAt','rubAt','l1At','l2At','l3At','backAt','boomAt','redAt','splitAt','illAt','allAt','bodyAt','boxAt','moreAt','airAt','nearAt','rayAt','textAt','textOut','thirdAt','break1','break2','break3','ringAt','wipeAt','folderAt','rulesAt','rosterAt','letterAt','pathAt','noteAt','fillAt','rowAt','gridAt') if isinstance(l.get(a),(int,float))]+l.get('strikes',[])+l.get('winAt',[])+[q[1] for q in l.get('ticks',[])]+([l['rosterAt']+i for i in(1.4,1.9,2.4,3.4)] if 'rosterAt' in l else [])+[x['at']+i for x in l.get('says',[]) for i in(0,x.get('d',1.4))]
             if l['kind']=='council' and 'burstAt' in l: E+=[l['burstAt']+.7,l['burstAt']+2.6] # floods with light, the last lumps grow
             if l['kind']=='shaft' and 'climbAt' in l: E+=[l['climbAt']+x for x in(1.1,1.7,3.5)]
@@ -164,8 +165,8 @@ def check(quiet=False):
             if l['type']=='rig' and l.get('rig') not in P.get('rigs',{}): E.append(f"{w}: no rig {l.get('rig')}")
             if l['type'] in('label','text','speech'):
                 if nw(l['text'])>7: W.append(f'{w}: {nw(l["text"])} words on screen, keep to 6')
-                x,y=l.get('x',640),l.get('y',360); half=len(l['text'])*l.get('size',32)*.27
-                if l.get('depth',1)==0 and not(half+20<x<1260-half and 35<y<690): W.append(w+': text may leave the picture')
+                x,y=l.get('x',CX),l.get('y',CY); half=len(l['text'])*l.get('size',32)*.27
+                if l.get('depth',1)==0 and not(half+20<x<SW-20-half and 35<y<SH-30): W.append(w+': text may leave the picture')
         def cam(t,p,d):
             k=[q for q in s.get('camera',[]) if p in q]
             if not k: return d
@@ -178,8 +179,8 @@ def check(quiet=False):
             if l['type'] not in('label','text','count','bar','icons','chart') or l.get('track') or l.get('keys') or l.get('leaves'): continue
             d=l.get('depth',1); hw=(l.get('w',300)*l.get('s',1)/2 if l['type'] in('bar','chart') else l.get('cols',7)*l.get('gap',40)/2 if l['type']=='icons' else len(str(l.get('text',l.get('to'))))*l.get('size',32 if l['type']=='label' else 44)*.26*l.get('s',1)); t0=max(0,(l.get('in') or {}).get('at',l.get('at',0)) or 0)+.4; t1=min(L,(l.get('out') or {}).get('at',L)); t=t0
             while t<=t1:
-                z=1+(cam(t,'s',1)-1)*d; x=640+(l.get('x',640)-640-(cam(t,'x',640)-640)*d)*z; y=360+(l.get('y',360)-360-(cam(t,'y',360)-360)*d)*z; h=l.get('h',340 if l['type']=='chart' else 28)/2*z
-                if x-hw*z<8 or x+hw*z>1272 or y-h<8 or y+h>712: E.append(f"{n}: {l['type']} \"{l.get('text',l.get('id',''))}\" is cut off by the camera from {t:.1f} s (at {x:.0f},{y:.0f}); move it, move the camera, or take it out before"); break
+                z=1+(cam(t,'s',1)-1)*d; x=CX+(l.get('x',CX)-CX-(cam(t,'x',CX)-CX)*d)*z; y=CY+(l.get('y',CY)-CY-(cam(t,'y',CY)-CY)*d)*z; h=l.get('h',340 if l['type']=='chart' else 28)/2*z
+                if x-hw*z<8 or x+hw*z>SW-8 or y-h<8 or y+h>SH-8: E.append(f"{n}: {l['type']} \"{l.get('text',l.get('id',''))}\" is cut off by the camera from {t:.1f} s (at {x:.0f},{y:.0f}); move it, move the camera, or take it out before"); break
                 t+=.2
         ev=events(s)+[L]; g=max((b-a,a) for a,b in zip(ev,ev[1:])) if len(ev)>1 else (L,0)
         if g[0]>3.2 and not P.get('exam'): E.append(f'{n}: nothing new happens for {g[0]:.1f} s from {g[1]:.1f} s (limit 3.2)')
@@ -314,7 +315,7 @@ def build(draft=False):
     T,sc,end=resolve(); W=D+'/.work'; os.makedirs(W+'/src',exist_ok=True); shutil.rmtree(W+'/public',ignore_errors=True); os.makedirs(W+'/public/film'); shutil.rmtree(W+'/src/things',ignore_errors=True); shutil.copytree(S+'/engine/src',W+'/src',dirs_exist_ok=True); shutil.copy(S+'/engine/package.json',W)
     if not os.path.lexists(W+'/node_modules'): os.symlink(C+'/node_modules',W+'/node_modules')
     shutil.copytree(D+'/pictures',W+'/public/film',dirs_exist_ok=True) if os.path.isdir(D+'/pictures') else None
-    env=sound(T,sc,end,W+'/public/mix.wav'); K=tracks(); use={t['id'] for t in used(sc,'track')}; z=(960,540) if draft else (P.get('w',1920),P.get('h',1080))
+    env=sound(T,sc,end,W+'/public/mix.wav'); K=tracks(); use={t['id'] for t in used(sc,'track')}; z=((540,960) if TALL else (960,540)) if draft else (P.get('w',1920),P.get('h',1080))
     json.dump(dict(mute=bool(os.environ.get('MUTE')),title=P['title'],w=z[0],h=z[1],fps=FPS,length=end,digits=P.get('digits','ar'),mix=None,scenes=sc,pictures=pics(),rigs=P.get('rigs',{}),tracks={k:K[k] for k in use},bodies={k:v for k,v in bodies().items() if k in {b['id'] for b in used(sc,'body')}},voiceEnv=env),open(W+'/src/film.json','w'),ensure_ascii=False)
     sp.run(['npx','remotion','bundle','src/index.tsx','--out-dir',W+'/bundle','--log=error'],cwd=W,check=True); return W,end
 def still():
@@ -323,8 +324,8 @@ def still():
     W,end=build(not os.environ.get('SHARP')); ts=[float(x) for x in R[1:]]
     def one(t): f=f'{W}/s{t}.jpg'; sp.run(['npx','remotion','still',W+'/bundle','film',f,f'--frame={min(int(end*FPS)-1,round(t*FPS))}','--image-format=jpeg','--log=error'],cwd=W,check=True); return f
     with X(3) as e: fs=list(e.map(one,ts))
-    c=3 if len(ts)>4 else 2; A=Image.new('RGB',(640*c,360*((len(ts)+c-1)//c)))
-    for k,(t,f) in enumerate(zip(ts,fs)): im=Image.open(f).resize((640,360)); ImageDraw.Draw(im).text((6,4),f'{t:.1f}',fill='yellow',font_size=22); A.paste(im,((k%c)*640,(k//c)*360))
+    tw,th=(360,640) if TALL else (640,360); c=(5 if TALL else 3) if len(ts)>4 else (4 if TALL else 2); A=Image.new('RGB',(tw*c,th*((len(ts)+c-1)//c)))
+    for k,(t,f) in enumerate(zip(ts,fs)): im=Image.open(f).resize((tw,th)); ImageDraw.Draw(im).text((6,4),f'{t:.1f}',fill='yellow',font_size=22); A.paste(im,((k%c)*tw,(k//c)*th))
     A.save(R[0]); print(R[0])
 def render():
     d='--draft' in R; q=[x for x in R if x!='--draft'] or [D+('/draft.mp4' if '--draft' in R else '/film.mp4')]; W,end=build(d); a,b=(round(float(q[1])*FPS),round(float(q[2])*FPS)) if len(q)>2 else (0,round(end*FPS)); b=min(b,round(end*FPS)); k=max(1,min(4,os.cpu_count() or 2,(b-a)//40)); cu=[a+(b-a)*i//k for i in range(k+1)]
@@ -346,7 +347,7 @@ def at(l,t):
             if a['t']<=t<b['t']: return a[p]+(b[p]-a[p])*(t-a['t'])/(b['t']-a['t'])
         return k[0][p] if t<k[0]['t'] else k[-1][p]
     i,o=l.get('in'),l.get('out'); on=(not isinstance(i,dict) or (i.get('at') or 0)<=t) and (not isinstance(o,dict) or t<=o.get('at',99)+o.get('d',.4))
-    return v('x',640),v('y',360),l.get('w',200)*v('s',1)/2,v('o',1)*on
+    return v('x',CX),v('y',CY),l.get('w',200)*v('s',1)/2,v('o',1)*on
 def motion():
     T,sc,end=resolve(); E,W=[],[]
     for s in sc:
@@ -370,7 +371,7 @@ def motion():
             if q<need and len(str(l.get('text','000')))>1: (E if q<need*.8 else W).append(f'{n}: "{l.get("text",l.get("to"))}" can be read for {q:.1f} s, {k} words need {need:.1f}')
     if R:
         import numpy as np
-        w,h=320,180; F=np.frombuffer(sp.run(['ffmpeg','-v','error','-i',R[0],'-vf',f'fps=30,scale={w}:{h}:flags=area','-f','rawvideo','-pix_fmt','gray','-'],stdout=sp.PIPE,check=True).stdout,np.uint8).reshape(-1,h,w).astype(np.int16); D1=np.array([np.abs(b-a).mean() for a,b in zip(F,F[1:])]); print(f'{len(F)/30:.1f} s of video. Change per frame, mean (reference chapters: see agents/motion-director.md)')
+        w,h=(180,320) if TALL else (320,180); F=np.frombuffer(sp.run(['ffmpeg','-v','error','-i',R[0],'-vf',f'fps=30,scale={w}:{h}:flags=area','-f','rawvideo','-pix_fmt','gray','-'],stdout=sp.PIPE,check=True).stdout,np.uint8).reshape(-1,h,w).astype(np.int16); D1=np.array([np.abs(b-a).mean() for a,b in zip(F,F[1:])]); print(f'{len(F)/30:.1f} s of video. Change per frame, mean (reference chapters: see agents/motion-director.md)')
         for s in sc:
             a,b=int((s['from']+s['lead'])*30),min(len(D1),int(s['to']*30)); d=D1[a:b]
             if len(d)<20: continue

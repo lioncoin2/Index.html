@@ -123,6 +123,15 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md`; change them there. R
 7. Rich is not crowded. Quiet scenes (street, sick room) have few big flat shapes and much dark air; too many small parts miss the style as much as too few. Read both sides of `match.py`: FAR above 1.25 means take things out.
 8. The camera comes to rest before the villain rises, then only the villain moves.
 
+## short
+1. A person drawn by the engine looks alive when three things meet: the whole body follows one measurement, limbs are one bending line and not two sticks, near and far limb have two tones.
+2. The turn from good to bad needs no new place: the same picture under a dark sheet (.86) in .55 s, and nobody misses the change.
+3. A silhouette below a line is the cheapest strong picture: the same person twice, cut at the line, once in colours, once flat.
+4. Falling is told by the ground that leaves the picture, not by the body: after .8 s the body nearly stands still.
+5. Points on a thread must run 150 px a second; at 50 the net looked asleep (a third of the movement).
+6. Big words on an upright picture are narrow and high: at most half of the width for three letters, or they cover the hole they name.
+7. Upright: subject in the upper two thirds, spoken words at 73%, nothing important below.
+
 ## shortcut
 1. Punish and pay are the same picture twice: same mazes, same judge, other colour. Only then the viewer sees that the way, not the work, is paid.
 2. Failure needs time (10 s of lines that turn back), cheating needs one (dot, bow, flag white). The difference in length is the message.

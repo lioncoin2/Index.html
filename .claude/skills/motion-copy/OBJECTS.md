@@ -254,3 +254,15 @@ A red glow under soft smoke must lie BELOW the smoke in the list, else the rende
 `mirrorweb` with `noEye:1` keeps its middle dark; `beast` with `ask:1` ends in a big question mark after `darkAt`; `mirrorweb` with `torchAt` lets somebody shine into the dark hole; `from` skips its black start; `niche` with `awake:1` has light running in its cables. Parts: `Mind` (small one-eyed hero), `Cat`, `Dog` in `things/learn.tsx`, also `Man` (somebody at a desk, `old` 0-1 turns grey).
 
 **The same thing for another topic:** maze = any task; store = market, bloodstream, class room; islands = shops, hospitals, countries; critter = germ, coin, voter, cell; strata and cutball = earth, tooth, skin, onion, company; board = any choice.
+
+## Upright whole pictures (`example/short`, x 360, y 640, w 720; learned from R8)
+| kind | what | lives by | say |
+|---|---|---|---|
+| **tablehook** | huge face behind a table, title in lines, two things on it, stars | head sinks, eyes on the thing, lids fall and rise; `back:1` = the camera comes out of the thing (loop) | title [3 lines], words |
+| **starnet** | net of cells with eyes | points run along the threads, each cell gets a rim and looks up | name, words |
+| **driftoff** | whole person before dusk clouds, then in a bright world | lifts off and tumbles by the measured body | body {id}, dreamAt, words |
+| **dropwhirl** | the same world dark, three signs of fear, whirl, two words in square letters | person shrinks and turns, words fly in from behind us | body, wordAt, word [a,b], words |
+| **tripdive** | person walks, trips, falls, sinks | ground tilts away, water line passes the body, below it one flat colour | body, words |
+| **ballmix** | balls of three colours with plates | drift together, a fourth fills the gaps | names [3], mixName, mixAt, words |
+
+Parts in `things/drift.tsx`: **`Drifter`** a whole person whose limbs are one bending line, moved by any row of `library/bodies.json` (`joints(bodyRow(id,t))`) or by positions read by eye (`keyJ`); `flat` = only a shape. `Pill` name plate, `Cap` spoken words, `Dream` world.

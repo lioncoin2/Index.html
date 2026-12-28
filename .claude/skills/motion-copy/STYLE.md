@@ -8,6 +8,7 @@ Everything learned lies in many files. This page is the way through them: how on
 | an opinion, a feeling | essay | R5 | 7-8 worlds, enemy has its own colour |
 | something that happened, a case, a mystery | report | R6 | black, few burning colours, one vocabulary of 3-4 things |
 | a place, the inside of something, a scale, a day | journey | R7 | every stop its own full-screen colour, white as the climax |
+| one question for the phone, up to 90 s | short | R8 | upright 9:16, 10 worlds in 71 s, one person, last frame = first frame |
 Write the form into `NOTES.md`. It decides speed, music level and share of light (`SCRIPT.md`, `SOUND.md`, `LOOK.md`). Two forms in one film only if one is a short stop inside the other.
 
 ## From a sentence to a scene: seven decisions, in this order

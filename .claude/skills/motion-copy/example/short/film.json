@@ -1,0 +1,453 @@
+{
+ "title": "Short (upright comparison copy)",
+ "lang": "en",
+ "digits": "en",
+ "w": 1080,
+ "h": 1920,
+ "wordsPerSecond": 2.6,
+ "start": 0,
+ "lines": [],
+ "pictures": {},
+ "rigs": {},
+ "scenes": [
+  {
+   "id": "s01",
+   "lines": [],
+   "why": "the question stands on the picture from the first frame",
+   "sec": 2.93,
+   "bg": "#0a0030",
+   "hand": {
+    "light": "club lights behind, warm table",
+    "view": "front, very near",
+    "acting": "sinks behind the edge, eyes on the thing"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "tablehook",
+     "id": "tablehook",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "title": [
+      "Why Dreams",
+      "Feel Like",
+      "Falling"
+     ],
+     "words": [
+      [
+       9,
+       ""
+      ]
+     ]
+    }
+   ],
+   "sound": [
+    {
+     "kind": "sparkle",
+     "at": 0.15,
+     "o": 0.4
+    },
+    {
+     "kind": "pop",
+     "at": 0.5,
+     "o": 0.3
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s02",
+   "lines": [],
+   "why": "one signal wakes them all",
+   "sec": 2.97,
+   "bg": "#0a0030",
+   "hand": {
+    "light": "dark blue, yellow signal",
+    "view": "flat, whole field",
+    "acting": "each looks up as it is reached"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "starnet",
+     "id": "starnet",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "name": "Signal",
+     "words": [
+      [
+       0,
+       "One signal"
+      ],
+      [
+       0.7,
+       "runs through"
+      ],
+      [
+       1.45,
+       "every cell"
+      ],
+      [
+       2.1,
+       "at once."
+      ]
+     ]
+    }
+   ],
+   "sound": [
+    {
+     "kind": "pop",
+     "at": 0.42,
+     "o": 0.5
+    },
+    {
+     "kind": "pop",
+     "at": 0.86,
+     "o": 0.5
+    },
+    {
+     "kind": "pop",
+     "at": 1.2,
+     "o": 0.4
+    },
+    {
+     "kind": "pop",
+     "at": 1.62,
+     "o": 0.5
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s03",
+   "lines": [],
+   "why": "the body forgets its weight",
+   "sec": 6.57,
+   "bg": "#0a0030",
+   "hand": {
+    "light": "bright violet world",
+    "view": "front, camera stands",
+    "acting": "lifts off, tumbles, limbs late"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "driftoff",
+     "id": "driftoff",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "body": {
+      "id": "r8.float"
+     },
+     "words": [
+      [
+       0,
+       "And you"
+      ],
+      [
+       0.7,
+       "lift off,"
+      ],
+      [
+       1.5,
+       "lighter"
+      ],
+      [
+       2.2,
+       "than air."
+      ],
+      [
+       3.2,
+       "Until the dream"
+      ],
+      [
+       4.6,
+       "turns around"
+      ],
+      [
+       5.7,
+       "on you:"
+      ]
+     ]
+    }
+   ],
+   "sound": [
+    {
+     "kind": "whoosh",
+     "at": 0.6,
+     "o": 0.5
+    },
+    {
+     "kind": "swell",
+     "at": 0.8,
+     "o": 0.4
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s04",
+   "lines": [],
+   "why": "the same world, dark; the fall gets its name",
+   "sec": 4.8,
+   "bg": "#0a0030",
+   "hand": {
+    "light": "colours at a third",
+    "view": "looking down a hole",
+    "acting": "gets smaller and turns"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "dropwhirl",
+     "id": "dropwhirl",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "body": {
+      "id": "r8.float"
+     },
+     "words": [
+      [
+       0,
+       ""
+      ],
+      [
+       0.35,
+       "staring, screaming,"
+      ],
+      [
+       1.4,
+       "legs of stone."
+      ],
+      [
+       2.6,
+       "Sleepers call it"
+      ],
+      [
+       3.67,
+       "the Drop."
+      ]
+     ]
+    }
+   ],
+   "sound": [
+    {
+     "kind": "swell",
+     "at": 0.0,
+     "o": 0.5
+    },
+    {
+     "kind": "pop",
+     "at": 0.02,
+     "o": 0.5
+    },
+    {
+     "kind": "pop",
+     "at": 0.35,
+     "o": 0.5
+    },
+    {
+     "kind": "pop",
+     "at": 1.27,
+     "o": 0.5
+    },
+    {
+     "kind": "boom",
+     "at": 3.67,
+     "o": 0.8
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s05",
+   "lines": [],
+   "why": "one small stone, then no ground",
+   "sec": 8.5,
+   "bg": "#0a0030",
+   "hand": {
+    "light": "violet day, then black water",
+    "view": "side, turns with the fall",
+    "acting": "eyes half shut, then wide"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "tripdive",
+     "id": "tripdive",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "body": {
+      "id": "r8.trip"
+     },
+     "words": [
+      [
+       0.45,
+       "One small stone"
+      ],
+      [
+       1.1,
+       "is enough,"
+      ],
+      [
+       1.9,
+       "and the ground"
+      ],
+      [
+       2.9,
+       "is simply gone."
+      ],
+      [
+       3.8,
+       "Down you go"
+      ],
+      [
+       4.8,
+       "into the dark,"
+      ],
+      [
+       6.0,
+       "slower"
+      ],
+      [
+       7.0,
+       "and slower."
+      ]
+     ]
+    }
+   ],
+   "sound": [
+    {
+     "kind": "crash",
+     "at": 1.17,
+     "o": 0.8
+    },
+    {
+     "kind": "whoosh",
+     "at": 1.7,
+     "o": 0.6
+    },
+    {
+     "kind": "whoosh-deep",
+     "at": 3.9,
+     "o": 0.7
+    },
+    {
+     "kind": "shimmer",
+     "at": 5.4,
+     "o": 0.5
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s06",
+   "lines": [],
+   "why": "three things you know make one you do not",
+   "sec": 4.97,
+   "bg": "#0a0030",
+   "hand": {
+    "light": "night blue",
+    "view": "flat",
+    "acting": "drift together, the fourth fills the gaps"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "ballmix",
+     "id": "ballmix",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "names": [
+      "Fear",
+      "Memory",
+      "Balance"
+     ],
+     "mixName": "One dream",
+     "words": [
+      [
+       0.1,
+       "It is your brain"
+      ],
+      [
+       1.4,
+       "stirring together"
+      ],
+      [
+       2.6,
+       "what the day"
+      ],
+      [
+       3.7,
+       "left behind."
+      ]
+     ]
+    }
+   ],
+   "sound": [
+    {
+     "kind": "pop",
+     "at": 0.75,
+     "o": 0.4
+    },
+    {
+     "kind": "pop",
+     "at": 1.05,
+     "o": 0.4
+    },
+    {
+     "kind": "pop",
+     "at": 1.3,
+     "o": 0.4
+    },
+    {
+     "kind": "burst",
+     "at": 2.6,
+     "o": 0.6
+    },
+    {
+     "kind": "pop",
+     "at": 3.05,
+     "o": 0.5
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  }
+ ]
+}

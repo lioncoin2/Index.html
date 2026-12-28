@@ -1,8 +1,11 @@
 """Richness, light and movement of a stretch of film in nine numbers (see match.py). Used by match.py and style.py."""
 import subprocess as sp,numpy as np,cv2
 W,H=640,360
+def upright(f):
+    global W,H
+    w,h=map(int,sp.run(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=width,height','-of','csv=p=0',f],stdout=sp.PIPE,text=True).stdout.strip().strip(',').split(',')[:2]); W,H=(360,640) if h>w else (640,360)
 def load(f,a,b):
-    a,b=float(a),float(b); q=sp.run(['ffmpeg','-v','error','-ss',str(a),'-t',str(b-a),'-i',f,'-vf',f'fps=10,scale={W}:{H}:flags=area,gblur=.6','-f','rawvideo','-pix_fmt','bgr24','-'],stdout=sp.PIPE,check=True).stdout; return np.frombuffer(q,np.uint8).reshape(-1,H,W,3)
+    upright(f); a,b=float(a),float(b); q=sp.run(['ffmpeg','-v','error','-ss',str(a),'-t',str(b-a),'-i',f,'-vf',f'fps=10,scale={W}:{H}:flags=area,gblur=.6','-f','rawvideo','-pix_fmt','bgr24','-'],stdout=sp.PIPE,check=True).stdout; return np.frombuffer(q,np.uint8).reshape(-1,H,W,3)
 def blk(m): return m[:, :H//40*40].reshape(len(m),H//40,40,W//40,40).mean((2,4))
 def num(F):
     I=np.linspace(0,len(F)-1,min(20,len(F))).round().astype(int); d=[];f=[];t=[];e=[];L=[];S=[];B=[]

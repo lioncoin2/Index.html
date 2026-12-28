@@ -1,5 +1,5 @@
 # film.json: the whole film as data
-Stage 1280x720, origin top left, `x,y` = centre of the thing. Every time (`t at from to partAt hotAt lossAt`) counts from the start of its scene: a number, or a spoken moment: `"l3"` (line starts), `"l3+0.4"`, `"l3.end-0.2"`, `"l3:كلمة"` (that word is said). Use spoken moments: when the real voice arrives everything moves with it.
+Stage 1280x720, origin top left; **a film with `"w":1080,"h":1920` is upright: stage 720x1280, middle 360,640**; origin top left, `x,y` = centre of the thing. Every time (`t at from to partAt hotAt lossAt`) counts from the start of its scene: a number, or a spoken moment: `"l3"` (line starts), `"l3+0.4"`, `"l3.end-0.2"`, `"l3:كلمة"` (that word is said). Use spoken moments: when the real voice arrives everything moves with it.
 
 ```json
 {"title":"","lang":"ar","digits":"ar","w":1920,"h":1080,"wordsPerSecond":2.2,"start":0.8,

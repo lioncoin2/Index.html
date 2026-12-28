@@ -10,8 +10,13 @@ import sys,os,json,glob,math,re,subprocess as sp
 L=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),'library')
 a=[x for x in sys.argv[1:] if x[:2]!='--']; o=dict(x[2:].split('=',1) for x in sys.argv[1:] if x[:2]=='--')
 STEP=(.15,.5,1,2,3.5,5.7,9,14.5,24)
-def stream(V,t0,t1,W=640,H=360):
-    import numpy as np
+TALL=False
+def upright(V):
+    """a film in 9:16: stage 720x1280"""
+    global TALL
+    w,h=map(int,sp.run(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=width,height','-of','csv=p=0',V],stdout=sp.PIPE,text=True).stdout.strip().strip(',').split(',')[:2]); TALL=h>w
+def stream(V,t0,t1):
+    import numpy as np; W,H=(360,640) if TALL else (640,360)
     p=sp.Popen(['ffmpeg','-v','error','-ss',str(t0),'-t',str(t1-t0),'-i',V,'-vf',f'fps=30,scale={W}:{H}:flags=area','-f','rawvideo','-pix_fmt','bgr24','-'],stdout=sp.PIPE,bufsize=W*H*3*8)
     while True:
         b=p.stdout.read(W*H*3)
@@ -19,9 +24,9 @@ def stream(V,t0,t1,W=640,H=360):
         yield np.frombuffer(b,np.uint8).reshape(H,W,3)
 def part(j):
     """rows for one piece of the film: t, change, share of moving pixels, light, sat, dx dy scale turn sure"""
-    import cv2,numpy as np; cv2.setNumThreads(1); V,t0,t1=j; R=[]; T=[]; g0=s0=None
+    import cv2,numpy as np; cv2.setNumThreads(1); V,t0,t1=j; R=[]; T=[]; g0=s0=None; CE=np.array([180,320] if TALL else [320,180])
     for i,f in enumerate(stream(V,t0,t1)):
-        g=cv2.cvtColor(f,cv2.COLOR_BGR2GRAY); s=cv2.resize(f,(160,90),interpolation=cv2.INTER_AREA).astype(np.float32); hsv=s.max(2); row=[t0+i/30,0,0,float(s.mean()),float((s.max(2)-s.min(2)).mean()),0,0,1,0,0]
+        g=cv2.cvtColor(f,cv2.COLOR_BGR2GRAY); s=cv2.resize(f,(90,160) if TALL else (160,90),interpolation=cv2.INTER_AREA).astype(np.float32); hsv=s.max(2); row=[t0+i/30,0,0,float(s.mean()),float((s.max(2)-s.min(2)).mean()),0,0,1,0,0]
         if g0 is not None:
             d=np.abs(s-s0).mean(2); row[1]=float(d.mean()); row[2]=float((d>5).mean())
             P=cv2.goodFeaturesToTrack(g0,260,.004,9)
@@ -29,11 +34,12 @@ def part(j):
                 q,ok,_=cv2.calcOpticalFlowPyrLK(g0,g,P,None,winSize=(19,19),maxLevel=3); r,k2,_=cv2.calcOpticalFlowPyrLK(g,g0,q,None,winSize=(19,19),maxLevel=3)
                 k=(ok.ravel()==1)&(k2.ravel()==1)&(np.linalg.norm((r-P).reshape(-1,2),axis=1)<.8)
                 if k.sum()>=10:
-                    A,B=P.reshape(-1,2)[k]-[320,180],q.reshape(-1,2)[k]-[320,180]; M,inl=cv2.estimateAffinePartial2D(A,B,ransacReprojThreshold=.7,maxIters=800)
+                    A,B=P.reshape(-1,2)[k]-CE,q.reshape(-1,2)[k]-CE; M,inl=cv2.estimateAffinePartial2D(A,B,ransacReprojThreshold=.7,maxIters=800)
                     if M is not None: row[5:]=[float(M[0,2])*2,float(M[1,2])*2,math.hypot(M[0,0],M[1,0]),math.degrees(math.atan2(M[1,0],M[0,0])),float(inl.sum()/len(P))]
-        R.append(row); T.append(cv2.resize(s,(48,27),interpolation=cv2.INTER_AREA).astype(np.uint8)); g0,s0=g,s
+        R.append(row); T.append(cv2.resize(s,(27,48) if TALL else (48,27),interpolation=cv2.INTER_AREA).astype(np.uint8)); g0,s0=g,s
     return R,T
 def measure(V,name,O):
+    upright(V)
     import cv2,numpy as np; from multiprocessing import Pool; os.makedirs(O,exist_ok=True)
     dur=float(sp.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',V],stdout=sp.PIPE,text=True).stdout)
     RG=[tuple(map(float,x.split('-'))) for x in o['range'].split(',')] if o.get('range') else [(0,dur)]; raw=f'{O}/{name}.npz'
@@ -83,20 +89,20 @@ def measure(V,name,O):
     None if "nosheet" in " ".join(sys.argv) else sheets(V,name,O,S); print(name,len(S),'shots',{j:sum(s['join']==j for s in S) for j in('hard','fast','slow')})
 def grab(j):
     import cv2,numpy as np; V,t=j
-    if o.get('frames'): return cv2.resize(cv2.imread(f"{o['frames']}/f_{round(t*30)+1:04d}.jpg"),(232,131),interpolation=cv2.INTER_AREA)
-    b=sp.run(['ffmpeg','-v','error','-ss',f'{t:.3f}','-i',V,'-frames:v','1','-vf','scale=232:131','-f','rawvideo','-pix_fmt','bgr24','-'],stdout=sp.PIPE).stdout
-    return np.frombuffer(b,np.uint8).reshape(131,232,3) if len(b)==232*131*3 else np.zeros((131,232,3),np.uint8)
+    if o.get('frames'): return cv2.resize(cv2.imread(f"{o['frames']}/f_{round(t*30)+1:04d}.jpg"),(150,267) if TALL else (232,131),interpolation=cv2.INTER_AREA)
+    b=sp.run(['ffmpeg','-v','error','-ss',f'{t:.3f}','-i',V,'-frames:v','1','-vf','scale=150:267' if TALL else 'scale=232:131','-f','rawvideo','-pix_fmt','bgr24','-'],stdout=sp.PIPE).stdout
+    w,h=(150,267) if TALL else (232,131); return np.frombuffer(b,np.uint8).reshape(h,w,3) if len(b)==w*h*3 else np.zeros((h,w,3),np.uint8)
 def sheets(V,name,O,S,rows=11):
-    import cv2,numpy as np; from multiprocessing import Pool; [os.remove(f) for f in glob.glob(f'{O}/{name}_[0-9]*.jpg')]
+    import cv2,numpy as np; w0,h0=(150,267) if TALL else (232,131); rows=5 if TALL else rows; from multiprocessing import Pool; [os.remove(f) for f in glob.glob(f'{O}/{name}_[0-9]*.jpg')]
     Q=[(s,m,max(1,math.ceil(s['d']/7.5))) for s in S for m in range(max(1,math.ceil(s['d']/7.5)))]                                  # a long shot gets more rows
     J=[(V,s['t']+.1+(s['d']-.2)*(m*5+k)/(w*5-1)) for s,m,w in Q for k in range(5)]
     with Pool(4) as p: G=p.map(grab,J,chunksize=8)
-    n=2*rows; C=232*5+8
+    n=2*rows; C=w0*5+8
     for p in range(0,len(Q),n):
-        q=Q[p:p+n]; T=np.zeros((min(rows,len(q))*147,C*2,3),np.uint8)
+        q=Q[p:p+n]; T=np.zeros((min(rows,len(q))*(h0+16),C*2,3),np.uint8)
         for k,(s,m,w) in enumerate(q):
-            y,x=(k%rows)*147,(k//rows)*C
-            for i in range(5): T[y+16:y+147,x+i*232:x+i*232+231]=G[(p+k)*5+i][:,:231]
+            y,x=(k%rows)*(h0+16),(k//rows)*C
+            for i in range(5): T[y+16:y+16+h0,x+i*w0:x+i*w0+w0-1]=G[(p+k)*5+i][:,:w0-1]
             c=s['cam']; cv2.putText(T,f"{s['t']:.2f}  {s['d']:.1f}s {s['join']} z{c['zoom']:.2f} x{c['x']} y{c['y']} r{c['turn']:.0f} ({c['sure']:.1f}) ch{s['change']} hits {' '.join(map(str,s['hits'][:7]))}" if m==0 else f"... {s['t']:.2f} goes on",(x+3,y+12),0,.42,(0,255,255) if m==0 else (150,150,150),1,cv2.LINE_AA)
         cv2.imwrite(f'{O}/{name}_{p//n:02d}.jpg',T,[1,86])
 def save(J,N):

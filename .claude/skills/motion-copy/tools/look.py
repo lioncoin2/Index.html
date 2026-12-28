@@ -4,7 +4,10 @@ Per second: 5 colours with share (k-means in Lab), light L 0-100, saturation 0-1
 Worlds: seconds that share colours. For each: share of the film, stretches in seconds, 6 colours, light, edge."""
 import sys,json,subprocess as sp,numpy as np,cv2
 a=[x for x in sys.argv[1:] if x[:2]!='--']; o=dict(x[2:].split('=',1) for x in sys.argv[1:] if x[:2]=='--')
-W,H=128,72; raw=sp.run(['ffmpeg','-v','error','-i',a[0],'-vf',f'fps=1,scale={W}:{H}:flags=area','-f','rawvideo','-pix_fmt','bgr24','-'],stdout=sp.PIPE,check=True).stdout
+W,H=128,72
+w_,h_=map(int,sp.run(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=width,height','-of','csv=p=0',a[0]],stdout=sp.PIPE,text=True).stdout.strip().strip(',').split(',')[:2])
+if h_>w_: W,H=72,128      # a film in 9:16
+raw=sp.run(['ffmpeg','-v','error','-i',a[0],'-vf',f'fps=1,scale={W}:{H}:flags=area','-f','rawvideo','-pix_fmt','bgr24','-'],stdout=sp.PIPE,check=True).stdout
 F=np.frombuffer(raw,np.uint8).reshape(-1,H,W,3); cv2.setRNGSeed(1); CR=(3,30,.5)
 lab=np.array([cv2.cvtColor(f.astype(np.float32)/255,cv2.COLOR_BGR2LAB) for f in F])
 hx=lambda c:'#%02x%02x%02x'%tuple(int(round(min(1,max(0,v))*255)) for v in cv2.cvtColor(np.float32([[c]]),cv2.COLOR_LAB2BGR)[0,0][::-1])

@@ -3270,6 +3270,120 @@
    "shows": "the second builds itself of strips beside the first, same weight, own name; folders fly over; first leaves, second hangs over the gate and lets a light down",
    "beats": "built 3.5, weight 4.0, name 4.75, folders 8.45-10.75, leaves 11.85, gate 13.95, light 14.4",
    "swap": "old illness that returns, heir, second ship"
+  },
+  {
+   "id": "short-hook-face-table-title",
+   "job": [
+    "hook"
+   ],
+   "world": [
+    "club-orange"
+   ],
+   "sec": [
+    2.5,
+    3.5
+   ],
+   "scene": "short/s01",
+   "seen": "r8 0-2.9",
+   "shows": "upright: question as a title on the first frame, huge face behind the edge of a table, two small things on it, stars",
+   "beats": "title 0, head sinks .9, stars .15-1.5 one by one, eyes half shut 1.9, camera in .04",
+   "swap": "any thing on a table: phone, coin, pill, letter; the face looks at it"
+  },
+  {
+   "id": "net-wakes-cell-by-cell",
+   "job": [
+    "mechanism",
+    "spread"
+   ],
+   "world": [
+    "net-yellow"
+   ],
+   "sec": [
+    2.5,
+    4
+   ],
+   "scene": "short/s02",
+   "seen": "r8 13.5-16.5",
+   "shows": "upright: star-like cells with eyes in a net, light runs along the threads as a row of points",
+   "beats": "cells .4 .85 1.2 1.6 1.8, rim and squeeze .2 each, points 54 apart, 150 px a second",
+   "swap": "people who hear news, lamps in a street, shops in a chain"
+  },
+  {
+   "id": "person-lifts-off-and-tumbles",
+   "job": [
+    "person",
+    "victory"
+   ],
+   "world": [
+    "dream-violet"
+   ],
+   "sec": [
+    6,
+    7
+   ],
+   "scene": "short/s03",
+   "seen": "r8 22.2-28.7",
+   "shows": "upright: whole person stands before dusk clouds, pushes off, turns once through a bright world; measured body r8.float",
+   "beats": "pushes off .5, world fades in .8-1.65, head down 1.9, upright again 3.9, head down 5.8",
+   "swap": "swimmer, astronaut, first love, good news"
+  },
+  {
+   "id": "same-world-goes-dark-drop",
+   "job": [
+    "turn",
+    "door",
+    "person"
+   ],
+   "world": [
+    "dream-violet"
+   ],
+   "sec": [
+    4.5,
+    5
+   ],
+   "scene": "short/s04",
+   "seen": "r8 28.7-33.5",
+   "shows": "upright: the bright world loses its light, signs of fear pop round the shrinking person, whirl opens, its name flies in from behind us",
+   "beats": "dark 0-.55, signs 0 .3 1.25, whirl 2.5, name 3.67 from 2.4 to 1 in .35",
+   "swap": "addiction, debt, a lie that grows, black hole"
+  },
+  {
+   "id": "trip-fall-dive-shape",
+   "job": [
+    "person",
+    "loss"
+   ],
+   "world": [
+    "day-violet"
+   ],
+   "sec": [
+    8,
+    9
+   ],
+   "scene": "short/s05",
+   "seen": "r8 47.2-55.7",
+   "shows": "upright: person walks, foot hits a stone, camera turns and falls along, body goes through a water line and is only a red shape below it; measured body r8.trip",
+   "beats": "stone 1.17, ground tilts 1.25-2.1, air 2.3-3.4, line passes the body 3.5-4.9, bubbles 5.35",
+   "swap": "one wrong click, one wrong step in a business, a mountain, an accident"
+  },
+  {
+   "id": "balls-of-colours-become-one",
+   "job": [
+    "cause",
+    "compare"
+   ],
+   "world": [
+    "deep"
+   ],
+   "sec": [
+    4.5,
+    5.5
+   ],
+   "scene": "short/s06",
+   "seen": "r8 55.7-60.7",
+   "shows": "upright: three groups of balls with name plates drift together, a fourth colour fills the gaps from inside",
+   "beats": "plates .75 1.05 1.3, fourth 2.6 (24 balls .022 apart), its plate 3.05",
+   "swap": "mixture of medicines, causes of a crisis, peoples of a city"
   }
  ]
 }

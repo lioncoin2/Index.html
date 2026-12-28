@@ -447,5 +447,79 @@
   ],
   "for": "choice between roads, state of the journey",
   "seen": "r7 280-285 598-608 741-747"
+ },
+ "club-orange": {
+  "bg": "linear-gradient(#2c2440,#0a1a5a 40%,#04004a)",
+  "ink": "#ffffff",
+  "good": "#ffee00",
+  "bad": "#ee0056",
+  "extra": [
+   "#cf4802",
+   "#aa1c22",
+   "#7ee4ea"
+  ],
+  "for": "hook of a short: warm table below, blurred lights above, title on it",
+  "seen": "r8 0-2.9 68.6-71.2"
+ },
+ "dream-violet": {
+  "bg": "#3a0066",
+  "ink": "#ffffff",
+  "good": "#dcaaff",
+  "bad": "#460072",
+  "extra": [
+   "#c747fa",
+   "#d973fb",
+   "#8a24ff"
+  ],
+  "for": "floating, euphoria, dream; the same with a dark sheet of #460072 at .86 = nightmare",
+  "seen": "r8 23-32 65.3-68.5"
+ },
+ "net-yellow": {
+  "bg": "#120056",
+  "ink": "#ffffff",
+  "good": "#fff400",
+  "bad": "#075a86",
+  "extra": [
+   "#0f9cc0",
+   "#eaff00"
+  ],
+  "for": "signal that spreads in a net",
+  "seen": "r8 13.5-16.5"
+ },
+ "lime-page": {
+  "bg": "linear-gradient(#edfcb3,#c9f1b3)",
+  "ink": "#015288",
+  "good": "#15c4a0",
+  "bad": "#d80f0f",
+  "extra": [
+   "#d8f07a"
+  ],
+  "for": "one quiet chart in the middle of a loud film",
+  "seen": "r8 33.5-38.7"
+ },
+ "cut-pink": {
+  "bg": "#fbaeed",
+  "ink": "#04063d",
+  "good": "#a524dc",
+  "bad": "#ee0056",
+  "extra": [
+   "#6a10a8",
+   "#04063d"
+  ],
+  "for": "metaphor of an operation, a loss: two colours and a dark hole",
+  "seen": "r8 43.3-47.2"
+ },
+ "day-violet": {
+  "bg": "#8f26f4",
+  "ink": "#ffffff",
+  "good": "#ffe60a",
+  "bad": "#070032",
+  "extra": [
+   "#5400cc",
+   "#f58400",
+   "#ec0054"
+  ],
+  "for": "plain stage for a whole person who moves; below the water line #070032 the body is one flat #ec0054",
+  "seen": "r8 47.2-55.7"
  }
 }

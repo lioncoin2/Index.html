@@ -194,6 +194,17 @@ Our old standing drift (6 px, 3.7 s a round) was three times too slow for a smal
 | Thought | halves slide apart .5, light branches jump out .2, letters 20 a second, everything else is still | `thought` |
 | Place is hit | flickers three times in .4 s, turns bright, ragged red edge pops, squares rise, name comes .4 s later | `islands` hitList, `label` |
 
+## From R8 (short, upright, 60 fps; px of the 540x960 frame; M = measured, E = by eye)
+- **Lift-off** (M, body `r8.float`, 6.2 s): knees give for .3 s, body rises, near arm goes up first, far leg last. Then ONE turn in 3.4 s, not even: head goes down in .8 s, stays there .9 s, comes up in 1.5 s. Arms and legs follow the trunk 5-8 frames late and never stand still.
+- **Trip** (M, body `r8.trip`, 1.6 s): foot stops, trunk goes on: it leans 35 degrees in .3 s, near arm flies back over the head, the free leg folds to the seat. Eyes half shut until the hit, wide open 2 frames after it.
+- **Falling with the body** (M): camera turns 27 degrees in .8 s after the hit, so the ground leaves the picture as a slope; then the person nearly stands in the picture and only the colour goes by.
+- **Through a line** (M): water line passes the body from head to foot in 1.4 s; above it all colours, below it one flat red. The line has a slow wave (21 px high, 250 long).
+- **Sinking** (E): 1 s nothing, then slowly down, legs trail and straighten, bubbles in a bow, .2 s apart, 3 to 20 px.
+- **Name out of the back** (M): letters from 2.4 times to 1 in .35 s, then 9% a second smaller while the hole goes on.
+- **Row of points in a thread** (M): 54 px apart, 150 px a second, the head of the row reaches the next cell after .4 s.
+- **Fly through a thing** (E): camera goes into a bright point in .25 s, blurred, and comes out in the next size.
+- **Turn into a shape** (E): person goes black in .3 s while the organ lights up in the same place.
+
 ## The camera, over all 570 shots of the seven films (`tools/shots.py numbers [TAG]`; M)
 A shot stands in only 22 of 100. It goes in (30) or back (35), usually with a slide (49), 2.7% of size a second. The way is nearly even with soft ends: 17% done after a fifth of the shot, 39, 65, 85 (202 shots). Shots begin hard 58, fast 14, slow 27.
 

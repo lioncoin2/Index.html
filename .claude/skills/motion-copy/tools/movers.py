@@ -11,7 +11,12 @@ field [[t, speed, share, spread, turn, order, fresh]..] each .2 s = what bends, 
 events [[t,d,x,y,w,h,light,grow]..] = something pops up, vanishes, lights up or changes colour: begin, seconds, box, lighter(+)/darker(-), grow 1 = spreads while it lasts."""
 import sys,os,json,subprocess as sp
 import cv2,numpy as np
-L=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),'library'); W,H,K=854,480,1280/854
+L=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),'library'); W,H,K,SW,SH,GW,GH=854,480,1280/854,320,180,32,18
+def upright(V):
+    """a film in 9:16: everything turned, stage 720x1280"""
+    global W,H,SW,SH,GW,GH
+    w,h=map(int,sp.run(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=width,height','-of','csv=p=0',V],stdout=sp.PIPE,text=True).stdout.strip().strip(',').split(',')[:2])
+    if h>w: W,H,SW,SH,GW,GH=480,854,180,320,18,32
 def stream(V,t0,n):
     q=sp.Popen(['ffmpeg','-v','error','-ss',f'{t0:.3f}','-i',V,'-frames:v',str(n),'-vf',f'fps=30,scale={W}:{H}:flags=area','-f','rawvideo','-pix_fmt','bgr24','-'],stdout=sp.PIPE,bufsize=W*H*24)
     for _ in range(n):
@@ -68,7 +73,7 @@ def thin(T,tol=(1.2,1.2,.006,.7)):
     return T[sorted(keep)]
 def shot(V,t0,d,hard=0,seed=1):
     rng=np.random.default_rng(seed); cv2.setNumThreads(1); n=max(2,round(d*30)); G=[]; S=[]; C=[]
-    for f in stream(V,t0,n): g=cv2.cvtColor(f,cv2.COLOR_BGR2GRAY); G.append(g); S.append(cv2.resize(g,(320,180),interpolation=cv2.INTER_AREA)); C.append(cv2.resize(f,(320,180),interpolation=cv2.INTER_AREA))
+    for f in stream(V,t0,n): g=cv2.cvtColor(f,cv2.COLOR_BGR2GRAY); G.append(g); S.append(cv2.resize(g,(SW,SH),interpolation=cv2.INTER_AREA)); C.append(cv2.resize(f,(SW,SH),interpolation=cv2.INTER_AREA))
     n=len(G)
     if n<3: return dict(parts=[],field=[],events=[])
     P=[]; alive=np.zeros(0,int); lk=dict(winSize=(27,27) if hard else (17,17),maxLevel=4,criteria=(3,20,.03))
@@ -139,13 +144,13 @@ def shot(V,t0,d,hard=0,seed=1):
     wide=[r for r in parts if r['_a']>.3]
     if wide: back=max(wide,key=lambda r:r['d']*r['n']*min(1,r['_a']*1.5)); back['back']=1
     # what is no part: dense flow at 320 px
-    dis=cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_FAST if hasattr(cv2,"DISOPTICAL_FLOW_PRESET_FAST") else 1); gx,gy=np.meshgrid(np.arange(320),np.arange(180)); F=[]; FR=np.zeros((n-1,18,32),np.float32); LI=np.zeros((n-1,18,32),np.float32); st=320/W
+    dis=cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_FAST if hasattr(cv2,"DISOPTICAL_FLOW_PRESET_FAST") else 1); gx,gy=np.meshgrid(np.arange(SW),np.arange(SH)); F=[]; FR=np.zeros((n-1,GH,GW),np.float32); LI=np.zeros((n-1,GH,GW),np.float32); st=SW/W
     for f in range(n-1):
         u=dis.calc(S[f],S[f+1],None); wp=cv2.remap(C[f+1],(gx+u[...,0]).astype(np.float32),(gy+u[...,1]).astype(np.float32),cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE).astype(np.int16)-C[f]
-        FR[f]=cv2.resize(np.abs(wp).mean(2).astype(np.float32),(32,18),interpolation=cv2.INTER_AREA); LI[f]=cv2.resize(wp.mean(2).astype(np.float32),(32,18),interpolation=cv2.INTER_AREA)
+        FR[f]=cv2.resize(np.abs(wp).mean(2).astype(np.float32),(GW,GH),interpolation=cv2.INTER_AREA); LI[f]=cv2.resize(wp.mean(2).astype(np.float32),(GW,GH),interpolation=cv2.INTER_AREA)
         if back and back['_M'][0]<=f<back['_M'][0]+len(back['_M'][1])-1:
             a,b=back['_M'][1][f-back['_M'][0]],back['_M'][1][f-back['_M'][0]+1]; m=b[0]/a[0]; c=b[1]-m*a[1]; z=(gx/st+1j*gy/st); v=(m*z+c-z)*st; u=u-np.stack([v.real,v.imag],-1).astype(np.float32)
-        free=np.ones((180,320),bool)
+        free=np.ones((SH,SW),bool)
         for x0,y0,x1,y1,ar in cover[f]:
             if ar<.3: free[max(0,int(y0*st)):max(0,int(y1*st)),max(0,int(x0*st)):max(0,int(x1*st))]=0
         sp_=np.hypot(u[...,0],u[...,1]); mv=free&(sp_>.12)
@@ -164,7 +169,7 @@ def shot(V,t0,d,hard=0,seed=1):
                 for dy in(-1,0,1):
                     for dx in(-1,0,1):
                         r=(q[0]+df,q[1]+dy,q[2]+dx)
-                        if 0<=r[0]<n-1 and 0<=r[1]<18 and 0<=r[2]<32 and hot[r] and not lab[r]: lab[r]=c; st_.append(r)
+                        if 0<=r[0]<n-1 and 0<=r[1]<GH and 0<=r[2]<GW and hot[r] and not lab[r]: lab[r]=c; st_.append(r)
         q=np.array(cells)
         if len(q)<6: continue
         a,b=q[:,0].min(),q[:,0].max(); y0,y1,x0,x1=q[:,1].min(),q[:,1].max()+1,q[:,2].min(),q[:,2].max()+1; li=float(np.sum([LI[tuple(r)] for r in cells])/max(1,len({(r[1],r[2]) for r in cells}))); first=len({(r[1],r[2]) for r in cells if r[0]<=a+(b-a)//3}); tot=len({(r[1],r[2]) for r in cells})
@@ -175,6 +180,7 @@ def shot(V,t0,d,hard=0,seed=1):
 def job(a):
     V,s,h=a; r=shot(V,s['t'],s['d'],h); return dict(t=s['t'],d=s['d'],**r)
 def measure(V,N,O,o):
+    upright(V)
     from multiprocessing import Pool
     J=json.load(open(f'{L}/shots/{N}.json'))['shots']
     if 'only' in o: q=[float(x) for x in o['only'].split(',')]; J=[s for s in J if any(abs(s['t']-x)<.06 for x in q)]
@@ -188,14 +194,15 @@ def measure(V,N,O,o):
 def at(k,t):
     k=np.array(k); return [float(np.interp(t,k[:,0],k[:,i])) for i in(1,2,3,4)]
 def show(V,I,ts,O):
+    upright(V)
     J=json.load(open(I))['shots']; col=[(80,255,80),(80,200,255),(255,120,255),(255,255,80),(120,140,255),(255,170,90)]; out=[]
     for t in ts:
-        s=next(s for s in J if s['t']-.02<=t<s['t']+s['d']); f=next(iter(stream(V,t,1))).copy(); f=cv2.resize(f,(1280,720))
+        s=next(s for s in J if s['t']-.02<=t<s['t']+s['d']); f=next(iter(stream(V,t,1))).copy(); f=cv2.resize(f,(1280,720) if W>H else (720,1280))
         for i,p in enumerate(s['parts']):
             u=t-s['t']-p['t0']
             if not 0<=u<=p['d']: continue
             c=col[i%6]; x,y,q,r=at(p['k'],u); w,h=p['box'][2]*q,p['box'][3]*q; b=cv2.boxPoints(((x,y),(w,h),r)).astype(int); cv2.polylines(f,[b],True,c,1 if p.get('back') else 2); cv2.polylines(f,[np.array([[int(a) for a in at(p['k'],v)[:2]] for v in np.linspace(max(0,u-.5),min(p['d'],u+.5),20)])],False,(255,255,255),2); cv2.putText(f,('B' if p.get('back') else '')+str(i),(int(x)-8,int(y)+6),0,.7,(0,0,0),4); cv2.putText(f,('B' if p.get('back') else '')+str(i),(int(x)-8,int(y)+6),0,.7,c,2)
-        cv2.putText(f,f'{t:.2f}',(10,30),0,1,(0,255,255),2); out.append(cv2.resize(f,(640,360)))
+        cv2.putText(f,f'{t:.2f}',(10,30),0,1,(0,255,255),2); out.append(cv2.resize(f,(640,360) if W>H else (450,800)))
     while len(out)%4: out.append(np.zeros_like(out[0]))
     cv2.imwrite(O,np.vstack([np.hstack(out[i:i+4]) for i in range(0,len(out),4)]))
 def lib(n): return json.load(open(f'{L}/motion/{n}.json'))['shots']
@@ -234,6 +241,7 @@ def cover():
     print('all',*T,'=',T.sum(),'s')
 def again(V,I,o):
     """second look with finer windows at the shots where much moves and few parts were found; the better of the two is kept"""
+    upright(V)
     from multiprocessing import Pool
     J=json.load(open(I)); own=lambda s:np.mean([k==0 for k,_ in half(s)] or [1]); W=[s for s in J['shots'] if s['d']>.5 and own(s)<.75 and np.mean([m for _,m in half(s)])>4]; n=0
     with Pool(int(o.get('jobs',3))) as p:
