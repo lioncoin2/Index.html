@@ -333,3 +333,5 @@ The user: the toe is not a human foot, the film does not show how and why it hap
 | water starts everywhere at once | the amount is switched on | a front falls from the source: drops and splashes show only above it (0.3 s from head to waist) |
 | white foam shimmers | bump relief finer than a pixel | half the relief, and the structure as soft colour spots |
 | sound over 0 dB although the mix is under it | the loudness step pushes single hits, and AAC adds to them | `limit()` in `tools/sound.py`: true peak measured at 4 times the rate, about -2 dB in the finished file |
+| hair, thin edges and small relief crawl when the camera moves | one picture point per screen point, four samples are not enough for hairs | `page.html` draws every picture two times larger and makes it smaller (`SS=2`, costs about a third more time; `SS=1` for quick stills) |
+| a grain texture was put on the foam against the shimmer: it looked like marble | mirrored tiles show, and the cause was elsewhere | first look at the difference of two frames with the movement taken out; it shows where the shimmer is |

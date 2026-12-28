@@ -10,7 +10,7 @@ const srv = http.createServer((q, a) => { const u = decodeURI(q.url.split('?')[0
   await Promise.all(Array.from({ length: W }, async (_, w) => {
     const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }), p = await b.newPage();
     p.on('console', m => { const s = m.text(); if (!s.includes('GL Driver') && !s.includes('GPU stall')) console.log(s); }); p.on('pageerror', e => console.log('ERR', e.message));
-    await p.goto(`http://localhost:${port}/page.html?v=${id}`); await p.waitForFunction('window.ready', null, { timeout: 25000 }).catch(() => { console.log('ERR page did not start (is three installed? npm i three, or THREE_DIR)'); process.exit(1); });
+    await p.goto(`http://localhost:${port}/page.html?v=${id}&ss=${process.env.SS || 2}`); await p.waitForFunction('window.ready', null, { timeout: 25000 }).catch(() => { console.log('ERR page did not start (is three installed? npm i three, or THREE_DIR)'); process.exit(1); });
     const k = Math.ceil(list.length / W), part = list.slice(w * k, (w + 1) * k);
     for (const n of part) { try { const d = await p.evaluate(`frame(${n},${JSON.stringify(process.env.ONLY || '')})`); fs.writeFileSync(`${out}/${String(n).padStart(4, '0')}.jpg`, Buffer.from(d.slice(23), 'base64')); } catch (e) { bad++; console.log('ERR frame', n, e.message.slice(0, 900)); if (bad > 2) process.exit(1); } }
     await b.close();

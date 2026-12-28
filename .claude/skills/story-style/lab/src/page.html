@@ -2,9 +2,9 @@
 <script type="importmap">{"imports":{"three":"/nm/three/build/three.module.js"}}</script>
 <script type="module">
 import * as T from 'three'; import {W,PH,GAP} from './kit.js';
-const id=new URLSearchParams(location.search).get('v');
-const r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setPixelRatio(1);r.setSize(W,PH);r.localClippingEnabled=true;r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;r.toneMapping=T.NoToneMapping;
-const ctx=document.getElementById('o').getContext('2d');
+const Q=new URLSearchParams(location.search),id=Q.get('v'),SS=+(Q.get('ss')||2); // SS: every picture is drawn SS times larger and made smaller, so hair and thin edges stay calm
+const r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setPixelRatio(SS);r.setSize(W,PH);r.localClippingEnabled=true;r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;r.toneMapping=T.NoToneMapping;
+const ctx=document.getElementById('o').getContext('2d');ctx.imageSmoothingQuality='high';
 try{
  const film=(await import(`./${id}.js`)).default; const cache={};
  window.dur=film.dur??24;
@@ -15,7 +15,7 @@ try{
   for(let c=0;c<16;c+=4){m[c]=z*m[c]+2*x/W*m[c+3];m[c+1]=z*m[c+1]-2*y/PH*m[c+3];}cam.projectionMatrixInverse.copy(cam.projectionMatrix).invert();return ()=>{cam.projectionMatrix.copy(keep);cam.projectionMatrixInverse.copy(keepI);};};
  window.frame=async(n,only)=>{const t=(n/30)%window.dur;const a=film.acts.findIndex(a=>t>=a.from-1e-6&&t<a.to-1e-6);const act=film.acts[a<0?film.acts.length-1:a];
   ctx.fillStyle='#070d1c';ctx.fillRect(0,0,720,1280);
-  for(const [i,side] of ['bad','good'].entries()){ if(only&&only!==side)continue; const key=(act.share??a)+side; cache[key]??=await act.build(side,cache); const s=cache[key]; s.update(t); const undo=nudge(s.camera,side,t); r.toneMappingExposure=1; r.render(s.scene,s.camera); undo(); ctx.filter=`saturate(${film.sat??.89})`; ctx.drawImage(r.domElement,0,i?1280-PH:0); ctx.filter='none'; if(s.over)s.over(ctx,i?1280-PH:0,t); }
+  for(const [i,side] of ['bad','good'].entries()){ if(only&&only!==side)continue; const key=(act.share??a)+side; cache[key]??=await act.build(side,cache); const s=cache[key]; s.update(t); const undo=nudge(s.camera,side,t); r.toneMappingExposure=1; r.render(s.scene,s.camera); undo(); ctx.filter=`saturate(${film.sat??.89})`; ctx.drawImage(r.domElement,0,i?1280-PH:0,W,PH); ctx.filter='none'; if(s.over)s.over(ctx,i?1280-PH:0,t); }
   return document.getElementById('o').toDataURL('image/jpeg',.96)};
  window.ready=1;
 }catch(e){console.log('ERR',e.stack);window.ready=2}
