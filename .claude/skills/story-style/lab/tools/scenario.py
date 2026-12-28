@@ -126,7 +126,7 @@ def cues(i):
                 elif d == 'scrape': add('scrape', a['k'][0], 1.2 * g, d=round(a['k'][2] - a['k'][0] + .15, 2)); add('thud', a['k'][0] + .05, .25 * g)
                 elif d == 'nerve': [add('shimmer', a['k'][j], .16 * g, d=round(min(3., a['k'][j + 2] - a['k'][j] + 1), 1)) for j in range(0, len(a['k']) - 3, 2) if a['k'][j + 3] - a['k'][j + 1] > .2]
                 elif d == 'mosquito': add('buzz', a['t'][0], .2 * g, d=round(a['t'][1] - a['t'][0] + .1, 2), f=420); add('buzz', a['t'][2], .2 * g, d=round(a['t'][3] - a['t'][2], 2), f=460); add('tick', a['t'][1] + .1, .3 * g)
-                elif d == 'pack': add('squish', [q for q in a['up'][0::2]][-1], .35 * g, d=.5)
+                elif d == 'pack': add('squish', [q for q in a['up'][0::2]][-1], .35 * g, d=.5); add('thud', [q for q in a['up'][0::2]][-1], .45 * g)
                 elif d == 'ice': add('crackle', a['k'][0] + .1, .12 * g, d=4, rate=5); add('chime', a['k'][0], .16 * g, notes=(1568, 2093))
                 elif d == 'germs': add('germs', a['t'][0], .55 * g, d=round(a['t'][1] - a['t'][0] + 1, 1), rate=min(15, max(4, a.get('n', 40) // 5)))
                 elif d == 'cells': add('cells', a['t'][0], .45 * g, d=round(a['t'][1] - a['t'][0] + 1.5, 1))

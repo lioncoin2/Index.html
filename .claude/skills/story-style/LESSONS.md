@@ -534,3 +534,16 @@ Seventh version of `scratch`: 7.4 of 10 from a seventh judge. Eighth version:
 | germs in the middle only on the good side | hidden from the start on the bad side | same germs until the first scrape |
 | all scrapes sound alike | one noise for seven strokes | each stroke gets its own pitch and rate (`scenario.py cues`) |
 
+Eighth version of `scratch`: 7.3 of 10 from an eighth judge. The marks 7, 7, 7.3, 7.4, 7.3 stand still: small changes to the same shapes no longer raise them, the way of drawing had to change. Ninth version:
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| ragged brown edge round the nails | the skin net has cells of .056, the edge of the nail is finer than that | make the finger ends a second time with cells of .019 and let the coarse skin sink away below them (`join`, `under` in `claw`) |
+| nails look like stuck-on plates | no reflection, the light comes from the wrong side | paint a window of light and a thin second streak into the colour of the nail; no shadow received |
+| pack looks like foil | sharp folds, fine grid that flickers | soft folds, no grid, blue woven stripes of a kitchen towel |
+| blood and pus as a wedge with black edges | the surface ran on into the furrows behind and had a skirt of folded triangles | points outside the pocket are drawn together onto its rim, dome as a circle seen from the side and from above |
+| scratches like arrow-heads | width follows a strong noise, hard sides | width nearly even, both ends taper, sides fade to nothing (colour with a fourth value) |
+| pus outside like a sticker | flat disc cut by the walls of the hole | smaller than the hole, domed, stands on the red, spots of a second colour (`soft`) |
+| the break at 9.2 s is given away at 6.6 s | the groove was deep and dark after the first scrapes | shallow and pale until 9.2 s, then deep with a real burst of blood |
+| shadow of the pack before the pack | it came from high up and far away | shorter, lower way in |
+
