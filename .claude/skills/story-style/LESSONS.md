@@ -328,3 +328,8 @@ The user: the toe is not a human foot, the film does not show how and why it hap
 | a thin layer of liquid shows ribs or beads | it was built from balls | describe it by height over the surface: thickness as a function of the way it has run, thin at both ends |
 | liquid laid as a patch on a steep swelling looks like a tooth or a hole | the patch copies the slope of the coarse skin | let it gather where liquid gathers: along the groove between two parts, uneven beads that melt into each other |
 | ten rounds, and the mark stands still | single repairs of a scene that already works | stop when two rounds bring the same mark; take the general lessons into the next film |
+| the colour of a layer changes in one frame | a switch `t > 7.2` picks another colour | every switch between two looks is a `ss` over at least a second; also at the ends of a torn pattern (0 and 1 are not reached by the pattern itself) |
+| a swelling makes the part jump when it starts | the second shape is joined with a wide soft join, so it already pushes at size zero | start it below the surface by more than the width of the join |
+| water starts everywhere at once | the amount is switched on | a front falls from the source: drops and splashes show only above it (0.3 s from head to waist) |
+| white foam shimmers | bump relief finer than a pixel | half the relief, and the structure as soft colour spots |
+| sound over 0 dB although the mix is under it | the loudness step pushes single hits, and AAC adds to them | `limit()` in `tools/sound.py`: true peak measured at 4 times the rate, about -2 dB in the finished file |

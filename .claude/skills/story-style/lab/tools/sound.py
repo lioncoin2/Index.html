@@ -139,6 +139,11 @@ def split(y):  # four layers that add up to the whole: bass, low middle, high mi
     return [np.fft.irfft(X * w, len(y)) for w in (1 - up[0], up[0] * (1 - up[1]), up[1] * (1 - up[2]), up[2])]
 
 
+def limit(y, top=.80):  # true peak (4 x oversampled) stays under `top`; the gain goes down 2.5 ms before the peak and comes back softly
+    n = len(y); p = np.max([np.abs(np.fft.irfft(np.fft.rfft(y[:, k]), n * 4) * 4).reshape(-1, 4).max(1) for k in range(y.shape[1])], 0); w = 110
+    g = np.minimum(1, top / np.maximum(p, 1e-9)); g = np.lib.stride_tricks.sliding_window_view(np.pad(g, w, mode='wrap'), 2 * w + 1).min(1); g = np.convolve(np.pad(g, w, mode='wrap'), np.ones(2 * w + 1) / (2 * w + 1), 'valid'); return y * g[:, None]
+
+
 def build(c):
     dur = c.get('dur', 24); n = int(dur * SR); t = tt(dur); g = np.ones(n)
     a, z = c.get('dip', [dur - 3.6, dur - 2]); g = 1 - c.get('hush', .55) * np.clip((t - a) / .25, 0, 1) * np.clip((z + .1 - t) / .2, 0, 1)  # hush before the loop
@@ -174,7 +179,7 @@ if __name__ == '__main__':
     film, cues, out = sys.argv[1:4]; x = build(json.load(open(cues))); target = -14.1
     tmp = tempfile.mkdtemp(); w = os.path.join(tmp, 'a.wav'); gain = 1.
     for _ in range(4):
-        y = np.tanh(x * gain * 1.1) / 1.1 * .86; pcm = (np.clip(y, -1, 1) * 32767).astype('<i2').tobytes()
+        y = limit(np.tanh(x * gain * 1.1) / 1.1 * .86); pcm = (np.clip(y, -1, 1) * 32767).astype('<i2').tobytes()
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 's16le', '-ar', str(SR), '-ac', '2', '-i', '-', w], input=pcm, check=True)
         L, pk = lufs(w); gain *= 10 ** ((target - L) / 20)
         if abs(target - L) < .15: break

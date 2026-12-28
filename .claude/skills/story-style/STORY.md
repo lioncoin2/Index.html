@@ -35,6 +35,8 @@ Write a shot list with a reason for each shot: **where** (what tells me the plac
 - **Bridge into the hidden place.** The last outside frame and the first inside frame have the same direction, the same place in the picture and the same tool in the same position. The camera travels there; the viewer is never dropped.
 - **The bridge back is a promise.** Write one line for the last inside frame and one for the first outside frame: what stands where. The same swelling, liquid or hair must stand at the same place, and the cause must be visible from outside (here: the skin lies over the nail corner). This is the shot people remember.
 - **Nothing vanishes in one frame.** At the cut into the body the part behind the plane dissolves in 0.3 s and the real front piece comes towards us and leaves (`Cap` in `src/nailcut.js`).
+- **The good side has its own event.** Something the viewer can see happens there too, in the same seconds: the attack arrives, meets the right shape and fails.
+- **A tool acts only where it touches.** It is shut before the piece comes off, and the piece is as wide as the tool.
 - **The danger stands ready by second 5.** At 300 px a stranger can point at the thing that will do harm. It nearly touches; then it presses, rests half a second, goes through.
 - **Cut open the same body part** when the outer shape helps (toe with its round tip, head with the brain). The flat skin block is right only when the place is just "skin".
 - **Movement across the picture.** What grows, stabs or flows moves left to right or up and down, never towards the lens.
