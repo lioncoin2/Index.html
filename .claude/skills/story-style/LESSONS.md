@@ -720,3 +720,13 @@ Twenty-second against the twenty-first version, same way of judging: 8.2 against
 | hairs stamped on | same thickness, same density | thickness .55 to 1.3, wider spread of direction, thick and thin places by noise |
 | whoosh at the cuts still bright | 1.5 kHz | `hi` 700 for the two at the cuts |
 | 16 bright peaks, references 10 to 14 | 16 notes | 14 notes, .42 s apart |
+
+Round 19, v5 (seen beside the reference at the same second):
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| ball at the end of the nose | extra ellipsoid on the wing, sharp seam | wing = one tapering capsule from the bridge down to the corner (1.05 to .66), no second body |
+| nostril a small black hole | hole too small and dark | larger slanted opening under the wing (.68 by .4), a wall behind it so that grey light stays in it, a floor set back |
+| cheek without a round light | cheek too flat and wide | smaller in width, larger in depth (2.2, 2.25, 2.72): the round light comes by itself |
+| scab a smooth bean | noise .34 | flat body with noise .5 in the outline and .7 in the height |
+| fingers let go too soon, narrow notches | press ended at 5.75 s | press until 6.25 s, dents wider (.42) and farther out (1.38) |
