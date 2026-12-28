@@ -319,3 +319,8 @@ The user: the toe is not a human foot, the film does not show how and why it hap
 | liquid made of balls looks like popcorn | each ball is its own object | mesh the balls anew for each picture as one smooth union; thin where it travels, wide where it rests |
 | a wound opens away from the thing that makes it | the end place was used from the start | tie the place of the wound to the moving tip |
 | the stab still looks like a swap | the skin waited at its final place | let the skin give way in front of the tip, then tear and close over it |
+| the danger shows only after second 6 | the growth started slowly | give the moving part most of its way in the first two seconds of the inside view, so that it nearly touches by second 5; then let it press |
+| a flat sheet stands behind a dent | the skin runs back at its rest height and a raised camera lifts it into view | behind the cut the skin must fall by at least depth x tan(camera height) |
+| liquid on skin looks like a seed or a coin | a finished shape was laid on the skin | take points on the living skin from where it comes out to where it runs, flatten the balls along the skin normal, mesh them as one |
+| a swelling looks like a box | the skin was pushed sideways by a fixed amount | one round bulge, highest where the harm goes in, fading out over a third of the part |
+| inside and outside tell different stories | the two views were drawn alone | list what stands where at the last inside picture and put the same things at the same places in the first outside picture |
