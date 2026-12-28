@@ -406,3 +406,22 @@ Round-16 marks: sleep 7.5, nose hair 8, buying 8.5, white hair 8, pimple 7.5, sh
 | tree leaves look like pebbles | lumps with many faces | flat pointed eight-face leaves, a third fewer, sky between them |
 | a hiss or a click that the reference does not have | the levels were only lifted, never cut | `tools/trim.py REF NEW CUES`: half seconds and layers that are more than 7 dB too loud get a cut |
 | an act twice in one film got the other one's colour | a script changed "all acts of this kind" | name the act by kind and time, look at the stills once more after every script |
+
+## Round 18 (after two new judges and the first mixing exam)
+Round-17 marks: sleep 7, nose hair 7.5, buying 9, white hair 8.5, pimple 8, shaving 8, shower 8.5, ear (own topic) 8.5, blister (own topic, from a file) 7.5.
+
+**Mixing exam** (`lab/tools/blind.py`): single pictures of the original and of ours in one folder, mixed; a judge who knows nothing sorts them. 28 of 28 were sorted right. A mark of 8 to 9 beside the original does not mean that nobody can tell. The exam names what gives a copy away; these were general causes in the engine, not faults of one film. Mend the engine first, the film after it.
+
+| What gave it away | Cause | What to do |
+|---|---|---|
+| shadows with the same edge everywhere | plain shadow filter | the engine now widens the edge with the distance between the thing and the surface (`lights`, `lamp`: .06 on skin, .035 for a sunny street). A hair near the skin throws a clear shadow, a nose a soft one |
+| skin like smooth plastic | bump only in the finest grain | the light on skin breaks in patches of a finger's width: medium and large waves in `skinBump`, little fine grain |
+| top layer of the cut looks like paper with smeared marks | short grey strokes, thin dark lines | long fine fibres along the folds, and one fold over the next as a wide soft shadow with one sharp side; a crumbly warm cream rim below it, then a brown band, then pink |
+| pink tissue too dark | dark creases only | base lighter; most of the relief as small bright flecks, in patches |
+| hair as dull clay | rough, no reflections | `hairMat`: dark, glossy, window light in patches on the locks, a cool rim; the locks run from the crown to the edge |
+| brain folds like contour lines on a map | sine of a strongly bent phase | cells (`voro`) with bent borders: broad puffy lobes, narrow creases, each crease with its own depth |
+| swollen nostril: a disc of grey with a few stubs | colour painted where the old opening was, hairs hidden one by one | paint with the solid that really cuts the opening; move the tuft as one group with it |
+| nose from the side: one lump with a hole | nostril cut into a full shape | build the parts that make the opening: side lobe, middle bar, floor between them; the hole is what stays free |
+| pus as a star or a stone | strong lumps on a ball | a flat pool (`lump` .1), pale yellow, painted wound under it with a raised rim |
+
+**How to compare a part:** cut the same window out of both at the same second, side by side, scaled up. Move parts by the pixels that are missing (pixels divided by pixels per unit). Four looks were enough for a nose that nine rounds of marks had not mended.

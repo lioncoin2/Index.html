@@ -2,13 +2,13 @@
 import { T, V, C, relief, noise, fbm, lerp, ss, clamp, tex, once, mat, mesh, tube, tissueBump, tissueMap, skinBump, streakBump, rng } from './kit.js';
 const fatTex = () => once('fat', () => { const r = rng(5), pts = [], n = 15; for (let j = 0; j < 4; j++) for (let i = 0; i < n; i++) pts.push([(i + .15 + r() * .7) / n, (j + .15 + r() * .7) / 4]);
   return tex(1024, 256, (u, v) => { let a = 9, b = 9; u += (fbm(u * 30, v * 8, 3, 2) - .5) * .012; for (const p of pts) { let dx = Math.abs(p[0] - u); dx = Math.min(dx, 1 - dx); const d = Math.hypot(dx * 15, (p[1] - v) * 4); if (d < a) { b = a; a = d; } else if (d < b) b = d; } const e = b - a, k = ss(.0, .24, e), s = .9 + .16 * fbm(u * 70, v * 20, 1, 3); return [lerp(.76, .97, k) * s, lerp(.55, .86, k) * s, lerp(.18, .45, k) * s].map(x => clamp(x)); }, { mirror: false }); });
-export const PINK = C(0xeea69b), CREAM = C(0xf8dccb), OCHRE = C(0xc98a66), HOT = C(0xc9211c);
+export const PINK = C(0xf2ada2), CREAM = C(0xf4e0d0), OCHRE = C(0xc4845c), HOT = C(0xc9211c), WARM = new T.Color(1.05, 1.05, .97), EDGE = new T.Color();
 
 // skin seen from above: soft grey hollows between the folds, fine fibres along them, and a thin line where one fold lies over the next
 const topTex = (rough, half, depth, seed) => once('top' + [half, depth, seed], () => { const W = 2048, H = 320, X = u => lerp(-half, half, u), Z = v => -depth * (1 - v);
-  const F = relief((u, v) => { const x = X(u), z = Z(v), s = v + .16 * rough(x, z) + .03 * Math.sin(x * 1.9); return .6 * noise(u * 34 + v * 3, s * 34, 3) + .4 * noise(u * 80 + v * 6, s * 70, 6); }, W, H, .0006, .012, 1);
-  const line = (x, z) => { let k = 1; for (const [x0, len, z0, z1] of [[-3.2, 3.1, -.1, -1.9], [.05, 2.1, -.25, -2.3], [2.5, 2.4, -.2, -2.2], [-5.4, 1.9, -.4, -2.2]]) { const a = (x - x0 - (seed % 3) * .12) / len; if (a < 0 || a > 1) continue; const zl = lerp(z0, z1, a ** 1.25) + .1 * Math.sin(a * 9), d = z - zl, f = ss(0, .12, a) * ss(1, .8, a); k *= 1 - f * (.27 * Math.exp(-((d / .05) ** 2)) + .13 * Math.exp(-Math.abs(d + .2) / .22) * (d < 0)); k += f * .04 * Math.exp(-(((d - .16) / .09) ** 2)); } return k; };
-  return tex(W, H, (u, v) => { const x = X(u), z = Z(v), h = rough(x, z), ao = h - .25 * (rough(x - .3, z) + rough(x + .3, z) + rough(x, z - .4) + rough(x, z + .4)), sl = rough(x - .06, z - .1) - rough(x + .06, z + .1); const k = clamp((1.03 + .9 * clamp(ao, -.05, .03) - .35 * clamp(sl, -.05, .05) - clamp(F(u, v) * .13, -.05, .05) - .11 * ss(.5, .22, noise((x + z * 1.25) * 1.25 + seed, (x - z) * .42 + 4, 7)) - .07 * ss(.5, .25, noise((x + z * 1.1) * 2.6 + seed, (x - z) * .8 + 9, 2))) * line(x, z)); const g = clamp((.97 - k) * 2.2); return [clamp(k + .03 - .02 * g), clamp(k + .03 + .02 * g), clamp(k + .03 + .06 * g)]; }, { mirror: false }); });
+  const F = relief((u, v) => { const x = X(u), z = Z(v), s = v + .16 * rough(x, z) + .03 * Math.sin(x * 1.9); return .42 * noise(u * 30 + v * 3, s * 30, 3) + .34 * noise(u * 26 + v * 4 + .8 * s, s * 95, 6) + .3 * noise(u * 60 + v * 4, s * 150, 8); }, W, H, .0004, .005, 1.5);
+  const line = (x, z) => { let k = 1; for (const [x0, len, z0, z1] of [[-3.2, 3.1, -.1, -1.9], [.05, 2.1, -.25, -2.3], [2.5, 2.4, -.2, -2.2], [-5.4, 1.9, -.4, -2.2]]) { const a = (x - x0 - (seed % 3) * .12) / len; if (a < 0 || a > 1) continue; const zl = lerp(z0, z1, a ** 1.25) + .1 * Math.sin(a * 9), d = z - zl, f = ss(0, .12, a) * ss(1, .8, a); const wd = lerp(.16, .5, noise(a * 5 + x0, 3, 5)); k *= 1 - f * .3 * ss(.05, -.02, d) * Math.exp(d / wd * (d < 0)); k += f * .05 * Math.exp(-(((d - .16) / .11) ** 2)); } return k; };
+  return tex(W, H, (u, v) => { const x = X(u), z = Z(v), h = rough(x, z), ao = h - .25 * (rough(x - .3, z) + rough(x + .3, z) + rough(x, z - .4) + rough(x, z + .4)), sl = rough(x - .06, z - .1) - rough(x + .06, z + .1); const k = clamp((1.03 + .9 * clamp(ao, -.05, .03) - .35 * clamp(sl, -.05, .05) - clamp(F(u, v) * .2, -.05, .075) - .11 * ss(.5, .22, noise((x + z * 1.25) * 1.25 + seed, (x - z) * .42 + 4, 7)) - .07 * ss(.5, .25, noise((x + z * 1.1) * 2.6 + seed, (x - z) * .8 + 9, 2))) * line(x, z)); const g = clamp((.97 - k) * 2.2); return [clamp(k + .03 - .02 * g), clamp(k + .03 + .02 * g), clamp(k + .03 + .06 * g)]; }, { mirror: false }); });
 
 export class Section {
   // y0: front edge of the surface; yv: height of the red vessel; waveX: shift of the vessel wave
@@ -31,7 +31,7 @@ export class Section {
     this.update();
   }
   rough(x, z) { const s = this.seed; const a = x + z * 1.25, b = x - z; return .2 * (noise(a * .95 + 3 + s, b * .3 + 2, 1) - .5) + .1 * (noise(a * 1.7 + s, b * .7 + 8, 4) - .5) + .012 * (noise(x * 6 + s, z * 5, 2) - .5); /* smooth folds that run away to the right */ }
-  edge(x, bump = 0) { return this.y0 + this.rough(x, 0) * .75 + bump; }
+  edge(x, bump = 0) { return this.y0 + this.rough(x, 0) * 1.1 + bump; }
   // bump(x, z): lift of the surface; red(x, y): 0..1 inflammation; tint(x, y, color): free recolouring; topTint(x, z, color)
   update({ bump = () => 0, red = () => 0, tint, topTint, side } = {}) {
     const { nx, nz, ny, half, depth } = this, p = this.top.attributes.position, c = (this.top.attributes.color ??= new T.BufferAttribute(new Float32Array(p.count * 3), 3)), col = new T.Color();
@@ -42,7 +42,7 @@ export class Section {
     const uv = this.front.attributes.uv, g = this.front.attributes.position, d = (this.front.attributes.color ??= new T.BufferAttribute(new Float32Array(g.count * 3), 3));
     for (let j = 0, i = 0; j <= ny; j++) for (let k = 0; k <= nx; k++, i++) { const x = lerp(-half, half, k / nx), v = Math.pow(j / ny, 1.5), b = bump(x, 0), yt = this.edge(x, b), yb = this.yv + this.wave(x) - .28, y = lerp(yt, yb, v), rest = lerp(this.y0, yb, v);
       g.setXYZ(i, x + (side ? side(x, 0) * (1 - v) : 0), y, 0); uv.setY(i, 2.8 + y * .2); const h = yt - y, nn = fbm(x * 5, 3 + h * 9, 1, 3) * .13;
-      col.copy(PINK).lerp(OCHRE, .7 * (1 - ss(.1, .34 + nn, h))).lerp(this.cream, 1 - ss(.02, .07 + nn * .5, h)); col.multiplyScalar(.95 + .1 * fbm(x * 1.7, y * 1.7, 6, 2)); col.lerp(HOT, clamp(red(x, rest)) * .85); tint && tint(x, y, col, h); d.setXYZ(i, col.r, col.g, col.b); }
+      col.copy(PINK).lerp(OCHRE, .78 * (1 - ss(.16, .5 + nn, h))).lerp(EDGE.copy(this.cream).multiply(WARM), 1 - ss(.035 + nn * .4, .085 + nn * .8, h)); col.multiplyScalar(.95 + .1 * fbm(x * 1.7, y * 1.7, 6, 2)); col.lerp(HOT, clamp(red(x, rest)) * .85); tint && tint(x, y, col, h); d.setXYZ(i, col.r, col.g, col.b); }
     g.needsUpdate = d.needsUpdate = uv.needsUpdate = true; this.front.computeVertexNormals();
   }
 }

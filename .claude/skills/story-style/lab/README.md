@@ -27,6 +27,7 @@ tools/big.sh REF.mp4 ID out.png 16.8                    # one moment, full size:
 python3 tools/ab.py REF.mp4 ID SECOND out.png CROP       # one moment, big
 tools/beside.sh REF.mp4 OURS.mp4 out.mp4                 # film: ours left, original right. Study only, never publish
 python3 tools/score.py REF.mp4 OURS.mp4                  # colour and shape distance, the eight worst moments
+python3 tools/blind.py mix OUT SEED REF_DIR NEW_DIR ID...   # mixing exam: pictures of both, unnamed, for a judge who knows nothing; then: blind.py score OUT 'F01=o,F02=c,...'
 python3 tools/tone.py REF.mp4 OURS.mp4                   # sound: octave levels, stereo width, hush; copy the balance into the cue file as "eq"
 python3 tools/fit.py REF.mp4 OUT/ID.mp4 cues/ID.json     # sound: finds the "eq" by itself; order: fit, level, fit, strikes
 python3 tools/level.py REF.mp4 OURS.mp4 cues/ID.json     # sound: rise and fall per second as in the reference (mix once without "level" first)

@@ -44,11 +44,14 @@ export function canvasTex(c, { srgb = true, repeat = [1, 1], mirror = true } = {
   const t = new T.CanvasTexture(c); t.wrapS = t.wrapT = mirror ? T.MirroredRepeatWrapping : T.RepeatWrapping; t.repeat.set(...repeat); t.anisotropy = 4; if (srgb) t.colorSpace = T.SRGBColorSpace; return t;
 }
 const memo = {}; export const once = (k, fn) => memo[k] ??= fn();
-export const skinBump = () => once('skinBump', () => tex(512, 512, (u, v) => .5 + .5 * (fbm(u * 60, v * 60, 0, 3) - .5) + .35 * (fbm(u * 14, v * 14, 4, 3) - .5), { srgb: false }));
+export const skinBump = () => once('skinBump', () => tex(1024, 1024, (u, v) => { const w = fbm(u * 5, v * 5, 8, 2) * 1.5, m = noise(u * 9 + w, v * 7 + w, 4), k = noise(u * 19 + w, v * 15 - w, 6); return clamp(.5 + .09 * (fbm(u * 60, v * 60, 0, 3) - .5) + .5 * (m - .5) + .28 * (k - .5)); }, { srgb: false }));
 export const tissueBump = () => once('tissueBump', () => tex(1024, 1024, (u, v) => { const w = fbm(u * 4, v * 4, 9, 2) * .3; const a = fbm(u * 52 + w, v * 70 + w * 1.4, 1, 2), b = noise(u * 130 + w * 3, v * 150 + w * 3, 5); return clamp(.56 * a + .44 * b); }, { srgb: false }));
 // carved flesh: the relief is lit once, here, from the upper left (bright upper edge, dark lower edge), so it stays crisp at any size
 export const relief = (H, w, h, du, dv, gain) => { const g = new Float32Array(w * h); for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) g[y * w + x] = H(x / w, y / h); const X = Math.max(1, Math.round(du * w)), Y = Math.max(1, Math.round(dv * h)); return (u, v) => { const x = Math.round(u * w), y = Math.round(v * h), at = (a, b) => g[Math.min(h - 1, Math.max(0, b)) * w + Math.min(w - 1, Math.max(0, a))]; return (at(x + X, y + Y) - at(x - X, y - Y)) * gain; }; };
-export const tissueMap = () => once('tissueMap', () => { const H = (u, v) => { const a = fbm(u * 5, v * 6, 9, 2) * 1.6, b = fbm(u * 6 + 4, v * 6, 2, 2) * 2.2; return .5 * noise(u * 38 + a, v * 58 + b + u * 7, 1) + .34 * noise(u * 84 + a * 2, v * 128 + b * 2 - u * 9, 4) + .2 * noise(u * 190, v * 250, 7); }, L = relief(H, 1024, 1024, .0012, .0026, 1); return tex(1024, 1024, (u, v) => { const e = clamp(-L(u, v) * .46, -.16, .1), m = .06 * (fbm(u * 9, v * 9, 3, 2) - .5); const k = .955 + e + m; return [clamp(k + .03), clamp(k - .02 + e * .12), clamp(k - .03 + e * .12)]; }); });
+export const tissueMap = () => once('tissueMap', () => { const H = (u, v) => { const a = fbm(u * 5, v * 6, 9, 2) * 1.6, b = fbm(u * 6 + 4, v * 6, 2, 2) * 2.2; return .5 * noise(u * 38 + a, v * 58 + b + u * 7, 1) + .34 * noise(u * 84 + a * 2, v * 128 + b * 2 - u * 9, 4) + .2 * noise(u * 190, v * 250, 7); }, L = relief(H, 1024, 1024, .0012, .0026, 1); return tex(1024, 1024, (u, v) => { const q = -L(u, v) * .42, e = clamp(q, -.1, .13), m = .09 * (fbm(u * 9, v * 9, 3, 2) - .5), f = ss(.03, .16, q + .5 * m) * ss(.42, .62, fbm(u * 22, v * 40, 8, 2)); const k = .915 + e * (e > 0 ? .3 + .5 * f : .8) + m; return [clamp(k + .06), clamp(k - .02 + f * .1), clamp(k - .02 + f * .09)]; }); });
+// head hair as one wet, combed mass: dark, glossy strands, light patches from a window, a cool rim where it turns away
+export const hairMat = (o = {}) => { const m = mat({ roughness: .42, clearcoat: .6, clearcoatRoughness: .3, bumpMap: streakBump(), bumpScale: 3.4, ...o }); m.onBeforeCompile = s => { s.fragmentShader = s.fragmentShader.replace('#include <opaque_fragment>', `vec3 hv = normalize(vViewPosition), hn = normalize(normal); float hf = 1. - clamp(dot(hv, hn), 0., 1.); vec3 hr = reflect(-hv, hn); float hw = smoothstep(.25, .6, hr.y) * smoothstep(.95, .7, hr.y) * smoothstep(-.75, -.3, hr.x) * smoothstep(.55, .1, hr.x); outgoingLight += vec3(.12, .11, .115) * hw + vec3(.02, .08, .1) * smoothstep(.6, .95, hf);
+#include <opaque_fragment>`); }; m.customProgramCacheKey = () => 'hair'; return m; };
 export const streakBump = () => once('streakBump', () => tex(256, 512, (u, v) => fbm(u * 40, v * 6, 2, 3), { srgb: false }));
 
 // measured from the references (brightest at 58% of the height, colour every 50 px of distance)
@@ -61,9 +64,18 @@ export function bg(kind) { // radial gradient background
   g.fillStyle = r; g.fillRect(0, 0, 360, 318); const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace; return t;
 }
 export const mat = (o = {}) => new T.MeshPhysicalMaterial({ roughness: .5, ...o });
-export function lights(scene, { key = 2.0, sky = 1.6, dir = [-3.4, 6, 8], skyC = 0xffffff, gndC = 0xe0c2b8, keyC = 0xfff4ea, area = 5.5, bias = -.0006, fill = .5 } = {}) {
+// shadows that are sharp where a thing touches and soft where it is far from what it shades, as from a wide lamp; radius = width of the lamp / width of the shadow camera
+{ const k = 'shadowmap_pars_fragment', c = T.ShaderChunk[k], a = c.indexOf('#elif defined( SHADOWMAP_TYPE_PCF_SOFT )'), b = c.indexOf('#elif defined( SHADOWMAP_TYPE_VSM )', a);
+  T.ShaderChunk[k] = c.slice(0, a) + `#elif defined( SHADOWMAP_TYPE_PCF_SOFT )
+      float an = 6.2832 * fract( 52.9829189 * fract( dot( gl_FragCoord.xy, vec2( .06711056, .00583715 ) ) ) ), z0 = shadowCoord.z, sum = 0., cnt = 0., w = 1.2 / shadowMapSize.x;
+      for ( int i = 0; i < 7; i ++ ) { float q = sqrt( ( float( i ) + .5 ) / 7. ), g = float( i ) * 2.39996 + an, z = unpackRGBAToDepth( texture2D( shadowMap, shadowCoord.xy + vec2( cos( g ), sin( g ) ) * q * shadowRadius * 1.6 ) ); if ( z < z0 - .0016 - q * shadowRadius * .22 ) { sum += z; cnt += 1.; } }
+      float far = cnt > 0. ? ( z0 - sum / cnt ) * 30. : 0., rr = clamp( shadowRadius * far, w, shadowRadius * 2.6 ); shadow = 0.;
+      for ( int i = 0; i < 14; i ++ ) { float q = sqrt( ( float( i ) + .5 ) / 14. ), g = float( i ) * 2.39996 + an; shadow += texture2DCompare( shadowMap, shadowCoord.xy + vec2( cos( g ), sin( g ) ) * q * rr, z0 - q * ( rr - w ) * .22 ); }
+      shadow /= 14.;
+    ` + c.slice(b); }
+export function lights(scene, { key = 2.0, sky = 1.6, dir = [-3.4, 6, 8], skyC = 0xffffff, gndC = 0xe0c2b8, keyC = 0xfff4ea, area = 5.5, bias = -.0006, fill = .5, lamp = .06 } = {}) {
   const h = new T.HemisphereLight(skyC, gndC, sky); scene.add(h);
-  const l = new T.DirectionalLight(keyC, key); l.position.set(...dir); l.castShadow = true; l.shadow.mapSize.set(2048, 2048); Object.assign(l.shadow.camera, { left: -area, right: area, top: area, bottom: -area, near: .1, far: 30 }); l.shadow.bias = bias; l.shadow.normalBias = .02; l.shadow.radius = 6; l.shadow.intensity = .62; scene.add(l, l.target);
+  const l = new T.DirectionalLight(keyC, key); l.position.set(...dir); l.castShadow = true; l.shadow.mapSize.set(2048, 2048); Object.assign(l.shadow.camera, { left: -area, right: area, top: area, bottom: -area, near: .1, far: 30 }); l.shadow.bias = bias; l.shadow.normalBias = .02; l.shadow.radius = lamp / (2 * area); l.shadow.intensity = .62; scene.add(l, l.target);
   const f2 = new T.DirectionalLight(0xdfe9ff, fill); f2.position.set(5, 1, 5); scene.add(f2);
   return { h, l, f2 };
 }
