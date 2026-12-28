@@ -49,6 +49,7 @@ Test of the keeper (28 mixed pictures, blind, `rules.py measure_eyes`): it refus
 | law | check |
 |---|---|
 | M1 movement comes from a measured track or a row of `MOVES.md` | motion-director |
+| M0 people move by a recorded body (`library/bodymoves`), animals by measured gaits (`library/gaits.json`); the drawing is the second layer | motion-director |
 | M2 cause is seen, effect within .2 s | `film.py motion` and eyes |
 | M3 as much is alive at once as in the studied films | `lively.py check` |
 | S1 script meets the numbers of its form | `script.py check` |
@@ -59,6 +60,7 @@ Test of the keeper (28 mixed pictures, blind, `rules.py measure_eyes`): it refus
 J1 No last render before a blind judge has sorted it (`exam.py mix`, fresh `hand-judge`).
 J2 Goal 65 of 100 (set by us, not measured; results so far: `HAND.md`). Below it: repair, or show the user the number and write down their yes (`rules.py user`). Never write that yes without their words.
 J3 Tell the user the defects first, with the number.
+J5 A repair touches the named fault only: `tools/keep.py check KIND STILL` says ok and the old picture lies beside the new one before anybody shows it. Another colour only at the user's wish (`keep.py allow KIND "why"`). The user's eye outranks the judge.
 J4 Never the channel's characters, faces, logo, music or sentences.
 
 ## How they work
