@@ -231,7 +231,7 @@ if __name__ == '__main__':
     film, cues, out = sys.argv[1:4]; C = json.load(open(cues)); x = build(C); target = -14.1
     tmp = tempfile.mkdtemp(); w = os.path.join(tmp, 'a.wav'); gain = 1.
     for _ in range(4):
-        y = limit(np.tanh(x * gain * 1.1) / 1.1 * .86); y = rumble(y, C); pcm = (np.clip(y, -1, 1) * 32767).astype('<i2').tobytes()
+        y = limit(np.tanh(x * gain * 1.1) / 1.1 * (.86 if 'top' not in C else .93), C.get('top', .80)); y = rumble(y, C); pcm = (np.clip(y, -1, 1) * 32767).astype('<i2').tobytes()
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 's16le', '-ar', str(SR), '-ac', '2', '-i', '-', w], input=pcm, check=True)
         L, pk = lufs(w); gain *= 10 ** ((target - L) / 20)
         if abs(target - L) < .15: break
