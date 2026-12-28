@@ -26,53 +26,32 @@
   "friend": "the friend who always has a needle ready after new shoes",
   "caption": "Blister: pop it or cover it? 👟 The skin on top works like a natural bandage. A hole can let germs in, and the raw skin below can get infected. Left closed under a plaster, new skin often grows underneath while the body takes the liquid back. Tip: cover it with a soft plaster and give it about a week. Very large or painful, a burn, diabetes, spreading redness or pus: ask a doctor or pharmacist. Send this to the friend who always has a needle ready after new shoes. Exaggerated 3D animation for education, not medical advice. #blister #footcare #skin #3danimation #humanbody",
   "sources": [
-    {
-      "id": 1,
-      "claim": "do not burst a blister yourself, cover it with a soft plaster; blisters often heal on their own within a week",
-      "url": "https://www.nhs.uk/conditions/blisters/"
-    },
-    {
-      "id": 2,
-      "claim": "blisters protect the skin below, breaking them open can increase the chance of infection",
-      "url": "https://www.health.harvard.edu/skin-and-hair-health/blisters-overview-a-to-z"
-    },
-    {
-      "id": 3,
-      "claim": "in most cases best left to heal on its own; the roof acts as a natural bandage (said there of a carefully drained blister)",
-      "url": "https://health.clevelandclinic.org/blisters-causes-treatments-and-why-you-should-never-pop-them"
-    },
-    {
-      "id": 4,
-      "claim": "new skin grows below while the body takes the liquid back; bursting can lead to infection or slow healing; an infected one holds yellow or green pus",
-      "url": "https://www.nidirect.gov.uk/articles/blisters"
-    },
-    {
-      "id": 5,
-      "claim": "left alone the body takes the liquid back in about a week; pus and more swelling are signs of infection, see a doctor",
-      "url": "https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/blisters"
-    }
+    {"id": 1, "claim": "do not burst a blister yourself, cover it with a soft plaster; blisters often heal on their own within a week", "url": "https://www.nhs.uk/conditions/blisters/"},
+    {"id": 2, "claim": "blisters protect the skin below, breaking them open can increase the chance of infection", "url": "https://www.health.harvard.edu/skin-and-hair-health/blisters-overview-a-to-z"},
+    {"id": 3, "claim": "in most cases best left to heal on its own; the roof acts as a natural bandage (said there of a carefully drained blister)", "url": "https://health.clevelandclinic.org/blisters-causes-treatments-and-why-you-should-never-pop-them"},
+    {"id": 4, "claim": "new skin grows below while the body takes the liquid back; bursting can lead to infection or slow healing; an infected one holds yellow or green pus", "url": "https://www.nidirect.gov.uk/articles/blisters"},
+    {"id": 5, "claim": "left alone the body takes the liquid back in about a week; pus and more swelling are signs of infection, see a doctor", "url": "https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/blisters"}
   ],
   "stage": {
     "inside": {
       "y0": 0.1,
       "focus": [0, -0.05],
       "bad": [
-        {"do": "pocket", "w": 1.65, "color": "clear", "h": [2.7, 1.0, 3.7, 0.94, 4.0, 1.0, 5.8, 0.34, 9.1, 0.3, 9.4, 0.42, 13, 0.6], "fill": [4.05, 1, 5.8, 0]},
+        {"do": "pocket", "w": 1.65, "color": "clear", "h": [2.7, 1.0, 3.7, 0.94, 4.0, 1.0, 5.8, 0.34, 9.1, 0.28, 9.6, 0.24, 13, 0.1], "fill": [4.05, 1, 5.8, 0]},
         {"do": "hole", "x": 0.35, "w": 0.13, "depth": 0.62, "open": [3.75, 0, 3.95, 1]},
-        {"do": "hole", "x": 0.35, "w": 0.62, "depth": 0.6, "open": [9.1, 0, 9.35, 0.9, 13, 1.1]},
+        {"do": "hole", "x": 0.35, "w": 0.8, "depth": 0.5, "open": [9.1, 0, 9.45, 0.85, 13, 1.0]},
         {"do": "tool", "kind": "needle", "path": [2.7, 1.9, 3.4, 3.5, 0.42, 1.12, 3.75, 0.36, 0.98, 3.95, 0.3, 0.55, 4.25, 0.3, 0.55, 5.0, 2.6, 4.6], "deg": 58},
         {"do": "jet", "color": "#cfeefb", "n": 70, "x": 0.32, "y": 0.5, "t": [3.95, 5.7], "up": 4.2, "g": 17, "out": 2.3},
         {"do": "germs", "n": 70, "from": [0.4, 4.4], "spread": 2.4, "via": [0.35, 0.65], "to": [0.0, -0.1], "r": [1.25, 0.16], "t": [6.0, 10.6], "seed": 4},
         {"do": "germs", "n": 40, "from": [0.0, -0.1], "spread": 0.8, "to": [0.1, -0.45], "r": [1.7, 0.6], "t": [9.4, 12.6], "travel": 1.6, "die": [13.5, 16.4], "keep": 0.5, "seed": 9},
-        {"do": "swell", "w": 2.0, "h": [9.2, 0, 13, 0.42]},
+        {"do": "swell", "w": 1.7, "h": [9.2, 0, 13, 0.62, 16.6, 0.72]},
         {"do": "red", "x": 0.1, "y": -0.5, "r": 2.0, "k": [4.6, 0, 6.4, 0.12, 9, 0.5, 9.6, 0.8, 12.5, 1.15]},
-        {"do": "cells", "n": 22, "to": [0.1, -0.5], "r": [0.9, 1.8], "sy": 0.7, "t": [9.9, 13.4]},
-        {"do": "blob", "color": "#f3e6ae", "x": 0.3, "y": 0.14, "r": [0.8, 0.26, 0.5], "k": [11.8, 0, 14.4, 1], "lump": 0.1},
-        {"do": "jet", "color": "pus", "n": 12, "x": 0.32, "y": 0.15, "t": [13.9, 16.3], "up": 1.4, "g": 13, "out": 1.15, "seed": 7}
+        {"do": "cells", "n": 28, "to": [0.1, -0.5], "r": [0.2, 1.8], "sy": 0.7, "t": [9.9, 15.2]},
+        {"do": "pool", "color": "blood", "x": 0.28, "w": 1.1, "rim": 0.75, "top": 0.1, "dome": [9.15, 0.03, 10.2, 0.24, 11.6, 0.13, 14, 0.07], "opacity": 1, "to": "#eed591", "rise": [11.7, 0, 14.6, 1], "k": [9.1, 0, 9.5, 1]}
       ],
       "good": [
         {"do": "pocket", "w": 1.65, "color": "clear", "h": [2.7, 1, 8.4, 0.97, 10.2, 0.66, 11.8, 0.34, 13.4, 0.02], "fill": [8.4, 1, 10.2, 0.62, 11.8, 0.3, 13.2, 0], "mend": [5.6, 0, 13.4, 1, 16, 1.9]},
-        {"do": "sheet", "w": 2.35, "color": "plaster", "th": 0.16, "up": [2.7, 2.6, 3.9, 0, 14.2, 0, 15.6, 5.2], "dx": [14.2, 0, 15.6, 3]},
+        {"do": "sheet", "w": 2.35, "color": "plaster", "th": 0.16, "up": [2.7, 2.6, 3.9, 0, 14.6, 0, 16.4, 4.6], "dx": [14.6, 0, 16.4, 2.4]},
         {"do": "germs", "n": 46, "from": [0.0, 4.4], "spread": 3.2, "to": [0.0, 0.42], "r": [2.1, 0.06], "on": "sheet", "t": [6.0, 9.6], "seed": 4}
       ],
       "hairs": []
@@ -83,26 +62,24 @@
       "dir": [0.8, 0.3, -0.8],
       "scale": 1.7,
       "near": 3.2,
-      "camera": {
-        "zoom": [-7.4, 1.254, -3, 1.14, 0, 1.231, 2.7, 1.596],
-        "look": [-0.62, 0.36, 0]
-      },
+      "camera": {"zoom": [-7.4, 1.55, -3, 1.3, 0, 1.231, 2.7, 1.596], "look": [-0.62, 0.36, 0]},
       "both": [
         {"do": "red", "r": 0.95, "k": [-7.4, 0, -2.4, 0, -1.6, 0.4]}
       ],
       "bad": [
         {"do": "dome", "w": 0.72, "color": "#f2dccb", "h": [-2.6, 0, -1.5, 0.34, 0.1, 0.34, 0.33, 0.26, 0.5, 0.33, 2.2, 0.06]},
-        {"do": "red", "r": 1.4, "k": [-7.4, 1.1, -2.9, 1.1, -2.0, 0]},
+        {"do": "red", "r": 1.4, "k": [-7.4, 0.8, -2.9, 0.8, -2.0, 0]},
         {"do": "bump", "w": 0.56, "h": [-7.4, 0.12, -3, 0.12, -2.2, 0]},
         {"do": "bump", "w": 0.8, "h": [-7.4, 0.2, -3.0, 0.2, -2.1, 0]},
-        {"do": "paint", "color": "blood", "r": 0.56, "k": [-7.4, 0.95, -2.9, 0.95, -2.2, 0]},
         {"do": "tool", "kind": "needle", "path": [-1.5, 3.6, 2.6, 2, -0.35, 0.75, 0.5, 0.6, 0.35, 0.12, 0.08, -0.04, 0.8, 0.12, 0.08, -0.06, 1.9, 3.6, 2.6, 2], "deg": 36, "tilt": 32, "hold": 2.2, "grip": 1.35},
         {"do": "drops", "color": "clear", "n": 16, "x": 0.12, "y": 0.05, "t": [0.36, 1.3]},
         {"do": "trickle", "path": [[0.12, 0.05], [0.11, -0.3], [0.05, -0.65], [0, -1.0], [-0.03, -1.22]], "k": [0.4, 0, 1.9, 1], "w": 0.075, "color": "#e4f6fc", "opacity": 0.42},
-        {"do": "bump", "w": 0.36, "h": [-7.4, -0.16, -3, -0.16, -2.2, 0]},
-        {"do": "paint", "color": "#7c1416", "r": 0.4, "k": [-7.4, 0.8, -2.9, 0.8, -2.2, 0]},
-        {"do": "paint", "color": "#ecd996", "r": 0.3, "k": [-7.4, 0.9, -2.9, 0.9, -2.2, 0]},
-        {"do": "blob", "color": "#ecd996", "x": 0.02, "y": 0, "r": [0.2, 0.17, 0.02], "k": [-7.4, 1, -3, 1, -2.3, 0]}
+        {"do": "red", "r": 0.55, "k": [-7.4, 1, -2.9, 1, -2.1, 0]},
+        {"do": "bump", "w": 0.36, "h": [-7.4, -0.1, -3, -0.1, -2.2, 0]},
+        {"do": "paint", "color": "#a32a22", "r": 0.4, "k": [-7.4, 0.8, -2.9, 0.8, -2.2, 0]},
+        {"do": "blob", "color": "#e4c983", "x": 0, "y": 0, "r": [0.31, 0.235, 0.03], "rough": 0.36, "deg": 18, "drape": 1, "lump": 0.17, "seed": 6, "soft": "#b9523f", "edge": "#a8342a", "rim": 1.0, "k": [-7.4, 1, -3, 1, -2.3, 0]},
+        {"do": "blob", "color": "#f2e2ab", "x": -0.07, "y": 0.04, "r": [0.15, 0.105, 0.04], "rough": 0.32, "deg": 30, "drape": 1, "lump": 0.16, "seed": 4, "soft": "#e4c983", "edge": "#e0c37b", "rim": 1.0, "k": [-7.4, 1, -3, 1, -2.3, 0]},
+        {"do": "blob", "color": "#efdca0", "x": 0.13, "y": -0.06, "r": [0.075, 0.055, 0.035], "rough": 0.32, "deg": -20, "drape": 1, "lump": 0.16, "seed": 8, "soft": "#e4c983", "edge": "#d8b46c", "rim": 1.0, "k": [-7.4, 1, -3, 1, -2.3, 0]}
       ],
       "good": [
         {"do": "dome", "w": 0.72, "color": "#f2dccb", "h": [-2.6, 0, -1.5, 0.34]},
@@ -115,7 +92,8 @@
         {"x": -0.38, "y": 2.2, "wx": 0.26, "wy": 1.2, "deg": 4, "h": -0.16},
         {"x": -2.0, "y": 2.05, "wx": 0.75, "wy": 0.65, "h": 0.24},
         {"x": -1.0, "y": -1.35, "wx": 1.5, "wy": 0.25, "deg": -14, "h": 0.02, "lines": 2}
-      ]
+      ],
+      "wall": false
     }
   }
 }

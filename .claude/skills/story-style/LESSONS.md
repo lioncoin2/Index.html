@@ -751,3 +751,14 @@ Round 19, v6 (seen beside the reference at the same second):
 | razor over the skin without pressing | no dent | `bump` under the head -.16, a small wave ahead of it; four blades, not two |
 | cut hairs shrink all together | one fade for all | each has its own end, 1.95 s + random |
 | razors 40 px beside the reference | times read by eye | read the head at three seconds, turn px into units (72 px = 1), shift the times |
+
+Round 19, blister film (own topic, no reference):
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| sharp red hills beside the tear | roof of the pocket raised again (.42, .6) while the hole pulls it down | roof stays low (.28 to .1), one wide `swell` lifts everything, hole wider and shallower |
+| pus like a jagged egg | `paint` has a hard ragged rim | blobs: one flat, `soft` and `edge` in the colour of the flesh, `lump` .17 (above .3 it looks like popcorn), z .03, `rough` .36 |
+| white flaps round the wound | separate bodies as torn skin | leave them out: dark red `paint` below is enough |
+| jagged moon on the nail | coarse nail mesh | `finger({ crisp: 1, arc: 0, grow: .05, sink: .02 })` for every hand |
+| shadow of hand and foot on the background | wall that catches shadows | `wall: false` |
+| empty blue panel at the end | plaster gone at 15.4 s | it leaves from 14.6 to 16.4 s |
