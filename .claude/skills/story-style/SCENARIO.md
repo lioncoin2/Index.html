@@ -7,7 +7,7 @@ Work in `lab/`. ID is a short name such as `blister`.
 | step | what | command | done when |
 |---|---|---|---|
 | 1 | idea: one habit, two ways, one number | `IDEAS.md` sections 2 and 3 | card has 14 of 18 or more |
-| 2 | facts: two independent sources per drawn claim | web | links stand in the scenario |
+| 2 | facts: two independent sources per drawn claim; open the page and note the sentence, a search summary is not enough | web | links stand in the scenario, each claim worded as its page words it |
 | 3 | pattern: which of the six (section 3) | | the cause fits in one sentence |
 | 4 | scenario file | `python3 tools/scenario.py new ID "A or B?" --pattern opening` | every TODO is filled |
 | 5 | stage: places, tools, times in the same file | section 5 | |
@@ -164,4 +164,4 @@ Sounds come from the acts by themselves (`scenario.py cues`: needle pops, germs 
 The player gives shape, place and time of everything. What the judge calls cheap is drawn by hand, one place at a time: `await play('ID', { inside: side => mine(side) })` keeps the other place running. Take shapes from the finished scenes (`BRAIN.md` section 5). Body parts that carry the story from outside (nose, ear, mouth) always need this step; skin cut open usually does not.
 
 ## 7 A filled example
-`python3 tools/scenario.py show blister` prints a complete one: "Blister: pop it or cover it?", pattern opening, 8 rows, 3 sources, caption, 39 sounds. It went from empty file to rough film without one line of drawing code.
+`python3 tools/scenario.py show blister` prints a complete one: "Blister: pop it or cover it?", pattern opening, 8 rows, 5 sources, caption, 34 sounds. It went from empty file to rough film without one line of drawing code.

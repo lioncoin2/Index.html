@@ -6,7 +6,7 @@
   "place": "heel, skin cut open from the side",
   "number": {"what": "opening in the roof of the blister", "bad": "a hole, then a tear", "good": "none"},
   "threat": "germs from the air and the shoe",
-  "because": "Because the roof is the natural bandage, a hole in it lets germs into the raw skin below; under a closed roof new skin grows.",
+  "because": "Because the closed blister protects the skin below, a hole in it lets germs into the raw skin below; under a closed roof new skin grows.",
   "hero": "the roof of the blister",
   "verdict": "most get it wrong",
   "chain": [
@@ -14,21 +14,23 @@
     {"t": [2.7, 4.6], "link": "because the needle is pushed in, the roof gets a hole", "bad": "the roof dents under the tip, then opens; first drops shoot out", "good": "the plaster comes down and lies on the roof", "camera": "side on, 15 degrees above, wide", "sound": "strain, pop / tap", "source": 1},
     {"t": [4.6, 6.4], "link": "because there is a hole, the liquid leaves and the room under the roof falls in", "bad": "liquid runs out over the skin, roof sinks", "good": "liquid stays and carries the roof", "camera": "same, hardly moving", "sound": "drips", "source": 1},
     {"t": [6.4, 9], "link": "because the hole stays open, germs fall in", "bad": "green germs go through the hole and settle on the raw floor", "good": "the same germs land on the plaster and stay outside; new skin starts from both edges", "camera": "begins to come closer", "sound": "small rising ticks", "source": 2},
-    {"t": [9, 12.6], "link": "because germs grow on raw skin, the roof tears and the tissue swells", "bad": "the hole becomes a tear, deep red spreads, white cells arrive", "good": "liquid is taken back, the roof comes down, new skin has closed two thirds", "camera": "push to 1.17 with the tear in the middle", "sound": "drum every 0.8 s, thud on the tear", "source": 2},
-    {"t": [12.6, 16.6], "link": "because the body fights, pus gathers", "bad": "pus fills the wound, white cells round it", "good": "new skin closed, plaster goes away, flat surface", "camera": "nearest, then still", "sound": "drum ends", "source": 2},
+    {"t": [9, 12.6], "link": "because germs grow on raw skin, the roof tears and the tissue swells", "bad": "the hole becomes a tear, deep red spreads, white cells arrive", "good": "liquid is taken back, the roof comes down, new skin has closed two thirds", "camera": "push to 1.17 with the tear in the middle", "sound": "drum every 0.8 s, thud on the tear", "source": 4},
+    {"t": [12.6, 16.6], "link": "because the body fights, pus gathers", "bad": "pus fills the wound, white cells round it", "good": "new skin closed, plaster goes away, flat surface", "camera": "nearest, then still", "sound": "drum ends", "source": 5},
     {"t": [16.6, 21.5], "link": "because of that, the heel looks like this", "bad": "open red sore with a yellow middle", "good": "smooth heel, a little pink", "camera": "from the other side, swings back", "sound": "low falling tone"},
     {"t": [21.5, 24], "link": "back to the start", "bad": "sore closes, blister stands again, needle returns", "good": "blister stands again, plaster returns", "camera": "arrives at the first picture", "sound": "hush, rising tone"}
   ],
   "turn": {"t": 9.2, "what": "the hole tears open"},
   "proof": "the open sore stands exactly where the hole was made",
-  "tip": "Wash it, cover it with a soft plaster and let it dry up by itself.",
+  "tip": "Cover it with a soft plaster and let it dry up by itself, about a week.",
   "not_for": "Very large or painful blisters, blisters from burns, diabetes, spreading redness or pus: ask a doctor or pharmacist.",
   "friend": "the friend who always has a needle ready after new shoes",
-  "caption": "Blister: pop it or cover it? 👟 The skin on top works like a natural bandage. A hole can let germs in, and the raw skin below can get infected. Left closed under a plaster, new skin often grows underneath while the liquid dries up. Tip: wash it, cover it, wait a few days. Very large or painful, a burn, diabetes, spreading redness or pus: ask a doctor or pharmacist. Send this to the friend who always has a needle ready after new shoes. Exaggerated 3D animation for education, not medical advice. #blister #footcare #skin #3danimation #humanbody",
+  "caption": "Blister: pop it or cover it? 👟 The skin on top works like a natural bandage. A hole can let germs in, and the raw skin below can get infected. Left closed under a plaster, new skin often grows underneath while the body takes the liquid back. Tip: cover it with a soft plaster and give it about a week. Very large or painful, a burn, diabetes, spreading redness or pus: ask a doctor or pharmacist. Send this to the friend who always has a needle ready after new shoes. Exaggerated 3D animation for education, not medical advice. #blister #footcare #skin #3danimation #humanbody",
   "sources": [
-    {"id": 1, "claim": "do not burst it, let it be, cover it", "url": "https://www.nhs.uk/conditions/blisters/"},
-    {"id": 2, "claim": "breaking a blister open can raise the chance of infection, the roof protects the skin below", "url": "https://www.health.harvard.edu/skin-and-hair-health/blisters-overview-a-to-z"},
-    {"id": 3, "claim": "the skin over a blister acts as a natural bandage", "url": "https://health.clevelandclinic.org/blisters-causes-treatments-and-why-you-should-never-pop-them"}
+    {"id": 1, "claim": "do not burst a blister yourself, cover it with a soft plaster; blisters often heal on their own within a week", "url": "https://www.nhs.uk/conditions/blisters/"},
+    {"id": 2, "claim": "blisters protect the skin below, breaking them open can increase the chance of infection", "url": "https://www.health.harvard.edu/skin-and-hair-health/blisters-overview-a-to-z"},
+    {"id": 3, "claim": "in most cases best left to heal on its own; the roof acts as a natural bandage (said there of a carefully drained blister)", "url": "https://health.clevelandclinic.org/blisters-causes-treatments-and-why-you-should-never-pop-them"},
+    {"id": 4, "claim": "new skin grows below while the body takes the liquid back; bursting can lead to infection or slow healing; an infected one holds yellow or green pus", "url": "https://www.nidirect.gov.uk/articles/blisters"},
+    {"id": 5, "claim": "left alone the body takes the liquid back in about a week; pus and more swelling are signs of infection, see a doctor", "url": "https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/blisters"}
   ],
   "stage": {
     "inside": {
