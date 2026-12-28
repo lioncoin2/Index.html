@@ -569,3 +569,15 @@ Tenth version of `scratch`: 7.3 of 10 from a tenth judge. Eleventh version:
 | pack lands and flies off alone | the hand was only in the outside picture | a finger presses it down and lifts it in the cut too |
 | sore shrinks to a dot | its size went to 0 | it fades (`fade`) at full size |
 
+Eleventh version of `scratch`: **7.7 of 10** from an eleventh judge, the best so far (drawing 7.3, camera 8.4, story 8.2, sound 8.2). What moved it was not polish but giving up a form: the whole hand for three fingers. Twelfth version:
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| fingers dull and darker than the arm | measured: 185, 143, 120 against 252, 201, 169 in v5 | lighter base colour and some light of their own; measure the colour of a part against the same part in the reference before calling it right |
+| fingers hover, no pressure | dent of .1, tips .04 above the skin, bite stands still | tips on the skin, dent twice as deep with a rim, the bite and its redness are pulled along with each stroke (`x`, `y` of `bump`, `red`, `paint` take keys) |
+| hairs across the open wound | free radius smaller than the sore | `free` .36 |
+| pus floats like a pebble | wide thin rim that looks out of focus, stood above the crust | firmer rim (`rim` .3), flat, in the crust; crust without gloss (`dull`) |
+| wound in the cut like an egg in a cup | high dome, see-through | dome .1, nearly opaque |
+| cloth is not read as ice | cubes only seen in the cut | two cubes look out from under the fold of the towel (`cubes` of `pack`), with cloth between ice and skin |
+| the groove hardly gets deeper | three steps of the same depth | .13, .17, .2, still pale |
+
