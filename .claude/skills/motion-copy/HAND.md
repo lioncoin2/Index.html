@@ -54,6 +54,8 @@ The light is an actor too: when the story turns, move it, change its colour (gre
 - The exam shows x 20-1260, y 20-580 of the picture: head and event lie inside.
 - One drawer reuses his own crack, gull, window, eye and boat without noticing, and one ground colour (violet). Give each file a list: ground hues shared out beforehand (a third yellow, orange, teal, mint, rust or near-black), small parts drawn anew per scene.
 - A creature put in quickly costs more than an empty scene: head, neck, back and feet are checked at double size before anything else.
+- **Form = cut steps, air = gradient.** In the studied figures a body has two or three flat tones with sharp curved borders; softness belongs to glow, sky, water and to one large darkening over the whole picture. `Volume` therefore cuts now (`soft` = 1 only for glowing, wet or gas-like things). How soft our forms are could not be compared by number: the noise of film compression counts as gradient.
+- Figures: head a third of the height, small eyes cut flat by the lid, brows at two angles, short mouth off the middle, no nose or wrist lines; torso and hips one tapered block; hand a mitten with two or three cuts; figure in the hue family opposite to the ground, one acid spot under 5 %.
 - Exam: `--ref` only wide films; `--skip=r5hd:290-386,r7:0-9,r7:280-371,r7:755-840,r6:1242-1304` (start marks, adverts, shop). Look at the studied half before the judge gets it. Rows above the clean exam may hold such pictures; do not compare across.
 
 ## Gate
@@ -89,6 +91,7 @@ The light is an actor too: when the story turns, move it, change its colour (gre
 | same exam: animals, second round. Faults named by all four: light touches nothing; forms over 200 px carry no marks; one stage (pale disc, gradient, hero in the middle); pegs instead of people, blank stares; open joins. Answer: `engine/src/things/light.tsx` | 40 | 45 | 48 | 30 | 35 | 38 | 42 | 24 of 24 |
 | same exam: animals, third round (places with a story, light from a lamp, fire, flower; disc in 3 of 18); two judges; faults: side-on cut-outs with plank legs, one eye for all, even thin rim along the back though the fire is below, short blunt dashes strewn as filler | 46, 47 | 48 | 58 | 48 | 32 | 46 | 54 | 24 of 24, twice |
 | same exam: forces and organs, third round (creatures and people put in); two judges, both had seen the old record in `RULES.md`; faults: creatures misbuilt (square snout, torn cat back, seal like a ball on a tube), equal edge strip, blank dust and splash, the same crack, gull, window and boat again, violet ground nearly everywhere | 49, 49 | 50 | 58 | 42 | 38 | 52 | 52 | 24 of 24, twice |
+| same exam: vehicles and places, third round (people with faces and hands, new stages, no judge had seen a number); faults: airbrushed gradient on every form, doll stare and one face for all, tube arms and fingers drawn one by one, figure and ground in one hue, upright beside the object | 48, 47 | 49 | 55 | 45 | 36 | 50 | 52 | 24 of 24, twice |
 
 **Movement exam** (since `strips`: ten frames of 2 s in one picture, 10 studied and 8 of ours mixed; small pictures, so not to be compared with the rows above)
 | faces, state | drawing | movement | found |
