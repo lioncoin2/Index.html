@@ -1,6 +1,6 @@
 # Brain: from a topic name to a finished film
 
-Input can be as short as "cleaning the ears". Output is a 24 s split-screen film in the learned style. Read this file, `LESSONS.md` and `lab/README.md` before making anything. Everything here was learned by rebuilding seven reference videos (`lab/src/v1.js` to `v7.js`) and then making one from a bare topic (`lab/src/ear.js`).
+Input can be as short as "cleaning the ears". Output is a 24 s split-screen film in the learned style. Read `STORY.md`, this file, `LESSONS.md` and `lab/README.md` before making anything. Everything here was learned by rebuilding seven reference videos (`lab/src/v1.js` to `v7.js`) and then making one from a bare topic (`lab/src/ear.js`).
 
 ## 1 Find the idea
 **A topic works when all five are yes:**
@@ -28,6 +28,7 @@ Input can be as short as "cleaning the ears". Output is a 24 s split-screen film
 Two independent sources of the health-service or guideline kind for each claim that is drawn: the wrong way harms, how it harms, the right way helps. Write claim, short quote and link in the head of the film's file. If the truth is slower than the film (days or weeks), say so in the post text. If the right way has an exception (for example no ear drops with a hole in the eardrum), the caption must say it. A claim without a source is not drawn.
 
 ## 3 Write the film as a table before any code
+**First fill the script sheet and the shot list of `STORY.md`; the table below is only the clock they run on.**
 Two acts share one scene (outside), one act is the hidden place.
 | time | outside or inside | bad, top, red | good, bottom, blue |
 |---|---|---|---|
@@ -61,6 +62,9 @@ Rules measured in the references: both panels do comparable things at the same s
 | hair one by one | `hairGeo`, `GrowHair` | v2, v4, v6 |
 | hair as a mass | a shell with grooves, or thousands of short strands laid on the surface with `surfer` | v1, v6, ear |
 | crowd (germs, cells, drops, flakes) | `Crowd`, one closed formula per item | all |
+| foot, toes, nails | `Foot`, `Nail`, `footRest` of `foot.js`: a real mesh, `warp` for living change, `red` for inflammation | nail |
+| body part cut open lengthwise with its true outline | `slice(x, z0, n)` of `foot.js` gives the outline; `Cut` in `nail.js` paints skin, fat, bone; the mesh itself is cut by a clipping plane | nail |
+| other known body parts | `tools/bodypart.py` cuts them out of a CC0 human body | foot |
 | hand | `finger().userData.place(tip, along, nail)`, two fingers | v5, ear |
 | water, steam, rain, splash | exports of `v7.js` | v7 |
 | foam, razor, scissors, tweezers | `parts.js`, `tools.js` | v2, v4, v6 |

@@ -272,3 +272,18 @@ Add one line per lesson. Delete a line that proves wrong.
 | germs leave the good side by themselves | no cause was drawn | something takes them away: they sit on the free edge and leave with the clipping |
 | stair pattern on smooth skin | a colour edge narrower than the mesh step, not a shadow | make colour edges at least three mesh steps wide; test by switching the shadow off once |
 | a slit in the side of a cut body | end cap bulges, the front cap is straight | the bulge starts at zero on the first row |
+
+## Toenail film, made again (the user rejected the first one)
+The user: the toe is not a human foot, the film does not show how and why it happened, no proper script, no proper camera. A blind viewer agreed. Cure: `STORY.md`, a real foot (`lab/src/foot.js`), a new script with one hidden spike as the hero.
+| symptom | cause | cure |
+|---|---|---|
+| a finished, polished film is rejected as a whole | drawing was judged for weeks, the story never | gates of `STORY.md`: script, then rough stills to a blind viewer, only then drawing |
+| the viewer sees a cut and a swelling and asks why | the link in between was only in the maker's head | give the cause a body: a spike that is seen at the cut, seen moving, seen entering the skin, seen again in the wound from outside |
+| the most important action is hidden | the tool lies on top of the place it cuts | tool goes back between two bites, camera swings to the side, the cut-off piece leaves with the tool |
+| "the nail does not move, the skin climbs on it" | even surface, slow start | visible marks on the moving thing (cross bands), a longer way, a wall that gives way in front of the point |
+| a cut shape looks like torn plastic | a deep notch, a hole and a strip in one outline | one smooth curve and one point; anything else is taken away |
+| a swelling looks like a painted cone | one steep bump and an even red spot | two wide low bumps of different height, one of them where the object enters, red strongest in the groove |
+| jagged line where a plate meets the skin | the skin was cut away at the plate's edge in one mesh step | begin the hollow a little outside the edge and fade it over two or three mesh steps |
+| age spots instead of living skin | noise with a hard threshold | skin life comes from redness at tips, knuckles and joints, raised veins and tendons, fine creases; no spots |
+| a white tip painted on every nail looks like a manicure | hard, bright, wide border | thin, creamy, soft border; only the long nail shows a wide free edge |
+

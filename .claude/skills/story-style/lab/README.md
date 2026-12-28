@@ -48,6 +48,8 @@ One unit is 100 px of the panel at z = 0. The panel is 720 x 637, so x runs from
 | `src/section.js` | `Section` (skin cut open; `update({bump, red, tint, topTint, side})`), hair with root and sleeve |
 | `src/fit/ID.json` | zoom and shift of the finished picture over time, `[second, zoom, dx, dy]` per act and side; read by `page.html`, may be missing (the page then prints a harmless 404) |
 | `src/parts.js` | `surfer` (find the surface), `GrowHair`, `March` (white cells), `stream` (cells born at one point that runs along the vessel), razor, foam, rounded box |
+| `src/footmesh.js`, `src/foot.js` | real right foot (CC0), smoothed, with nails, folds, veins, joints; `Nail` with any free edge; `slice` |
+| `tools/bodypart.py` | cuts another body part out of the same CC0 body |
 | `src/tools.js`, `src/face.js`, `src/nose.js` | scissors, tweezers, finger with nail, nose seen from below |
 | `src/start.js` | a small running film to copy for each new topic |
 | `src/v7.js` | `voro Steam Rain Splash` |

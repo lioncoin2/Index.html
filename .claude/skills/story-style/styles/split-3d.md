@@ -85,7 +85,7 @@ Found by rebuilding all seven (`lab/src/v1.js` to `v7.js`) and one new topic (`l
 10. Order of checks: `pairs.sh`, `score.py`, `finish.sh`, then the judge.
 
 ## 15 User's verdicts
-None yet.
+2026-12-28, on the first own film (toenail): the toe and the nail must look like a human foot; the film must show in detail how and why it happened; the idea was not understood; no proper script, camera or angle. Answer: `STORY.md`.
 
 ## 16 Unknown
 Channel name, view counts, whether these really perform, the music, the tool used.
