@@ -100,6 +100,8 @@ if __name__=='__main__':
         _,n,f,i,what,words,mark,*r=a; fr=[[f,int(j)] for j in i.split(',')]; K,N=bodies()
         if n not in N and n not in K: sys.exit('nothing in the engine is called '+n)
         if mark not in('good','weak','no'): sys.exit('mark: good, weak or no')
+        two=[os.path.basename(p) for p in glob.glob(T+'*.tsx') if re.search(rf'^(?:export )?const {n}\s*(?::any)?=\s*\(',open(p).read(),re.M)]
+        if len(two)>1: sys.exit(f"{n} stands in {' and '.join(two)}: give the new piece its own name")
         for f_,j in fr:
             if j>=len(shots(f_)): sys.exit(f'{f_} has no shot {j}')
         o=Q.get(n,{}); Q[n]=dict(file=(N.get(n) or K[n])[0],what=what,words=words,mark=mark,fault=r[0] if r else '',**({'kind':True} if n in K and n not in N else {'props':N[n][3][:160]})); Q[n]['from']=fr+[x for x in o.get('from',[]) if x not in fr]; save(); print('kept',line(n,Q[n]))

@@ -782,11 +782,51 @@
    },
    {
     "shots": [
+     15,
+     15
+    ],
+    "scene": "depths/s09",
+    "weak": "joined swirls and craft missing"
+   },
+   {
+    "shots": [
      16,
      16
     ],
     "scene": "depths/s03",
     "weak": "bands too even, dust on the ring missing"
+   },
+   {
+    "shots": [
+     21,
+     21
+    ],
+    "scene": "depths/s10",
+    "weak": "person and cat missing, torn leaves"
+   },
+   {
+    "shots": [
+     39,
+     39
+    ],
+    "scene": "depths/s08",
+    "weak": "clouds that jump away missing"
+   },
+   {
+    "shots": [
+     41,
+     41
+    ],
+    "scene": "depths/s07",
+    "weak": "the fall of the camera missing"
+   },
+   {
+    "shots": [
+     47,
+     47
+    ],
+    "scene": "depths/s13",
+    "weak": "title missing"
    },
    {
     "shots": [
@@ -806,11 +846,35 @@
    },
    {
     "shots": [
+     81,
+     81
+    ],
+    "scene": "depths/s12",
+    "weak": "light over the edges"
+   },
+   {
+    "shots": [
      84,
      84
     ],
     "scene": "depths/s02",
     "weak": "first half only; loops at the loose ends missing"
+   },
+   {
+    "shots": [
+     100,
+     100
+    ],
+    "scene": "depths/s14",
+    "weak": "diver and coloured stones missing"
+   },
+   {
+    "shots": [
+     106,
+     106
+    ],
+    "scene": "depths/s11",
+    "weak": "core needs marbling, signs missing"
    }
   ]
  }

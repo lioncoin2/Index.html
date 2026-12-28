@@ -160,6 +160,230 @@
    "after": 0,
    "sound": [],
    "why": "one blow, many clouds"
+  },
+  {
+   "id": "s07",
+   "lines": [],
+   "sec": 4,
+   "world": "storm-violet",
+   "why": "branches of light between dark walls",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 41
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "forkwall",
+     "id": "forkwall",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s08",
+   "lines": [],
+   "sec": 3,
+   "world": "storm-violet",
+   "why": "one bolt as thick as a street",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 39
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "streetbolt",
+     "id": "streetbolt",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s09",
+   "lines": [],
+   "sec": 3,
+   "world": "chart-black",
+   "why": "a hole in a bright sea",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 15
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "holesea",
+     "id": "holesea",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s10",
+   "lines": [],
+   "sec": 4,
+   "world": "storm-violet",
+   "why": "wind that takes everything",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 21
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "windstreet",
+     "id": "windstreet",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s11",
+   "lines": [],
+   "sec": 4,
+   "world": "chart-black",
+   "why": "layers down to the core",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 106
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "layercut",
+     "id": "layercut",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s12",
+   "lines": [],
+   "sec": 3,
+   "world": "chart-black",
+   "why": "hard light country",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 81
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "crystalland",
+     "id": "crystalland",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s13",
+   "lines": [],
+   "sec": 4,
+   "world": "storm-violet",
+   "why": "a sound over a city",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 47
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "citywave",
+     "id": "citywave",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s14",
+   "lines": [],
+   "sec": 3,
+   "world": "lab-violet",
+   "why": "treasure in the mist",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 100
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "speckmist",
+     "id": "speckmist",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
   }
  ],
  "start": 0,

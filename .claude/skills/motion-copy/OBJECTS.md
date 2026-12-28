@@ -273,16 +273,16 @@ Whole pictures unless a width is given. Helpers to use again in new things, at t
 |---|---|---|---|
 | **blast** | charges, thin dark jets of unequal height, stones, pale dust at the foot | fire .5 s, jets at once wide, dust after 3.5 film seconds | at pace color2 sky |
 | **lavafount** | crater, four layers red to yellow, 380 drops, three streams | wall swells each 2.7 s, drops in arcs that darken | at n sky |
-| **geyser** | steam as ONE outline of climbing lobes in four tones with hooks of light, fountain of falling streams, pool, cliffs, trees, leaves near the camera; sun colours one side | steam first, water at waterAt, leans with wind | at pace waterAt wind |
+| **geyser** | dusk valley from pieces: Plume (one lobed line, four tones), fountain in four tones with falling tongues, pool with five colour rings, WideTree, Bank, Strips, Leaves near the camera; the low sun lights every right edge | steam first, water at waterAt, leans with wind | at pace waterAt wind |
 | **flier** (w 380) | bird from the side, eight feathers in a fan, wing passes the viewer | bends, leaps, beats, sinks; `stay:1` on its place | flyAt beat pole color2 |
 | **meadow** | sky, heaped clouds, hills, near bushes; `planes` for front and back | clouds grow and drift | planes color sky |
 | **jelly** (w 200-420) | bell with ribs, red inside, eleven threads, five arms | pushes, jumps ahead, arms late | beat rise n color2 |
 | **school** | 110-150 small fish in depth, light runs through | all one way; `gap:[x,y,r]` a hole round a hunter | n vx gap gapV |
 | **liftoff** | rocket, tower, four-layer flame, clouds to both sides | burns, then climbs; sky turns gold | at pace color |
 | **sunstorm** | rim of a sun, loops of threads with running drops, bright feet | a strand is thrown out, hangs, pales | at again |
-| **twinholes** | two black balls with a disc across and bent light, 80 tapered strokes that turn orange near a hole, huge dark world before the camera, tiny lander | 49 degrees a second, seen from aside; `closer:[[t,share]]` | turn closer tilt |
-| **pulsar** | ball with a dark side, swelling field threads, two beams, stones of flat planes lit by them, a blurred one near | beam swings 10 degrees in .3 s and lights the stones | beat lean r |
-| **cupflame** | bowl of light round a drop, arms, cable, floating drops, glass edge near the camera, all in its colour | dies: rose goes, shrinks, two crescents, one, dark | outAt outD |
+| **twinholes** | two Whirls of fat crescents with black cores and gold inside, in one violet blot, wide crescents of the shared stream | 49 degrees a second, seen from aside; `closer:[[t,share]]` | turn closer tilt |
+| **pulsar** | BandBall, Threads with funnels of strands, faint Rings, two RayBeams on indigo night | beam swings 10 degrees in .3 s | beat lean r |
+| **cupflame** | bowl of nested crescents with capsules in a round lab (Hatch), two arms with a rim in the colour of the flame, soft shadow, blurred cable near | dies: rose goes, shrinks, two crescents, one, dark | outAt outD |
 
 ## Upright whole pictures (`example/short`, x 360, y 640, w 720; learned from R8)
 | kind | what | lives by | say |
@@ -350,4 +350,4 @@ Also there: `who(i)` the same person for the same number, `YOU`/`YF` the viewer 
 
 Parts to use anywhere: **`Earth`** globe with `lvl` 0-1, **`Sun`** (look, lid, sad), **`Mood`** cloud with a face (mood 1 cross, -1 worried, shut, blush), **`SideBrain`**, **`HalfBrain`**, **`Tag`** pill of several lines that opens from the middle, `Plate`, `Sign` (step sign with number), `Bar`, `Light`, `Head`.
 
-**Places rebuilt from single studied shots** (whole pictures, `example/depths`): `whirlfall` r7 59 · `fieldball` r7 84 · `ringball` r7 16 · `firesea` r7 57 · `hatchroom` r7 4 · `heapblast` r11 11. Their pieces, with properties and marks, are in the store: `tools/parts.py find WORD`.
+**Places rebuilt from single studied shots** (whole pictures, `example/depths`): `whirlfall` r7 59 · `fieldball` r7 84 · `ringball` r7 16 · `firesea` r7 57 · `hatchroom` r7 4 · `heapblast` r11 11 · `forkwall` r7 41 · `streetbolt` r7 39 · `holesea` r7 15 · `windstreet` r7 21 · `layercut` r7 106 · `crystalland` r7 81 · `citywave` r7 47 · `speckmist` r7 100. Their pieces, with properties and marks, are in the store: `tools/parts.py find WORD`.

@@ -1693,20 +1693,6 @@
 ]
 ]
 },
-"Lamp": {
-"file": "escape.tsx",
-"what": "",
-"words": "",
-"mark": "new",
-"fault": "",
-"props": "x,y,s=1,c='#ff1430'",
-"from": [
-[
-"r6",
-11
-]
-]
-},
 "Flag": {
 "file": "flags.tsx",
 "what": "flag or banner on its pole, waves in slices",
@@ -2755,7 +2741,7 @@
 },
 "Bank": {
 "file": "parts.tsx",
-"what": "bank of cloud, bushes or hills along a line, lit edge above",
+"what": "bank of cloud, bushes or hills along a line: three sizes of lobes, lit edge, hooks of light inside",
 "words": "cloud bush hill ground forest",
 "mark": "good",
 "fault": "",
@@ -2832,6 +2818,278 @@
 [
 "r7",
 39
+]
+]
+},
+"Fork": {
+"file": "matter.tsx",
+"what": "lightning like a root: trunk that forks, grows down, soft light round it",
+"words": "lightning storm electric nerve root river",
+"mark": "good",
+"fault": "no light on the clouds by itself: add a glow over them",
+"props": "id,x,y,L=600,w=16,grow=1,o=1,k=0,c='#a8fff4',halo='#4ce0e8',lean=0",
+"from": [
+[
+"r7",
+41
+],
+[
+"r7",
+46
+]
+]
+},
+"BigBolt": {
+"file": "matter.tsx",
+"what": "one bolt as thick as a street with few hard bends, white core, crackles along it",
+"words": "lightning electric power crack",
+"mark": "good",
+"fault": "crackles thinner than studied",
+"props": "id,t,P=[[250,-40],[360,170],[660,372],[820,320],[1100,690]],grow=1,c='#a8f4ec',w=[96,64,46,60,2]",
+"from": [
+[
+"r7",
+39
+]
+]
+},
+"Curtains": {
+"file": "matter.tsx",
+"what": "soft curtains of coloured light that hang and wander",
+"words": "light aurora storm sky",
+"mark": "good",
+"fault": "",
+"props": "id,t,n=9,c=['#4a10d0','#a01890','#f030a0','#58b0b8','#2408a0'],y=-60,h=860",
+"from": [
+[
+"r7",
+41
+]
+]
+},
+"CloudWall": {
+"file": "matter.tsx",
+"what": "wall of cloud at one side, dark lobes in four tones",
+"words": "cloud storm frame cave",
+"mark": "good",
+"fault": "",
+"props": "id,t,side=-1,w=280,c=['#5a0f68','#2a0640','#120018','#050008'],y=0",
+"from": [
+[
+"r7",
+38
+],
+[
+"r7",
+41
+]
+]
+},
+"Hook": {
+"file": "matter.tsx",
+"what": "loose hook of cloud lit from above",
+"words": "cloud wisp",
+"mark": "good",
+"fault": "",
+"props": "x,y,k=1,r=0,c='#2f70c8'",
+"from": [
+[
+"r7",
+38
+],
+[
+"r7",
+39
+],
+[
+"r7",
+41
+]
+]
+},
+"SwirlSea": {
+"file": "matter.tsx",
+"what": "sea seen from above with a line of light at the edge, long bent flakes, dark hole with foam",
+"words": "sea water ocean planet hole whirlpool",
+"mark": "weak",
+"fault": "flakes are waves in place of long joined swirls; foam ring too clean",
+"props": "id,t,hor=170,hole=[720,470,330],c=['#d8fff2','#62f4d6','#2cc6b6','#1c9c9c'],fl=['#2effff','#8affee','#1a8c96','#ffffff']",
+"from": [
+[
+"r7",
+15
+],
+[
+"r7",
+7
+],
+[
+"r7",
+112
+]
+]
+},
+"Haze": {
+"file": "matter.tsx",
+"what": "bank of haze with a sandy edge before everything",
+"words": "fog mist gas sand",
+"mark": "good",
+"fault": "",
+"props": "id,t,y=600,h=90,c='#6cff7a'",
+"from": [
+[
+"r7",
+15
+]
+]
+},
+"Tenement": {
+"file": "matter.tsx",
+"what": "block of flats seen on its edge, windows with frames, roof, chimney",
+"words": "house building street home",
+"mark": "weak",
+"fault": "reads as a stock house: vary windows, let lamps light its wall",
+"props": "id,x,y,k=1,c=['#b487fa','#7a48dc','#4a1c9c','#5a22b0','#2a0a78'],lit='#ffd84a',on=[]",
+"from": [
+[
+"r7",
+21
+]
+]
+},
+"WindDust": {
+"file": "matter.tsx",
+"what": "wind of short capsules on slanting ways",
+"words": "wind rain snow dust storm",
+"mark": "good",
+"fault": "should be denser before the dark sky",
+"props": "id,t,n=90,a=-32,v=520,c=['#2a2468','#4a4490','#6a88c8','#6ac8b0']",
+"from": [
+[
+"r7",
+21
+],
+[
+"r7",
+22
+]
+]
+},
+"LayerBall": {
+"file": "matter.tsx",
+"what": "cut ball from near: rim, belt of capsules, hot layer, core",
+"words": "planet earth core layers cell section",
+"mark": "weak",
+"fault": "core needs marbling (kind flow), blots look like a cow",
+"props": "id,t,x=1120,y=760,r=720,rim=['#a4ffdc','#58c0b0','#1e9a78','#10a0fa'],shell='#16a4b8',dark='#1a0638',belt=['#101a5c','#20065c','#48105c'],hot=['#ffd03a','#ff8a1",
+"from": [
+[
+"r7",
+106
+],
+[
+"r7",
+50
+],
+[
+"r7",
+91
+]
+]
+},
+"Shard": {
+"file": "matter.tsx",
+"what": "standing crystal with a coloured seam",
+"words": "crystal ice glass mineral salt",
+"mark": "weak",
+"fault": "needs blended inner colour, wavy seam, chips, mist at the foot; not a scaled copy",
+"props": "x,y,w=130,h=360,r=0,t=0,c=['#ffffff','#f4c4f0','#7cf4e4','#e8f8b0','#3ce0a8']",
+"from": [
+[
+"r7",
+81
+],
+[
+"r7",
+88
+]
+]
+},
+"CityRow": {
+"file": "matter.tsx",
+"what": "city as one band in three rows, lit windows, spire",
+"words": "city tower building town",
+"mark": "good",
+"fault": "",
+"props": "id,x=640,y=520,w=660,t,c=['#0c2a80','#1660c0','#2a80e0','#8cc0fc'],lit=['#ffb090','#ff80b0','#ffe0a0']",
+"from": [
+[
+"r7",
+47
+]
+]
+},
+"Mist": {
+"file": "matter.tsx",
+"what": "glowing mist with soft discs, dust in three sizes, stars with four points",
+"words": "mist gas dust sparkle bacteria pond",
+"mark": "good",
+"fault": "",
+"props": "id,t,c=['#4a9a14','#66c81c','#8cf02c','#b8f01c'],dust=['#14e07c','#7cff3c','#ffe03c','#20f0d0'],n=220",
+"from": [
+[
+"r7",
+100
+],
+[
+"r7",
+103
+]
+]
+},
+"StreetLamp": {
+"file": "matter.tsx",
+"what": "street lamp with a small hot head",
+"words": "lamp street light",
+"mark": "good",
+"fault": "",
+"props": "x,y,h=130,side=1,c='#5a22c0',on='#fff23a'",
+"from": [
+[
+"r7",
+21
+]
+]
+},
+"CutStone": {
+"file": "matter.tsx",
+"what": "cut stone with broad planes, one strong dark plane, light rim",
+"words": "rock stone ice mountain rubble",
+"mark": "good",
+"fault": "edges of the original run into light",
+"props": "x,y,w,h,s=0,c=['#ffffff','#a8fff0','#c0b8e8','#4a00c8','#e8c8f4']",
+"from": [
+[
+"r7",
+81
+],
+[
+"r7",
+77
+]
+]
+},
+"WindTree": {
+"file": "matter.tsx",
+"what": "tree bent by the wind, crown in six tones",
+"words": "tree wind",
+"mark": "weak",
+"fault": "edge must be torn, small leaves",
+"props": "id,t",
+"from": [
+[
+"r7",
+21
 ]
 ]
 }
