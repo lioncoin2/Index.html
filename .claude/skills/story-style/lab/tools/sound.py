@@ -152,7 +152,7 @@ def build(c):
     k = int(round((B[1] - B[0]) / .8)) if B else -1
     hits = ([['beat', .025, c.get('open', .5)]] if c.get('open', .5) else []) + [['beat', round(B[0] + .005 + i * .8, 3), B[2] * (.75 + .25 * i / max(k, 1))] for i in range(k + 1)]
     for q in c['cues'] + hits:
-        name, at, vol, o = q[0], q[1], q[2], (q[3] if len(q) > 3 else {}); add(fx, (FX[name](**o) if name in HARD else soft(FX[name](**o), SOFT.get(name, .02))) * vol * {'cells': .55, 'heart': .75}.get(name, 1), at)
+        name, at, vol, o = q[0], q[1], q[2], (q[3] if len(q) > 3 else {}); add(fx, (band(FX[name](**o), 30, 200, .1) if name == 'beat' and c.get('dark') else FX[name](**o) if name in HARD else soft(FX[name](**o), SOFT.get(name, .02))) * vol * {'cells': .55, 'heart': .75}.get(name, 1), at)
     fx[:n] += fx[n:2 * n]; fx = band(fx[:n], 55, 16000, .15) * (.45 + .55 * (g - g.min()) / (1 - g.min() + 1e-9))  # tails wrap to the start: the loop has no seam
     e = np.sqrt(np.convolve(fx ** 2, np.ones(4410) / 4410, 'same')); duck = 1 - .4 * np.clip(e / .2, 0, 1)
     lv = c.get('level', []); q = 10 ** (np.interp(t, [p[0] for p in lv], [p[1] for p in lv]) / 20) if lv else 1.; fx = fx * q; g = g * q  # level: [[second, dB], ...] from tone of the reference

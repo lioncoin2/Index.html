@@ -82,6 +82,7 @@ Copy the `eq` line of `cues/ear.json` (the middle balance of four references) in
 measure -> build -> put side by side -> name the difference -> fix -> write the rule -> use the rule next time
 ```
 - A new reference video: rebuild its hardest 3 s next to the original with `tools/pairs.sh`. Rebuilding teaches more than describing. `tools/score.py` then names the worst moments; repeat until the eye agrees and the numbers stop falling.
+- While drawing: `lab/tools/cmpt.sh` (same second, side by side, full size) and `lab/tools/region.py` (numbers of one box) after every change; three or four seconds per film are enough to steer.
 - Order for a rebuild: place and size of the whole picture (`tools/align.py`), then light, then silhouettes, then parts, then timing, then the automatic fit, then sound (`tools/tiles.py`, last `tools/fine.py`).
 - Every fault found twice becomes one line in `LESSONS.md`: symptom, cause, cure.
 - Every new shape or effect that passed the judge goes into `parts.js` or is listed in section 5.
