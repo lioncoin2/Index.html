@@ -14,6 +14,8 @@ Agents use much of the user's plan. Start only the roles below, and for a film u
 | 5b things | takhayyuli, only if store (`parts.py find`) and `OBJECTS.md` lack one | looked up (or compared, if it has no picture), cut to 3-5 signs, put together from pieces beside the studied frame, kept in `library/imagined.json` and `parts.json` | a stranger names it without a word, no certain error, 7 of 10 |
 | 5c plan | storyboarder | `film.json` with picture prompts and rigs | `parts.py check`, `film.py check`, `cast` and `motion` = PASS |
 | 5d laws | director | `tools/rules.py check F`: stills of all scenes against `RULES.md`, repairs | PASS |
+| 5e faces | face-drawer, if a face is larger than a fifteenth of the picture | own head and feeling per person (`engine/src/things/faces.tsx`) | eye-keeper: E1-E4 yes |
+| 5f eyes | eye-keeper (fresh, sees only pictures) | `rules.py look F` -> answers -> `rules.py eyes F answers.txt` | no scene falls |
 | 6 moving storyboard | director, then motion-director | `film.py render F draft.mp4 --draft`: whole film with boxes in place of pictures; `film.py motion F draft.mp4` | motion-director PASS, judge, then the user says yes |
 | 7 order | director | `film.py assets F` -> `ORDER.md`: pictures and voice text, one list | the user makes them |
 | 8 pictures and voice arrive | animator | `pics.py`, rigs fitted, `film.py voice` | every picture looked at |

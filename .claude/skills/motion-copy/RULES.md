@@ -35,7 +35,9 @@ Honest limit of the check: all eleven whole films pass, but of 196 short stretch
 | C8 rims only where the light falls | under 27 |
 | C9 neighbours differ in hue or light | over 44 of 100 joins |
 
-## E Eyes (one "no" = repair; the machine cannot see these)
+## E Eyes (the machine cannot see these; keeper: `agents/eye-keeper.md`)
+`rules.py look FILM` puts out one picture of every scene, a fresh `eye-keeper` answers, `rules.py eyes FILM answers.txt` stores it. A scene falls with a `no` in E1 or with two other `no`. The keeper never repairs. Faces are drawn by `face-drawer`.
+Test of the keeper (28 mixed pictures, blind, `rules.py measure_eyes`): it refused 0 of 14 studied pictures and 8 of 14 of ours. It said no to E1 for 0 of 5 studied faces and 3 of 5 of ours, to E2 for 0 of 10 and 7 of 10. E4 does not tell the two apart (.20 and .23): one no there weighs little. One keeper, one round: test again when the brief changes.
 1. Does each person have a head, face and feeling of their own? (faces 25-38 of 100: our weakest point)
 2. Do outlines swell and taper, or are they ruler and circle? No seams at the joints.
 3. Is each shadow drawn after its own form, on the side away from the light? No equal strip on everything.
@@ -61,6 +63,6 @@ J4 Never the channel's characters, faces, logo, music or sentences.
 
 ## How they work
 1. Learn: `rules.py learned` must be clean, then `rules.py learn` sets the limits anew.
-2. Plan: P-laws. 3. Stills: `rules.py check FILM` names the broken law, the worst scenes and the repair. 4. Repair, check again. 5. Blind judge, `rules.py judge`. 6. `film.py render` refuses the last render until all this is kept; `--draft` is always free.
+2. Plan: P-laws. 3. Stills: `rules.py check FILM` names the broken law, the worst scenes and the repair. 4. Repair, check again. 5. `eye-keeper` on every scene; faces that fall go to `face-drawer`, the rest to the one who drew them. 6. Blind judge, `rules.py judge`. 7. `film.py render` refuses the last render until all this is kept; `--draft` is always free.
 An exception stands in the scene with its reason: `"law":{"C2":"the flag of the enemy fills the picture"}`.
 **What the laws cannot do:** a film can keep every C-law and still be drawn badly. They stop known faults; E and J decide about beauty.

@@ -2,6 +2,9 @@
 rules.py learn                 limits from library/cards (after every new film), and the proof: how many stretches of the studied films keep them
 rules.py learned [rN ..]       L-laws: is everything stored of every studied film?
 rules.py check FILM_DIR        P-laws from film.json, C-laws from one still of every scene; writes FILM_DIR/laws.json; ends with an error when a law is broken
+rules.py look FILM_DIR         puts one picture of every scene, named by the scene, in FILM_DIR/eyes for the eye-keeper (after check)
+rules.py eyes FILM_DIR ANSWERS.txt   E-laws: stores the lines of the eye-keeper; a scene falls with a no in E1 or two other no
+rules.py measure_eyes KEY.json ANSWERS.txt   how well the keeper tells studied pictures from ours (test of the agent)
 rules.py judge FILM_DIR LIKENESS "main fault"   writes down what the blind judge gave (J-law)
 rules.py user FILM_DIR "words of the user"      the user wants the film although a J-law is not met; only after they said so
 An exception for one scene: "law":{"C2":"reason"} in the scene. film.py render (not --draft) refuses a film whose laws are not kept."""
@@ -56,10 +59,31 @@ def plan(F,d):
     return E
 def job(f):
     import cv2,cards; cv2.setNumThreads(1); I=cv2.imread(f); return f,feat(cards.card(cv2.resize(I,(1280,720) if I.shape[1]>=I.shape[0] else (720,1280),interpolation=cv2.INTER_AREA)))
+def answers(f):
+    import re
+    A={}
+    for z in open(f):
+        m=re.match(r'\W*([\w-]+)\W*\|',z); q=dict(re.findall(r'(E[1-6])\s*=\s*(yes|no|na)\b',z,re.I))
+        if m and len(q)==6: A[m.group(1)]=(q:={k:v.lower() for k,v in q.items()},z.split('|')[-1].strip())
+    return A
+falls=lambda q:q['E1']=='no' or sum(q[k]=='no' for k in('E2','E3','E4','E5','E6'))>1
+def eyes(d,f):
+    F=json.load(open(d+'/film.json')); A=answers(f); ids=[s['id'] for s in F['scenes']]; miss=[i for i in ids if i not in A]
+    if miss: sys.exit(f'no answer for {miss}')
+    ex={s['id']:s.get('law') or {} for s in F['scenes']}; bad=[]
+    for i in ids:
+        q={k:('na' if k in ex[i] else v) for k,v in A[i][0].items()}
+        if falls(q): bad.append(i); print('FALLS',i,' '.join(k for k in q if q[k]=='no'),'|',A[i][1])
+    L=d+'/laws.json'; J=json.load(open(L)) if os.path.exists(L) else {}; J['eyes']=dict(film=stamp(d),fall=bad); json.dump(J,open(L,'w'),ensure_ascii=False,indent=1); print(f'{len(bad)} of {len(ids)} scenes fall:','PASS' if not bad else 'FAIL'); return not bad
+def measure_eyes(k,f):
+    K=json.load(open(k)); K=K.get('key',K); A=answers(f); G={'studied':[A[n][0] for n in K if n in A and K[n][0]!='ours'],'ours':[A[n][0] for n in K if n in A and K[n][0]=='ours']}; print(f"{len(A)} answers for {len(K)} pictures"); print(f"{'':14}{'studied':>9}{'ours':>9}   share of no, na left out")
+    for e in('E1','E2','E3','E4','E5','E6'): print(f'{e:14}'+''.join(f"{np.mean([q[e]=='no' for q in L if q[e]!='na'] or [np.nan]):9.2f}" for L in G.values()),'  of',[sum(q[e]!='na' for q in L) for L in G.values()])
+    print(f"{'falls':14}"+''.join(f'{np.mean([falls(q) for q in L]):9.2f}' for L in G.values()))
 stamp=lambda d:hashlib.sha1(open(d+'/film.json','rb').read()).hexdigest()[:12]
 def check(d):
     from multiprocessing import Pool
     F=json.load(open(d+'/film.json')); E=plan(F,d); T=json.load(open(G)); py=sys.executable; tm=json.loads(sp.run([py,S+'/tools/film.py','times',d],capture_output=True,text=True,check=True).stdout.strip().splitlines()[-1])
+    [os.remove(f) for f in glob.glob(d+'/.work/s*.jpg')]
     if len(tm)>24: tm=[tm[round(i*(len(tm)-1)/23)] for i in range(24)]
     ts=[round(s['from']+(s['to']-s['from'])*.6,2) for s in tm]; r=sp.run([py,S+'/tools/film.py','still',d,d+'/.laws.jpg']+[str(t) for t in ts],env=dict(os.environ,SHARP='1',MUTE='1'),capture_output=True,text=True)
     if r.returncode: sys.exit('no stills: '+(r.stdout+r.stderr)[-600:])
@@ -71,7 +95,7 @@ def check(d):
         if bad: w=sorted(zip(A,tm),key=lambda x:x[0][k],reverse=v>hi)[:6]; print('       worst:',' '.join(f"{s['id']}={x[k]:.2f}" for x,s in w),'->',how); 
     v=change(A); bad=v<T['change'][0]; n+=bad; out['C9']=round(v,2); print(f"{'C9':5}{'neighbours differ in hue or light':32}{v:6.2f}  {T['change'][0]} - 1  {'BROKEN' if bad else 'kept'}")
     [print('BROKEN',e) for e in E]; ok=not E and n<=T['allowed']; J={}
-    if os.path.exists(d+'/laws.json'): J={k:v for k,v in json.load(open(d+'/laws.json')).items() if k in('judge','user')}
+    if os.path.exists(d+'/laws.json'): J={k:v for k,v in json.load(open(d+'/laws.json')).items() if k in('judge','user','eyes')}
     json.dump(dict(film=stamp(d),numbers=out,broken=n,plan=E,ok=ok,**J),open(d+'/laws.json','w'),ensure_ascii=False,indent=1); print(f"{n} colour and form laws broken ({T['allowed']} allowed: no studied film breaks more), {len(E)} plan laws broken:",'PASS' if ok else 'FAIL'); return ok
 def gate(d):
     """called by film.py before the last render: list of what is missing"""
@@ -82,6 +106,9 @@ def gate(d):
     J=json.load(open(f)); E=[]
     if J.get('film')!=stamp(d): E.append('film.json was changed after the laws were checked: rules.py check FILM')
     elif not J['ok']: E.append(f"{J['broken']} colour and form laws and {len(J['plan'])} plan laws are broken: rules.py check FILM")
+    e=J.get('eyes')
+    if not e or e['film']!=stamp(d): E.append('E the eye-keeper has not seen this state of the film: rules.py look, eye-keeper, rules.py eyes')
+    elif e['fall']: E.append('E scenes the eye-keeper refused: '+' '.join(e['fall']))
     j=J.get('judge')
     if not j: E.append('J1 no blind judge has seen it: exam.py mix, hand-judge, then rules.py judge')
     elif j['likeness']<GOAL and not J.get('user'): E.append(f"J2 the blind judge gave {j['likeness']}, {GOAL} is the goal ({j['fault']}): repair, or show the user the number and write down their yes with rules.py user")
@@ -92,5 +119,13 @@ if __name__=='__main__':
     if a[0]=='learn': learn()
     elif a[0]=='learned': sys.exit(1 if learned(a[1:]) else 0)
     elif a[0]=='check': sys.exit(0 if check(a[1].rstrip('/')) else 1)
+    elif a[0]=='eyes': sys.exit(0 if eyes(a[1].rstrip('/'),a[2]) else 1)
+    elif a[0]=='measure_eyes': measure_eyes(a[1],a[2])
+    elif a[0]=='look':
+        import shutil; d=a[1].rstrip('/'); L=d+'/laws.json'
+        if not os.path.exists(L) or json.load(open(L)).get('film')!=stamp(d): sys.exit('the film was changed: rules.py check FILM first')
+        shutil.rmtree(d+'/eyes',ignore_errors=True); os.makedirs(d+'/eyes'); tm=json.loads(sp.run([sys.executable,S+'/tools/film.py','times',d],capture_output=True,text=True,check=True).stdout.strip().splitlines()[-1]); ts={s['id']:round(s['from']+(s['to']-s['from'])*.6,2) for s in tm}; need=[t for t in ts.values() if not os.path.exists(f'{d}/.work/s{t}.jpg')]
+        if need: sp.run([sys.executable,S+'/tools/film.py','still',d,d+'/.e.jpg']+[str(t) for t in need],env=dict(os.environ,SHARP='1',MUTE='1'),check=True,capture_output=True); os.remove(d+'/.e.jpg')
+        [shutil.copy(f'{d}/.work/s{t}.jpg',f'{d}/eyes/{i}.jpg') for i,t in ts.items()]; print(len(ts),'pictures in',d+'/eyes')
     elif a[0] in('judge','user'):
         f=a[1].rstrip('/')+'/laws.json'; J=json.load(open(f)) if os.path.exists(f) else {}; J[a[0]]=dict(likeness=float(a[2]),fault=a[3]) if a[0]=='judge' else a[2]; J.pop('user',None) if a[0]=='judge' else None; json.dump(J,open(f,'w'),ensure_ascii=False,indent=1); print('written')
