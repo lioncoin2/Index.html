@@ -310,3 +310,7 @@ The user: the toe is not a human foot, the film does not show how and why it hap
 | deforming the outline drags bone and fat along | displacement reaches too deep | let it fade out between the full radius and half of it |
 | cut face looks dull beside the rest | a flat plane facing the lens gets little key light | brighten the material (about 1.85 times), do not add light |
 | the outside after the cut hides the wound | camera level with the front, the swelling covers it | come back out from the same side but 20 degrees higher, a little farther away |
+| the first shot and the cut face show two different nails | the cut was drawn for the outside only | compute the cut face from the outside shape at the cut plane: a slanted edge outside is a missing side inside, and growth moves it sideways |
+| the turn looks like a swap of shape | six quiet seconds, then everything in 0.1 s | spread the approach over the whole time before, let the stab be small, go on slowly after it |
+| liquid looks like a stone or a worm | one solid that is moved | many small balls of different size: a heap where it forms, a thin row on the way, a flat heap where it comes out |
+| the viewer loses the place at the cut | the body is suddenly open | take the front off like a slice in the first half second of the inside view |
