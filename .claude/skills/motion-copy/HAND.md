@@ -52,6 +52,8 @@ The light is an actor too: when the story turns, move it, change its colour (gre
 - **"Put more marks on it" makes a new give-away.** Told to put 8-15 marks on each big form, the drawer strewed equal short dashes; both judges named them. A mark is a fold, vein, seam, rivet or drop, gathered at joints and folds, in three lengths. Richness comes from soft light and overlapping volumes first.
 - A rule for eyes ("lid, brow, second glint") gives one eye to all. Each face its own.
 - The exam shows x 20-1260, y 20-580 of the picture: head and event lie inside.
+- One drawer reuses his own crack, gull, window, eye and boat without noticing, and one ground colour (violet). Give each file a list: ground hues shared out beforehand (a third yellow, orange, teal, mint, rust or near-black), small parts drawn anew per scene.
+- A creature put in quickly costs more than an empty scene: head, neck, back and feet are checked at double size before anything else.
 - Exam: `--ref` only wide films; `--skip=r5hd:290-386,r7:0-9,r7:280-371,r7:755-840,r6:1242-1304` (start marks, adverts, shop). Look at the studied half before the judge gets it. Rows above the clean exam may hold such pictures; do not compare across.
 
 ## Gate
@@ -86,6 +88,7 @@ The light is an actor too: when the story turns, move it, change its colour (gre
 | same exam: forces and organs | 43 | 58 | 45 | 35 | 15 | 45 | 42 | 22 of 22 |
 | same exam: animals, second round. Faults named by all four: light touches nothing; forms over 200 px carry no marks; one stage (pale disc, gradient, hero in the middle); pegs instead of people, blank stares; open joins. Answer: `engine/src/things/light.tsx` | 40 | 45 | 48 | 30 | 35 | 38 | 42 | 24 of 24 |
 | same exam: animals, third round (places with a story, light from a lamp, fire, flower; disc in 3 of 18); two judges; faults: side-on cut-outs with plank legs, one eye for all, even thin rim along the back though the fire is below, short blunt dashes strewn as filler | 46, 47 | 48 | 58 | 48 | 32 | 46 | 54 | 24 of 24, twice |
+| same exam: forces and organs, third round (creatures and people put in); two judges, both had seen the old record in `RULES.md`; faults: creatures misbuilt (square snout, torn cat back, seal like a ball on a tube), equal edge strip, blank dust and splash, the same crack, gull, window and boat again, violet ground nearly everywhere | 49, 49 | 50 | 58 | 42 | 38 | 52 | 52 | 24 of 24, twice |
 
 **Movement exam** (since `strips`: ten frames of 2 s in one picture, 10 studied and 8 of ours mixed; small pictures, so not to be compared with the rows above)
 | faces, state | drawing | movement | found |
