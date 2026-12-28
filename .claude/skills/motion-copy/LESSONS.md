@@ -92,6 +92,11 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md`; change them there. R
 7. Text that nobody has to read is made of small bars in two colours that change 7-9 times a second. With 2-3 changes the whole picture looked dead (movement .24 of the studied film; .7 after the change).
 8. A list being worked off: ticks come .7-1.2 s apart, in mixed order, the line of text slides out to the right as the circle turns green. It is never finished: three stay open.
 
+## common
+1. A key goes INTO the lock: cut it off at the keyhole and turn it, never lay it over the plate.
+2. Dark blurred shapes in the corners give a first plane, but the same four corners in every scene are seen as a pattern: other corners, sizes and softness for every scene.
+3. A hand that holds a flat thing: four fingers come round the far edge, the palm lies behind, only the thumb is in front.
+
 ## crowd
 1. A thought is read, not seen: the picture holds still for 12 s, only letters come (13-14 a second). The woven ground lies at half strength and moves a third as fast as in busy scenes, else it steals the reading.
 2. Growing upwards = camera and lines rise together; platforms with small ones and labyrinths are carried by the lines, each arrives .4-.6 s after the line that holds it.
@@ -126,6 +131,13 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md`; change them there. R
 10. A blind judge gave these places 62, the old copies 47. First fault again: lobes of one size. `uneven` now cuts an edge into big, small and tiny lobes, and `Bank` and `CloudWall` carry hooks of light inside.
 11. Lightning: ruler lines with elbows look cheap. Each piece gets two small kinks, the trunk swells, ends curl, a fork stays on its side so that nothing crosses.
 12. Every source paints its neighbours: a glow over the clouds while the bolt burns, pools under the lamps, the shadow of the house on the hill.
+
+## doers
+1. A movement is a list of poses in time (`poseAt`): wind up slow, hit within .2 s, follow through, settle. Same list, other build and head = another person.
+2. An arm or a leg is ONE outline that bends at the joint; the sleeve is a part of the same outline, 3 px wider. Two rods with a round joint look like a paper doll, and the judge names it first.
+3. Five skulls, seven kinds of hair, four builds, four kinds of shirt: never two people with the same three in one picture.
+4. The rim of light fades where the form turns away and the far side carries one hard-edged shadow shape: `RimLit` does both by itself. An even rim round everything is a sticker.
+5. A tool lies in the line of the forearm; a stick stays upright whatever the arm does: `hold` may be a function of the angle of the forearm.
 
 ## dry-tap
 1. One comparison carries 80 s if every later picture has a place in it: paid in, taken out, what is left. Name it only after it was seen.
@@ -167,6 +179,15 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md`; change them there. R
 9. Thought becomes readable in three steps in the same two boxes: signs (2.8 s still), a roll of .7 s, code (3 s), then boxes jump into speech bubbles. The eye goes to the second box first, then up to the first, body tilts 13 and -20 degrees.
 10. A tall thing gets a master: camera falls back .65 in 7 s without a stop, at 3.1 the judge fades in behind the rays, looks right, left, then at us.
 11. Thirty-three rewards: flags run left to right .12 s apart, row by row; the big light opens before the first row is finished, so number and light grow together.
+
+## found
+1. A list of what is missing is made with the eyes on the sheets of all shots, not from the notes of the shots: galaxies, a family, the womb, a walking person and a place to eat stood in the films but in no list.
+2. Light first: `RimLit` gives any outline a rim on the side of the light and lets it fall into shade; `GlowPool` is light without an edge. Every new thing is drawn with them. The batches before had one flat tone and one hard darker patch and the judge found them at once (52).
+3. Heaps of cloud round a light: draw the ones near the light first and the outer ones over them, else their lit rims are covered.
+4. A pool of light is a gradient that ends at nothing; a blurred ellipse shows its edge.
+5. A storm between two flashes is not black: keep .4 of the glow, only the bolt goes out.
+6. The knee of a walker bends most while the leg swings forward, the body is highest when the legs pass; for a run the lean goes from 5 to 18 degrees and the arms fold to a right angle.
+7. A stem of strokes and dust makes a star wheel; strokes alone look like a neon tube.
 
 ## germs
 1. The recipe carried the richness; what was new and quickly put together (first p3: plain background, few cells) was poor at once. Its planes came back with the `tissue` of another scene.

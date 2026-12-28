@@ -32,19 +32,19 @@
     "EyeNear"
    ],
    "eye cut open": [
-    "~"
+    "EyeCut"
    ],
    "ear cut open": [
-    "~"
+    "EarCut"
    ],
    "skin and hair cut": [
-    "~"
+    "SkinCut"
    ],
    "tooth": [
-    "~"
+    "ToothCut"
    ],
    "blood vessel with red cells": [
-    "~"
+    "BloodRun"
    ],
    "nerve end": [
     "NerveCup",
@@ -81,10 +81,10 @@
     "BallLattice"
    ],
    "one atom with its shells": [
-    "~"
+    "AtomShells"
    ],
    "wound and scar": [
-    "~"
+    "SkinCut"
    ]
   },
   "animals": {
@@ -169,13 +169,25 @@
    "space suit": [
     "SuitHead"
    ],
-   "runs, whole body from the side": [],
-   "swims": [],
-   "fights or plays sport": [],
-   "works with the hands on a site": [],
+   "runs, whole body from the side": [
+    "SideWalker"
+   ],
+   "swims": [
+    "PoseOne"
+   ],
+   "fights or plays sport": [
+    "PoseOne"
+   ],
+   "works with the hands on a site": [
+    "PoseOne"
+   ],
    "child at school": [],
-   "old person": [],
-   "family at a table": [],
+   "old person": [
+    "HeadOne"
+   ],
+   "family at a table": [
+    "FrontOne"
+   ],
    "hand that holds and points": [
     "OpenPalm",
     "GloveHold"
@@ -270,20 +282,20 @@
     "liftoff"
    ],
    "space station and satellite": [
-    "~"
+    "SpaceHouse"
    ],
    "rover on another planet": [],
    "moon near": [
-    "~"
+    "MoonNear"
    ],
    "sun near, with flames": [
     "sunstorm"
    ],
    "whole system of planets": [
-    "~"
+    "SunFamily"
    ],
    "galaxy": [
-    "twinholes!"
+    "StarWheel"
    ]
   },
   "town": {
@@ -331,19 +343,21 @@
     "RoadCar"
    ],
    "bridge": [
-    "~"
+    "HungBridge"
    ],
    "school room": [],
-   "market or shop": [],
+   "market or shop": [
+    "BurgerCounter"
+   ],
    "kitchen": [],
    "airport": [],
    "harbour": [],
    "farm with animals": [],
    "court": [
-    "~"
+    "LawHammer"
    ],
    "prison": [
-    "~"
+    "cellbars"
    ],
    "castle, old town": [],
    "temple of the ancients": [],
@@ -385,10 +399,10 @@
    "helicopter": [],
    "bicycle and motor cycle": [],
    "rocket weapon": [
-    "~"
+    "WarRocket"
    ],
    "drone": [
-    "~"
+    "FourBlade"
    ]
   },
   "machines": {
@@ -412,23 +426,23 @@
     "BlockShaft"
    ],
    "telephone in a hand": [
-    "~"
+    "HandPhone"
    ],
    "television": [
-    "~"
+    "BoxTV"
    ],
    "clock": [
-    "~"
+    "WallClock"
    ],
    "gears that turn": [
-    "~"
+    "CogWheel"
    ],
    "battery, solar field, wind wheel": [
-    "~"
+    "PowerCell"
    ],
    "oil pump": [],
    "camera": [
-    "~"
+    "FilmCam"
    ],
    "robot that walks": []
   },
@@ -452,7 +466,9 @@
    "bread": [
     "priceweight"
    ],
-   "meat and vegetables near": [],
+   "meat and vegetables near": [
+    "StackBread"
+   ],
    "shop shelf": [
     "priceweight"
    ],
@@ -460,7 +476,7 @@
     "LoopGraph"
    ],
    "bank and safe": [
-    "~"
+    "SteelSafe"
    ],
    "price tag": [
     "PillJar"
@@ -501,13 +517,13 @@
     "priceweight"
    ],
    "book that opens": [
-    "~"
+    "OpenBook"
    ],
    "key": [
-    "~"
+    "OldKey"
    ],
    "magnet": [
-    "~"
+    "PullMagnet"
    ],
    "bomb and mushroom cloud": [
     "PuffBlast"
@@ -517,7 +533,7 @@
     "flagline"
    ],
    "chess": [
-    "~"
+    "ChessMan"
    ]
   }
  }

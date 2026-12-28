@@ -1,7 +1,7 @@
 /** Things of the opinion film (R5): two lines that keep crossing, a dark swamp that swallows a place, fog with square pixels, a floor under a shaft of light. Learned from R5 (M for the times and paths), own designs. */
 import React from 'react';
 import {tone,mix,R,go,smooth,blob} from './kit';
-import {Clinic,Shrub} from './places';
+import {Clinic,Shrub} from './rooms';
 const cl=(v:number,a=0,b=1)=>Math.max(a,Math.min(b,v));
 const keyed=(K:number[][],t:number)=>{if(t<=K[0][0])return K[0][1];for(let i=0;i<K.length-1;i++)if(t<K[i+1][0])return K[i][1]+(K[i+1][1]-K[i][1])*(t-K[i][0])/(K[i+1][0]-K[i][0]);return K[K.length-1][1]};
 const bz=(a:number,b:number,s:number)=>3*(1-s)*(1-s)*s*a+3*(1-s)*s*s*b+s*s*s;

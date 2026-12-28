@@ -1,0 +1,563 @@
+{
+ "title": "Common things",
+ "exam": true,
+ "lines": [],
+ "pictures": {},
+ "rigs": {},
+ "scenes": [
+  {
+   "id": "s01",
+   "lines": [],
+   "sec": 3,
+   "world": "thought-violet",
+   "why": "how light becomes a picture",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "eyecut",
+     "id": "eyecut",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s02",
+   "lines": [],
+   "sec": 3,
+   "world": "white-ice",
+   "why": "a hole starts small",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "toothcut",
+     "id": "toothcut",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s03",
+   "lines": [],
+   "sec": 3,
+   "world": "data-red",
+   "why": "the way gets narrow",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "bloodrun",
+     "id": "bloodrun",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s04",
+   "lines": [],
+   "sec": 3,
+   "world": "thought-violet",
+   "why": "the smallest house",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "atomshells",
+     "id": "atomshells",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s05",
+   "lines": [],
+   "sec": 3,
+   "world": "space",
+   "why": "the near neighbour",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "moonnear",
+     "id": "moonnear",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s06",
+   "lines": [],
+   "sec": 3,
+   "world": "space",
+   "why": "eight on their ways",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "sunfamily",
+     "id": "sunfamily",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s07",
+   "lines": [],
+   "sec": 3,
+   "world": "space",
+   "why": "somebody watches from above",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "skywatcher",
+     "id": "skywatcher",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s08",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "over the water at dusk",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "hungbridge",
+     "id": "hungbridge",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s09",
+   "lines": [],
+   "sec": 3,
+   "world": "teal-surface",
+   "why": "time runs",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "clockwall",
+     "id": "clockwall",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s10",
+   "lines": [],
+   "sec": 3,
+   "world": "thought-violet",
+   "why": "one turns the next",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "cogtrain",
+     "id": "cogtrain",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s11",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "one more swipe",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "handphone",
+     "id": "handphone",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s12",
+   "lines": [],
+   "sec": 3,
+   "world": "lime-page",
+   "why": "wind and sun fill it",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "greenpower",
+     "id": "greenpower",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s13",
+   "lines": [],
+   "sec": 3,
+   "world": "thought-violet",
+   "why": "a page turns",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "openbook",
+     "id": "openbook",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s14",
+   "lines": [],
+   "sec": 3,
+   "world": "day-violet",
+   "why": "it fits",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "keylock",
+     "id": "keylock",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s15",
+   "lines": [],
+   "sec": 3,
+   "world": "indigo",
+   "why": "nothing stays where it is",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "magnetpull",
+     "id": "magnetpull",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s16",
+   "lines": [],
+   "sec": 3,
+   "world": "teal-surface",
+   "why": "what is behind the door",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "steelsafe",
+     "id": "steelsafe",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s17",
+   "lines": [],
+   "sec": 3,
+   "world": "thought-violet",
+   "why": "the picture breaks off",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "boxtv",
+     "id": "boxtv",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s18",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "we are on air",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "filmcam",
+     "id": "filmcam",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s19",
+   "lines": [],
+   "sec": 3,
+   "world": "day-violet",
+   "why": "the eye over the town",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "fourblade",
+     "id": "fourblade",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s20",
+   "lines": [],
+   "sec": 3,
+   "world": "lime-page",
+   "why": "a cut closes by itself",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "skincut",
+     "id": "skincut",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s21",
+   "lines": [],
+   "sec": 3,
+   "world": "day-violet",
+   "why": "air becomes a sound",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "earcut",
+     "id": "earcut",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s22",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "one jump ends it",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "chessfight",
+     "id": "chessfight",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s23",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "the word of the law",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "lawhammer",
+     "id": "lawhammer",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s24",
+   "lines": [],
+   "sec": 3,
+   "world": "indigo",
+   "why": "the door falls shut",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "cellbars",
+     "id": "cellbars",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s25",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "it cannot be called back",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "warrocket",
+     "id": "warrocket",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  }
+ ],
+ "start": 0,
+ "w": 1920,
+ "h": 1080,
+ "lang": "en"
+}

@@ -49,6 +49,7 @@ Shots: half of all between 2.2 and 7 s, middle 4.1 (570 shots; the length by kin
 | Rules | this page, `LOOK.md`, `SCRIPT.md`, `MOVES.md`, `SOUND.md` | taste changes with every session |
 | Recipes that can be copied | `library/recipes.json`, `example/*/film.json` | every scene starts from nothing and gets poor |
 | A store of pieces beside their shots | `engine/src/things/parts.tsx`, `library/parts.json`, `tools/parts.py missing` | a new subject falls out of the style |
+| Light on every form | `RimLit`, `GlowPool` in `engine/src/things/found.tsx` | flat stickers on a gradient, the judge finds them at once |
 | A kit of things | `engine/src/things/`, `OBJECTS.md` | pictures of ten styles in one film |
 | Measured movement | `library/tracks/`, `library/bodies.json` | things slide like paper |
 | One cast | the film's `cast.json` | the hero changes his face |

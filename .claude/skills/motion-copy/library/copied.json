@@ -894,6 +894,14 @@
   "r7": [
    {
     "shots": [
+     1,
+     1
+    ],
+    "scene": "found/s09",
+    "weak": "ship does not cross"
+   },
+   {
+    "shots": [
      2,
      2
     ],
@@ -915,6 +923,14 @@
     ],
     "scene": "depths/s05",
     "weak": "room and door without the two figures"
+   },
+   {
+    "shots": [
+     7,
+     7
+    ],
+    "scene": "found/s10",
+    "weak": "line grows faster"
    },
    {
     "shots": [
@@ -979,6 +995,14 @@
     ],
     "scene": "depths/s07",
     "weak": "the fall of the camera missing"
+   },
+   {
+    "shots": [
+     45,
+     45
+    ],
+    "scene": "found/s11",
+    "weak": "only the lower half"
    },
    {
     "shots": [
@@ -1067,6 +1091,14 @@
     ],
     "scene": "depths/s02",
     "weak": "first half only; loops at the loose ends missing"
+   },
+   {
+    "shots": [
+     86,
+     86
+    ],
+    "scene": "found/s12",
+    "weak": "no names"
    },
    {
     "shots": [
@@ -1173,6 +1205,14 @@
     ],
     "scene": "living/s02",
     "weak": ""
+   },
+   {
+    "shots": [
+     35,
+     35
+    ],
+    "scene": "found/s22",
+    "weak": "left half; right half is s23"
    }
   ],
   "r2": [
@@ -1226,6 +1266,14 @@
    },
    {
     "shots": [
+     13,
+     13
+    ],
+    "scene": "found/s16",
+    "weak": ""
+   },
+   {
+    "shots": [
      17,
      17
     ],
@@ -1239,6 +1287,22 @@
     ],
     "scene": "living/s11",
     "weak": "beetle missing"
+   },
+   {
+    "shots": [
+     22,
+     22
+    ],
+    "scene": "found/s07",
+    "weak": "own ape, camera stands"
+   },
+   {
+    "shots": [
+     23,
+     23
+    ],
+    "scene": "found/s06",
+    "weak": "only the family, not the way to it"
    },
    {
     "shots": [
@@ -1289,6 +1353,14 @@
     ],
     "scene": "everyday/s19",
     "weak": "upright picture made wide"
+   },
+   {
+    "shots": [
+     21,
+     21
+    ],
+    "scene": "found/s17",
+    "weak": "no person in the suit"
    }
   ],
   "r8": [
@@ -1318,6 +1390,14 @@
    },
    {
     "shots": [
+     15,
+     15
+    ],
+    "scene": "found/s25",
+    "weak": "no fall over the stone"
+   },
+   {
+    "shots": [
      17,
      17
     ],
@@ -1336,6 +1416,14 @@
    },
    {
     "shots": [
+     8,
+     8
+    ],
+    "scene": "found/s02",
+    "weak": ""
+   },
+   {
+    "shots": [
      9,
      9
     ],
@@ -1349,6 +1437,22 @@
     ],
     "scene": "living/s13",
     "weak": "flyers smaller"
+   },
+   {
+    "shots": [
+     11,
+     11
+    ],
+    "scene": "found/s01",
+    "weak": "arms too even"
+   },
+   {
+    "shots": [
+     12,
+     12
+    ],
+    "scene": "found/s03",
+    "weak": "only one of the nine pictures"
    },
    {
     "shots": [
@@ -1464,6 +1568,14 @@
    },
    {
     "shots": [
+     53,
+     53
+    ],
+    "scene": "found/s08",
+    "weak": ""
+   },
+   {
+    "shots": [
      55,
      55
     ],
@@ -1509,6 +1621,14 @@
     ],
     "scene": "systems/s21",
     "weak": "words as dashes"
+   },
+   {
+    "shots": [
+     79,
+     79
+    ],
+    "scene": "found/s27",
+    "weak": "own birds, no screen"
    }
   ],
   "r11": [
@@ -1527,6 +1647,14 @@
     ],
     "scene": "places/s18",
     "weak": "upright picture made wide"
+   },
+   {
+    "shots": [
+     2,
+     2
+    ],
+    "scene": "found/s19",
+    "weak": ""
    },
    {
     "shots": [
@@ -1594,6 +1722,14 @@
    },
    {
     "shots": [
+     15,
+     15
+    ],
+    "scene": "found/s20",
+    "weak": ""
+   },
+   {
+    "shots": [
      18,
      18
     ],
@@ -1618,6 +1754,14 @@
    }
   ],
   "r4": [
+   {
+    "shots": [
+     3,
+     3
+    ],
+    "scene": "found/s21",
+    "weak": "only the dishes"
+   },
    {
     "shots": [
      8,
@@ -1712,6 +1856,30 @@
   "r9": [
    {
     "shots": [
+     4,
+     4
+    ],
+    "scene": "found/s14",
+    "weak": "no lens"
+   },
+   {
+    "shots": [
+     7,
+     7
+    ],
+    "scene": "found/s13",
+    "weak": "no bar"
+   },
+   {
+    "shots": [
+     10,
+     10
+    ],
+    "scene": "found/s15",
+    "weak": ""
+   },
+   {
+    "shots": [
      16,
      16
     ],
@@ -1725,6 +1893,14 @@
     ],
     "scene": "places/s20",
     "weak": "upright picture made wide"
+   },
+   {
+    "shots": [
+     19,
+     19
+    ],
+    "scene": "found/s24",
+    "weak": "no person on the cloud"
    }
   ]
  }

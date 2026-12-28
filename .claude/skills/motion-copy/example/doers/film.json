@@ -1,0 +1,181 @@
+{
+ "title": "People who do something",
+ "exam": true,
+ "lines": [],
+ "pictures": {},
+ "rigs": {},
+ "scenes": [
+  {
+   "id": "s01",
+   "lines": [],
+   "sec": 3,
+   "world": "lime-page",
+   "why": "one kick",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "ballkick",
+     "id": "ballkick",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r8",
+     "shot": 15
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "lines": [],
+   "sec": 3,
+   "world": "teal-surface",
+   "why": "on and on",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "swimsea",
+     "id": "swimsea",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r8",
+     "shot": 18
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "lines": [],
+   "sec": 3,
+   "world": "thought-violet",
+   "why": "that one hit",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "boxring",
+     "id": "boxring",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r8",
+     "shot": 15
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "nail by nail",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "hammersite",
+     "id": "hammersite",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r8",
+     "shot": 15
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "every day the same way",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "oldbench",
+     "id": "oldbench",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r8",
+     "shot": 15
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "lines": [],
+   "sec": 3,
+   "world": "thought-violet",
+   "why": "all of them",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "dancefloor",
+     "id": "dancefloor",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r8",
+     "shot": 7
+    }
+   ]
+  }
+ ],
+ "start": 0,
+ "w": 1920,
+ "h": 1080,
+ "lang": "en"
+}

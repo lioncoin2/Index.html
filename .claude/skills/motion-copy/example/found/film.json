@@ -1,0 +1,769 @@
+{
+ "title": "Found again",
+ "exam": true,
+ "lines": [],
+ "pictures": {},
+ "rigs": {},
+ "scenes": [
+  {
+   "id": "s01",
+   "lines": [],
+   "sec": 3,
+   "world": "space",
+   "why": "every wheel is a crowd",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "galaxies",
+     "id": "galaxies",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r5",
+     "shot": 11
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "lines": [],
+   "sec": 3,
+   "world": "space",
+   "why": "it hits the middle",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "cloudburst",
+     "id": "cloudburst",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r5",
+     "shot": 8
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "many live on one hill",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "hottown",
+     "id": "hottown",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r5",
+     "shot": 12
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "somebody listens",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "golddish",
+     "id": "golddish",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r5",
+     "shot": 49
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "lines": [],
+   "sec": 3,
+   "world": "space",
+   "why": "a house without ground",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "spacehouse",
+     "id": "spacehouse",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r5",
+     "shot": 49
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "lines": [],
+   "sec": 3,
+   "world": "teal-surface",
+   "why": "three belong together",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "famthree",
+     "id": "famthree",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r2",
+     "shot": 23
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "lines": [],
+   "sec": 3,
+   "world": "indigo",
+   "why": "it has seen us",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "pondnight",
+     "id": "pondnight",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r2",
+     "shot": 22
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "lunch as always",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "eatplace",
+     "id": "eatplace",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r5",
+     "shot": 53
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "lines": [],
+   "sec": 3,
+   "world": "space",
+   "why": "the ring is made of stones",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "stonesea",
+     "id": "stonesea",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r7",
+     "shot": 1
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "lines": [],
+   "sec": 3,
+   "world": "day-violet",
+   "why": "how small the ship is",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "stormeye",
+     "id": "stormeye",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r7",
+     "shot": 7
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "lines": [],
+   "sec": 3,
+   "world": "lime-page",
+   "why": "the sound runs over the hills",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "rayhills",
+     "id": "rayhills",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r7",
+     "shot": 45
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "lines": [],
+   "sec": 3,
+   "world": "space",
+   "why": "what lies in what",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "ballshells",
+     "id": "ballshells",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r7",
+     "shot": 86
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "lines": [],
+   "sec": 3,
+   "world": "data-red",
+   "why": "the wall grows",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "wombnear",
+     "id": "wombnear",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r9",
+     "shot": 7
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "lines": [],
+   "sec": 3,
+   "world": "thought-violet",
+   "why": "the organ and its lining",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "wombwhole",
+     "id": "wombwhole",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r9",
+     "shot": 4
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "only one stays awake",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "eggfield",
+     "id": "eggfield",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r9",
+     "shot": 10
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "lines": [],
+   "sec": 3,
+   "world": "thought-violet",
+   "why": "three stops on one string",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "stringroad",
+     "id": "stringroad",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r2",
+     "shot": 13
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "lines": [],
+   "sec": 3,
+   "world": "white-ice",
+   "why": "something to eat",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "burgershop",
+     "id": "burgershop",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r10",
+     "shot": 21
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "look what is in it",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "breadnear",
+     "id": "breadnear",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r10",
+     "shot": 21
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "lines": [],
+   "sec": 3,
+   "world": "lime-page",
+   "why": "they push the sun away",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "rainmeadow",
+     "id": "rainmeadow",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r11",
+     "shot": 2
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "lines": [],
+   "sec": 3,
+   "world": "indigo",
+   "why": "no drop is lost",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "waterring",
+     "id": "waterring",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r11",
+     "shot": 15
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "lines": [],
+   "sec": 3,
+   "world": "white-ice",
+   "why": "twelve tries at once",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "dishtray",
+     "id": "dishtray",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r4",
+     "shot": 3
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "lines": [],
+   "sec": 3,
+   "world": "data-red",
+   "why": "it takes the room of others",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "growthwall",
+     "id": "growthwall",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r3",
+     "shot": 35
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "lines": [],
+   "sec": 3,
+   "world": "teal-surface",
+   "why": "they push themselves on",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "rodwater",
+     "id": "rodwater",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r3",
+     "shot": 35
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "lines": [],
+   "sec": 3,
+   "world": "indigo",
+   "why": "lit from inside",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "stormheap",
+     "id": "stormheap",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r9",
+     "shot": 19
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "lines": [],
+   "sec": 3,
+   "world": "thought-violet",
+   "why": "off we go",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "sidewalk",
+     "id": "sidewalk",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r8",
+     "shot": 15
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "faster",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "sidestep",
+     "id": "sidestep",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r8",
+     "shot": 15
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "three on a bough",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "boughbirds",
+     "id": "boughbirds",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r5",
+     "shot": 79
+    }
+   ]
+  }
+ ],
+ "start": 0,
+ "w": 1920,
+ "h": 1080,
+ "lang": "en"
+}
