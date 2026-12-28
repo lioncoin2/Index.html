@@ -741,3 +741,13 @@ Twenty-third against the twenty-second version, same way of judging: 8.0 against
 | scab flat with a notch | height .012, no shine | height .034, `wet` .5, other seed; the swelling beats once (h .56, .68, .6) |
 | old mark and new sting mixed up | mark faded while the mosquito drank | it fades while the mosquito lands (-3.6 to -3.0) |
 | hairs like pen strokes at the wrist | too many, too even | 1500, stronger taper, area moved up the arm (.85) |
+
+Round 19, v6 (seen beside the reference at the same second):
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| beard with spikes at the outline | hairs point straight down where the skin runs inwards | where the skin turns away (n.x above .45) take the part along the normal out, leave .11 |
+| hairs on the lower foam | poke test over the whole foam | only above the fold (`lipY` + .3), there dense (.5) |
+| razor over the skin without pressing | no dent | `bump` under the head -.16, a small wave ahead of it; four blades, not two |
+| cut hairs shrink all together | one fade for all | each has its own end, 1.95 s + random |
+| razors 40 px beside the reference | times read by eye | read the head at three seconds, turn px into units (72 px = 1), shift the times |
