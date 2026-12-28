@@ -1,6 +1,6 @@
 # Brain: from a topic to a film
 **`STYLE.md` first**: it turns each sentence into a scene in the studied style. This file says who does what and when.
-The main session is the director. It talks with the user, keeps the plan, starts the agents and decides. Agents do not see the conversation: write every needed fact in their prompt. Start: `Read <skill>/agents/<role>.md and follow it. Film folder: ... Skill folder: ...`
+The main session is the director. It talks with the user, keeps the plan, starts the agents and decides. Agents do not see the conversation: write every needed fact in their prompt. Start the agent of that name (its brief is loaded) with: `Film folder: ... Skill folder: ...` and the task. An agent without its own type gets: `Run <skill>/tools/know.py pack <role> and follow it.` The pack holds exactly the pages that role needs; everything else it asks with `know.py find`.
 Agents use much of the user's plan. Start only the roles below, and for a film under 60 s do steps 2-4 yourself and use only the critic and the judge.
 
 | step | who | result | gate |
@@ -25,7 +25,7 @@ Agents use much of the user's plan. Start only the roles below, and for a film u
 | 8b pictures checked | art-director, continuity-keeper | use / repair / again, per picture | one style, same faces |
 | 8c sound | sound-designer | sounds on events, music prompts | levels measured |
 | 8d style gate | director | `style.py check F film.mp4` and `lively.py check F film.mp4` (does as much live at once as in the films?), then the seven questions of `STYLE.md` | PASS and seven times yes; rebuilt scenes also `match.py` |
-| 8d hand gate | director, then hand-judge (fresh, blind) | `exam.py plan`, `exam.py mix OUT SEED`, `exam.py score` (`HAND.md`) | no lower than the last result |
+| 8d hand gate | director, then hand-judge (fresh, blind) | `exam.py plan`, `exam.py mix OUT SEED`, `exam.py score`, `know.py note exam` (`history/EXAMS.md`) | no lower than the last result |
 | 8e movement | motion-director | every scene watched moving, repairs with layer, key, from -> to | PASS |
 | 9 film | animator | parts of 30-60 s | film-judge PASS; at most two rounds, then tell the user what stays weak |
 | 10 end | director | film, sources, and what is weak | - |
@@ -35,17 +35,6 @@ Agents use much of the user's plan. Start only the roles below, and for a film u
 Long film: one folder per chapter (`ch1/ ch2/ ...`), one `cast.json` above them, shared pictures and rigs copied from the first; steps 5-9 per chapter; after each chapter continuity-keeper runs `film.py cast ch1 ch2 ...` and writes how everything ends; join at the end. At most two agents that render at once on 4 cores.
 The user is asked only for: yes to script and storyboard, pictures, voice. Everything else is decided here and reported.
 `NOTES.md` is the memory between sessions: after every step write what is done, what was decided and why, what is next. Begin every session with `film.py status F`.
-
-## Learning from films the user sends
-One film: `tools/study.py VIDEO study LANG`, then every shot with `tools/shots.py measure / save` -> `library/shots/rN.json`, then every second with `tools/movers.py measure / again` -> `library/motion/rN.json` and `tools/lively.py learn` -> `script-learner` writes `library/scripts/rN.md`; `motion-learner` writes `library/tracks/rN.json` and adds to `MOVES.md`; `look-learner` -> `LOOK.md`, `library/worlds.json`; `object-learner` -> `OBJECTS.md` (everything that is not a person), then `takhayyuli` draws what is missing; `sound-learner` -> `SOUND.md`. All five are done for every film: nothing on the screen or in the sound stays without an owner. One session can do them one after the other instead of starting agents. Then the director compares: what does this film do that no earlier one did? Only that is added to `SCRIPT.md`. A rule seen in one film is a habit of that film; from three on it is a rule.
-**Learned = rebuilt.** Reading a film is not enough: the first result after three films was "too simple" to the user, and `tools/match.py` showed why (detail 38%, movement 16% of the reference). So for every new film:
-1. Choose the 2-3 scenes with the most in them that we cannot make yet.
-2. One `takhayyuli` per scene (own file in `engine/src/things/`, own test film) rebuilds it: same construction, density, light, layout, movement; own drawings.
-3. Gate: `match.py REF R0 R1 OURS O0 O1 side.jpg`: every row ok, or the reason is written down; then a fresh `film-judge` compares the pictures by eye.
-4. Only then the kinds enter `OBJECTS.md`, with their weak points; the recipes enter `library/recipes.json`; what the comparison taught goes into the piece's `NOTES.md` under "What the comparison taught", then `tools/lessons.py write` brings it into `LESSONS.md`, which every agent reads.
-At most three agents at once, each with one file; the director changes the engine and the documents.
-
-Do not store the film, its frames, its full words or its drawings in the skill.
 
 ## What went wrong in the first full test (check these before the judge does)
 - Script said more than the source: "patients deny" where 8 of 289 did. Keep the size of the group in the words.
@@ -61,3 +50,17 @@ Do not store the film, its frames, its full words or its drawings in the skill.
 **Every brief has the same parts:** job, steps, numbers to reach, wrong / right, check yourself, hand over, never. Work that comes back without its numbers or its self-check goes back once, before anybody else builds on it. When a film shows a new fault, write it as one wrong / right line into the brief of the agent that could have stopped it; replace the weakest line instead of letting the brief grow.
 
 Before step 9 the motion-director and the film-judge check every scene against `LESSONS.md`, first of all the staging lessons (`scenes`).
+
+## Nothing learned is lost
+After EVERY piece of work, before the reply to the user, the director puts what was learned in its one place; a session that ends without it has worked for nothing.
+| what came out | place |
+|---|---|
+| the user likes or refuses something | law in `RULES.md` with their words; picture they like: `tools/keep.py lock` |
+| a drawn thing or scene | row in `lookup/OBJECTS.md` + `tools/parts.py gather`, then `add` with its words; good scene also `library/recipes.json` |
+| a movement | `library/bodymoves`, `library/tracks`, `library/gaits.json` + row in `lookup/MOVES.md` |
+| a colour plan | `library/worlds.json`, `library/face_worlds.json` |
+| a fault and its repair | one wrong / right line in the brief of the agent that could have stopped it, or `tools/know.py note lesson FILM "..."` |
+| an exam number | `tools/know.py note exam "| row |"` |
+| a finished film | `example/NAME/`: film.json, SCRIPT, RESEARCH, NOTES (no voice, music or frames) |
+Then `tools/know.py check` (nothing unregistered, no dead link, every agent under its budget) and push.
+**Before a line is added:** `know.py find` whether it stands already; if so, sharpen that line. No new page for one film.

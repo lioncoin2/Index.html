@@ -1,0 +1,86 @@
+#!/usr/bin/env python3
+"""The one door to everything the skill knows, so that nobody reads whole files.
+know.py pack ROLE              the brief of an agent + exactly the pages it needs (ROLE = a file of agents/, or director)
+know.py pages ROLE             the pages alone (an agent started by its own type already has its brief)
+know.py find WORD .. [in moves|things|lessons|look|hand|laws|script|exams]   single rows and lines, best first, at most 14
+know.py names things|moves     only the names, to see what there is
+know.py size                   what every pack costs in tokens
+know.py note lesson FILM "..." | note exam "| row |"   put something learned in its place
+know.py check                  THE GATE of order: every page in its folder, no dead link, every pack under the budget, every drawn kind registered"""
+import glob,os,re,sys,json,subprocess
+S=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); BUDGET=11000; TOK=3.8
+C=dict(moves=['lookup/MOVES.md'],things=['lookup/OBJECTS.md'],lessons=['lookup/LESSONS.md'],look=['lookup/LOOK.md','guide/ORIGINALS.md'],hand=['guide/HAND.md'],laws=['RULES.md'],script=['guide/SCRIPT.md'],exams=['history/EXAMS.md'])
+rd=lambda p:open(S+'/'+p).read()
+def part(ref):
+    """FILE or FILE#Heading,Heading (beginning of the heading); keeps the first lines of the file"""
+    f,_,h=ref.partition('#'); s=rd(f)
+    if not h: return s
+    P=re.split(r'(?m)^(?=## )',s); o=[P[0]]
+    for k in h.split(','):
+        q=[x for x in P[1:] if x[3:].startswith(k)]
+        if not q: raise SystemExit(f'pack: no heading "{k}" in {f}')
+        o+=q
+    return ''.join(o)
+packs=lambda:json.loads(rd('agents/packs.json'))
+def pack(r,brief=True):
+    K=packs()
+    if r not in K: raise SystemExit(f'no pack "{r}"; there are: '+' '.join(k for k in K if k!='_'))
+    o=[] if r=='director' or not brief else [f'<!-- agents/{r}.md -->\n'+rd(f'agents/{r}.md').split('---',2)[-1].strip()]
+    o+=[f'<!-- {x} -->\n'+(names(x[6:]) if x.startswith('names:') else part(x).strip()) for x in K[r]]
+    if r in ('hand-judge','stranger'): return '\n\n'.join(o)+'\n'   # blind: nothing else
+    return '\n\n'.join(o)+'\n\nThis is all you need to read. More: tools/know.py find WORD .. [in moves|things|lessons|look|hand|laws|script].\n'
+def units(p):
+    h=''
+    for q in rd(p).split('\n'):
+        if q.startswith('#'): h=q.strip('# ')[:40]
+        elif len(q)>25 and not re.match(r'\|[-| ]+$',q): yield h,q.strip()
+def names(w):
+    if w=='things': return 'Things the engine draws (row: know.py find NAME in things): '+' '.join(dict.fromkeys(k for m in re.findall(r'(?m)^\| (\*\*[^|]*)',rd('lookup/OBJECTS.md')) for k in re.findall(r'\*\*([^*]+)\*\*',m)))
+    return 'Movements known (row: know.py find WORD in moves): '+' · '.join(dict.fromkeys(re.sub(r'\s*\([MG][^)]*\)','',m).strip()[:45] for m in re.findall(r'(?m)^\| ([^|]{4,})\|',rd('lookup/MOVES.md'))))
+def find(a):
+    F=[p for k,v in C.items() if k!='exams' for p in v]
+    if 'in' in a and a.index('in')==len(a)-2 and a[-1] in C: F=C[a[-1]]; a=a[:-2]
+    W=[w.lower() for w in a]; R=[]
+    for p in F:
+        for h,q in units(p):
+            l=q.lower(); n=sum(w in l for w in W)
+            if n: R.append((-n,-sum(bool(re.search(r'\b'+re.escape(w)+r'\b',l[:60])) for w in W),len(q),p,h,q))
+    for n,_,_,p,h,q in sorted(R)[:14]: print(f'{os.path.basename(p)[:-3]} / {h}: {q[:420]}'+(' ...' if len(q)>420 else ''))
+    print(f'({len(R)} found)'+('' if R else ' other words? also tools/parts.py find, recipe.py find, shots.py find'))
+def kinds():
+    K={}
+    for f in glob.glob(S+'/engine/src/things/*.tsx')+[S+'/engine/src/objects.tsx']:
+        for m in re.finditer(r'(?m)^ {0,2}([a-zA-Z_]\w*):\s*\(\{[^)]*\)\s*=>',open(f).read()): K[m[1]]=os.path.basename(f)
+    return K
+def check():
+    E=[]; md=[os.path.relpath(p,S) for d in ('','agents/','guide/','lookup/','history/') for p in glob.glob(S+'/'+d+'*.md') if not os.path.islink(p)]
+    E+=[f'{p} lies loose: guide/ (read), lookup/ (asked) or history/' for p in md if '/' not in p and p not in ('SKILL.md','RULES.md')]
+    B={os.path.basename(p) for p in md}|{'NOTES.md','RESEARCH.md','SCRIPT.md','ORDER.md','SOURCES.md','CLAUDE.md','rN.md','ROLE.md'}
+    for p in md:
+        for m in set(re.findall(r'`([\w/.-]*?([\w-]+\.md))\b',rd(p))):
+            if m[1] not in B and not glob.glob(S+'/'+m[0]) : E.append(f'{p}: dead link {m[0]}')
+        for m in set(re.findall(r'tools/(\w+\.(?:py|sh))',rd(p))):
+            if not os.path.exists(S+'/tools/'+m): E.append(f'{p}: no tool {m}')
+    K=packs(); A={os.path.basename(p)[:-3] for p in glob.glob(S+'/agents/*.md')}-{'README'}
+    E+=[f'agents/{a}.md has no pack in agents/packs.json' for a in A if a not in K]+[f'pack {k} has no brief' for k in K if k not in A|{'director','_'}]
+    for k in K:
+        if k!='_' and len(pack(k))/TOK>BUDGET: E.append(f'pack {k}: {len(pack(k))/TOK:.0f} tokens, more than {BUDGET}: shorten a page or give a heading')
+    O=rd('lookup/OBJECTS.md'); lost=[f'{k} ({f})' for k,f in kinds().items() if not re.search(r'\b'+k+r'\b',O)]
+    if lost: E.append(f'{len(lost)} drawn kinds stand in no list (row in lookup/OBJECTS.md): '+', '.join(sorted(lost)[:40]))
+    if subprocess.run([sys.executable,S+'/tools/lessons.py','check'],capture_output=True).returncode: E.append('lookup/LESSONS.md is old: tools/lessons.py write')
+    print('\n'.join(E) or 'PASS: every page in its place, no dead link, every pack under the budget, every kind registered'); return bool(E)
+if __name__=='__main__':
+    a=sys.argv[1:]; c=a[0] if a else ''
+    if c in('pack','pages') and len(a)==2: print(pack(a[1],c=='pack'))
+    elif c=='find' and a[1:]: find(a[1:])
+    elif c=='names' and a[1:]: print(names(a[1]))
+    elif c=='size':
+        for k in packs():
+            if k!='_': print(f'{k:18s} {len(pack(k))/TOK:7.0f} tokens')
+    elif c=='note' and a[1]=='exam': open(S+'/history/EXAMS.md','a').write(a[2].rstrip()+'\n'); print('kept in history/EXAMS.md')
+    elif c=='note' and a[1]=='lesson':
+        p=f'{S}/example/{a[2]}/NOTES.md'; s=open(p).read(); H='## What the comparison taught'
+        s=s.replace(H,H+'\n- '+a[3],1) if H in s else s.rstrip()+f'\n\n{H}\n- {a[3]}\n'
+        open(p,'w').write(s); subprocess.run([sys.executable,S+'/tools/lessons.py','write'])
+    elif c=='check': sys.exit(check())
+    else: print(__doc__)

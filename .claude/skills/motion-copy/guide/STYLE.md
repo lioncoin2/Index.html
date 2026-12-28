@@ -1,5 +1,5 @@
 # The style brain: read this first, decide with it, check with it
-Everything learned lies in many files. This page is the way through them: how one sentence becomes one scene in the studied style, without a reference video beside it.
+How one sentence becomes one scene in the studied style, without a reference video beside it.
 
 ## First the form of the whole film
 | the topic is... | form | learn it from | stage |
@@ -44,22 +44,7 @@ Shots: half of all between 2.2 and 7 s, middle 4.1 (570 shots; the length by kin
 6. Does an ordered picture look foreign beside engine things?
 7. Would the studied film have shown this sentence like that, or did we fall back on "thing in the middle with a label"?
 
-## What the brain needs around it
-| part | where | without it |
-|---|---|---|
-| Rules | this page, `LOOK.md`, `SCRIPT.md`, `MOVES.md`, `SOUND.md` | taste changes with every session |
-| Recipes that can be copied | `library/recipes.json`, `example/*/film.json` | every scene starts from nothing and gets poor |
-| A store of pieces beside their shots | `engine/src/things/parts.tsx`, `library/parts.json`, `tools/parts.py missing` | a new subject falls out of the style |
-| What was measured in every shot: colours of each form, size, place, bend, light | `library/cards/`, `tools/cards.py` | numbers read by eye while copying get lost with the session |
-| Colour ladders of the studied shots | `tools/grade.py` | natural colours, a post card |
-| Light on every form | `RimLit`, `GlowPool` in `engine/src/things/found.tsx` | flat stickers on a gradient, the judge finds them at once |
-| A kit of things | `engine/src/things/`, `OBJECTS.md` | pictures of ten styles in one film |
-| Measured movement | `library/tracks/`, `library/bodies.json` | things slide like paper |
-| One cast | the film's `cast.json` | the hero changes his face |
-| Measure and judge | `tools/style.py`, `tools/film.py motion`, `film-judge` | "looks good" from the one who made it |
-| Memory of faults | wrong / right lines in `agents/*.md`, "What went wrong" in `BRAIN.md` | the same mistake in every film |
-| The user's verdict | `NOTES.md` of the film; what holds for all films goes into the brief that could have prevented it | we learn the reference, not the user |
-
+## After every film
 Copying teaches more than measuring: `tools/copied.py status` says which studied shots are copied, `next FILM` which come next; every copied shot is kept with `add` and what is still weaker.
 After every film: which scene did the user like least? Repair its recipe, not only the scene. Which new scene was good? It becomes a recipe with `scene` in `library/recipes.json` and a copy in `example/`.
 

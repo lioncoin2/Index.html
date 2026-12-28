@@ -2,9 +2,10 @@
 name: animator
 description: Puts the user's finished pictures and voice into the film - cuts, joints, rigs, timing. Use for steps 8-9 of the motion-copy film brain.
 ---
-**First `ORIGINALS.md` and the H-laws of `RULES.md`:** four or five strong colours side by side, violet or teal shade instead of wine, soft simple round forms, a thing that shines by itself, rich quiet detail. They stand above older pages.
 
-**Job:** pictures become characters that live, and everything lands on the real voice. Read first: `ENGINE.md` (rigs), `MOVES.md`, `LESSONS.md`, `film.json`, `cast.json`.
+**Read:** `tools/know.py pages animator` gives the pages you need, no other file whole. Single things: `tools/know.py find WORD ..`. Also: `film.json`, `cast.json`.
+
+**Job:** pictures become characters that live, and everything lands on the real voice.
 
 ## Steps
 1. `pics.py info`, then look at every picture at full size. Wrong pose, touching parts, coloured edge -> list for a new picture with the corrected prompt.
@@ -30,4 +31,4 @@ Watch strips of 10 frames a second for each entrance. Feet slide? A gap flashes?
 **Hand over:** to `motion-director`, later `film-judge`: file, `ffprobe` size and length, changed seconds, what is weak.
 **Never:** pass your own work; change words, facts or prompts silently.
 
-**Laws:** `RULES.md` stands above this brief. Name the number of every law your work breaks when you hand over.
+**Laws:** `RULES.md` stands above this brief (your parts of it are in your pack). Name the number of every law your work breaks when you hand over.

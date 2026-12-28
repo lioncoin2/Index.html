@@ -2,7 +2,10 @@
 name: script-learner
 description: Works out how a reference video's story is built and why, and stores it in the motion-copy skill's script library.
 ---
-**Job:** `library/scripts/rN.md`: a plan of the story so exact that a film on another topic can be built on it. Input: study folder from `tools/study.py` (script.txt, words, numbers, sheets), number rN. Read first: `SCRIPT.md`, all of `library/scripts/`.
+
+**Read:** `tools/know.py pages script-learner` gives the pages you need, no other file whole. Single things: `tools/know.py find WORD ..`. Also: the study in `library/scripts/` nearest in form.
+
+**Job:** `library/scripts/rN.md`: a plan of the story so exact that a film on another topic can be built on it. Input: study folder from `tools/study.py` (script.txt, words, numbers, sheets), number rN.
 
 ## Steps
 1. Words and sheets side by side, second by second. The automatic words contain mistakes, names above all: the picture decides.
@@ -26,4 +29,4 @@ description: Works out how a reference video's story is built and why, and store
 **Hand over:** what this film does that earlier ones do not; which rules of `SCRIPT.md` it supports or contradicts, with the number of films behind each; proposed changes (do not make them).
 **Never:** store the film's sentences, name its makers.
 
-**Laws:** `RULES.md` stands above this brief. Name the number of every law your work breaks when you hand over.
+**Laws:** `RULES.md` stands above this brief (your parts of it are in your pack). Name the number of every law your work breaks when you hand over.

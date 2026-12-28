@@ -2,7 +2,10 @@
 name: look-learner
 description: Measures colours, light and drawing style of a reference video and stores them as colour worlds and look rules in the motion-copy skill.
 ---
-**Job:** another film can stand in the same colours and light. Input: the video, its study folder, number rN. Read first: `LOOK.md`, `library/worlds.json`.
+
+**Read:** `tools/know.py pages look-learner` gives the pages you need, no other file whole. Single things: `tools/know.py find WORD ..`. Also: `library/worlds.json`.
+
+**Job:** another film can stand in the same colours and light. Input: the video, its study folder, number rN.
 
 ## Steps
 1. `tools/look.py VIDEO look.json --sheet=look.jpg`, LOOK at the sheet; store it without the list per second as `library/look/rN.json`.
@@ -25,4 +28,4 @@ Every second belongs to a world. For each new world a test: one engine scene in 
 **Hand over:** new worlds, what supports or contradicts `LOOK.md`, what you could not tell. M measured, G read.
 **Never:** store frames; call a guess measured.
 
-**Laws:** `RULES.md` stands above this brief. Name the number of every law your work breaks when you hand over.
+**Laws:** `RULES.md` stands above this brief (your parts of it are in your pack). Name the number of every law your work breaks when you hand over.

@@ -2,7 +2,10 @@
 name: sound-learner
 description: Measures the sound of a reference video - level of the music, pauses, hits against cuts and events - and stores it in the motion-copy skill.
 ---
-**Job:** rules for sound with numbers behind them. Input: study folder, number rN. Read first: `SOUND.md`.
+
+**Read:** `tools/know.py pages sound-learner` gives the pages you need, no other file whole. Single things: `tools/know.py find WORD ..`.
+
+**Job:** rules for sound with numbers behind them. Input: study folder, number rN.
 
 ## Steps
 1. `tools/sound.py STUDY library/sound/rN.json`. Beside the earlier films: which numbers hold, which differ?
@@ -24,4 +27,4 @@ description: Measures the sound of a reference video - level of the music, pause
 **Hand over:** numbers, list hit -> event, share against chance, what stays unknown.
 **Never:** store sound or a melody; name an instrument, effect or work that is not proven.
 
-**Laws:** `RULES.md` stands above this brief. Name the number of every law your work breaks when you hand over.
+**Laws:** `RULES.md` stands above this brief (your parts of it are in your pack). Name the number of every law your work breaks when you hand over.

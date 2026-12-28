@@ -1,5 +1,6 @@
-# The agents (21), by job
+# The agents (22), by job
 The director is the main session. Drawers never judge, judges never repair.
+What each one reads: `packs.json`, given by `tools/know.py pages ROLE`; cost of all: `know.py size`. A new agent needs a brief, a row here, a pack and a link in `.claude/agents/`.
 
 | group | agent | in one line |
 |---|---|---|

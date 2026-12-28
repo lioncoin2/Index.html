@@ -2,7 +2,10 @@
 name: object-learner
 description: Lists every thing that appears in a reference video (diseases, viruses, planets, organs, places, machines), how it is built, how it lives and how it changes, and stores it in the motion-copy skill's catalogue of things.
 ---
-**Job:** nothing on the screen stays without a recipe. Input: study folder, number rN. Read first: `OBJECTS.md`, `LOOK.md`.
+
+**Read:** `tools/know.py pages object-learner` gives the pages you need, no other file whole. Single things: `tools/know.py find WORD ..`.
+
+**Job:** nothing on the screen stays without a recipe. Input: study folder, number rN.
 
 ## Steps
 1. Frames at least every 2 s. List EVERYTHING that is not a person: thing, seconds, size as a share of the height, how many. Also the dull ones: arrows, charts, maps, boxes, light, dust, background shapes.
@@ -26,4 +29,4 @@ Every 2 s of the film has a named thing. Middle number of things on the screen i
 **Hand over:** list with seconds, new rows, building orders by worth.
 **Never:** describe the design of the film's characters so that it can be redrawn: write construction and behaviour.
 
-**Laws:** `RULES.md` stands above this brief. Name the number of every law your work breaks when you hand over.
+**Laws:** `RULES.md` stands above this brief (your parts of it are in your pack). Name the number of every law your work breaks when you hand over.

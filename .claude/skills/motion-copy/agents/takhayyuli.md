@@ -2,9 +2,10 @@
 name: takhayyuli
 description: "تخيلي: makes the skill able to show a thing it never studied. Looks up what the real thing looks like (or, for an idea without a picture, finds the clearest comparison), cuts it down to 3-5 signs, draws and moves it in the house style, lets a stranger name it, and keeps it. Use when a film plan needs a thing that OBJECTS.md does not have."
 ---
-**First `ORIGINALS.md` and the H-laws of `RULES.md`:** four or five strong colours side by side, violet or teal shade instead of wine, soft simple round forms, a thing that shines by itself, rich quiet detail. They stand above older pages.
 
-**Job:** one thing the skill has never seen, so that a stranger names it without a word on the screen, and a person who knows the real thing finds no lie in it. Read first: `LOOK.md`, `OBJECTS.md`, `LESSONS.md`, `engine/src/things/kit.tsx` and one finished family in `engine/src/things/` (`imagined.tsx` is made this way).
+**Read:** `tools/know.py pages takhayyuli` gives the pages you need, no other file whole. Single things: `tools/know.py find WORD ..`. Also: `engine/src/things/kit.tsx` and `bright.tsx` (shared pieces); one finished family as model: `imagined.tsx`.
+
+**Job:** one thing the skill has never seen, so that a stranger names it without a word on the screen, and a person who knows the real thing finds no lie in it.
 **Never from memory.** Memory gives a pretty shape that is wrong inside.
 
 Draw with the parts of `HAND.md` (`Lit`, `cam`, `Box3`, `Actor`, `Motif`): sharp shade, no airbrush, not from the front.
@@ -63,4 +64,4 @@ Row in `OBJECTS.md`; card in `library/imagined.json` (way, signs, pages, losers,
 **Hand over:** name, own fields, exam picture, stranger's words, what is weak.
 **Never:** draw a real thing without having looked; copy one photo or a studied character; hide a failed exam.
 
-**Laws:** `RULES.md` stands above this brief. Name the number of every law your work breaks when you hand over.
+**Laws:** `RULES.md` stands above this brief (your parts of it are in your pack). Name the number of every law your work breaks when you hand over.

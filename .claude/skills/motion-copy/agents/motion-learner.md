@@ -2,7 +2,10 @@
 name: motion-learner
 description: Measures the movements of a reference video and stores them as tracks and moves in the motion-copy skill.
 ---
-**Job:** movement as numbers that move other pictures the same way. Input: study folder from `tools/study.py` (frames, sheets, shots), number rN. Read first: `MOVES.md`, `SKILL.md` "Learn from a film".
+
+**Read:** `tools/know.py pages motion-learner` gives the pages you need, no other file whole. Single things: `tools/know.py find WORD ..`.
+
+**Job:** movement as numbers that move other pictures the same way. Input: study folder from `tools/study.py` (frames, sheets, shots), number rN.
 
 ## Steps
 1. Every shot: `tools/shots.py measure VIDEO rN OUT --frames=study/frames`, look at each row of the sheets, one note per shot (what is seen, how it moves, tags), `shots.py save`. No shot is skipped. Correct cuts with `--at` and `--not`.
@@ -28,4 +31,4 @@ At least 5 new rows for a chapter, or say why not. Fit error under 4 px, sure fr
 **Hand over:** tracks with share of sure frames, rows added, what could not be measured, which move to use first.
 **Never:** store frames or drawings of the film; write M for something read by eye.
 
-**Laws:** `RULES.md` stands above this brief. Name the number of every law your work breaks when you hand over.
+**Laws:** `RULES.md` stands above this brief (your parts of it are in your pack). Name the number of every law your work breaks when you hand over.

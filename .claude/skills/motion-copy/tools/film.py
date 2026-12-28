@@ -361,7 +361,7 @@ def still():
 def render():
     d='--draft' in R
     if not d:
-        import rules; q=rules.gate(D)
+        import rules; q=rules.gate(D); k=sp.run([sys.executable,S+'/tools/know.py','check'],capture_output=True,text=True); q=list(q or [])+(['L5 '+x for x in k.stdout.strip().split('\n')] if k.returncode else [])
         if q: raise SystemExit('no last render, RULES.md is not kept:\n  '+'\n  '.join(q)+'\nwatch it meanwhile with --draft')
     q=[x for x in R if x!='--draft'] or [D+('/draft.mp4' if '--draft' in R else '/film.mp4')]; W,end=build(d); a,b=(round(float(q[1])*FPS),round(float(q[2])*FPS)) if len(q)>2 else (0,round(end*FPS)); b=min(b,round(end*FPS)); n=max(1,min(4,os.cpu_count() or 2,(b-a)//40)); k=n if (b-a)<1500 else max(n,min(16,(b-a)//300)); cu=[a+(b-a)*i//k for i in range(k+1)] # long films in many short pieces: one heavy scene must not keep three workers waiting
     def one(i): f=f'{W}/part{i}.mp4'; sp.run(['npx','remotion','render',W+'/bundle','film',f,f'--frames={cu[i]}-{cu[i+1]-1}','--concurrency=1','--crf='+('24' if d else '17'),'--muted','--log=error'],cwd=W,check=True); return f

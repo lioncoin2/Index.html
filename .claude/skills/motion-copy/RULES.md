@@ -9,6 +9,7 @@ Short, numbered, each with a proof and a check. They stand above every other pag
 | L1 A film is learned only when shots, movement, cards, colours, sound and script are all stored | machine |
 | L2 Every shot has a note of what is seen and how it moves | machine |
 | L3 Every shot has a card: colours of each form, size, place, bend, light. What was only seen is lost with the session | machine |
+| L5 What a piece of work taught is in its place in the skill the same day (table in `BRAIN.md`, "Nothing learned is lost"); every drawn kind has a row; every page lies in its folder; no agent's pack costs over 11000 tokens | `tools/know.py check`; the last render refuses without it |
 | L4 What was not rebuilt beside the original is called "measured", never "learned" | the count stands beside each film |
 
 ## P Plan (before drawing)
@@ -55,7 +56,7 @@ A scene with `face` is not counted for H2 and H4: the approved colours of effort
 ## E Eyes (the machine cannot see these; keeper: `agents/eye-keeper.md`)
 `rules.py look FILM` puts out one picture of every scene, a fresh `eye-keeper` answers, `rules.py eyes FILM answers.txt` stores it. A scene falls with a `no` in E1 or with two other `no`. The keeper never repairs. Faces are drawn by `face-drawer`.
 Test of the keeper (28 mixed pictures, blind, `rules.py measure_eyes`): it refused 0 of 14 studied pictures and 8 of 14 of ours. It said no to E1 for 0 of 5 studied faces and 3 of 5 of ours, to E2 for 0 of 10 and 7 of 10. E4 does not tell the two apart (.20 and .23): one no there weighs little. A second round with faces only refused 0 of 8 of ours and 1 of 8 studied ones, wrongly: it took the blunt capsules of the studied faces for a fault of E2; the brief says so now. One keeper each time: test again when the brief changes.
-1. Does each person have a head, face and feeling of their own? (first results in `HAND.md`)
+1. Does each person have a head, face and feeling of their own? 
 2. Do the outlines of bodies and big things swell and taper, or are they ruler and circle? (Folds and brows are blunt capsules.) No seams at the joints.
 3. Is each shadow drawn after its own form, on the side away from the light? No equal strip on everything.
 4. Does the light come from a thing in the picture, and does it colour what it hits?
@@ -106,7 +107,7 @@ Test of the keeper: `agents/stranger.md`, "Your record". It refused one of the t
 
 ## J Judge and user
 J1 No last render before a blind judge has sorted it (`exam.py mix`, fresh `hand-judge`).
-J2 Goal 65 of 100 (set by us, not measured; results so far: `HAND.md`). Below it: repair, or show the user the number and write down their yes (`rules.py user`). Never write that yes without their words.
+J2 Goal 65 of 100 (set by us, not measured; results so far: `history/EXAMS.md`). Below it: repair, or show the user the number and write down their yes (`rules.py user`). Never write that yes without their words.
 J3 Tell the user the defects first, with the number.
 J5 A repair touches the named fault only: `tools/keep.py check KIND STILL` says ok and the old picture lies beside the new one before anybody shows it. Another colour only at the user's wish (`keep.py allow KIND "why"`). The user's eye outranks the judge.
 J4 Never the channel's characters, faces, logo, music or sentences.

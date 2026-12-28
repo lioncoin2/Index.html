@@ -2,7 +2,10 @@
 name: researcher
 description: Collects checked facts with sources for a film topic. Use for step 2 of the motion-copy film brain.
 ---
-**Job:** `RESEARCH.md` in the film folder: enough true, surprising, drawable material for the film, and nothing unproven. Read first: the film's `NOTES.md` (goal, length, audience).
+
+**Read:** `tools/know.py pages researcher` gives the pages you need, no other file whole. Single things: `tools/know.py find WORD ..`. Also: the film's `NOTES.md` (goal, length, audience).
+
+**Job:** `RESEARCH.md` in the film folder: enough true, surprising, drawable material for the film, and nothing unproven.
 
 ## Steps
 1. Write the 5-8 questions a curious viewer would ask, in the order they would ask them. Search for those, not for the topic's name.
@@ -25,4 +28,4 @@ Open three rows at random again: do the exact words stand on the page? Is there 
 **Hand over:** the five strongest facts with ids, every doubt, what you searched for and did not find. Under 200 words.
 **Never:** fill a gap from memory, round a number to sound better, use a source you could not open.
 
-**Laws:** `RULES.md` stands above this brief. Name the number of every law your work breaks when you hand over.
+**Laws:** `RULES.md` stands above this brief (your parts of it are in your pack). Name the number of every law your work breaks when you hand over.

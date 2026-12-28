@@ -284,6 +284,14 @@ Whole pictures unless a width is given. Helpers to use again in new things, at t
 | **pulsar** | BandBall, Threads with funnels of strands, faint Rings, two RayBeams on indigo night | beam swings 10 degrees in .3 s | beat lean r |
 | **cupflame** | bowl of nested crescents with capsules in a round lab (Hatch), two arms with a rim in the colour of the flame, soft shadow, blurred cable near | dies: rose goes, shrinks, two crescents, one, dark | outAt outD |
 
+## Tried and kept: test sheets, first builds (whole pictures; not finished scenes)
+| thing | what it is | use |
+|---|---|---|
+| **actors**, **pawone**, **pawsheet**, **toons** | sheets: every pose and face of `Actor`, one hand large, all hands, the simple heads | look before drawing people |
+| **mvwalk**, **mvrun**, **mvstairs**, **mvladder**, **mvlift**, **mvpush**, **mvthink**, **mvscare** | recorded movements worn by a plain figure (`moved.tsx`) | choose layer one of a person |
+| **figsofa**, **figcrowd**, **figcar**, **figcliff**, **figjar**, **figmap**, **figdust**, **figtaste**, **figglow** | the figure kit in nine places (`figure.tsx`); judges: 48, hard shade over the face, thin necks | only as warning and for the places; people from `bodies.tsx` |
+| **c_stool**, **c_year**, **c_coin**, **c_crib**, **c_hunt**, **c_scope**, **c_fold**, **c_lock**, **c_exam**, **c_rust**, **c_week**, **c_doors**, **c_turn**, **c_town**, **c_paint**, **c_left** | first build of the film of the hundred years (`century1-6.tsx`): stool, calendar, coin, cradle, search in the bowel, lens, folding, protein as lock, doctor, robot, week, doors, turn, town, painting woman; judges 40, 45 | being redrawn as `h_*` in `bright1-8.tsx` |
+
 ## Upright whole pictures (`example/short`, x 360, y 640, w 720; learned from R8)
 | kind | what | lives by | say |
 |---|---|---|---|
