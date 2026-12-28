@@ -511,3 +511,16 @@ Fifth version of `scratch`: 7 of 10 from a fifth judge. Sixth version:
 | the hush before the loop: -36 dB in version 4 (hole), -19 dB in version 5 (none) | judged by ear words, not by the references | measured in six references at 21.0 to 21.5 s: -27 to -29 dB; aim at that |
 | nerve completely dark at the end of the good side | looks like a cure; the tip only promises less swelling | a faint glow stays |
 | pus stayed brown in the film though single pictures were right | the colours were computed for every frame but not sent to the drawing (`needsUpdate`); single pictures are drawn fresh and hide such faults | after a new act changes something over time, look at frames out of the finished film, not only at stills |
+
+Sixth version of `scratch`: 7.3 of 10 from a sixth judge. Seventh version:
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| arm flat, hand floats | a second lamp without shadow filled every shadow | `outside`: key 3.0 (lamp with shadow), soft .6 (lamp without); hand, pack and mosquito now throw clear shadows |
+| the result is small | 50 of 720 pixels | camera closer (1.95), crater and swelling bigger, wet shine; the scratch lines are drawn before the pus |
+| pack looks like plastic film | blue shone through strongly | cloth nearly opaque, only a hint of cold blue, dents under the finger tips |
+| germs poke through the cloth | they lay under it | `germs` under [from, to, half width]: hidden while covered, there again when it lifts |
+| germs only on the good side | the bad side showed them only on the nail | the same germs on the skin in both panels |
+| nails stuck on, their root like a wire | a separate roll of skin | the fold is part of the finger's own shape |
+| sound after the turn first too soft, then 7 dB too loud | the germs began before the time limit of the rule; then the factor was guessed | measure 800 to 2500 Hz per half second against two references after each change (theirs: about -30 to -37 dB) |
+
