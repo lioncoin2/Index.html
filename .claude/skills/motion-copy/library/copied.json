@@ -769,9 +769,49 @@
     ],
     "scene": "ball/s07",
     "weak": "see example/ball/NOTES.md"
+   },
+   {
+    "shots": [
+     164,
+     164
+    ],
+    "scene": "made/s10",
+    "weak": ""
+   },
+   {
+    "shots": [
+     187,
+     187
+    ],
+    "scene": "made/s13",
+    "weak": "heads simpler"
+   },
+   {
+    "shots": [
+     196,
+     196
+    ],
+    "scene": "made/s11",
+    "weak": ""
+   },
+   {
+    "shots": [
+     209,
+     209
+    ],
+    "scene": "made/s12",
+    "weak": "words missing"
    }
   ],
   "r7": [
+   {
+    "shots": [
+     2,
+     2
+    ],
+    "scene": "made/s08",
+    "weak": ""
+   },
    {
     "shots": [
      4,
@@ -851,6 +891,14 @@
     ],
     "scene": "depths/s12",
     "weak": "light over the edges"
+   },
+   {
+    "shots": [
+     82,
+     82
+    ],
+    "scene": "made/s09",
+    "weak": "faces in the helmets left out"
    },
    {
     "shots": [
@@ -997,6 +1045,94 @@
     ],
     "scene": "living/s13",
     "weak": "flyers smaller"
+   },
+   {
+    "shots": [
+     15,
+     15
+    ],
+    "scene": "made/s04",
+    "weak": "dashes in place of the words"
+   },
+   {
+    "shots": [
+     26,
+     26
+    ],
+    "scene": "made/s14",
+    "weak": "player left out"
+   },
+   {
+    "shots": [
+     28,
+     28
+    ],
+    "scene": "made/s15",
+    "weak": "painter left out"
+   },
+   {
+    "shots": [
+     42,
+     42
+    ],
+    "scene": "made/s05",
+    "weak": ""
+   },
+   {
+    "shots": [
+     50,
+     50
+    ],
+    "scene": "made/s03",
+    "weak": "date card missing"
+   },
+   {
+    "shots": [
+     51,
+     51
+    ],
+    "scene": "made/s01",
+    "weak": "front of the car shorter"
+   },
+   {
+    "shots": [
+     52,
+     52
+    ],
+    "scene": "made/s17",
+    "weak": "second person sits in the original"
+   },
+   {
+    "shots": [
+     55,
+     55
+    ],
+    "scene": "made/s02",
+    "weak": "labels missing"
+   },
+   {
+    "shots": [
+     58,
+     58
+    ],
+    "scene": "made/s16",
+    "weak": "lower deck simpler"
+   },
+   {
+    "shots": [
+     59,
+     59
+    ],
+    "scene": "made/s07",
+    "weak": ""
+   },
+   {
+    "shots": [
+     61,
+     61
+    ],
+    "scene": "made/s06",
+    "weak": "picture of letters is free"
    }
   ],
   "r11": [

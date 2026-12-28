@@ -1,0 +1,489 @@
+{
+ "title": "Made things",
+ "exam": true,
+ "lines": [],
+ "pictures": {},
+ "rigs": {},
+ "scenes": [
+  {
+   "id": "s01",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "machines build a car",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 51
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "carplant",
+     "id": "carplant",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s02",
+   "lines": [],
+   "sec": 3,
+   "world": "gold",
+   "why": "two hearts of heat",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 55
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "reactorcut",
+     "id": "reactorcut",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s03",
+   "lines": [],
+   "sec": 3,
+   "world": "teal-surface",
+   "why": "plants pass under a ray",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 50
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "raybench",
+     "id": "raybench",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s04",
+   "lines": [],
+   "sec": 3,
+   "world": "lime-page",
+   "why": "a title is written",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 15
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "pencilhand",
+     "id": "pencilhand",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s05",
+   "lines": [],
+   "sec": 3,
+   "world": "screens",
+   "why": "a gift of light",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 42
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "coinhand",
+     "id": "coinhand",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s06",
+   "lines": [],
+   "sec": 3,
+   "world": "indigo",
+   "why": "letters become a picture",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 61
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "typeclose",
+     "id": "typeclose",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s07",
+   "lines": [],
+   "sec": 3,
+   "world": "space",
+   "why": "a ray breaks a world",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 59
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "worldbreak",
+     "id": "worldbreak",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s08",
+   "lines": [],
+   "sec": 3,
+   "world": "space",
+   "why": "the sea comes nearer",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 2
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "flightdeck",
+     "id": "flightdeck",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s09",
+   "lines": [],
+   "sec": 3,
+   "world": "white-ice",
+   "why": "the find in the hand",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 82
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "gemhand",
+     "id": "gemhand",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s10",
+   "lines": [],
+   "sec": 3,
+   "world": "thought-violet",
+   "why": "what they read frightens",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 164
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "readinglight",
+     "id": "readinglight",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s11",
+   "lines": [],
+   "sec": 3,
+   "world": "account-blue",
+   "why": "a mountain of paper",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 196
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "papertowers",
+     "id": "papertowers",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s12",
+   "lines": [],
+   "sec": 3,
+   "world": "data-red",
+   "why": "one after the other falls",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 209
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "signplates",
+     "id": "signplates",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s13",
+   "lines": [],
+   "sec": 3,
+   "world": "thought-violet",
+   "why": "one speaks to all",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 187
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "stagelight",
+     "id": "stagelight",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s14",
+   "lines": [],
+   "sec": 3,
+   "world": "day-violet",
+   "why": "music from hands",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 26
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "musicroom",
+     "id": "musicroom",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s15",
+   "lines": [],
+   "sec": 3,
+   "world": "day-violet",
+   "why": "where a picture starts",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 28
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "paintroom",
+     "id": "paintroom",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s16",
+   "lines": [],
+   "sec": 3,
+   "world": "white-ice",
+   "why": "a city that hangs in the clouds",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 58
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "cloudship",
+     "id": "cloudship",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s17",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "the first fire",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 52
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "firstfire",
+     "id": "firstfire",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  }
+ ],
+ "start": 0,
+ "w": 1920,
+ "h": 1080,
+ "lang": "en"
+}

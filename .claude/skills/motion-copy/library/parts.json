@@ -1905,7 +1905,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "id,b=1",
+"props": "id,c",
 "from": [
 [
 "r6",
@@ -2520,6 +2520,10 @@
 [
 "r7",
 84
+],
+[
+"r7",
+16
 ]
 ]
 },
@@ -2534,10 +2538,6 @@
 [
 "r7",
 59
-],
-[
-"r7",
-60
 ]
 ]
 },
@@ -2552,10 +2552,6 @@
 [
 "r7",
 84
-],
-[
-"r7",
-87
 ]
 ]
 },
@@ -2713,10 +2709,6 @@
 "from": [
 [
 "r7",
-70
-],
-[
-"r7",
 4
 ]
 ]
@@ -2745,7 +2737,7 @@
 "words": "cloud bush hill ground forest",
 "mark": "good",
 "fault": "",
-"props": "id,y,c,edge,n=16,from=-60,to=1340,off=[7,9],lean=1",
+"props": "id,y,c,edge,n=16,from=-60,to=1340,off=[7,9],lean=1,hooks=true",
 "from": [
 [
 "r7",
@@ -2832,10 +2824,6 @@
 [
 "r7",
 41
-],
-[
-"r7",
-46
 ]
 ]
 },
@@ -2877,11 +2865,11 @@
 "from": [
 [
 "r7",
-38
+41
 ],
 [
 "r7",
-41
+39
 ]
 ]
 },
@@ -2895,15 +2883,11 @@
 "from": [
 [
 "r7",
-38
-],
-[
-"r7",
-39
-],
-[
-"r7",
 41
+],
+[
+"r7",
+47
 ]
 ]
 },
@@ -2918,14 +2902,6 @@
 [
 "r7",
 15
-],
-[
-"r7",
-7
-],
-[
-"r7",
-112
 ]
 ]
 },
@@ -2968,10 +2944,6 @@
 [
 "r7",
 21
-],
-[
-"r7",
-22
 ]
 ]
 },
@@ -2986,14 +2958,6 @@
 [
 "r7",
 106
-],
-[
-"r7",
-50
-],
-[
-"r7",
-91
 ]
 ]
 },
@@ -3008,10 +2972,6 @@
 [
 "r7",
 81
-],
-[
-"r7",
-88
 ]
 ]
 },
@@ -3040,10 +3000,6 @@
 [
 "r7",
 100
-],
-[
-"r7",
-103
 ]
 ]
 },
@@ -3072,10 +3028,6 @@
 [
 "r7",
 81
-],
-[
-"r7",
-77
 ]
 ]
 },
@@ -3104,14 +3056,6 @@
 [
 "r3",
 9
-],
-[
-"r3",
-8
-],
-[
-"r3",
-16
 ]
 ]
 },
@@ -3129,7 +3073,7 @@
 ],
 [
 "r3",
-1
+23
 ]
 ]
 },
@@ -3186,10 +3130,6 @@
 [
 "r3",
 23
-],
-[
-"r3",
-19
 ]
 ]
 },
@@ -3260,10 +3200,6 @@
 [
 "r10",
 9
-],
-[
-"r10",
-2
 ]
 ]
 },
@@ -3278,10 +3214,6 @@
 [
 "r8",
 4
-],
-[
-"r8",
-1
 ]
 ]
 },
@@ -3296,10 +3228,6 @@
 [
 "r10",
 7
-],
-[
-"r10",
-6
 ]
 ]
 },
@@ -3524,10 +3452,6 @@
 [
 "r5",
 3
-],
-[
-"r5",
-56
 ]
 ]
 },
@@ -3556,6 +3480,914 @@
 [
 "r11",
 14
+]
+]
+},
+"hatchroom": {
+"file": "parts.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+4
+]
+]
+},
+"holesea": {
+"file": "matter.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+15
+]
+]
+},
+"ringball": {
+"file": "parts.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+16
+]
+]
+},
+"windstreet": {
+"file": "matter.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+21
+]
+]
+},
+"streetbolt": {
+"file": "matter.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+39
+]
+]
+},
+"forkwall": {
+"file": "matter.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+41
+]
+]
+},
+"citywave": {
+"file": "matter.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+47
+]
+]
+},
+"firesea": {
+"file": "parts.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+57
+]
+]
+},
+"whirlfall": {
+"file": "parts.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+59
+]
+]
+},
+"crystalland": {
+"file": "matter.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+81
+]
+]
+},
+"fieldball": {
+"file": "parts.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+84
+]
+]
+},
+"speckmist": {
+"file": "matter.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+100
+]
+]
+},
+"layercut": {
+"file": "matter.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+106
+]
+]
+},
+"guardarms": {
+"file": "life.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r3",
+9
+]
+]
+},
+"ruffwatch": {
+"file": "life.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r3",
+12
+]
+]
+},
+"legcrowd": {
+"file": "life.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r3",
+23
+]
+]
+},
+"germcoast": {
+"file": "life.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r3",
+32
+]
+]
+},
+"swellwall": {
+"file": "life.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r3",
+34
+]
+]
+},
+"beastrow": {
+"file": "life.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r2",
+5
+]
+]
+},
+"greategg": {
+"file": "life.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r2",
+10
+]
+]
+},
+"eyejungle": {
+"file": "life.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r2",
+21
+]
+]
+},
+"brainmap": {
+"file": "life.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r10",
+7
+]
+]
+},
+"nervedirt": {
+"file": "life.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r10",
+9
+]
+]
+},
+"nervecross": {
+"file": "life.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r8",
+4
+]
+]
+},
+"antduel": {
+"file": "life.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+3
+]
+]
+},
+"reefsun": {
+"file": "life.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+9
+]
+]
+},
+"flyerland": {
+"file": "life.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+10
+]
+]
+},
+"pipeground": {
+"file": "life.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r11",
+14
+]
+]
+},
+"Lamp": {
+"file": "escape.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,c='#ff1430'",
+"from": [
+[
+"r6",
+11
+]
+]
+},
+"RobotArm": {
+"file": "works.tsx",
+"what": "factory arm with three joints and a gripper; can stand behind as a flat shadow",
+"words": "robot arm machine factory industry build work",
+"mark": "good",
+"fault": "",
+"props": "x,y,k=1,dir=1,a=[-14,112,30],flat,c=['#f0405c','#f46a78','#d01c58','#8c0c50','#6c0ca8','#d81cfc','#f8a838']",
+"from": [
+[
+"r5",
+51
+]
+]
+},
+"CarShell": {
+"file": "works.tsx",
+"what": "bare car body, holes for wheels and windows",
+"words": "car vehicle factory metal",
+"mark": "good",
+"fault": "front part is shorter than the original",
+"props": "x,y,k=1,c=['#62b4fc','#9cd0fc','#5474f4','#4c0ca4','#ffffff']",
+"from": [
+[
+"r5",
+51
+]
+]
+},
+"RollBelt": {
+"file": "works.tsx",
+"what": "belt with rollers that runs",
+"words": "belt conveyor factory machine",
+"mark": "good",
+"fault": "",
+"props": "t,x=0,y,w=820,v=40,c=['#4c0c9c','#8c0cae','#8c4cf4','#5c1cb8']",
+"from": [
+[
+"r5",
+51
+]
+]
+},
+"CutTank": {
+"file": "works.tsx",
+"what": "tank cut open: capsule or barrel with burning core, pipes, bolts",
+"words": "reactor nuclear machine energy engine tank power",
+"mark": "good",
+"fault": "dome of bolts flatter",
+"props": "id,t,x,y,k=1,form=0,on=1,c",
+"from": [
+[
+"r5",
+55
+]
+]
+},
+"Puffs": {
+"file": "works.tsx",
+"what": "soft puffs that leave a machine",
+"words": "smoke steam gas",
+"mark": "good",
+"fault": "",
+"props": "id,t,x,y,dir=1,c='#fce8a0',n=9",
+"from": [
+[
+"r5",
+55
+]
+]
+},
+"RayBox": {
+"file": "works.tsx",
+"what": "lamp box that throws a cone of rays",
+"words": "ray lamp radiation machine light x-ray",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,on=1,L=350",
+"from": [
+[
+"r5",
+50
+]
+]
+},
+"PotPlant": {
+"file": "works.tsx",
+"what": "pot with cactus, sprout or bush; grows",
+"words": "plant pot flower garden tree",
+"mark": "good",
+"fault": "",
+"props": "id,t,x,y,k=1,form=0,grow=1",
+"from": [
+[
+"r5",
+50
+]
+]
+},
+"HandPencil": {
+"file": "works.tsx",
+"what": "hand with a thick pencil, seen from the writer",
+"words": "hand pencil write draw",
+"mark": "good",
+"fault": "",
+"props": "x,y,k=1,r=0,skin=['#f0b080','#f8ccb0','#e8885c','#d83c44']",
+"from": [
+[
+"r5",
+15
+]
+]
+},
+"FeltPen": {
+"file": "works.tsx",
+"what": "felt pen that lies",
+"words": "pen office school",
+"mark": "good",
+"fault": "",
+"props": "x,y,r=0,k=1,c=['#1484d8','#2ca0ec','#a8d4ec','#88b8e8']",
+"from": [
+[
+"r5",
+15
+]
+]
+},
+"OpenPalm": {
+"file": "works.tsx",
+"what": "open hand from above, finger tips lit by what it holds",
+"words": "hand hold give take",
+"mark": "good",
+"fault": "finger joints a little round",
+"props": "id,x,y,k=1,r=0,shut=0,c=['#0c3cb0','#1c54d4','#18e8fc','#18fc7c']",
+"from": [
+[
+"r5",
+42
+]
+]
+},
+"CodeBow": {
+"file": "works.tsx",
+"what": "wall of code panels bent round the viewer",
+"words": "code computer data screen text",
+"mark": "good",
+"fault": "",
+"props": "id,t,c=['#02003c','#0c1a78','#3c4c98']",
+"from": [
+[
+"r5",
+42
+],
+[
+"r5",
+39
+]
+]
+},
+"TypeFront": {
+"file": "works.tsx",
+"what": "typewriter from the front, sheet comes up",
+"words": "typewriter write book paper machine",
+"mark": "good",
+"fault": "",
+"props": "id,t,x,y,k=1,up=1,hit=0,children",
+"from": [
+[
+"r5",
+61
+]
+]
+},
+"WorldBreak": {
+"file": "works.tsx",
+"what": "ray that breaks a world into flakes",
+"words": "planet explosion ray break asteroid weapon",
+"mark": "good",
+"fault": "",
+"props": "id,t,x=450,y=330,u=1",
+"from": [
+[
+"r5",
+59
+]
+]
+},
+"FlightDeck": {
+"file": "works.tsx",
+"what": "bow window of a craft with three glass desks",
+"words": "cockpit ship plane space craft window",
+"mark": "good",
+"fault": "",
+"props": "id,t,c=['#6c34fc','#3c0c9c','#10004c','#1c0070'],children",
+"from": [
+[
+"r7",
+2
+]
+]
+},
+"SitBack": {
+"file": "works.tsx",
+"what": "person in a chair from behind, half side",
+"words": "person sit pilot worker",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,c=['#3c1444','#e8805c','#b04c5c','#24a03c','#1c1c5c']",
+"from": [
+[
+"r7",
+2
+]
+]
+},
+"GloveHold": {
+"file": "works.tsx",
+"what": "fist of a thick glove that holds a thing",
+"words": "hand glove hold space",
+"mark": "good",
+"fault": "",
+"props": "x,y,k=1,r=0,c=['#2c6c68','#3c948c','#5cc0b0','#4cac9c'],children",
+"from": [
+[
+"r7",
+82
+]
+]
+},
+"CutGem": {
+"file": "works.tsx",
+"what": "cut gem with a fan of light",
+"words": "diamond gem crystal ice treasure",
+"mark": "good",
+"fault": "",
+"props": "t,x=0,y=0,k=1,c=['#4c1cb0','#3c0cc0','#ffffff','#b8c4e8','#7c70d8']",
+"from": [
+[
+"r7",
+82
+],
+[
+"r7",
+99
+]
+]
+},
+"NightReader": {
+"file": "works.tsx",
+"what": "reader in the dark, lit only by the sheet",
+"words": "person read scientist tablet",
+"mark": "good",
+"fault": "",
+"props": "id,t,x,y,k=1,dir=1,hair=0,c=['#0a0418','#0c3c40','#18fcd8','#041414']",
+"from": [
+[
+"r6",
+164
+]
+]
+},
+"PaperPile": {
+"file": "works.tsx",
+"what": "tower of paper sheets",
+"words": "paper book data office library",
+"mark": "good",
+"fault": "",
+"props": "id,x,y,w=300,h=620,lit=1,c=['#a8dcfc','#7c98e8','#e8f4fc','#5c74c8'],lean=0,books=true",
+"from": [
+[
+"r6",
+196
+]
+]
+},
+"JetPlane": {
+"file": "works.tsx",
+"what": "passenger plane from above aside",
+"words": "plane aeroplane fly travel transport",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,r=0,c=['#ece4fc','#b8a8f0','#5c3cd0','#fcf01c','#8cb0f8']",
+"from": [
+[
+"r6",
+209
+]
+]
+},
+"GoldSign": {
+"file": "works.tsx",
+"what": "thick gold sign of money that turns",
+"words": "money dollar economy bank",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1",
+"from": [
+[
+"r6",
+209
+]
+]
+},
+"PlateFloor": {
+"file": "works.tsx",
+"what": "floor of tilted glass plates with lines of text",
+"words": "data ground computer net",
+"mark": "good",
+"fault": "",
+"props": "id,t,c=['#14306c','#2c5cac','#5c8ccc','#1c2c5c'],hot=[]",
+"from": [
+[
+"r6",
+209
+],
+[
+"r6",
+147
+]
+]
+},
+"TalkCards": {
+"file": "works.tsx",
+"what": "two speech cards one after the other",
+"words": "chat talk message phone",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,c=['#5c7ce8','#a880f0']",
+"from": [
+[
+"r6",
+209
+]
+]
+},
+"RoundStage": {
+"file": "works.tsx",
+"what": "round stage with beams, screen, pool of light, heads",
+"words": "stage theatre show hall audience",
+"mark": "good",
+"fault": "heads too round",
+"props": "id,t,scr=['#fc5cc0','#c80c84'],heads=true",
+"from": [
+[
+"r6",
+187
+]
+]
+},
+"Speaker": {
+"file": "works.tsx",
+"what": "small speaker with a tablet",
+"words": "person talk speaker scientist",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,c=['#1c2c94','#142074','#d8fc3c','#3c94e4']",
+"from": [
+[
+"r6",
+187
+]
+]
+},
+"PlainChair": {
+"file": "works.tsx",
+"what": "chair seen aside",
+"words": "chair room furniture",
+"mark": "good",
+"fault": "",
+"props": "x,y,k=1,c=['#8c0098','#5c0484','#7c10fc','#9c6cfc']",
+"from": [
+[
+"r5",
+26
+]
+]
+},
+"LeanGuitar": {
+"file": "works.tsx",
+"what": "guitar that leans, strings shake",
+"words": "guitar music instrument",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,r=18,c=['#9c04a8','#5c0484','#3c6cb8','#5c9cc8','#fc9ca0']",
+"from": [
+[
+"r5",
+26
+]
+]
+},
+"EaselBack": {
+"file": "works.tsx",
+"what": "easel with canvas from behind",
+"words": "art paint picture easel",
+"mark": "good",
+"fault": "",
+"props": "x,y,k=1,c=['#d88c0c','#b04414','#d06c30','#a01c28','#fce0b8','#8c1c24']",
+"from": [
+[
+"r5",
+28
+]
+]
+},
+"WoodStool": {
+"file": "works.tsx",
+"what": "three legged stool",
+"words": "stool chair furniture",
+"mark": "good",
+"fault": "",
+"props": "x,y,k=1,c=['#b42c1c','#8c1420','#6c0c24']",
+"from": [
+[
+"r5",
+28
+]
+]
+},
+"PaintPalette": {
+"file": "works.tsx",
+"what": "palette with colours",
+"words": "art paint colour",
+"mark": "good",
+"fault": "",
+"props": "x,y,k=1,r=0",
+"from": [
+[
+"r5",
+28
+]
+]
+},
+"SkyBag": {
+"file": "works.tsx",
+"what": "gas bag of a flying city",
+"words": "balloon airship sky city fly",
+"mark": "good",
+"fault": "lower deck simpler than the original",
+"props": "id,t,x,y,k=1",
+"from": [
+[
+"r5",
+58
+]
+]
+},
+"PastelHeap": {
+"file": "works.tsx",
+"what": "pastel cloud mass that climbs from a corner",
+"words": "cloud sky",
+"mark": "good",
+"fault": "",
+"props": "id,t,side=-1",
+"from": [
+[
+"r5",
+58
+]
+]
+},
+"StickFire": {
+"file": "works.tsx",
+"what": "fire of rising bars on crossed sticks",
+"words": "fire flame camp heat",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1",
+"from": [
+[
+"r5",
+52
+]
+]
+},
+"Croucher": {
+"file": "works.tsx",
+"what": "person who crouches and holds a hand out",
+"words": "person human early fire",
+"mark": "weak",
+"fault": "face and hands simpler than the original",
+"props": "t,x,y,k=1,dir=1,c=['#c04438','#a42c34','#d85c54','#4c0068','#5c00e0','#1cd89c']",
+"from": [
+[
+"r5",
+52
+]
+]
+},
+"GroundSlab": {
+"file": "works.tsx",
+"what": "thick slab as a floor for a small scene",
+"words": "ground floor stage",
+"mark": "good",
+"fault": "",
+"props": "x,y,w=1040,h=200,c=['#f8c02c','#fce09c','#f0704c','#d84c34']",
+"from": [
+[
+"r5",
+52
 ]
 ]
 }
