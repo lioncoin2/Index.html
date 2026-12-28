@@ -83,12 +83,21 @@ def gate(d):
             use=[p for p in N if p in Q and re.search(rf'<{p}[ />]',K.get(k,('',''))[1])]; good=[p for p in use if Q[p]['mark']!='no']
             if not good: E.append(f"{n}: {k} is drawn from nothing in the store ({'only from pieces marked no: '+', '.join(use) if use else 'no piece used'}); build it from pieces, or draw the missing piece beside its shot and put it in with parts.py add")
     return E
-KIN=dict(rock='rock stone boulder cliff mountain',ground='ground hill meadow field desert sand',water='sea water river wave lake',cloud='cloud smoke steam mist',fire='fire flame lava explosion blast',light='glow beam sun lamp ray',sky='sky star space night',planet='planet moon globe earth',plant='tree bush leaf grass flower',building='house building tower city street',room='room wall hall corridor lab',screen='screen monitor phone laptop window',machine='machine robot engine rocket car ship boat train',cell='cell virus bacterium blood dna',organ='brain heart lung bone skin organ',person='man woman people person crowd',hand='hand arm fingers',animal='animal bird fish cat dog spider',small='coin box book paper pill bottle',weather='rain snow lightning storm wind',chart='chart bar line map timeline sign')
 def missing():
-    for k,w in KIN.items():
-        W=w.split(); hit=[n for n,q in Q.items() if any(re.search(rf'\b{x}s?\b',(n+' '+q['what']+' '+q['words']).lower()) for x in W)]; g=[n for n in hit if Q[n]['mark']=='good']
-        sh=sum(any(re.search(rf'\b{x}s?\b',str(x_.get('see','')).lower()) for x in W) for p in glob.glob(H+'/library/shots/*.json') for x_ in shots(os.path.basename(p)[:-5]))
-        print(f"{k:9} {'MISSING' if not hit else 'WEAK' if not g else 'ok':8} good {len(g):2}  all {len(hit):2}  studied shots {sh:3}  {' '.join(g[:6])}")
+    """library/needs.json: named by hand, never guessed from a word"""
+    K,_=bodies(); D=json.load(open(H+'/library/needs.json'))['groups']; ok=weak=none=own=0; bad=[]
+    for g,G in D.items():
+        W=[];M=[];O=[]
+        for k,v in G.items():
+            for n in v:
+                if n!='~' and n.strip('!') not in Q and n.strip('!') not in K: bad.append(f'{k}: {n}')
+            if not v: none+=1; M.append(k)
+            elif v==['~']: own+=1; O.append(k)
+            elif all(n.endswith('!') or Q.get(n,{}).get('mark')=='weak' for n in v): weak+=1; W.append(k)
+            else: ok+=1
+        print(f"{g}: {len(G)-len(M)-len(W)-len(O)} of {len(G)} covered\n   ASK FOR A VIDEO {', '.join(M) or '-'}\n   DRAW OURSELVES {', '.join(O) or '-'}\n   WEAK {', '.join(W) or '-'}")
+    print(f'all: {ok} covered, {weak} weak, {own} to draw ourselves, {none} to ask for'); 
+    if bad: sys.exit('unknown pieces: '+' | '.join(bad))
 if __name__=='__main__':
     a=sys.argv[1:] or ['help']
     if a[0]=='find': find(a[1:])

@@ -1,0 +1,524 @@
+{
+ "about": "What films on many things need -> pieces that cover it. ~ = no studied film shows it, but it is stiff or simple: draw it with agents/takhayyuli.md. Empty = it lives by its movement or is a whole place: ask the user for a video of exactly that. ! = piece is weak.",
+ "groups": {
+  "body": {
+   "brain": [
+    "BrainSide"
+   ],
+   "head cut open": [
+    "OpenHead"
+   ],
+   "lungs": [
+    "LungPair"
+   ],
+   "small heart": [
+    "LungPair"
+   ],
+   "big heart that beats, chambers and valves": [],
+   "stomach": [],
+   "liver": [],
+   "kidney": [
+    "kidney"
+   ],
+   "bowel": [],
+   "bladder": [
+    "FillOrgan"
+   ],
+   "skeleton": [
+    "BoneMan"
+   ],
+   "muscles": [],
+   "eye near": [
+    "EyeNear"
+   ],
+   "eye cut open": [
+    "~"
+   ],
+   "ear cut open": [
+    "~"
+   ],
+   "skin and hair cut": [
+    "~"
+   ],
+   "tooth": [
+    "~"
+   ],
+   "blood vessel with red cells": [
+    "~"
+   ],
+   "nerve end": [
+    "NerveCup",
+    "NerveGap"
+   ],
+   "nerve net": [
+    "NerveStars"
+   ],
+   "net of vessels": [
+    "NetBody"
+   ],
+   "unborn child": [],
+   "strand of life": [
+    "RungHelix"
+   ]
+  },
+  "small world": {
+   "cell": [
+    "RoomCell",
+    "RuffCell",
+    "SwellCell"
+   ],
+   "germ": [
+    "KnobGerm",
+    "Germs"
+   ],
+   "hook cell": [
+    "HookCell"
+   ],
+   "bacterium": [
+    "bacterium"
+   ],
+   "atoms and crystal grid": [
+    "BallLattice"
+   ],
+   "one atom with its shells": [
+    "~"
+   ],
+   "wound and scar": [
+    "~"
+   ]
+  },
+  "animals": {
+   "cat": [
+    "CatSit"
+   ],
+   "mouse": [
+    "MouseSide"
+   ],
+   "small dog": [
+    "PupJump"
+   ],
+   "ape": [
+    "ApeStand"
+   ],
+   "dolphin from the front": [
+    "DolphinFront"
+   ],
+   "small fish": [
+    "RoundFish",
+    "FishSwarm"
+   ],
+   "long-necked dinosaur": [
+    "LongNeck!"
+   ],
+   "flying dinosaur": [
+    "SkinFlyer!"
+   ],
+   "ant": [
+    "Ant!"
+   ],
+   "stinging fly": [
+    "LongFly"
+   ],
+   "bird in flight": [
+    "flier"
+   ],
+   "octopus": [
+    "octopus"
+   ],
+   "jelly fish": [
+    "jelly"
+   ],
+   "whale": [],
+   "shark": [],
+   "snake": [],
+   "spider": [],
+   "bee and butterfly": [],
+   "horse": [],
+   "lion or wolf that runs": [],
+   "elephant": [],
+   "cow, sheep, hen": [],
+   "hunting dinosaur": []
+  },
+  "people": {
+   "stands and talks": [
+    "Medic",
+    "LabMan"
+   ],
+   "walks": [
+    "CoatFigure"
+   ],
+   "leans": [
+    "LeanWalker"
+   ],
+   "plays an instrument": [
+    "SitBack"
+   ],
+   "sleeps": [
+    "WardBed"
+   ],
+   "drinks": [
+    "StrawKid"
+   ],
+   "crowd": [
+    "CrowdOne",
+    "CupCrowd"
+   ],
+   "soldier": [
+    "ToySoldier"
+   ],
+   "space suit": [
+    "SuitHead"
+   ],
+   "runs, whole body from the side": [],
+   "swims": [],
+   "fights or plays sport": [],
+   "works with the hands on a site": [],
+   "child at school": [],
+   "old person": [],
+   "family at a table": [],
+   "hand that holds and points": [
+    "OpenPalm",
+    "GloveHold"
+   ]
+  },
+  "nature": {
+   "tree": [
+    "WideTree",
+    "Leaves"
+   ],
+   "fir under snow": [
+    "SnowFir"
+   ],
+   "bush": [
+    "LowBush"
+   ],
+   "mountain": [
+    "Mesa"
+   ],
+   "river": [
+    "LongRiver"
+   ],
+   "lake": [
+    "RoundLake"
+   ],
+   "reef": [
+    "Coral"
+   ],
+   "fire mountain": [
+    "FireMount"
+   ],
+   "camp fire": [
+    "StickFire"
+   ],
+   "cracked ground": [
+    "CrackPlain"
+   ],
+   "earth layers": [
+    "EarthWater",
+    "CutGround"
+   ],
+   "snow day": [
+    "SnowFir"
+   ],
+   "sun": [
+    "FaceSun"
+   ],
+   "rain cloud": [
+    "FaceCloud"
+   ],
+   "lightning": [
+    "BigBolt"
+   ],
+   "sea with big waves": [
+    "SwirlSea!"
+   ],
+   "ship-high wave that breaks": [],
+   "whirl storm seen from above": [
+    "StormLand"
+   ],
+   "tornado": [],
+   "sand desert with dunes": [],
+   "ice land and ice bergs": [],
+   "land slide, earth quake": [],
+   "wood fire": [],
+   "spring that shoots up": [
+    "geyser"
+   ],
+   "waterfall": [],
+   "flood in a street": [],
+   "night sky with moon": [
+    "Night"
+   ]
+  },
+  "space": {
+   "earth": [
+    "LandBall"
+   ],
+   "planet cut": [
+    "PlanetCut"
+   ],
+   "rocks": [
+    "SpaceRock"
+   ],
+   "jet of light": [
+    "StarJet"
+   ],
+   "black hole": [
+    "twinholes"
+   ],
+   "rocket at the start": [
+    "liftoff"
+   ],
+   "space station and satellite": [
+    "~"
+   ],
+   "rover on another planet": [],
+   "moon near": [
+    "~"
+   ],
+   "sun near, with flames": [
+    "sunstorm"
+   ],
+   "whole system of planets": [
+    "~"
+   ],
+   "galaxy": [
+    "twinholes!"
+   ]
+  },
+  "town": {
+   "towers": [
+    "CityRow",
+    "NightTown"
+   ],
+   "house": [
+    "TileHouse",
+    "IsleHouse"
+   ],
+   "works": [
+    "SmallWorks"
+   ],
+   "car factory": [
+    "RobotArm",
+    "CarShell",
+    "RollBelt"
+   ],
+   "server hall": [
+    "RackWall"
+   ],
+   "reactor cut open": [
+    "CutTank"
+   ],
+   "hospital room": [
+    "WardBed",
+    "CurtainFold"
+   ],
+   "laboratory": [
+    "Microscope"
+   ],
+   "desk": [
+    "DeskBits",
+    "LongTable"
+   ],
+   "couch and table": [
+    "SoftCouch",
+    "RoundTable"
+   ],
+   "stage": [
+    "RoundStage"
+   ],
+   "road with cars": [
+    "RoadCar"
+   ],
+   "bridge": [
+    "~"
+   ],
+   "school room": [],
+   "market or shop": [],
+   "kitchen": [],
+   "airport": [],
+   "harbour": [],
+   "farm with animals": [],
+   "court": [
+    "~"
+   ],
+   "prison": [
+    "~"
+   ],
+   "castle, old town": [],
+   "temple of the ancients": [],
+   "pyramid": [
+    "StonePyramid"
+   ],
+   "building site with crane": [],
+   "street seen by a walker by day": []
+  },
+  "traffic": {
+   "car, van, lorry": [
+    "RoadCar"
+   ],
+   "plane": [
+    "JetPlane"
+   ],
+   "fighter plane": [
+    "FightJet"
+   ],
+   "tank": [
+    "ToyTank"
+   ],
+   "small boat": [
+    "OldBoat",
+    "race"
+   ],
+   "yacht on the sea": [
+    "seatrip"
+   ],
+   "jet engine cut open": [
+    "jetengine"
+   ],
+   "flying car": [
+    "SkyCar"
+   ],
+   "train": [],
+   "big ship at sea": [],
+   "submarine": [],
+   "helicopter": [],
+   "bicycle and motor cycle": [],
+   "rocket weapon": [
+    "~"
+   ],
+   "drone": [
+    "~"
+   ]
+  },
+  "machines": {
+   "laptop": [
+    "FrontLaptop",
+    "SlantLaptop"
+   ],
+   "robot arm": [
+    "RobotArm"
+   ],
+   "circuit": [
+    "CircuitMat"
+   ],
+   "writing machine": [
+    "TypeBox"
+   ],
+   "syringe": [
+    "Needle"
+   ],
+   "drill": [
+    "BlockShaft"
+   ],
+   "telephone in a hand": [
+    "~"
+   ],
+   "television": [
+    "~"
+   ],
+   "clock": [
+    "~"
+   ],
+   "gears that turn": [
+    "~"
+   ],
+   "battery, solar field, wind wheel": [
+    "~"
+   ],
+   "oil pump": [],
+   "camera": [
+    "~"
+   ],
+   "robot that walks": []
+  },
+  "money and food": {
+   "notes": [
+    "NotePile"
+   ],
+   "coin and box": [
+    "CoinBox"
+   ],
+   "gold": [
+    "GoldSign"
+   ],
+   "harvest": [
+    "HarvestPots"
+   ],
+   "burger and cup": [
+    "StackBun",
+    "StrawKid"
+   ],
+   "bread": [
+    "priceweight"
+   ],
+   "meat and vegetables near": [],
+   "shop shelf": [
+    "priceweight"
+   ],
+   "graph": [
+    "LoopGraph"
+   ],
+   "bank and safe": [
+    "~"
+   ],
+   "price tag": [
+    "PillJar"
+   ]
+  },
+  "signs and tools": {
+   "lock": [
+    "PadLock"
+   ],
+   "cards": [
+    "NameCard"
+   ],
+   "board of choice": [
+    "CutFrame"
+   ],
+   "news page": [
+    "NewsSheet"
+   ],
+   "video page": [
+    "FilmPage"
+   ],
+   "talk window": [
+    "TalkPane"
+   ],
+   "world map": [
+    "FlatMap"
+   ],
+   "time line": [
+    "TimeStems"
+   ],
+   "maze": [
+    "MazePlate"
+   ],
+   "scissors": [
+    "CutShears"
+   ],
+   "scale (justice)": [
+    "priceweight"
+   ],
+   "book that opens": [
+    "~"
+   ],
+   "key": [
+    "~"
+   ],
+   "magnet": [
+    "~"
+   ],
+   "bomb and mushroom cloud": [
+    "PuffBlast"
+   ],
+   "glass that breaks": [],
+   "flag that waves": [
+    "flagline"
+   ],
+   "chess": [
+    "~"
+   ]
+  }
+ }
+}
