@@ -927,3 +927,21 @@ Judges (each saw only one version): v1 6/10, v2 6.5/10. Faces were the weakest p
 | muffled sound, 6 accents above 500 Hz | rumbles carried the effects | wet, bright, near sounds, one per event |
 
 Rules: a face is checked at 1100 px, mouth open and shut, before anything is rendered in full. An enlarged zone may never cross the middle line. In a comparison both halves keep one frame.
+
+### `side`, fourth version (after the judge gave version 3 a 7/10 and a blind viewer told the whole story back)
+
+The blind viewer named stomach and gullet with 93 of 100 and gave the script's cause sentence word for word. Both named the same first fault: the face ("more monster than sick man").
+
+| what was seen | real cause | what was done |
+|---|---|---|
+| swollen pads round the eyes, sharp ridge between them | enlarging bends the skin, and every face shift adds creases | `soft()`: after each change of the face the skin is ironed 26 times; rims of eyes, lips and nostrils are left alone. The single strongest step for a cartoon face |
+| brows in the hair, long nose | they were placed on the body before it was enlarged | brows .1 lower, nose tip up, nose zone 1.28 to 1.16 |
+| lashes like stitches | many short hairs on a closed lid | closed eye = one dark curved line, a few hairs at the outer corner |
+| torn folds down the middle of back and chest | the noise for the folds was multiplied by the sign of x: a step at the middle line | the distance from the middle is used instead, without the sign |
+| ragged edge where the arm covers the organs | whole triangles were in or out | a smooth weight per point, cut in the shader |
+| "acid gets out here too" on the good side | splashes flew past the ring | they bounce back in front of it; nothing yellow may ever be on the wrong side of the ring |
+| acid stood as a slope | the ring stayed open while it drained | the ring shuts, the rest is caught in the gullet: this also tells why it burns on |
+| damage came in .6 s | wall and level changed together | the wall reddens first, pits grow while the acid is still there, then it drains |
+| a hand cut by the blanket | wrist went straight from pose to pose | the hand is lifted on its way |
+
+Rules: a strange mark along the middle line of a body is a sign error in the formula, not a problem of the mesh. On the good side of a comparison not one drop may do what it does on the bad side.
