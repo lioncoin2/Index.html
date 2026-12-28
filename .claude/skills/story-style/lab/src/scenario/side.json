@@ -54,7 +54,7 @@
    "link": "because the ring at the end of the gullet gives way for a moment, the way is open in both",
    "bad": "a first tongue of acid runs into the gullet and stays there",
    "good": "acid splashes at the rim and falls back",
-   "camera": "hardly moves",
+   "camera": "one slow push, the same frame in both panels",
    "sound": "squish, splash",
    "source": 4
   },
@@ -66,7 +66,7 @@
    "link": "because acid lies above the opening, the next time it runs further",
    "bad": "acid reaches the middle of the gullet, the wall turns pink",
    "good": "it splashes again, a swallow clears the drops away",
-   "camera": "begins to come closer",
+   "camera": "one slow push, the same frame in both panels",
    "sound": "squish, rising ticks",
    "source": 2
   },
@@ -77,8 +77,8 @@
    ],
    "link": "because the ring stays weak and nothing pulls the acid back, it runs all the way",
    "bad": "the ring gives way, acid runs up to the throat and fizzes",
-   "good": "the biggest splash falls back, the ring closes; the camera goes to the stomach at work",
-   "camera": "pushes in on the opening",
+   "good": "the biggest splash falls back, the ring closes",
+   "camera": "one slow push, the same frame in both panels",
    "sound": "thud, drum, wet splashes",
    "source": 2
   },
@@ -88,9 +88,9 @@
     16.6
    ],
    "link": "because acid keeps lying on it, the lining becomes inflamed",
-   "bad": "the wall swells, craters open in it, acid still runs over them",
+   "bad": "the acid drains and shows raw craters, floods again, drains again; the heart beats faster",
    "good": "the acid jumps three more times and falls back, the stomach kneads the food small, its level sinks",
-   "camera": "each panel on its own subject: gullet | whole stomach",
+   "camera": "one slow push, the same frame in both panels",
    "sound": "fizz / calm notes",
    "source": 4
   },

@@ -906,3 +906,24 @@ Way of work that saved time: the inside was drawn first and judged by one questi
 | a fold of the shirt tore at the armpit | bone weights changed too fast there | weights of the shirt smoothed ten times |
 
 Rule: when posture is the difference, keep bed, camera and head on the same side of the picture and turn only the sleeper; the inside picture is then a true mirror, and gravity explains it.
+
+### `side`, second and third version
+
+Judges (each saw only one version): v1 6/10, v2 6.5/10. Faces were the weakest part both times (v2: 4.5).
+
+| what the judge saw | why | what was done |
+|---|---|---|
+| a man from another maker | a true-to-life body beside caricatures | `toon()`: eyes, nose, mouth, ears blown up round their middle; thick locks, slab brows |
+| broken teeth, cuts at the corners of the mouth | the inside of the mouth was painted by guessing from depth | `seen()`: sight lines leave every point of the lower face; where none gets away it is inside. That part is cut out and a real hollow, a row of teeth and a tongue stand there |
+| a hard crease between the eyes, a flap at the temple | the two enlarged eye zones crossed the middle, or stopped at a step | every zone fades to nothing at the middle of the face, at the temple and into the depth |
+| lids like balls | the zone was as strong in depth as in width | half the strength in depth, flatter eyeball, a thin lash line with short even lashes |
+| drops like stickers | big, white, over brows and lids | small, clear, at the temples only |
+| the pain only glows | overlay | the glow is light inside the skin and shirt material, the face acts, coughs shake the trunk |
+| restless camera, two different pictures | each half had its own move | one slow push, the same frame in both halves, so that burned and clean gullet can be compared |
+| the damage stands still under the acid | the acid never left | it drains once and shows the raw wall, comes back, drains again |
+| the chest is empty | lungs and pipes only | a beating heart that goes faster when it burns |
+| organs over the arm in front of them | they are drawn over everything | `armsOver()`: the arms are drawn once more on top |
+| bristles on round edges | half circles start upright, one net cell high | rounder profile (power .74), depth that begins gently |
+| muffled sound, 6 accents above 500 Hz | rumbles carried the effects | wet, bright, near sounds, one per event |
+
+Rules: a face is checked at 1100 px, mouth open and shut, before anything is rendered in full. An enlarged zone may never cross the middle line. In a comparison both halves keep one frame.
