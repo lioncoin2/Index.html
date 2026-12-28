@@ -45,11 +45,24 @@ Test of the keeper (28 mixed pictures, blind, `rules.py measure_eyes`): it refus
 5. Is somebody or something DOING something? No neutral stand from the side.
 6. Is any part repeated unchanged (tree, window, dust)?
 
+## B Bodies (a still cannot show it; keeper: `agents/body-keeper.md`)
+Proof: the user refused every person of three scenes, and two of them a second time after the drawer had called them clean. `rules.py strips FILM DRAFT.mp4` puts out twelve frames of every scene, a fresh `body-keeper` answers, `rules.py bodies FILM answers.txt` stores it, and the last render waits for it. ONE `no` refuses a scene. The keeper never repairs; people are drawn by `body-drawer`, who never judges.
+Test of the keeper (21 strips, two fresh keepers, blind): refused 0 of 8 studied, 3 of 3 the user had refused, 0 of 3 of their repairs (the user has not judged those yet), 3 of 7 others of ours. Studied strips were tall films and ours wide, so only half blind. Its weak spot is B3.
+| law | in short |
+|---|---|
+| B1 roots | arms come out of the shoulder, legs out of the hip |
+| B2 joints | elbow, knee, wrist bend like a person's |
+| B3 one view | trunk, hips, legs, feet seen from one side |
+| B4 sizes | hand about half a head, both arms equal, short neck, legs nearly half of the height |
+| B5 one body | no seams, spikes, loose parts; one skin |
+| B6 contact | hands hold, feet stand, riders sit |
+| B7 life | recorded movement, opposite arm and leg, nothing frozen, nothing jumps |
+
 ## M Movement, S Story, T Sound
 | law | check |
 |---|---|
 | M1 movement comes from a measured track or a row of `MOVES.md` | motion-director |
-| M0 people move by a recorded body (`library/bodymoves`), animals by measured gaits (`library/gaits.json`); the drawing is the second layer | motion-director |
+| M0 people move by a recorded body (`library/bodymoves`), animals by measured gaits (`library/gaits.json`); the drawing is the second layer | body-keeper (people), motion-director |
 | M2 cause is seen, effect within .2 s | `film.py motion` and eyes |
 | M5 a planted foot, wheel or floor goes at the speed of the ground; if the ground stands, the body travels | `gait.tsx` numbers, frames in a row |
 | M6 no turn or place jumps between two frames without a cause; two moves of one thing never overlap by adding | `tools/jumps.py`, then the two frames |
@@ -69,6 +82,6 @@ J4 Never the channel's characters, faces, logo, music or sentences.
 
 ## How they work
 1. Learn: `rules.py learned` must be clean, then `rules.py learn` sets the limits anew.
-2. Plan: P-laws. 3. Stills: `rules.py check FILM` names the broken law, the worst scenes and the repair. 4. Repair, check again. 5. `eye-keeper` on every scene; faces that fall go to `face-drawer`, the rest to the one who drew them. 6. Blind judge, `rules.py judge`. 7. `film.py render` refuses the last render until all this is kept; `--draft` is always free.
+2. Plan: P-laws. 3. Stills: `rules.py check FILM` names the broken law, the worst scenes and the repair. 4. Repair, check again. 5. `eye-keeper` on every scene; faces that fall go to `face-drawer`, the rest to the one who drew them; then `body-keeper` on the strips of the draft, bodies that fall go to `body-drawer`. 6. Blind judge, `rules.py judge`. 7. `film.py render` refuses the last render until all this is kept; `--draft` is always free.
 An exception stands in the scene with its reason: `"law":{"C2":"the flag of the enemy fills the picture"}`.
 **What the laws cannot do:** a film can keep every C-law and still be drawn badly. They stop known faults; E and J decide about beauty.

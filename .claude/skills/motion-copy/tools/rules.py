@@ -4,6 +4,8 @@ rules.py learned [rN ..]       L-laws: is everything stored of every studied fil
 rules.py check FILM_DIR        P-laws from film.json, C-laws from one still of every scene; writes FILM_DIR/laws.json; ends with an error when a law is broken
 rules.py look FILM_DIR         puts one picture of every scene, named by the scene, in FILM_DIR/eyes for the eye-keeper (after check)
 rules.py eyes FILM_DIR ANSWERS.txt   E-laws: stores the lines of the eye-keeper; a scene falls with a no in E1 or two other no
+rules.py strips FILM_DIR DRAFT.mp4 [scene ..]   twelve frames of every scene (six .12 s apart, six over the rest) in FILM_DIR/bodies for the body-keeper
+rules.py bodies FILM_DIR ANSWERS.txt  B-laws: stores the lines of the body-keeper; one no refuses the scene
 rules.py measure_eyes KEY.json ANSWERS.txt   how well the keeper tells studied pictures from ours (test of the agent)
 rules.py judge FILM_DIR LIKENESS "main fault"   writes down what the blind judge gave (J-law)
 rules.py user FILM_DIR "words of the user"      the user wants the film although a J-law is not met; only after they said so
@@ -59,14 +61,34 @@ def plan(F,d):
     return E
 def job(f):
     import cv2,cards; cv2.setNumThreads(1); I=cv2.imread(f); return f,feat(cards.card(cv2.resize(I,(1280,720) if I.shape[1]>=I.shape[0] else (720,1280),interpolation=cv2.INTER_AREA)))
-def answers(f):
+def answers(f,k='E',n=6):
     import re
     A={}
     for z in open(f):
-        m=re.match(r'\W*([\w-]+)\W*\|',z); q=dict(re.findall(r'(E[1-6])\s*=\s*(yes|no|na)\b',z,re.I))
-        if m and len(q)==6: A[m.group(1)]=(q:={k:v.lower() for k,v in q.items()},z.split('|')[-1].strip())
+        m=re.match(r'\W*([\w-]+)\W*\|',z); q=dict(re.findall(rf'({k}[1-{n}])\s*=\s*(yes|no|na)\b',z,re.I))
+        if m and len(q)==n: A[m.group(1)]=(q:={k:v.lower() for k,v in q.items()},z.split('|')[-1].strip())
     return A
 falls=lambda q:q['E1']=='no' or sum(q[k]=='no' for k in('E2','E3','E4','E5','E6'))>1
+def times(d): return json.loads(sp.run([sys.executable,S+'/tools/film.py','times',d],capture_output=True,text=True,check=True).stdout.strip().splitlines()[-1])
+def strip(video,a,b,out):
+    """six frames .12 s apart, six over the rest"""
+    import cv2
+    c=cv2.VideoCapture(video); fps=c.get(5) or 30; b=min(b,c.get(7)/fps)-.05; n=min(.12,(b-a)/12); ts=[a+.05+i*n for i in range(6)]; ts+=[ts[-1]+(b-ts[-1])*(i+1)/6 for i in range(6)]; P=[]
+    for i,t in enumerate(ts):
+        c.set(1,round(t*fps)); ok,I=c.read()
+        if not ok: sys.exit(f'{video}: no frame at {t:.2f} s')
+        h,w=I.shape[:2]; k=640/max(h,w); I=cv2.resize(I,(round(w*k),round(h*k)),interpolation=cv2.INTER_AREA); cv2.putText(I,str(i+1),(8,24),0,.7,(255,255,255),4,16); cv2.putText(I,str(i+1),(8,24),0,.7,(0,0,0),1,16); P.append(I)
+    m=6 if P[0].shape[0]>P[0].shape[1] else 4; cv2.imwrite(out,np.vstack([np.hstack(P[i:i+m]) for i in range(0,12,m)]))
+def strips(d,v,only):
+    import shutil,cv2
+    D=d+'/bodies'; shutil.rmtree(D,ignore_errors=True); os.makedirs(D); tm=[s for s in times(d) if not only or s['id'] in only]; n=cv2.VideoCapture(v); T=n.get(7)/(n.get(5) or 30); end=max(s['to'] for s in times(d))
+    if abs(T-end)>1: sys.exit(f'{v} has {T:.1f} s, the film {end:.1f} s: render the whole film as a draft first')
+    [strip(v,s['from'],s['to'],f"{D}/{s['id']}.jpg") for s in tm]; print(len(tm),'strips in',D)
+def bodies(d,f):
+    F=json.load(open(d+'/film.json')); A=answers(f,'B',7); ids=[s['id'] for s in F['scenes']]; miss=[i for i in ids if i not in A]
+    if miss: sys.exit(f'no answer for {miss}')
+    ex={s['id']:s.get('law') or {} for s in F['scenes']}; bad=[i for i in ids if any(v=='no' and k not in ex[i] for k,v in A[i][0].items())]; [print('REFUSED',i,' '.join(k for k,v in A[i][0].items() if v=='no'),'|',A[i][1]) for i in bad]
+    L=d+'/laws.json'; J=json.load(open(L)) if os.path.exists(L) else {}; J['bodies']=dict(film=stamp(d),fall=bad); json.dump(J,open(L,'w'),ensure_ascii=False,indent=1); print(f'{len(bad)} of {len(ids)} scenes refused:','PASS' if not bad else 'FAIL'); return not bad
 def eyes(d,f):
     F=json.load(open(d+'/film.json')); A=answers(f); ids=[s['id'] for s in F['scenes']]; miss=[i for i in ids if i not in A]
     if miss: sys.exit(f'no answer for {miss}')
@@ -95,7 +117,7 @@ def check(d):
         if bad: w=sorted(zip(A,tm),key=lambda x:x[0][k],reverse=v>hi)[:6]; print('       worst:',' '.join(f"{s['id']}={x[k]:.2f}" for x,s in w),'->',how); 
     v=change(A); bad=v<T['change'][0]; n+=bad; out['C9']=round(v,2); print(f"{'C9':5}{'neighbours differ in hue or light':32}{v:6.2f}  {T['change'][0]} - 1  {'BROKEN' if bad else 'kept'}")
     [print('BROKEN',e) for e in E]; ok=not E and n<=T['allowed']; J={}
-    if os.path.exists(d+'/laws.json'): J={k:v for k,v in json.load(open(d+'/laws.json')).items() if k in('judge','user','eyes')}
+    if os.path.exists(d+'/laws.json'): J={k:v for k,v in json.load(open(d+'/laws.json')).items() if k in('judge','user','eyes','bodies')}
     json.dump(dict(film=stamp(d),numbers=out,broken=n,plan=E,ok=ok,**J),open(d+'/laws.json','w'),ensure_ascii=False,indent=1); print(f"{n} colour and form laws broken ({T['allowed']} allowed: no studied film breaks more), {len(E)} plan laws broken:",'PASS' if ok else 'FAIL'); return ok
 def gate(d):
     """called by film.py before the last render: list of what is missing"""
@@ -109,6 +131,9 @@ def gate(d):
     e=J.get('eyes')
     if not e or e['film']!=stamp(d): E.append('E the eye-keeper has not seen this state of the film: rules.py look, eye-keeper, rules.py eyes')
     elif e['fall']: E.append('E scenes the eye-keeper refused: '+' '.join(e['fall']))
+    e=J.get('bodies')
+    if not e or e['film']!=stamp(d): E.append('B the body-keeper has not seen this state of the film: rules.py strips, body-keeper, rules.py bodies')
+    elif e['fall']: E.append('B scenes the body-keeper refused: '+' '.join(e['fall']))
     j=J.get('judge')
     if not j: E.append('J1 no blind judge has seen it: exam.py mix, hand-judge, then rules.py judge')
     elif j['likeness']<GOAL and not J.get('user'): E.append(f"J2 the blind judge gave {j['likeness']}, {GOAL} is the goal ({j['fault']}): repair, or show the user the number and write down their yes with rules.py user")
@@ -120,6 +145,8 @@ if __name__=='__main__':
     elif a[0]=='learned': sys.exit(1 if learned(a[1:]) else 0)
     elif a[0]=='check': sys.exit(0 if check(a[1].rstrip('/')) else 1)
     elif a[0]=='eyes': sys.exit(0 if eyes(a[1].rstrip('/'),a[2]) else 1)
+    elif a[0]=='strips': strips(a[1].rstrip('/'),a[2],a[3:])
+    elif a[0]=='bodies': sys.exit(0 if bodies(a[1].rstrip('/'),a[2]) else 1)
     elif a[0]=='measure_eyes': measure_eyes(a[1],a[2])
     elif a[0]=='look':
         import shutil; d=a[1].rstrip('/'); L=d+'/laws.json'
