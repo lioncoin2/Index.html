@@ -2,6 +2,7 @@
 rules.py learn                 limits from library/cards (after every new film), and the proof: how many stretches of the studied films keep them
 rules.py learned [rN ..]       L-laws: is everything stored of every studied film?
 rules.py check FILM_DIR        P-laws from film.json, C-laws and H-laws (tools/hues.py) from one still of every scene; writes FILM_DIR/laws.json; ends with an error when a law is broken
+rules.py picture PIC.jpg ..     C6, C7, C8, H5 of single 1280 x 720 pictures without writing (MUTE=1 tools/preview.sh), beside the limits; seconds, for drawers
 rules.py look FILM_DIR         puts one picture of every scene, named by the scene, in FILM_DIR/eyes for the eye-keeper (after check)
 rules.py eyes FILM_DIR ANSWERS.txt   E-laws: stores the lines of the eye-keeper; a scene falls with a no in E1 or two other no
 rules.py strips FILM_DIR DRAFT.mp4 [scene ..]   twelve frames of every scene (six .12 s apart, six over the rest) in FILM_DIR/bodies for the body-keeper
@@ -177,6 +178,11 @@ if __name__=='__main__':
     if not a: sys.exit(__doc__)
     if a[0]=='learn': learn()
     elif a[0]=='learned': sys.exit(1 if learned(a[1:]) else 0)
+    elif a[0]=='picture':
+        from multiprocessing import Pool; T=json.load(open(G)); h=json.load(open(S+'/library/hues.json'))
+        with Pool(min(3,len(a)-1)) as p: R=p.map(job,a[1:])
+        print(f"{'picture':34} middle forms (<{T['mid'][1]})  small forms (<{T['small'][1]})  rims (<{T['rims'][1]})  hard edges (<.143)")
+        for f,x in R: print(f"{os.path.basename(f)[:34]:34} {x['mid']:10.0f} {x['small']:20.0f} {x['rims']:16.0f} {x['edge']:16.3f}")
     elif a[0]=='check': sys.exit(0 if check(a[1].rstrip('/')) else 1)
     elif a[0]=='eyes': sys.exit(0 if eyes(a[1].rstrip('/'),a[2]) else 1)
     elif a[0]=='strips': strips(a[1].rstrip('/'),a[2],a[3:])

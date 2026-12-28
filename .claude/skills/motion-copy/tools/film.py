@@ -340,10 +340,16 @@ def sound(T,sc,end,out):
         for h,v in ((55,.03),(82.4,.018),(110,.014),(164.8,.007)): mu+=v*np.sin(2*np.pi*h*t)*(1+.35*np.sin(2*np.pi*t/7+h))
     k=int(.12*r); v=np.sqrt(np.convolve(np.pad(vo**2,(k,k)),np.ones(k)/k,'same')[k:-k])[:n] if MEAS else np.zeros(n); duck=1-.6*np.clip(v/.05,0,1); mix=vo+mu*duck+fx*.8*(1-.35*np.clip(v/.05,0,1)); fd=int(.6*r); mix[-fd:]*=np.linspace(1,0,fd); mix=np.tanh(mix*1.05)
     w=wave.open(out,'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(r); w.writeframes((mix*32000).astype(np.int16).tobytes()); return env
+LOCK=[]
+def alone(W):
+    """one still or render of a film folder at a time, until this program ends: rules.py check builds without writing, and once took the writing out of a render that was running"""
+    import fcntl; f=open(W+'/.lock','w'); LOCK.append(f)
+    try: fcntl.flock(f,fcntl.LOCK_EX|fcntl.LOCK_NB)
+    except BlockingIOError: print('another still or render of this film is running, waiting for it',file=sys.stderr,flush=True); fcntl.flock(f,fcntl.LOCK_EX)
 def build(draft=False):
     E=check(quiet=True)
     if E: print('\n'.join('ERROR   '+e for e in E)); raise SystemExit('fix the plan first')
-    T,sc,end=resolve(); W=D+'/.work'; os.makedirs(W+'/src',exist_ok=True); shutil.rmtree(W+'/public',ignore_errors=True); os.makedirs(W+'/public/film'); shutil.rmtree(W+'/src/things',ignore_errors=True); shutil.copytree(S+'/engine/src',W+'/src',dirs_exist_ok=True); shutil.copy(S+'/engine/package.json',W)
+    T,sc,end=resolve(); W=D+'/.work'; os.makedirs(W+'/src',exist_ok=True); alone(W); shutil.rmtree(W+'/public',ignore_errors=True); os.makedirs(W+'/public/film'); shutil.rmtree(W+'/src/things',ignore_errors=True); shutil.copytree(S+'/engine/src',W+'/src',dirs_exist_ok=True); shutil.copy(S+'/engine/package.json',W)
     if not os.path.lexists(W+'/node_modules'): os.symlink(C+'/node_modules',W+'/node_modules')
     shutil.copytree(D+'/pictures',W+'/public/film',dirs_exist_ok=True) if os.path.isdir(D+'/pictures') else None
     env=sound(T,sc,end,W+'/public/mix.wav'); K=tracks(); use={t['id'] for t in used(sc,'track')}; z=((540,960) if TALL else (960,540)) if draft else (P.get('w',1920),P.get('h',1080))

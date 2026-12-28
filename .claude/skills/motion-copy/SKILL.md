@@ -23,7 +23,7 @@ First use on a machine: `tools/setup.sh` (then always `~/.cache/motion-copy/venv
 | place | what | how to use it |
 |---|---|---|
 | `RULES.md` | the laws | whole, or the parts in a pack |
-| `guide/` | BRAIN (steps, who does what, where new knowledge goes), STYLE (sentence -> scene), ORIGINALS (how the studied films draw), HAND (our drawing tools), SCRIPT, ENGINE (film.json), SOUND, PROMPTS, LEARN, DRAW-TASK (sheet for drawers) | short pages, read what the pack gives |
+| `guide/` | BRAIN (steps, who does what, where new knowledge goes), STYLE (sentence -> scene), ORIGINALS (how the studied films draw), HAND (our drawing tools), SCRIPT, ENGINE (film.json), SOUND, PROMPTS, LEARN, DRAW-TASK (sheet for drawers), CALM (second round of every drawing) | short pages, read what the pack gives |
 | `lookup/` | OBJECTS (every thing), MOVES (every movement), LESSONS (from copying), LOOK (colour worlds) | never whole: `know.py find` |
 | `agents/` | one brief per job (`agents/README.md`), linked in `.claude/agents/` | `know.py pack ROLE` |
 | `library/` | data: `parts.json` store of pieces, `recipes.json` scenes to copy, `worlds.json`, `face_worlds.json`, `look_lock.json`, `cards/ shots/ motion/ tracks/ bodymoves/ scripts/ sfx/` measurements | only through tools: `parts.py`, `recipe.py`, `shots.py`, `cards.py`, `movers.py`, `keep.py` |
