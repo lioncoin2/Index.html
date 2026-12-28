@@ -9,3 +9,6 @@ s01 button and cables · s02 waste by day, wash by night · s03 flood in the net
 4. Star cells have short thick arms with round ends; long narrow arms become flowers.
 5. Cables: slack bows that swing 24 px and arrive .06 s apart from all sides; the plug turns to its hole.
 6. Big calm face: only eyes and mouth move while the open forehead works. The more happens inside, the less the face may do.
+
+## Against the studied film (match.py, 4 pieces x 9 rows)
+First render 31 of 36 rows inside, after one repair 32. Still off: s01 tones .79 and too much moves (1.66), s03 more black than there (1.47, our lumps and cells are fewer), s04 .69 of the movement.

@@ -10,3 +10,6 @@ s01 globe with a tap · s02 lake, sun, cross clouds · s03 pipes to the tank · 
 5. The worst picture and the joke lie one camera move apart; straight up, .7 s, no cut.
 6. "Nearly still" pictures need moving light: rays turning at 2 degrees a second gave a fifth of the movement; they must turn 30 a second and breathe.
 7. Small things on a ring need as much detail as big ones (windows, edges, water), because the camera has been near them before.
+
+## Against the studied film (match.py, 8 pieces x 9 rows)
+Both renders 59 of 72 rows inside: s02-s06 all nine rows, the small pictures on dark ground (s01 globe 4 of 9, s07 ring 5, s08 globe 5) are too plain and too quiet: their tones reach .66-.77, movement of s08 only .34. A small subject on an empty field needs MORE drawing in it than a large one, not less.
