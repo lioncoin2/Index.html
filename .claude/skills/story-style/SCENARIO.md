@@ -140,7 +140,7 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | `pocket` | room under the skin: x, w, **h**, **fill** 1 to 0, **mend** 0 to 1 (new skin creeps from both edges to the middle; 2 = healed and gone), color |
 | `hair` | x, lean, **len** above the skin, **lift**, **curl** 0 to 1, side, **tip** (.1 = sharp), cuts [seconds], color `white`, thick, root, sleeve |
 | `plug` | blood in a root channel: x, **k**, **wide**, **tan** 0 to 1 |
-| `cap` | flat yellow drop of pus on top of an opening: x, r [half width, half height], y above the rim, lean, **k** |
+| `cap` | flat yellow drop of pus on top of an opening: x, r [half width, half height], y above the rim, lean, **k**, crust 1 = dark, rough scab instead of pus |
 | `germs` `balls` `flakes` | n, from, spread, to, r [x, y], t [first, last], travel, via [x, y] (through an opening), on `"skin"` or on `"sheet"` (they lie on the plaster and leave with it), flat (.4 = pressed flat), die [first, last], keep (share that stays), arc, color, size, seed; germs also **under** [from, to, half width] (hidden while a cloth lies on them) |
 | `jet` | liquid that shoots out of an opening, falls at once and lies flat and wet on the skin: x, y (over the skin), t [first, last], up (speed), g, out (half width of the landing), n, color, small (.5 = half as big drops). For every liquid that leaves a wound: balls that float are read as bubbles |
 | `cells` | n, to, r [in, out], sy, t, side (-1 left, 1 right), leave [first, last] |

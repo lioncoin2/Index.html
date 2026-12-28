@@ -44,14 +44,14 @@ def pluck(**o):  # a hair leaving the skin: stretch, then a soft pop
 def glide(f0=260, f1=900, d=.3, **o): return norm(sweep(f0, f1, d) * env(d, d * .5, d * .35))  # a rising note: something lifts off
 def pop(f=500, **o): x = sweep(f, f * 2.1, .07) * env(.07, .003, .06); return norm(x)
 def plop(**o): x = sweep(380, 90, .16, .6) * env(.16, .002, .15); return norm(x)
-def whoosh(d=.6, lo=250, hi=3500, **o):
+def whoosh(d=.6, lo=200, hi=2600, **o):
     n = noise(d); t = tt(d) / d; b = band(n, lo, hi * .4) * (1 - t) + band(n, lo * 2, hi) * t; return norm(b * np.sin(np.pi * t) ** 2)
 def thud(**o): x = sweep(120, 42, .4, .5) * env(.4, .003, .39) + band(noise(.4), 60, 500) * env(.4, .002, .1) * .3; return norm(x)
 def boom(**o): x = sweep(75, 34, 1.4, .6) * env(1.4, .006, 1.39) + .25 * band(noise(1.4), 40, 220) * env(1.4, .01, 1.); return norm(x)
 def breath(d=1.3, **o): return norm(band(noise(d), 480, 1700) * np.sin(np.pi * tt(d) / d) ** 2)  # someone asleep
 def riser(d=1.5, **o): t = tt(d) / d; return norm(band(noise(d), 200, 2600) * t ** 2.5 * np.clip((1 - t) * 30, 0, 1) + .35 * sweep(90, 300, d) * t ** 2 * np.clip((1 - t) * 30, 0, 1))
 def squish(d=.5, seed=2, **o): return norm(band(grains(d, 70, lambda r: sweep(160 + 300 * r.rand(), 90 + 700 * r.rand(), .05) * env(.05, .008, .04), seed) + .35 * noise(d) * env(d, .05, d * .8), 120, 2400) * env(d, .04, d * .5))
-def scrape(d=.8, f=1800, rate=23, **o): t = tt(d); return norm(band(noise(d), .6 * f, 1.9 * f) * (.55 + .45 * np.abs(np.sin(2 * np.pi * rate * t + 2 * np.sin(5 * t)))) * env(d, .1, .2) + .4 * grains(d, 70, lambda r: click(900 + 1700 * r.rand(), .014), 5))
+def scrape(d=.8, f=1800, rate=23, **o): t = tt(d); return norm(band(noise(d), .6 * f, 1.6 * f) * (.55 + .45 * np.abs(np.sin(2 * np.pi * rate * t + 2 * np.sin(5 * t)))) * env(d, .1, .2) + .4 * grains(d, 70, lambda r: click(900 + 1700 * r.rand(), .014), 5))
 def crackle(d=2., rate=40, seed=3, **o): return norm(grains(d, rate, lambda r: band(noise(.03), 1200, 9000) * env(.03, .001, .025), seed) * env(d, .2, .4))
 def germs(d=4., rate=9, seed=4, **o): return norm(grains(d, rate, lambda r: sweep(300 + 500 * r.rand(), 700 + 900 * r.rand(), .08) * env(.08, .03, .05), seed, lambda u: .25 + .75 * u))
 def cells(d=3., rate=9, seed=6, **o): return norm(grains(d, rate, lambda r: sweep(240 + 120 * r.rand(), 90, .2, .6) * env(.2, .08, .12), seed))

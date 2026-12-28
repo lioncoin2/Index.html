@@ -683,3 +683,14 @@ Nineteenth version: 7.3 of 10 from a nineteenth judge. The seven latest marks fo
 | pack floats between the fingers | the cloth bulged upwards in the air | held at the edges it sags in the middle (`sheet` `hold`), the finger paths use the same seconds as `up` |
 | fingers hide the bite, it lies on the edge of the arm | camera too low | `elev` 15 in the opening, 10 to 12 on the sore |
 | infection quiet, hum lost on a phone | notes began 1.9 s after the tear; hum cut at 1.4 kHz | notes from .85 s after the tear, a little louder; hum of 560 Hz with overtones up to 5 kHz |
+
+Twentieth version against the seventeenth (until then the one with the best mark), shown to one judge as P and Q without age: 7.6 against 6.9, better in all seven parts, 85 percent sure. This is the way to compare from now on; the marks of different judges are not to be laid side by side. Twenty-first version:
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| the wound inside is yellow, outside brown | two things drawn without looking at the cut between them | v5 at 9 to 16.6 s: a flat dark crust lies on yellow pus, and just this crust is seen on the skin after the cut. `cap` with `crust`. **What lies on the skin in the last picture inside must be the same thing in the first picture outside** |
+| black wedge beside the crust | dark paint, dark line and the shade of a slope on one spot | line and paint two steps lighter, line half as wide |
+| the sting cannot be seen while it stings | it pointed away from the viewer and had the colour of skin | the animal turns its head to the viewer (`deg` -26), sting dark, body over the red ground, wings less clear |
+| lower picture stands still for 2.5 s at the end | the pack left too early | it leaves at 14.2 s, the cold fades until 16.2 s |
+| pus dots stuck on | hills only as high as the dot | hills twice as high, so that each has a lit and a dark side |
+| seven strokes alike, cut whoosh too bright | same length each time; up to 3.5 kHz | lengths .62, .9, .74 of the movement; whoosh up to 2.6 kHz |
