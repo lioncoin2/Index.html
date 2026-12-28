@@ -815,3 +815,14 @@ Scratch film, blind pair 25: v25 7.9, v24 7.8, judge only 57 % sure = no real ga
 | too many things at the end of the infection | a third fewer cells and germs, the nerve steps back when the cells come |
 
 Rule: when several things change in one version and the judge sees no gain, look which single change cost what the others won, and take that one back.
+
+Scratch film, blind pair 26: v26 7.7, v25 7.1, judge 75 % sure. What won: the first picture is already in the middle of a scratch, cold is a clear cyan front, the scab shrinks in place.
+
+| What still cost marks | What v27 does |
+|---|---|
+| specks of cold look pasted on and say "the skin freezes" (wrong for a wrapped ice pack) | `chill` out again; the front alone tells it |
+| the nerve goes dark while the infection is worst | the nerve of the bad side keeps firing to the end |
+| fingers glide over the skin | hand 30 degrees steeper, skin pulled along (.2), a dent under the nail (-.075) and a small fold pushed up in front of it |
+| knuckle looks like a cuff on a doll when the finger is steep | thickening at the joint .03 instead of .075, folds shallower than those near the nail |
+| harm is gone at once after healing | a dark dent stays until the mosquito stands on it |
+| blue side quiet from 5 to 13 s | swelling and redness go down in three visible steps |
