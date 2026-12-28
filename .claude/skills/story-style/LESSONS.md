@@ -645,3 +645,16 @@ Sixteenth version of `scratch`: 7.8 of 10 from a sixteenth judge (v15 had 7.9: t
 | blue side stands still from 6 to 12 s | only slow changes | `tint` with `wave`: rings of cold run down from the pack; the swelling goes down further |
 | cold quiets the itch nerve: no source | | looked up: CDC says an ice pack reduces swelling and itching; source and caption added |
 | almost no bright sounds while the cells arrive | ticks of .02 s are too short to be heard under the drum | 13 small `pop` notes, uneven in time, -40 dB like the references |
+
+Seventeenth version of `scratch`: 8.0 of 10 from a seventeenth judge, the best so far. Eighteenth version:
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| nobody finds the sting among legs and feelers | same black, same thickness, same angle | the part the story needs gets its own colour (pale brown), is twice as thick, and the legs keep away from it; its tip stands where the bump will rise |
+| opening scratches 12 dB too soft, cut whoosh 10 dB too soft | effects were set by feeling | measure 1.2 to 8 kHz in steps of .2 s beside the reference: strokes -14 to -18 dB, whoosh at the cut -15 to -16; the bed ducks .3 under them |
+| the cold pack lands without a sound | the thud sat at the last key instead of the landing | the cue is taken from the lowest point of the path, `smack` plus `thud` |
+| pus like an egg, sixth time | one big light body in the middle | look at the reference again: v5 at 17.5 s has a dark, flat, broken crust in the middle and five or six small heads of pus round it, each on its own small bump. Several flat pieces that overlap read as crust, one body reads as a bean |
+| white cells like marbles with grey patches | patches drawn into the colour, smooth outline | relief in three sizes, outline a little uneven, shadows cool lilac grey, nothing drawn |
+| pus inside is an ochre block | colour too dark for the light in there | nearly white `to` colour, it climbs for 2.9 s |
+| left finger hovers | the arm falls away under it | `roll` on the hand, path .06 deeper |
+| little blue balls beside the pack say nothing | decoration | gone; the rings of cold are stronger |
