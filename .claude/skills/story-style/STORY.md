@@ -34,7 +34,8 @@ Write a shot list with a reason for each shot: **where** (what tells me the plac
 - **Bridge into the hidden place.** The last outside frame and the first inside frame have the same direction, the same place in the picture and the same tool in the same position. The camera travels there; the viewer is never dropped.
 - **Cut open the same body part** when the outer shape helps (toe with its round tip, head with the brain). The flat skin block is right only when the place is just "skin".
 - **Movement across the picture.** What grows, stabs or flows moves left to right or up and down, never towards the lens.
-- **Go nearer for the cause, back for the result.**
+- **Go nearer for the cause, back for the result.** In numbers: hold (at most 1.05) until the turn, one push to about 1.4 over 3 s with the hero in the centre, hold; go back only outside.
+- **Every link has a visible cause.** Before drawing, ask of each step: what touches what? A thing moves only after it is touched, a germ enters only through the opening that was made, and the good side meets the same attack on the same place and holds.
 
 ## 4 Real shapes
 A known body part must be recognised at 300 px width by someone who was not told. Own formulas gave a sausage; a real body mesh gave a foot at once. Use `src/footmesh.js` (from the MakeHuman base body, CC0) and cut other parts from the same source (`tools/bodypart.py`): hand, foot, ear, face, neck, back. Then add by hand what the mesh lacks: nails, folds, colour, hair.

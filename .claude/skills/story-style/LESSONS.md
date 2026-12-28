@@ -289,4 +289,11 @@ The user: the toe is not a human foot, the film does not show how and why it hap
 | crowds (germs, cells, pus) bury the cause | large items centred on the wound | items at two thirds of the size, centred below the hero object; the hero stays free until the last inside second |
 | a drop on living skin floats or sinks like a bean | one rigid shape placed by hand | a thin sheet that takes its height from the skin under it every frame (`Ooze` in `nail.js`) |
 | three seconds after the cut into the body nothing happens and viewers leave | each step waited for the one before | overlap the steps: the next one starts while the last still moves |
+| the germs and the wound look like two separate events | germs drifted in over whole skin | everything that enters must pass through the opening the wrong act made, one behind the other; draw the opening (dark slit, torn rim) first |
+| flesh moves before anything touches it | movement timed by the clock, not by contact | derive the push from the place of the pushing thing (gap, contact, dent, rest, breakthrough) |
+| the picture breathes | camera near before the turn, back out during the harm | hold up to the turn, one push over about 3 s, then hold; the outside act takes over the same zoom and centre |
+| the blow is not felt | jab of 25 px in 3 frames, germs still moving, no sound edge | half a second of rest, jab of about 70 px in 4 frames, flesh shakes back, sharp sound on the same frame; no louder moment later |
+| an infection floats in front of the cut | loose balls over the section | paint hollow, blood and pus into the section itself, put only a few solid items inside the hollow |
+| the good side only looks on | attackers never reach the weak spot | the same attack at the same moment on the same place, and it bounces off |
+| a liquid on skin has a torn or saw-tooth edge | separate sheet cutting through the skin | use the skin's own triangles, finer, lifted along the normal; the lift runs through zero smoothly |
 
