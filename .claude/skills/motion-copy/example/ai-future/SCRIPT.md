@@ -1,0 +1,31 @@
+# Script: What will AI do in the future?
+Essay form, 371 words. `tools/script.py check` PASS, distance 1.06 from the studied essays. Facts f1-f8 in RESEARCH.md. The voice is made by the user.
+
+- **l1** When will machines beat us at every single task?
+- **l2** In 2023, seventeen hundred AI researchers answered.
+- **l3** Twenty forty-seven.
+- **l4** Now, that's not a prophecy. It's a coin toss: a fifty percent chance.
+- **l5** But one year earlier, the same question got a different answer: twenty sixty.
+- **l6** So in just one year, their guess jumped thirteen years closer to you.
+- **l7** Let's walk towards it, and see who we meet on the way.
+- **l8** First stop, twenty thirty. By then, a survey of big employers points to ninety-two million jobs gone.
+- **l9** But also a hundred and seventy million new ones, and AI is only one of the reasons.
+- **l10** Sounds like good news, until you look at a hundred workers up close.
+- **l11** Fifty-nine will need new training, and eleven of those will probably never get it.
+- **l12** Are you one of them?
+- **l13** But AI might also help you breathe one day.
+- **l14a** It helped find a drug for scarred lungs.
+- **l14** In a small trial, patients on the highest dose could breathe out a little more air, while those on the dummy pill lost a little.
+- **l15** Now it's being tested on hundreds of people, so nobody knows yet if it really works.
+- **l16** And how fast is it improving? Take the computer jobs it gets right half the time, and ask how long a person would need.
+- **l17** Since 2019, that time has doubled about every seven months: first seconds, then minutes, then hours.
+- **l18** But the longer the job, the longer it can be wrong before you notice.
+- **l19** And it doesn't have to hate you for that. It only has to follow your words to the letter.
+- **l20** In that first survey, more than a third gave at least one chance in ten to an ending as bad as human extinction.
+- **l21** But two in three still thought a good ending was more likely.
+- **l22** And experts have been wrong before. In 1965, a future Nobel winner wrote that within twenty years, machines could do any work a man can do.
+- **l23** Sixty years later, who folds your laundry?
+- **l24** So the date will probably move again. But every one of these futures starts in the same place.
+- **l25** Somebody types in a goal.
+- **l26** So, what will AI do in the future?
+- **l27** Maybe... exactly what you ask for.

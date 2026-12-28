@@ -19,7 +19,7 @@ export const kf=(k:any,t:number,d=0)=>{if(!k||!k.length)return d;if(t<=k[0][0])r
 export const Full=({children}:any)=><g transform="scale(.15625) translate(-640,-360)">{children}</g>;
 /** up-down gradient */
 export const LG=({id,c,x=0}:any)=><linearGradient id={id} x1="0" y1="0" x2={x} y2={x?0:1}>{c.map((q:any,i:number)=><stop key={i} offset={Array.isArray(q)?q[1]:i/(c.length-1)} stopColor={Array.isArray(q)?q[0]:q} stopOpacity={Array.isArray(q)?q[2]??1:1}/>)}</linearGradient>;
-/** Arabic word inside a drawing */
-export const Say=({x=0,y=0,s=30,c='#fff',children,a='middle',w=700,...q}:any)=>(globalThis as any).__mute?null:<text x={x} y={y} fontSize={s} fill={c} textAnchor={a} fontWeight={w} fontFamily="'IBM Plex Sans Arabic'" direction="rtl" {...q}>{children}</text>;
+/** word inside a drawing: right to left with Arabic letters, else left to right (a="start" keeps its right edge either way) */
+export const Say=({x=0,y=0,s=30,c='#fff',children,a='middle',w=700,...q}:any)=>{if((globalThis as any).__mute)return null;const T=typeof children==='string'?children:Array.isArray(children)&&children.every((e:any)=>typeof e!=='object')?children.join(''):null,L=!q.direction&&T!==null&&/[A-Za-z]/.test(T)&&!/[\u0600-\u06ff]/.test(T);return <text x={x} y={y} fontSize={s} fill={c} textAnchor={L&&a==='start'?'end':L&&a==='end'?'start':a} fontWeight={w} fontFamily="'IBM Plex Sans Arabic'" direction={L?'ltr':'rtl'} {...q}>{children}</text>};
 /** tapering limb through two joints */
 export const Limb=({p,w,c}:any)=><path d={`M${p[0]} Q${p[1]} ${p[2]}`} stroke={c} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" fill="none"/>;

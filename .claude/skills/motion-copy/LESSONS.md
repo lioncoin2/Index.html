@@ -33,6 +33,18 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md`; change them there. R
 20. Test pictures must have the full size of the film. Ours were made at half size and lost points for a softness that the film does not have.
 21. The same shelf of small things in four scenes was named by every judge. One motif per scene, and never the same twice.
 
+## ai-future
+1. Every moment hangs on a spoken word (`"l3:word"`, list `cues`), so a new recording moves the whole film by itself. Seconds written by hand would have to be done again for each voice.
+2. A number of people must be countable in the picture: "a hundred" with thirty-five cut off at the sides is a false picture. Narrow the rows until all stand inside.
+3. Cards belong over the heads, not before the faces; rows need as much height between them as a head and a card.
+4. An old scene with other people and a black room (`dollroom`) broke the film although it fitted the sentence. The viewer figure stays the same person in every scene, or she is nobody.
+5. Before the word comes, show the question: an empty flag with "?" , a board that says which survey, a fortune ball that bursts. That fills the first seconds of long sentences without giving the answer away.
+6. After a big hit the silence needs one small thing that goes on (a ball of dry twigs through the empty room).
+7. A close look at one of many: the ones in front step aside while the camera comes, else heads of strangers cover the one we came for.
+8. In a recording numbers come back as digits ("2047") while the script has words; both are now spelled out before they are compared.
+9. The pause of a line in `film.json` stands AFTER it. Written as "before", all pauses sat one line too late.
+10. One heavy scene (a hundred bodies) made three of four workers wait; long films are now cut into many short pieces for the render, and what lies outside the picture is not drawn.
+
 ## awake
 1. A cut-open head is drawn like a manual: nine flat full colours (cyan, blue, yellow, pink, violet, red), one dark rim round the whole, empty bright field. No shading.
 2. The same event in two sizes explains itself: drops on a small brain, then the flood between the cells. The camera goes in, the colour cyan stays.

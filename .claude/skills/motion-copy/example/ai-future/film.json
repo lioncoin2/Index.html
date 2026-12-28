@@ -1,0 +1,1429 @@
+{
+ "title": "What will AI do in the future?",
+ "lang": "en",
+ "w": 1920,
+ "h": 1080,
+ "fps": 30,
+ "wordsPerSecond": 2.85,
+ "start": 0.3,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "When will machines beat us at every single task?",
+   "gap": 0.35,
+   "tone": "[curious]"
+  },
+  {
+   "id": "l2",
+   "text": "In 2023, seventeen hundred AI researchers answered.",
+   "gap": 0.6,
+   "tone": "",
+   "fact": {
+    "claim": "2023 survey, 1,714 answers to this question",
+    "source": "https://arxiv.org/pdf/2401.02843"
+   }
+  },
+  {
+   "id": "l3",
+   "text": "Twenty forty-seven.",
+   "gap": 0.75,
+   "tone": "[short pause] [whispers]",
+   "fact": {
+    "claim": "50% by 2047",
+    "source": "https://arxiv.org/pdf/2401.02843"
+   }
+  },
+  {
+   "id": "l4",
+   "text": "Now, that's not a prophecy. It's a coin toss: a fifty percent chance.",
+   "gap": 0.44999999999999996,
+   "tone": "[thoughtful]"
+  },
+  {
+   "id": "l5",
+   "text": "But one year earlier, the same question got a different answer: twenty sixty.",
+   "gap": 0.44999999999999996,
+   "tone": ""
+  },
+  {
+   "id": "l6",
+   "text": "So in just one year, their guess jumped thirteen years closer to you.",
+   "gap": 0.5499999999999999,
+   "tone": "[surprised]"
+  },
+  {
+   "id": "l7",
+   "text": "Let's walk towards it, and see who we meet on the way.",
+   "gap": 1.0,
+   "tone": "[mischievously]"
+  },
+  {
+   "id": "l8",
+   "text": "First stop, twenty thirty. By then, a survey of big employers points to ninety-two million jobs gone.",
+   "gap": 0.4,
+   "tone": "[short pause]"
+  },
+  {
+   "id": "l9",
+   "text": "But also a hundred and seventy million new ones, and AI is only one of the reasons.",
+   "gap": 0.44999999999999996,
+   "tone": ""
+  },
+  {
+   "id": "l10",
+   "text": "Sounds like good news, until you look at a hundred workers up close.",
+   "gap": 0.35,
+   "tone": "[sarcastic]"
+  },
+  {
+   "id": "l11",
+   "text": "Fifty-nine will need new training, and eleven of those will probably never get it.",
+   "gap": 0.5499999999999999,
+   "tone": "[thoughtful]"
+  },
+  {
+   "id": "l12",
+   "text": "Are you one of them?",
+   "gap": 1.1,
+   "tone": "[whispers]"
+  },
+  {
+   "id": "l13",
+   "text": "But AI might also help you breathe one day.",
+   "gap": 0.4,
+   "tone": "[short pause] [inhales deeply]"
+  },
+  {
+   "id": "l14a",
+   "text": "It helped find a drug for scarred lungs.",
+   "gap": 0.35,
+   "tone": ""
+  },
+  {
+   "id": "l14",
+   "text": "In a small trial, patients on the highest dose could breathe out a little more air, while those on the dummy pill lost a little.",
+   "gap": 0.4,
+   "tone": ""
+  },
+  {
+   "id": "l15",
+   "text": "Now it's being tested on hundreds of people, so nobody knows yet if it really works.",
+   "gap": 0.75,
+   "tone": "[thoughtful]"
+  },
+  {
+   "id": "l16",
+   "text": "And how fast is it improving? Take the computer jobs it gets right half the time, and ask how long a person would need.",
+   "gap": 0.4,
+   "tone": "[curious]"
+  },
+  {
+   "id": "l17",
+   "text": "Since 2019, that time has doubled about every seven months: first seconds, then minutes, then hours.",
+   "gap": 0.65,
+   "tone": "[excited]",
+   "fact": {
+    "claim": "doubled about every seven months since 2019",
+    "source": "https://arxiv.org/pdf/2503.14499"
+   }
+  },
+  {
+   "id": "l18",
+   "text": "But the longer the job, the longer it can be wrong before you notice.",
+   "gap": 0.4,
+   "tone": "[short pause]"
+  },
+  {
+   "id": "l19",
+   "text": "And it doesn't have to hate you for that. It only has to follow your words to the letter.",
+   "gap": 0.75,
+   "tone": "[whispers]"
+  },
+  {
+   "id": "l20",
+   "text": "In that first survey, more than a third gave at least one chance in ten to an ending as bad as human extinction.",
+   "gap": 2.3,
+   "tone": "[short pause] [thoughtful]"
+  },
+  {
+   "id": "l21",
+   "text": "But two in three still thought a good ending was more likely.",
+   "gap": 0.44999999999999996,
+   "tone": "[long pause]"
+  },
+  {
+   "id": "l22",
+   "text": "And experts have been wrong before. In 1965, a future Nobel winner wrote that within twenty years, machines could do any work a man can do.",
+   "gap": 0.44999999999999996,
+   "tone": "[chuckles]",
+   "fact": {
+    "claim": "Simon, 1965",
+    "source": "https://en.wikipedia.org/wiki/History_of_artificial_intelligence"
+   }
+  },
+  {
+   "id": "l23",
+   "text": "Sixty years later, who folds your laundry?",
+   "gap": 1.0,
+   "tone": "[sarcastic]"
+  },
+  {
+   "id": "l24",
+   "text": "So the date will probably move again. But every one of these futures starts in the same place.",
+   "gap": 0.4,
+   "tone": "[short pause] [thoughtful]"
+  },
+  {
+   "id": "l25",
+   "text": "Somebody types in a goal.",
+   "gap": 0.75,
+   "tone": ""
+  },
+  {
+   "id": "l26",
+   "text": "So, what will AI do in the future?",
+   "gap": 0.5499999999999999,
+   "tone": "[short pause] [curious]"
+  },
+  {
+   "id": "l27",
+   "text": "Maybe... exactly what you ask for.",
+   "gap": 0.4,
+   "tone": "[whispers]"
+  }
+ ],
+ "pictures": {},
+ "rigs": {},
+ "scenes": [
+  {
+   "id": "s01",
+   "lines": [
+    "l1"
+   ],
+   "why": "the question everybody has, typed and sent",
+   "recipe": "type-and-send",
+   "world": "isles-blue",
+   "bg": "#05043c",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "askbar",
+     "id": "askbar",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "ltr": 1,
+     "name": "Ask anything",
+     "text": "When will AI beat us at everything?",
+     "typeAt": 0.05,
+     "cps": 17,
+     "pressAt": "l1.end-0.1"
+    },
+    {
+     "type": "object",
+     "kind": "duo",
+     "id": "duo",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "cues": [
+      0.15,
+      1.3
+     ]
+    }
+   ],
+   "sound": [
+    {
+     "kind": "typing",
+     "at": 0.05,
+     "o": 0.8
+    },
+    {
+     "kind": "typing",
+     "at": 1.0,
+     "o": 0.8
+    },
+    {
+     "kind": "click",
+     "at": "l1.end-0.1",
+     "o": 1
+    },
+    {
+     "kind": "whoosh",
+     "at": "l1.end+0.1",
+     "o": 0.7
+    }
+   ],
+   "hand": {
+    "light": "blue room",
+    "view": "front",
+    "acting": "the bar waits and is pressed"
+   },
+   "after": 0.15
+  },
+  {
+   "id": "s02",
+   "lines": [
+    "l2",
+    "l3"
+   ],
+   "why": "many experts guess, one year comes out",
+   "recipe": "hall-of-guesses",
+   "world": "thought-violet",
+   "bg": "#05043c",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "guessers",
+     "id": "guessers",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "cues": [
+      "l2+0.5",
+      "l3-0.05"
+     ],
+     "text": "2047"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "pop",
+     "at": "l2+0.6",
+     "o": 0.8
+    },
+    {
+     "kind": "pop",
+     "at": "l2+0.9",
+     "o": 0.7
+    },
+    {
+     "kind": "pop",
+     "at": "l2+1.2",
+     "o": 0.8
+    },
+    {
+     "kind": "riser",
+     "at": "l3-0.9",
+     "o": 0.7
+    },
+    {
+     "kind": "boom",
+     "at": "l3",
+     "o": 0.9
+    },
+    {
+     "kind": "shimmer",
+     "at": "l3+0.2",
+     "o": 0.5
+    }
+   ],
+   "hand": {
+    "light": "the round board",
+    "view": "front",
+    "acting": "they hold their years up, then look at the board"
+   },
+   "join": {
+    "type": "cut"
+   },
+   "after": 0.3
+  },
+  {
+   "id": "s03",
+   "lines": [
+    "l4"
+   ],
+   "why": "a coin toss, no prophecy",
+   "recipe": "coin-that-will-not-decide",
+   "world": "egg-yellow",
+   "bg": "#05043c",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "cointoss",
+     "id": "cointoss",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "cues": [
+      "l4:coin-0.15",
+      "l4:fifty"
+     ],
+     "ballAt": "l4:prophecy"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "pop",
+     "at": "l4:prophecy",
+     "o": 0.8
+    },
+    {
+     "kind": "whoosh",
+     "at": "l4:coin-0.15",
+     "o": 0.9
+    },
+    {
+     "kind": "metal",
+     "at": "l4:coin-0.1",
+     "o": 0.5
+    },
+    {
+     "kind": "pop",
+     "at": "l4:fifty",
+     "o": 1
+    },
+    {
+     "kind": "right",
+     "at": "l4:fifty+0.05",
+     "o": 0.5
+    }
+   ],
+   "hand": {
+    "light": "light behind the coin",
+    "view": "front",
+    "acting": "a thumb flips it"
+   },
+   "join": {
+    "type": "whip-up"
+   },
+   "after": 0.07
+  },
+  {
+   "id": "s04",
+   "lines": [
+    "l5",
+    "l6"
+   ],
+   "why": "one year later the guess had come thirteen years nearer",
+   "recipe": "date-jumps-nearer",
+   "world": "night",
+   "bg": "#05043c",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "flagjump",
+     "id": "flagjump",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "numAt": "l5:twenty sixty",
+     "windAt": "l6:one year",
+     "cues": [
+      "l5+0.9",
+      "l6:jumped",
+      "l6:closer"
+     ],
+     "tag": "asked in 2022",
+     "tag2": "asked in 2023"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "pop",
+     "at": "l5+0.9",
+     "o": 0.8
+    },
+    {
+     "kind": "boom",
+     "at": "l5:twenty sixty",
+     "o": 0.6
+    },
+    {
+     "kind": "whoosh-deep",
+     "at": "l6:jumped",
+     "o": 0.9
+    },
+    {
+     "kind": "tick",
+     "at": "l6:jumped+0.2",
+     "o": 0.9
+    },
+    {
+     "kind": "tick",
+     "at": "l6:jumped+0.45",
+     "o": 0.9
+    },
+    {
+     "kind": "tick",
+     "at": "l6:jumped+0.7",
+     "o": 0.9
+    },
+    {
+     "kind": "boom",
+     "at": "l6:closer",
+     "o": 0.9
+    }
+   ],
+   "hand": {
+    "light": "moon behind the years",
+    "view": "angle",
+    "acting": "you start back from the flag"
+   },
+   "join": {
+    "type": "whip-down"
+   }
+  },
+  {
+   "id": "s05",
+   "lines": [
+    "l7"
+   ],
+   "why": "we walk towards it together",
+   "recipe": "road-into-the-years",
+   "world": "warm",
+   "bg": "#05043c",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "yearroad",
+     "id": "yearroad",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "sound": [
+    {
+     "kind": "tick",
+     "at": "l7",
+     "o": 0.8
+    },
+    {
+     "kind": "whoosh-deep",
+     "at": "l7",
+     "o": 0.5
+    }
+   ],
+   "hand": {
+    "light": "low sun ahead",
+    "view": "side",
+    "acting": "you walk, the small mind looks about"
+   },
+   "join": {
+    "type": "slant"
+   },
+   "after": 0.17
+  },
+  {
+   "id": "s06",
+   "lines": [
+    "l8",
+    "l9"
+   ],
+   "why": "jobs go out like windows, others light up",
+   "recipe": "town-one-window-one-million",
+   "world": "night",
+   "bg": "#05043c",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "windowtown",
+     "id": "windowtown",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "cues": [
+      "l8:ninety",
+      "l8.end",
+      "l9:hundred",
+      "l9:million",
+      "l9:AI"
+     ]
+    }
+   ],
+   "sound": [
+    {
+     "kind": "click",
+     "at": "l8:ninety",
+     "o": 0.9
+    },
+    {
+     "kind": "click",
+     "at": "l8:ninety+0.4",
+     "o": 0.8
+    },
+    {
+     "kind": "click",
+     "at": "l8:ninety+0.7",
+     "o": 0.8
+    },
+    {
+     "kind": "sub",
+     "at": "l8.end",
+     "o": 0.6
+    },
+    {
+     "kind": "riser",
+     "at": "l9:hundred-0.5",
+     "o": 0.6
+    },
+    {
+     "kind": "pop",
+     "at": "l9:hundred",
+     "o": 0.8
+    },
+    {
+     "kind": "sparkle",
+     "at": "l9:million",
+     "o": 0.6
+    },
+    {
+     "kind": "pop",
+     "at": "l9:AI",
+     "o": 0.8
+    },
+    {
+     "kind": "pop",
+     "at": "l9:AI+0.16",
+     "o": 0.7
+    },
+    {
+     "kind": "pop",
+     "at": "l9:AI+0.32",
+     "o": 0.7
+    },
+    {
+     "kind": "pop",
+     "at": "l9:AI+0.48",
+     "o": 0.7
+    }
+   ],
+   "hand": {
+    "light": "the windows",
+    "view": "front",
+    "acting": "small workers move in every window"
+   },
+   "join": {
+    "type": "through"
+   },
+   "after": 0.15
+  },
+  {
+   "id": "s07",
+   "lines": [
+    "l10",
+    "l11",
+    "l12"
+   ],
+   "why": "fifty-nine need training, eleven do not get it, one looks at you",
+   "recipe": "hundred-people-eleven-left-out",
+   "world": "account-blue",
+   "bg": "#05043c",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "hundred",
+     "id": "hundred",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "cues": [
+      "l11",
+      "l11:eleven",
+      "l12-0.55",
+      "l12+0.15"
+     ]
+    }
+   ],
+   "sound": [
+    {
+     "kind": "flip",
+     "at": "l11+0.1",
+     "o": 0.9
+    },
+    {
+     "kind": "flip",
+     "at": "l11+0.5",
+     "o": 0.9
+    },
+    {
+     "kind": "flip",
+     "at": "l11:eleven+0.1",
+     "o": 0.7
+    },
+    {
+     "kind": "sub",
+     "at": "l11:eleven",
+     "o": 0.7
+    },
+    {
+     "kind": "whoosh-deep",
+     "at": "l12-0.55",
+     "o": 0.7
+    },
+    {
+     "kind": "sub",
+     "at": "l12+0.3",
+     "o": 0.8
+    }
+   ],
+   "hand": {
+    "light": "light from above the crowd",
+    "view": "front",
+    "acting": "they lift books, one lets the arms fall and looks at us"
+   },
+   "join": {
+    "type": "cut"
+   },
+   "after": 0.7
+  },
+  {
+   "id": "s08",
+   "lines": [
+    "l13",
+    "l14a"
+   ],
+   "why": "found among hundreds, for two scarred lungs",
+   "recipe": "found-among-hundreds",
+   "world": "white-ice",
+   "bg": "#05043c",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "lungsearch",
+     "id": "lungsearch",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "cues": [
+      "l13",
+      "l14a",
+      "l14a:drug",
+      "l14a:scarred"
+     ]
+    }
+   ],
+   "sound": [
+    {
+     "kind": "swell",
+     "at": "l13+0.3",
+     "o": 0.8
+    },
+    {
+     "kind": "ticktock",
+     "at": "l14a",
+     "o": 0.6
+    },
+    {
+     "kind": "right",
+     "at": "l14a:drug",
+     "o": 0.9
+    },
+    {
+     "kind": "whoosh",
+     "at": "l14a:drug+0.2",
+     "o": 0.6
+    },
+    {
+     "kind": "pop",
+     "at": "l14a:scarred",
+     "o": 0.7
+    }
+   ],
+   "hand": {
+    "light": "white light behind the lungs",
+    "view": "front",
+    "acting": "the lungs breathe hard"
+   },
+   "join": {
+    "type": "fade"
+   }
+  },
+  {
+   "id": "s09",
+   "lines": [
+    "l14",
+    "l15"
+   ],
+   "why": "a little more, a little less, and still open",
+   "recipe": "two-balloons-and-a-trial",
+   "world": "clinic",
+   "bg": "#05043c",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "trial",
+     "id": "trial",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "cues": [
+      "l14",
+      "l14:little more",
+      "l14:lost",
+      "l15:hundreds-0.3"
+     ]
+    }
+   ],
+   "sound": [
+    {
+     "kind": "swell",
+     "at": "l14+0.2",
+     "o": 0.7
+    },
+    {
+     "kind": "right",
+     "at": "l14:little more",
+     "o": 0.7
+    },
+    {
+     "kind": "slide",
+     "at": "l14:lost",
+     "o": 0.6
+    },
+    {
+     "kind": "whoosh",
+     "at": "l15:hundreds-0.3",
+     "o": 0.8
+    },
+    {
+     "kind": "pop",
+     "at": "l15:hundreds+0.2",
+     "o": 0.7
+    },
+    {
+     "kind": "pop",
+     "at": "l15:hundreds+0.5",
+     "o": 0.7
+    }
+   ],
+   "hand": {
+    "light": "windows of the clinic",
+    "view": "side",
+    "acting": "both blow as hard as they can"
+   },
+   "join": {
+    "type": "cut"
+   },
+   "after": 0.15
+  },
+  {
+   "id": "s10",
+   "lines": [
+    "l16",
+    "l17"
+   ],
+   "why": "the length of its work doubles and doubles",
+   "recipe": "strip-that-doubles",
+   "world": "section-cyan",
+   "bg": "#05043c",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "doubling",
+     "id": "doubling",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "cues": [
+      "l16:Take",
+      "l17:seconds",
+      "l17:minutes",
+      "l17:hours"
+     ],
+     "plateAt": "l16:right",
+     "watchAt": "l16:how long",
+     "fromAt": "l17+0.5"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "typing",
+     "at": "l16",
+     "o": 0.6
+    },
+    {
+     "kind": "click",
+     "at": "l16:Take",
+     "o": 0.9
+    },
+    {
+     "kind": "ticktock",
+     "at": "l16:how long",
+     "o": 0.8
+    },
+    {
+     "kind": "whoosh",
+     "at": "l17+0.5",
+     "o": 0.7
+    },
+    {
+     "kind": "tick",
+     "at": "l17+1.2",
+     "o": 0.9
+    },
+    {
+     "kind": "tick",
+     "at": "l17+2",
+     "o": 0.9
+    },
+    {
+     "kind": "tick",
+     "at": "l17+2.8",
+     "o": 0.9
+    },
+    {
+     "kind": "pop",
+     "at": "l17:seconds",
+     "o": 0.9
+    },
+    {
+     "kind": "pop",
+     "at": "l17:minutes",
+     "o": 0.9
+    },
+    {
+     "kind": "right",
+     "at": "l17:hours",
+     "o": 0.9
+    }
+   ],
+   "hand": {
+    "light": "the screen, then the strip",
+    "view": "angle",
+    "acting": "you stop the time, it works"
+   },
+   "join": {
+    "type": "slant"
+   },
+   "after": 0.2
+  },
+  {
+   "id": "s11",
+   "lines": [
+    "l18",
+    "l19"
+   ],
+   "why": "to the letter: the room is clean, and empty",
+   "recipe": "to-the-letter",
+   "world": "warm",
+   "bg": "#05043c",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "clearroom",
+     "id": "clearroom",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "cues": [
+      "l18+0.3",
+      "l18:be wrong",
+      "l19:have",
+      "l19:letter"
+     ]
+    }
+   ],
+   "sound": [
+    {
+     "kind": "pop",
+     "at": "l18+0.3",
+     "o": 0.8
+    },
+    {
+     "kind": "pop",
+     "at": "l18+0.45",
+     "o": 0.4
+    },
+    {
+     "kind": "pop",
+     "at": "l18:be wrong-0.4",
+     "o": 0.8
+    },
+    {
+     "kind": "whoosh-deep",
+     "at": "l19:have",
+     "o": 1
+    },
+    {
+     "kind": "pop",
+     "at": "l19:have+0.2",
+     "o": 0.8
+    },
+    {
+     "kind": "pop",
+     "at": "l19:have+0.45",
+     "o": 0.8
+    },
+    {
+     "kind": "pop",
+     "at": "l19:have+0.7",
+     "o": 0.8
+    },
+    {
+     "kind": "right",
+     "at": "l19:letter",
+     "o": 0.8
+    }
+   ],
+   "hand": {
+    "light": "window on the messy floor",
+    "view": "angle",
+    "acting": "she asks, points, and is left alone"
+   },
+   "join": {
+    "type": "whip-left"
+   },
+   "after": 0.2
+  },
+  {
+   "id": "s12",
+   "lines": [
+    "l20",
+    "l21"
+   ],
+   "why": "a third fear the worst; two of three still hope",
+   "recipe": "hall-of-guesses",
+   "world": "thought-violet",
+   "bg": "#05043c",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "guessers",
+     "id": "guessers",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "mode": "vote",
+     "redAt": "l20:human",
+     "swapAt": "l21:good",
+     "cues": [
+      "l20:third",
+      "l20:one chance",
+      "l20.end+0.1",
+      "l21"
+     ]
+    }
+   ],
+   "sound": [
+    {
+     "kind": "pop",
+     "at": "l20:third",
+     "o": 0.8
+    },
+    {
+     "kind": "pop",
+     "at": "l20:third+0.3",
+     "o": 0.7
+    },
+    {
+     "kind": "sub",
+     "at": "l20:one chance",
+     "o": 0.8
+    },
+    {
+     "kind": "boom",
+     "at": "l20.end+0.1",
+     "o": 0.7
+    },
+    {
+     "kind": "sub",
+     "at": "l20.end+0.9",
+     "o": 0.8
+    },
+    {
+     "kind": "swell",
+     "at": "l21-0.4",
+     "o": 0.7
+    },
+    {
+     "kind": "shimmer",
+     "at": "l21+0.4",
+     "o": 0.7
+    },
+    {
+     "kind": "pop",
+     "at": "l21:good",
+     "o": 0.8
+    }
+   ],
+   "hand": {
+    "light": "red point on the board, then warm light",
+    "view": "front",
+    "acting": "the same hall; faces fall, then lift"
+   },
+   "join": {
+    "type": "fade"
+   },
+   "after": 0.25
+  },
+  {
+   "id": "s13",
+   "lines": [
+    "l22"
+   ],
+   "why": "a promise that did not come true",
+   "recipe": "a-typed-question",
+   "world": "isles-blue",
+   "bg": "#05043c",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "typepage",
+     "id": "typepage",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "name": "Herbert A. Simon, 1965",
+     "rows": [
+      "\"machines will be capable,",
+      "within twenty years,",
+      "of doing any work",
+      "a man can do\""
+     ],
+     "rowSize": 32,
+     "typeAt": "l22:been wrong",
+     "cps": 11,
+     "pushAt": "l22:any work",
+     "under": "M306,160 Q240,166 176,159"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "typing",
+     "at": "l22:been wrong",
+     "o": 1
+    },
+    {
+     "kind": "typing",
+     "at": "l22:In",
+     "o": 1
+    },
+    {
+     "kind": "typing",
+     "at": "l22:In+1",
+     "o": 1
+    },
+    {
+     "kind": "typing",
+     "at": "l22:In+2",
+     "o": 1
+    },
+    {
+     "kind": "bell",
+     "at": "l22:any work",
+     "o": 0.8
+    },
+    {
+     "kind": "slide",
+     "at": "l22:any work+0.1",
+     "o": 0.7
+    }
+   ],
+   "hand": {
+    "light": "window and lamp on the paper",
+    "view": "angle",
+    "acting": "two hands type"
+   },
+   "join": {
+    "type": "whip-right"
+   },
+   "light": {
+    "x": 560,
+    "y": 250,
+    "c": "#ffe0a0",
+    "sh": "#2a0c60",
+    "k": 0.6
+   }
+  },
+  {
+   "id": "s14",
+   "lines": [
+    "l23"
+   ],
+   "why": "sixty years on the laundry is still ours",
+   "recipe": "laundry-mountain",
+   "world": "warm",
+   "bg": "#05043c",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "laundry",
+     "id": "laundry",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "cues": [
+      "l23.end-0.1"
+     ]
+    }
+   ],
+   "sound": [
+    {
+     "kind": "whoosh",
+     "at": "l23",
+     "o": 0.6
+    },
+    {
+     "kind": "pop",
+     "at": "l23.end-0.1",
+     "o": 1
+    }
+   ],
+   "hand": {
+    "light": "window from the right",
+    "view": "angle",
+    "acting": "you are half under it, the small mind wears a sock"
+   },
+   "join": {
+    "type": "cut"
+   },
+   "after": 1.0
+  },
+  {
+   "id": "s15",
+   "lines": [
+    "l24"
+   ],
+   "why": "the date moves again whenever we come near",
+   "recipe": "road-into-the-years",
+   "world": "warm",
+   "bg": "#05043c",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "yearroad",
+     "id": "yearroad",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "id2": 1,
+     "mode": "away",
+     "cues": [
+      "l24:date",
+      "l24:again",
+      "l24:But+0.7"
+     ],
+     "gates": [
+      [
+       2047,
+       900
+      ]
+     ]
+    }
+   ],
+   "sound": [
+    {
+     "kind": "tick",
+     "at": "l24",
+     "o": 0.8
+    },
+    {
+     "kind": "whoosh-toon",
+     "at": "l24:date",
+     "o": 0.9
+    },
+    {
+     "kind": "whoosh-toon",
+     "at": "l24:again",
+     "o": 0.9
+    },
+    {
+     "kind": "whoosh-toon",
+     "at": "l24:But+0.7",
+     "o": 0.9
+    }
+   ],
+   "hand": {
+    "light": "low sun ahead",
+    "view": "side",
+    "acting": "you walk, the gate hops away, you shrug"
+   },
+   "join": {
+    "type": "slant"
+   }
+  },
+  {
+   "id": "s16",
+   "lines": [
+    "l25"
+   ],
+   "why": "every future starts with somebody who types a goal",
+   "recipe": "type-and-send",
+   "world": "isles-blue",
+   "bg": "#05043c",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "askbar",
+     "id": "askbar",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "ltr": 1,
+     "name": "Your goal",
+     "text": "Make everybody happy",
+     "typeAt": 0.1,
+     "cps": 15,
+     "pressAt": "l25.end+0.05"
+    },
+    {
+     "type": "object",
+     "kind": "duo",
+     "id": "duo",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "cues": [
+      0.05,
+      9
+     ],
+     "mx": 1080,
+     "my": 170,
+     "ms": 1.25
+    }
+   ],
+   "sound": [
+    {
+     "kind": "typing",
+     "at": 0.1,
+     "o": 1
+    },
+    {
+     "kind": "typing",
+     "at": 1.0,
+     "o": 0.8
+    },
+    {
+     "kind": "click",
+     "at": "l25.end+0.05",
+     "o": 1
+    }
+   ],
+   "hand": {
+    "light": "blue room",
+    "view": "front",
+    "acting": "she writes, it leans in and waits"
+   },
+   "join": {
+    "type": "through"
+   },
+   "after": 0.35
+  },
+  {
+   "id": "s17",
+   "lines": [
+    "l26",
+    "l27"
+   ],
+   "why": "it looks at us and waits for the words",
+   "recipe": "the-eye-mirrors-us",
+   "world": "gold",
+   "bg": "#05043c",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "mirroreye",
+     "id": "mirroreye",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "ltr": 1,
+     "askAt": "l26.end"
+    },
+    {
+     "type": "object",
+     "kind": "askline",
+     "id": "askline",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "textAt": "l27",
+     "pulseAt": "l27.end+0.1"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "whoosh-deep",
+     "at": 0.05,
+     "o": 0.7
+    },
+    {
+     "kind": "pop",
+     "at": "l27-0.2",
+     "o": 0.8
+    },
+    {
+     "kind": "click",
+     "at": "l27+0.6",
+     "o": 0.5
+    },
+    {
+     "kind": "click",
+     "at": "l27.end+0.1",
+     "o": 0.8
+    }
+   ],
+   "hand": {
+    "light": "the pupil",
+    "view": "close",
+    "acting": "people in the eye lift their arms"
+   },
+   "join": {
+    "type": "cut"
+   },
+   "after": 1.9
+  }
+ ]
+}

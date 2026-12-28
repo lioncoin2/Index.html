@@ -309,4 +309,24 @@ Parts in `things/drift.tsx`: **`Drifter`** a whole person whose limbs are one be
 | **ringplaces** | five small places on a ring | camera rides the line, falls back | names [5], title, words |
 | **globefill** | dry globe that fills | seas rise, rays shoot out | name, words |
 
+### What will come (`things/future.tsx`, `things/later.tsx`; film `example/ai-future`)
+All are whole pictures (x 640, y 360, w 1280). `cues` = list of moments of spoken words (`"l3:word"`), in the order given.
+| kind | what | cues | other fields |
+|---|---|---|---|
+| **guessers** | hall of 27 people with answer cards under a round board | cards up, board | text; `mode:"vote"`: third, "1 in 10", dark, light again; redAt, swapAt |
+| **cointoss** | coin that lands on its edge | throw, landing | a, b, ball + ballAt |
+| **flagjump** | flag torn from a far year to a near one | stands, jump, landed | far, near, tag, tag2 |
+| **yearroad** | road with dated gates | jumps (`mode:"away"`) | gates [[text, x]] |
+| **windowtown** | 92 windows out, 170 on | out from, to, on from, to, reasons | year, why2 |
+| **hundred** | 100 people, 59 with a book, 11 of them lose it, one looks at us | 59, 11, camera, look | |
+| **duo** | the viewer figure (YOU) and the small mind before anything | come, point | px mx my ms back |
+| **askline** | empty writing line that waits | | textAt pulseAt text |
+| **lungsearch** | one of hundreds of molecules for scarred lungs | lungs, search, found, lands | |
+| **trial** | two people blow balloons, dashed line = start; then many open ones | blow, more, less, many | |
+| **doubling** | rule with a stop watch, then a strip that doubles | person, seconds, minutes, hours | plateAt watchAt fromAt |
+| **clearroom** | "clean my room" to the letter | ask, answer, sweep, done | |
+| **laundry** | mountain of clothes | sock | year, sub |
+
+Also there: `who(i)` the same person for the same number, `YOU`/`YF` the viewer figure, `walk(t)` a walk for `Actor`.
+
 Parts to use anywhere: **`Earth`** globe with `lvl` 0-1, **`Sun`** (look, lid, sad), **`Mood`** cloud with a face (mood 1 cross, -1 worried, shut, blush), **`SideBrain`**, **`HalfBrain`**, **`Tag`** pill of several lines that opens from the middle, `Plate`, `Sign` (step sign with number), `Bar`, `Light`, `Head`.

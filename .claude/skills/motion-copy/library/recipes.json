@@ -4024,6 +4024,197 @@
    "shows": "name goes up, judge rises, small ones rain past it, press into a ball; question marks grow beside the judge",
    "beats": "judge 2.8, rain 3-5.5, ball by 8.9, both 10.4, questions 11-13, face 15.4",
    "swap": "virus and cells that join, firms that merge, swarm, tumour"
+  },
+  {
+   "id": "hall-of-guesses",
+   "job": [
+    "number",
+    "question"
+   ],
+   "world": [
+    "thought-violet"
+   ],
+   "sec": [
+    7,
+    15
+   ],
+   "scene": "ai-future/s02",
+   "seen": "own idea in the learned style (film ai-future)",
+   "shows": "a hall of people hold up their answers, a round board above them gives one",
+   "beats": "cards up one after the other, faces to the board, board dark until the word, then the matching cards turn gold",
+   "swap": "mode vote: ten dots, one red, dark, then suns"
+  },
+  {
+   "id": "coin-that-will-not-decide",
+   "job": [
+    "meaning",
+    "doubt"
+   ],
+   "world": [
+    "egg-yellow"
+   ],
+   "sec": [
+    5,
+    7
+   ],
+   "scene": "ai-future/s03",
+   "seen": "own idea in the learned style (film ai-future)",
+   "shows": "a coin flies and lands on its edge between two halves of the picture",
+   "beats": "fortune ball bursts, throw, the two halves shoot in on the landing",
+   "swap": "two words, ball text"
+  },
+  {
+   "id": "date-jumps-nearer",
+   "job": [
+    "number",
+    "change"
+   ],
+   "world": [
+    "night"
+   ],
+   "sec": [
+    8,
+    10
+   ],
+   "scene": "ai-future/s04",
+   "seen": "own idea in the learned style (film ai-future)",
+   "shows": "a flag is torn along a row of year posts towards the person",
+   "beats": "posts pop up, flag stands, jump counts down, person starts back",
+   "swap": "years, tags"
+  },
+  {
+   "id": "road-into-the-years",
+   "job": [
+    "bridge",
+    "change"
+   ],
+   "world": [
+    "warm"
+   ],
+   "sec": [
+    4,
+    7
+   ],
+   "scene": "ai-future/s05",
+   "seen": "own idea in the learned style (film ai-future)",
+   "shows": "the viewer figure walks to gates with years",
+   "beats": "walk; mode away: the gate hops off each time",
+   "swap": "gates"
+  },
+  {
+   "id": "town-one-window-one-million",
+   "job": [
+    "number",
+    "loss",
+    "hope"
+   ],
+   "world": [
+    "night"
+   ],
+   "sec": [
+    12,
+    15
+   ],
+   "scene": "ai-future/s06",
+   "seen": "own idea in the learned style (film ai-future)",
+   "shows": "every lit window is a million; they go out, then a new house fills",
+   "beats": "legend, going out with a counter, new house rises and fills",
+   "swap": "two numbers need new window rows"
+  },
+  {
+   "id": "hundred-people-eleven-left-out",
+   "job": [
+    "number",
+    "people"
+   ],
+   "world": [
+    "account-blue"
+   ],
+   "sec": [
+    12,
+    14
+   ],
+   "scene": "ai-future/s07",
+   "seen": "own idea in the learned style (film ai-future)",
+   "shows": "a share of a hundred real people, camera ends on one who looks at us",
+   "beats": "rows walk in, count, books up, some books fall apart, camera",
+   "swap": "shares are fixed in the drawing (59, 11)"
+  },
+  {
+   "id": "found-among-hundreds",
+   "job": [
+    "cause",
+    "discovery"
+   ],
+   "world": [
+    "white-ice"
+   ],
+   "sec": [
+    6,
+    8
+   ],
+   "scene": "ai-future/s08",
+   "seen": "own idea in the learned style (film ai-future)",
+   "shows": "a light runs over hundreds of molecules, one becomes a pill for two scarred lungs",
+   "beats": "lungs breathe, search, hit, flight",
+   "swap": "organ"
+  },
+  {
+   "id": "two-balloons-and-a-trial",
+   "job": [
+    "number",
+    "doubt"
+   ],
+   "world": [
+    "clinic"
+   ],
+   "sec": [
+    12,
+    15
+   ],
+   "scene": "ai-future/s09",
+   "seen": "own idea in the learned style (film ai-future)",
+   "shows": "two people blow; the dashed line shows the start; then many open balloons",
+   "beats": "blow, one grows, one shrinks, camera back to the question marks",
+   "swap": "labels are fixed in the drawing"
+  },
+  {
+   "id": "strip-that-doubles",
+   "job": [
+    "number",
+    "growth"
+   ],
+   "world": [
+    "section-cyan"
+   ],
+   "sec": [
+    14,
+    17
+   ],
+   "scene": "ai-future/s10",
+   "seen": "own idea in the learned style (film ai-future)",
+   "shows": "a strip doubles until the picture has to step back",
+   "beats": "the rule with a stop watch first, then doublings, then three signs",
+   "swap": "words"
+  },
+  {
+   "id": "laundry-mountain",
+   "job": [
+    "joke",
+    "turn"
+   ],
+   "world": [
+    "warm"
+   ],
+   "sec": [
+    4,
+    6
+   ],
+   "scene": "ai-future/s14",
+   "seen": "own idea in the learned style (film ai-future)",
+   "shows": "a dull job nobody took from us",
+   "beats": "heap wobbles, sock falls on the machine",
+   "swap": "calendar"
   }
  ]
 }
