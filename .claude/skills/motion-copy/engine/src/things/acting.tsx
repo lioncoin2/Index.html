@@ -31,7 +31,7 @@ export const act_fear=(t:number)=>{const e=ease(t,.38,.16),A=play(t,{seed:2,hold
 /** looks at the mushroom, one brow goes up, comes nearer and does not believe it */
 export const act_doubt=(t:number)=>{const A=play(t,{seed:3,rest:{lookx:.35,looky:-.15,turn:.25,tilt:3,headx:10},drift:[-6,3,-.5],breath:3.2,rate:1.8,blink:[.98,2.42],beats:[
   [.32,{lookx:-.85,looky:.3,turn:-.35,headx:-10,tilt:0,browLy:-4}],[1.06,{browRy:-30,browRr:-6,browLy:12,browLr:7,lidR:.86,lidL:1.06,mouth:1,chin:-.7,cheek:.7,turn:-.1,nod:-.35,tilt:9,headx:20,heady:-12,mouthx:10,handr:9,thingr:13,handx:6}],
-  [1.85,{turn:-.7,nod:.35,tilt:0,headx:-14,heady:14,lidR:.68,lidL:.92,browRy:-26,browLy:16,browLr:10,chin:.3,cheek:.4,lookx:-.78,looky:.36,handr:-5,grip:.6,thingr:-10,handy:-12,mouthx:-6}]]}),
+  [1.5,{handr:-3,thingr:-6,handx:-4}],[1.85,{turn:-.7,nod:.35,tilt:0,headx:-14,heady:14,lidR:.68,lidL:.92,browRy:-26,browLy:16,browLr:10,chin:.3,cheek:.4,lookx:-.78,looky:.36,handr:-5,grip:.6,thingr:-10,handy:-12,mouthx:-6}]]}),
  r=play(t-.22,{seed:3,rest:{tilt:3,headx:10},beats:[[.32,{tilt:0,headx:-10}],[1.06,{tilt:9,headx:20}],[1.85,{tilt:0,headx:-14}]]});
  A.x={ring:cl((r.p.headx-A.p.headx)*.7-A.p.tilt*.6,-16,16)+3*S(t*5),squint:cl((-A.p.browRy)/30),lid:cl(A.p.browLy/16)};return A};
 /** the petal falls, the eyes go down with it, a long breath out */
@@ -48,17 +48,17 @@ const fly=(t:number)=>[190+70*S(t*2.3)+34*S(t*5.1+1),216+62*S(t*3.4+1)+22*S(t*7.
 /** follows it with eyes, then head; has enough: the fist */
 export const act_anger=(t:number)=>{const [ax,ay]=fly(t),[ex,ey]=fly(t-.06),[hx,hy]=fly(t-.2),A=play(t,{seed:6,rest:{handy:380,handr:20,heady:-22,browLy:-16,browLr:-7,browRy:-24,browRr:6,lidL:1.08,lidR:1.1,chin:.2},drift:[-6,-4,-.3],breath:4,rate:3.2,push:.012,blink:[1.28],tense:t=>.2+.35*ease(t,.4,.7)+.6*ease(t,1.35,.3),beats:[
   [.45,{browLy:4,browLr:0,browRy:-16,mouth:.3}],[.95,{browLy:14,browLr:2,browRy:8,browRr:-3,mouth:.55,cheek:.4,lidL:.92,lidR:.95}],[.9,{bodyy:-26,bodyr:-2.4}],[1.0,{handy:-60,handr:-6,grip:.6},2.2],
-  [1.36,{lidL:.72,lidR:.8,browLy:24,browLr:6,browRy:11,browRr:-4,mouth:1,nod:.45,turn:-.25,heady:-12,headx:-14,tilt:-4,sq:.965,chin:-.8,cheek:1,bodyx:-8}],[2.0,{handy:-96,handr:-12,bodyy:-30}],[2.3,{handy:30,handr:8,grip:1,bodyy:6,heady:6,headx:-22,tilt:-9,turn:-.45,browLy:28}]]});
+  [1.36,{lidL:.72,lidR:.8,browLy:24,browLr:6,browRy:11,browRr:-4,mouth:1,nod:.45,turn:-.25,heady:-12,headx:-14,tilt:-4,sq:.965,chin:-.8,cheek:1,bodyx:-8}],[1.72,{handy:-110,handr:-14,bodyy:-30}],[1.98,{handy:70,handr:14,grip:1,bodyy:10,heady:14,headx:-22,tilt:-9,turn:-.45},.6],[2.3,{lidL:1.1,lidR:1.12,browLy:-8,browLr:-6,browRy:-22,browRr:5,mouth:.35,cheek:0,chin:.5}]]});
  A.turn+=(hx-190)*.0042;A.nod+=(hy-216)*.0036;A.tilt+=(hx-190)*.016;A.look=[-.62+(ex-190)*.0036,-.42+(ey-216)*.0032];
  A.thing=[ax,ay,-8+10*S(t*5)+(ax-hx)*.12];A.x={wing:t*40,nostril:cl(.5+.5*S(t*5.4))*(.4+.6*cl(A.mouth))};return A};
 /** breathes it in, holds, sinks with a smile; one eye looks whether there is more */
 export const act_bliss=(t:number)=>{const A=play(t,{seed:7,rest:{shutL:1,shutR:1,heady:8,nod:.15},drift:[4,-3,.4],breath:2.4,rate:1.6,push:-.018,beats:[
   [.05,{heady:-26,nod:-.5,tilt:-4,sq:1.022,browLy:-16,browRy:-20,browLr:-4,browRr:4,bodyy:-16,handy:-16,handx:8,chin:.3},2],
   [1.2,{heady:16,nod:.3,tilt:6,turn:-.2,headx:-12,sq:.985,browLy:2,browRy:4,browLr:0,browRr:0,bodyy:10,mouth:1,cheek:.6,grip:.8},1.3],
-  [.95,{handy:-52,handx:40,handr:6},1.4],[1.6,{mouthsmile:1,cheek:1,chin:-.4}],[1.8,{browLy:-20,browRy:-24,browRr:-3,shutL:0,shutR:0}],[1.95,{tilt:-7,turn:-.4,headx:4}],[2.4,{handy:-14,handx:10,handr:0},1.6]]});
+  [.95,{handy:-52,handx:40,handr:6},1.4],[1.4,{mouthsmile:1,cheek:1,chin:-.4}],[1.6,{browLy:-20,browRy:-24,browRr:-3,shutL:0,shutR:0}],[1.75,{tilt:-7,turn:-.4,headx:4}],[2.4,{browLy:-6,browRy:-8,lidL:.86,lidR:.86,cheek:1.3,mouthsmile:.7}],[2.4,{handy:-14,handx:10,handr:0},1.6]]});
  A.x={smile:cl(A.p.mouthsmile),peek:cl((1-A.p.shutR)*1.3),steam:t};return A};
 /** looks, is pinched, thrown back; a second throb; dares one look */
-export const act_pain=(t:number)=>{const hit=ease(t,.34,.07),w=t-.4,k=w<0?0:Math.exp(-1.5*w),w2=t-1.45,k2=w2<0?0:Math.exp(-2.6*w2),A=play(t,{seed:8,rest:{shutL:.12,looky:.2,lookx:-.5,tilt:-3,headx:-14},drift:[5,-3,.3],breath:3.4,rate:4,tense:()=>1.0*(k+.7*k2)+.15*hit,beats:[
+export const act_pain=(t:number)=>{const hit=ease(t,.34,.07),w=t-.4,k=w<0?0:Math.exp(-1.5*w),w2=t-1.45,k2=w2<0?0:Math.exp(-2.6*w2),A=play(t,{seed:8,rest:{shutL:.12,looky:.7,lookx:-1,tilt:-3,headx:-14},drift:[5,-3,.3],breath:3.4,rate:4,tense:()=>1.0*(k+.7*k2)+.15*hit,beats:[
   [.35,{shutL:0,lidL:1.14,browLy:-26,browLr:-8,handy:-66,handr:10,handx:26,bodyy:-20,sq:1.045,chin:.4}],[.38,{mouth:.45,headx:26,tilt:6}],[.6,{shutL:1.02,browLy:14,browLr:5,mouth:1,chin:-.3,cheek:1,tilt:13,headx:32,heady:-20,nod:-.4,sq:.96,bodyx:12,bodyr:1.5}],[.95,{handy:-6,handr:2,handx:4,bodyy:0}],
   [.95,{tilt:6,headx:10,heady:8,nod:.15,sq:.99,mouth:.7,browLy:8,chin:-.2}],[1.45,{tilt:11,headx:22,heady:-10,nod:-.2,chin:.8,sq:1.02,mouth:1.15,browLy:26,browLr:9,handy:-34,handr:5}],
   [1.8,{handy:0,handr:0}],[1.95,{shutL:.3,browLy:12,browLr:9,mouth:.7,tilt:-6,nod:.4,headx:-12,heady:10,lookx:-1,looky:.6,chin:-.3}]]});
