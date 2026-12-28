@@ -45,6 +45,7 @@ Rules measured in the references: both panels do comparable things at the same s
 | crowd (germs, cells, drops, flakes) | `Crowd`, one closed formula per item | all |
 | foot, toes, nails | `Foot`, `Nail`, `footRest` of `foot.js`: a real mesh, `warp` for living change, `red` for inflammation | nail |
 | body part cut open lengthwise with its true outline | `slice(x, z0, n)` of `foot.js` gives the outline; `Cut` in `nail.js` paints skin, fat, bone; the mesh itself is cut by a clipping plane | nail |
+| body part cut open across (finger, toe, limb, vessel, tooth) | `lab/src/nailcut.js`: everything polar, one `rest(a)` for the outline, `surf(a)` for living change, `Face` paints skin, fat, bone; `Plate` for a nail | nailcut |
 | other known body parts | `tools/bodypart.py` cuts them out of a CC0 human body | foot |
 | hand | `finger().userData.place(tip, along, nail)`, two fingers | v5, ear |
 | water, steam, rain, splash | exports of `v7.js` | v7 |

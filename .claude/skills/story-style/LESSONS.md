@@ -307,3 +307,6 @@ The user: the toe is not a human foot, the film does not show how and why it hap
 | the hero has the colour of the flesh | nail pink on pink | in the section: ivory plate, a dark contact line below it, flesh a little darker (check lightness: hero at least 15 above the flesh) |
 | the film is well drawn, but nobody sees the point | the cut plane hides the one thing that differs (nail corner goes in sideways, cut was lengthwise) | write the difference card first, choose the cut from the one number, pass the difference gate with one still |
 | both panels look like two different stories (sick, healthy) | the film shows the damage, not the difference | same second, same place, same thing, one changed quantity; let the good panel have its own events |
+| deforming the outline drags bone and fat along | displacement reaches too deep | let it fade out between the full radius and half of it |
+| cut face looks dull beside the rest | a flat plane facing the lens gets little key light | brighten the material (about 1.85 times), do not add light |
+| the outside after the cut hides the wound | camera level with the front, the swelling covers it | come back out from the same side but 20 degrees higher, a little farther away |

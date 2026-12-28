@@ -6,6 +6,7 @@
 import { T, V, C, rng, lerp, ss, lin, clamp, keys, outC, inC, bg, lights, cam, mat, mesh, tube, noise, fbm, tex, once, germs, pus, sd, smin, sculpt, Crowd, tissueMap, tissueBump } from './kit.js';
 import { Foot, Nail, nailY, nailMat, slice, NX, NH, TH, ROOT } from './foot.js';
 import { March, stream } from './parts.js';
+import { inside as across, SF, YF, ZE as Z2, AE as A2 } from './nailcut.js';
 const steel = (c = 0x8f9da4, o = {}) => mat({ color: C(c).lerp(C(0xffffff), .28), metalness: .12, roughness: .3, clearcoat: .7, clearcoatRoughness: .15, side: T.DoubleSide, ...o });
 // whole clipper: biting edge along x at the origin, body along -y, nail between the jaws (z = 0)
 function clipper() {
@@ -45,9 +46,9 @@ class Drop { constructor(parent, F, at) { const r = F.rest; let m = 9; for (let 
 // ---------- outside: the whole foot
 function outside(side) {
   const bad = side === 'bad', scene = new T.Scene(); scene.background = bg(bad ? 'red' : 'blue'); const L = lights(scene, { dir: [-3, 7, 6], area: 4.6, sky: 1.25, fill: .35 }); L.l.shadow.normalBias = .006; L.l.target.position.set(.7, .5, -1.6); const camera = cam({ fov: 28 }), F = new Foot(scene), N = new Nail(scene), K = new Tool(scene, side); let key = '';
-  const drop = bad ? new Drop(scene, F, [-.29, .69, -.225]) : null;
+  const drop = bad ? new Drop(scene, F, [-.235, .7, -.25]) : null;
   return { scene, camera, update(t0) { const t = t0 > 12 ? t0 - 24 : t0;
-    camera.aim(keys(t, -7.4, S * ZE, -5.0, 2.7, -2.9, 2.3, -.4, .98, .1, .98, 1.0, 2.3, 1.75, 3.6, 2.2, 4.1, 2.7, S), [keys(t, -7.4, XC, -5, .06, -2.9, .2, -.4, .95, .1, .95, 1.0, .12, 1.75, -.04, 2.7, XC), keys(t, -7.4, Y0 + AE[1] / S, -5, .6, -2.9, .6, -.4, .7, .1, .7, 1.0, .64, 2.7, Y0), keys(t, -7.4, Z0 + AE[0] / S, -5, -.38, -2.9, -.45, -.4, -1.35, .1, -1.35, 1.0, -.42, 1.75, -.38, 2.7, Z0)], keys(t, -7.4, 14, -5, 38, -2.9, 40, 0, 42, 1.0, 41, 1.75, 40, 2.15, 34, 2.7, 14), keys(t, -7.4, -86, -5, -44, -2.9, -20, 0, 12, 1.0, -14, 1.75, -40, 2.15, -52, 2.7, -83));
+    camera.aim(keys(t, -7.4, SF * .92, -5.0, 2.7, -2.9, 2.3, -.4, .98, .1, .98, 1.0, 2.3, 1.75, 3.6, 2.2, 4.6, 2.7, SF * .86), [keys(t, -7.4, NX - .12, -5, .02, -2.9, .2, -.4, .95, .1, .95, 1.0, .12, 1.75, .02, 2.7, NX), keys(t, -7.4, YF + .06, -5, .6, -2.9, .6, -.4, .7, .1, .7, 1.0, .64, 2.7, YF - .75 / SF), keys(t, -7.4, -.3, -5, -.36, -2.9, -.45, -.4, -1.35, .1, -1.35, 1.0, -.42, 1.75, -.38, 2.7, -.3)], keys(t, -7.4, 30, -5, 40, -2.9, 40, 0, 42, 1.0, 41, 1.75, 36, 2.15, 26, 2.7, 9), keys(t, -7.4, -4, -5, -26, -2.9, -20, 0, 12, 1.0, -14, 1.75, -24, 2.15, -14, 2.7, 6));
     const line = x => lerp(-.72, .06, ss(-2.8, -1.3, t)) + LONG(x) - .055, sick = bad && t < 0 ? 1 - HEAL(t) : 0, sore = bad && t < 0 ? 1 - .72 * HEAL(t) - .28 * ss(-1.5, -.3, t) : 0, beat = 1 + .05 * Math.sin(t * 7.854), sw = sick * beat, h = t < 0 ? sick : bad ? .12 * ss(1.55, 2.7, t) : 0;
     F.update(bad ? fleshWarp({ h, wz: WALL, sw }) : null, bad ? skinRed(1.05 * sore * (.93 + .07 * Math.sin(t * 7.854)), 1) : null, sore.toFixed(3) + sw.toFixed(3) + h.toFixed(3));
     const n = t < 0 ? 0 : BITES[side].filter(b => t >= b.t).length, g = growth(16.6), end0 = edge(side, 9), end = x => end0(x) + (bad ? jab(16.6) * spike(x) : 0), k = t < 0 ? 'b' + (t < -3 ? 0 : t).toFixed(3) : 'c' + n, own = x => t >= 0 || end(x) + g > line(x) ? spike(x) : 0; if (k !== key) { key = k; const f = t < 0 ? x => Math.min(LONG(x) + (1 - ss(-1.6, -1.0, t)) * .1, Math.max(end(x) + g, line(x))) : edge(side, n); N.set(f, { grow: t < 0 ? g * (1 - ss(-2.8, -1.3, t)) : 0, point: x => bad && (t < 0 || n > 1) ? own(x) : 0, dip: (x, e) => bad && (t < 0 || n > 1) ? own(x) * DIP * ss(.15, 0, e) : 0 }); }
@@ -106,4 +107,4 @@ if (M) M.K.m.position.set(.16 * ss(12.5, 16.6, t), .1 * ss(12.5, 16.6, t), 0); i
     dq.forEach((q, i) => DU.set(i, V(q.x + .3 * Math.sin(t * q.w + q.ph), ((q.y - .07 * t * q.v) % 3.4 + 3.4) % 3.4 + .3, q.z), q.s)); DU.done();
   } };
 }
-export default { dur: 24, acts: [{ from: 0, to: 2.7, share: 'out', build: outside }, { from: 2.7, to: 16.6, build: inside }, { from: 16.6, to: 24, share: 'out', build: outside }] };
+export default { dur: 24, acts: [{ from: 0, to: 2.7, share: 'out', build: outside }, { from: 2.7, to: 16.6, build: across }, { from: 16.6, to: 24, share: 'out', build: outside }] };
