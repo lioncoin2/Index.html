@@ -959,3 +959,17 @@ Rules: a strange mark along the middle line of a body is a sign error in the for
 | food slides into a closed mouth | nothing showed eating | he chews while the food goes down |
 
 Rule: face shifts add up. Look at the strongest second of every feeling at 1000 px, not only at the resting face.
+
+### `side`, sixth version (judge on version 5: 8.4/10; story, camera, loop 9; faces 6 to 8)
+
+| what was seen | real cause | what was done |
+|---|---|---|
+| the story went backwards at the cut | outside the acid was already in the gullet, inside the gullet started clean | the state on both sides of a cut is the same: same amount, then it drips back |
+| splash like pulled cloth | a height above the ground cannot lean over | the level is read at a shifted place, more so the higher it is: the crest leans and breaks |
+| food like dead leaves | strong noise on small lumps | noise .1, wide and flat, half sunk |
+| hand frozen for 4 s | one pose held | it rubs in small circles, grips at each cough |
+| sweat read as sticker tears | two big drops of icon shape | ten small beads with a highlight, a few slide |
+| light dotted lines along cut edges | a bright line thinner than one square of the net | colours change over at least three squares |
+| stomach as a closed sack | the way out was missing | a piece of bowel goes on behind it |
+
+Rule: before the full film, put the last picture before each cut beside the first one after it and ask what the thing in the story has done in between.
