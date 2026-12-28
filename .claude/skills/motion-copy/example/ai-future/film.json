@@ -388,7 +388,7 @@
    "join": {
     "type": "whip-up"
    },
-   "after": 0.07
+   "after": 0.27
   },
   {
    "id": "s04",
@@ -631,6 +631,7 @@
      "idle": 0,
      "depth": 0,
      "quiet": true,
+     "countAt": "l10:hundred-0.1",
      "cues": [
       "l11",
       "l11:eleven",
@@ -778,6 +779,8 @@
      "depth": 0,
      "quiet": true,
      "whyAt": "l15:nobody",
+     "doseAt": "l14:highest",
+     "dummyAt": "l14:dummy",
      "cues": [
       "l14-0.5",
       "l14:little more",
@@ -864,7 +867,24 @@
      "watchAt": "l16:how long",
      "fromAt": "l17+0.5",
      "x2At": "l17:doubled",
-     "monthsAt": "l17:about"
+     "monthsAt": "l17:about",
+     "steps": [
+      [
+       "2019",
+       "3",
+       "seconds"
+      ],
+      [
+       "2023",
+       "4",
+       "minutes"
+      ],
+      [
+       "2025",
+       "5",
+       "hours"
+      ]
+     ]
     }
    ],
    "sound": [
@@ -960,9 +980,10 @@
      "idle": 0,
      "depth": 0,
      "quiet": true,
+     "noticeAt": "l18:notice",
      "cues": [
-      "l18+0.3",
-      "l18:be wrong",
+      "l18+0.05",
+      "l18+1.25",
       "l19:have",
       "l19:letter"
      ]
@@ -971,18 +992,33 @@
    "sound": [
     {
      "kind": "pop",
-     "at": "l18+0.3",
+     "at": "l18+0.05",
      "o": 0.8
     },
     {
      "kind": "pop",
-     "at": "l18+0.45",
-     "o": 0.4
+     "at": "l18+1.25",
+     "o": 0.8
     },
     {
-     "kind": "pop",
-     "at": "l18:be wrong-0.4",
+     "kind": "tick",
+     "at": "l18:notice-1.95",
      "o": 0.8
+    },
+    {
+     "kind": "tick",
+     "at": "l18:notice-1.35",
+     "o": 0.8
+    },
+    {
+     "kind": "tick",
+     "at": "l18:notice-0.75",
+     "o": 0.8
+    },
+    {
+     "kind": "glitch",
+     "at": "l18:notice",
+     "o": 0.6
     },
     {
      "kind": "whoosh-deep",
@@ -1043,6 +1079,7 @@
      "quiet": true,
      "mode": "vote",
      "redAt": "l20:human",
+     "goodAt": "l21:good",
      "swapAt": "l21:two",
      "cues": [
       "l20:more",
@@ -1140,6 +1177,31 @@
     }
    ],
    "sound": [
+    {
+     "kind": "tick",
+     "at": 0.3,
+     "o": 0.7
+    },
+    {
+     "kind": "tick",
+     "at": 0.7,
+     "o": 0.7
+    },
+    {
+     "kind": "tick",
+     "at": 1.1,
+     "o": 0.7
+    },
+    {
+     "kind": "tick",
+     "at": 1.5,
+     "o": 0.7
+    },
+    {
+     "kind": "bell",
+     "at": 2.0,
+     "o": 0.6
+    },
     {
      "kind": "typing",
      "at": "l22:a future",
@@ -1332,7 +1394,7 @@
      "typeAt": 0.05,
      "cps": 14,
      "pressAt": "l25.end+0.05",
-     "zoomAt": "l25.end+0.4"
+     "zoomAt": "l25.end+0.3"
     }
    ],
    "sound": [
@@ -1353,7 +1415,7 @@
     },
     {
      "kind": "whoosh-deep",
-     "at": "l25.end+0.4",
+     "at": "l25.end+0.3",
      "o": 0.9
     }
    ],
@@ -1365,7 +1427,7 @@
    "join": {
     "type": "slant"
    },
-   "after": 0.75
+   "after": 0.36
   },
   {
    "id": "s17",

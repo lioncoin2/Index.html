@@ -53,6 +53,12 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md`; change them there. R
 17. A sign comes on its word and goes when the word is over; the same sign two seconds early gives the point away.
 18. The ending answers the joke of the middle: the machine says "Of course!" to the last order as it did before it emptied the room.
 19. Falling numbers can start above their own top when the movement swings back first (2061 before 2060): clamp both ends.
+20. A bar with a unit on it is a claim. "Seconds, minutes, hours" on bars of 1 : 4 : 18 was false although every word was right. Either true sizes, or steps that carry their own year and number, taken from the source's data file.
+21. The same speaker keeps the colour of the bubble from the first scene to the last; a new colour is a new speaker, and the joke is gone.
+22. Flying into an eye goes to the bright pupil and cuts white on white. Into the dark part it looks like the end of the film.
+23. What is counted must be seen: 59 books held above the heads, not in front of the chests where the next row hides them.
+24. While a sentence explains ("the longer it can be wrong before you notice"), the picture does exactly that: she looks away, the clock runs, things vanish one by one, she turns on "notice".
+25. A sentence of three parts can stand on the wall in reading order: left who, middle the number, right of what.
 
 ## awake
 1. A cut-open head is drawn like a manual: nine flat full colours (cyan, blue, yellow, pink, violet, red), one dark rim round the whole, empty bright field. No shading.
