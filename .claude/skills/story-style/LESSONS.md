@@ -451,3 +451,13 @@ The same fault in several films: chord notes vanish at 17 to 19 s between 500 an
 | the lower film is empty after 13 s | nothing left to tell | the same germs fall on the bare, closed skin and find no way in: the message once more |
 | a claim that sounds sure rests on mice | one study told by two news pages | count studies, not pages; name mice in the notes, draw only what health services say of people |
 
+First version of `scratch`: 6.5 of 10 from a judge who had not seen the work (story 7.5, camera 8, skin 5.5). What the second version changed:
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| arm like smooth plastic | body colours one step too light and too even | base tone of the references (about 200, 155, 130), brown and pink patches of a finger's width, light from one side (`Body`, for every film) |
+| scratching fingers like three tubes | single fingers without a hand | a whole hand: four fingers of different length and bend, knuckles, back of the hand (`claw`) |
+| three strokes, but the notch looks the same after each | the surface was pushed down and all layers went down with it | what is taken away must be missing in the layers: `scrape` repaints them, each stroke deeper and narrower than the one before |
+| the finger slides over the skin | no contact | `swell` with a moving x and a negative h under the fingertip, only while it presses |
+| the most important stroke is the quietest | the sound list knew only the acts that scrape, not the one that breaks through | check that the turn is the loudest effect; add it by hand in `sound` |
+| the ice lies on a cloth, the text says wrapped | text and picture made apart | read the tip aloud while looking at the picture |

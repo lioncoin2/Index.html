@@ -133,7 +133,7 @@ Two tests before drawing: cover the lower panel, is the upper story whole? Cover
 In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both`, `bad`, `good`: lists of acts. Any value may be a number or keys `[second, value, second, value, ...]`. Inside: x -3.6 to 3.6, y -3.2 to 3.2, skin at `y0` (0.1 to 0.6), vessels at -2.3, seconds 2.7 to 16.6. Outside: the chosen spot of the body is 0,0, z goes out of the skin, seconds run from -7.4 (= 16.6) over 0 to 2.7; a result starts at -7.4 and must be gone by -2.
 | inside | values |
 |---|---|
-| `swell` | x, w, **h** |
+| `swell` | **x**, w, **h** (h minus = dent, for a finger that presses) |
 | `red` | x, y, r, **k** 0 to 1.2 |
 | `tint` | x, y, r, ry, color, **k** |
 | `hole` | x, w, depth, **open** 0 to 1, color |
@@ -147,8 +147,8 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | `sheet` `layer` | plaster, gel, foam, oil on the skin: x, w, **th**, **up**, **dx**, color, opacity, gloss |
 | `flow` | path [[x, y], ...], w, **k** 0 to 1, color |
 | `nerve` | the nerve that feels, branches right under the skin, light runs along it: x, **k** 0 calm to 1.2 blazing |
-| `scrape` | a tool scrapes a layer off: x0, x1, depth (this stroke), **k** 0 to 1 how far it has come, **heal**. Several strokes add up |
-| `ice` | ice cubes that lie on the `sheet` written before it and leave with it: at [[x, z, turn], ...], size, **k** 1 to 0 melting |
+| `scrape` | a tool scrapes a layer off: x0, x1, depth (this stroke), **k** 0 to 1 how far it has come, **heal**. Several strokes add up; make each one narrower and deeper |
+| `ice` | ice cubes that lie on the `sheet` written before it and leave with it: at [[x, z, turn], ...], size, **k** 1 to 0 melting; a thin cloth hangs over them |
 | `fibres` | scar: x, w, y0, y1, **k** |
 | `tool` | kind needle, swab, tweezers, scissors, razor, finger, nail (one finger from the side, edge of the nail at the point, germs under it); path [second, x, y, ...]; **deg**, **open**, on `"skin"` |
 
@@ -161,10 +161,10 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | `trickle` | wet trace that runs down over the skin: path [[x, y], ...], **k** 0 to 1, w, color, opacity, **fade** |
 | `plaster` | w, h, deg, t [on, off], **up**, **dx**, **dy** |
 | `scratch` | red lines that nails leave: lines [[x0, y0, x1, y1], ...], w, **k** 0 to 1 drawn, **fade** 1 to 0. Fine lines need `rings` 4 beside `part` |
-| `fuzz` | the short hairs of an arm or leg: n, deg (along the limb), len, area [x, y], free (radius without hairs round the spot) |
+| `fuzz` | the short hairs of an arm or leg: n, deg (along the limb), len, area [x, y], free (radius without hairs round the spot), under [from, to, x, y, half width, half height] (hidden while something lies on them) |
 | `pack` | ice in a folded cloth held by two fingers: t [on, off], **up**, **dx**, **dy** |
 | `mosquito` | lands, stings, leaves: t [seen from, stands from, leaves at, gone at], x, y, deg, size, from, to |
-| `tool` kind `claw` | three fingers that scratch, nails up: path as for `tool`, deg = towards the hand |
+| `tool` kind `claw` | a hand that scratches, seen from the back: path as for `tool`, deg = towards the hand |
 | `tool` | path [second, x, y, z, ...], **deg**, **tilt**, scale; `hold` 2.2 puts two fingers on it at that distance from the tip, `grip` where the coloured handle of the needle begins |
 | `relief` (beside `part`) | bones, tendons, creases the plain body lacks: [{x, y, wx, wy, deg, h}], h minus = groove, `lines` n = fine creases. `wall` false: no shadow on the background |
 **Ledger films** have no inside and outside. Their stage is one part, `ledger` (yard with a pile of notes, a counter, two signs, one thing; `p_ledger.json` is a full example, the numbers at the top of `src/v3.js` are the mower film):
