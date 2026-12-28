@@ -838,3 +838,14 @@ Scratch film, blind pair 27: v27 7.6, v26 7.9, judge 68 % sure = v27 was a step 
 Kept from v27 (praised by the same judge): bright nerve to the end of the infection, the hand gone by 2.3 s, redder tissue before the cooling.
 
 Rule: a state that has to be gone at the loop is taken away before the next actor arrives, never while it stands on it.
+
+Scratch film, blind pair 28: v28 7.4, v26 7.2, judge 65 % sure = a small gain. Before v29 the same moments were looked at again in the reference with the pimple (v5):
+
+| Moment | What the reference does | What v29 does |
+|---|---|---|
+| white cells | one birth point runs along the vessel; they grow there from small to full and climb as a chain | `cells` with `stream: [x0, x1]` |
+| the lasting mark | stands alone about 2 s, sharp and dark, then goes at once and the next bite grows in the same place | healing .45 s earlier, mark alone 1.4 s, gone before the insect comes into the picture |
+| first second | bright fingertips, target never in shadow, something bursts out | main light moved to the side away from the hand, so its shadow falls away from the bite; dry skin flies up behind the nails (`crumbs`) |
+| cold | - | small ice cubes, the same form as the ones in the cloth, shrinking on the way down: one form tells where the cold comes from |
+
+Rule: the main light stands on the side opposite to the tool or hand. One light on the wrong side cost more than all details of the hand.
