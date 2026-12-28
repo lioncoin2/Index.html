@@ -672,3 +672,14 @@ Eighteenth version of `scratch`: 7.9 of 10 from an eighteenth judge (v15 7.9, v1
 | everything piles up in the middle third | white cells in a tight ring | ring 1.0 to 1.75, fewer in front, three quarters of the germs go |
 | cold makes the nerve quite dark | says more than the caption | some sparks return after the pack is gone |
 | emergency signs only in the scenario | | now in the caption, checked on the NHS page |
+
+Nineteenth version: 7.3 of 10 from a nineteenth judge. The seven latest marks for nearly the same film lie between 7.2 and 8.0: one judge alone is worth about half a mark up or down, so a single mark does not tell whether a version is better. From now on two versions are shown to the same judge without saying which is newer. Twentieth version:
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| pus like a cork or tooth (ten versions) | a dome that fills the hole | v2, v5, v6 all do the same: a flat, smooth, dark yellow disc, wider than the hole, on top of the raised skin. Own act `cap` |
+| crust like a leech on the skin | twice as thick as it should be, shiny, light brown | `scab` h .012, matt, dark red brown; the scratch line ends under it |
+| toy mosquito, wings flicker | one wing that jumps between two places at 30 frames a second; plain balls | a beating wing is a fan of five pale wings that hardly moves; white rings on the legs, stripes on the back, head low, sting steep, body close to the skin |
+| pack floats between the fingers | the cloth bulged upwards in the air | held at the edges it sags in the middle (`sheet` `hold`), the finger paths use the same seconds as `up` |
+| fingers hide the bite, it lies on the edge of the arm | camera too low | `elev` 15 in the opening, 10 to 12 on the sore |
+| infection quiet, hum lost on a phone | notes began 1.9 s after the tear; hum cut at 1.4 kHz | notes from .85 s after the tear, a little louder; hum of 560 Hz with overtones up to 5 kHz |
