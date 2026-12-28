@@ -60,6 +60,10 @@ Order of work for a new body part: silhouette first, then big hollows, then fold
 - Things arrive one after another (0.1 to 0.2 s apart), never all together.
 - Small life everywhere: drift of 0.02 units, different phase for each item.
 - Force shows on the soft side: skin lifts before the hair comes out, the drum bends, the lid folds.
+- Soft things give way before they break: the skin sinks in front of the tip, tears, and closes over it. A turn that only takes 0.1 s without this looks like a swap.
+- Liquids: a heap where they form, thin where they travel, a flat uneven layer where they rest, and they gather in grooves. Never an egg, a tube or loose beads. Mesh them anew for each frame (`sculpt` in `kit.js`).
+- Helpers (white cells, workers) have a task until the last frame of the scene: they close in, grip, swallow, swell.
+- A tool closes, waits two frames, then the piece comes off with it.
 - Outside acts use `t = t0 > 12 ? t0 - 24 : t0`, so second 24 and second 0 are the same moment.
 
 ## 7 Sound

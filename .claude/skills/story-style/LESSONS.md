@@ -324,3 +324,7 @@ The user: the toe is not a human foot, the film does not show how and why it hap
 | liquid on skin looks like a seed or a coin | a finished shape was laid on the skin | take points on the living skin from where it comes out to where it runs, flatten the balls along the skin normal, mesh them as one |
 | a swelling looks like a box | the skin was pushed sideways by a fixed amount | one round bulge, highest where the harm goes in, fading out over a third of the part |
 | inside and outside tell different stories | the two views were drawn alone | list what stands where at the last inside picture and put the same things at the same places in the first outside picture |
+| the body vanishes in one frame when the film goes inside | the outside scene is simply replaced | put the outside model into the inside scene at the same place: the part behind the cut dissolves in 0.3 s, the part in front comes towards us and leaves; no standstill before it |
+| a thin layer of liquid shows ribs or beads | it was built from balls | describe it by height over the surface: thickness as a function of the way it has run, thin at both ends |
+| liquid laid as a patch on a steep swelling looks like a tooth or a hole | the patch copies the slope of the coarse skin | let it gather where liquid gathers: along the groove between two parts, uneven beads that melt into each other |
+| ten rounds, and the mark stands still | single repairs of a scene that already works | stop when two rounds bring the same mark; take the general lessons into the next film |
