@@ -167,7 +167,7 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | `mosquito` | lands, stings, leaves: t [seen from, stands from, leaves at, gone at], x, y, deg, size, from, to |
 | `tool` kind `claw` | a hand that scratches, seen from the back: path as for `tool`, deg = towards the hand, **open** 0 to 1 = the fingers curl one after another |
 | `tool` | path [second, x, y, z, ...], **deg**, **tilt**, scale; `hold` 2.2 puts two fingers on it at that distance from the tip, `grip` where the coloured handle of the needle begins |
-| `relief` (beside `part`) | bones, tendons, creases the plain body lacks: [{x, y, wx, wy, deg, h}], h minus = groove, `lines` n = fine creases. `wall` false: no shadow on the background |
+| `relief` (beside `part`) | bones, tendons, creases the plain body lacks: [{x, y, wx, wy, deg, h}], h minus = groove, `lines` n = fine creases. `wall` false: no shadow on the background. `sky` .8 = soft light from all sides, less = stronger forms. `nails` with `face: 'y'` for a nail that looks upwards (x and y are then x and z) |
 **Ledger films** have no inside and outside. Their stage is one part, `ledger` (yard with a pile of notes, a counter, two signs, one thing; `p_ledger.json` is a full example, the numbers at the top of `src/v3.js` are the mower film):
 | ledger | values |
 |---|---|

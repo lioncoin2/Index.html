@@ -581,3 +581,18 @@ Eleventh version of `scratch`: **7.7 of 10** from an eleventh judge, the best so
 | cloth is not read as ice | cubes only seen in the cut | two cubes look out from under the fold of the towel (`cubes` of `pack`), with cloth between ice and skin |
 | the groove hardly gets deeper | three steps of the same depth | .13, .17, .2, still pale |
 
+Twelfth version of `scratch`: 7 of 10 from a twelfth judge (drawing 6.5, sound 6). Lower than the eleventh although every listed fault was repaired: judges differ by about half a mark, and the small repairs left the largest thing in the picture, the arm, as it was. **Look at the biggest surface first.** Thirteenth version:
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| arm like a clay tube, mitten hand | tendons of .012 (cannot be seen), even light, no fine grain | tendons .03, wrist creases (`relief` with `lines`), less sky light and a stronger side light, `poreBump` |
+| thumb without a nail | the nail was painted on the side that faces the camera, but on this thumb it looks upwards | read the position from the mesh (normals), nail with `face: 'y'` |
+| pattern of the skin drawn out on the upper side | texture coordinates left out the depth there | one formula that runs round the limb without a branch |
+| hairs like pencil marks | straight, equal, see-through sticks in random directions; smaller towards the rim | curved, tapered, one direction that turns slowly; fewer towards the rim instead of smaller |
+| the skin tears after the nail has gone by | the hole opened over .4 s | open within .1 s behind the tip, blood at once |
+| bare ice lies on the cloth | cubes stood on top | the cubes lie under the fold, it rises over them, half of each looks out |
+| sore like popcorn in a hole | wide soft rims, dark middle | crust flat with a clear edge as in v5, one smooth head on it |
+| music pumps under the drum | drum with sound up to 450 Hz, bed pushed down by every effect; measured 3.7 dB from one tenth of a second to the next at 100 to 300 Hz, references .7 to 1 | drum only under 100 Hz (`dark`), `duck` .1, `steady` holds the layer: 1.1 |
+| holes in the middle of the sound | 300 to 1000 Hz fell to -69 dB, references never below -45 | `fill` for that layer |
+| chirps without a pause | small sounds of germs, cells and drops 12 dB louder than in the references | rate 4 to 5 a second, a third of the loudness |
+

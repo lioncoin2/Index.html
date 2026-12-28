@@ -44,6 +44,8 @@ export function canvasTex(c, { srgb = true, repeat = [1, 1], mirror = true } = {
   const t = new T.CanvasTexture(c); t.wrapS = t.wrapT = mirror ? T.MirroredRepeatWrapping : T.RepeatWrapping; t.repeat.set(...repeat); t.anisotropy = 4; if (srgb) t.colorSpace = T.SRGBColorSpace; return t;
 }
 const memo = {}; export const once = (k, fn) => memo[k] ??= fn();
+// the same with pores and the fine net of lines that skin has when it is seen near
+export const poreBump = () => once('poreBump', () => tex(1024, 1024, (u, v) => { const w = fbm(u * 5, v * 5, 8, 2) * 1.5, m = noise(u * 9 + w, v * 7 + w, 4), k = noise(u * 19 + w, v * 15 - w, 6), p = noise(u * 110, v * 110, 3), q = noise(u * 62 + 3, v * 78, 5), net = 1 - Math.abs(2 * q - 1); return clamp(.5 + .34 * (m - .5) + .2 * (k - .5) - .3 * ss(.62, .8, p) - .16 * net ** 6 + .1 * (fbm(u * 60, v * 60, 0, 3) - .5)); }, { srgb: false }));
 export const skinBump = () => once('skinBump', () => tex(1024, 1024, (u, v) => { const w = fbm(u * 5, v * 5, 8, 2) * 1.5, m = noise(u * 9 + w, v * 7 + w, 4), k = noise(u * 19 + w, v * 15 - w, 6); return clamp(.5 + .09 * (fbm(u * 60, v * 60, 0, 3) - .5) + .5 * (m - .5) + .28 * (k - .5)); }, { srgb: false }));
 export const tissueBump = () => once('tissueBump', () => tex(1024, 1024, (u, v) => { const w = fbm(u * 4, v * 4, 9, 2) * .3; const a = fbm(u * 52 + w, v * 70 + w * 1.4, 1, 2), b = noise(u * 130 + w * 3, v * 150 + w * 3, 5); return clamp(.56 * a + .44 * b); }, { srgb: false }));
 // carved flesh: the relief is lit once, here, from the upper left (bright upper edge, dark lower edge), so it stays crisp at any size

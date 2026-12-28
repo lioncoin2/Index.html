@@ -172,9 +172,9 @@ def build(c):
     k = int(round((B[1] - B[0]) / .8)) if B else -1
     hits = ([['beat', .025, c.get('open', .5)]] if c.get('open', .5) else []) + [['beat', round(B[0] + .005 + i * .8, 3), B[2] * (.75 + .25 * i / max(k, 1))] for i in range(k + 1)]
     for q in c['cues'] + hits:
-        name, at, vol, o = q[0], q[1], q[2], (q[3] if len(q) > 3 else {}); add(fx, (band(FX[name](**o), 30, 200, .1) if name == 'beat' and c.get('dark') else FX[name](**o) if name in HARD else soft(FX[name](**o), max(SOFT.get(name, .02), c.get('swell', 0)))) * vol * {'cells': .55, 'heart': .75}.get(name, 1), at)
+        name, at, vol, o = q[0], q[1], q[2], (q[3] if len(q) > 3 else {}); add(fx, (band(FX[name](**o), 30, 200 if c['dark'] is True else c['dark'], .1) if name == 'beat' and c.get('dark') else FX[name](**o) if name in HARD else soft(FX[name](**o), max(SOFT.get(name, .02), c.get('swell', 0)))) * vol * {'cells': .55, 'heart': .75}.get(name, 1), at)
     fx[:n] += fx[n:2 * n]; fx = band(fx[:n], 55, 16000, .15) * (.45 + .55 * (g - g.min()) / (1 - g.min() + 1e-9))  # tails wrap to the start: the loop has no seam
-    e = np.sqrt(np.convolve(fx ** 2, np.ones(4410) / 4410, 'same')); duck = 1 - .4 * np.clip(e / .2, 0, 1)
+    e = np.sqrt(np.convolve(fx ** 2, np.ones(4410) / 4410, 'same')); duck = 1 - c.get('duck', .4) * np.clip(e / .2, 0, 1)
     lv = c.get('level', []); q = 10 ** (np.interp(t, [p[0] for p in lv], [p[1] for p in lv]) / 20) if lv else 1.; fx = fx * q; g = g * q  # level: [[second, dB], ...] from tone of the reference
     b = bed(dur, c.get('bpm', 75), c.get('key', 0), c.get('tune', 1.), c.get('pulse', .5), c.get('beat', .003)); y = tone(shape(b / np.sqrt((b ** 2).mean()) * .15 * c.get('bed', 1) * g * duck + hit(fx) * 1.3 * c.get('fx', 1)), c.get('eq', {}))
     for a, z, lo, hi, db in c.get('bands', []): y = y + np.clip((t - a) / .4 + .5, 0, 1) * np.clip((z - t) / .4 + .5, 0, 1) * (10 ** (db / 20) - 1) * band(y, lo, hi, .12)  # [from, to, low Hz, high Hz, dB]
@@ -194,6 +194,9 @@ def build(c):
     if rd: y = y * 10 ** (np.interp(t, np.arange(len(rd)) + .5, rd) / 20)
     if 'fine' in c:  # step: .075 = stairs, .001 = one smooth line. From fine.py: dB for four layers in every fifth of a second, so that swells and stops happen when they do in the reference
         F = np.array(c['fine']); T = ((np.arange(-1, len(F) + 1) + .5) * .2)[:, None] + np.array([-c.get('step', .075), c.get('step', .075)]); T = T.ravel(); y = sum(p * 10 ** (np.interp(t, T, np.repeat(np.concatenate([F[-1:, j], F[:, j], F[:1, j]]), 2)) / 20) for j, p in enumerate(split(y)))
+    for a1, z1, lo, hi, k in c.get('steady', []):  # [from, to, low Hz, high Hz, 0..1]: this layer holds its level while the drum strikes (references: .7 to 1 dB from one tenth of a second to the next at 100 to 300 Hz)
+        p = band(y, lo, hi, .08); mean = lambda w: np.sqrt(np.convolve(np.pad(p ** 2, w // 2, mode='wrap'), np.ones(w) / w, 'same')[w // 2:w // 2 + n]) + 1e-5
+        y = y + p * (np.clip((mean(int(2.4 * SR)) / mean(int(.12 * SR))) ** k, .3, 3) - 1) * np.clip((t - a1) / .3 + .5, 0, 1) * np.clip((z1 - t) / .3 + .5, 0, 1)
     if 'fill' in c: y = fill(y, c['fill'], c.get('key', 0), dur)
     return wide(y, c.get('width', -3.))
 
