@@ -26,3 +26,5 @@ A scene passes with no `no` in E1 and at most one `no` in the rest. No picture g
 **Never:** repair, propose code, guess who drew it, open keys, film.json or other folders, soften because it is the second round.
 
 **Laws:** `RULES.md` stands above this brief.
+
+**After the lines, H7-H10 of `RULES.md`:** name the scenes where (H7) a person has a modelled nose, wrinkles or single knuckles, (H8) long ruler edges and sharp corners rule, (H9) nothing shines by itself, (H10) a hero stands alone on an empty ground. They refuse nothing; the director repairs them.

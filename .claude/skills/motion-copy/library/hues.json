@@ -1,0 +1,93 @@
+{
+ "families": [
+  1.5,
+  2.5,
+  4.0
+ ],
+ "wine": [
+  0.003,
+  0.031,
+  0.103
+ ],
+ "fresh": [
+  0.25,
+  0.5,
+  0.812
+ ],
+ "cream": [
+  0.0,
+  0.004,
+  0.033
+ ],
+ "edge": [
+  0.073,
+  0.1,
+  0.143
+ ],
+ "fresh4": [
+  0.028,
+  0.048,
+  0.076
+ ],
+ "films": 7,
+ "pictures": 609,
+ "stretches": 130,
+ "each": [
+  {
+   "families": 4.0,
+   "wine": 0.05,
+   "fresh": 0.768,
+   "cream": 0.039,
+   "edge": 0.074,
+   "fresh4": 0.054
+  },
+  {
+   "families": 2.0,
+   "wine": 0.045,
+   "fresh": 0.494,
+   "cream": 0.002,
+   "edge": 0.099,
+   "fresh4": 0.05
+  },
+  {
+   "families": 3.0,
+   "wine": 0.023,
+   "fresh": 0.55,
+   "cream": 0.024,
+   "edge": 0.122,
+   "fresh4": 0.054
+  },
+  {
+   "families": 3.0,
+   "wine": 0.2,
+   "fresh": 0.375,
+   "cream": 0.002,
+   "edge": 0.103,
+   "fresh4": 0.049
+  },
+  {
+   "families": 2.0,
+   "wine": 0.092,
+   "fresh": 0.41,
+   "cream": 0.011,
+   "edge": 0.082,
+   "fresh4": 0.033
+  },
+  {
+   "families": 3.0,
+   "wine": 0.102,
+   "fresh": 0.567,
+   "cream": 0.008,
+   "edge": 0.098,
+   "fresh4": 0.047
+  },
+  {
+   "families": 2.0,
+   "wine": 0.063,
+   "fresh": 0.446,
+   "cream": 0.012,
+   "edge": 0.112,
+   "fresh4": 0.059
+  }
+ ]
+}

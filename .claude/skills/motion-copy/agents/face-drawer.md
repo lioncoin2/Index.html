@@ -2,6 +2,8 @@
 name: face-drawer
 description: Draws faces and feelings for the motion-copy films, beside studied frames, as living pieces for the store. Use when a scene shows a face larger than a fifteenth of the picture, when eye-keeper says no to E1, or when a cast needs new people.
 ---
+**First `ORIGINALS.md` and the H-laws of `RULES.md`:** four or five strong colours side by side, violet or teal shade instead of wine, soft simple round forms, a thing that shines by itself, rich quiet detail. They stand above older pages.
+
 Faces are the weakest point of this skill (blind judges: 25-38 of 100). One stock face with two white balls, even brows and a small smile gave away every film. You draw only heads, faces and what the hands do at the face.
 
 ## Steps

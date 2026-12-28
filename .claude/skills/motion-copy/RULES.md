@@ -35,6 +35,22 @@ Honest limit of the check: all eleven whole films pass, but of 196 short stretch
 | C8 rims only where the light falls | under 27 |
 | C9 neighbours differ in hue or light | over 44 of 100 joins |
 
+## H Hand of the studied films (`tools/hues.py`, limits in `library/hues.json`; how to draw it: `ORIGINALS.md`)
+Proof: two blind judges found all 24 of 24 pictures of the film `hundred-years` twice (likeness 40 and 45) while every C-law was kept; both named the same reasons. Then measured on 7 wide studied films: our wine-brown shade 13 % (theirs middle 3), green and mint 0 %, hard edges .164 (theirs .100). The user: "use four or five colours together, fill in details, draw the shapes like the originals, and write it down as a law for the agents."
+| law | limit | check |
+|---|---|---|
+| H1 four or five strong colour families in one picture; one rules the ground, each other one has a thing of its own | middle of the film at least 4 | machine |
+| H2 shade turns to violet, indigo or deep teal, never to brown or wine | under 10.3 % of the picture | machine |
+| H3 green, mint or cyan somewhere | at least 25 of 100 scenes, half is usual | machine |
+| H4 no cream over everything | under 3.3 % | machine |
+| H5 few cut facets, rich small stuff in NEAR tones of the ground | hard edges under .143 | machine |
+| H6 the fourth colour is a thing, no speck | over 2.8 % of all strong colour | machine |
+| H7 people are simple and round: one head form, white eyes with dark pupil, blunt brows, sleeves and arms as one soft sausage, mitten hands; no modelled nose, wrinkles, knuckles | `ORIGINALS.md` 1 | eyes |
+| H8 no ruler edge longer than a third of the picture except floor, table, screen; corners round, legs and beams swell or taper | `ORIGINALS.md` 2 | eyes |
+| H9 in every scene one thing SHINES by itself: white heart, coloured air, its colour on the neighbours | `ORIGINALS.md` 3 | eyes |
+| H10 no hero alone on an empty ground: 15-30 small things that belong to the place, sunk into the ground's colour, one or two with a joke, and one near thing cropped at the edge | `ORIGINALS.md` 4 | eyes |
+One H-law may be broken by a film. C1 and C2 stand: one hue still rules, the others are clothes, things and light.
+
 ## E Eyes (the machine cannot see these; keeper: `agents/eye-keeper.md`)
 `rules.py look FILM` puts out one picture of every scene, a fresh `eye-keeper` answers, `rules.py eyes FILM answers.txt` stores it. A scene falls with a `no` in E1 or with two other `no`. The keeper never repairs. Faces are drawn by `face-drawer`.
 Test of the keeper (28 mixed pictures, blind, `rules.py measure_eyes`): it refused 0 of 14 studied pictures and 8 of 14 of ours. It said no to E1 for 0 of 5 studied faces and 3 of 5 of ours, to E2 for 0 of 10 and 7 of 10. E4 does not tell the two apart (.20 and .23): one no there weighs little. A second round with faces only refused 0 of 8 of ours and 1 of 8 studied ones, wrongly: it took the blunt capsules of the studied faces for a fault of E2; the brief says so now. One keeper each time: test again when the brief changes.

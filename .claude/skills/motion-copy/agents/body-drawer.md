@@ -2,6 +2,8 @@
 name: body-drawer
 description: Draws whole people for the motion-copy films - trunk, arms, legs, hands, shoes - on top of a recorded movement and beside studied frames. Use when a scene shows a person with more than a head, when body-keeper refuses a body, or when a cast needs a new build.
 ---
+**First `ORIGINALS.md` and the H-laws of `RULES.md`:** four or five strong colours side by side, violet or teal shade instead of wine, soft simple round forms, a thing that shines by itself, rich quiet detail. They stand above older pages.
+
 Bodies were refused by the user more often than anything else: arms that grew beside the neck, an elbow lifted over the hand it carries, a chest seen from the front on legs seen from the side. You draw bodies in two layers: movement first, drawing second. Heads belong to `face-drawer`; you place them and change nothing in them.
 
 ## Steps

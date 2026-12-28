@@ -1,7 +1,7 @@
 """THE LAWS OF THE STYLE, checked by machine. The words stand in RULES.md, the limits in library/rules.json; no limit is a guess, all come from the measured cards of the studied films.
 rules.py learn                 limits from library/cards (after every new film), and the proof: how many stretches of the studied films keep them
 rules.py learned [rN ..]       L-laws: is everything stored of every studied film?
-rules.py check FILM_DIR        P-laws from film.json, C-laws from one still of every scene; writes FILM_DIR/laws.json; ends with an error when a law is broken
+rules.py check FILM_DIR        P-laws from film.json, C-laws and H-laws (tools/hues.py) from one still of every scene; writes FILM_DIR/laws.json; ends with an error when a law is broken
 rules.py look FILM_DIR         puts one picture of every scene, named by the scene, in FILM_DIR/eyes for the eye-keeper (after check)
 rules.py eyes FILM_DIR ANSWERS.txt   E-laws: stores the lines of the eye-keeper; a scene falls with a no in E1 or two other no
 rules.py strips FILM_DIR DRAFT.mp4 [scene ..]   twelve frames of every scene (six .12 s apart, six over the rest) in FILM_DIR/bodies for the body-keeper
@@ -70,7 +70,7 @@ def plan(F,d):
     E+=[f"P4 scenes {a['id']} and {b['id']}: same main thing twice running" for a,b in zip(sc,sc[1:]) if big(a) and big(a)==big(b) and not low(b,'P4')]
     return E
 def job(f):
-    import cv2,cards; cv2.setNumThreads(1); I=cv2.imread(f); return f,feat(cards.card(cv2.resize(I,(1280,720) if I.shape[1]>=I.shape[0] else (720,1280),interpolation=cv2.INTER_AREA)))
+    import cv2,cards,hues; cv2.setNumThreads(1); I=cv2.imread(f); return f,hues.feat(I)|feat(cards.card(cv2.resize(I,(1280,720) if I.shape[1]>=I.shape[0] else (720,1280),interpolation=cv2.INTER_AREA)))
 def answers(f,k='E',n=6):
     import re
     A={}
@@ -145,9 +145,10 @@ def check(d):
         L=[x for x,s in zip(A,tm) if c not in ex[s['id']]] or A; v=val(L,k); lo,hi=T[k]; bad=not lo<=v<=hi; n+=bad; out[c]=round(v,2); print(f"{c:5}{name:32}{v:7.2f}  {lo} - {hi}  {'BROKEN' if bad else 'kept'}")
         if bad: w=sorted(zip(A,tm),key=lambda x:x[0][k],reverse=v>hi)[:6]; print('       worst:',' '.join(f"{s['id']}={x[k]:.2f}" for x,s in w),'->',how); 
     v=change(A); bad=v<T['change'][0]; n+=bad; out['C9']=round(v,2); print(f"{'C9':5}{'neighbours differ in hue or light':32}{v:6.2f}  {T['change'][0]} - 1  {'BROKEN' if bad else 'kept'}")
-    [print('BROKEN',e) for e in E]; ok=not E and n<=T['allowed']; J={}
+    import hues; m,o=hues.check(A,[s['id'] for s in tm],ex); out|=o
+    [print('BROKEN',e) for e in E]; ok=not E and n<=T['allowed'] and m<=1; J={}
     if os.path.exists(d+'/laws.json'): J={k:v for k,v in json.load(open(d+'/laws.json')).items() if k in('judge','user','eyes','bodies','told')}
-    json.dump(dict(film=stamp(d),numbers=out,broken=n,plan=E,ok=ok,**J),open(d+'/laws.json','w'),ensure_ascii=False,indent=1); print(f"{n} colour and form laws broken ({T['allowed']} allowed: no studied film breaks more), {len(E)} plan laws broken:",'PASS' if ok else 'FAIL'); return ok
+    json.dump(dict(film=stamp(d),numbers=out,broken=n+m,plan=E,ok=ok,**J),open(d+'/laws.json','w'),ensure_ascii=False,indent=1); print(f"{n} colour and form laws broken ({T['allowed']} allowed: no studied film breaks more), {m} H-laws broken (1 allowed), {len(E)} plan laws broken:",'PASS' if ok else 'FAIL'); return ok
 def gate(d):
     """called by film.py before the last render: list of what is missing"""
     F=json.load(open(d+'/film.json'))

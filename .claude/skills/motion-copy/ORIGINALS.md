@@ -1,0 +1,30 @@
+# How the studied films are drawn
+Read before drawing anything; it stands above `HAND.md`, `LOOK.md` and the older pieces of the store where they disagree (those pieces still carry cream rims, wine shade and cut facets: take their build and movement, not their paint). Seen in 34 full-size frames of three wide films, numbers from seven (`library/hues.json`). Pieces: `engine/src/things/bright.tsx` (`Soft Shine Ray Ground Sunk Close Toon`, colour ladders `INK`). Construction is learned, never a person, an animal, a logo or a picture of theirs.
+The look the user has already approved in other pictures (`library/look_lock.json`) is not repainted because of this page.
+
+## 1. People
+| part | how |
+|---|---|
+| head | one closed round form, wide at the cheeks, large (a third of a small person). Skin orange-peach, tan or deep; in a coloured light the WHOLE person takes that colour (all blue in a dark office, pink and mint on a yellow ground) |
+| hair | one mass with two or three bumps, any strong colour: wine, blue, green, orange, pink |
+| eyes | large face: white ovals, big navy pupil that touches the lid, one white dot. Small person: two dark round dots |
+| brows, folds, mouth | blunt capsules; mouth a short capsule until something happens, then a big form with one row of teeth |
+| nose | nothing, or a short hook in the shade colour; blush spots on the cheeks |
+| arm | upper arm and forearm one sausage; the near forearm one step hotter; short puffed or rolled sleeve |
+| hand | block with three or four fat fingers, no nails, no knuckles |
+| body | egg or bean, trousers wide like balloons, tiny shoes |
+| pose | exaggerated: hangs over the table, throws both arms up, crouches. Never upright beside the thing |
+
+## 2. Things
+Every corner round, plates thick like toys, legs and beams swell or taper. Two or three tones that go coral -> crimson -> violet or mint -> teal -> navy. The run inside a form is SOFT between two neighbouring hues and there is ONE shade form. No cream edge round everything; a light edge only where a strong light stands, in the colour of that light. Household things get one odd idea (a machine with a face, a drawer that peeps).
+
+## 3. Light
+The thing itself shines: white heart, its colour, a long soft tail, and that colour lies on faces and things near it. Beams are coloured (mint on violet, green on blue) and fade out; the floor under them turns into that hue with a soft edge. At most one dark floor oval.
+
+## 4. Ground and detail
+- Two hues in the ground, violet to blue, violet to teal, orange to yellow, indigo to magenta; the edge of the picture is the second hue, not black.
+- Rich but quiet: heaps of paper, shelves, windows, screens with lines, pipes, clouds, 15-30 of them, drawn in tones two or three steps from the ground. They are found at the second look; the hero is found at the first. Measured: their pictures have FEWER hard edges than ours had, not more.
+- One near thing cropped at the edge, dark and slightly blurred; something always drifts (paper, sparks, dust in two colours).
+
+## 5. Colour of one scene: write it down first
+`ground 2 hues | hero | clothes or second thing | light | plant, liquid or screen` - for example violet-blue | coral typewriter | mint coat | yellow star | green plant. Then `hues.py show PICTURE`: at least 4 families over 1.5 %, wine under 10 %, cream under 3 %, edge under .143.

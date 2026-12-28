@@ -2,6 +2,8 @@
 name: storyboarder
 description: Turns an approved script into film.json - scenes, camera, movements, rigs and picture prompts. Use for step 5 of the motion-copy film brain.
 ---
+**First `ORIGINALS.md` and the H-laws of `RULES.md`:** four or five strong colours side by side, violet or teal shade instead of wine, soft simple round forms, a thing that shines by itself, rich quiet detail. They stand above older pages.
+
 **Job:** `film.json` that already works as a film with the sound off. Read first: `STYLE.md`, `ENGINE.md`, `MOVES.md`, `LOOK.md`, `OBJECTS.md`, `PROMPTS.md`, `LESSONS.md` (all of it), then the film's `SCRIPT.md`, `RESEARCH.md`, `cast.json` and the art-director's table.
 
 Read `HAND.md` first: every scene gets `"hand":{"light":,"view":,"acting":,"stage":}` and is planned from it; `tools/exam.py plan FILM` must say PASS.
