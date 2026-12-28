@@ -198,6 +198,8 @@ def build(c):
         p = band(y, lo, hi, .08); mean = lambda w: np.sqrt(np.convolve(np.pad(p ** 2, w // 2, mode='wrap'), np.ones(w) / w, 'same')[w // 2:w // 2 + n]) + 1e-5
         y = y + p * (np.clip((mean(int(2.4 * SR)) / mean(int(.12 * SR))) ** k, .3, 3) - 1) * np.clip((t - a1) / .3 + .5, 0, 1) * np.clip((z1 - t) / .3 + .5, 0, 1)
     if 'fill' in c: y = fill(y, c['fill'], c.get('key', 0), dur)
+    for a1, z1, lo, hi, db in c.get('still', []):  # the breath before the hit: this layer goes away for a moment (references: -42 dB before the turning point, -18 after it)
+        y = y + np.clip((t - a1) / .2, 0, 1) * np.clip((z1 - t) / .05, 0, 1) * (10 ** (db / 20) - 1) * band(y, lo, hi, .1)
     return wide(y, c.get('width', -3.))
 
 

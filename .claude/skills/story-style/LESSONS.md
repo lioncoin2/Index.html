@@ -596,3 +596,16 @@ Twelfth version of `scratch`: 7 of 10 from a twelfth judge (drawing 6.5, sound 6
 | holes in the middle of the sound | 300 to 1000 Hz fell to -69 dB, references never below -45 | `fill` for that layer |
 | chirps without a pause | small sounds of germs, cells and drops 12 dB louder than in the references | rate 4 to 5 a second, a third of the loudness |
 
+Thirteenth version of `scratch`: 7.2 of 10 from a thirteenth judge. Marks so far: 6.5, 7, 6.5, 7, 7, 7.3, 7.4, 7.3, 7.4, 7.3, 7.7, 7, 7.2. Every judge is new and strict, so single marks swing by half a point. **After every "small" change play the seconds it touches frame by frame**: the worst fault was new, made by the repair of a shadow. Fourteenth version:
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| the mosquito is gone from one frame to the next | hidden early so that its shadow would not stay behind | the insect flies out of the picture, only its shadow is switched off |
+| ice lies bare in front of the fold | only the upper edge of the cloth covered it | a second fold covers the lower half, the ice looks out of the slit between them |
+| blood like petals | 20 single see-through drops | the pool itself wells up to a dome over the rim (`dome` .24, `opacity` 1), five small drops |
+| skin like leather, grey patch below the wrist | grain and net too strong, a bone bump of .09 threw a shadow | grain .5, net .05, bump .04 and wider |
+| fingers slide as one block, grey | one path, curl too weak, base colour | the hand turns 5 degrees with each stroke, middle joints rise by .75, warmer colour |
+| germs hang in front of the cut | straight way from the skin to the tissue | `via` through the opening |
+| bald spot before the mosquito lands | hairs were kept away from the bite all the time | `free` takes keys |
+| no breath before the hit | bass runs through | `still`: bass 14 dB down for half a second before the turning point; `even` .25 leaves more difference between loud and quiet |
+
