@@ -849,3 +849,14 @@ Scratch film, blind pair 28: v28 7.4, v26 7.2, judge 65 % sure = a small gain. B
 | cold | - | small ice cubes, the same form as the ones in the cloth, shrinking on the way down: one form tells where the cold comes from |
 
 Rule: the main light stands on the side opposite to the tool or hand. One light on the wrong side cost more than all details of the hand.
+
+Round 20, v1, the brain (four tries laid beside the reference at 3.5, 8 and 14.5 s):
+
+| Try | Seen | 
+|---|---|
+| cells with narrow, sharp creases | paving stones |
+| saw-tooth lines over the whole form | long parallel terraces |
+| short winding cells, soft wide hollows (`ss(0, .62, e)`), depth changing along the hollow from nothing to full, few crisp steps on top | the folds of the original |
+
+Rule: natural folds are never equally deep everywhere. Let a slow noise carry the depth, from flat to full.
+The picture section too was off: head 18 px left and 22 px higher in the original between 8 and 13 s; camera target moved, not the head.
