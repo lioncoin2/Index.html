@@ -296,4 +296,8 @@ The user: the toe is not a human foot, the film does not show how and why it hap
 | an infection floats in front of the cut | loose balls over the section | paint hollow, blood and pus into the section itself, put only a few solid items inside the hollow |
 | the good side only looks on | attackers never reach the weak spot | the same attack at the same moment on the same place, and it bounces off |
 | a liquid on skin has a torn or saw-tooth edge | separate sheet cutting through the skin | use the skin's own triangles, finer, lifted along the normal; the lift runs through zero smoothly |
+| the inside looks dull beside the references | flesh about 50 levels too dark, cells grey, vessels dark | measure the median brightness of the inside (references 204 to 208 of 255) and lift the section, fat, vessels and cells to it; leave the background alone |
+| the point that causes everything is not seen | the tool covers it, and it has the colour of the skin | bring the tool from the other side, take it out within 0.6 s, hold 0.5 s on the point; make the point wider and nearly white |
+| pus as film, mound or run looks like clay | complicated shape, beige | one smooth pale yellow wet drop (about #FAF0AE) that comes out of the opening and swells for a second |
+| a rotation jumps when something comes to rest | angle = time times a speed that changes | never multiply the running time by a changing factor; add up, or keep the speed constant |
 
