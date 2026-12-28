@@ -694,3 +694,16 @@ Twentieth version against the seventeenth (until then the one with the best mark
 | lower picture stands still for 2.5 s at the end | the pack left too early | it leaves at 14.2 s, the cold fades until 16.2 s |
 | pus dots stuck on | hills only as high as the dot | hills twice as high, so that each has a lit and a dark side |
 | seven strokes alike, cut whoosh too bright | same length each time; up to 3.5 kHz | lengths .62, .9, .74 of the movement; whoosh up to 2.6 kHz |
+
+Twenty-first against the twentieth version, same way of judging: 7.5 against 7.0, 85 percent sure (crust, scab, mosquito, moment the pack leaves). Twenty-second version:
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| fingers like jointed tubes, lumpy skin at the nail | parts of a finger joined with a narrow seam (.1 to .17), two extra folds at the root of the nail | thinner parts, joined softly (.24 to .3): the seam disappears, the joint stays; no extra folds, the nail lies in its bed |
+| the hand slides as one block | all fingers bend nearly together | delays .7, 0, .36 of the stroke and different lengths 1.0, 1.2, 1.05 |
+| mosquito hovers, three feet in the air | it stood level on a round arm | it leans as the skin slopes there (height left and right of the body), shorter legs, a small up and down while it drinks |
+| the fight stands still at the end | germs only grow smaller | a second swarm of `germs`, size .26, from 12.9 s: broken pieces; only 12 percent of the whole ones stay; the nerve calms |
+| red patch with a hard rim | several reds add up and are cut off at .92 | in `body.js` red above .5 now approaches .92 slowly |
+| skin dull | clearcoat rough | `outside` option `gloss` .7: a wide wet light as in v5 |
+| hairs like commas | thick, bent, standing up | a third thinner, flat on the skin, more of them, more uneven |
+| whoosh at the cuts too bright | up to 2.6 kHz | up to 1.5 kHz |

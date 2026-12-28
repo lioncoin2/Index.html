@@ -44,7 +44,7 @@ def pluck(**o):  # a hair leaving the skin: stretch, then a soft pop
 def glide(f0=260, f1=900, d=.3, **o): return norm(sweep(f0, f1, d) * env(d, d * .5, d * .35))  # a rising note: something lifts off
 def pop(f=500, **o): x = sweep(f, f * 2.1, .07) * env(.07, .003, .06); return norm(x)
 def plop(**o): x = sweep(380, 90, .16, .6) * env(.16, .002, .15); return norm(x)
-def whoosh(d=.6, lo=200, hi=2600, **o):
+def whoosh(d=.6, lo=160, hi=1500, **o):
     n = noise(d); t = tt(d) / d; b = band(n, lo, hi * .4) * (1 - t) + band(n, lo * 2, hi) * t; return norm(b * np.sin(np.pi * t) ** 2)
 def thud(**o): x = sweep(120, 42, .4, .5) * env(.4, .003, .39) + band(noise(.4), 60, 500) * env(.4, .002, .1) * .3; return norm(x)
 def boom(**o): x = sweep(75, 34, 1.4, .6) * env(1.4, .006, 1.39) + .25 * band(noise(1.4), 40, 220) * env(1.4, .01, 1.); return norm(x)

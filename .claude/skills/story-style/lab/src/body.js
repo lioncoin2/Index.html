@@ -24,6 +24,6 @@ export class Body {
     this.idx = []; for (let i = 0; i < n; i++) if (Math.hypot(R[i * 3], R[i * 3 + 1], R[i * 3 + 2]) < near) this.idx.push(i); this.key = ''; return this; })(); }
   // bump(x, y): lift out of the skin; red(x, y): 0..1; paint(x, y, color): free. Only the skin near the spot is touched; key: same key = nothing to do
   update({ bump, red, paint } = {}, key = Math.random()) { if (key === this.key) return; this.key = key; const r = this.rest, p = this.g.attributes.position.array, c = this.g.attributes.color.array, q = new T.Color(), n = this.n;
-    for (const i of this.idx) { const k = i * 3, x = r[k], y = r[k + 1], w = ss(2.2, .8, Math.abs(r[k + 2])), h = bump ? bump(x, y) * w : 0; p[k] = x; p[k + 1] = y; p[k + 2] = r[k + 2] + h; q.setRGB(this.base[k], this.base[k + 1], this.base[k + 2]); if (red) q.lerp(HOT, clamp(red(x, y) * w, 0, .92)); if (paint) paint(x, y, q); c[k] = q.r; c[k + 1] = q.g; c[k + 2] = q.b; }
+    for (const i of this.idx) { const k = i * 3, x = r[k], y = r[k + 1], w = ss(2.2, .8, Math.abs(r[k + 2])), h = bump ? bump(x, y) * w : 0; p[k] = x; p[k + 1] = y; p[k + 2] = r[k + 2] + h; q.setRGB(this.base[k], this.base[k + 1], this.base[k + 2]); if (red) q.lerp(HOT, (v => v < .5 ? Math.max(0, v) : .5 + .42 * (1 - Math.exp(-(v - .5) / .42)))(red(x, y) * w) /* no plateau with a hard edge */); if (paint) paint(x, y, q); c[k] = q.r; c[k + 1] = q.g; c[k + 2] = q.b; }
     this.g.attributes.position.needsUpdate = this.g.attributes.color.needsUpdate = true; this.g.computeVertexNormals(); }
 }
