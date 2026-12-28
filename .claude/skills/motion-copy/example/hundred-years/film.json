@@ -181,7 +181,8 @@
      "film": "r5",
      "shot": 22
     }
-   ]
+   ],
+   "tells": "Robots do all the work in a workshop and one human seat stays empty."
   },
   {
    "id": "s02",
@@ -247,7 +248,8 @@
      "film": "r5",
      "shot": 55
     }
-   ]
+   ],
+   "tells": "Many papers with guesses are counted and turn into one year, 2116."
   },
   {
    "id": "s03",
@@ -300,7 +302,8 @@
      "film": "r5",
      "shot": 42
     }
-   ]
+   ],
+   "tells": "A coin is tossed: it can fall either way."
   },
   {
    "id": "s04",
@@ -363,7 +366,8 @@
      "film": "r10",
      "shot": 2
     }
-   ]
+   ],
+   "tells": "A baby sleeps in a cradle and a long line of years runs from her to ninety."
   },
   {
    "id": "s05",
@@ -399,16 +403,36 @@
      "o": 0.35
     },
     {
-     "kind": "sub",
-     "at": "l5:hunting",
+     "kind": "scan",
+     "at": 0.45,
+     "o": 0.3
+    },
+    {
+     "kind": "click",
+     "at": "l5:walk+0.4",
+     "o": 0.5
+    },
+    {
+     "kind": "click",
+     "at": "l5:hunting-0.36",
+     "o": 0.5
+    },
+    {
+     "kind": "right",
+     "at": "l5:hunting+0.04",
+     "o": 0.6
+    },
+    {
+     "kind": "click",
+     "at": "l5:hunting+0.62",
      "o": 0.6
     }
    ],
    "hand": {
     "light": "warm room above, cold lamps below",
     "view": "close to the floor",
-    "acting": "small feet step over glass, machines hunt under it",
-    "stage": "glass floor over a deep sea"
+    "acting": "small feet walk above; below a machine tries glass after glass, the third one lights up",
+    "stage": "section: room above, laboratory below"
    },
    "from": [
     {
@@ -419,20 +443,26 @@
      "film": "r3",
      "shot": 8
     }
-   ]
+   ],
+   "tells": "A small child learns to walk while machines in a laboratory try one stuff after another and find her medicine.",
+   "hidden": {
+    "known": "a child with a toy duck, and a laboratory with glass flasks",
+    "way": "the house is cut open: room above, lab below",
+    "name": "AI LAB on the wall, HER MEDICINE? on the capsule"
+   }
   },
   {
    "id": "s06",
    "lines": [
     "l6"
    ],
-   "why": "what took years snaps into place",
+   "why": "what took a beard to grow is seen at once: the lock shows its hole",
    "world": "organ-pink",
    "layers": [
     {
      "type": "object",
-     "kind": "c_fold",
-     "id": "c_fold",
+     "kind": "c_lock",
+     "id": "c_lock",
      "x": 640,
      "y": 360,
      "w": 1280,
@@ -440,6 +470,7 @@
      "depth": 0,
      "quiet": true,
      "cues": [
+      "l6:protein",
       "l6:shape",
       "l6:drugs",
       "l6:months",
@@ -453,8 +484,23 @@
    },
    "sound": [
     {
+     "kind": "pop",
+     "at": "l6:protein",
+     "o": 0.6
+    },
+    {
+     "kind": "swell",
+     "at": "l6:shape-0.1",
+     "o": 0.4
+    },
+    {
      "kind": "click",
      "at": "l6:drugs",
+     "o": 0.5
+    },
+    {
+     "kind": "click",
+     "at": "l6:drugs+0.6",
      "o": 0.5
     },
     {
@@ -464,23 +510,23 @@
     },
     {
      "kind": "flip",
-     "at": "l6:months+0.6",
+     "at": "l6:months+0.5",
      "o": 0.6
     },
     {
      "kind": "flutter",
-     "at": "l6:months+1.1",
+     "at": "l6:months+0.9",
      "o": 0.5
     },
     {
      "kind": "scan",
      "at": "l6:AI-0.1",
-     "o": 0.5
+     "o": 0.6
     },
     {
      "kind": "right",
-     "at": "l6:AI+0.45",
-     "o": 0.6
+     "at": "l6:AI+0.8",
+     "o": 0.7
     },
     {
      "kind": "swell",
@@ -489,21 +535,31 @@
     }
    ],
    "hand": {
-    "light": "glow round the chain",
-    "view": "floating, turned in depth",
-    "acting": "the capsule tries the chain and slips off, the scan folds it",
-    "stage": "dark violet field"
+    "light": "cyan lamp from the upper right, warm glow at the click",
+    "view": "front, then high over the rows",
+    "acting": "the capsule bounces off, a man searches and grows old, the lamp shows the opening",
+    "stage": "child, then the dark lump in the middle, man left, capsule right"
    },
    "from": [
     {
-     "film": "r4",
-     "shot": 15
+     "film": "r9",
+     "shot": 2
     },
     {
-     "film": "r5",
-     "shot": 38
+     "film": "r9",
+     "shot": 3
+    },
+    {
+     "film": "r3",
+     "shot": 24
     }
-   ]
+   ],
+   "tells": "Medicine cannot find its way into a protein until a machine shows the shape; then millions of shapes are known.",
+   "hidden": {
+    "known": "the body of the child",
+    "way": "a lens grows out of the body until we are inside",
+    "name": "PROTEIN on its word, MEDICINE on the capsule"
+   }
   },
   {
    "id": "s07",
@@ -515,8 +571,8 @@
    "layers": [
     {
      "type": "object",
-     "kind": "c_scope",
-     "id": "c_scope",
+     "kind": "c_exam",
+     "id": "c_exam",
      "x": 640,
      "y": 360,
      "w": 1280,
@@ -527,19 +583,30 @@
       "l7:Polish",
       "l7:AI",
       "l7:spot",
+      "l7:growths",
       "l7:less",
       "l7:without"
      ]
     }
    ],
    "join": {
-    "type": "through"
+    "type": "cut"
    },
    "sound": [
     {
-     "kind": "scan",
+     "kind": "click",
+     "at": "l7:Polish",
+     "o": 0.5
+    },
+    {
+     "kind": "right",
      "at": "l7:AI",
      "o": 0.5
+    },
+    {
+     "kind": "scan",
+     "at": "l7:AI+0.2",
+     "o": 0.4
     },
     {
      "kind": "pop",
@@ -548,18 +615,13 @@
     },
     {
      "kind": "pop",
-     "at": "l7:spot+0.8",
-     "o": 0.6
+     "at": "l7:growths",
+     "o": 0.7
     },
     {
      "kind": "click",
      "at": "l7:less",
      "o": 0.8
-    },
-    {
-     "kind": "click",
-     "at": "l7:less+0.45",
-     "o": 0.7
     },
     {
      "kind": "sub",
@@ -568,17 +630,28 @@
     }
    ],
    "hand": {
-    "light": "the lamp of the scope",
-    "view": "from inside, riding forward",
-    "acting": "the frame finds two growths, goes out, the third slips past",
-    "stage": "living tunnel with ring folds"
+    "light": "warm lamp on the doctor, cyan from the helper",
+    "view": "three-quarter, camera closes in on the screen",
+    "acting": "the doctor points at what the helper found, then rubs an eye and misses one",
+    "stage": "patient left, screen in the middle, doctor right"
    },
    "from": [
     {
-     "film": "r7",
-     "shot": 59
+     "film": "r1",
+     "shot": 20
+    },
+    {
+     "film": "r9",
+     "shot": 3
     }
-   ]
+   ],
+   "tells": "A doctor finds growths on the screen with a helper and misses one when the helper is off.",
+   "hidden": {
+    "known": "a doctor, a patient and a screen in one room",
+    "way": "a line leads from the belly to the screen that shows the inside",
+    "name": "growth, AI helper on, AI off"
+   },
+   "after": 0.95
   },
   {
    "id": "s08",
@@ -635,7 +708,11 @@
      "film": "r5",
      "shot": 22
     }
-   ]
+   ],
+   "tells": "A bicycle nobody rides falls apart.",
+   "law": {
+    "C8": "spokes of the wheels and threads of the web are thin and light: the counter takes them for rims, they are the things themselves"
+   }
   },
   {
    "id": "s09",
@@ -710,7 +787,8 @@
      "film": "r5",
      "shot": 44
     }
-   ]
+   ],
+   "tells": "A man dreams of fifteen hours of work a week, and the desk of today is still full at night."
   },
   {
    "id": "s10",
@@ -770,7 +848,8 @@
      "film": "r6",
      "shot": 11
     }
-   ]
+   ],
+   "tells": "One of ten doors opens on something terrible."
   },
   {
    "id": "s11",
@@ -827,7 +906,8 @@
      "film": "r7",
      "shot": 4
     }
-   ]
+   ],
+   "tells": "The light comes back and falls on more doors than stay dark."
   },
   {
    "id": "s12",
@@ -902,7 +982,11 @@
      "film": "r5",
      "shot": 78
     }
-   ]
+   ],
+   "tells": "An old woman greets the morning in a green city where machines work.",
+   "law": {
+    "C8": "bars of sunlight on the water and stones of the arch are counted as rims, they are not light edges"
+   }
   },
   {
    "id": "s13",
@@ -967,7 +1051,8 @@
      "film": "r5",
      "shot": 30
     }
-   ]
+   ],
+   "tells": "An old woman paints happily and badly while nobody needs it."
   },
   {
    "id": "s14",
@@ -1043,7 +1128,11 @@
      "film": "r5",
      "shot": 20
     }
-   ]
+   ],
+   "tells": "Everybody sits together doing what they like, and one seat is free for you.",
+   "law": {
+    "C8": "spokes, strings and legs of the hobby things are counted as rims, they are not light edges"
+   }
   }
  ]
 }
