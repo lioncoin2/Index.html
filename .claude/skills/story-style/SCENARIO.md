@@ -138,6 +138,7 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | `tint` | x, y, r, ry, color, **k**; or wave [seconds between two rings, how far, thickness]: rings that run out from x, y (cold, heat); or front (keys: the height down to which the colour has sunk) with press (0 to 1, light on its lower edge): calmer than rings, use it for cold |
 | `chill` | small ice cubes that sink into the flesh: n, w (half width), front (keys: how deep they get, same as in `tint`), **k**, per (seconds for one way down), color |
 | `itch` | small violet balls (histamine) that leave the vessel, rise to the ends of the nerve and burst there: x, low (as in `nerve`), n, **k** (how many are on the way), pace (how fast), per, color |
+| `mast` | mast cells beside the nerve (clear violet balls full of grains = histamine); **burst** [[t, strength], …]: they jerk and grains fly to the ends of the nerve; at [[x, y], …], low (as in `nerve`), leak (how long they go on after a burst), n (grains per cell at strength 1) |
 | `hole` | x, w, depth, **open** 0 to 1, color |
 | `pocket` | room under the skin: x, w, **h**, **fill** 1 to 0, **mend** 0 to 1 (new skin creeps from both edges to the middle; 2 = healed and gone), color |
 | `hair` | x, lean, **len** above the skin, **lift**, **curl** 0 to 1, side, **tip** (.1 = sharp), cuts [seconds], color `white`, thick, root, sleeve |
@@ -146,6 +147,7 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | `germs` `balls` `flakes` | n, from, spread, to, r [x, y], t [first, last], travel, via [x, y] (through an opening), on `"skin"` or on `"sheet"` (they lie on the plaster and leave with it), flat (.4 = pressed flat), die [first, last], keep (share that stays), arc, color, size, seed; germs also **under** [from, to, half width] (hidden while a cloth lies on them) |
 | `jet` | liquid that shoots out of an opening, falls at once and lies flat and wet on the skin: x, y (over the skin), t [first, last], up (speed), g, out (half width of the landing), n, color, small (.5 = half as big drops). For every liquid that leaves a wound: balls that float are read as bubbles |
 | `cells` | n, to, r [in, out], sy, t, side (-1 left, 1 right), leave [first, last]; clump 5 = they come in groups of five; stream [x0, x1] = born on the vessel at a point that runs from x0 to x1, climbing as a chain (as in the references), mix |
+| `hunt` | white cells that climb out of the vessel (**stream** [x0, x1]) and then take in germs one by one, each swelling for a moment; needs germs with `"prey": 1` written before it; t, to, r, sy as in `cells`; pause (seconds per germ), leave (share that is never caught), until |
 | `blob` | x, y, r [x, y, z], **k**, color, on, lump (.4 = uneven lump, not a smooth ball) |
 | `sheet` `layer` | plaster, gel, foam, oil on the skin: x, w, **th**, **up**, **dx**, color, opacity, gloss, hold (1 = lifted at its edges by fingers: sags in the middle) |
 | `flow` | path [[x, y], ...], w, **k** 0 to 1, color |

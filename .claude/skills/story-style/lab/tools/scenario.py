@@ -17,6 +17,7 @@ def times(a):  # seconds at which an act of the stage does something
     if 't' in a: out |= {a['t'][0], a['t'][1]}
     if 't' in a and a['do'] in ('germs', 'balls', 'jet', 'flakes', 'cells'): out |= {a['t'][0] + 1.5 * j for j in range(int((a['t'][1] - a['t'][0]) / 1.5) + 1)}  # a swarm keeps arriving
     for n, v in a.items():
+        if n == 'burst': out |= {b[0] for b in v}; continue
         if n in ('t', 'at', 'to', 'from', 'r', 'via', 'die', 'leave', 'lines', 'area', 'runs', 'stream') or not isinstance(v, list): continue
         if n == 'cuts': out |= set(v); continue
         if n == 'path' and a['do'] in ('flow', 'trickle'): continue

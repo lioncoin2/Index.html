@@ -873,3 +873,19 @@ Scratch film, blind pair 29: v29 7.8, v28 7.5, judge 72 % sure = a small gain. W
 | pale wedges on the back of the hand, stripe on the forearm | ridges lower, gloss about half |
 
 Rule: a feeling (itch, pain, tiredness) needs a visible sender, a way and a receiver. A glow alone means nothing.
+
+Scratch film, blind pair 30: v30 7.3, v29 7.5, judge 60 % sure = no gain, rather a small step back. The idea (a visible cause of the itch) was called the better one, its telling was not: the violet balls were never introduced, hardly grew with the scratching and were gone just when the nerve shone brightest.
+
+| What was missing | What v31 does (not judged yet) |
+|---|---|
+| nobody sees where the balls come from | `mast`: violet cells full of grains sit beside the nerve from the first second inside; source 8 says that such cells surround nerves and let histamine out of their grains |
+| scratching and balls did not belong together | every stroke makes the cells jerk and burst, each time harder; in the blue half fewer grains each time |
+| they vanished at the height of the itch | bursts go on to 11.4 s, the cells stay to the end |
+| white cells stood in a ring for 4 s | `hunt`: each cell goes from germ to germ and takes it in; the green gets less while one watches |
+| pus like grains of rice on the skin | a red dome of its own under each yellow head (real forms; the skin mesh is too coarse for bumps and paint below .1) |
+| 2.5 s with nothing new in the blue half | the cloth leaves 1.1 s earlier, the calm skin is seen |
+
+Rule: a new actor has to be seen at its home before it acts, act at the moment of the cause, and stay in the picture to the end of its effect.
+
+Round 20, v3, the money: laid out frame by frame, the original sends one bill every 3.2 frames for .6 s each, all on one path through the same poses. Sampled every 3 frames it looked like four bills hanging in the air, and round 19 had copied that: slow, few, each different.
+Rule: fast repeated things are read at every single frame. Sampling at a step close to their period shows a standing picture that does not exist.
