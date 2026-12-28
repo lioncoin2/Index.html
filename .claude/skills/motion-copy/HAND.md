@@ -63,7 +63,7 @@ The light is an actor too: when the story turns, move it, change its colour (gre
 | copies of 11 scenes as they stand (made before the store of pieces) | 47 | 58 | 60 | 32 | 50 | 35 | 42 | 16 of 22 |
 | same four subjects, first time from pieces drawn beside their studied frames; valley after a phone film | 54, 61 | 63 | 63 | 47 | - | 53 | 55 | all |
 | same four: geyser rebuilt after r7 18, 21, 23 and r5 80, light on arms and wall, strands in the funnel | 68, not told apart | 72 | 74 | 58 | - | 68 | 66 | 22 of 22 and 16 of 22 |
-| fourteen studied places rebuilt the new way, frame open beside the drawing (the old copies above: 47) | 62 | 62 | 74 | 50 | - | 58 | 64 | see `example/depths` |
+| fourteen studied places rebuilt the new way, frame open beside the drawing (the old copies above: 47) | 62 | 62 | 74 | 50 | - | 58 | 64 | 22 of 24 |
 
 The second judge of the last row put all twelve of our pictures into the better group and four studied pictures into the weaker one: the first exam that did not find us. The first judge of the row found all, at 68. One such result is no proof; the next exam needs more than four scenes. Eleven pairs (studied frame above, copy below) got 67 on average: layout 85, shapes 66, light 80, detail 63, finish 66; people 45, spray, coins and boats 57.
 
