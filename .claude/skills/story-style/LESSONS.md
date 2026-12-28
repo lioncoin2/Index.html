@@ -461,3 +461,4 @@ First version of `scratch`: 6.5 of 10 from a judge who had not seen the work (st
 | the finger slides over the skin | no contact | `swell` with a moving x and a negative h under the fingertip, only while it presses |
 | the most important stroke is the quietest | the sound list knew only the acts that scrape, not the one that breaks through | check that the turn is the loudest effect; add it by hand in `sound` |
 | the ice lies on a cloth, the text says wrapped | text and picture made apart | read the tip aloud while looking at the picture |
+| still 20 dB too quiet after the effect was added by hand | the tone course of another film (`tiles`, second by second) was laid over this one | measure the finished film, not the list; `scenario.py cues` now takes only the balance of the tones, not their course in time |

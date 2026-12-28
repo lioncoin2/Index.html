@@ -106,6 +106,10 @@ def cues_ledger(i, s, L):
     q['cues'] = sorted(out + s.get('sound', []), key=lambda c: c[1]); json.dump(q, open(f'{H}/cues/{i}.json', 'w')); print(f'cues/{i}.json: {len(q["cues"])} sounds (ledger)')
 
 
+def flat_tiles(q):  # tone balance of the ear film without its course in time: that one belongs to its own story and would swallow the effects of another film (a scrape at 5.9 s came out 25 dB too soft)
+    m = [max(-14, min(6, sorted(c)[len(c) // 2])) for c in zip(*q)]; return [m] * len(q)
+
+
 def cues(i):
     s = load(i); st = s['stage']
     if 'ledger' in st: return cues_ledger(i, s, st['ledger'])
@@ -135,7 +139,7 @@ def cues(i):
                 elif d == 'layer' and ts: add('sizzle', ts[0], .15 * g, d=3)
     T = s['turn']['t']; add('thud', T, .65); add('riser', T - 1.4, .22, d=1.3); base = json.load(open(f'{H}/cues/ear.json'))
     q = {k: base[k] for k in ('eq', 'dur', 'dip', 'tune', 'pulse', 'beat', 'swell') if k in base}; last = max([x for a in st['inside']['bad'] for x in times(a) if x < 16] or [14]); first = round(T + .8, 2)
-    q.update(key=s.get('key', 0), cues=sorted(out + s.get('sound', []), key=lambda c: c[1]), beats=[first, round(first + .8 * int(min(4.8, last - first) / .8), 2), 1.0], hold=[[T - 1.35, T - .05, 110, .5, 196], [17.1, 18.4, 123, .5, 98], [18.3, 19.3, 98, .6], [19.2, 20.1, 103.83, .42], [21.85, 22.6, 147, .4, 175], [22.6, 24.1, 103.83, .45]], tiles=[[max(-60, min(6, x)) for x in q] for q in base['tiles']], fill=base['fill'], bands=[[-1, 25, 500, 2000, -5]]); q.update(s.get('mix', {}))
+    q.update(key=s.get('key', 0), cues=sorted(out + s.get('sound', []), key=lambda c: c[1]), beats=[first, round(first + .8 * int(min(4.8, last - first) / .8), 2), 1.0], hold=[[T - 1.35, T - .05, 110, .5, 196], [17.1, 18.4, 123, .5, 98], [18.3, 19.3, 98, .6], [19.2, 20.1, 103.83, .42], [21.85, 22.6, 147, .4, 175], [22.6, 24.1, 103.83, .45]], tiles=flat_tiles(base['tiles']), fill=base['fill'], bands=[[-1, 25, 500, 2000, -5]]); q.update(s.get('mix', {}))
     json.dump(q, open(f'{H}/cues/{i}.json', 'w')); print(f'cues/{i}.json: {len(q["cues"])} sounds, drum from {q["beats"][0]} to {q["beats"][1]}')
 
 
