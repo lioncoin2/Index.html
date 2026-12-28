@@ -135,21 +135,21 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 |---|---|
 | `swell` | **x**, w, **h** (h minus = dent, for a finger that presses) |
 | `red` | x, y, r, **k** 0 to 1.2 |
-| `tint` | x, y, r, ry, color, **k**; or wave [seconds between two rings, how far, thickness]: rings that run out from x, y (cold, heat) |
+| `tint` | x, y, r, ry, color, **k**; or wave [seconds between two rings, how far, thickness]: rings that run out from x, y (cold, heat); or front (keys: the height down to which the colour has sunk) with press (0 to 1, light on its lower edge): calmer than rings, use it for cold |
 | `hole` | x, w, depth, **open** 0 to 1, color |
 | `pocket` | room under the skin: x, w, **h**, **fill** 1 to 0, **mend** 0 to 1 (new skin creeps from both edges to the middle; 2 = healed and gone), color |
 | `hair` | x, lean, **len** above the skin, **lift**, **curl** 0 to 1, side, **tip** (.1 = sharp), cuts [seconds], color `white`, thick, root, sleeve |
 | `plug` | blood in a root channel: x, **k**, **wide**, **tan** 0 to 1 |
-| `cap` | flat yellow drop of pus on top of an opening: x, r [half width, half height], y above the rim, lean, **k**, crust 1 = dark, rough scab instead of pus |
+| `cap` | flat yellow drop of pus on top of an opening: x, r [half width, half height], y above the rim, lean, **k**, crust 1 = dark, rough scab instead of pus; dry 0 to 1 = the crust closes from the rim inwards |
 | `germs` `balls` `flakes` | n, from, spread, to, r [x, y], t [first, last], travel, via [x, y] (through an opening), on `"skin"` or on `"sheet"` (they lie on the plaster and leave with it), flat (.4 = pressed flat), die [first, last], keep (share that stays), arc, color, size, seed; germs also **under** [from, to, half width] (hidden while a cloth lies on them) |
 | `jet` | liquid that shoots out of an opening, falls at once and lies flat and wet on the skin: x, y (over the skin), t [first, last], up (speed), g, out (half width of the landing), n, color, small (.5 = half as big drops). For every liquid that leaves a wound: balls that float are read as bubbles |
 | `cells` | n, to, r [in, out], sy, t, side (-1 left, 1 right), leave [first, last] |
 | `blob` | x, y, r [x, y, z], **k**, color, on, lump (.4 = uneven lump, not a smooth ball) |
 | `sheet` `layer` | plaster, gel, foam, oil on the skin: x, w, **th**, **up**, **dx**, color, opacity, gloss, hold (1 = lifted at its edges by fingers: sags in the middle) |
 | `flow` | path [[x, y], ...], w, **k** 0 to 1, color |
-| `nerve` | the nerve that feels, branches right under the skin, light runs along it: x, **k** 0 calm to 1.2 blazing |
+| `nerve` | the nerve that feels, branches right under the skin, light runs along it: x, **k** 0 calm to 1.2 blazing; stop [from, to, until]: one branch after the other falls silent |
 | `scrape` | a tool scrapes a layer off: x0, x1, depth (this stroke), **k** 0 to 1 how far it has come, **heal**. Several strokes add up; make each one narrower and deeper |
-| `pool` | x, w (half width looked at), rim (where the rim is measured), top (how far below the rim), **dome** (height of the arch), to + **mix** 0 to 1 (second colour, for example blood that turns into pus) or to + **rise** 0 to 1 (the second colour climbs from the bottom with a soft edge), **k** 0 to 1, color, opacity: blood or pus that fills an opening from the bottom, level on top |
+| `pool` | x, w (half width looked at), rim (where the rim is measured), top (how far below the rim), **dome** (height of the arch), to + **mix** 0 to 1 (second colour, for example blood that turns into pus) or to + **rise** 0 to 1 (the second colour climbs from the bottom with a soft edge), **k** 0 to 1, color, opacity: blood or pus that fills an opening from the bottom, level on top; soft 0 to 1 = the side walls soak into the flesh |
 | `ice` | ice cubes that lie on the `sheet` written before it and leave with it: at [[x, z, turn], ...], size, **k** 1 to 0 melting; a cloth hugs them, **sag** 1.16 to 1 = it settles when it lands |
 | `fibres` | scar: x, w, y0, y1, **k** |
 | `tool` | kind needle, swab, tweezers, scissors, razor, finger, nail (one finger from the side, edge of the nail at the point, germs under it; `germs` 0 and deg 33 = a clean finger that presses something down; two of them at deg 78, the second with `flip` 1, pinch and lift something); path [second, x, y, ...]; **deg**, **open**, on `"skin"` |
@@ -160,7 +160,7 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | `bump` `dome` | x, y, w, **h** (dome: a full blister) |
 | `red` `paint` | x, y, r, **k**, color |
 | `blob` `drops` | x, y, r, **k** / n, t, color; blob also z, lump, seed, opacity, drape (1 = lies along the curve of the skin, for crusts), fade (1 to 0: goes pale at full size, better than shrinking), soft (colour of the spots in it; its rim then thins out, `rim` .3 firm to .72 wide), edge (colour its rim takes from the flesh round it: wounds, pus; lift it by z .03), deg (turned), rough (.45 = dry shine, crusts), dull (1 = no gloss). A blob in a hole must be smaller than the hole, otherwise its walls cut it flat |
-| `scab` | dried crust that lies on the skin: r [half length, half width], deg, h (thickness), wet (0 to 1, shine), **k** how much of it, fade, color, dark, seed |
+| `scab` | dried crust that lies on the skin: r [half length, half width], deg, h (thickness), wet (0 to 1, shine), **k** how much of it, fade, color, dark, seed; fall [from, to] = it lifts and drops off |
 | `trickle` | wet trace that runs down over the skin: path [[x, y], ...], **k** 0 to 1, w, color, opacity, **fade** |
 | `plaster` | w, h, deg, t [on, off], **up**, **dx**, **dy** |
 | `scratch` | red lines that nails leave: lines [[x0, y0, x1, y1], ...], w, **k** 0 to 1 drawn, **fade** 1 to 0, raw (colour of the line), opacity: light scratches and deep ones are two acts; broken 1 = grazes with gaps |

@@ -51,7 +51,10 @@ def boom(**o): x = sweep(75, 34, 1.4, .6) * env(1.4, .006, 1.39) + .25 * band(no
 def breath(d=1.3, **o): return norm(band(noise(d), 480, 1700) * np.sin(np.pi * tt(d) / d) ** 2)  # someone asleep
 def riser(d=1.5, **o): t = tt(d) / d; return norm(band(noise(d), 200, 2600) * t ** 2.5 * np.clip((1 - t) * 30, 0, 1) + .35 * sweep(90, 300, d) * t ** 2 * np.clip((1 - t) * 30, 0, 1))
 def squish(d=.5, seed=2, **o): return norm(band(grains(d, 70, lambda r: sweep(160 + 300 * r.rand(), 90 + 700 * r.rand(), .05) * env(.05, .008, .04), seed) + .35 * noise(d) * env(d, .05, d * .8), 120, 2400) * env(d, .04, d * .5))
-def scrape(d=.8, f=1800, rate=23, **o): t = tt(d); return norm(band(noise(d), .6 * f, 1.6 * f) * (.55 + .45 * np.abs(np.sin(2 * np.pi * rate * t + 2 * np.sin(5 * t)))) * env(d, .1, .2) + .4 * grains(d, 70, lambda r: click(900 + 1700 * r.rand(), .014), 5))
+def scrape(d=.8, f=1800, rate=23, grain=0, **o):
+    t = tt(d)
+    if grain: return norm(.5 * band(noise(d), .6 * f, 1.5 * f) * (.25 + .75 * np.abs(np.sin(2 * np.pi * rate * t + 2 * np.sin(5 * t))) ** 3) * env(d, .06, .2) + grains(d, 60 * grain, lambda r: click(700 + 1500 * r.rand(), .011), 5) * env(d, .05, .2))  # many small catches of the nail, little hiss
+    return norm(band(noise(d), .6 * f, 1.6 * f) * (.55 + .45 * np.abs(np.sin(2 * np.pi * rate * t + 2 * np.sin(5 * t)))) * env(d, .1, .2) + .4 * grains(d, 70, lambda r: click(900 + 1700 * r.rand(), .014), 5))
 def crackle(d=2., rate=40, seed=3, **o): return norm(grains(d, rate, lambda r: band(noise(.03), 1200, 9000) * env(.03, .001, .025), seed) * env(d, .2, .4))
 def germs(d=4., rate=9, seed=4, **o): return norm(grains(d, rate, lambda r: sweep(300 + 500 * r.rand(), 700 + 900 * r.rand(), .08) * env(.08, .03, .05), seed, lambda u: .25 + .75 * u))
 def cells(d=3., rate=9, seed=6, **o): return norm(grains(d, rate, lambda r: sweep(240 + 120 * r.rand(), 90, .2, .6) * env(.2, .08, .12), seed))
@@ -68,7 +71,10 @@ def heart(**o): x = np.zeros(int(.7 * SR)); add(x, sweep(95, 42, .2) * env(.2, .
 def beat(**o):  # the drum of the tense part: sudden, low, short, and a second, softer hit .2 s later (measured on four references: 1, .37 between the hits, .6)
     t = tt(.5); one = lambda a, r=.012, z=.3: (np.sin(2 * np.pi * np.cumsum(46 + 104 * np.exp(-np.clip(t - a, 0, 9) * 28)) / SR) * np.clip((t - a) / r, 0, 1) * np.clip((a + .2 - t) / .07, 0, 1) + z * band(noise(.5), 90, 450) * np.clip((t - a) / .002, 0, 1) * np.exp(-np.clip(t - a, 0, 9) * 45))
     return norm(np.tanh(1.6 * one(0)) + .5 * np.tanh(1.6 * one(.16, .1, 0)))
-def buzz(d=1., f=110, **o): t = tt(d); return norm(band(np.sign(np.sin(2 * np.pi * f * t)) * (1 + .4 * np.sin(2 * np.pi * 13 * t)), 80, 1400 if f < 300 else 5200) * env(d, .1, .2))
+def buzz(d=1., f=110, **o):
+    t = tt(d)
+    if f > 300: ph = np.cumsum(f * (1 + .045 * np.sin(2 * np.pi * 1.6 * t) + .02 * np.sin(2 * np.pi * 5.3 * t + 1) + .008 * np.interp(t, np.linspace(0, d, 24), np.random.RandomState(4).randn(24)))) / SR; return norm(band(np.sign(np.sin(2 * np.pi * ph)), 300, 4600) * (.6 + .4 * np.sin(2 * np.pi * 1.1 * t + .6)) * (1 + .25 * np.sin(2 * np.pi * 13 * t)) * env(d, .1, .2))  # a flying insect: never one steady tone
+    return norm(band(np.sign(np.sin(2 * np.pi * f * t)) * (1 + .4 * np.sin(2 * np.pi * 13 * t)), 80, 1400 if f < 300 else 5200) * env(d, .1, .2))
 def motor(d=1.2, up=True, **o):
     t = tt(d); f = np.interp(t / d, [0, .3, 1], [38, 52, 66 if up else 44]); p = np.cumsum(f) / SR; x = np.sin(2 * np.pi * p) + .7 * np.sign(np.sin(2 * np.pi * p * 2)) * .5 + band(noise(d), 200, 1800) * .5 * (.5 + .5 * np.sin(2 * np.pi * p)); return norm(x * env(d, .12, .5))
 def flutter(d=1., rate=16, g=.07, **o): return norm(grains(d, rate, lambda r: band(noise(g), 700, 6000) * env(g, g * .28, g * .7), 12) * env(d, .05, .2))

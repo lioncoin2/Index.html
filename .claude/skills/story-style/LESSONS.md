@@ -780,3 +780,26 @@ Round 19, v2 (seen beside the reference at the same second):
 | open scissors in front of the nose | open angle 18 until .8 s, tip outside | angle 22, 13 (.55 s), 7 (.85 s), 1; tip .22 up and .2 inwards, so that the hairs lie in front of it |
 | nose shade only brown | one skin colour | fold beside the wing and rim of the hole go .3 to .4 towards a cool grey (`COOL`) in the vertex colour; on the cheek itself it looks like a blue ring |
 | skin pulled up like a needle | hump .26 wide, .62 high | .48 wide, .52 high |
+
+Scratch film, blind pair 24: v24 8.1, v23 7.7 (judge 85 % sure). What won: fingers as one body without rings, wider infection, one brown scab, larger mosquito. What still costs marks, and what v25 does about it:
+
+| Fault named by the judge | What to do |
+|---|---|
+| fingers are plain tubes that move like a rake | every finger its own bend sideways and upwards, skin folds as cuts (not as bulges), a fuller pad, the skin gives way under each nail (`bump` with negative height on the same keys as the stroke) |
+| cold drawn as rings looks like radar | `tint` with `front`: one soft blue layer that sinks down from the cloth; `nerve` with `stop`: one branch after the other falls silent |
+| plug and scab look built from parts | `pool` with `soft` (side walls soak into the flesh), `cap` with `dry` (the crust closes from the rim inwards, it does not grow like a lid) |
+| pustules like beads on a string | each its own size, hill, halo and time |
+| healing is a cross-fade | `scab` with `fall`: it lifts and drops off, a pink dent stays |
+| scratches hiss, buzz is one steady tone | `scrape` with `grain`, buzz with a wandering pitch and distance |
+
+Round 19, v3, v4, v7, ear:
+
+| What was seen | What to do |
+|---|---|
+| v4: the skin stood in a peak at the white hair for the whole film | the random height of the surface had a hill just there: level it between two points left and right of the hair |
+| v4: light smear on the forehead | a narrow furrow under the parting ran on into the forehead: let it end before |
+| v4: white cells climb as a chain | spread the middle points of their paths to both sides, .1 smaller |
+| v7: goose bumps too small and even | grid 98 instead of 120, radius .026 to .046, height .36 to .86 |
+| v7: many small cracks | cells a third larger, lines darker, fewer and deeper clefts, larger flakes that curl more |
+| v3: leaves flat and pale | leaves a fifth smaller, darker base, few light ones |
+| ear: sideburn like fur, pus like a worm | short hairs with one direction; radius of the trickle uneven, thin in the middle |
