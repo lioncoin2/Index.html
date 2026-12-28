@@ -300,4 +300,9 @@ The user: the toe is not a human foot, the film does not show how and why it hap
 | the point that causes everything is not seen | the tool covers it, and it has the colour of the skin | bring the tool from the other side, take it out within 0.6 s, hold 0.5 s on the point; make the point wider and nearly white |
 | pus as film, mound or run looks like clay | complicated shape, beige | one smooth pale yellow wet drop (about #FAF0AE) that comes out of the opening and swells for a second |
 | a rotation jumps when something comes to rest | angle = time times a speed that changes | never multiply the running time by a changing factor; add up, or keep the speed constant |
+| a second hole opens by itself in healthy flesh | hollow drawn as its own circle that grows | one wound only: a channel that starts at the tip and lengthens with the first germ, with a soft red rim |
+| the cut result pops up away from the tool | cut line and jaw line have different slopes | shape the cut from the jaw: the jaw's line is the new edge, and the left-over point begins where the jaw ends |
+| the proof outside shows another place than the inside | pus and redness placed by eye | let the pus climb to the place of the outside drop before the cut; centre the redness over the hollow |
+| the cause is invisible in the result | notch, swelling and pus cover it | keep a free piece of the point outside the flesh, and put the drop beside the entry, not on it |
+| the hero has the colour of the flesh | nail pink on pink | in the section: ivory plate, a dark contact line below it, flesh a little darker (check lightness: hero at least 15 above the flesh) |
 
