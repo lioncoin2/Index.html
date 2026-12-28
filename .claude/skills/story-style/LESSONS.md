@@ -510,4 +510,4 @@ Fifth version of `scratch`: 7 of 10 from a fifth judge. Sixth version:
 | hair ends in a straight line, bald oval where the bite will be | hard limits | hair gets thinner and shorter towards the edge, bald only at the bite itself |
 | the hush before the loop: -36 dB in version 4 (hole), -19 dB in version 5 (none) | judged by ear words, not by the references | measured in six references at 21.0 to 21.5 s: -27 to -29 dB; aim at that |
 | nerve completely dark at the end of the good side | looks like a cure; the tip only promises less swelling | a faint glow stays |
-
+| pus stayed brown in the film though single pictures were right | the colours were computed for every frame but not sent to the drawing (`needsUpdate`); single pictures are drawn fresh and hide such faults | after a new act changes something over time, look at frames out of the finished film, not only at stills |
