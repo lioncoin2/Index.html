@@ -462,3 +462,17 @@ First version of `scratch`: 6.5 of 10 from a judge who had not seen the work (st
 | the most important stroke is the quietest | the sound list knew only the acts that scrape, not the one that breaks through | check that the turn is the loudest effect; add it by hand in `sound` |
 | the ice lies on a cloth, the text says wrapped | text and picture made apart | read the tip aloud while looking at the picture |
 | still 20 dB too quiet after the effect was added by hand | the tone course of another film (`tiles`, second by second) was laid over this one | measure the finished film, not the list; `scenario.py cues` now takes only the balance of the tones, not their course in time |
+
+Second version of `scratch`: 7 of 10 from a new judge (colour and camera 8, story 7.5, drawing 6.5, materials 6, sound 6.5). Third version:
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| ice lay on the cloth outside, under a plastic dome inside | two different objects for one thing | the same bundle in both places; inside, the section also cuts the cloth open, so the wrapping is seen (`pack`, `ice`) |
+| pus and blood hang in the hole like a potato | a ball placed in an opening | a fluid takes the shape of its vessel: `pool` |
+| pale rectangle round the cut | the new layer colour was painted over the redness | lay on only the difference between the two layers |
+| flat red discs in the air | splashes that land where there is no ground | `jet` with `splat: 0` next to an opening |
+| scratches ribbed like a zip | fine lines painted into the corners of a coarse mesh | broad soft redness in the mesh, the fine line as a thin ribbon of its own |
+| the first picture does not show the problem | the tool already covers it at second 0 | at second 0 the bite is free and the tool is on its way; the loop ends the same way |
+| nerve ran through a hair root | nobody looked where the line ends | follow every line to its end |
+| effects drown | everything sounded all the time | what only accompanies is played at .3 (`quiet` in the scenario); between effects it is nearly still |
+

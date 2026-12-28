@@ -148,6 +148,7 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | `flow` | path [[x, y], ...], w, **k** 0 to 1, color |
 | `nerve` | the nerve that feels, branches right under the skin, light runs along it: x, **k** 0 calm to 1.2 blazing |
 | `scrape` | a tool scrapes a layer off: x0, x1, depth (this stroke), **k** 0 to 1 how far it has come, **heal**. Several strokes add up; make each one narrower and deeper |
+| `pool` | x, w (half width looked at), rim (where the rim is measured), top (how far below the rim), **k** 0 to 1, color, opacity: blood or pus that fills an opening from the bottom, level on top |
 | `ice` | ice cubes that lie on the `sheet` written before it and leave with it: at [[x, z, turn], ...], size, **k** 1 to 0 melting; a thin cloth hangs over them |
 | `fibres` | scar: x, w, y0, y1, **k** |
 | `tool` | kind needle, swab, tweezers, scissors, razor, finger, nail (one finger from the side, edge of the nail at the point, germs under it); path [second, x, y, ...]; **deg**, **open**, on `"skin"` |

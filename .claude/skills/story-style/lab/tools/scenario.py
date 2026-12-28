@@ -113,7 +113,7 @@ def flat_tiles(q):  # tone balance of the ear film without its course in time: t
 def cues(i):
     s = load(i); st = s['stage']
     if 'ledger' in st: return cues_ledger(i, s, st['ledger'])
-    out = [['whoosh', 2.55, .45], ['boom', 2.7, .6], ['whoosh', 16.45, .45], ['boom', 16.6, .5], ['riser', 22.3, .3, {'d': 1.6}]]; add = lambda n, t, v, **o: out.append([n, round(t % 24, 2), v] + ([o] if o else []))
+    out = [['whoosh', 2.5, 1.7], ['boom', 2.7, .9], ['whoosh', 16.4, 1.9], ['boom', 16.6, .8], ['riser', 22.3, .3, {'d': 1.6}]]; add = lambda n, t, v, **o: out.append([n, round(t % 24, 2), v] + ([o] if o else []))
     TOOL = {'needle': ('pop', .4), 'swab': ('squish', .4), 'tweezers': ('pluck', .5), 'scissors': ('snip', .5), 'razor': ('scrape', .35), 'finger': ('squish', .4), 'claw': ('scrape', 0), 'nail': ('scrape', 0)}; used = []
     for place in ('outside', 'inside'):
         for side in ('bad', 'good', 'both'):
@@ -122,8 +122,8 @@ def cues(i):
                 d = a['do']; ts = sorted(times(a)); k = (a.get('t') or ts or [0, 0]); f = lambda t: t
                 if d == 'tool':
                     p = a['path']; w = 4 if place == 'outside' else 3; stop = [p[j:j + w] for j in range(0, len(p), w)]; m = min(range(len(stop)), key=lambda j: stop[j][2]) if len(stop) > 2 else 0; n, v = TOOL[a['kind']]; add(n, stop[m][0], v * g, **({'d': round(max(.4, stop[-2][0] - stop[m][0]), 2)} if n == 'scrape' else {})); add('whoosh', stop[0][0], .2 * g, d=.4)
-                elif d == 'scratch' and len(a['k']) > 2: add('scrape', a['k'][0], .5 * g, d=round(a['k'][2] - a['k'][0] + .15, 2))
-                elif d == 'scrape': add('scrape', a['k'][0], .55 * g, d=round(a['k'][2] - a['k'][0] + .15, 2)); add('thud', a['k'][0] + .05, .25 * g)
+                elif d == 'scratch' and len(a['k']) > 2: add('scrape', a['k'][0], 1.2 * g, d=round(a['k'][2] - a['k'][0] + .15, 2))
+                elif d == 'scrape': add('scrape', a['k'][0], 1.2 * g, d=round(a['k'][2] - a['k'][0] + .15, 2)); add('thud', a['k'][0] + .05, .25 * g)
                 elif d == 'nerve': [add('shimmer', a['k'][j], .16 * g, d=round(min(3., a['k'][j + 2] - a['k'][j] + 1), 1)) for j in range(0, len(a['k']) - 3, 2) if a['k'][j + 3] - a['k'][j + 1] > .2]
                 elif d == 'mosquito': add('buzz', a['t'][0], .2 * g, d=round(a['t'][1] - a['t'][0] + .1, 2), f=420); add('buzz', a['t'][2], .2 * g, d=round(a['t'][3] - a['t'][2], 2), f=460); add('tick', a['t'][1] + .1, .3 * g)
                 elif d == 'pack': add('squish', [q for q in a['up'][0::2]][-1], .35 * g, d=.5)
@@ -137,6 +137,8 @@ def cues(i):
                 elif d == 'hole': [add('squish', t, .4 * g, d=.45) for t in ts[:1]]
                 elif d == 'hair': [add('snip', t, .45 * g) for t in a.get('cuts', [])]; isinstance(a.get('lift'), list) and add('pluck', ts[-1] - .3, .45 * g)
                 elif d == 'layer' and ts: add('sizzle', ts[0], .15 * g, d=3)
+    KEEP = {'whoosh', 'boom', 'riser', 'scrape', 'snip', 'pluck', 'pop', 'buzz', 'thud'}; q = s.get('quiet', .3)  # in the references it is still between the effects (800 to 2500 Hz: -60 to -70 dB); what only accompanies stays far below what happens
+    out = [[n, t, round(v * (1 if n in KEEP else q), 3)] + o for n, t, v, *o in out]
     T = s['turn']['t']; add('thud', T, .65); add('riser', T - 1.4, .22, d=1.3); base = json.load(open(f'{H}/cues/ear.json'))
     q = {k: base[k] for k in ('eq', 'dur', 'dip', 'tune', 'pulse', 'beat', 'swell') if k in base}; last = max([x for a in st['inside']['bad'] for x in times(a) if x < 16] or [14]); first = round(T + .8, 2)
     q.update(key=s.get('key', 0), cues=sorted(out + s.get('sound', []), key=lambda c: c[1]), beats=[first, round(first + .8 * int(min(4.8, last - first) / .8), 2), 1.0], hold=[[T - 1.35, T - .05, 110, .5, 196], [17.1, 18.4, 123, .5, 98], [18.3, 19.3, 98, .6], [19.2, 20.1, 103.83, .42], [21.85, 22.6, 147, .4, 175], [22.6, 24.1, 103.83, .45]], tiles=flat_tiles(base['tiles']), fill=base['fill'], bands=[[-1, 25, 500, 2000, -5]]); q.update(s.get('mix', {}))
