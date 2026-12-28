@@ -17,6 +17,9 @@ def mix():
     out,seed=a[2],int(a[3]); r=a.index('--ref'); o=a.index('--ours'); n=next((int(x[4:]) for x in a if x.startswith('--n=')),12); random.seed(seed)
     refs=[x for x in a[r+1:o] if not x.startswith('--')]; ours=[x for x in a[o+1:] if not x.startswith('--')]; os.makedirs(out,exist_ok=True); [os.remove(out+'/'+f) for f in os.listdir(out) if f.endswith('.jpg')]
     L=[]; D={f:dur(f) for f in refs}
+    for f in refs:   # a tall film pressed into a wide picture gives itself away (it did once: two exams were worthless)
+        w,h=map(int,sp.run(['ffprobe','-v','error','-select_streams','v:0','-show_entries','stream=width,height','-of','csv=p=0',f],capture_output=True,text=True).stdout.strip().strip(',').split(',')[:2])
+        if h>w: sys.exit(f'{os.path.basename(f)} is a tall film with captions: take only wide ones')
     def grab(f,t,g,ref): sp.run(['ffmpeg','-v','error','-y',*(['-ss',str(t)] if ref else []),'-i',f,'-frames:v','1','-vf','scale=1280:720,crop=1240:560:20:20,scale=960:-2',g],check=True); return g
     def pick(q):
         f,lo,hi,j=q; nm=os.path.basename(f)[:-4]; rr=random.Random(f'{seed}{nm}{j}')
