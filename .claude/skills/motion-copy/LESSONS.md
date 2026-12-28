@@ -178,6 +178,12 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md`; change them there. R
 5. A threshold that gives clean curves can follow the wrong thing (a post instead of the bird, the bush instead of the wing). Look at the outline on six frames before one number is believed.
 6. Slow motion has to be written beside the number, or a beat of .7 s is copied as if it were real time.
 7. Our drawing measured again with the same tool: blast follows the filmed height at .81-.83 of its size at seven moments (made smaller on purpose), pulsar beat .30 s, jellyfish 1.37 s. That proves the drawing obeys the curve, not that it looks like the learned style; no stranger has judged it yet.
+8. Numbers in range are not the hand: scenes that passed `style.py` still got 49 and 51 of 100 from two blind judges. Run both, believe the eyes.
+9. What moved the judges most, 50 to 60: light that colours its neighbours (dust turns orange near the hole, stones flash when the beam passes, plates and arms take the colour of the flame), then one lobed outline with crescents inside for steam, then a dark blurred shape near the camera.
+10. Moving matter (water, steam, streams) must stay ONE closed shape with 2-3 inner tones. Spikes, chips and loose leaves were named by every judge as the first fault.
+11. The pictures of the exam also caught moments nobody had looked at: the first tenths of the steam were a twisted scrap. Look at the first .5 s of everything that grows.
+12. Copies are seen at once: one tree in four sizes, one plate in rows, one stamp as a cloud. Four kinds of trees cost ten lines.
+13. Open after three rounds (60, 60): wall of the test chamber is still one plate repeated, stones are fans of triangles instead of 3-5 broad rounded planes, field threads change tone abruptly, too many accents of equal strength. Four scenes repeated in 12 pictures are told apart easily; twelve different scenes would test the hand better.
 
 ## prize
 1. The same table twice is the proof: first the honest list, then the same rows with a burning boat on top. Second time the rows are already half in at the cut, nobody has to read them again.

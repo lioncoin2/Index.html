@@ -57,6 +57,9 @@ The light is an actor too: when the story turns, move it, change its colour (gre
 | lit plane in place of the rim, exam pictures in full size | 50, 50 | 57 | 54 | 47 | 37 | 60 | 49 | all |
 | shade and light change each material by itself | 53, 58 | 58 | 59 | 58 | 42 | 56 | 62 | 47 of 48 |
 | six skulls, four kinds of eyes, elbows, sleeve and body one form, gripping hand | 44, 45 | 45 | 53 | 47 | 35 | 43 | 48 | 46 of 47 |
+| nature, four scenes without people: one outline per tone in place of shaded balls | 49, 51 | 52 | 61 | 40 | - | 46 | 52 | all |
+| same four: lit neighbours, lobed steam, swelling threads, ball with a dark side, near dark shape | 56, 63 | 61 | 68 | 54 | - | 60 | 56 | all |
+| same four: water as one mass, four kinds of trees, hills in the colour of the sky, clamps, round nebula | 60, 60 | 57 | 68 | 60 | - | 62 | 56 | all |
 
 One judge differs from another by about 5, and one round from the next by about 10 even where nothing was changed (finish fell from 62 to 48 in the last row while only people were redrawn), so a step counts only when it is larger than that. The last row proves no gain for people: arms, hands and acting stay the first reason. People who carry a film are therefore ordered as pictures (`PROMPTS.md`, people sheet); drawn ones stay for small, far and dark figures. The first row was an easier exam and cannot be compared exactly.
 **What still gives us away, in the order of the last judges:** one head for everybody; arms like tubes with hands that do not grip; shade in straight pieces over a face; shelves and plates without an idea; everything whole and at middle distance.

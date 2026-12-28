@@ -268,21 +268,21 @@ A red glow under soft smoke must lie BELOW the smoke in the list, else the rende
 **The same thing for another topic:** maze = any task; store = market, bloodstream, class room; islands = shops, hospitals, countries; critter = germ, coin, voter, cell; strata and cutball = earth, tooth, skin, onion, company; board = any choice.
 
 ## Forces, animals, stars (`engine/src/things/nature.tsx`; own drawings, movement measured on open footage: `library/nature.json`, `example/nature`)
-Whole pictures unless a width is given. `pace` = times faster than the measured film.
+Whole pictures unless a width is given. Helpers to use again in new things, at the top of the file: `ribbon` + `swell` (line that swells and tapers), `hook` (crescent of light), `crown` (tree or cloud outline), `Orb` (ball with a dark side), `Rock` (stone lit from a point), `Dark` (black room). `pace` = times faster than the measured film.
 | kind | how it is built | how it lives | keys |
 |---|---|---|---|
 | **blast** | charges, thin dark jets of unequal height, stones, pale dust at the foot | fire .5 s, jets at once wide, dust after 3.5 film seconds | at pace color2 sky |
 | **lavafount** | crater, four layers red to yellow, 380 drops, three streams | wall swells each 2.7 s, drops in arcs that darken | at n sky |
-| **geyser** | coloured pool, steam balls of three tones, white jet inside | steam first, water at waterAt, leans with wind | at pace waterAt wind |
+| **geyser** | steam as ONE outline of climbing lobes in four tones with hooks of light, fountain of falling streams, pool, cliffs, trees, leaves near the camera; sun colours one side | steam first, water at waterAt, leans with wind | at pace waterAt wind |
 | **flier** (w 380) | bird from the side, eight feathers in a fan, wing passes the viewer | bends, leaps, beats, sinks; `stay:1` on its place | flyAt beat pole color2 |
 | **meadow** | sky, heaped clouds, hills, near bushes; `planes` for front and back | clouds grow and drift | planes color sky |
 | **jelly** (w 200-420) | bell with ribs, red inside, eleven threads, five arms | pushes, jumps ahead, arms late | beat rise n color2 |
 | **school** | 110-150 small fish in depth, light runs through | all one way; `gap:[x,y,r]` a hole round a hunter | n vx gap gapV |
 | **liftoff** | rocket, tower, four-layer flame, clouds to both sides | burns, then climbs; sky turns gold | at pace color |
 | **sunstorm** | rim of a sun, loops of threads with running drops, bright feet | a strand is thrown out, hangs, pales | at again |
-| **twinholes** | two discs, two arms, slow outer rings | 49 degrees a second; `closer:[[t,share]]` | turn closer tilt |
-| **pulsar** (w 330) | white core, field threads, two beams | beam swings 10 degrees in .3 s | beat lean long |
-| **cupflame** (w 560) | bowl of light, rose above, blue below, dark drop in it | dies: shrinks, splits, one crescent | outAt outD |
+| **twinholes** | two black balls with a disc across and bent light, 80 tapered strokes that turn orange near a hole, huge dark world before the camera, tiny lander | 49 degrees a second, seen from aside; `closer:[[t,share]]` | turn closer tilt |
+| **pulsar** | ball with a dark side, swelling field threads, two beams, stones of flat planes lit by them, a blurred one near | beam swings 10 degrees in .3 s and lights the stones | beat lean r |
+| **cupflame** | bowl of light round a drop, arms, cable, floating drops, glass edge near the camera, all in its colour | dies: rose goes, shrinks, two crescents, one, dark | outAt outD |
 
 ## Upright whole pictures (`example/short`, x 360, y 640, w 720; learned from R8)
 | kind | what | lives by | say |

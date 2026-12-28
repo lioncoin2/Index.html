@@ -109,7 +109,7 @@
    "id": "n3",
    "lines": [],
    "sec": 6.4,
-   "world": "deep",
+   "world": "lake-day",
    "why": "steam first, water late",
    "layers": [
     {
@@ -414,7 +414,7 @@
    "id": "n8",
    "lines": [],
    "sec": 5.2,
-   "world": "void",
+   "world": "chart-black",
    "why": "two black holes, 49 degrees a second",
    "layers": [
     {
@@ -475,7 +475,7 @@
    "id": "n9",
    "lines": [],
    "sec": 4.2,
-   "world": "space",
+   "world": "chart-black",
    "why": "beams swing ten degrees in .3 s",
    "layers": [
     {
@@ -483,12 +483,11 @@
      "kind": "pulsar",
      "id": "pulsar",
      "x": 640,
-     "y": 340,
-     "w": 330,
+     "y": 360,
+     "w": 1280,
      "idle": 0,
      "depth": 0,
-     "quiet": true,
-     "color": "#5a8aff"
+     "quiet": true
     },
     {
      "type": "label",
@@ -523,7 +522,7 @@
    "id": "n10",
    "lines": [],
    "sec": 5.4,
-   "world": "void",
+   "world": "chart-black",
    "why": "a flame without weight dies in two halves",
    "layers": [
     {
@@ -531,8 +530,8 @@
      "kind": "cupflame",
      "id": "cupflame",
      "x": 640,
-     "y": 330,
-     "w": 560,
+     "y": 360,
+     "w": 1280,
      "idle": 0,
      "depth": 0,
      "quiet": true,
