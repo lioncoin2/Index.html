@@ -200,6 +200,8 @@ def build(c):
     if 'fill' in c: y = fill(y, c['fill'], c.get('key', 0), dur)
     for a1, z1, lo, hi, db in c.get('still', []):  # the breath before the hit: this layer goes away for a moment (references: -42 dB before the turning point, -18 after it)
         y = y + np.clip((t - a1) / .2, 0, 1) * np.clip((z1 - t) / .05, 0, 1) * (10 ** (db / 20) - 1) * band(y, lo, hi, .1)
+    if 'gate' in c:  # [Hz, dB against the whole, dB down]: what stays above this pitch between the effects goes away (references: -75 dB)
+        hz, th, dn = c['gate']; p = band(y, hz, 16000, .1); e = np.sqrt(np.convolve(p ** 2, np.ones(2205) / 2205, 'same')) + 1e-9; q = 20 * np.log10(e / np.sqrt((y ** 2).mean())); y = y + p * (10 ** (-dn * np.clip((th - q) / 8, 0, 1) / 20) - 1)
     return wide(y, c.get('width', -3.))
 
 

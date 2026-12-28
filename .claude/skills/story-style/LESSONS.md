@@ -609,3 +609,15 @@ Thirteenth version of `scratch`: 7.2 of 10 from a thirteenth judge. Marks so far
 | bald spot before the mosquito lands | hairs were kept away from the bite all the time | `free` takes keys |
 | no breath before the hit | bass runs through | `still`: bass 14 dB down for half a second before the turning point; `even` .25 leaves more difference between loud and quiet |
 
+Fourteenth version of `scratch`: 7.6 of 10 from a fourteenth judge (story 8.5). Fifteenth version:
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| the sore is a stuck-on blob, the arm does not swell | seen from straight above a swelling has no outline; four rounds of work on its colour did not help | **turn the camera, not the material**: `elev` -13 for the result, so the swelling stands in the outline of the arm; wet red crust, pus as a small dome |
+| the mosquito does not bite | from above its sting points away from the viewer | `elev` -32 while it sits: profile, sting in the skin; 1.4 times as large |
+| sore fades like a ghost | only the opacity changed | swelling and sore go down first, the rest fades |
+| blood turns into pus like a change of paint | one body, one colour that changes | second body of pus that rises from below in front of the blood |
+| arm small and dark, half of the picture empty | zoom 1.2 to 1.95 | zoom 1.5 to 2.15, more light |
+| hiss between the effects | noise of the effects above 1.7 kHz | `gate`; whooshes at the cuts less than half as loud |
+| nothing to hear while the cells arrive | small sounds taken down all together | thirteen single ticks, .27 s apart, very soft |
+

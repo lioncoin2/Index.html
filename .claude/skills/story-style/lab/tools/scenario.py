@@ -113,7 +113,7 @@ def flat_tiles(q):  # tone balance of the ear film without its course in time: t
 def cues(i):
     s = load(i); st = s['stage']
     if 'ledger' in st: return cues_ledger(i, s, st['ledger'])
-    out = [['whoosh', 2.5, 1.7], ['boom', 2.7, .9], ['whoosh', 16.4, 1.9], ['boom', 16.6, .8], ['riser', 22.3, .3, {'d': 1.6}]]; add = lambda n, t, v, **o: out.append([n, round(t % 24, 2), v] + ([o] if o else []))
+    out = [['whoosh', 2.5, .75], ['boom', 2.7, .9], ['whoosh', 16.4, .8], ['boom', 16.6, .8], ['riser', 22.3, .3, {'d': 1.6}]]; add = lambda n, t, v, **o: out.append([n, round(t % 24, 2), v] + ([o] if o else []))
     TOOL = {'needle': ('pop', .4), 'swab': ('squish', .4), 'tweezers': ('pluck', .5), 'scissors': ('snip', .5), 'razor': ('scrape', .35), 'finger': ('squish', .4), 'claw': ('scrape', 0), 'nail': ('scrape', 0)}; used = []
     for place in ('outside', 'inside'):
         for side in ('bad', 'good', 'both'):
@@ -140,9 +140,9 @@ def cues(i):
     KEEP = {'whoosh', 'boom', 'riser', 'scrape', 'snip', 'pluck', 'pop', 'buzz', 'thud'}; q = s.get('quiet', .3); T0 = s['turn']['t'] + .1; LATE = {'germs': .7, 'drip': .8, 'cells': .8, 'squish': 1.}  # in the references it is still between the effects (800 to 2500 Hz: -60 to -70 dB); what only accompanies stays far below what happens
     out = [[n, t, round(v * (1 if n in KEEP else LATE[n] if n in LATE and T0 < t < 16 else q), 3)] + o for n, t, v, *o in out]
     for j, c in enumerate(sorted((c for c in out if c[0] == 'scrape'), key=lambda c: c[1])): c[2:] = [c[2] * .5, {**(c[3] if len(c) > 3 else {}), 'f': 1450 + 170 * (j * 3 % 5), 'rate': 17 + 2 * (j * 5 % 7)}]  # no stroke sounds like the one before
-    T = s['turn']['t']; add('thud', T, .65); add('riser', T - 1.4, .22, d=1.3); base = json.load(open(f'{H}/cues/ear.json'))
+    T = s['turn']['t']; add('thud', T, .65); [add('tick' if j % 3 else 'drip', T + 2.2 + .27 * j, .05 + .02 * (j % 2)) for j in range(13)]; add('riser', T - 1.4, .22, d=1.3); base = json.load(open(f'{H}/cues/ear.json'))
     q = {k: base[k] for k in ('eq', 'dur', 'dip', 'tune', 'pulse', 'beat', 'swell') if k in base}; last = max([x for a in st['inside']['bad'] for x in times(a) if x < 16] or [14]); first = round(T + .8, 2)
-    q.update(key=s.get('key', 0), cues=sorted(out + s.get('sound', []), key=lambda c: c[1]), beats=[first, round(first + .8 * int((15.7 - first) / .8), 2), 1.0], hold=[[4.0, T - 1.35, 98, .3, 110], [T - 1.35, T - .05, 110, .5, 196], [17.1, 18.4, 123, .5, 98], [18.3, 19.3, 98, .6], [19.2, 20.1, 103.83, .42], [20.0, 21.95, 98, .13], [21.85, 22.6, 147, .4, 175], [22.6, 24.1, 103.83, .45]], tiles=flat_tiles(base['tiles']), dark=100, duck=.1, even=.25, still=[[T - .85, T - .22, 25, 330, -14]], steady=[[T + .1, 16.3, 95, 310, .85]], fill=[*base['fill'][:1], [-19] * 5 + [-16.5] * 28 + [-18.5] * 12 + [-21] * 3, [-90] * 48], bands=[[-1, 25, 500, 2000, -5]]); q.update(s.get('mix', {}))
+    q.update(key=s.get('key', 0), cues=sorted(out + s.get('sound', []), key=lambda c: c[1]), beats=[first, round(first + .8 * int((15.7 - first) / .8), 2), 1.0], hold=[[4.0, T - 1.35, 98, .3, 110], [T - 1.35, T - .05, 110, .5, 196], [17.1, 18.4, 123, .5, 98], [18.3, 19.3, 98, .6], [19.2, 20.1, 103.83, .42], [20.0, 21.95, 98, .13], [21.85, 22.6, 147, .4, 175], [22.6, 24.1, 103.83, .45]], tiles=flat_tiles(base['tiles']), dark=100, duck=.1, gate=[1700, -38, 16], even=.25, still=[[T - .85, T - .22, 25, 330, -14]], steady=[[T + .1, 16.3, 95, 310, .85]], fill=[*base['fill'][:1], [-19] * 5 + [-16.5] * 28 + [-18.5] * 12 + [-21] * 3, [-90] * 48], bands=[[-1, 25, 500, 2000, -5]]); q.update(s.get('mix', {}))
     json.dump(q, open(f'{H}/cues/{i}.json', 'w')); print(f'cues/{i}.json: {len(q["cues"])} sounds, drum from {q["beats"][0]} to {q["beats"][1]}')
 
 
