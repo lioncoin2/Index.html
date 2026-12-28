@@ -305,4 +305,5 @@ The user: the toe is not a human foot, the film does not show how and why it hap
 | the proof outside shows another place than the inside | pus and redness placed by eye | let the pus climb to the place of the outside drop before the cut; centre the redness over the hollow |
 | the cause is invisible in the result | notch, swelling and pus cover it | keep a free piece of the point outside the flesh, and put the drop beside the entry, not on it |
 | the hero has the colour of the flesh | nail pink on pink | in the section: ivory plate, a dark contact line below it, flesh a little darker (check lightness: hero at least 15 above the flesh) |
-
+| the film is well drawn, but nobody sees the point | the cut plane hides the one thing that differs (nail corner goes in sideways, cut was lengthwise) | write the difference card first, choose the cut from the one number, pass the difference gate with one still |
+| both panels look like two different stories (sick, healthy) | the film shows the damage, not the difference | same second, same place, same thing, one changed quantity; let the good panel have its own events |

@@ -15,6 +15,7 @@ Each follows ONE hero object through a chain. Each link is a change of shape tha
 Three things follow. **(a)** the damage enters through something the wrong act made (point, hole, tear, bare layer). **(b)** The good panel gets the same attack (same growth, same germs, same water) and it finds no way in. **(c)** The outside result carries the mark of the inside (curled hairs, scar pit, bald spot).
 
 ## 2 The script sheet
+The difference card and the caption of `IDEAS.md` come first. The hero object below is the thing that carries **the one number**; every shot must show that number in both panels.
 1. **One sentence of cause:** "Because X, Y; therefore Z." If it needs a second sentence, the idea is too big for 24 s.
 2. **Hero object:** what the camera follows from second 0 to 16. It must be visible in every scene, outside too.
 3. **Chain:** 5 to 7 links written as "because ... therefore ...". For each link: what shape changes, at which second, and what the good panel does at that second. A link that can only be explained in words is redrawn or dropped. A link without a source is dropped.
@@ -41,6 +42,7 @@ Write a shot list with a reason for each shot: **where** (what tells me the plac
 A known body part must be recognised at 300 px width by someone who was not told. Own formulas gave a sausage; a real body mesh gave a foot at once. Use `src/footmesh.js` (from the MakeHuman base body, CC0) and cut other parts from the same source (`tools/bodypart.py`): hand, foot, ear, face, neck, back. Then add by hand what the mesh lacks: nails, folds, colour, hair.
 
 ## 5 Gates, in this order. Do not draw details before gate 2 is passed
+0. **Difference gate:** one still of the inside, second 9, both panels, no clock. A stranger says in one sentence what differs. If the number does not lie in the picture plane, choose another cut before anything else.
 1. **Script gate:** the sheet of section 2 and the shot list exist, each link has a source.
 2. **Rough gate:** rough shapes, right camera, right timing. One sheet of 16 stills goes to a blind viewer (`agents/blind-viewer.md`) who knows nothing. They must name the body part, the two ways, the cause, the turn and the result. Any miss: change the script or the camera, not the texture.
 3. **Drawing gate:** now surface, light, colour, small parts.

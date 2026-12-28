@@ -86,6 +86,10 @@ Found by rebuilding all seven (`lab/src/v1.js` to `v7.js`) and one new topic (`l
 
 ## 15 User's verdicts
 2026-12-28, on the first own film (toenail): the toe and the nail must look like a human foot; the film must show in detail how and why it happened; the idea was not understood; no proper script, camera or angle. Answer: `STORY.md`.
+2026-12-28, with screenshots of five reference captions: the idea was the difference between the two ways; read the captions, change the skill, teach it to invent films. Answer: `IDEAS.md`.
 
-## 16 Unknown
-Channel name, view counts, whether these really perform, the music, the tool used.
+## 16 Captions and further films
+[read] Five captions share one form (`IDEAS.md` section 4). The account promises one everyday habit, sliced open, every day. Further films seen as one still each: armpit hair with razor or trimmer; nosebleed with head back or forward (see-through head: brain, eyes, tongue, spine, blood path); big toenail rounded or straight. The toenail still is cut **across** the toe: ivory nail as a thick arch over the pink bed, oval bone with a red net, yellow fat, a vessel pair on each side; above, the nail edge stands deep in the side skin with germs and blood round it; below, it ends free above the fold.
+
+## 17 Unknown
+View counts, whether these really perform, the music, the tool used.

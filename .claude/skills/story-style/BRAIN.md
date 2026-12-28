@@ -1,28 +1,9 @@
 # Brain: from a topic name to a finished film
 
-Input can be as short as "cleaning the ears". Output is a 24 s split-screen film in the learned style. Read `STORY.md`, this file, `LESSONS.md` and `lab/README.md` before making anything. Everything here was learned by rebuilding seven reference videos (`lab/src/v1.js` to `v7.js`) and then making one from a bare topic (`lab/src/ear.js`).
+Input can be as short as "cleaning the ears". Output is a 24 s split-screen film in the learned style. Read `IDEAS.md`, `STORY.md`, this file, `LESSONS.md` and `lab/README.md` before making anything. Everything here was learned by rebuilding seven reference videos (`lab/src/v1.js` to `v7.js`) and then making one from a bare topic (`lab/src/ear.js`).
 
 ## 1 Find the idea
-**A topic works when all five are yes:**
-1. Almost everyone does it (habit, body, home, food, money).
-2. There are two ways to do it, and the wrong one is common.
-3. The difference happens where nobody can see (under skin, in a pipe, in an engine, in a wall, in an account).
-4. It changes in clear steps, so a hidden scene of 14 s has something new every 2 s.
-5. The result can be seen from outside, without words.
-
-**Six ways to invent one** (use at least three for each request, then pick):
-| way | question | example |
-|---|---|---|
-| hidden place | what happens inside when you do this? | swab in the ear canal |
-| wrong tool | same goal, two tools | pull against cut |
-| wrong order | same steps, other order | foam before the blade |
-| wrong time | same act, other hour | sleep by day, by night |
-| too much, too little | same thing, other amount | hot water, cold water |
-| two prices | same thing, two costs | full price, clearance |
-
-**Reject** a topic when no source supports the harm, when it needs words to be understood, when both sides end the same, or when it copies one of the seven references.
-
-**Give the user three ideas**, each with: habit, wrong way, right way, what the hidden place shows, final picture, one source link. If the user named the topic, skip this and choose the strongest angle.
+`IDEAS.md`: the difference between two ways of one habit, the one number, the difference card, the nine tests, the caption. Give the user three ideas with score and weakest point; if the user named the topic, fill one card for it and choose the strongest pair and cut.
 
 ## 2 Check the facts first
 Two independent sources of the health-service or guideline kind for each claim that is drawn: the wrong way harms, how it harms, the right way helps. Write claim, short quote and link in the head of the film's file. If the truth is slower than the film (days or weeks), say so in the post text. If the right way has an exception (for example no ear drops with a hole in the eardrum), the caption must say it. A claim without a source is not drawn.

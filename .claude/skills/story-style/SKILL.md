@@ -7,16 +7,16 @@ description: Learns the visual and storytelling style of reference videos (drawi
 Reference video -> measured style recipe -> rebuild side by side -> original video from a topic name -> independent judge -> lessons.
 Reply in the user's language. Everything technical is done by Claude, not handed to the user.
 
-**Start:** read `styles/README.md`, `STORY.md`, `BRAIN.md` and `LESSONS.md`. If no style has status `approved`, do job 1 and then job 2 before any full video.
+**Start:** read `styles/README.md`, `IDEAS.md`, `STORY.md`, `BRAIN.md` and `LESSONS.md`. If no style has status `approved`, do job 1 and then job 2 before any full video.
 
 | the user says | do |
 |---|---|
 | a topic name, "make one about ..." | job 3 with `BRAIN.md`, from step 2 if the topic is fixed |
-| "give me ideas" | `BRAIN.md` section 1, three ideas with sources, wait for the pick |
+| "give me ideas", "invent" | `IDEAS.md`, three ideas with sources, wait for the pick |
 | sends a video | job 1, then rebuild its hardest seconds (job 2) |
 | "it is not the same", a correction | fix, then write the lesson in `LESSONS.md` and their words in the style file |
 
-**What is where:** `STORY.md` script and camera, and the gates every film passes before details are drawn. `BRAIN.md` how to invent, design, draw, move and check. `LESSONS.md` faults and cures. `lab/` the 3D engine, its parts and finished scenes (`lab/README.md`). `styles/` one file per style. `scripts/` measuring. `agents/` the judge.
+**What is where:** `IDEAS.md` what the films are about, how to invent one, the caption. `STORY.md` script and camera, and the gates every film passes before details are drawn. `BRAIN.md` how to invent, design, draw, move and check. `LESSONS.md` faults and cures. `lab/` the 3D engine, its parts and finished scenes (`lab/README.md`). `styles/` one file per style. `scripts/` measuring. `agents/` the judge.
 
 ## Rules
 - **Do not guess.** Tag each fact in a style file `[measured]` (a script), `[read]` (seen in frames, heard, or transcribed) or `[unknown]`. A production rule enters a style file only from the reference or from a test the user accepted.
@@ -50,7 +50,7 @@ Look at every sheet. Stills do not show how things move: extract consecutive fra
 7. Show the user reference and test side by side. Status becomes `approved` only when the user says so. Record what they rejected and why.
 
 ## Job 3: new video in an approved style
-0. For the split-screen 3D style: `STORY.md` first (script sheet, shot list, rough version, blind viewer), then `BRAIN.md`; the steps below are the frame.
+0. For the split-screen 3D style: `IDEAS.md` (difference card and caption), then `STORY.md` (script sheet, shot list, rough version, blind viewer), then `BRAIN.md`; the steps below are the frame.
 1. **Three ideas**, clearly different, one line each plus the question that holds the viewer and a source that supports it. The user picks one, unless they brought their own idea.
 2. **Script** on the style's own structure (sections 8 to 10 of the style file); for a silent style this is the action of each panel, second by second. Show it before spending.
 3. **Shot list**: time | words | picture | movement | sound. Every line gets a picture that shows it.
@@ -61,6 +61,7 @@ Look at every sheet. Stills do not show how things move: extract consecutive fra
 8. **Learn** (`BRAIN.md` section 9): new faults to `LESSONS.md`, new shapes to the parts list, the user's verdict to the style file. A film is not finished before this step.
 
 ## Agents
-Two, because the maker must not pass its own work. Run each as a fresh agent and do not tell it your opinion.
+Three, because the maker must not pass its own work. Run each as a fresh agent and do not tell it your opinion.
+- `agents/idea-critic.md`: scores difference cards before anything is drawn.
 - `agents/blind-viewer.md`: knows nothing about the topic and must be able to tell the story back, on the rough version and again on the film.
 - `agents/style-judge.md`: compares drawing, movement and sound with the style.
