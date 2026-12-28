@@ -22,6 +22,7 @@ Behind each film stands one quantity at one hidden place. It is what the picture
 | nose hair, grey hair: pluck, cut | tool | open hole or closed skin | skin, side on |
 | pimple: squeeze, patch | force | where the content goes: sideways or out | skin, side on |
 | ear: swab, drops | tool | position of the wax plug: deeper or out | canal, side on |
+| heartburn at night: right side, left side | posture | height of the acid against the opening of the gullet | trunk from shoulder to hip, frontal, lying |
 | onion: blunt, sharp knife (idea) | tool | how much the skin sinks before it opens, drops thrown up | onion layer, side on |
 | watering: daily sprinkle, weekly soak (idea) | rhythm | depth of the wet soil and of the roots | soil, side on |
 

@@ -46,6 +46,8 @@ Rules measured in the references: both panels do comparable things at the same s
 | foot, toes, nails | `Foot`, `Nail`, `footRest` of `foot.js`: a real mesh, `warp` for living change, `red` for inflammation | nail |
 | body part cut open lengthwise with its true outline | `slice(x, z0, n)` of `foot.js` gives the outline; `Cut` in `nail.js` paints skin, fat, bone; the mesh itself is cut by a clipping plane | nail |
 | body part cut open across (finger, toe, limb, vessel, tooth) | `lab/src/nailcut.js`: everything polar, one `rest(a)` for the outline, `surf(a)` for living change, `Face` paints skin, fat, bone; `Plate` for a nail | nailcut |
+| **a whole person that lies, turns, sits up, wakes, feels pain** | `person()` in `person.js` (skin, shirt, hair, eyes, 23 face shifts, 53 bones), `poser()` puts a wrist where it should be; `sleeper()` and `room()` in `bedroom.js` lay the person in a bed with blanket, lamp, window | side |
+| the trunk cut open, stomach and gullet with acid that keeps its level | `Gut` in `gut.js`: s = 1 or -1 turns the body, `lev(x)`, `film(x)`, `open`, `hurt(x)` | side |
 | hand, arm, head, back, leg, foot from outside | `Body` in `body.js`: turns the chosen skin point to the camera, bends and colours the skin round it | blister |
 | other known body parts | `tools/bodypart.py` cuts them out of a CC0 human body | foot |
 | hand | `finger().userData.place(tip, along, nail)`, two fingers | v5, ear |

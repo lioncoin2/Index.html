@@ -109,6 +109,7 @@ Bad panel | good panel. The letters name the job of the row: **H** hook, **A** a
 Choose by asking: what does the wrong way **leave behind**?
 | pattern | it leaves | sentence | running stage | fits for example |
 |---|---|---|---|---|
+| **position** | where a hollow organ lies against its opening | because it lies above the opening, the content runs in and stays | `side` (own film, `src/gut.js`: no stage) | lying on a side, sitting, bending, head high or low |
 | **opening** | a hole or tear | because it opens X, Y gets in | `blister`, `scratch` | pulling, squeezing, piercing, scratching |
 | **repeat** | a weaker thing each time | because it is done again and again, X gets less each round | `p_repeat` | pulling, bleaching, rubbing |
 | **regrow** | a wrong shape | because it is cut like this, it grows into the wrong place | `p_regrow` | shaving, nails, pruning |

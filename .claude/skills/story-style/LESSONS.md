@@ -889,3 +889,20 @@ Rule: a new actor has to be seen at its home before it acts, act at the moment o
 
 Round 20, v3, the money: laid out frame by frame, the original sends one bill every 3.2 frames for .6 s each, all on one path through the same poses. Sampled every 3 frames it looked like four bills hanging in the air, and round 19 had copied that: slow, few, each different.
 Rule: fast repeated things are read at every single frame. Sampling at a step close to their period shows a standing picture that does not exist.
+
+## Film `side`: sleeping on the right or left side (first film with a whole person)
+
+Way of work that saved time: the inside was drawn first and judged by one question (is the difference seen without words at second 5 and 9?), then the outside, then a blind viewer on 16 stills, then the details. The blind viewer told the script's own sentence back ("on the right side the stomach lies above the food pipe, so acid runs down into it") before a single detail was polished.
+
+| what was seen | why | what was done |
+|---|---|---|
+| first second weak, two equal sleepers | the loop began at rest | the roll starts .5 s before second 0, so the film opens in the middle of a movement |
+| 3.3 to 7.8 "the same picture five times" | camera stood still while small things happened | the camera goes to the opening (5 s), back along the tongue (8 s), with the flood to the throat (11 s), then to the sores (14 s) |
+| acid ends in a blade | its height grew in a straight line from the tip | root curve at the tip: a round nose |
+| level in the stomach did not fall | volume was not carried over | what runs into the gullet is taken from the stomach |
+| pain looked like a sulk | mouth and brows alone | the eyes open first (.9 s awake), then squeeze shut |
+| the burning gullet looked like a ribbon | bright rim, flat middle | three tubes in one another, bright where they face us, soft at the edge, slowly flickering |
+| saw teeth on long flat walls | the wall crossed the rows of the net at a small angle | the rows follow the wall and move with it; neighbours move too, which looks like tissue |
+| a fold of the shirt tore at the armpit | bone weights changed too fast there | weights of the shirt smoothed ten times |
+
+Rule: when posture is the difference, keep bed, camera and head on the same side of the picture and turn only the sleeper; the inside picture is then a true mirror, and gravity explains it.

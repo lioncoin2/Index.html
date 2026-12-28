@@ -66,6 +66,9 @@ One unit is 100 px of the panel at z = 0. The panel is 720 x 637, so x runs from
 | `tools/bodypart.py` | cuts another body part out of the same CC0 body |
 | `src/tools.js`, `src/face.js`, `src/nose.js` | scissors, tweezers, finger with nail, nose seen from below |
 | `src/play.js` | plays `src/scenario/ID.json` as a film: all acts for inside and outside, table in `../SCENARIO.md` section 5 |
+| `src/person.js`, `src/body/person.js` | a whole CC0 person that can be posed, dressed in a T-shirt, with hair and face; data made by `tools/person.py` from the MakeHuman body in the `anny` package (only its CC0 part) |
+| `src/bedroom.js` | `room` (night bedroom) and `sleeper` (on the back, on a side, sitting up; blanket follows; organs or a burning line shine through the shirt) |
+| `src/gut.js` | `Gut`: trunk of a lying person cut open, acid with a real level |
 | `src/body.js`, `src/body/` | `Body`: hand, arm, head, back, leg, foot (CC0 meshes) with a spot that can swell, redden, open |
 | `src/start.js` | a small running film to copy for each new topic |
 | `src/v7.js` | `voro Steam Rain Splash` |

@@ -1,0 +1,147 @@
+{
+ "title": "Sleeping after a late meal: right or left side?",
+ "pattern": "opening",
+ "goal": "sleep after a late dinner",
+ "change": "the same person rolls onto the right side / onto the left side",
+ "place": "bed at night, the trunk cut open from the shoulder to the hip",
+ "number": {
+  "what": "how far the acid gets up the gullet",
+  "bad": "further with each opening of the ring, then up to the throat",
+  "good": "to the rim, then it falls back"
+ },
+ "threat": "the ring between gullet and stomach that gives way for a moment, three times in both",
+ "because": "Because the stomach lies above the opening of the gullet when one is on the right side, acid runs in and stays; on the left side it lies below, so the acid falls back.",
+ "hero": "the gullet and the ring at its end",
+ "verdict": "most do not know it",
+ "turn": {
+  "t": 9.2,
+  "what": "the ring gives way and the acid runs up to the throat"
+ },
+ "proof": "the burning line on the chest outside is the reddened gullet of the inside",
+ "tip": "Try the left side, and leave 2 to 3 hours between the last meal and bed.",
+ "not_for": "Heartburn twice a week or more, trouble swallowing or chest pain: see a doctor.",
+ "friend": "the friend who eats at midnight and then goes to bed",
+ "caption": "Heartburn at night: right side or left side? 🌙 Lying on your right, the stomach sits above the opening of the food pipe, so acid can run in and stay longer. On your left it sits below, and acid drains back faster. In a sleep study of 57 people, clearing took about 35 seconds on the left and 90 on the right. It is not a cure. Tip: leave 2 to 3 hours between dinner and bed. Frequent heartburn, trouble swallowing or chest pain: see a doctor. Send this to the friend who eats at midnight. Exaggerated 3D animation for education, not medical advice. #heartburn #acidreflux #sleep #3danimation #humanbody",
+ "chain": [
+  {
+   "t": [
+    0,
+    2.7
+   ],
+   "link": "both have eaten late and want to sleep",
+   "bad": "the sleeper rolls onto the right side, facing us; the stomach shines through above the gullet",
+   "good": "the same sleeper rolls onto the left side, away from us; the stomach shines through below the gullet",
+   "camera": "from above at the side, pushes in on the belly",
+   "sound": "cloth, breath, low rise"
+  },
+  {
+   "t": [
+    2.7,
+    4.5
+   ],
+   "link": "because the meal still lies in the stomach, the wall lets acid drip in and the level rises",
+   "bad": "the acid stands at the height of the opening",
+   "good": "the acid lies in the bag below the opening",
+   "camera": "cut from head to hip, wide",
+   "sound": "drips, bubbles",
+   "source": 1
+  },
+  {
+   "t": [
+    4.5,
+    6.8
+   ],
+   "link": "because the ring at the end of the gullet gives way for a moment, the way is open in both",
+   "bad": "a first tongue of acid runs into the gullet and stays there",
+   "good": "acid splashes at the rim and falls back",
+   "camera": "hardly moves",
+   "sound": "squish, splash",
+   "source": 4
+  },
+  {
+   "t": [
+    6.8,
+    9.2
+   ],
+   "link": "because acid lies above the opening, the next time it runs further",
+   "bad": "acid reaches the middle of the gullet, the wall turns pink",
+   "good": "it splashes again, a swallow clears the drops away",
+   "camera": "begins to come closer",
+   "sound": "squish, rising ticks",
+   "source": 2
+  },
+  {
+   "t": [
+    9.2,
+    12.6
+   ],
+   "link": "because the ring stays weak and nothing pulls the acid back, it runs all the way",
+   "bad": "the ring gives way, acid runs up to the throat and fizzes",
+   "good": "the biggest splash falls back, the ring closes",
+   "camera": "pushes in on the opening",
+   "sound": "thud, drum",
+   "source": 2
+  },
+  {
+   "t": [
+    12.6,
+    16.6
+   ],
+   "link": "because acid keeps lying on it, the lining becomes inflamed",
+   "bad": "the wall is red and swollen with small sores, acid still stands in it",
+   "good": "pink and clean, a wave of swallowing passes",
+   "camera": "nearest, on the gullet",
+   "sound": "fizz / calm notes",
+   "source": 4
+  },
+  {
+   "t": [
+    16.6,
+    21.4
+   ],
+   "link": "because of that, the night looks like this",
+   "bad": "wakes in pain, sits up and presses the chest, a red line burns under the shirt",
+   "good": "sleeps on calmly, rolls onto the back, a small smile",
+   "camera": "pulls back out of the belly",
+   "sound": "low falling tone / breath"
+  },
+  {
+   "t": [
+    21.4,
+    24
+   ],
+   "link": "back to the start",
+   "bad": "sinks back onto the pillow, the plate of the late dinner still beside the bed",
+   "good": "lies on the back and breathes",
+   "camera": "arrives at the first picture",
+   "sound": "hush, rising tone"
+  }
+ ],
+ "sources": [
+  {
+   "id": 1,
+   "claim": "with the right side down the contents of the stomach lie above the junction with the gullet more often",
+   "url": "https://clinician.nejm.org/nejm-jw.NA54649"
+  },
+  {
+   "id": 2,
+   "claim": "57 patients in sleep: acid cleared in a median of 35 s on the left, 76 s on the back, 90 s on the right; one author is tied to a maker of sleep position devices",
+   "url": "https://medicalxpress.com/news/2022-02-esophageal-acid-exposure-shorter-left.html"
+  },
+  {
+   "id": 3,
+   "claim": "review: sleeping on the left side can lessen nightly reflux",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10643078/"
+  },
+  {
+   "id": 4,
+   "claim": "reflux happens when the lower sphincter is weak or relaxes when it should not; the lining can become inflamed, with ulcers",
+   "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/definition-facts"
+  },
+  {
+   "id": 5,
+   "claim": "guideline: avoid meals within 2 to 3 hours of bedtime",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34807007/"
+  }
+ ]
+}
