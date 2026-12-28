@@ -1,0 +1,657 @@
+{
+ "title": "Everyday: ward, laboratory, maps, war, sea, food, room",
+ "exam": true,
+ "lines": [],
+ "pictures": {},
+ "rigs": {},
+ "scenes": [
+  {
+   "id": "s01",
+   "lines": [],
+   "sec": 3,
+   "world": "indigo",
+   "why": "something is wrong and they know it",
+   "from": [
+    {
+     "film": "r2",
+     "shot": 34
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "sickward",
+     "id": "sickward",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s02",
+   "lines": [],
+   "sec": 3,
+   "world": "gold",
+   "why": "the danger and the answer",
+   "from": [
+    {
+     "film": "r4",
+     "shot": 8
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "needleday",
+     "id": "needleday",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s03",
+   "lines": [],
+   "sec": 3,
+   "world": "teal-surface",
+   "why": "what stands on the table has a price",
+   "from": [
+    {
+     "film": "r4",
+     "shot": 24
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "jartable",
+     "id": "jartable",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s04",
+   "lines": [],
+   "sec": 3,
+   "world": "teal-surface",
+   "why": "three ways to help",
+   "from": [
+    {
+     "film": "r4",
+     "shot": 20
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "pillrow",
+     "id": "pillrow",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s05",
+   "lines": [],
+   "sec": 3,
+   "world": "white-ice",
+   "why": "somebody looks closer",
+   "from": [
+    {
+     "film": "r1",
+     "shot": 20
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "microlab",
+     "id": "microlab",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s06",
+   "lines": [],
+   "sec": 3,
+   "world": "indigo",
+   "why": "where it burns",
+   "from": [
+    {
+     "film": "r4",
+     "shot": 27
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "hotmap",
+     "id": "hotmap",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s07",
+   "lines": [],
+   "sec": 3,
+   "world": "space",
+   "why": "help falls from above",
+   "from": [
+    {
+     "film": "r4",
+     "shot": 33
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "parceldrop",
+     "id": "parceldrop",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s08",
+   "lines": [],
+   "sec": 3,
+   "world": "space",
+   "why": "what lies under the skin",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 50
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "planetcut",
+     "id": "planetcut",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s09",
+   "lines": [],
+   "sec": 3,
+   "world": "day-violet",
+   "why": "the fall seen in one eye",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 61
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "eyenear",
+     "id": "eyenear",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s10",
+   "lines": [],
+   "sec": 3,
+   "world": "white-ice",
+   "why": "a cold friendly day",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 13
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "snowday",
+     "id": "snowday",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s11",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "it breaks out",
+   "from": [
+    {
+     "film": "r2",
+     "shot": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "firemount",
+     "id": "firemount",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s12",
+   "lines": [],
+   "sec": 3,
+   "world": "indigo",
+   "why": "two ways of the same length",
+   "from": [
+    {
+     "film": "r4",
+     "shot": 21
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "bonepair",
+     "id": "bonepair",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s13",
+   "lines": [],
+   "sec": 3,
+   "world": "thought-violet",
+   "why": "what is under us",
+   "from": [
+    {
+     "film": "r4",
+     "shot": 21
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "bonedance",
+     "id": "bonedance",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s14",
+   "lines": [],
+   "sec": 3,
+   "world": "data-red",
+   "why": "three beds and no help",
+   "from": [
+    {
+     "film": "r1",
+     "shot": 5
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "redbeds",
+     "id": "redbeds",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s15",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "where ideas are made",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 45
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "workshop",
+     "id": "workshop",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s16",
+   "lines": [],
+   "sec": 3,
+   "world": "indigo",
+   "why": "it fills slowly",
+   "from": [
+    {
+     "film": "r11",
+     "shot": 4
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "raintank",
+     "id": "raintank",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s17",
+   "lines": [],
+   "sec": 3,
+   "world": "lime-page",
+   "why": "here was a sea",
+   "from": [
+    {
+     "film": "r11",
+     "shot": 21
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "drysea",
+     "id": "drysea",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s18",
+   "lines": [],
+   "sec": 3,
+   "world": "gold",
+   "why": "then it blows up",
+   "from": [
+    {
+     "film": "r11",
+     "shot": 11
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "cloudblast",
+     "id": "cloudblast",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s19",
+   "lines": [],
+   "sec": 3,
+   "world": "indigo",
+   "why": "one half sleeps",
+   "from": [
+    {
+     "film": "r10",
+     "shot": 19
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "dolphinhead",
+     "id": "dolphinhead",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s20",
+   "lines": [],
+   "sec": 3,
+   "world": "white-ice",
+   "why": "a full cup",
+   "from": [
+    {
+     "film": "r10",
+     "shot": 5
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "foodcounter",
+     "id": "foodcounter",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s21",
+   "lines": [],
+   "sec": 3,
+   "world": "lime-page",
+   "why": "one river and two sides",
+   "from": [
+    {
+     "film": "r11",
+     "shot": 10
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "twobanks",
+     "id": "twobanks",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s22",
+   "lines": [],
+   "sec": 3,
+   "world": "indigo",
+   "why": "a bad evening",
+   "from": [
+    {
+     "film": "r9",
+     "shot": 16
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "couchnight",
+     "id": "couchnight",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s23",
+   "lines": [],
+   "sec": 3,
+   "world": "indigo",
+   "why": "where all of it goes",
+   "from": [
+    {
+     "film": "r11",
+     "shot": 3
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "pipeworlds",
+     "id": "pipeworlds",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  }
+ ],
+ "start": 0,
+ "w": 1920,
+ "h": 1080,
+ "lang": "en"
+}

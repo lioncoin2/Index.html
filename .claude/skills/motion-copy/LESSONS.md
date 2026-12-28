@@ -144,6 +144,17 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md`; change them there. R
 5. A follow shot of 21 s holds when a bigger part arrives every 2-3 s and the path of the eyes is measured, not guessed.
 6. Arabic writing line: the mark stands after the word by letter width (narrow letters half).
 
+## everyday
+1. A room gets its depth from one thing out of focus very near the lens (curtain, bed end), not from more furniture.
+2. Two worlds in one picture: a white jagged gap parts them, one side dark and full, the other bright and nearly empty.
+3. Glass is three things only: a bright rim, one long light on one side, one short light on the other. The filling does the rest.
+4. A blast is made of round clouds: red-orange behind, orange between, yellow in front, all cut off flat at the ground, and a pale ring runs out below them.
+5. A flat map gets its body from a bright edge on the north side of every coast. Hot places light up one by one, each with a ring.
+6. Medicine always stands as a group of three with different heights, and never in one row.
+7. Snow is drawn on the upper side of every branch as its own shape; it is not a white line.
+8. A skeleton reads by its joints: two small balls side by side at each bone end, ribs behind each other in two shades.
+9. A face very near shows three bands of skin from dark to light towards the light, and a white rim outside.
+
 ## flags
 1. A rule is explained by three cases in one unbroken place: has a flag = amber, 1.5 s; has none = red, 1.1 s; gives its flags away = red, longest (2.9 s). Nobody has to say the rule.
 2. Same beam, same place on the floor, only the colour changes: amber opens in .16 s, red turns the whole room red with it (rim, bits, glow), so the good case stays small and the bad one fills the picture.

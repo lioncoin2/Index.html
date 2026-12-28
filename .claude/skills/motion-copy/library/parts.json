@@ -4934,6 +4934,608 @@
 19
 ]
 ]
+},
+"Medic": {
+"file": "everyday.tsx",
+"what": "doctor with coat and board, or nurse with crossed arms",
+"words": "doctor nurse hospital person woman man",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,dir=1,job=0,mood=1,c",
+"from": [
+[
+"r2",
+34
+]
+]
+},
+"WardBed": {
+"file": "everyday.tsx",
+"what": "sick bed aslant with sleeper, blanket breathes",
+"words": "hospital bed sick patient sleep bedroom",
+"mark": "good",
+"fault": "",
+"props": "id,t,x,y,k=1,c=['#2c8cf0','#7cc8fc','#f0a8fc','#c87cf0','#d83cf8']",
+"from": [
+[
+"r2",
+34
+]
+]
+},
+"CurtainFold": {
+"file": "everyday.tsx",
+"what": "curtain in folds",
+"words": "curtain window room theatre",
+"mark": "good",
+"fault": "",
+"props": "id,t,x=0,w=520,h=740,c=['#5cb8c0','#3c94ac','#7cd0cc'],n=11",
+"from": [
+[
+"r2",
+34
+]
+]
+},
+"SideBox": {
+"file": "everyday.tsx",
+"what": "bed-side box with glass and bottles",
+"words": "table drawer glass water room",
+"mark": "good",
+"fault": "",
+"props": "x,y,k=1",
+"from": [
+[
+"r2",
+34
+]
+]
+},
+"Needle": {
+"file": "everyday.tsx",
+"what": "needle with piston and fluid",
+"words": "syringe needle vaccine injection medicine",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,r=-27,push=0,c=['#2cb4f4','#1c54e0','#fc1cd0']",
+"from": [
+[
+"r4",
+8
+]
+]
+},
+"PillJar": {
+"file": "everyday.tsx",
+"what": "glass jar with pills, capsules or powder, price tag",
+"words": "medicine pill jar glass price",
+"mark": "good",
+"fault": "",
+"props": "id,t,x,y,k=1,form=0,tag=0,c=['#d82cfc','#a80cd8','#f8b8f0','#f08cd8']",
+"from": [
+[
+"r4",
+24
+]
+]
+},
+"PillBottle": {
+"file": "everyday.tsx",
+"what": "ribbed medicine bottle",
+"words": "medicine bottle pill",
+"mark": "good",
+"fault": "",
+"props": "x,y,k=1,c=['#f08c1c','#c85c0c','#5cb8fc','#3c8cf0']",
+"from": [
+[
+"r4",
+20
+]
+]
+},
+"DrugBox": {
+"file": "everyday.tsx",
+"what": "box of medicine aslant",
+"words": "medicine box package",
+"mark": "good",
+"fault": "",
+"props": "x,y,k=1",
+"from": [
+[
+"r4",
+20
+]
+]
+},
+"Microscope": {
+"file": "everyday.tsx",
+"what": "microscope from the side",
+"words": "microscope laboratory science",
+"mark": "good",
+"fault": "",
+"props": "x,y,k=1,c=['#1c8cb4','#0c5c94','#4cb8dc','#3c1c9c']",
+"from": [
+[
+"r1",
+20
+]
+]
+},
+"LabMan": {
+"file": "everyday.tsx",
+"what": "man in a coat bends to an eye-piece",
+"words": "scientist laboratory man person",
+"mark": "good",
+"fault": "flask hand is only a ball",
+"props": "t,x,y,k=1,c=['#e87850','#c8502c','#8c6c2c','#fcfcfc','#d8e4f8']",
+"from": [
+[
+"r1",
+20
+]
+]
+},
+"LensWorld": {
+"file": "everyday.tsx",
+"what": "round window that shows another picture",
+"words": "lens window circle microscope",
+"mark": "good",
+"fault": "",
+"props": "id,x,y,r=250,rim='#ffffff',w=16,children",
+"from": [
+[
+"r1",
+20
+]
+]
+},
+"FlatMap": {
+"file": "everyday.tsx",
+"what": "flat world map with hot places",
+"words": "map world country earth",
+"mark": "good",
+"fault": "small islands missing",
+"props": "id,t,x=640,y=350,s=3.05,hot=[],c=['#5c74f4','#7c14c0','#2ce4f4']",
+"from": [
+[
+"r4",
+27
+]
+]
+},
+"AidParcel": {
+"file": "everyday.tsx",
+"what": "parcel in a parachute, swings",
+"words": "parcel box parachute help delivery",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,plain=false,c=['#f49878','#fcd8a8','#d8644c']",
+"from": [
+[
+"r4",
+33
+],
+[
+"r4",
+28
+]
+]
+},
+"PlanetCut": {
+"file": "everyday.tsx",
+"what": "quarter of a planet in skins with a marked way",
+"words": "planet layer core inside earth",
+"mark": "good",
+"fault": "",
+"props": "id,t,x=1340,y=900,r=1000,c=[['#5ce8c0',1],['#14b0c4',.975],['#0c8ca0',.93],['#140c5c',.9],['#24043c',.86],['#fcac1c',.7],['#f4780c',.66],['#fca82c',.42],['#fcf4",
+"from": [
+[
+"r7",
+50
+],
+[
+"r7",
+76
+],
+[
+"r7",
+86
+]
+]
+},
+"EyeNear": {
+"file": "everyday.tsx",
+"what": "face from the side very near",
+"words": "eye face look person",
+"mark": "good",
+"fault": "",
+"props": "t,x=0,y=0,k=1,c=['#a82c8c','#7c0c84','#fc8cb0','#fcc8cc','#2c0454']",
+"from": [
+[
+"r7",
+61
+],
+[
+"r7",
+62
+]
+]
+},
+"SnowFir": {
+"file": "everyday.tsx",
+"what": "fir tree under snow",
+"words": "snow winter tree forest cold",
+"mark": "good",
+"fault": "",
+"props": "x,y,k=1,c=['#2c7cb0','#1c5c94','#ecf4ff']",
+"from": [
+[
+"r5",
+13
+]
+]
+},
+"CoatFigure": {
+"file": "everyday.tsx",
+"what": "walker in a winter coat, can bend down",
+"words": "person winter coat walk child",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,dir=1,bend=0,c=['#fcb41c','#f0801c','#5c1c9c','#2c2c9c','#e02c4c']",
+"from": [
+[
+"r5",
+13
+]
+]
+},
+"PupJump": {
+"file": "everyday.tsx",
+"what": "small dog jumps and wags",
+"words": "dog pet animal",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,dir=1,c=['#b0344c','#8c1c3c']",
+"from": [
+[
+"r5",
+13
+]
+]
+},
+"FireMount": {
+"file": "everyday.tsx",
+"what": "mountain that throws fire",
+"words": "volcano fire lava mountain eruption",
+"mark": "good",
+"fault": "",
+"props": "id,t,x=640,y=620",
+"from": [
+[
+"r2",
+1
+]
+]
+},
+"BoneMan": {
+"file": "everyday.tsx",
+"what": "skeleton from the front, hangs loose",
+"words": "skeleton bone skull death body",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,c=['#ffffff','#c8c4e8','#241868']",
+"from": [
+[
+"r4",
+21
+]
+]
+},
+"FootBed": {
+"file": "everyday.tsx",
+"what": "bed from the foot end with a drip",
+"words": "hospital bed sick drip patient",
+"mark": "weak",
+"fault": "faces hardly to be seen",
+"props": "t,x,y,k=1,drip=1,lean=0,c=['#b4401c','#8c2c14','#3c3ca8']",
+"from": [
+[
+"r1",
+5
+]
+]
+},
+"SlantLaptop": {
+"file": "everyday.tsx",
+"what": "open laptop aslant, room for a picture",
+"words": "laptop computer screen",
+"mark": "good",
+"fault": "",
+"props": "x,y,k=1,c=['#9c6cec','#6c44c4','#4c2c9c'],children,id",
+"from": [
+[
+"r5",
+45
+]
+]
+},
+"PinSheet": {
+"file": "everyday.tsx",
+"what": "sheet pinned to a wall",
+"words": "paper plan sheet wall note",
+"mark": "good",
+"fault": "",
+"props": "id,t=0,x,y,k=1,r=0,c=['#fcfcf0','#e8c06c','#f0a02c']",
+"from": [
+[
+"r5",
+45
+]
+]
+},
+"GlassTank": {
+"file": "everyday.tsx",
+"what": "big glass tank on pipes, level can change",
+"words": "tank water glass pipe store",
+"mark": "good",
+"fault": "",
+"props": "id,t,x,y,k=1,u=.7,c=['#1cfcfc','#0c98fc','#34b0fc','#6cc8fc']",
+"from": [
+[
+"r11",
+4
+]
+]
+},
+"FaceCloud": {
+"file": "everyday.tsx",
+"what": "cloud with a face that rains, three moods",
+"words": "cloud rain weather face",
+"mark": "good",
+"fault": "",
+"props": "id,t,x,y,k=1,rain=1,mood=1,c=['#8c94ec','#6c70d4','#5c4cc8']",
+"from": [
+[
+"r11",
+4
+],
+[
+"r11",
+13
+],
+[
+"r11",
+2
+]
+]
+},
+"OldBoat": {
+"file": "everyday.tsx",
+"what": "old boat on dry ground",
+"words": "boat ship sea lake",
+"mark": "good",
+"fault": "",
+"props": "x,y,k=1,r=0,c=['#c0483c','#7c141c','#8c2c30','#a83c40']",
+"from": [
+[
+"r11",
+21
+]
+]
+},
+"LowBush": {
+"file": "everyday.tsx",
+"what": "low bush",
+"words": "bush plant grass",
+"mark": "good",
+"fault": "",
+"props": "x,y,k=1,c=['#5c8c0c','#8ca81c']",
+"from": [
+[
+"r11",
+21
+]
+]
+},
+"PuffBlast": {
+"file": "everyday.tsx",
+"what": "blast of round clouds",
+"words": "explosion blast bomb smoke",
+"mark": "good",
+"fault": "",
+"props": "id,t,x=640,y=420,k=1,u=1,c=['#fcf41c','#fcac44','#f07444']",
+"from": [
+[
+"r11",
+11
+]
+]
+},
+"ToyTank": {
+"file": "everyday.tsx",
+"what": "small tank, gun recoils",
+"words": "tank war army weapon",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,dir=1,fire=0,c=['#7c0c74','#5c0454','#a01c90']",
+"from": [
+[
+"r11",
+10
+]
+]
+},
+"ToySoldier": {
+"file": "everyday.tsx",
+"what": "small soldier with a gun",
+"words": "soldier war army person",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,dir=1,c=['#7c0c84','#4c0454','#fc8c7c']",
+"from": [
+[
+"r11",
+10
+]
+]
+},
+"FightJet": {
+"file": "everyday.tsx",
+"what": "fighter plane aside",
+"words": "jet plane war army fly",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,c=['#1c5cf4','#0c34b8','#b08cf4']",
+"from": [
+[
+"r11",
+10
+]
+]
+},
+"DolphinFront": {
+"file": "everyday.tsx",
+"what": "dolphin from the front, brow can open to two brain halves",
+"words": "dolphin whale sea animal brain",
+"mark": "good",
+"fault": "",
+"props": "id,t,x=640,y=390,k=1,open=1,on=[1,0],c=['#94dcec','#5cb4d4','#c8f4fc','#4c94bc']",
+"from": [
+[
+"r10",
+19
+]
+]
+},
+"StrawKid": {
+"file": "everyday.tsx",
+"what": "drinker with cup and straw",
+"words": "person drink cup food child",
+"mark": "good",
+"fault": "second arm missing",
+"props": "id,t,x,y,k=1,c=['#fca07c','#e87c5c','#fce07c','#d880fc','#b04cf8']",
+"from": [
+[
+"r10",
+5
+]
+]
+},
+"StackBun": {
+"file": "everyday.tsx",
+"what": "bun with fillings",
+"words": "burger food eat restaurant",
+"mark": "good",
+"fault": "",
+"props": "x,y,k=1",
+"from": [
+[
+"r10",
+5
+]
+]
+},
+"SoftCouch": {
+"file": "everyday.tsx",
+"what": "couch with arm rests",
+"words": "sofa couch room house furniture",
+"mark": "good",
+"fault": "",
+"props": "x,y,k=1,c=['#1cc49c','#1ce4a4','#14a88c','#1cf8b0']",
+"from": [
+[
+"r9",
+16
+]
+]
+},
+"RoundTable": {
+"file": "everyday.tsx",
+"what": "round table",
+"words": "table room furniture house",
+"mark": "good",
+"fault": "",
+"props": "x,y,k=1,c=['#c89c0c','#e0c42c','#a87c04']",
+"from": [
+[
+"r9",
+16
+]
+]
+},
+"SteamMug": {
+"file": "everyday.tsx",
+"what": "mug with steam",
+"words": "cup coffee tea drink hot",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,c=['#2c2494','#3c3cb8','#1c1468']",
+"from": [
+[
+"r9",
+16
+]
+]
+},
+"SmallWorks": {
+"file": "everyday.tsx",
+"what": "works with chimneys and smoke, for round windows",
+"words": "factory industry smoke pollution",
+"mark": "good",
+"fault": "",
+"props": "id,t",
+"from": [
+[
+"r11",
+3
+]
+]
+},
+"FurrowField": {
+"file": "everyday.tsx",
+"what": "field in furrows, for round windows",
+"words": "field farm agriculture",
+"mark": "good",
+"fault": "",
+"props": "t",
+"from": [
+[
+"r11",
+3
+]
+]
+},
+"NightTown": {
+"file": "everyday.tsx",
+"what": "town at night, for round windows",
+"words": "city town night building",
+"mark": "good",
+"fault": "",
+"props": "id,t",
+"from": [
+[
+"r11",
+3
+]
+]
+},
+"LongRiver": {
+"file": "everyday.tsx",
+"what": "wide river to the horizon",
+"words": "river water valley",
+"mark": "good",
+"fault": "",
+"props": "t,c=['#2cd4fc','#2c7cf4','#1c6c4c','#144c44'],hor=300",
+"from": [
+[
+"r11",
+10
+],
+[
+"r11",
+11
+]
+]
 }
 }
 }

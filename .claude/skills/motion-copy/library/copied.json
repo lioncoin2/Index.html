@@ -958,6 +958,14 @@
    },
    {
     "shots": [
+     50,
+     50
+    ],
+    "scene": "everyday/s08",
+    "weak": "names as dashes"
+   },
+   {
+    "shots": [
      52,
      52
     ],
@@ -979,6 +987,14 @@
     ],
     "scene": "depths/s01",
     "weak": "only the whirl after 2 s; fall into it, second figure and near blurred shapes missing"
+   },
+   {
+    "shots": [
+     61,
+     61
+    ],
+    "scene": "everyday/s09",
+    "weak": ""
    },
    {
     "shots": [
@@ -1114,6 +1130,14 @@
   "r2": [
    {
     "shots": [
+     1,
+     1
+    ],
+    "scene": "everyday/s11",
+    "weak": ""
+   },
+   {
+    "shots": [
      5,
      5
     ],
@@ -1143,9 +1167,25 @@
     ],
     "scene": "living/s11",
     "weak": "beetle missing"
+   },
+   {
+    "shots": [
+     34,
+     34
+    ],
+    "scene": "everyday/s01",
+    "weak": "words left out"
    }
   ],
   "r10": [
+   {
+    "shots": [
+     5,
+     5
+    ],
+    "scene": "everyday/s20",
+    "weak": "upright picture made wide"
+   },
    {
     "shots": [
      6,
@@ -1168,6 +1208,14 @@
      9
     ],
     "scene": "living/s07",
+    "weak": "upright picture made wide"
+   },
+   {
+    "shots": [
+     19,
+     19
+    ],
+    "scene": "everyday/s19",
     "weak": "upright picture made wide"
    }
   ],
@@ -1216,6 +1264,14 @@
    },
    {
     "shots": [
+     13,
+     13
+    ],
+    "scene": "everyday/s10",
+    "weak": "the middle picture alone"
+   },
+   {
+    "shots": [
      15,
      15
     ],
@@ -1261,6 +1317,14 @@
     ],
     "scene": "made/s05",
     "weak": ""
+   },
+   {
+    "shots": [
+     45,
+     45
+    ],
+    "scene": "everyday/s15",
+    "weak": "bird left out"
    },
    {
     "shots": [
@@ -1338,11 +1402,43 @@
   "r11": [
    {
     "shots": [
+     3,
+     3
+    ],
+    "scene": "everyday/s23",
+    "weak": "upright picture made wide"
+   },
+   {
+    "shots": [
+     4,
+     4
+    ],
+    "scene": "everyday/s16",
+    "weak": "upright picture made wide"
+   },
+   {
+    "shots": [
      9,
      9
     ],
     "scene": "systems/s28",
     "weak": "upper and lower half apart"
+   },
+   {
+    "shots": [
+     10,
+     10
+    ],
+    "scene": "everyday/s21",
+    "weak": "upright picture made wide"
+   },
+   {
+    "shots": [
+     11,
+     11
+    ],
+    "scene": "everyday/s18",
+    "weak": "upright picture made wide"
    },
    {
     "shots": [
@@ -1359,9 +1455,25 @@
     ],
     "scene": "systems/s30",
     "weak": ""
+   },
+   {
+    "shots": [
+     21,
+     21
+    ],
+    "scene": "everyday/s17",
+    "weak": "upright picture made wide"
    }
   ],
   "r4": [
+   {
+    "shots": [
+     8,
+     8
+    ],
+    "scene": "everyday/s02",
+    "weak": ""
+   },
    {
     "shots": [
      10,
@@ -1369,6 +1481,74 @@
     ],
     "scene": "systems/s27",
     "weak": ""
+   },
+   {
+    "shots": [
+     20,
+     20
+    ],
+    "scene": "everyday/s04",
+    "weak": "names as dashes"
+   },
+   {
+    "shots": [
+     21,
+     21
+    ],
+    "scene": "everyday/s12",
+    "weak": ""
+   },
+   {
+    "shots": [
+     24,
+     24
+    ],
+    "scene": "everyday/s03",
+    "weak": "names left out"
+   },
+   {
+    "shots": [
+     27,
+     27
+    ],
+    "scene": "everyday/s06",
+    "weak": ""
+   },
+   {
+    "shots": [
+     33,
+     33
+    ],
+    "scene": "everyday/s07",
+    "weak": ""
+   }
+  ],
+  "r1": [
+   {
+    "shots": [
+     5,
+     5
+    ],
+    "scene": "everyday/s14",
+    "weak": "faces weak"
+   },
+   {
+    "shots": [
+     20,
+     20
+    ],
+    "scene": "everyday/s05",
+    "weak": ""
+   }
+  ],
+  "r9": [
+   {
+    "shots": [
+     16,
+     16
+    ],
+    "scene": "everyday/s22",
+    "weak": "upright picture made wide"
    }
   ]
  }
