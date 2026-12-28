@@ -9787,6 +9787,118 @@
 3
 ]
 ]
+},
+"PawTweezer": {
+"file": "paws.tsx",
+"what": "right hand with fine tweezers over a small part",
+"words": "hand fingers hold tool work precise",
+"mark": "good",
+"fault": "fingers near alike",
+"props": "id,t,act,c=['#ffb45c','#f4783c','#c83c34','#8c1438'],tool=['#ffe49c','#f0902c']",
+"from": [
+[
+"r5",
+19
+]
+]
+},
+"PawBlanket": {
+"file": "paws.tsx",
+"what": "two hands gripping the edge of a cloth",
+"words": "hand grip fear hide cover",
+"mark": "good",
+"fault": "simple, only the grip moves",
+"props": "id,t,act,side,c=['#4cd4c4','#1c98a0','#0c6880','#063c5c'],cr",
+"from": [
+[
+"r5",
+63
+]
+]
+},
+"PawMushroom": {
+"file": "paws.tsx",
+"what": "thumb and first finger hold a small stem",
+"words": "hand pinch hold show plant",
+"mark": "good",
+"fault": "little stem to be seen",
+"props": "id,t,part,act,c=['#f0906c','#b4401c','#84241c','#560c24']",
+"from": [
+[
+"r8",
+20
+]
+]
+},
+"PawCheek": {
+"file": "paws.tsx",
+"what": "hand that carries a heavy head at the cheek",
+"words": "hand cheek tired sad rest",
+"mark": "good",
+"fault": "cheek hardly gives way",
+"props": "id,t,act,c=['#8cb8ff','#4c78f0','#2c48c8','#1c1c84']",
+"from": [
+[
+"r9",
+18
+]
+]
+},
+"PawCradle": {
+"file": "paws.tsx",
+"what": "two hands as a bowl of earth or a pot",
+"words": "hands hold give plant gift care",
+"mark": "good",
+"fault": "rear hand mostly hidden",
+"props": "id,t,part,act,c=['#fcf4a0','#f0b83c','#c4883c','#7c5c24']",
+"from": [
+[
+"r5",
+33
+]
+]
+},
+"PawCup": {
+"file": "paws.tsx",
+"what": "fingers round a cup, thumb over the rim",
+"words": "hand cup drink warm",
+"mark": "good",
+"fault": "fingers like rolls (one judge)",
+"props": "id,t,act,c=['#ffc48c','#ff9470','#f0606c','#b82468'],cuff=['#b81c88','#8c0c78']",
+"from": [
+[
+"r8",
+20
+]
+]
+},
+"PawPinched": {
+"file": "paws.tsx",
+"what": "closed hand, pointing finger caught at the tip",
+"words": "hand pain finger bite",
+"mark": "good",
+"fault": "reads a little like a mitten",
+"props": "id,t,act,c=['#e49cff','#b058f0','#7828c8','#440c90']",
+"from": [
+[
+"r7",
+43
+]
+]
+},
+"PawFist": {
+"file": "paws.tsx",
+"what": "clenched fist with forearm",
+"words": "hand fist anger strike",
+"mark": "good",
+"fault": "shoulder not drawn",
+"props": "id,t,act,x=1090,y=726,k=1,c=['#ffa064','#f8603c','#c8243c','#80083c'],sleeve=['#14848c','#083c5c']",
+"from": [
+[
+"r7",
+71
+]
+]
 }
 }
 }

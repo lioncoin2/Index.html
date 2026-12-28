@@ -29,4 +29,5 @@ All timing stands in `act_effort` .. `act_pain` in `things/acting.tsx` (poses at
 - The profile of `facepain` turns only a little: nose and mouth belong to the outline.
 - The outline of the head changes with the chin, not with the turn; in a turn only the parts travel.
 - `facepain` moves faster than the studied faces (202 px/s, they 167 at most).
-- Middle forms 21.5, law C6 allows 20.5; `faceeffort` has 29.
+- Blind exam on movement strips, mean of two judges: drawing 71, movement 66-74 (`HAND.md`). All eight are found each time: one big head and one thing beside it in every picture. In a film change the size and the angle.
+- Six of eight change faster than the studied faces (`tools/pace.py`: 9.8, studied most 4-7).

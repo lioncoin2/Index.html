@@ -80,6 +80,9 @@ The light is an actor too: when the story turns, move it, change its colour (gre
 | whole face in the blink, chin, body; two judges; faults: finger beside the claw, wrist cut off, picture changes twice as much as studied (13 grey levels against 6) | 70, 76 | 60, 63 | 8 of 8, twice |
 | head calmed (`tools/pace.py` 9.7 -> 7.2), contacts hold; two judges; faults: head without weight (3 degrees, studied 13), eyes miss the falling petal, pose held, light inside a closed outline, corner plants | 72, 76 | 60, 60 | 8 of 8, twice |
 | head tilts 8-12 degrees and hardly travels, eyes follow the event, other pose at the end; light as blurred ball and straight wedge over the face; faults: exactly these two in all eight, second half of the shot held, body still | 74, 70 | 70, 78 | 8 of 8, twice |
+| light drawn into each form, ball and wedge gone, second thought at the end; faults: the same pale rim line along every face, too many small marks, shoulders stand | 74, 68 | 72, 60 | 8 of 8, twice |
+
+Mean of the last two rows: drawing 71, movement 70. One judge differs from the next by up to 12 on the same film: only the mean of two counts.
 
 Movement stood at 60-66 for five judges while single faults were repaired, and rose to 70-78 with the tilt of the head and eyes that answer the event. Two judges can ask for the opposite (slower, faster): the measured studied face decides. Any light trick put over all pictures alike (ball, wedge) becomes the new give-away: light is drawn into each form. The studied half comes back with the same few people, two strips carry captions; that helps every judge to sort.
 

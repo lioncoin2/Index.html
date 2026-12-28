@@ -12,7 +12,7 @@ export const play=(t:number,o:{rest?:Pose,beats:Beat[],blink?:number[],drift?:nu
   sx=3.6*k*shake(t,n),sy=2.8*k*shake(t,n+5),bl=blinks(t,o.blink||[]),bR=blinks(t-.008,o.blink||[]);
  const z=o.push??.021,q=Math.max(bl,cl(p.shutL)*.5*(rest.shutL?0:1)),late=soft(t-(h>.5?.03:.12)),bq=Math.max(blinks(t-.03,o.blink||[]),0),mq=blinks(t-.07,o.blink||[]);return {jaw:p.chin-.25*mq+.08*life(t,n+12),turn:p.turn+D[0]*u*.006+.05*life(t,n),nod:p.nod+D[1]*u*.006+.05*life(t,n+3),tilt:p.tilt+D[2]*u+.5*life(t,n+7),sq:p.sq+b*.0007-.012*bq,
   lag:cl(.55*(was.tilt-p.tilt)+.09*(was.headx-p.headx)+2.2*(was.turn-p.turn),-7,7)+.5*life(t-.15,n+7),
-  move:[p.headx+D[0]*u+sx,p.heady+D[1]*u+b+sy],body:[p.bodyx+.55*late.headx+D[0]*u*.3+sx*.4,p.bodyy+.5*late.heady+b*.6+sy*.3,p.bodyr+.3*late.tilt],
+  move:[p.headx+D[0]*u+sx,p.heady+D[1]*u+b+sy],body:[p.bodyx+.9*late.headx+4*late.turn+D[0]*u*.3+sx*.4,p.bodyy+.5*late.heady+b*.6+sy*.3,p.bodyr+.42*late.tilt],
   look:[p.lookx+.025*life(t,n+2,2),p.looky+.02*life(t,n+4,2)],openL:p.lidL,openR:p.lidR,shutL:Math.max(cl(p.shutL),bl),shutR:Math.max(cl(p.shutR),bR),
   browL:[p.browLx+sx*.3,p.browLy+15*bq+sy*.5+2*life(t,n+8),p.browLr],browR:[p.browRx-sx*.3,p.browRy+15*bq-sy*.4+2*life(t,n+9),p.browRr],
   mouth:p.mouth*(1-.22*mq)+.04*life(t,n+13,1.4),off:{mouth:[p.mouthx+sx*.3+3*life(t,n+14),p.mouthy-7*mq],cheeks:[0,-14*p.cheek-10*Math.max(bq,q*.6)]},hand:[p.handx+h*(late.headx+D[0]*u)+sx*.5,p.handy+h*(late.heady+D[1]*u)+b*.7,p.handr+.6*life(t,n+15)],thing:[p.thingx,p.thingy,p.thingr],paw:{x:0,y:0,r:0,grip:p.grip+.06*life(t,n+11,2)},near:[-D[0]*u*.8,-D[1]*u*.5,0],far:[D[0]*u*.25,0,0],cam:1+(z>0?0:-3*z)+z*t,camFar:1-(z>0?z*.4*t:-z*.4*(3-t)),camNear:1+(z>0?z*.5*t:-z*.5*(3-t)),p,b,x:{} as any}};
@@ -47,8 +47,8 @@ export const act_wonder=(t:number)=>{const g=ease(t,.3,.85),A=play(t,{seed:5,hol
 const fly=(t:number)=>[190+70*S(t*2.3)+34*S(t*5.1+1),216+62*S(t*3.4+1)+22*S(t*7.7)];
 /** follows it with eyes, then head; has enough: the fist */
 export const act_anger=(t:number)=>{const [ax,ay]=fly(t),[ex,ey]=fly(t-.06),[hx,hy]=fly(t-.2),A=play(t,{seed:6,rest:{handy:380,handr:20,heady:-22,browLy:-16,browLr:-7,browRy:-24,browRr:6,lidL:1.08,lidR:1.1,chin:.2},drift:[-6,-4,-.3],breath:4,rate:3.2,push:.012,blink:[1.28],tense:t=>.2+.35*ease(t,.4,.7)+.6*ease(t,1.35,.3),beats:[
-  [.45,{browLy:4,browLr:0,browRy:-16,mouth:.3}],[.95,{browLy:14,browLr:2,browRy:8,browRr:-3,mouth:.55,cheek:.4,lidL:.92,lidR:.95}],[.9,{bodyy:-26,bodyr:-2.4}],[1.0,{handy:-60,handr:-6,grip:.6},2.2],
-  [1.36,{lidL:.72,lidR:.8,browLy:24,browLr:6,browRy:11,browRr:-4,mouth:1,nod:.45,turn:-.25,heady:-12,headx:-14,tilt:-4,sq:.965,chin:-.8,cheek:1,bodyx:-8}],[1.72,{handy:-110,handr:-14,bodyy:-30}],[1.98,{handy:70,handr:14,grip:1,bodyy:10,heady:14,headx:-22,tilt:-9,turn:-.45},.6],[2.3,{lidL:1.1,lidR:1.12,browLy:-8,browLr:-6,browRy:-22,browRr:5,mouth:.35,cheek:0,chin:.5}]]});
+  [.45,{browLy:4,browLr:0,browRy:-16,mouth:.3}],[.95,{browLy:14,browLr:2,browRy:8,browRr:-3,mouth:.55,cheek:.4,lidL:.92,lidR:.95}],[.9,{bodyy:-26,bodyr:-2.4}],[.8,{handy:-70,handr:-6,grip:.6},1.9],
+  [1.36,{lidL:.72,lidR:.8,browLy:24,browLr:6,browRy:11,browRr:-4,mouth:1,nod:.45,turn:-.25,heady:-12,headx:-14,tilt:-4,sq:.965,chin:-.8,cheek:1,bodyx:-8}],[1.7,{handy:-130,handr:12,handx:20,bodyy:-30}],[2.0,{handy:150,handx:10,handr:-8,grip:1,bodyy:10,heady:14,headx:-22,tilt:-9,turn:-.45},.6],[2.3,{lidL:1.1,lidR:1.12,browLy:-8,browLr:-6,browRy:-22,browRr:5,mouth:.35,cheek:0,chin:.5}]]});
  A.turn+=(hx-190)*.0042;A.nod+=(hy-216)*.0036;A.tilt+=(hx-190)*.016;A.look=[-.62+(ex-190)*.0036,-.42+(ey-216)*.0032];
  A.thing=[ax,ay,-8+10*S(t*5)+(ax-hx)*.12];A.x={wing:t*40,nostril:cl(.5+.5*S(t*5.4))*(.4+.6*cl(A.mouth))};return A};
 /** breathes it in, holds, sinks with a smile; one eye looks whether there is more */
