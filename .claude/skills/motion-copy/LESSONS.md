@@ -170,6 +170,15 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md`; change them there. R
 7. A person on or behind a thing: the whole head stays free. Our cloud hid half the face and the scene lost its feeling.
 8. Loss told as the end of a game round (golden sign, "round 2 of about 400") is light and true at once.
 
+## nature
+1. Real footage gives the movement and nothing of the style. A drawing made after the footage alone looked like a chart; the colour worlds, the planes and the three tones had to come from the studied films.
+2. The first drawing of the wing was a circle with sticks: a wing beating towards the viewer is a FAN that opens, passes edge-on and hangs down; the feathers fold together at the wrist.
+3. Jets with equal heights look like a hedge. Unequal height (a power of 1.5 on the chance) makes a blast.
+4. A measured size is part of the movement: the lava came out narrow and high at first, measured it is a wall wider than high.
+5. A threshold that gives clean curves can follow the wrong thing (a post instead of the bird, the bush instead of the wing). Look at the outline on six frames before one number is believed.
+6. Slow motion has to be written beside the number, or a beat of .7 s is copied as if it were real time.
+7. Our drawing measured again with the same tool: blast follows the filmed height at .81-.83 of its size at seven moments (made smaller on purpose), pulsar beat .30 s, jellyfish 1.37 s. That proves the drawing obeys the curve, not that it looks like the learned style; no stranger has judged it yet.
+
 ## prize
 1. The same table twice is the proof: first the honest list, then the same rows with a burning boat on top. Second time the rows are already half in at the cut, nobody has to read them again.
 2. Show the cheat from above and at rest: one still camera for 12 s, honest boats every 2 s, one boat that leaves the course, eats, hits, burns and goes round again. The loop is the explanation.

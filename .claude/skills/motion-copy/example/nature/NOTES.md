@@ -1,5 +1,6 @@
 # Nature: ten movements of things that are not people
 Drawings are our own in the learned style; every movement is measured on open footage (`library/nature.json`). No line of speech, no story: a movement test, `exam:true`.
+Learned while drawing it:
 1. Real footage gives the movement and nothing of the style. A drawing made after the footage alone looked like a chart; the colour worlds, the planes and the three tones had to come from the studied films.
 2. The first drawing of the wing was a circle with sticks: a wing beating towards the viewer is a FAN that opens, passes edge-on and hangs down; the feathers fold together at the wrist.
 3. Jets with equal heights look like a hedge. Unequal height (a power of 1.5 on the chance) makes a blast.
