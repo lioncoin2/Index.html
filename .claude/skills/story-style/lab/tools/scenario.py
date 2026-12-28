@@ -1,0 +1,106 @@
+#!/usr/bin/env python3
+"""scenario.py: the scenario of a film as a file, src/scenario/ID.json.
+  new ID "Title: this or that?" [--pattern opening|repeat|regrow|shield|cleanup]   empty script sheet with a running stage of that pattern
+  check ID          every rule of IDEAS.md and STORY.md that a machine can test; exit 1 if one is broken
+  show ID           the scenario as a table to read or to show
+  cues ID           the sound list cues/ID.json, made from what happens on the stage plus the lines in "sound"
+Patterns and all acts: SCENARIO.md."""
+import json, os, re, sys, copy
+H = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); path = lambda i: f'{H}/src/scenario/{i}.json'; load = lambda i: json.load(open(path(i)))
+CLOCK = [(0, 2.7), (2.7, 4.6), (4.6, 6.4), (6.4, 9), (9, 12.6), (12.6, 16.6), (16.6, 21.5), (21.5, 24)]
+JOB = ['both ways are already running', 'the act seen from inside', 'what the act leaves behind', 'the threat arrives in both panels', 'THE TURN, then the body answers', 'worst moment / finished and calm', 'the mark of the inside, seen from outside', 'back to second 0']
+flat = lambda v: v if isinstance(v, list) else []
+
+
+def times(a):  # seconds at which an act of the stage does something
+    k = 3 if a['do'] == 'tool' else 2; out = set()
+    if 't' in a: out |= {a['t'][0], a['t'][1]}
+    if 't' in a and a['do'] in ('germs', 'balls', 'flakes', 'cells'): out |= {a['t'][0] + 1.5 * j for j in range(int((a['t'][1] - a['t'][0]) / 1.5) + 1)}  # a swarm keeps arriving
+    for n, v in a.items():
+        if n in ('t', 'at', 'to', 'from', 'r', 'via', 'die', 'leave') or not isinstance(v, list): continue
+        if n == 'cuts': out |= set(v); continue
+        if n == 'path' and a['do'] == 'flow': continue
+        s = len([1 for _ in v]) and (k if n == 'path' else 2); key = [v[i:i + s] for i in range(0, len(v), s)]; out |= {q[0] for i, q in enumerate(key) if i and q[1:] != key[i - 1][1:]}
+    return out
+
+
+def new(i, title, pattern):
+    if os.path.exists(path(i)): sys.exit(f'{path(i)} exists')
+    src = load({'opening': 'blister'}.get(pattern, 'p_' + pattern)); s = copy.deepcopy(src); s.update(title=title, pattern=pattern)
+    for k in ('goal', 'change', 'place', 'threat', 'because', 'hero', 'proof', 'tip', 'not_for', 'friend', 'caption'): s[k] = 'TODO'
+    s['verdict'] = 'TODO better way | most get it wrong | each has its price'; s['number'] = dict(what='TODO', bad='TODO', good='TODO'); s['turn'] = dict(t=9.2, what='TODO'); s['sources'] = [dict(id=1, claim='TODO', url='TODO')]; s['sound'] = []
+    s['chain'] = [dict(t=list(c), link=f'TODO because ... ({j})', bad='TODO', good='TODO', camera='TODO', sound='TODO', **({'source': 0} if 1 <= n <= 5 else {})) for n, (c, j) in enumerate(zip(CLOCK, JOB))]
+    json.dump(s, open(path(i), 'w'), indent=1, ensure_ascii=False); open(f'{H}/src/{i}.js', 'w').write(f"import {{ play }} from './play.js'; export default await play('{i}');\n")
+    print(f'written: src/scenario/{i}.json (fill every TODO; the stage is a running example of the pattern "{pattern}": change its places, tools and times) and src/{i}.js')
+
+
+def check(i):
+    s = load(i); bad = []; e = bad.append; txt = json.dumps({k: v for k, v in s.items() if k != 'stage'}, ensure_ascii=False)
+    if 'TODO' in txt: e(f'{txt.count("TODO")} fields are still TODO')
+    if len(s['title'].split()) > 10: e('title: more than 10 words')
+    if not re.search(r'\?|؟', s['title']): e('title: not a question')
+    c = s['chain']
+    if [tuple(q['t'])[0] for q in c][0] != 0 or c[-1]['t'][1] != 24 or any(a['t'][1] != b['t'][0] for a, b in zip(c, c[1:])): e('chain: the seconds must run from 0 to 24 without a gap')
+    inn = [q for q in c if q['t'][0] >= 2.6 and q['t'][1] <= 16.7]
+    if not 5 <= len(inn) <= 7: e(f'chain: {len(inn)} links inside, needed 5 to 7')
+    ids = {q['id'] for q in s['sources']}
+    for q in inn:
+        if 'because' not in q['link'].lower() and 'لأن' not in q['link']: e(f'link {q["t"]}: no "because", the cause is missing')
+        if q.get('source') not in ids: e(f'link {q["t"]}: no source')
+    for q in c:
+        if q['bad'].strip() == q['good'].strip(): e(f'link {q["t"]}: both panels show the same')
+    if len({re.sub(r'^www\.', '', q['url'].split('/')[2]) for q in s['sources'] if '//' in q['url']}) < 2: e('sources: two independent places are needed')
+    if not 8 <= s['turn']['t'] <= 10.5: e('turn: must lie between second 8 and 10.5')
+    n = len(re.sub(r'#\w+', '', s['caption']).split())
+    if not 55 <= n <= 110: e(f'caption: {n} words without hashtags, wanted 60 to 100')
+    if re.search(r'\b(will|always|never|guaranteed)\b', re.sub(r'friend who always|always has', '', s['caption'])): e('caption: "will", "always" or "never": say can, often, sometimes')
+    if len(re.findall(r'#\w+', s['caption'])) != 5: e('caption: five hashtags')
+    st = s.get('stage')
+    if st:
+        for side, lim in (('bad', 2.0), ('good', 3.2)):
+            t = sorted(x for a in flat(st['inside'].get('both')) + flat(st['inside'].get(side)) for x in times(a) if 2.7 <= x <= 16.6); t = [2.7] + t + [16.6]; gap = [(a, b) for a, b in zip(t, t[1:]) if b - a > lim]
+            if gap: e(f'stage, {side} panel: nothing new between ' + ', '.join(f'{a} and {b}' for a, b in gap) + f' (limit {lim} s)')
+        if not any(abs(x - s['turn']['t']) < .4 for a in st['inside']['bad'] for x in times(a)): e(f'stage: nothing happens at the turn, second {s["turn"]["t"]}')
+        for side in ('bad', 'good'):
+            for a in flat(st['outside'].get(side)) + flat(st['outside'].get('both')):
+                for m, v in a.items():
+                    if m in ('k', 'h') and isinstance(v, list) and a['do'] not in ('plaster',) and max(v[0::2]) <= 0 and abs(v[-1] - 0) > 1e-6 and a['do'] in ('blob',) : e(f'outside, {side}: a {a["do"]} of the result is still there at second 0')
+    print('\n'.join('BROKEN  ' + b for b in bad) or f'{i}: all rules kept ({len(c)} links, {len(s["sources"])} sources, caption {n} words)'); return 1 if bad else 0
+
+
+def show(i):
+    s = load(i); print(f'# {s["title"]}\n\nCause: {s["because"]}\nThe one number: {s["number"]["what"]}: above {s["number"]["bad"]}, below {s["number"]["good"]}\nHero: {s["hero"]} | Threat for both: {s["threat"]} | Turn: second {s["turn"]["t"]}, {s["turn"]["what"]}\nProof: {s["proof"]}\n\n| second | cause | above, red | below, blue | camera | sound |\n|---|---|---|---|---|---|')
+    for q in s['chain']: print(f'| {q["t"][0]} to {q["t"][1]} | {q["link"]} | {q["bad"]} | {q["good"]} | {q["camera"]} | {q["sound"]} |')
+    print(f'\nCaption:\n{s["caption"]}\n\nSources:'); [print(f'{q["id"]}. {q["claim"]}: {q["url"]}') for q in s['sources']]
+
+
+def cues(i):
+    s = load(i); st = s['stage']; out = [['whoosh', 2.55, .45], ['boom', 2.7, .6], ['whoosh', 16.45, .45], ['boom', 16.6, .5], ['riser', 22.3, .3, {'d': 1.6}]]; add = lambda n, t, v, **o: out.append([n, round(t % 24, 2), v] + ([o] if o else []))
+    TOOL = {'needle': ('pop', .4), 'swab': ('squish', .4), 'tweezers': ('pluck', .5), 'scissors': ('snip', .5), 'razor': ('scrape', .35), 'finger': ('squish', .4)}; used = []
+    for place in ('outside', 'inside'):
+        for side in ('bad', 'good', 'both'):
+            g = .75 if side == 'good' else 1
+            for a in flat(st[place].get(side)):
+                d = a['do']; ts = sorted(times(a)); k = (a.get('t') or ts or [0, 0]); f = lambda t: t
+                if d == 'tool':
+                    p = a['path']; w = 4 if place == 'outside' else 3; stop = [p[j:j + w] for j in range(0, len(p), w)]; m = min(range(len(stop)), key=lambda j: stop[j][2]) if len(stop) > 2 else 0; n, v = TOOL[a['kind']]; add(n, stop[m][0], v * g, **({'d': round(max(.4, stop[-2][0] - stop[m][0]), 2)} if n == 'scrape' else {})); add('whoosh', stop[0][0], .2 * g, d=.4)
+                elif d == 'germs': add('germs', a['t'][0], .55 * g, d=round(a['t'][1] - a['t'][0] + 1, 1), rate=min(15, max(4, a.get('n', 40) // 5)))
+                elif d == 'cells': add('cells', a['t'][0], .45 * g, d=round(a['t'][1] - a['t'][0] + 1.5, 1))
+                elif d in ('balls', 'drops'): n = 5 if d == 'balls' else 4; [add('drip', a['t'][0] + (a['t'][1] - a['t'][0]) * j / n, .25 * g) for j in range(n)]
+                elif d == 'flakes': add('crackle', a['t'][0], .25 * g, d=round(a['t'][1] - a['t'][0] + .6, 1), rate=22)
+                elif d in ('sheet', 'plaster') and ts: up = a.get('up'); add('thud', up[-1 - (len(up) > 4 and place == 'inside')*4 - 1] if isinstance(up, list) and len(up) >= 6 else ts[min(1, len(ts) - 1)], .25 * g)
+                elif d in ('blob', 'plug') and place == 'inside' and ts: add('squish', ts[0], .35 * g, d=.6)
+                elif d == 'hole': [add('squish', t, .4 * g, d=.45) for t in ts[:1]]
+                elif d == 'hair': [add('snip', t, .45 * g) for t in a.get('cuts', [])]; isinstance(a.get('lift'), list) and add('pluck', ts[-1] - .3, .45 * g)
+                elif d == 'layer' and ts: add('sizzle', ts[0], .15 * g, d=3)
+    T = s['turn']['t']; add('thud', T, .65); add('riser', T - 1.4, .22, d=1.3); base = json.load(open(f'{H}/cues/ear.json'))
+    q = {k: base[k] for k in ('eq', 'dur', 'dip', 'tune', 'pulse', 'beat', 'swell') if k in base}; last = max([x for a in st['inside']['bad'] for x in times(a) if x < 16] or [14]); first = round(T + .8, 2)
+    q.update(key=s.get('key', 0), cues=sorted(out + s.get('sound', []), key=lambda c: c[1]), beats=[first, round(first + .8 * int(min(4.8, last - first) / .8), 2), 1.0], hold=[[T - 1.35, T - .05, 110, .5, 196], [17.1, 18.4, 123, .5, 98], [18.3, 19.3, 98, .6], [19.2, 20.1, 103.83, .42], [21.85, 22.6, 147, .4, 175], [22.6, 24.1, 103.83, .45]], tiles=base['tiles'])
+    json.dump(q, open(f'{H}/cues/{i}.json', 'w')); print(f'cues/{i}.json: {len(q["cues"])} sounds, drum from {q["beats"][0]} to {q["beats"][1]}')
+
+
+if __name__ == '__main__':
+    a = sys.argv[1:]
+    if len(a) < 2: sys.exit(__doc__)
+    if a[0] == 'new': new(a[1], a[2], a[a.index('--pattern') + 1] if '--pattern' in a else 'opening')
+    else: sys.exit({'check': check, 'show': show, 'cues': cues}[a[0]](a[1]))

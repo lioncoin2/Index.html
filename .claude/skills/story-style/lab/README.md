@@ -4,7 +4,14 @@ three.js scenes rendered frame by frame in headless Chromium. No generation cred
 
 **Set up once:** node, Playwright with Chromium, ffmpeg, python3 with numpy. Then in this folder: `npm i three@0.170.0 @fontsource/poppins` (both open source; not stored here).
 
-## Make a film
+## Make a film from a scenario file
+```bash
+python3 tools/scenario.py new ID "A or B?" --pattern opening   # or repeat, regrow, shield, cleanup; see ../SCENARIO.md
+python3 tools/scenario.py check ID                      # the rules; show ID prints the table; cues ID writes the sound list
+tools/make.sh ID OUT rough                               # 16 stills on one sheet, about 45 s
+tools/make.sh ID OUT film                                # all pictures, sound, loop and flicker check
+```
+## Make a film by hand
 ```bash
 node --check src/ID.js                                   # copy to .mjs first if node complains about import
 tools/shots.sh ID sheet.png 0.5,2.2,4,7,10,14,18,23      # quick look, PW=300 tile width, WORKERS=3
@@ -54,6 +61,8 @@ One unit is 100 px of the panel at z = 0. The panel is 720 x 637, so x runs from
 | `src/footmesh.js`, `src/foot.js` | real right foot (CC0), smoothed, with nails, folds, veins, joints; `Nail` with any free edge; `slice` |
 | `tools/bodypart.py` | cuts another body part out of the same CC0 body |
 | `src/tools.js`, `src/face.js`, `src/nose.js` | scissors, tweezers, finger with nail, nose seen from below |
+| `src/play.js` | plays `src/scenario/ID.json` as a film: all acts for inside and outside, table in `../SCENARIO.md` section 5 |
+| `src/body.js`, `src/body/` | `Body`: hand, arm, head, back, leg, foot (CC0 meshes) with a spot that can swell, redden, open |
 | `src/start.js` | a small running film to copy for each new topic |
 | `src/v7.js` | `voro Steam Rain Splash` |
 | `src/ear.js` | ear, swab, dropper, canal with eardrum and small bones, oil, sound rings |

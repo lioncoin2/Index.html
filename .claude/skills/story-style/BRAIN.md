@@ -23,7 +23,7 @@ Two acts share one scene (outside), one act is the hidden place.
 
 Rules measured in the references: both panels do comparable things at the same second; something new at least every 2 s in the bad panel; the good panel is calmer, but never frozen; the camera only creeps (it also turns slowly round the inside scene, from about 7 degrees on one side to 3 on the other; zoom 1 to 1.2 over the act) and swings slowly outside.
 
-**Start from a running film, not from an empty file:** `cp lab/src/start.js lab/src/ID.js`. It already has both places, the clock, the loop, the tool that comes and goes, growth, white cells and redness. Replace in this order: outside object, tool, hero inside, what grows.
+**Start from a running film, not from an empty file.** First choice: a scenario file (`SCENARIO.md`), which plays without drawing code; a place that needs hand work is then replaced alone. Second choice, for a place the acts cannot show: `cp lab/src/start.js lab/src/ID.js`. It already has both places, the clock, the loop, the tool that comes and goes, growth, white cells and redness. Replace in this order: outside object, tool, hero inside, what grows.
 
 ## 4 Design
 - **One hero shape per panel**, in the middle, at 35 to 55 percent of the panel height. Everything else is quieter.
@@ -46,6 +46,7 @@ Rules measured in the references: both panels do comparable things at the same s
 | foot, toes, nails | `Foot`, `Nail`, `footRest` of `foot.js`: a real mesh, `warp` for living change, `red` for inflammation | nail |
 | body part cut open lengthwise with its true outline | `slice(x, z0, n)` of `foot.js` gives the outline; `Cut` in `nail.js` paints skin, fat, bone; the mesh itself is cut by a clipping plane | nail |
 | body part cut open across (finger, toe, limb, vessel, tooth) | `lab/src/nailcut.js`: everything polar, one `rest(a)` for the outline, `surf(a)` for living change, `Face` paints skin, fat, bone; `Plate` for a nail | nailcut |
+| hand, arm, head, back, leg, foot from outside | `Body` in `body.js`: turns the chosen skin point to the camera, bends and colours the skin round it | blister |
 | other known body parts | `tools/bodypart.py` cuts them out of a CC0 human body | foot |
 | hand | `finger().userData.place(tip, along, nail)`, two fingers | v5, ear |
 | water, steam, rain, splash | exports of `v7.js` | v7 |
@@ -72,6 +73,7 @@ Two tones shape every film of the family: after the second cut a low tone falls 
 Copy the `eq` line of `cues/ear.json` (the middle balance of four references) into a new cue file; the mixer makes the stereo width itself. Then balance every second against the family: three rounds of `sound.py` and `tiles.py OURS.mp4 cues/ID.json REF1.mp4 REF2.mp4 ...`. Without references, copy `tiles` from `cues/ear.json`. Check with `lab/tools/tone.py`.
 
 ## 8 Check, in this order
+0. `python3 tools/scenario.py check ID`, then `tools/make.sh ID OUT rough` and the blind viewer.
 1. `tools/shots.sh ID sheet.png 0.5,2.2,4,7,10,14,18,23` after each change. Look, list the three worst faults, fix them, repeat until none stands out.
 2. Full render, then `scripts/loop_check.py` and `scripts/blink_check.py`.
 3. A fresh judge (`agents/style-judge.md`). Never your own verdict.

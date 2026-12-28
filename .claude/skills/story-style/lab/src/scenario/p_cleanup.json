@@ -1,0 +1,37 @@
+{
+  "title": "pattern cleanup (structure only, choose your own topic)",
+  "pattern": "cleanup",
+  "turn": {"t": 9.2, "what": ""},
+  "stage": {
+    "inside": {
+      "y0": 0.6,
+      "focus": [0, -0.6],
+      "hairs": [],
+      "bad": [
+        {"do": "balls", "color": "dirt", "n": 16, "size": 2, "from": [0, -0.8], "spread": 3, "to": [0, -0.9], "r": [3, 0.9], "t": [2.7, 3.2], "travel": 0.4},
+        {"do": "balls", "color": "dirt", "n": 90, "size": 2.2, "from": [0, -0.8], "spread": 3, "to": [0, -0.8], "r": [2.9, 1.0], "t": [4, 15], "travel": 1.6},
+        {"do": "blob", "color": "dirt", "x": 0, "y": -0.8, "r": [1.2, 0.8, 0.5], "k": [9.2, 0, 10, 0.6, 14, 1]},
+        {"do": "red", "y": -0.8, "r": 2.6, "k": [8, 0, 14, 0.9]}
+      ],
+      "good": [
+        {"do": "balls", "color": "dirt", "n": 40, "size": 2, "from": [0, -0.8], "spread": 3, "to": [0, -0.9], "r": [3, 0.9], "t": [2.7, 3.2], "travel": 0.4, "die": [6, 12]},
+        {"do": "balls", "color": "water", "n": 50, "size": 0.9, "from": [-4.4, -0.4], "spread": 0.2, "to": [4.6, -0.4], "r": [0.6, 0.15], "t": [4.0, 13], "travel": 3, "arc": 0.25, "seed": 2},
+        {"do": "balls", "color": "water", "n": 50, "size": 0.9, "from": [-4.4, -0.8], "spread": 0.2, "to": [4.6, -0.8], "r": [0.6, 0.15], "t": [4.4, 13], "travel": 3, "arc": 0.25, "seed": 3},
+        {"do": "balls", "color": "water", "n": 50, "size": 0.9, "from": [-4.4, -1.2000000000000002], "spread": 0.2, "to": [4.6, -1.2000000000000002], "r": [0.6, 0.15], "t": [4.8, 13], "travel": 3, "arc": 0.25, "seed": 4}
+      ]
+    },
+    "outside": {
+      "part": "arm",
+      "at": [0, 1, 4],
+      "dir": [0.3, 0.2, 1],
+      "scale": 1.1,
+      "near": 3.2,
+      "camera": {"zoom": [-7.4, 1.0, -3, 0.9, 0, 0.95, 2.7, 1.2]},
+      "both": [],
+      "bad": [
+        {"do": "red", "r": 1, "k": [-7.4, 0.5, -2.9, 0.5, -2, 0]}
+      ],
+      "good": []
+    }
+  }
+}

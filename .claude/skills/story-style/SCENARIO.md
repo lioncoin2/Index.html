@@ -1,0 +1,167 @@
+# Scenario: how the script of such a film comes about, and how it runs by itself
+
+`IDEAS.md` finds the idea, `STORY.md` holds the camera rules and the gates. This file holds the scenario itself: how the seven references are written, second by second, the six patterns behind them, and the file format that turns a written scenario straight into a film.
+
+## 1 The whole way, with the command for each step
+Work in `lab/`. ID is a short name such as `blister`.
+| step | what | command | done when |
+|---|---|---|---|
+| 1 | idea: one habit, two ways, one number | `IDEAS.md` sections 2 and 3 | card has 14 of 18 or more |
+| 2 | facts: two independent sources per drawn claim | web | links stand in the scenario |
+| 3 | pattern: which of the six (section 3) | | the cause fits in one sentence |
+| 4 | scenario file | `python3 tools/scenario.py new ID "A or B?" --pattern opening` | every TODO is filled |
+| 5 | stage: places, tools, times in the same file | section 5 | |
+| 6 | rules | `python3 tools/scenario.py check ID` | "all rules kept" |
+| 7 | rough film on one sheet, about 45 s | `tools/make.sh ID OUT rough` | own eye finds no wrong step |
+| 8 | stranger | `agents/blind-viewer.md` with that sheet only | tells the same story back |
+| 9 | drawing: replace what looks cheap by hand | section 6 | |
+| 10 | film, sound, loop and flicker | `tools/make.sh ID OUT film` | loops, 2 jumps (the cuts), -14.1 LUFS |
+| 11 | judge | `agents/style-judge.md` | no FAIL |
+| 12 | learn | `LESSONS.md`, new acts into `src/play.js` | |
+Change the scenario file, never the film by hand, until step 8 is passed. A change of time or place costs one line and 45 seconds there; after step 9 it costs an hour.
+
+## 2 The seven references as scripts (read from one frame per second)
+Bad panel | good panel. The letters name the job of the row: **H** hook, **A** act inside, **O** what the act leaves, **T** threat, **X** turn, **B** body answers, **P** proof, **L** loop.
+
+**Nose hair: pluck or cut** (opening)
+| s | bad | good |
+|---|---|---|
+| 0-2.5 H | tweezers hold one hair and pull it out, root on it | scissors cut the same hair, a piece falls |
+| 3-4.8 A | skin lifts like a tent round the hair, hair leaves with its white root | scissors cut one hair after another, stumps stay |
+| 5-6.5 O | an empty channel fills with blood, a red lid on top | three stumps, nothing else |
+| 6.7-9 T | germs fall in and fill the channel from the bottom | the same germs land on the stumps and hang there |
+| 9.3-11 X | the channel bursts sideways, the skin rises | nothing changes |
+| 11-16.6 B | white cells come along the vessel and close in, blood turns yellow | germs still outside |
+| 17-21.5 P | one side of the nose is a red ball with a yellow point | same nose as before |
+| 21.5-24 L | the ball shrinks, tweezers return | scissors return |
+
+**Pimple: squeeze or patch** (opening)
+| s | bad | good |
+|---|---|---|
+| 0-2.5 H | two fingers squeeze, content jumps out | a finger lays a round patch on it |
+| 3-5.5 A | two nails press from both sides, the lid grows and flies off | patch lies on it like a tent |
+| 5.5-6.5 X early | the sac tears **below**, content goes sideways into the tissue | white cells arrive already |
+| 6.5-10 T | germs spread through both clouds | cells sit on the sac and eat |
+| 9.5-16.6 B | second wave of cells, still fighting at the end | sac shrinks to nothing by 13, the patch lies flat, then goes |
+| 17-21.5 P | open sore, then a pit that stays | clean skin |
+| 22-24 L | the pit closes, the pimple returns, fingers return | patch returns |
+
+**Shaving: dry or with foam** (regrow)
+| s | bad | good |
+|---|---|---|
+| 0-2.5 H | razor on dry skin, red spots | razor through white foam |
+| 3-4.5 A | blade passes, hair is cut below the surface | foam is taken off, hair is cut above |
+| 5-7.5 O | a sharp point under the skin grows and comes out | blunt stump grows |
+| 7.5-9.5 X | it bends over and stabs back in | grows straight |
+| 10-13 B | cells come in two groups, one per hair | longer, straight |
+| 13-16.6 | yellow heads | done |
+| 17-21.5 P | neck with ten red bumps, curled hairs visible in them | clean neck |
+
+**Grey hair: pull or cut** (repeat, three rounds)
+| s | bad | good |
+|---|---|---|
+| 3-4.5 | pulled | cut |
+| 5-7.5 | grows back, a little thinner; pulled again at 7.6 | grows back the same; cut again at 7.5 |
+| 8.5-11 X | blood, thinner still, third pull | third cut |
+| 11-13 B | inflamed, cells arrive | grows |
+| 13-16.6 | scar threads fill the place, cells leave | the hair stands as on day one |
+| 17-21.5 P | bald pink spot | one grey hair |
+
+**Shower: hot or cold** (shield, each has its price)
+| s | hot | cold |
+|---|---|---|
+| 0-2.5 H | steam, red back, camera goes from the whole man to the neck | goose bumps, blue tiles |
+| 3-7 A | rain falls, the vessels swell | vessels go thin, the small muscle pulls the hair upright |
+| 7-10 O | the oil layer melts off in yellow drops and floats away | oil layer gets thicker |
+| 10-13 X | water balls escape through the bare surface | water balls gather under the layer |
+| 13-16.6 B | surface turns to dry plates, cracks run down | calm |
+| 17-21.5 P | red back with dry patches | pale back |
+
+**Sleep: by day or by night** (cleanup, no cut into the body; one push into an opened head)
+| s | day | night |
+|---|---|---|
+| 0-3 H | bed, sun, light falls on the eyes | bed, moon |
+| 3-7 A | camera goes into the head; dark lumps on the brain | same lumps |
+| 7-11 X | lumps grow and join | blue streams wash over the brain, lumps vanish |
+| 11-15.8 | covered | clean |
+| 15.8-21.9 P | grey tired face, half closed lids | rosy awake face |
+
+**Mower: full price or clearance** (ledger, an advert)
+| s | bad | good |
+|---|---|---|
+| 0-3 H | the machine, the price, a pile of money with its number | same machine, lower price |
+| 3-7.5 A | notes fly off, the counter runs down to 1 | a phone finds the lower price |
+| 9-11 O | nothing left to do | small part of the pile is paid |
+| 12-16 X | sold to the neighbour for the **same** price, notes come back | same |
+| 17-21.5 P | big sign: loss | big sign: profit |
+
+**What all seven share, seen in these tables**
+1. Second 0 is already in the middle of the act. No title, no approach.
+2. At each second both panels do the **same kind** of thing; only the outcome differs.
+3. The act is shown twice: from outside (H) and again from inside (A). The second time it explains the first.
+4. The act leaves one **thing** (hole, point, gap, bare surface). Everything bad later uses this thing.
+5. The threat visits both panels.
+6. The helpers always come late, from below, in groups, and never win inside the 24 s.
+7. The proof is one look: a stranger needs one second to see it.
+8. The good panel ends early (about second 13) and then rests. The rest is the message.
+
+## 3 The six patterns
+Choose by asking: what does the wrong way **leave behind**?
+| pattern | it leaves | sentence | running stage | fits for example |
+|---|---|---|---|---|
+| **opening** | a hole or tear | because it opens X, Y gets in | `blister` | pulling, squeezing, piercing, scratching |
+| **repeat** | a weaker thing each time | because it is done again and again, X gets less each round | `p_repeat` | pulling, bleaching, rubbing |
+| **regrow** | a wrong shape | because it is cut like this, it grows into the wrong place | `p_regrow` | shaving, nails, pruning |
+| **shield** | a missing layer | because the layer goes, what was held inside gets out | `p_shield` | hot water, strong soap, cleaning pans |
+| **cleanup** | rubbish that stays | because nobody clears it away, it piles up | `p_cleanup` | sleep, flossing, filters, drains |
+| **ledger** | a number | because it costs X now, less is left later | draw by hand from `src/v3.js` | money, power, water, time |
+Look at a pattern: `tools/make.sh p_repeat OUT rough` (add `FORCE=1`: a pattern has no text, so the rules complain). They show structure only; the topic must be your own.
+
+## 4 Writing it: eight rows, always the same
+`scenario.py new` writes these rows with their seconds. Fill them **in this order**, not from top to bottom:
+1. **Proof** (16.6-21.5). What does one look show at the end? Above and below.
+2. **Turn** (about 9.2). The one quick moment after which it cannot go back.
+3. **The thing left behind** (4.6-6.4). What does the turn need to exist?
+4. **Act** inside and outside (2.7-4.6 and 0-2.7). Which touch makes this thing? The same touch in both places, the same tool, the same direction.
+5. **Threat** (6.4-9). Who uses the thing? The same visitor in the good panel, and what stops it there.
+6. **Body answers** (9-16.6). What grows, what comes to help, what gathers.
+7. **Loop** (21.5-24). What must shrink, close or return so that second 24 is second 0?
+8. Read it from the top as "because ... therefore ...". Each row must be the reason for the next one. Then write the caption from it; if the caption needs a fact that no row shows, the row is missing.
+Two tests before drawing: cover the lower panel, is the upper story whole? Cover the clock and put the rows in a wrong order, does somebody notice?
+
+## 5 The stage: acts that play by themselves
+In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both`, `bad`, `good`: lists of acts. Any value may be a number or keys `[second, value, second, value, ...]`. Inside: x -3.6 to 3.6, y -3.2 to 3.2, skin at `y0` (0.1 to 0.6), vessels at -2.3, seconds 2.7 to 16.6. Outside: the chosen spot of the body is 0,0, z goes out of the skin, seconds run from -7.4 (= 16.6) over 0 to 2.7; a result starts at -7.4 and must be gone by -2.
+| inside | values |
+|---|---|
+| `swell` | x, w, **h** |
+| `red` | x, y, r, **k** 0 to 1.2 |
+| `tint` | x, y, r, ry, color, **k** |
+| `hole` | x, w, depth, **open** 0 to 1, color |
+| `pocket` | room under the skin: x, w, **h**, **fill** 1 to 0, **mend** 0 to 1 (2 = healed and gone), color |
+| `hair` | x, lean, **len** above the skin, **lift**, **curl** 0 to 1, side, **tip** (.1 = sharp), cuts [seconds], color `white`, thick, root, sleeve |
+| `plug` | blood in a root channel: x, **k**, **wide**, **tan** 0 to 1 |
+| `germs` `balls` `flakes` | n, from, spread, to, r [x, y], t [first, last], travel, via [x, y] (through an opening), on `"skin"`, die [first, last], keep (share that stays), arc, color, size, seed |
+| `cells` | n, to, r [in, out], sy, t, side (-1 left, 1 right), leave [first, last] |
+| `blob` | x, y, r [x, y, z], **k**, color, on |
+| `sheet` `layer` | plaster, gel, foam, oil on the skin: x, w, **th**, **up**, **dx**, color, opacity, gloss |
+| `flow` | path [[x, y], ...], w, **k** 0 to 1, color |
+| `fibres` | scar: x, w, y0, y1, **k** |
+| `tool` | kind needle, swab, tweezers, scissors, razor, finger; path [second, x, y, ...]; **deg**, **open**, on `"skin"` |
+
+| outside | values |
+|---|---|
+| place | `part` foot, hand, arm, head, back, leg (real shapes, CC0); `at` + `dir`: the skin point nearest to `at` seen from `dir`; `scale`; `camera` {**zoom**, **az**, **elev**, look} |
+| `bump` `dome` | x, y, w, **h** (dome: a full blister) |
+| `red` `paint` | x, y, r, **k**, color |
+| `blob` `drops` | x, y, r, **k** / n, t, color |
+| `plaster` | w, h, deg, t [on, off], **up**, **dx**, **dy** |
+| `tool` | path [second, x, y, z, ...], **deg**, **tilt** |
+Bold values may have keys. Colours by name: germ pus water clear blood wax oil flake new dirt sugar plaster gel steel, or `#rrggbb`. `inside.focus` [x, y] is where the camera goes at the turn.
+Sounds come from the acts by themselves (`scenario.py cues`: needle pops, germs tick, drops drip, drum after the turn). Add or change one with `"sound": [["squish", 4.8, 0.4]]`; names in `tools/sound.py`.
+**Missing act?** Add it to `IN` or `OUTS` in `src/play.js` (five to ten lines, a pure function of the second) and to this table. Each film leaves the box richer.
+
+## 6 From rough to finished
+The player gives shape, place and time of everything. What the judge calls cheap is drawn by hand, one place at a time: `await play('ID', { inside: side => mine(side) })` keeps the other place running. Take shapes from the finished scenes (`BRAIN.md` section 5). Body parts that carry the story from outside (nose, ear, mouth) always need this step; skin cut open usually does not.
+
+## 7 A filled example
+`python3 tools/scenario.py show blister` prints a complete one: "Blister: pop it or cover it?", pattern opening, 8 rows, 3 sources, caption, 39 sounds. It went from empty file to rough film without one line of drawing code.

@@ -15,6 +15,7 @@ Each follows ONE hero object through a chain. Each link is a change of shape tha
 Three things follow. **(a)** the damage enters through something the wrong act made (point, hole, tear, bare layer). **(b)** The good panel gets the same attack (same growth, same germs, same water) and it finds no way in. **(c)** The outside result carries the mark of the inside (curled hairs, scar pit, bald spot).
 
 ## 2 The script sheet
+Write it into the scenario file (`SCENARIO.md` section 4 gives the order, `tools/scenario.py check` tests points 1 to 4 and 6).
 The difference card and the caption of `IDEAS.md` come first. The hero object below is the thing that carries **the one number**; every shot must show that number in both panels.
 1. **One sentence of cause:** "Because X, Y; therefore Z." If it needs a second sentence, the idea is too big for 24 s.
 2. **Hero object:** what the camera follows from second 0 to 16. It must be visible in every scene, outside too.

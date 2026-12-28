@@ -363,3 +363,9 @@ Round-14 marks: sleep 7, nose hair 8, buying 8.5, white hair 8, pimple 7.5, shav
 | tree crowns look like cut paper | flat leaves, too many, light | thick lumps with flat faces, half the number, a crown with gaps where the sky shows |
 | a line pattern on cloth looks like corduroy | one direction only | two crossed waves and a third slanted one, about 4 percent of contrast; nearly nothing on white cloth in full light |
 | helpers do not know where they come from | cells came in at the edge of the picture | they leave the vessel in groups of four, one behind the other |
+
+## Scenario files (2026-12-28)
+- The user asked that the whole method stands ready: how the scenario comes about, how the film is made, everything by script. Answer: `SCENARIO.md`, `lab/tools/scenario.py`, `lab/tools/make.sh`, `lab/src/play.js`. First film made this way: `blister`, from empty file to rough sheet without drawing code.
+- Rough film first, stranger second, drawing last. A blind viewer read the first rough sheet of `blister` correctly (heel 90 of 100, right cause, one guess) before any detail was drawn. The first toenail film had no such step and failed.
+- What the stranger named was cheap to cure in the file: liquid with the colour of pus is read as pus (each liquid its own colour: blue water or blister liquid, yellow pus); drops that rise must also fall; a stiff copy of the bump in the air is not a plaster (flat in the air, bent only when it touches); a ball stuck in a wound looks like popcorn (paint the wound, raise it a little); germs on a plaster leave with it, they do not vanish; no hairs on heel or palm.
+- `scenario.py check` found two holes of two to three seconds in which nothing new happened. The eye had passed over them.
