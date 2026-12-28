@@ -371,3 +371,18 @@ Round-14 marks: sleep 7, nose hair 8, buying 8.5, white hair 8, pimple 7.5, shav
 - `scenario.py check` found two holes of two to three seconds in which nothing new happened. The eye had passed over them.
 - Sources: the pages of `blister` were opened only after the film existed. One of three did not say what was noted (the roof as bandage was meant for a drained blister), and nothing yet supported that the body takes the liquid back, which the film draws. Two more pages closed the gap. Open each page before the stage is written.
 - Money stories run from a file too now (`p_ledger`). The mower film was taken apart into numbers, signs and one thing in the yard; the same pictures as before came out (compared at four moments), then a coffee ledger from other numbers in one go. Making a finished film into a file with values is the cheapest way to a new pattern. First fault: the thing stood in front of the last sign, so it leaves before.
+
+## Round 16 (corrections after two new judges on round 15)
+Round-15 marks: sleep 7.5, nose hair 8, buying 8.5, white hair 8, pimple 7.5, shaving 8, shower 7, ear (own topic) 8.5, blister (own topic, from a file) 7.
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| the camera pumps: it slows down and speeds up at every key | `keys` eases in and out of each key | `glide(t, t0,v0, ...)` (`kit.js`) for every camera: one smooth line through all keys, still only at the ends of a rise. `keys` stays for things that really stop. Measure with `tools/camtrack.py` |
+| the music sounds thin or stops for a moment | one layer (chords, high notes) drops out for half a second to three seconds, while loudness and tone balance of the whole film fit | `tools/holes.py REF NEW CUES`: lists the holes and writes `fill`; `sound.py` raises only the holes, with held chords and small bells of its own. 190 holes in seven films became 2 |
+| what lies on a swollen place is buried | the path was taken from the healthy surface | move the path by the same formula as the swelling |
+| a trickle made of balls looks like a corn cob | balls in a row | one tube with uneven thickness that grows (`setDrawRange`), and one bead at its end |
+| foam reads as grey cloth with a hard lower slab | upper and lower part have two very different tones, strong speckle | one woolly white mass: upper part only 5 to 25 percent darker, a soft border at the sides, three or four large diagonal folds, few hairs in it |
+| the hairline curves the wrong way | several bends added up after single corrections | measure where the line crosses the left edge, the middle and the right edge of the picture, then set one bend |
+| a nail looks painted on | same normals as the finger | crisp rounded base, clean half-moon, thin cuticle (`finger({ crisp: 1 })`) |
+| pus comes out as a cloud | all balls at once | first a narrow column, then large balls beside the neck, then piles |
+| a bump under a plaster pokes through it | the height was read at the resting place of the plaster | read the height at the moved place, at the same second |

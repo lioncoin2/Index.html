@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """holes.py REF NEW: seconds and layers in which the new sound is much weaker than the reference (a layer that drops out is heard as a hole). Half-second steps, dB against full scale.
-  holes.py REF NEW CUES.json : also writes "fill" into the cues: how loud three layers have to be at least; sound.py then fills holes with its own held chords (its own notes, never those of the reference)."""
+  holes.py REF NEW CUES.json : also writes "fill" into the cues: how loud four layers have to be at least; sound.py then fills holes with its own held chords (its own notes, never those of the reference)."""
 import json, subprocess, sys, numpy as np
 B = [(30, 100), (100, 300), (300, 1000), (1000, 2400), (2400, 6000)]
 def lev(p):
@@ -11,5 +11,5 @@ if __name__ == '__main__':
     for j, (a, b) in enumerate(B):
         h = [(k / 2, r[j, k], n[j, k]) for k in range(48) if r[j, k] > -48 and n[j, k] < r[j, k] - 8]; tot += len(h); print(f'{a}-{b} Hz: ' + (' '.join(f'{t:g}s {x:.0f}/{y:.0f}' for t, x, y in h) or 'no holes'))
     if len(sys.argv) > 3:
-        c = json.load(open(sys.argv[3])); e = lambda q: 10 * np.log10((10 ** (q / 10)).sum(0).mean()); c['fill'] = [[round(float(x - e(r)), 1) if x > -48 else -80 for x in r[j]] for j in (0, 2, 3)]; json.dump(c, open(sys.argv[3], 'w'))
+        c = json.load(open(sys.argv[3])); e = lambda q: 10 * np.log10((10 ** (q / 10)).sum(0).mean()); c['fill'] = [[round(float(x - e(r)), 1) if x > -48 else -80 for x in r[j]] for j in (0, 2, 3, 4)]; json.dump(c, open(sys.argv[3], 'w'))
     print('holes', tot, ' mean distance', np.abs(np.clip(r, -55, 0) - np.clip(n, -55, 0)).mean().round(1), 'dB')

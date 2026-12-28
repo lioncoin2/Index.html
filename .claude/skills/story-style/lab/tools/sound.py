@@ -108,7 +108,7 @@ def bed(dur=24., bpm=75, key=0, tune=1., pulse=1., beat=.003):  # beat: detuning
 
 
 CHORDS = [(55.0, (0, 3, 7)), (65.41, (0, 4, 7)), (43.65, (0, 4, 7)), (41.2, (0, 4, 7)), (55.0, (0, 3, 7)), (73.42, (0, 3, 7)), (43.65, (0, 4, 7)), (73.42, (0, 3, 7)), (41.2, (0, 4, 7)), (41.2, (0, 4, 10))]  # the same as in bed()
-def fill(y, F, key=0, dur=24.):  # F: from holes.py, how loud three layers are at least, dB against the whole film, every half second. Where the film is weaker, a soft held chord of the bed comes up
+def fill(y, F, key=0, dur=24.):  # F: from holes.py, how loud three or four layers are at least, dB against the whole film, every half second. Where the film is weaker, a soft held chord of the bed comes up
     n = len(y); f = np.fft.rfftfreq(n, 1 / SR); X = np.fft.rfft(y); t = tt(dur)[:n]; k = 2 ** (key / 12); rms = np.sqrt((y ** 2).mean()); h = n // 48; T = (np.arange(-1, 49) + .5) * .5
     for (lo, hi), G in zip(((30, 100), (300, 1000), (1000, 2400)), F):
         now = np.sqrt((np.fft.irfft(X * ((f >= lo) & (f < hi)), n)[:h * 48].reshape(48, h) ** 2).mean(1)); want = rms * 10 ** (np.array(G) / 20); a = np.sqrt(np.maximum(want ** 2 - now ** 2, 0)) * (now < want * .8); a = np.interp(t, T, np.concatenate([a[-1:], a, a[:1]])); v = np.zeros(n)
@@ -118,6 +118,12 @@ def fill(y, F, key=0, dur=24.):  # F: from holes.py, how loud three layers are a
             notes = [min((r * k * m for m in (1, 1.5, 2)), key=lambda q: abs(q - 80))] if lo == 30 else [q for q in (r * k * 2 ** (s / 12 + o) for s in tri for o in range(7)) if lo * 1.1 < q < min(hi * .8, 1700)][:5]
             v[s0] += w[s0] * sum(np.sin(2 * np.pi * q * (1 + d) * t[s0] + j * 2.1) * (1 if lo == 30 else 1 + .3 * np.sin(2 * np.pi * (.4 + .13 * j) * t[s0] + j)) for j, q in enumerate(notes) for d in ((0,) if lo == 30 else (-.0012, .0012))) / np.sqrt(max(1, len(notes)) * (1 if lo == 30 else 2) / 2)
         y = y + a * v
+    if len(F) > 3:  # the fourth layer, 2.4 to 6 kHz: small regular bells (4.5 a second, notes of the chord that is sounding), only as loud as they have to be
+        lo, hi = 2400, 6000; now = np.sqrt((np.fft.irfft(np.fft.rfft(y) * ((f >= lo) & (f < hi)), n)[:h * 48].reshape(48, h) ** 2).mean(1)); want = rms * 10 ** (np.array(F[3]) / 20); a = np.sqrt(np.maximum(want ** 2 - now ** 2, 0)) * (now < want * .7); a = np.interp(t, T, np.concatenate([a[-1:], a, a[:1]])); v = np.zeros(2 * n); r0 = np.random.RandomState(12)
+        for j in range(int(dur * 4.5)):
+            r, tri = CHORDS[int(j / 4.5 / 2.4) % 10]; q = [z for z in (r * k * 2 ** (s / 12 + o) for s in tri for o in range(4, 8)) if 2450 < z < 4600]
+            if q: u = tt(.5); add(v, np.sin(2 * np.pi * q[r0.randint(len(q))] * u) * np.exp(-u * 11) * np.minimum(u / .006, 1) * (.8 + .4 * r0.rand()), j / 4.5)
+        v[:n] += v[n:]; v = v[:n]; y = y + a * v / np.sqrt((v ** 2).mean())
     return y
 
 
