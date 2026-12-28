@@ -136,7 +136,7 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | `swell` | **x**, w, **h** (h minus = dent, for a finger that presses) |
 | `red` | x, y, r, **k** 0 to 1.2 |
 | `tint` | x, y, r, ry, color, **k**; or wave [seconds between two rings, how far, thickness]: rings that run out from x, y (cold, heat); or front (keys: the height down to which the colour has sunk) with press (0 to 1, light on its lower edge): calmer than rings, use it for cold |
-| `chill` | lit round pearls of cold that sink into the flesh: n, w (half width), front (keys: how deep they get, same as in `tint`), **k**, per (seconds for one way down), color |
+| `chill` | small ice cubes that sink into the flesh: n, w (half width), front (keys: how deep they get, same as in `tint`), **k**, per (seconds for one way down), color |
 | `hole` | x, w, depth, **open** 0 to 1, color |
 | `pocket` | room under the skin: x, w, **h**, **fill** 1 to 0, **mend** 0 to 1 (new skin creeps from both edges to the middle; 2 = healed and gone), color |
 | `hair` | x, lean, **len** above the skin, **lift**, **curl** 0 to 1, side, **tip** (.1 = sharp), cuts [seconds], color `white`, thick, root, sleeve |
@@ -144,7 +144,7 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | `cap` | flat yellow drop of pus on top of an opening: x, r [half width, half height], y above the rim, lean, **k**, crust 1 = dark, rough scab instead of pus; dry 0 to 1 = the crust closes from the rim inwards |
 | `germs` `balls` `flakes` | n, from, spread, to, r [x, y], t [first, last], travel, via [x, y] (through an opening), on `"skin"` or on `"sheet"` (they lie on the plaster and leave with it), flat (.4 = pressed flat), die [first, last], keep (share that stays), arc, color, size, seed; germs also **under** [from, to, half width] (hidden while a cloth lies on them) |
 | `jet` | liquid that shoots out of an opening, falls at once and lies flat and wet on the skin: x, y (over the skin), t [first, last], up (speed), g, out (half width of the landing), n, color, small (.5 = half as big drops). For every liquid that leaves a wound: balls that float are read as bubbles |
-| `cells` | n, to, r [in, out], sy, t, side (-1 left, 1 right), leave [first, last]; clump 5 = they come in groups of five |
+| `cells` | n, to, r [in, out], sy, t, side (-1 left, 1 right), leave [first, last]; clump 5 = they come in groups of five; stream [x0, x1] = born on the vessel at a point that runs from x0 to x1, climbing as a chain (as in the references), mix |
 | `blob` | x, y, r [x, y, z], **k**, color, on, lump (.4 = uneven lump, not a smooth ball) |
 | `sheet` `layer` | plaster, gel, foam, oil on the skin: x, w, **th**, **up**, **dx**, color, opacity, gloss, hold (1 = lifted at its edges by fingers: sags in the middle) |
 | `flow` | path [[x, y], ...], w, **k** 0 to 1, color |
@@ -172,6 +172,7 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | `tool` kind `nail` | one finger from the side; face = how far the nail turns to the viewer (.75 edge, 2.2 broad), flip = the same finger from the other side |
 | `outside` gloss | 0 to 1: wet shine of the skin (.5 for a close view, .7 burns out); may be a key list |
 | `scratch` welt | half width of the red paint round a line (.035 narrow, .06 soft) |
+| `crumbs` | dry skin that flies up behind nails: runs [[t0, t1, x0, y0, x1, y1], …], n (per run), spread, color |
 | `tool` | path [second, x, y, z, ...], **deg**, **tilt**, scale; `hold` 2.2 puts two fingers on it at that distance from the tip, `grip` where the coloured handle of the needle begins |
 | `relief` (beside `part`) | bones, tendons, creases the plain body lacks: [{x, y, wx, wy, deg, h}], h minus = groove, `lines` n = fine creases. `wall` false: no shadow on the background. `sky` .8 = soft light from all sides, less = stronger forms. `nails` with `face: 'y'` for a nail that looks upwards (x and y are then x and z) |
 **Ledger films** have no inside and outside. Their stage is one part, `ledger` (yard with a pile of notes, a counter, two signs, one thing; `p_ledger.json` is a full example, the numbers at the top of `src/v3.js` are the mower film):
