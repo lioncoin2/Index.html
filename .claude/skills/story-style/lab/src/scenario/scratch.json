@@ -102,7 +102,7 @@
     24
    ],
    "link": "back to the start",
-   "bad": "the sore is gone, a mosquito stings the arm, the bite swells, the fingers return",
+   "bad": "the sore heals to a dark mark with thin lines, a mosquito stings the arm, the bite swells, the fingers return",
    "good": "a mosquito stings the arm, the bite swells, the cold pack returns",
    "camera": "arrives at the first picture",
    "sound": "hush, rising tone"
@@ -1069,14 +1069,21 @@
    "rings": 4,
    "crop": 6.4,
    "wall": false,
-   "gloss": 0.5,
+   "gloss": [
+    -7.4,
+    0.22,
+    -4.8,
+    0.26,
+    -3.4,
+    0.5
+   ],
    "light": [
     4.2,
     5.4,
     5.4
    ],
    "key": 3.3,
-   "soft": 0.7,
+   "soft": 0.95,
    "sky": 0.72,
    "camera": {
     "zoom": [
@@ -1195,10 +1202,10 @@
     },
     {
      "do": "mosquito",
-     "x": -0.17,
-     "y": 0.05,
+     "x": -0.155,
+     "y": 0.045,
      "deg": -14,
-     "size": 0.95,
+     "size": 0.85,
      "t": [
       -3.8,
       -3.0,
@@ -1210,7 +1217,7 @@
    "bad": [
     {
      "do": "fuzz",
-     "n": 1300,
+     "n": 1900,
      "deg": 184,
      "len": 0.1,
      "color": "#a57a5a",
@@ -1424,9 +1431,9 @@
       -2.5,
       0,
       -1.0,
-      0.55,
+      0.7,
       2.4,
-      0.8
+      0.95
      ]
     },
     {
@@ -2037,6 +2044,126 @@
      ]
     },
     {
+     "do": "bump",
+     "w": 0.13,
+     "h": [
+      -5.0,
+      0,
+      -4.4,
+      -0.045,
+      -3.1,
+      -0.045,
+      -2.3,
+      0
+     ]
+    },
+    {
+     "do": "bump",
+     "w": 0.3,
+     "h": [
+      -5.0,
+      0,
+      -4.4,
+      0.05,
+      -3.2,
+      0.04,
+      -2.4,
+      0
+     ]
+    },
+    {
+     "do": "red",
+     "r": 0.5,
+     "k": [
+      -5.0,
+      0,
+      -4.3,
+      0.42,
+      -3.1,
+      0.36,
+      -2.2,
+      0
+     ]
+    },
+    {
+     "do": "red",
+     "x": 0.01,
+     "y": 0.02,
+     "r": 0.16,
+     "k": [
+      -5.0,
+      0,
+      -4.3,
+      0.55,
+      -3.1,
+      0.45,
+      -2.2,
+      0
+     ]
+    },
+    {
+     "do": "scratch",
+     "lines": [
+      [
+       -0.12,
+       -0.2,
+       0.09,
+       0.17
+      ]
+     ],
+     "k": [
+      -9,
+      1
+     ],
+     "fade": [
+      -5.0,
+      0,
+      -4.4,
+      0.9,
+      -3.1,
+      0.8,
+      -2.3,
+      0
+     ],
+     "w": 0.05,
+     "raw": "#a8483c",
+     "opacity": 0.75
+    },
+    {
+     "do": "scratch",
+     "lines": [
+      [
+       -0.784,
+       0.04,
+       -0.343,
+       0.746
+      ],
+      [
+       0.329,
+       -0.729,
+       0.789,
+       0.007
+      ]
+     ],
+     "k": [
+      -9,
+      1
+     ],
+     "fade": [
+      -5.0,
+      0,
+      -4.4,
+      0.55,
+      -3.1,
+      0.45,
+      -2.3,
+      0
+     ],
+     "w": 0.018,
+     "raw": "#c25a4c",
+     "opacity": 0.8
+    },
+    {
      "do": "tool",
      "kind": "claw",
      "path": [
@@ -2129,7 +2256,7 @@
    "good": [
     {
      "do": "fuzz",
-     "n": 1300,
+     "n": 1900,
      "deg": 184,
      "len": 0.1,
      "color": "#a57a5a",
@@ -2202,9 +2329,9 @@
       -2.5,
       0.0,
       -1.0,
-      0.55,
+      0.7,
       2.4,
-      0.5
+      0.55
      ]
     },
     {

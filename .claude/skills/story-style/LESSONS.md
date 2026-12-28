@@ -707,3 +707,16 @@ Twenty-first against the twentieth version, same way of judging: 7.5 against 7.0
 | skin dull | clearcoat rough | `outside` option `gloss` .5: a wide wet light as in v5 (.7 burns out at the edge of the arm) |
 | hairs like commas | thick, bent, standing up | a third thinner, flat on the skin, more of them, more uneven |
 | whoosh at the cuts too bright | up to 2.6 kHz | up to 1.5 kHz |
+
+Twenty-second against the twenty-first version, same way of judging: 8.2 against 7.6, 85 percent sure (mosquito, soft red, germs in pieces, fingers). Twenty-third version:
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| the sore vanishes in .7 s, both arms are equal again, the warning is wiped out | everything fades to 0 at the same time | big red and pus go first, a small dark mark, a dent and thin lines stay until the mosquito stands on them; a mark never as `paint` (round sticker) but as `red` plus one short `scratch` |
+| feet of the mosquito beside their shadows | it stood at the height of the skin under its middle, but an arm falls away to both sides | it sits at the mean height of the skin under its left and right feet |
+| end pieces of the fingers too short, rings at the joints | joint at 3.1 half widths; two pieces of the same thickness swell where they meet | joint at 3.5, second at 6.9; both pieces .06 thinner at the joint, so the swelling only fills it up |
+| white glare beside the sore | one shine for all shots | `gloss` may be a key list: .22 on the sore, .5 on healthy skin |
+| bite dull in the shadow of the hand | side light too weak | `soft` .95, red of the bite .7 to .95 |
+| hairs stamped on | same thickness, same density | thickness .55 to 1.3, wider spread of direction, thick and thin places by noise |
+| whoosh at the cuts still bright | 1.5 kHz | `hi` 700 for the two at the cuts |
+| 16 bright peaks, references 10 to 14 | 16 notes | 14 notes, .42 s apart |
