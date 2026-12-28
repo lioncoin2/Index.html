@@ -425,3 +425,12 @@ Round-17 marks: sleep 7, nose hair 7.5, buying 9, white hair 8.5, pimple 8, shav
 | pus as a star or a stone | strong lumps on a ball | a flat pool (`lump` .1), pale yellow, painted wound under it with a raised rim |
 
 **How to compare a part:** cut the same window out of both at the same second, side by side, scaled up. Move parts by the pixels that are missing (pixels divided by pixels per unit). Four looks were enough for a nose that nine rounds of marks had not mended.
+
+More from the same round, found by cutting a 400-pixel window out of both films:
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| fat cells look printed | lines drawn into the bump too, cells without grain | soft brown lines only in the colour; the relief is the same tissue grain that the pink part has |
+| pink tissue looks flat next to the original | bump too weak under a coloured map | `bumpScale` 3.4 in the cut |
+| hair in the cut is a smooth rubber tube | grooves only along the hair, 14 sides | short uneven grain, 24 sides, a small sharp highlight on the bulb |
+| rumble below 76 Hz that nobody asked for, 15 to 30 dB over the original | the limiter and the moving levels make new low tones out of clean ones | `tools/trim.py REF NEW CUES --low`; the mixer makes these cuts last, after the limiter |

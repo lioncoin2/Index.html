@@ -185,7 +185,9 @@ def build(c):
     X = np.fft.rfft(y); f = np.fft.rfftfreq(n, 1 / SR) + 1e-6; low = np.fft.irfft(X / (1 + (f / 97) ** 30), n); y = y - low * (1 - on)
     for a1, z1, hz, v, *hz2 in c.get('hold', []):  # one held low note [from, to, Hz, loudness against the whole film, end Hz if it glides]: the references keep one note under the quiet half and across the loop
         for w in ((0, dur) if z1 > dur else (0,)): y = y + v * 2 ** .5 * np.sqrt((y ** 2).mean()) * np.sin(2 * np.pi * np.cumsum(hz * ((hz2[0] if hz2 else hz) / hz) ** np.clip((t + w - a1) / (z1 - a1), 0, 1)) / SR) * np.clip((t + w - a1) / .12, 0, 1) * np.clip((z1 - t - w) / .25, 0, 1)
-    for a1, z1, lo, hi, db, *_ in c.get('last', []): y = y + np.clip((t - a1) / .16 + .5, 0, 1) * np.clip((z1 - t) / .16 + .5, 0, 1) * (10 ** (db / 20) - 1) * band(y, lo, hi, .12)  # like bands, after the tiles
+    for a1, z1, lo, hi, db, *k in c.get('last', []):
+        if k == ['low']: continue  # done after the limiter
+        y = y + np.clip((t - a1) / .16 + .5, 0, 1) * np.clip((z1 - t) / .16 + .5, 0, 1) * (10 ** (db / 20) - 1) * band(y, lo, hi, .12)  # like bands, after the tiles
     k = c.get('even', .45)  # quiet moments come up, loud ones go down a little: the references breathe over 8 to 10 dB only
     s = np.cumsum(np.concatenate([[0], y[-4410:], y, y[:4410]]) ** 2); e = np.sqrt((s[8820:8820 + n] - s[:n]) / 8820) + 1e-4; q = (e / np.median(e)) ** -k; y = y * np.clip(q, .5, 2) * np.where((t > a) & (t < z), np.minimum(1, 1 / q), 1)
     rd = c.get('ride')  # one dB value per second, from tiles.py: the last hand on the fader, so loud and quiet seconds lie where they do in the reference
@@ -196,11 +198,22 @@ def build(c):
     return wide(y, c.get('width', -3.))
 
 
+def rumble(y, c):
+    """the cuts below 76 Hz (trim.py --low) come last: the limiter and the moving levels make new rumble out of clean tones"""
+    t = np.arange(len(y)) / SR
+    for lo, hi in {(q[2], q[3]) for q in c.get('last', []) if q[-1] == 'low'}:
+        g = np.zeros(int(len(y) / SR) + 2)
+        for a, z, l, h, db, *_ in (q for q in c['last'] if q[-1] == 'low' and q[2] == lo): g[int(a):int(z)] = db
+        w = 10 ** (np.interp(t, np.arange(len(g)) + .5, g) / 20) - 1
+        y = y + np.stack([band(y[:, j], lo, hi, .06) * w for j in range(2)], 1)
+    return y
+
+
 if __name__ == '__main__':
-    film, cues, out = sys.argv[1:4]; x = build(json.load(open(cues))); target = -14.1
+    film, cues, out = sys.argv[1:4]; C = json.load(open(cues)); x = build(C); target = -14.1
     tmp = tempfile.mkdtemp(); w = os.path.join(tmp, 'a.wav'); gain = 1.
     for _ in range(4):
-        y = limit(np.tanh(x * gain * 1.1) / 1.1 * .86); pcm = (np.clip(y, -1, 1) * 32767).astype('<i2').tobytes()
+        y = limit(np.tanh(x * gain * 1.1) / 1.1 * .86); y = rumble(y, C); pcm = (np.clip(y, -1, 1) * 32767).astype('<i2').tobytes()
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 's16le', '-ar', str(SR), '-ac', '2', '-i', '-', w], input=pcm, check=True)
         L, pk = lufs(w); gain *= 10 ** ((target - L) / 20)
         if abs(target - L) < .15: break
