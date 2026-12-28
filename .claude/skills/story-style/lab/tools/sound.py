@@ -13,7 +13,7 @@ def noise(d): return rs.randn(int(d * SR)).astype(np.float64)
 def band(x, lo, hi, soft=.25):
     """band-pass with soft edges (in the frequency domain)"""
     X = np.fft.rfft(x); f = np.fft.rfftfreq(len(x), 1 / SR) + 1e-6
-    g = 1 / (1 + (lo / f) ** (1 / soft)) / (1 + (f / hi) ** (1 / soft))
+    p = 1 / soft; g = 1 / (1 + np.exp(np.clip(p * np.log(lo / f), -300, 300))) / (1 + np.exp(np.clip(p * np.log(f / hi), -300, 300)))
     return np.fft.irfft(X * g, len(x))
 def env(d, a, r, p=2):
     t = tt(d); return np.minimum(t / max(a, 1e-4), 1) * np.clip((d - t) / max(r, 1e-4), 0, 1) ** p
@@ -205,7 +205,7 @@ def rumble(y, c):
         g = np.zeros(int(len(y) / SR) + 2)
         for a, z, l, h, db, *_ in (q for q in c['last'] if q[-1] == 'low' and q[2] == lo): g[int(a):int(z)] = db
         w = 10 ** (np.interp(t, np.arange(len(g)) + .5, g) / 20) - 1
-        y = y + np.stack([band(y[:, j], lo, hi, .06) * w for j in range(2)], 1)
+        y = y + np.stack([band(y[:, j], lo, hi - 4 * (hi > 60), .018) * w for j in range(2)], 1)
     return y
 
 
