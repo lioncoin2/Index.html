@@ -621,3 +621,14 @@ Fourteenth version of `scratch`: 7.6 of 10 from a fourteenth judge (story 8.5). 
 | hiss between the effects | noise of the effects above 1.7 kHz | `gate`; whooshes at the cuts less than half as loud |
 | nothing to hear while the cells arrive | small sounds taken down all together | thirteen single ticks, .27 s apart, very soft |
 
+Fifteenth version of `scratch`: 7.9 of 10 from a fifteenth judge, the best so far. Turning the camera gave more than all work on the colours. Sixteenth version:
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| pus breaks through the blood with a sawtooth edge, a beige plate shows 1.5 s too early | two bodies in the same hole cut each other | one body, two colours: `pool` with `to` and `rise` (the second colour climbs from below, soft edge, spots, stained rim) |
+| the sore lies on the skin like a sweet | only a hill below it | a small `bump` with negative height in the middle of the hill: a crater, the crust lies in it, two tiny crusts beside it |
+| hairs look pasted on | all directions, dark, thick | less scatter in angle, lighter brown, thinner tip, ragged border |
+| boxy shadow of the hand at the wrist | light too much from the side | light more from the front, shadows get shorter |
+| thick rolls behind the nails, the same streak on each nail | folds .08 thick, one copy | folds .045, each nail its own window of light |
+| the pack rises on one fingertip | one finger that only pushes | two fingers from above, the second one with `flip`: they pinch |
+| lowest octave too strong | | `low` -4 dB; a soft wet sound while the pus rises |

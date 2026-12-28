@@ -148,10 +148,10 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | `flow` | path [[x, y], ...], w, **k** 0 to 1, color |
 | `nerve` | the nerve that feels, branches right under the skin, light runs along it: x, **k** 0 calm to 1.2 blazing |
 | `scrape` | a tool scrapes a layer off: x0, x1, depth (this stroke), **k** 0 to 1 how far it has come, **heal**. Several strokes add up; make each one narrower and deeper |
-| `pool` | x, w (half width looked at), rim (where the rim is measured), top (how far below the rim), **dome** (height of the arch), to + **mix** 0 to 1 (second colour, for example blood that turns into pus), **k** 0 to 1, color, opacity: blood or pus that fills an opening from the bottom, level on top |
+| `pool` | x, w (half width looked at), rim (where the rim is measured), top (how far below the rim), **dome** (height of the arch), to + **mix** 0 to 1 (second colour, for example blood that turns into pus) or to + **rise** 0 to 1 (the second colour climbs from the bottom with a soft edge), **k** 0 to 1, color, opacity: blood or pus that fills an opening from the bottom, level on top |
 | `ice` | ice cubes that lie on the `sheet` written before it and leave with it: at [[x, z, turn], ...], size, **k** 1 to 0 melting; a cloth hugs them, **sag** 1.16 to 1 = it settles when it lands |
 | `fibres` | scar: x, w, y0, y1, **k** |
-| `tool` | kind needle, swab, tweezers, scissors, razor, finger, nail (one finger from the side, edge of the nail at the point, germs under it; `germs` 0 and deg 33 = a clean finger that presses something down); path [second, x, y, ...]; **deg**, **open**, on `"skin"` |
+| `tool` | kind needle, swab, tweezers, scissors, razor, finger, nail (one finger from the side, edge of the nail at the point, germs under it; `germs` 0 and deg 33 = a clean finger that presses something down; two of them at deg 78, the second with `flip` 1, pinch and lift something); path [second, x, y, ...]; **deg**, **open**, on `"skin"` |
 
 | outside | values |
 |---|---|
@@ -162,7 +162,7 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | `trickle` | wet trace that runs down over the skin: path [[x, y], ...], **k** 0 to 1, w, color, opacity, **fade** |
 | `plaster` | w, h, deg, t [on, off], **up**, **dx**, **dy** |
 | `scratch` | red lines that nails leave: lines [[x0, y0, x1, y1], ...], w, **k** 0 to 1 drawn, **fade** 1 to 0, raw (colour of the line), opacity: light scratches and deep ones are two acts; broken 1 = grazes with gaps |
-| `fuzz` | the short hairs of an arm or leg: n, deg (along the limb), len, area [x, y], free (radius without hairs round the spot), under [from, to, x, y, half width, half height] (hidden while something lies on them) |
+| `fuzz` | the short hairs of an arm or leg: n, deg (along the limb), len, area [x, y], **free** (radius without hairs round the spot), under [from, to, x, y, half width, half height] (hidden while something lies on them) |
 | `pack` | ice in a folded cloth held by a hand (hand = its size): t [on, off], **up**, **dx**, **dy** |
 | `mosquito` | lands, stings, leaves: t [seen from, stands from, leaves at, gone at], x, y, deg, size, from, to |
 | `tool` kind `claw` | a hand that scratches, seen from the back: path as for `tool`, deg = towards the hand, **open** 0 to 1 = the fingers curl one after another |
