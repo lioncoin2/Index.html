@@ -144,7 +144,7 @@ const seen:any={
    <Halo id={id+'h1'} t={t} x={600} y={330} r={640} c="#ff9c3c" o={.62*gl} f={.01}/>
    <Spill id={id+'sp'} P={[[230,566],[1010,540],[1250,740],[60,760]]} c="#fc943c" o={.7*gl} soft={5}/>
    <g transform={`translate(${f1(hit*7+bz)},${f1(Math.abs(hit)*5)})`}>
-    {/* housing: back plate, cut open */}<path d={pts([[176,176],[1060,126],[1060,500],[176,560]])} fill="#04283a"/><path d={pts([[176,176],[1060,126],[1060,140],[176,192]])} fill="#0f6c7c"/>
+    {/* housing: back plate, cut open */}<path d={pts([[176,176],[1060,126],[1060,500],[176,560]])} fill="#04283a"/><path d={pts([[176,176],[1060,126],[1060,140],[176,192]])} fill="#083e52"/>
     <clipPath id={id+'bk'}><path d={pts([[190,190],[1048,140],[1048,494],[190,552]])}/></clipPath><g clipPath={sl(id+'bk')}><Halo id={id+'h2'} t={t} x={620} y={330} r={470} c="#ffb84c" o={gl} f={.02} b="normal"/>
      <CogWheel id={id+'c1'} x={350} y={196} r={112} n={12} a={-spin*.9} c={['#a4481c','#7c2c2c','#a4481c','#5c1430']} web={0}/><CogWheel id={id+'c4'} x={920} y={478} r={118} n={12} a={-spin*.9+4} c={['#8c3424','#6c2024','#8c3424','#4c1030']} web={0}/></g>
     {/* funnel */}{(()=>{const b=1+.03*S(t*24)*(t>hun&&t<tog?1:0);return <g transform={`translate(${F[0]},${F[1]}) scale(${b},${2-b})`}><path d={ell(0,-28,132,26)} fill="#5c1430"/><clipPath id={id+'fm'}><path d={ell(0,-28,120,20)}/></clipPath><g clipPath={sl(id+'fm')}><path d={ell(0,-10,110,22)} fill="#ff9c2c" opacity={gl}/></g><g transform={`translate(${-F[0]},${-F[1]})`}>{N(135).map(i=>slip(i,1))}</g></g>})()}</g>
