@@ -1,0 +1,12 @@
+{
+  "title": "pattern ledger (structure only, invented numbers, choose your own topic)",
+  "pattern": "ledger",
+  "turn": {"t": 9.2, "what": ""},
+  "stage": {
+    "ledger": {
+      "start": 150, "thing": "cup", "text": "COFFEE", "shop": "ONE MONTH", "demo": "DEMO", "note": "Example numbers. Yours differ.",
+      "bad": {"sign": "BOUGHT", "label": "30 CUPS", "price": "$120", "moves": [[3.0, 5.8, -40], [6.6, 9.4, -40], [10.2, 14.6, -40]], "end": ["LEFT OVER", "$30"]},
+      "good": {"sign": "HOME MADE", "label": "30 CUPS", "price": "$20", "moves": [[4.4, 5.8, -10], [10.2, 11.6, -10]], "end": ["LEFT OVER", "$130"]}
+    }
+  }
+}

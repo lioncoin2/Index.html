@@ -6,7 +6,7 @@ three.js scenes rendered frame by frame in headless Chromium. No generation cred
 
 ## Make a film from a scenario file
 ```bash
-python3 tools/scenario.py new ID "A or B?" --pattern opening   # or repeat, regrow, shield, cleanup; see ../SCENARIO.md
+python3 tools/scenario.py new ID "A or B?" --pattern opening   # or repeat, regrow, shield, cleanup, ledger; see ../SCENARIO.md
 python3 tools/scenario.py check ID                      # the rules; show ID prints the table; cues ID writes the sound list
 tools/make.sh ID OUT rough                               # 16 stills on one sheet, about 45 s
 tools/make.sh ID OUT film                                # all pictures, sound, loop and flicker check

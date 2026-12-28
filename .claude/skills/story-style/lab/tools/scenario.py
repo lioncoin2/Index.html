@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """scenario.py: the scenario of a film as a file, src/scenario/ID.json.
-  new ID "Title: this or that?" [--pattern opening|repeat|regrow|shield|cleanup]   empty script sheet with a running stage of that pattern
+  new ID "Title: this or that?" [--pattern opening|repeat|regrow|shield|cleanup|ledger]   empty script sheet with a running stage of that pattern
   check ID          every rule of IDEAS.md and STORY.md that a machine can test; exit 1 if one is broken
   show ID           the scenario as a table to read or to show
   cues ID           the sound list cues/ID.json, made from what happens on the stage plus the lines in "sound"
@@ -24,6 +24,12 @@ def times(a):  # seconds at which an act of the stage does something
     return out
 
 
+def moves(L, side):  # seconds at which money moves, signs turn or the phone acts (ledger films)
+    out = {11.6} if any(m[2] > 0 for m in L[side]['moves']) else set()
+    for m in L[side]['moves']: out |= {m[0] + 1.5 * j for j in range(int((m[1] - m[0]) / 1.5) + 1)} | {m[1]}
+    return out | ({2.7, 3.9, 5.1, 6.4, 6.9, 8.5} if L[side].get('phone') else set()) | {15.7}
+
+
 def new(i, title, pattern):
     if os.path.exists(path(i)): sys.exit(f'{path(i)} exists')
     src = load({'opening': 'blister'}.get(pattern, 'p_' + pattern)); s = copy.deepcopy(src); s.update(title=title, pattern=pattern)
@@ -35,7 +41,9 @@ def new(i, title, pattern):
 
 
 def check(i):
-    s = load(i); bad = []; e = bad.append; txt = json.dumps({k: v for k, v in s.items() if k != 'stage'}, ensure_ascii=False)
+    s = load(i)
+    if 'chain' not in s: print(f'BROKEN  {i} is only a running stage of a pattern: it has no text'); return 1
+    bad = []; e = bad.append; txt = json.dumps({k: v for k, v in s.items() if k != 'stage'}, ensure_ascii=False)
     if 'TODO' in txt: e(f'{txt.count("TODO")} fields are still TODO')
     if len(s['title'].split()) > 10: e('title: more than 10 words')
     if not re.search(r'\?|؟', s['title']): e('title: not a question')
@@ -50,13 +58,24 @@ def check(i):
     for q in c:
         if q['bad'].strip() == q['good'].strip(): e(f'link {q["t"]}: both panels show the same')
     if len({re.sub(r'^www\.', '', q['url'].split('/')[2]) for q in s['sources'] if '//' in q['url']}) < 2: e('sources: two independent places are needed')
-    if not 8 <= s['turn']['t'] <= 10.5: e('turn: must lie between second 8 and 10.5')
+    st = s.get('stage') or {}; L = st.get('ledger'); hi = 13 if L else 10.5
+    if not 8 <= s['turn']['t'] <= hi: e(f'turn: must lie between second 8 and {hi}')
     n = len(re.sub(r'#\w+', '', s['caption']).split())
     if not 55 <= n <= 110: e(f'caption: {n} words without hashtags, wanted 60 to 100')
     if re.search(r'\b(will|always|never|guaranteed)\b', re.sub(r'friend who always|always has', '', s['caption'])): e('caption: "will", "always" or "never": say can, often, sometimes')
     if len(re.findall(r'#\w+', s['caption'])) != 5: e('caption: five hashtags')
-    st = s.get('stage')
-    if st:
+    if L:
+        for side in ('bad', 'good'):
+            v = L['start']; q = L[side]; t = [2.7] + sorted(moves(L, side)) + [16.6]
+            for m in q['moves']:
+                v += m[2]
+                if v < 0: e(f'ledger, {side}: the pile falls below zero at second {m[1]}')
+                if not 2.7 <= m[0] < m[1] <= 16.6: e(f'ledger, {side}: a payment lies outside 2.7 to 16.6')
+            gap = [(a, b) for a, b in zip(t, t[1:]) if b - a > 4.8]; gap and e(f'ledger, {side}: nothing new between {gap}')
+            n1 = re.sub(r'\D', '', q['end'][1]); ok = {str(abs(v)), str(abs(v - L['start']))}
+            if n1 not in ok: e(f'ledger, {side}: the last sign says {q["end"][1]}, the pile gives {v} left or {v - L["start"]:+} in all')
+        if not L.get('note'): e('ledger: a note is needed that says where the numbers come from, or that they are examples')
+    elif st:
         for side, lim in (('bad', 2.0), ('good', 3.2)):
             t = sorted(x for a in flat(st['inside'].get('both')) + flat(st['inside'].get(side)) for x in times(a) if 2.7 <= x <= 16.6); t = [2.7] + t + [16.6]; gap = [(a, b) for a, b in zip(t, t[1:]) if b - a > lim]
             if gap: e(f'stage, {side} panel: nothing new between ' + ', '.join(f'{a} and {b}' for a, b in gap) + f' (limit {lim} s)')
@@ -69,13 +88,28 @@ def check(i):
 
 
 def show(i):
-    s = load(i); print(f'# {s["title"]}\n\nCause: {s["because"]}\nThe one number: {s["number"]["what"]}: above {s["number"]["bad"]}, below {s["number"]["good"]}\nHero: {s["hero"]} | Threat for both: {s["threat"]} | Turn: second {s["turn"]["t"]}, {s["turn"]["what"]}\nProof: {s["proof"]}\n\n| second | cause | above, red | below, blue | camera | sound |\n|---|---|---|---|---|---|')
+    s = load(i)
+    if 'chain' not in s: return print(f'# {s["title"]}\n\nOnly a stage, no text yet.')
+    print(f'# {s["title"]}\n\nCause: {s["because"]}\nThe one number: {s["number"]["what"]}: above {s["number"]["bad"]}, below {s["number"]["good"]}\nHero: {s["hero"]} | Threat for both: {s["threat"]} | Turn: second {s["turn"]["t"]}, {s["turn"]["what"]}\nProof: {s["proof"]}\n\n| second | cause | above, red | below, blue | camera | sound |\n|---|---|---|---|---|---|')
     for q in s['chain']: print(f'| {q["t"][0]} to {q["t"][1]} | {q["link"]} | {q["bad"]} | {q["good"]} | {q["camera"]} | {q["sound"]} |')
     print(f'\nCaption:\n{s["caption"]}\n\nSources:'); [print(f'{q["id"]}. {q["claim"]}: {q["url"]}') for q in s['sources']]
 
 
+def cues_ledger(i, s, L):
+    q = json.load(open(f'{H}/cues/v3.json')); out = [['whoosh', 2.5, .35], ['whoosh', 17.0, .45], ['thud', 17.78, .8], ['fail', 17.85, .3], ['chime', 18.4, .35], ['shimmer', 18.8, .22, {'d': 2.6}], ['whoosh', 22.2, .4], ['flutter', 22.2, .25, {'d': 1.4}]]; back = False
+    for side, g in (('bad', 1), ('good', .7)):
+        for m in L[side]['moves']:
+            d = round(m[1] - m[0], 2); n = max(3, int(d / .42)); up = m[2] > 0; back |= up; out += [['flutter', m[0], round(.22 * g, 2), {'d': d, 'rate': 8, 'g': .06}], ['cash', round(m[1] - .1, 2), round(.4 * g, 2)]] + [['pop', round(m[0] + .3 + j * d / n, 2), round(.17 * g, 2), {'f': round((660 if up else 1319) * 2 ** ((j if up else -j) / 6))}] for j in range(n)]
+        if L[side].get('phone'): out += [['tick', round(3.25 + .3125 * j, 3), .25] for j in range(len(L[side]['phone']['typed']))] + [['pop', 5.4, .15], ['pop', 6.6, .25, {'f': 1319}], ['whoosh', 8.75, .4, {'d': .5}]]
+    if back: out += [['whoosh', 11.5, .4], ['thud', 12.13, .85]]
+    if not L.get('stays'): out += ([['motor', 16.0, .5, {'d': 1.1}], ['motor', 22.8, .4, {'d': 1.0, 'up': False}]] if L.get('thing', 'mower') == 'mower' else [['whoosh', 15.9, .4]]) + [['thud', 23.33, .85]]
+    q['cues'] = sorted(out + s.get('sound', []), key=lambda c: c[1]); json.dump(q, open(f'{H}/cues/{i}.json', 'w')); print(f'cues/{i}.json: {len(q["cues"])} sounds (ledger)')
+
+
 def cues(i):
-    s = load(i); st = s['stage']; out = [['whoosh', 2.55, .45], ['boom', 2.7, .6], ['whoosh', 16.45, .45], ['boom', 16.6, .5], ['riser', 22.3, .3, {'d': 1.6}]]; add = lambda n, t, v, **o: out.append([n, round(t % 24, 2), v] + ([o] if o else []))
+    s = load(i); st = s['stage']
+    if 'ledger' in st: return cues_ledger(i, s, st['ledger'])
+    out = [['whoosh', 2.55, .45], ['boom', 2.7, .6], ['whoosh', 16.45, .45], ['boom', 16.6, .5], ['riser', 22.3, .3, {'d': 1.6}]]; add = lambda n, t, v, **o: out.append([n, round(t % 24, 2), v] + ([o] if o else []))
     TOOL = {'needle': ('pop', .4), 'swab': ('squish', .4), 'tweezers': ('pluck', .5), 'scissors': ('snip', .5), 'razor': ('scrape', .35), 'finger': ('squish', .4)}; used = []
     for place in ('outside', 'inside'):
         for side in ('bad', 'good', 'both'):

@@ -114,7 +114,7 @@ Choose by asking: what does the wrong way **leave behind**?
 | **regrow** | a wrong shape | because it is cut like this, it grows into the wrong place | `p_regrow` | shaving, nails, pruning |
 | **shield** | a missing layer | because the layer goes, what was held inside gets out | `p_shield` | hot water, strong soap, cleaning pans |
 | **cleanup** | rubbish that stays | because nobody clears it away, it piles up | `p_cleanup` | sleep, flossing, filters, drains |
-| **ledger** | a number | because it costs X now, less is left later | draw by hand from `src/v3.js` | money, power, water, time |
+| **ledger** | a number | because it costs X now, less is left later | `p_ledger` | money, power, water, time |
 Look at a pattern: `tools/make.sh p_repeat OUT rough` (add `FORCE=1`: a pattern has no text, so the rules complain). They show structure only; the topic must be your own.
 
 ## 4 Writing it: eight rows, always the same
@@ -156,6 +156,14 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | `blob` `drops` | x, y, r, **k** / n, t, color |
 | `plaster` | w, h, deg, t [on, off], **up**, **dx**, **dy** |
 | `tool` | path [second, x, y, z, ...], **deg**, **tilt** |
+**Ledger films** have no inside and outside. Their stage is one part, `ledger` (yard with a pile of notes, a counter, two signs, one thing; `p_ledger.json` is a full example, the numbers at the top of `src/v3.js` are the mower film):
+| ledger | values |
+|---|---|
+| for both | `start` amount, `shop` (top line of the price sign), `thing` mower, cup or carton (`text`, `color`), `stays` true if it is not taken away at 15.7, `back_label`, `demo` and `note` (small line below: where the numbers come from) |
+| `bad`, `good` | `sign` (left board), `label`, `price`, `moves` [[first second, last second, amount], ...] with minus for paying and plus for money that comes back, `end` [word, amount] |
+| `phone` (optional, 2.6 to 9.2) | title, sub, ask, typed, button, hits [...], tag, name, where, was, now, foot [two lines] |
+`check` counts the pile and compares it with the last sign. Another thing: one function in `THING` of `src/v3.js`.
+
 Bold values may have keys. Colours by name: germ pus water clear blood wax oil flake new dirt sugar plaster gel steel, or `#rrggbb`. `inside.focus` [x, y] is where the camera goes at the turn.
 Sounds come from the acts by themselves (`scenario.py cues`: needle pops, germs tick, drops drip, drum after the turn). Add or change one with `"sound": [["squish", 4.8, 0.4]]`; names in `tools/sound.py`.
 **Missing act?** Add it to `IN` or `OUTS` in `src/play.js` (five to ten lines, a pure function of the second) and to this table. Each film leaves the box richer.

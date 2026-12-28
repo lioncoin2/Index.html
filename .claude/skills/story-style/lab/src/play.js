@@ -8,6 +8,7 @@ import { March, ring, box, razorSide } from './parts.js';
 import { finger } from './face.js';
 import { tweezers, scissors } from './tools.js';
 import { Body } from './body.js';
+import { yard } from './v3.js';
 const K = (t, v, d = 0) => v === undefined ? d : typeof v === 'number' ? v : keys(t, ...v);
 const G2 = (x, w) => Math.exp(-((x / w) ** 2)), G4 = (x, w) => Math.exp(-((x / w) ** 4));
 export const COLOR = { germ: 0x68da48, pus: 0xf2dfa0, water: 0x8fd0f2, clear: 0x9fd2e6, blood: 0xb01f24, wax: 0xc98a2c, oil: 0xf0b93a, flake: 0xf0e2d2, new: 0xee6f7c, dirt: 0x5a4a34, sugar: 0xffffff, plaster: 0xe2b48c, gel: 0xf3ece0, steel: 0xb9c6cb };
@@ -101,6 +102,8 @@ async function outside(side, s) {
   return { scene, camera, update(t0) { const t = t0 > 12 ? t0 - 24 : t0; camera.aim(K(t, c.zoom ?? [-7.4, 1.05, -3, .95, 0, 1, 2.7, 1.3]), c.look ?? [0, 0, 0], K(t, c.elev ?? 8), K(t, c.az ?? [-7.4, -14, -2, 8, 2.7, 16])); const p = E.paints.map(q => q(t)); B.update({ bump: bump(t), red: red(t), paint: (x, y, q) => { for (const k of p) k(x, y, q); } }); up.forEach(u => u(t)); } };
 }
 export async function play(id, own = {}) {
-  const s = (await (await fetch(`./scenario/${id}.json`)).json()).stage, out = own.outside ?? (side => outside(side, s)), inn = own.inside ?? (side => inside(side, s)), [a, b] = s.cuts ?? [2.7, 16.6];
+  const s = (await (await fetch(`./scenario/${id}.json`)).json()).stage;
+  if (s.ledger) return { dur: 24, sat: 1.04, acts: [{ from: 0, to: 24, build: own.yard ?? (side => yard(side, s.ledger)) }] };
+  const out = own.outside ?? (side => outside(side, s)), inn = own.inside ?? (side => inside(side, s)), [a, b] = s.cuts ?? [2.7, 16.6];
   return { dur: 24, acts: [{ from: 0, to: a, share: 'out', build: out }, { from: a, to: b, build: inn }, { from: b, to: 24, share: 'out', build: out }] };
 }
