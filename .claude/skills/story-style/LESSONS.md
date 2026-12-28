@@ -762,3 +762,21 @@ Round 19, blister film (own topic, no reference):
 | jagged moon on the nail | coarse nail mesh | `finger({ crisp: 1, arc: 0, grow: .05, sink: .02 })` for every hand |
 | shadow of hand and foot on the background | wall that catches shadows | `wall: false` |
 | empty blue panel at the end | plaster gone at 15.4 s | it leaves from 14.6 to 16.4 s |
+
+Round 19, v1 (seen beside the reference at the same second):
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| brain with large flat fields | cells of the fold pattern too large | frequency 2.45 by 1.35 (was 1.75 by .95), depth .1 |
+| blue glowing teeth at the hair rim | rim light of the hair at full strength | `rim: .25`, `clearcoat` .35, `roughness` .5 |
+| nose a thin ridge | radius .155 | .215 to .24, set back by .05: square bridge |
+| mouth too wide | half width .43 / .54 | .38 / .46 |
+| scene orange too early | warm light from 2.4 s | from 3.9 to 6.2 s, key light starts almost white |
+
+Round 19, v2 (seen beside the reference at the same second):
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| open scissors in front of the nose | open angle 18 until .8 s, tip outside | angle 22, 13 (.55 s), 7 (.85 s), 1; tip .22 up and .2 inwards, so that the hairs lie in front of it |
+| nose shade only brown | one skin colour | fold beside the wing and rim of the hole go .3 to .4 towards a cool grey (`COOL`) in the vertex colour; on the cheek itself it looks like a blue ring |
+| skin pulled up like a needle | hump .26 wide, .62 high | .48 wide, .52 high |
