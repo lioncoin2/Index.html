@@ -49,6 +49,9 @@ The light is an actor too: when the story turns, move it, change its colour (gre
 - **Shade over a finished form is multiplied by a bright pure colour, never mixed in.** Mixed in, dark parts turn milky and the whole thing looks fogged (lion, first trial). Multiplied, yellow sinks into red and dark stays dark.
 - Light thrown up from the ground must be another colour than the ground behind, or the outline melts.
 - A patch of light on the ground needs a window, door or lamp that throws it. Without one it reads as a mistake.
+- **"Put more marks on it" makes a new give-away.** Told to put 8-15 marks on each big form, the drawer strewed equal short dashes; both judges named them. A mark is a fold, vein, seam, rivet or drop, gathered at joints and folds, in three lengths. Richness comes from soft light and overlapping volumes first.
+- A rule for eyes ("lid, brow, second glint") gives one eye to all. Each face its own.
+- The exam shows x 20-1260, y 20-580 of the picture: head and event lie inside.
 - Exam: `--ref` only wide films; `--skip=r5hd:290-386,r7:0-9,r7:280-371,r7:755-840,r6:1242-1304` (start marks, adverts, shop). Look at the studied half before the judge gets it. Rows above the clean exam may hold such pictures; do not compare across.
 
 ## Gate
@@ -82,6 +85,7 @@ The light is an actor too: when the story turns, move it, change its colour (gre
 | same exam: vehicles and places | 43 | 55 | 50 | 35 | 30 | 45 | 45 | 24 of 24 |
 | same exam: forces and organs | 43 | 58 | 45 | 35 | 15 | 45 | 42 | 22 of 22 |
 | same exam: animals, second round. Faults named by all four: light touches nothing; forms over 200 px carry no marks; one stage (pale disc, gradient, hero in the middle); pegs instead of people, blank stares; open joins. Answer: `engine/src/things/light.tsx` | 40 | 45 | 48 | 30 | 35 | 38 | 42 | 24 of 24 |
+| same exam: animals, third round (places with a story, light from a lamp, fire, flower; disc in 3 of 18); two judges; faults: side-on cut-outs with plank legs, one eye for all, even thin rim along the back though the fire is below, short blunt dashes strewn as filler | 46, 47 | 48 | 58 | 48 | 32 | 46 | 54 | 24 of 24, twice |
 
 **Movement exam** (since `strips`: ten frames of 2 s in one picture, 10 studied and 8 of ours mixed; small pictures, so not to be compared with the rows above)
 | faces, state | drawing | movement | found |
