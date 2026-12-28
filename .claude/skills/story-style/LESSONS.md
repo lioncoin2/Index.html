@@ -826,3 +826,15 @@ Scratch film, blind pair 26: v26 7.7, v25 7.1, judge 75 % sure. What won: the fi
 | knuckle looks like a cuff on a doll when the finger is steep | thickening at the joint .03 instead of .075, folds shallower than those near the nail |
 | harm is gone at once after healing | a dark dent stays until the mosquito stands on it |
 | blue side quiet from 5 to 13 s | swelling and redness go down in three visible steps |
+
+Scratch film, blind pair 27: v27 7.6, v26 7.9, judge 68 % sure = v27 was a step back, v26 stayed the better one.
+
+| What made v27 worse | What v28 does |
+|---|---|
+| the dark mark was still open when the mosquito stood on it and then vanished: "the mosquito heals the wound" | the mark is held .9 s, then gone completely before the mosquito touches down |
+| too few white cells, the defence looked scattered | 25 cells, released in groups of five (`cells` with `clump`) |
+| without any specks the cold was only a stain | specks again, but as lit round pearls that end above the main nerve, like the pearls in the reference with the blue stream; flat white crystals looked like icons |
+
+Kept from v27 (praised by the same judge): bright nerve to the end of the infection, the hand gone by 2.3 s, redder tissue before the cooling.
+
+Rule: a state that has to be gone at the loop is taken away before the next actor arrives, never while it stands on it.

@@ -136,7 +136,7 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | `swell` | **x**, w, **h** (h minus = dent, for a finger that presses) |
 | `red` | x, y, r, **k** 0 to 1.2 |
 | `tint` | x, y, r, ry, color, **k**; or wave [seconds between two rings, how far, thickness]: rings that run out from x, y (cold, heat); or front (keys: the height down to which the colour has sunk) with press (0 to 1, light on its lower edge): calmer than rings, use it for cold |
-| `chill` | specks of cold that sink into the flesh: n, w (half width), front (keys: how deep they get, same as in `tint`), **k**, per (seconds for one way down), color |
+| `chill` | lit round pearls of cold that sink into the flesh: n, w (half width), front (keys: how deep they get, same as in `tint`), **k**, per (seconds for one way down), color |
 | `hole` | x, w, depth, **open** 0 to 1, color |
 | `pocket` | room under the skin: x, w, **h**, **fill** 1 to 0, **mend** 0 to 1 (new skin creeps from both edges to the middle; 2 = healed and gone), color |
 | `hair` | x, lean, **len** above the skin, **lift**, **curl** 0 to 1, side, **tip** (.1 = sharp), cuts [seconds], color `white`, thick, root, sleeve |
@@ -144,7 +144,7 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | `cap` | flat yellow drop of pus on top of an opening: x, r [half width, half height], y above the rim, lean, **k**, crust 1 = dark, rough scab instead of pus; dry 0 to 1 = the crust closes from the rim inwards |
 | `germs` `balls` `flakes` | n, from, spread, to, r [x, y], t [first, last], travel, via [x, y] (through an opening), on `"skin"` or on `"sheet"` (they lie on the plaster and leave with it), flat (.4 = pressed flat), die [first, last], keep (share that stays), arc, color, size, seed; germs also **under** [from, to, half width] (hidden while a cloth lies on them) |
 | `jet` | liquid that shoots out of an opening, falls at once and lies flat and wet on the skin: x, y (over the skin), t [first, last], up (speed), g, out (half width of the landing), n, color, small (.5 = half as big drops). For every liquid that leaves a wound: balls that float are read as bubbles |
-| `cells` | n, to, r [in, out], sy, t, side (-1 left, 1 right), leave [first, last] |
+| `cells` | n, to, r [in, out], sy, t, side (-1 left, 1 right), leave [first, last]; clump 5 = they come in groups of five |
 | `blob` | x, y, r [x, y, z], **k**, color, on, lump (.4 = uneven lump, not a smooth ball) |
 | `sheet` `layer` | plaster, gel, foam, oil on the skin: x, w, **th**, **up**, **dx**, color, opacity, gloss, hold (1 = lifted at its edges by fingers: sags in the middle) |
 | `flow` | path [[x, y], ...], w, **k** 0 to 1, color |
