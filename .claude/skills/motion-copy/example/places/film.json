@@ -1,0 +1,629 @@
+{
+ "title": "Places: sky, suit, news, graves, swamp, water, coin",
+ "exam": true,
+ "lines": [],
+ "pictures": {},
+ "rigs": {},
+ "scenes": [
+  {
+   "id": "s01",
+   "lines": [],
+   "sec": 3,
+   "world": "space",
+   "why": "a storm as large as a land",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 3
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "stormland",
+     "id": "stormland",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s02",
+   "lines": [],
+   "sec": 3,
+   "world": "space",
+   "why": "everything finds its place",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 80
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "balllattice",
+     "id": "balllattice",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s03",
+   "lines": [],
+   "sec": 3,
+   "world": "thought-violet",
+   "why": "what was that",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 35
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "suithead",
+     "id": "suithead",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s04",
+   "lines": [],
+   "sec": 3,
+   "world": "thought-violet",
+   "why": "something calls from below",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 33
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "visorrings",
+     "id": "visorrings",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s05",
+   "lines": [],
+   "sec": 3,
+   "world": "thought-violet",
+   "why": "the page is still empty",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 30
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "typetable",
+     "id": "typetable",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s06",
+   "lines": [],
+   "sec": 3,
+   "world": "indigo",
+   "why": "so many before us",
+   "from": [
+    {
+     "film": "r1",
+     "shot": 16
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "graveline",
+     "id": "graveline",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s07",
+   "lines": [],
+   "sec": 3,
+   "world": "teal-surface",
+   "why": "everybody writes about it",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 171
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "newspile",
+     "id": "newspile",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s08",
+   "lines": [],
+   "sec": 3,
+   "world": "indigo",
+   "why": "a part that does not belong",
+   "from": [
+    {
+     "film": "r2",
+     "shot": 12
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "runghelix",
+     "id": "runghelix",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s09",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "one cut and it falls",
+   "from": [
+    {
+     "film": "r8",
+     "shot": 13
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "shearcut",
+     "id": "shearcut",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s10",
+   "lines": [],
+   "sec": 3,
+   "world": "thought-violet",
+   "why": "the house goes under",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 14
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "swampisle",
+     "id": "swampisle",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s11",
+   "lines": [],
+   "sec": 3,
+   "world": "space",
+   "why": "a light that eats stones",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 57
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "starjet",
+     "id": "starjet",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s12",
+   "lines": [],
+   "sec": 3,
+   "world": "white-ice",
+   "why": "through the hard wall",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 89
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "blockshaft",
+     "id": "blockshaft",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s13",
+   "lines": [],
+   "sec": 3,
+   "world": "indigo",
+   "why": "step after step",
+   "from": [
+    {
+     "film": "r4",
+     "shot": 30
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "timestems",
+     "id": "timestems",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s14",
+   "lines": [],
+   "sec": 3,
+   "world": "teal-surface",
+   "why": "one among all",
+   "from": [
+    {
+     "film": "r2",
+     "shot": 17
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "crowdone",
+     "id": "crowdone",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s15",
+   "lines": [],
+   "sec": 3,
+   "world": "day-violet",
+   "why": "a town above the clouds",
+   "from": [
+    {
+     "film": "r2",
+     "shot": 3
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "skycar",
+     "id": "skycar",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s16",
+   "lines": [],
+   "sec": 3,
+   "world": "gold",
+   "why": "the tap is dry",
+   "from": [
+    {
+     "film": "r11",
+     "shot": 7
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "drytap",
+     "id": "drytap",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s17",
+   "lines": [],
+   "sec": 3,
+   "world": "indigo",
+   "why": "it runs out",
+   "from": [
+    {
+     "film": "r11",
+     "shot": 0
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "tapglobe",
+     "id": "tapglobe",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s18",
+   "lines": [],
+   "sec": 3,
+   "world": "lime-page",
+   "why": "the lake gets smaller",
+   "from": [
+    {
+     "film": "r11",
+     "shot": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "sunlake",
+     "id": "sunlake",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s19",
+   "lines": [],
+   "sec": 3,
+   "world": "gold",
+   "why": "a small help",
+   "from": [
+    {
+     "film": "r11",
+     "shot": 18
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "coinbox",
+     "id": "coinbox",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s20",
+   "lines": [],
+   "sec": 3,
+   "world": "white-ice",
+   "why": "a message lands",
+   "from": [
+    {
+     "film": "r9",
+     "shot": 17
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "nervecup",
+     "id": "nervecup",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s21",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "the store below us",
+   "from": [
+    {
+     "film": "r11",
+     "shot": 6
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "earthwater",
+     "id": "earthwater",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s22",
+   "lines": [],
+   "sec": 3,
+   "world": "thought-violet",
+   "why": "down and out of sight",
+   "from": [
+    {
+     "film": "r8",
+     "shot": 17
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "sinkbody",
+     "id": "sinkbody",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  }
+ ],
+ "start": 0,
+ "w": 1920,
+ "h": 1080,
+ "lang": "en"
+}

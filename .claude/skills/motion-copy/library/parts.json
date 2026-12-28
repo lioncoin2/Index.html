@@ -5536,6 +5536,462 @@
 11
 ]
 ]
+},
+"StormLand": {
+"file": "places.tsx",
+"what": "curved land of storm with a great whirl",
+"words": "storm hurricane whirl planet sea wind",
+"mark": "good",
+"fault": "",
+"props": "id,t,wx=790,wy=560,c=['#0c4c74','#1c94a8','#3cc4c4','#a8f8f4','#0c1c5c']",
+"from": [
+[
+"r7",
+3
+]
+]
+},
+"BallLattice": {
+"file": "places.tsx",
+"what": "grid of balls, small ones shoot through",
+"words": "atom crystal molecule ice solid",
+"mark": "good",
+"fault": "",
+"props": "id,t,x=640,y=360,n=5,s=100,u=1,c=['#fc3c9c','#c80c6c','#8c74fc']",
+"from": [
+[
+"r7",
+80
+]
+]
+},
+"SuitHead": {
+"file": "places.tsx",
+"what": "head in a space suit from the front",
+"words": "astronaut space suit helmet person diver",
+"mark": "good",
+"fault": "",
+"props": "id,t,x=640,y=330,k=1,c=['#4c7c6c','#2c4c54','#6c9c84','#f4fcb0','#fcf41c'],skin=['#b84c44','#8c2c44'],hair='#5c1454'",
+"from": [
+[
+"r7",
+35
+]
+]
+},
+"VisorRings": {
+"file": "places.tsx",
+"what": "view out of a helmet with rings of sound",
+"words": "helmet sound wave radar signal",
+"mark": "good",
+"fault": "",
+"props": "id,t,c=['#4cf4c0','#fcf41c','#a8f43c']",
+"from": [
+[
+"r7",
+33
+]
+]
+},
+"TypeBox": {
+"file": "places.tsx",
+"what": "machine for writing, writes lines",
+"words": "typewriter write machine letter",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,type=1,c=['#fc4c6c','#c81c5c','#fc9c2c']",
+"from": [
+[
+"r5",
+30
+]
+]
+},
+"LongTable": {
+"file": "places.tsx",
+"what": "plain table in two reds",
+"words": "table desk furniture",
+"mark": "good",
+"fault": "",
+"props": "x,y,w=1000,h=240,c=['#fc4c64','#c81c5c','#8c0c54']",
+"from": [
+[
+"r5",
+30
+]
+]
+},
+"GraveStone": {
+"file": "places.tsx",
+"what": "grave stone, three forms, ivy",
+"words": "grave death cemetery cross",
+"mark": "good",
+"fault": "",
+"props": "x,y,k=1,form=0,ivy=1,c=['#7c8cb0','#5c5c94','#4c4c7c']",
+"from": [
+[
+"r1",
+16
+]
+]
+},
+"LongFly": {
+"file": "places.tsx",
+"what": "stinging fly with long legs",
+"words": "mosquito insect fly malaria",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,c=['#c81c4c','#fcb41c','#4c94fc','#1c5ca4']",
+"from": [
+[
+"r1",
+16
+]
+]
+},
+"StonePyramid": {
+"file": "places.tsx",
+"what": "pyramid of stone",
+"words": "pyramid egypt ancient history",
+"mark": "good",
+"fault": "",
+"props": "x,y,k=1,c=['#fcc84c','#d8941c']",
+"from": [
+[
+"r1",
+16
+]
+]
+},
+"NewsSheet": {
+"file": "places.tsx",
+"what": "page of news, words as dashes",
+"words": "newspaper news article page",
+"mark": "good",
+"fault": "",
+"props": "x,y,w=560,h=620,r=0,c=['#ffffff','#1c1c34','#2cd88c'],children",
+"from": [
+[
+"r6",
+171
+]
+]
+},
+"FilmPage": {
+"file": "places.tsx",
+"what": "window of a video page",
+"words": "video website internet browser",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,children,id",
+"from": [
+[
+"r6",
+171
+]
+]
+},
+"RungHelix": {
+"file": "places.tsx",
+"what": "strand of life with a glowing part",
+"words": "dna gene helix strand",
+"mark": "good",
+"fault": "",
+"props": "id,t,x=640,y0=-40,n=17,gap=54,w=120,hot=[5,10],c=['#3c5cf0','#2c3cb8','#e01c1c','#a80c14']",
+"from": [
+[
+"r2",
+12
+]
+]
+},
+"CutShears": {
+"file": "places.tsx",
+"what": "scissors that open and shut",
+"words": "scissors cut tool",
+"mark": "good",
+"fault": "",
+"props": "x,y,k=1,open=1,r=0,c=['#b40cfc','#5c04b4']",
+"from": [
+[
+"r8",
+13
+]
+]
+},
+"ThornShape": {
+"file": "places.tsx",
+"what": "heavy thorny shape",
+"words": "pain damage virus burst",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,r=280,c=['#ec0454','#0c0434','#b40444'],n=16",
+"from": [
+[
+"r8",
+13
+]
+]
+},
+"SwampArm": {
+"file": "places.tsx",
+"what": "green arm out of dark water",
+"words": "tentacle monster swamp",
+"mark": "good",
+"fault": "",
+"props": "id,t,x,y,h=240,w=56,dir=1,c=['#2cfc7c','#0c5c84']",
+"from": [
+[
+"r5",
+14
+]
+]
+},
+"IsleHouse": {
+"file": "places.tsx",
+"what": "house with tower and trees on an isle",
+"words": "house home island tower",
+"mark": "good",
+"fault": "",
+"props": "id,t,x,y,k=1",
+"from": [
+[
+"r5",
+14
+]
+]
+},
+"StarJet": {
+"file": "places.tsx",
+"what": "stream of light out of a white point",
+"words": "star jet quasar beam space",
+"mark": "good",
+"fault": "",
+"props": "id,t,x=290,y=470,a=-20,c=['#1ccc4c','#a8f41c','#fcfca8','#fffff0']",
+"from": [
+[
+"r5",
+57
+]
+]
+},
+"SpaceRock": {
+"file": "places.tsx",
+"what": "stone in space with pits",
+"words": "asteroid meteor rock comet space",
+"mark": "good",
+"fault": "",
+"props": "id,t,x,y,r=60,c=['#1c3c5c','#0c1c3c','#a8f41c'],a=160",
+"from": [
+[
+"r5",
+57
+]
+]
+},
+"BlockShaft": {
+"file": "places.tsx",
+"what": "slanted wall of pale blocks with a shaft",
+"words": "mine wall drill crystal",
+"mark": "good",
+"fault": "",
+"props": "id,t",
+"from": [
+[
+"r7",
+89
+]
+]
+},
+"TimeStems": {
+"file": "places.tsx",
+"what": "time line with pictures on stems",
+"words": "timeline history year",
+"mark": "good",
+"fault": "",
+"props": "t,x=120,y=540,w=1040,n=4,items=[],c=['#2c4474','#ffffff']",
+"from": [
+[
+"r4",
+30
+]
+]
+},
+"CrowdOne": {
+"file": "places.tsx",
+"what": "endless crowd, one lit in a round window",
+"words": "crowd people population",
+"mark": "good",
+"fault": "",
+"props": "id,t,x=640,y=360,r=124,u=1,c=['#0c5c74','#0c7c94','#fc8c2c','#fcf01c']",
+"from": [
+[
+"r2",
+17
+]
+]
+},
+"SkyCar": {
+"file": "places.tsx",
+"what": "flying car with two lamps",
+"words": "car future flying vehicle",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,c=['#5c2c94','#34145c','#8c54c8']",
+"from": [
+[
+"r2",
+3
+]
+]
+},
+"WaterTap": {
+"file": "places.tsx",
+"what": "water tap, can run",
+"words": "tap water pipe kitchen",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,flow=0,len=700,c=['#c8d8fc','#8cace8','#ffffff']",
+"from": [
+[
+"r11",
+0
+],
+[
+"r11",
+7
+]
+]
+},
+"WaterCan": {
+"file": "places.tsx",
+"what": "canister, can be crossed out",
+"words": "canister fuel water oil petrol",
+"mark": "good",
+"fault": "",
+"props": "x,y,k=1,cross=0,c=['#b40ca4','#7c0484','#5c0464']",
+"from": [
+[
+"r11",
+7
+]
+]
+},
+"TileHouse": {
+"file": "places.tsx",
+"what": "house wall with tiled roof",
+"words": "house home village roof",
+"mark": "good",
+"fault": "",
+"props": "x,y,k=1,dir=1,c=['#fcc42c','#e8a01c','#fc8c2c','#e0441c','#fc6c2c']",
+"from": [
+[
+"r11",
+7
+],
+[
+"r11",
+18
+]
+]
+},
+"LeanWalker": {
+"file": "places.tsx",
+"what": "person who leans and looks, hand out",
+"words": "person man walk",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,dir=1,c=['#8c3c24','#5c1c1c','#3c1484','#2c1464','#2c8c84','#1c6484','#24083c']",
+"from": [
+[
+"r11",
+7
+]
+]
+},
+"FaceSun": {
+"file": "places.tsx",
+"what": "sun with a face and turning rays",
+"words": "sun heat summer weather",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,mood=0,c=['#fcf41c','#fcdc1c']",
+"from": [
+[
+"r11",
+1
+]
+]
+},
+"RoundLake": {
+"file": "places.tsx",
+"what": "round lake in grass, level can sink",
+"words": "lake water pond",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,u=1,id,c=['#1cc4fc','#5ce4fc']",
+"from": [
+[
+"r11",
+1
+]
+]
+},
+"CoinBox": {
+"file": "places.tsx",
+"what": "box with a slot, coin falls in",
+"words": "money coin save donate box",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,u=0,c=['#0c4cbc','#0cc8fc','#0c3c8c','#1c84d0']",
+"from": [
+[
+"r11",
+18
+]
+]
+},
+"NerveCup": {
+"file": "places.tsx",
+"what": "end of a nerve like a green cup",
+"words": "nerve receptor brain cell",
+"mark": "good",
+"fault": "",
+"props": "id,t,x=640,y=430,k=1,c=['#34e414','#fcf41c','#c8fc0c','#0c9c94']",
+"from": [
+[
+"r9",
+17
+]
+]
+},
+"EarthWater": {
+"file": "places.tsx",
+"what": "earth cut with water store below",
+"words": "ground earth layer water soil",
+"mark": "good",
+"fault": "",
+"props": "id,t,u=1",
+"from": [
+[
+"r11",
+6
+]
+]
+},
+"SinkBody": {
+"file": "places.tsx",
+"what": "body that sinks head down",
+"words": "drown fall water person",
+"mark": "good",
+"fault": "",
+"props": "id,t,x=560,y=250,c=['#fc0c54','#0c0434','#1c548c','#8c24f0']",
+"from": [
+[
+"r8",
+17
+]
+]
 }
 }
 }

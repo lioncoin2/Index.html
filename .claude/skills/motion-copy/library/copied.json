@@ -804,6 +804,14 @@
    },
    {
     "shots": [
+     171,
+     171
+    ],
+    "scene": "places/s07",
+    "weak": "real sign and words left out"
+   },
+   {
+    "shots": [
      187,
      187
     ],
@@ -894,6 +902,14 @@
    },
    {
     "shots": [
+     3,
+     3
+    ],
+    "scene": "places/s01",
+    "weak": ""
+   },
+   {
+    "shots": [
      4,
      4
     ],
@@ -931,6 +947,22 @@
     ],
     "scene": "depths/s10",
     "weak": "person and cat missing, torn leaves"
+   },
+   {
+    "shots": [
+     33,
+     33
+    ],
+    "scene": "places/s04",
+    "weak": "side face left out"
+   },
+   {
+    "shots": [
+     35,
+     35
+    ],
+    "scene": "places/s03",
+    "weak": "own face"
    },
    {
     "shots": [
@@ -1006,6 +1038,14 @@
    },
    {
     "shots": [
+     80,
+     80
+    ],
+    "scene": "places/s02",
+    "weak": "names left out"
+   },
+   {
+    "shots": [
      81,
      81
     ],
@@ -1027,6 +1067,14 @@
     ],
     "scene": "depths/s02",
     "weak": "first half only; loops at the loose ends missing"
+   },
+   {
+    "shots": [
+     89,
+     89
+    ],
+    "scene": "places/s12",
+    "weak": "divers replaced by a machine"
    },
    {
     "shots": [
@@ -1138,6 +1186,14 @@
    },
    {
     "shots": [
+     3,
+     3
+    ],
+    "scene": "places/s15",
+    "weak": ""
+   },
+   {
+    "shots": [
      5,
      5
     ],
@@ -1158,6 +1214,22 @@
      10
     ],
     "scene": "living/s06",
+    "weak": ""
+   },
+   {
+    "shots": [
+     12,
+     12
+    ],
+    "scene": "places/s08",
+    "weak": "words as dashes"
+   },
+   {
+    "shots": [
+     17,
+     17
+    ],
+    "scene": "places/s14",
     "weak": ""
    },
    {
@@ -1235,6 +1307,22 @@
     ],
     "scene": "systems/s25",
     "weak": "upright picture made wide"
+   },
+   {
+    "shots": [
+     13,
+     13
+    ],
+    "scene": "places/s09",
+    "weak": "upright picture made wide"
+   },
+   {
+    "shots": [
+     17,
+     17
+    ],
+    "scene": "places/s22",
+    "weak": "upright picture made wide"
    }
   ],
   "r5": [
@@ -1272,6 +1360,14 @@
    },
    {
     "shots": [
+     14,
+     14
+    ],
+    "scene": "places/s10",
+    "weak": "dark figure left out"
+   },
+   {
+    "shots": [
      15,
      15
     ],
@@ -1301,6 +1397,14 @@
     ],
     "scene": "made/s15",
     "weak": "painter left out"
+   },
+   {
+    "shots": [
+     30,
+     30
+    ],
+    "scene": "places/s05",
+    "weak": "own figure left out"
    },
    {
     "shots": [
@@ -1368,6 +1472,14 @@
    },
    {
     "shots": [
+     57,
+     57
+    ],
+    "scene": "places/s11",
+    "weak": ""
+   },
+   {
+    "shots": [
      58,
      58
     ],
@@ -1402,6 +1514,22 @@
   "r11": [
    {
     "shots": [
+     0,
+     0
+    ],
+    "scene": "places/s17",
+    "weak": "upright picture made wide"
+   },
+   {
+    "shots": [
+     1,
+     1
+    ],
+    "scene": "places/s18",
+    "weak": "upright picture made wide"
+   },
+   {
+    "shots": [
      3,
      3
     ],
@@ -1414,6 +1542,22 @@
      4
     ],
     "scene": "everyday/s16",
+    "weak": "upright picture made wide"
+   },
+   {
+    "shots": [
+     6,
+     6
+    ],
+    "scene": "places/s21",
+    "weak": "upright picture made wide"
+   },
+   {
+    "shots": [
+     7,
+     7
+    ],
+    "scene": "places/s16",
     "weak": "upright picture made wide"
    },
    {
@@ -1447,6 +1591,14 @@
     ],
     "scene": "living/s15",
     "weak": "meter and bird missing"
+   },
+   {
+    "shots": [
+     18,
+     18
+    ],
+    "scene": "places/s19",
+    "weak": "person left out"
    },
    {
     "shots": [
@@ -1516,6 +1668,14 @@
    },
    {
     "shots": [
+     30,
+     30
+    ],
+    "scene": "places/s13",
+    "weak": ""
+   },
+   {
+    "shots": [
      33,
      33
     ],
@@ -1534,6 +1694,14 @@
    },
    {
     "shots": [
+     16,
+     16
+    ],
+    "scene": "places/s06",
+    "weak": "germ figure left out"
+   },
+   {
+    "shots": [
      20,
      20
     ],
@@ -1548,6 +1716,14 @@
      16
     ],
     "scene": "everyday/s22",
+    "weak": "upright picture made wide"
+   },
+   {
+    "shots": [
+     17,
+     17
+    ],
+    "scene": "places/s20",
     "weak": "upright picture made wide"
    }
   ]
