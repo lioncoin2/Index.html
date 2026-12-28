@@ -141,34 +141,34 @@
     "jelly"
    ],
    "whale": [
-    "Whale"
+    "WhalePass"
    ],
    "shark": [
-    "Shark"
+    "SharkFront"
    ],
    "snake": [
-    "Snake"
+    "SnakeGlide"
    ],
    "spider": [
     "WebSpider"
    ],
    "bee and butterfly": [
-    "Bee"
+    "BeeBig"
    ],
    "horse": [
-    "RunHorse"
+    "HorseRun"
    ],
    "lion or wolf that runs": [
-    "Lion"
+    "LionFront"
    ],
    "elephant": [
-    "Elephant"
+    "ElephantFront"
    ],
    "cow, sheep, hen": [
-    "Cow"
+    "CowHead"
    ],
    "hunting dinosaur": [
-    "HuntDino"
+    "Raptor"
    ]
   },
   "people": {

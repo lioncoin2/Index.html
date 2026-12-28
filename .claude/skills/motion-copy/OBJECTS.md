@@ -359,7 +359,7 @@ Sky, suit, news, graves, swamp, water, coin (`example/places`): `stormland` r7 3
 
 What the films still held (`example/found`, drawn with light on every form): `galaxies` r5 11 · `cloudburst` r5 8 · `hottown` r5 12 · `golddish` `spacehouse` r5 49 · `famthree` r2 23 · `pondnight` r2 22 · `eatplace` r5 53 · `stonesea` r7 1 · `stormeye` r7 7 · `rayhills` r7 45 · `ballshells` r7 86 · `wombnear` r9 7 · `wombwhole` r9 4 · `eggfield` r9 10 · `stringroad` r2 13 · `burgershop` `breadnear` r10 21 · `rainmeadow` r11 2 · `waterring` r11 15 · `dishtray` r4 3 · `growthwall` `rodwater` r3 35 · `stormheap` r9 19 · `sidewalk` (walks) `sidestep` (runs) r8 15 · `boughbirds` r5 79
 
-Common things, not studied, weak until judged (`example/common`): eyecut toothcut bloodrun atomshells moonnear sunfamily skywatcher hungbridge clockwall cogtrain handphone greenpower openbook keylock magnetpull steelsafe boxtv filmcam fourblade skincut earcut chessfight lawhammer cellbars warrocket
+Common things, drawn from the real thing without a studied shot (`example/common`): eyecut toothcut bloodrun atomshells moonnear sunfamily skywatcher hungbridge clockwall cogtrain handphone greenpower openbook keylock magnetpull steelsafe boxtv filmcam fourblade skincut earcut chessfight lawhammer cellbars warrocket
 
 People who do something, one jointed body with lists of poses (`example/doers`): `ballkick` · `swimsea` · `boxring` · `hammersite` · `oldbench` (old person, stick, dog) · `dancefloor`
 
@@ -374,3 +374,5 @@ Large faces with a feeling and its cause (`example/faces`): `faceeffort` · `fac
 People kit: `things/figure.tsx` (`Figure`, `Bust`, ten feelings, `SKINS`, any build and age), near hands and arms `things/grasp.tsx` (`Hand2`, `Arm2`, `Shaded`, `FlatFace`), recorded movement `things/bodymove.tsx` (`Moved`, `moveAt`, 44 moves in `library/bodymoves/README.md`), eight worked scenes `things/moved.tsx`. Every new person comes from here.
 
 Animal movement, layer one: `library/gaits.json` + `things/gait.tsx`, 15 animals (horse lion dog cat cow elephant camel deer ostrich hen penguin bird ant snake fish) with true outline, joints and footfall; planted feet do not slide. What is measured, read by eye, guessed or borrowed from another animal, and the source of each, stands in the file. Every new animal starts from here.
+
+Approved whole pictures: `parts.py find WORD` lists them as "whole picture". Take the whole picture when the sentence is about its thing, and look at it before a new one is drawn.

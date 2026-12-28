@@ -1869,7 +1869,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "p,r,c",
+"props": "x,y,s=1,i,t,id,c,o=1",
 "from": [
 [
 "r6",
@@ -2115,7 +2115,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "x,y,s=1,f=1,id,c=['#6a18b0','#4c1078','#a81c74','#ff3460'],ring='#e80c50',o=1,d='M0,-214 C44,-210 60,-150 62,-80 C64,-20 72,18 100,58 C108,84 98,100 74,100 H0Z'",
+"props": "x,y,s=1,f=1,id,c=['#6a18b0','#4c1078','#a81c74','#ff3460'],ring='#e80c50',o=1,d='M0,-214 C44,-210 60,-150 62,-80 C64,-20 72,18 100,58 C108,84 98,100 74,100 H0Z',rc=[-57,17,156]",
 "from": [
 [
 "r6",
@@ -2319,7 +2319,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "d,k,from=0,w=5,c='#fff',glow",
+"props": "P,c,t=0,h=9",
 "from": [
 [
 "r6",
@@ -2427,7 +2427,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "x,y,s=1,form='bean',pal='teal',pal2,mixK=0,t=0,id,look=[0,0],open=1,slit=.42,light='#ffffff',bits=1,glow=1,crescent=1,tilt=0,ey=-2,er=23,body=1,flat=0,eyeC='#02",
+"props": "x,y,s=1,form='bean',pal='teal',pal2,mixK=0,t=0,id,look=[0,0],open=1,slit=.42,light='#ffffff',bits=1,glow=1,crescent=1,tilt=0,ey=-2,er=23,body=1,flat=0,eyeC='#020004',sv=1",
 "from": [
 [
 "r6",
@@ -2491,7 +2491,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "t,id,x0,x1,y,h,k",
+"props": "id,d,c,s,l,fill,children,...q",
 "from": [
 [
 "r6",
@@ -2759,7 +2759,7 @@
 "words": "cloud sky wind water",
 "mark": "good",
 "fault": "",
-"props": "id,t,n=9,y=[60,400],c,v=12,w=[60,420],h=[5,13]",
+"props": "k,L,shade,id",
 "from": [
 [
 "r7",
@@ -2777,7 +2777,7 @@
 "words": "leaf plant branch foreground",
 "mark": "good",
 "fault": "",
-"props": "x,y,a,l,w,c",
+"props": "id,t,x,y,r=0,k=1,n=11,c=[['#1c8c98','#12627c'],['#28a894','#167a80'],['#174a8c','#10306c']],stem='#10306c'",
 "from": [
 [
 "r5",
@@ -2915,7 +2915,7 @@
 "words": "fog mist gas sand",
 "mark": "good",
 "fault": "",
-"props": "id,t,p,c,o=.2,d",
+"props": "id,t,y=600,h=90,c='#6cff7a'",
 "from": [
 [
 "r7",
@@ -2957,7 +2957,7 @@
 "words": "planet earth core layers cell section",
 "mark": "weak",
 "fault": "core needs marbling (kind flow), blots look like a cow",
-"props": "id,t,x=1120,y=760,r=720,rim=['#a4ffdc','#58c0b0','#1e9a78','#10a0fa'],shell='#16a4b8',dark='#1a0638',belt=['#101a5c','#20065c','#48105c'],hot=['#ffd03a','#ff8a1",
+"props": "id,t,x=1120,y=760,r=720,rim=['#a4ffdc','#58c0b0','#1e9a78','#10a0fa'],shell='#16a4b8',dark='#1a0638',belt=['#101a5c','#20065c','#48105c'],hot=['#ffd03a','#ff8a10','#d8480c','#5a1020'],edge='#6cff7a',core=['#ffffff','#f4f0d0']",
 "from": [
 [
 "r7",
@@ -3199,7 +3199,7 @@
 "words": "nerve neuron brain cell net network",
 "mark": "good",
 "fault": "",
-"props": "id,t,P=[[90,60],[330,-10],[640,150],[420,330],[930,40],[1180,190],[860,370],[1130,480],[560,570],[190,470],[830,690],[1240,740],[40,740]],J=[[0,3],[1,2],[2,3],[",
+"props": "id,t,P=[[90,60],[330,-10],[640,150],[420,330],[930,40],[1180,190],[860,370],[1130,480],[560,570],[190,470],[830,690],[1240,740],[40,740]],J=[[0,3],[1,2],[2,3],[2,4],[4,5],[2,6],[5,7],[6,7],[6,8],[3,8],[3,9],[8,9],[8,10],[7,10],[7,11],[9,12],[0,1],[5,4]],c=['#0c5c88','#10a0c0','#0c6c94','#fae010'],w=32,r=70,dirt=1,run=0,rc='#f4f020'",
 "from": [
 [
 "r10",
@@ -3325,7 +3325,7 @@
 "words": "plant leaf fern jungle",
 "mark": "good",
 "fault": "",
-"props": "k=1,x=0,y=0,r=0,t=0,c=['#1c9c5c','#7ce04c'],n=11",
+"props": "x,y,k=1,a=0,c,rib,b=0",
 "from": [
 [
 "r2",
@@ -5103,7 +5103,7 @@
 "words": "planet layer core inside earth",
 "mark": "good",
 "fault": "",
-"props": "id,t,x=1340,y=900,r=1000,c=[['#5ce8c0',1],['#14b0c4',.975],['#0c8ca0',.93],['#140c5c',.9],['#24043c',.86],['#fcac1c',.7],['#f4780c',.66],['#fca82c',.42],['#fcf4",
+"props": "id,t,x=1340,y=900,r=1000,c=[['#5ce8c0',1],['#14b0c4',.975],['#0c8ca0',.93],['#140c5c',.9],['#24043c',.86],['#fcac1c',.7],['#f4780c',.66],['#fca82c',.42],['#fcf49c',.32],['#a8f8dc',.26]],u=1",
 "from": [
 [
 "r7",
@@ -6095,7 +6095,7 @@
 "words": "planet layers shells core cut",
 "mark": "good",
 "fault": "",
-"props": "id,t,x=640,y=360,k=1,open=1,shells=[[230,170,['#8c9cd8','#3c4478','#141838'],'#1c2044'],[166,96,['#fcf09c','#fcac1c','#c85c0c'],'#7c1c14'],[106,56,['#c8bcfc','#",
+"props": "id,t,x=640,y=360,k=1,open=1,shells=[[230,170,['#8c9cd8','#3c4478','#141838'],'#1c2044'],[166,96,['#fcf09c','#fcac1c','#c85c0c'],'#7c1c14'],[106,56,['#c8bcfc','#6c5ca8','#2c2454'],'#14103c']],core=['#c8fcfc','#3c9cb4','#0c3454']",
 "from": [
 [
 "r7",
@@ -6437,9 +6437,9 @@
 "file": "common.tsx",
 "what": "dark blurred shapes in the corners, other ones for every scene",
 "words": "corner dark near blur frame",
-"mark": "weak",
-"fault": "drawn from the real thing, no studied shot; light still one flat tone and one patch: redraw with RimLit when used",
-"props": "id,t,c='#08021c',k=1",
+"mark": "good",
+"fault": "drawn from the real thing, light redrawn; seen by the user in its scene; no studied shot of the same thing",
+"props": "id,t,c='#08021c',lit,k=1,f,side",
 "from": []
 },
 "EyeCut": {
@@ -6448,15 +6448,15 @@
 "words": "eye lens body see light cut",
 "mark": "weak",
 "fault": "drawn from the real thing, no studied shot; light still one flat tone and one patch: redraw with RimLit when used",
-"props": "id,t,x=700,y=360,r=240,u=1",
+"props": "id,t,x=700,y=360,r=240,u=1,from=[-600,-150,160],image,cols=['#9cfc3c','#fc9c2c']",
 "from": []
 },
 "ToothCut": {
 "file": "common.tsx",
 "what": "tooth cut open in the gum, hole grows",
 "words": "tooth mouth decay body",
-"mark": "weak",
-"fault": "drawn from the real thing, no studied shot; light still one flat tone and one patch: redraw with RimLit when used",
+"mark": "good",
+"fault": "drawn from the real thing, light redrawn; seen by the user in its scene; no studied shot of the same thing",
 "props": "id,t,x=640,y=370,k=1,hole=0",
 "from": []
 },
@@ -6464,8 +6464,8 @@
 "file": "common.tsx",
 "what": "vessel in length, red cells run, fat closes it",
 "words": "blood vessel cells artery fat body",
-"mark": "weak",
-"fault": "drawn from the real thing, no studied shot; light still one flat tone and one patch: redraw with RimLit when used",
+"mark": "good",
+"fault": "drawn from the real thing, light redrawn; seen by the user in its scene; no studied shot of the same thing",
 "props": "id,t,narrow=0",
 "from": []
 },
@@ -6473,98 +6473,98 @@
 "file": "common.tsx",
 "what": "one atom, heart of balls and runners on shells",
 "words": "atom electron core physics",
-"mark": "weak",
-"fault": "drawn from the real thing, no studied shot; light still one flat tone and one patch: redraw with RimLit when used",
-"props": "id,t,x=640,y=360,k=1,c=['#fc4c6c','#3c84fc','#fcf46c']",
+"mark": "good",
+"fault": "drawn from the real thing, light redrawn; seen by the user in its scene; no studied shot of the same thing",
+"props": "id,t,x=640,y=360,k=1,jump=0,c=['#fc3c5c','#3c6cfc','#fcf46c']",
 "from": []
 },
 "MoonNear": {
 "file": "common.tsx",
 "what": "moon near with craters and dark side",
 "words": "moon crater space",
-"mark": "weak",
-"fault": "drawn from the real thing, no studied shot; light still one flat tone and one patch: redraw with RimLit when used",
-"props": "id,t,x=640,y=360,r=260,c=['#e8e4fc','#b8b0e4','#8478c4','#2c2060']",
+"mark": "good",
+"fault": "drawn from the real thing, light redrawn; seen by the user in its scene; no studied shot of the same thing",
+"props": "id,t,x=640,y=360,r=260,to=-150,c=['#d8c4fc','#9474f4','#4c24c4','#180660']",
 "from": []
 },
 "SunFamily": {
 "file": "common.tsx",
 "what": "sun and eight planets on their rings",
 "words": "solar system planets orbit space",
-"mark": "weak",
-"fault": "drawn from the real thing, no studied shot; light still one flat tone and one patch: redraw with RimLit when used",
-"props": "id,t,x=250,y=380,pace=1",
+"mark": "good",
+"fault": "drawn from the real thing, light redrawn; seen by the user in its scene; no studied shot of the same thing",
+"props": "id,t,x=190,y=170,pace=1",
 "from": []
 },
 "SkyWatcher": {
 "file": "common.tsx",
 "what": "satellite with sun wings and a dish",
 "words": "satellite space signal orbit",
-"mark": "weak",
-"fault": "drawn from the real thing, no studied shot; light still one flat tone and one patch: redraw with RimLit when used",
-"props": "id,t,x,y,k=1,r=-18",
+"mark": "good",
+"fault": "drawn from the real thing, light redrawn; seen by the user in its scene; no studied shot of the same thing",
+"props": "id,t,x,y,k=1,r=-18,sun=.5",
 "from": []
 },
 "HungBridge": {
 "file": "common.tsx",
 "what": "long hung bridge with cars",
 "words": "bridge road water town",
-"mark": "weak",
-"fault": "drawn from the real thing, no studied shot; light still one flat tone and one patch: redraw with RimLit when used",
-"props": "id,t,y=430",
+"mark": "good",
+"fault": "drawn from the real thing, light redrawn; seen by the user in its scene; no studied shot of the same thing",
+"props": "id,t,x:X0=640,y=430,lamps=1,turn=0",
 "from": []
 },
 "WallClock": {
 "file": "common.tsx",
 "what": "clock with three hands",
 "words": "clock time hour",
-"mark": "weak",
-"fault": "drawn from the real thing, no studied shot; light still one flat tone and one patch: redraw with RimLit when used",
-"props": "t,x,y,r=200,pace=1,c=['#fcf8ec','#fc4c5c','#b81c4c','#2c1464']",
+"mark": "good",
+"fault": "drawn from the real thing, light redrawn; seen by the user in its scene; no studied shot of the same thing",
+"props": "id='wc',t,x,y,r=200,pace=1,back=0,c=['#fcd46c','#fc4c5c','#a8145c','#1c0c5c']",
 "from": []
 },
 "CogWheel": {
 "file": "common.tsx",
 "what": "toothed wheel that drives others",
 "words": "gear machine wheel turn",
-"mark": "weak",
-"fault": "drawn from the real thing, no studied shot; light still one flat tone and one patch: redraw with RimLit when used",
-"props": "x,y,r=100,n=12,a=0,c=['#fcb41c','#d87c1c','#fcdc6c','#8c3c1c']",
+"mark": "good",
+"fault": "drawn from the real thing, light redrawn; seen by the user in its scene; no studied shot of the same thing",
+"props": "x,y,r=100,n=12,a=0,web=0,e=r*.12,to=-135,id,c=['#fcb41c','#d85c1c','#fcec7c','#6c1444']",
 "from": []
 },
 "HandPhone": {
 "file": "common.tsx",
 "what": "telephone in a hand, thumb swipes",
 "words": "phone hand screen swipe",
-"mark": "weak",
-"fault": "drawn from the real thing, no studied shot; light still one flat tone and one patch: redraw with RimLit when used",
-"props": "id,t,x=640,y=370,k=1,skin=['#e08058','#b85038','#fca880'],sleeve='#3c1c9c',children",
+"mark": "good",
+"fault": "drawn from the real thing, light redrawn; seen by the user in its scene; no studied shot of the same thing",
+"props": "id,t,x=640,y=370,k=1,r=8,tip=[60,300],skin=['#fcb49c','#e8487c','#6c1478'],sleeve=['#3c1cb4','#14085c'],behind,children",
 "from": []
 },
 "WindMill": {
 "file": "common.tsx",
 "what": "wind wheel",
 "words": "wind power energy",
-"mark": "weak",
-"fault": "drawn from the real thing, no studied shot; light still one flat tone and one patch: redraw with RimLit when used",
-"props": "t,x,y,k=1,pace=1,c=['#ffffff','#c8d4f4','#fc4c5c']",
+"mark": "good",
+"fault": "drawn from the real thing, light redrawn; seen by the user in its scene; no studied shot of the same thing",
+"props": "id='wm',t,x,y,k=1,pace=1,c=['#fcfcd4','#7cdcac','#fc4c5c','#1c8c8c']",
 "from": []
 },
 "SunField": {
 "file": "common.tsx",
 "what": "field of sun plates",
 "words": "solar power energy",
-"mark": "weak",
-"fault": "drawn from the real thing, no studied shot; light still one flat tone and one patch: redraw with RimLit when used",
-"props": "id,t,x,y,n=5,m=3,k=1",
+"mark": "good",
+"fault": "drawn from the real thing, light redrawn; seen by the user in its scene; no studied shot of the same thing",
+"props": "id,t,x,y,n=5,m=3,k=1,c=['#fcfcac','#1c9cc4','#0c2c84','#062c44']",
 "from": []
 },
 "PowerCell": {
 "file": "common.tsx",
 "what": "cell of power that fills",
 "words": "battery power charge energy",
-"mark": "weak",
-"fault": "drawn from the real thing, no studied shot; light still one flat tone and one patch: redraw with RimLit when used",
+"mark": "good",
+"fault": "drawn from the real thing, light redrawn; seen by the user in its scene; no studied shot of the same thing",
 "props": "id,t,x,y,k=1,u=.7",
 "from": []
 },
@@ -6572,18 +6572,18 @@
 "file": "common.tsx",
 "what": "open book, a leaf turns",
 "words": "book page read school",
-"mark": "weak",
-"fault": "drawn from the real thing, no studied shot; light still one flat tone and one patch: redraw with RimLit when used",
-"props": "id,t,x=640,y=460,k=1,c=['#fcf4e0','#e4cca8','#c82c5c']",
+"mark": "good",
+"fault": "drawn from the real thing, light redrawn; seen by the user in its scene; no studied shot of the same thing",
+"props": "id,t,x=640,y=460,k=1,u=(t*.55)%1,children,under,c=['#fcf4c4','#f4a464','#c41c64']",
 "from": []
 },
 "OldKey": {
 "file": "common.tsx",
 "what": "key",
 "words": "key lock open",
-"mark": "weak",
-"fault": "drawn from the real thing, no studied shot; light still one flat tone and one patch: redraw with RimLit when used",
-"props": "x,y,k=1,r=0,c=['#fcc42c','#d8881c','#fcf0a0']",
+"mark": "good",
+"fault": "drawn from the real thing, light redrawn; seen by the user in its scene; no studied shot of the same thing",
+"props": "id='key',x,y,k=1,r=0,cut=[6,30,-6,20,0],c=['#fce45c','#fcac14','#c8541c']",
 "from": []
 },
 "PullMagnet": {
@@ -6592,34 +6592,34 @@
 "words": "magnet pull iron physics",
 "mark": "weak",
 "fault": "drawn from the real thing, no studied shot; light still one flat tone and one patch: redraw with RimLit when used",
-"props": "id,t,x=640,y=300,k=1",
+"props": "id,t,x=640,y=300,k=1,r=0,pull=1",
 "from": []
 },
 "SteelSafe": {
 "file": "common.tsx",
 "what": "safe, door opens on gold",
 "words": "bank safe gold money",
-"mark": "weak",
-"fault": "drawn from the real thing, no studied shot; light still one flat tone and one patch: redraw with RimLit when used",
-"props": "id,t,x=640,y=390,k=1,open=0",
+"mark": "good",
+"fault": "drawn from the real thing, light redrawn; seen by the user in its scene; no studied shot of the same thing",
+"props": "id,t,x=640,y=390,k=1,open=0,lock=1",
 "from": []
 },
 "BoxTV": {
 "file": "common.tsx",
 "what": "old television, own picture on it",
 "words": "television screen news",
-"mark": "weak",
-"fault": "drawn from the real thing, no studied shot; light still one flat tone and one patch: redraw with RimLit when used",
-"props": "id,t,x=640,y=400,k=1,snow=0,children",
+"mark": "good",
+"fault": "drawn from the real thing, light redrawn; seen by the user in its scene; no studied shot of the same thing",
+"props": "id,t,x=0,y=0,k=1,snow=0,yaw=-26,pitch=7,children",
 "from": []
 },
 "FilmCam": {
 "file": "common.tsx",
 "what": "camera on three legs",
 "words": "camera film news",
-"mark": "weak",
-"fault": "drawn from the real thing, no studied shot; light still one flat tone and one patch: redraw with RimLit when used",
-"props": "id,t,x=640,y=330,k=1",
+"mark": "good",
+"fault": "drawn from the real thing, light redrawn; seen by the user in its scene; no studied shot of the same thing",
+"props": "id,t,x=640,y=330,k=1,on=1,run=t",
 "from": []
 },
 "FourBlade": {
@@ -6628,15 +6628,15 @@
 "words": "drone fly watch",
 "mark": "weak",
 "fault": "drawn from the real thing, no studied shot; light still one flat tone and one patch: redraw with RimLit when used",
-"props": "t,x,y,k=1,c=['#e8ecfc','#a8b0dc','#3c3484','#fc3c4c']",
+"props": "id='fb',t,x,y,k=1,r=0,top=0,c=['#e8f4fc','#7c9cf4','#2c1c8c','#fc3c4c']",
 "from": []
 },
 "SkinCut": {
 "file": "common.tsx",
 "what": "skin and hair cut, wound opens and closes",
 "words": "skin hair wound scar body blood",
-"mark": "weak",
-"fault": "drawn from the real thing, no studied shot; light still one flat tone and one patch: redraw with RimLit when used",
+"mark": "good",
+"fault": "drawn from the real thing, light redrawn; seen by the user in its scene; no studied shot of the same thing",
 "props": "id,t,cut=0,heal=0",
 "from": []
 },
@@ -6644,35 +6644,35 @@
 "file": "common.tsx",
 "what": "ear cut open, waves run in",
 "words": "ear sound hear body",
-"mark": "weak",
-"fault": "drawn from the real thing, no studied shot; light still one flat tone and one patch: redraw with RimLit when used",
-"props": "id,t",
+"mark": "good",
+"fault": "drawn from the real thing, light redrawn; seen by the user in its scene; no studied shot of the same thing",
+"props": "id,t,beats=[.55,1.65]",
 "from": []
 },
 "ChessMan": {
 "file": "common.tsx",
 "what": "chess figures, four kinds",
 "words": "chess game plan king",
-"mark": "weak",
-"fault": "drawn from the real thing, no studied shot; light still one flat tone and one patch: redraw with RimLit when used",
-"props": "f='pawn',x,y,k=1,r=0,c=['#fcf0e0','#d0b8d8','#ffffff']",
+"mark": "good",
+"fault": "drawn from the real thing, light redrawn; seen by the user in its scene; no studied shot of the same thing",
+"props": "id='cm',f='pawn',x,y,k=1,r=0,shade=1,to=-1,felt='#1c7c5c',under=0,c=['#fffcf0','#fcdcac','#d48c64']",
 "from": []
 },
 "LawHammer": {
 "file": "common.tsx",
 "what": "hammer of the judge",
 "words": "court law judge hammer",
-"mark": "weak",
-"fault": "drawn from the real thing, no studied shot; light still one flat tone and one patch: redraw with RimLit when used",
-"props": "t,x,y,k=1,hit=[.7,1.3,1.9]",
+"mark": "good",
+"fault": "drawn from the real thing, light redrawn; seen by the user in its scene; no studied shot of the same thing",
+"props": "id='lh',t,x,y,k=1,hit=[.75,1.78],w=['#fcb45c','#ec6c2c','#a42c34','#5c1034'],s=['#fcb484','#f0784c','#b43450'],sl:c0=['#6c1c5c','#44104c','#24042c']",
 "from": []
 },
 "WarRocket": {
 "file": "common.tsx",
 "what": "rocket weapon with fire and trail",
 "words": "missile rocket war weapon",
-"mark": "weak",
-"fault": "drawn from the real thing, no studied shot; light still one flat tone and one patch: redraw with RimLit when used",
+"mark": "good",
+"fault": "drawn from the real thing, light redrawn; seen by the user in its scene; no studied shot of the same thing",
 "props": "id,t,x,y,r=-24,k=1",
 "from": []
 },
@@ -6719,7 +6719,7 @@
 "words": "wave tsunami breaker curl surf foam",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; falling lip lands as a straight foam column",
-"props": "id,t,x=0,y=0,k=1,at=.2,d=2.7,c=['#d8fff0','#12a8b8','#0a2c78']",
+"props": "id,t,x=0,y=0,k=1,at=.15,d=2.8,c=['#b4fff0','#14c4dc','#0a50b4']",
 "from": [
 [
 "r6",
@@ -6733,7 +6733,7 @@
 "words": "boat trawler fishing ship cabin rocking",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; ",
-"props": "id,t,x,y,k=1,r=0,c=['#ffd0a0','#e8402c','#6c1040']",
+"props": "id,t,x,y,k=1,r=0,c=['#ff8c5c','#f0302c','#8c0c48']",
 "from": [
 [
 "r6",
@@ -6761,7 +6761,7 @@
 "words": "tornado funnel twister whirlwind storm debris",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; dust at the foot like stones",
-"props": "id,t,x=640,y=590,h=470,c=['#e8e0f0','#8478a8','#2c2050'],lift=true",
+"props": "id,t,x=640,y=590,h=640,c=['#ff8cc4','#7838c8','#2c0c70'],lift=true",
 "from": [
 [
 "r7",
@@ -6775,7 +6775,7 @@
 "words": "farm barn house cottage home red",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; front view only",
-"props": "id,t,x,y,k=1,r=0",
+"props": "id,t,x,y,k=1,r=0,up=0,c=['#ff7c74','#e02c5c','#6c0c5c'],roof=['#7c3cd4','#340c80']",
 "from": [
 [
 "r7",
@@ -6789,7 +6789,7 @@
 "words": "desert dune sand wind ripples dry",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; wind streaks thin",
-"props": "id,t,x,y,w=500,h=200,m=1,c=['#fff0b0','#fcb03c','#e07820'],sh=['#a83c4c','#5c1c54'],smoke=1",
+"props": "id,t,P,cut,c=['#ffe48c','#ffac1c','#c83c24'],fill,smoke",
 "from": [
 [
 "r2",
@@ -6803,7 +6803,7 @@
 "words": "iceberg ice arctic underwater hidden cold",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; ",
-"props": "id,t,x,y,w=400,a=170,b=300,r=0,c=['#ffffff','#a8e4fc','#5c7ce0'],u=['#8cfcf4','#2cb4e4','#1438a8'],dry=false",
+"props": "id,t,x=0,y=0,k=1",
 "from": [
 [
 "r5",
@@ -6817,7 +6817,7 @@
 "words": "whale sea animal deep swim tail",
 "mark": "weak",
 "fault": "drawn from the real thing, light after the shot named; tail thin; only for far away",
-"props": "id,t,x,y,k=1,c=['#5cd4f0','#1c4ca8','#0c1c68']",
+"props": "id,t,x,y,k=1,c=['#7cdcf4','#1c50b8','#0c247c'],hi='#8cf4fc'",
 "from": [
 [
 "r5",
@@ -6831,7 +6831,7 @@
 "words": "glacier calving ice cliff collapse melting",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; ribs of the wall even",
-"props": "id,t,y=520,at=.5,c=['#fff4e0','#a0e0fc','#4c64d0']",
+"props": "id,t,y=500,at=.35,d=1.7",
 "from": [
 [
 "r7",
@@ -6845,7 +6845,7 @@
 "words": "splash water impact drops fountain burst",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; happens once",
-"props": "id,t,x,y,at=1,w=200,h=240,c=['#ffffff','#9cdcf8','#4c78dc']",
+"props": "id,t,x,y,at=1,w=200,h=240,d=.5,c=['#ffffff','#a8c8ff','#6c74f0','#3c34c8']",
 "from": [
 [
 "r7",
@@ -6859,7 +6859,7 @@
 "words": "pine tree forest fir conifer wood",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; ",
-"props": "id,t,x,y,k=1,r=0,sh=0,c=['#b4f08c','#1c8c5c','#0c3c50']",
+"props": "id,t,x,y,k=1,r=0,c=['#ffc42c','#1c7c4c','#0c4444']",
 "from": [
 [
 "r7",
@@ -6873,7 +6873,7 @@
 "words": "landslide mud slope collapse hill soil",
 "mark": "weak",
 "fault": "drawn from the real thing, light after the shot named; mud is one long loaf",
-"props": "id,t,at=.35,d=2.5,g",
+"props": "id,t,at=.15,d=2.7",
 "from": [
 [
 "r7",
@@ -6887,7 +6887,7 @@
 "words": "house building town windows crack shake",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; front view only",
-"props": "id,t,x,y,w=130,h=220,q=0,br=0,sty=0,r=0,c=['#ffe0b0','#f07c4c','#8c2c5c'],roof=['#d8c8ff','#6c4cb0','#341c6c'],on='#ffe46c',lit=.62",
+"props": "id,w=260,h=420,c=['#ff9c4c','#e0383c','#7c0c44'],on='#ffd048',win=[1,0,1,0,0,1,0,1,0],br=0,side=.56",
 "from": [
 [
 "r7",
@@ -6901,7 +6901,7 @@
 "words": "lamp street light post night sway",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; ",
-"props": "t,x,y,h=190,r=0,c='#2c1c54',on='#fff0a0'",
+"props": "t,x,y,h=300,r=0,c='#24063c',on='#ffe48c',lit=1",
 "from": [
 [
 "r7",
@@ -6915,7 +6915,7 @@
 "words": "car vehicle road drive float side",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; simple",
-"props": "id,x,y,k=1,r=0,way=0,c=['#ffd8c0','#f0484c','#6c1448'],lamp=false",
+"props": "id,x,y,k=1,r=0,way:wy=0,c=['#ff9c74','#f0302c','#7c0c3c'],lamp=true",
 "from": [
 [
 "r7",
@@ -6929,7 +6929,7 @@
 "words": "earthquake crack fissure ground split chasm",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; inner wall flat",
-"props": "id,t,e,x=640,y=446,c=['#ffd49c','#b85c4c','#5c1c4c']",
+"props": "id,t,e,x=640,y=470,c=['#ff8c4c','#8c1040','#2c0428']",
 "from": [
 [
 "r7",
@@ -6943,7 +6943,7 @@
 "words": "fire flames burn blaze wildfire heat",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; foot flat: hide it behind ground",
-"props": "id,t,x,y,w=400,h=200,n=9,c=['#e0281c','#fc7c14','#ffcc2c','#fff8b0'],o=1",
+"props": "id,t,x,y,w=400,h=200,n=6,c=['#d81434','#ff6414','#ffb41c','#fff09c'],lean=.25,foot=0",
 "from": [
 [
 "r7",
@@ -6957,7 +6957,7 @@
 "words": "waterfall cascade falls river mist water",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; upper edge even",
-"props": "id,t,x,y,w=230,h=420,c=['#ffffff','#7ce4f4','#1c84c4']",
+"props": "id,t,x,y,w=230,h=620,c=['#e0fff8','#34d4ec','#0c7cb8']",
 "from": [
 [
 "r2",
@@ -6971,7 +6971,7 @@
 "words": "glass shatter crack splinter window slow",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; cracks look like a web",
-"props": "id,t,x=600,y=330,at=.3,br=1,c=['#ffffff','#8ce4f4','#3c7cdc']",
+"props": "id,t,x=600,y=350,at=.3,br=.8,c=['#ffffff','#a8f0f4','#4cc0e4','#1c88c0']",
 "from": [
 [
 "r7",
@@ -6985,7 +6985,7 @@
 "words": "avalanche snow slide mountain powder rush",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; ",
-"props": "id,t,g,x0=330,xF,c=['#ffffff','#cfe2ff','#6c88e4']",
+"props": "id,t,p=0,c=['#ffffff','#a8d8ff','#4c8cf4']",
 "from": [
 [
 "r7",
@@ -6999,7 +6999,7 @@
 "words": "storm sea waves ocean foam rough",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; ",
-"props": "id,t,y,a=70,l=300,v=70,c=['#c8fff4','#147ca4','#0a2460'],cap='#ffffff'",
+"props": "id,t,x=0,y=0,k=1,c=['#4cc8ff','#1c4cd0','#0c1c84'],cap='#e0f8ff',f=1,calm=0",
 "from": [
 [
 "r7",
@@ -7041,7 +7041,7 @@
 "words": "foreground tissue frame dark blur organ",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; much alike in all organ scenes",
-"props": "id,t,c=['#4c0c4c','#24063c'],at=[0,1,2,3]",
+"props": "id,t,c=['#4c0c4c','#24063c'],at=[0,3]",
 "from": [
 [
 "r10",
@@ -7092,7 +7092,7 @@
 "words": "stomach digestion food acid churn gut",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; gullet pokes into the stomach",
-"props": "id,t,c=['#ffd8c8','#f4708c','#a4246c']",
+"props": "id,t,c=['#ffb0d0','#ff4ca0','#8c0c58']",
 "from": [
 [
 "r8",
@@ -7106,7 +7106,7 @@
 "words": "liver detox bile portal vein gallbladder",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; vessels close to too much",
-"props": "id,t,c=['#ffb890','#c8404c','#641044']",
+"props": "id,t,c=['#ff8c5c','#f0382c','#9c0c44']",
 "from": [
 [
 "r9",
@@ -7120,7 +7120,7 @@
 "words": "villi intestine bowel absorb nutrients gut lining",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; a row looks even",
-"props": "id,t,x,y,h=360,w=62,r=0,c=['#ffd0c0','#f4688c','#a01c68'],open=true",
+"props": "id,t,x,y,h=360,w=62,r=0,c=['#ffb4cc','#ff4c98','#a80c78'],open=true",
 "from": [
 [
 "r9",
@@ -7134,7 +7134,7 @@
 "words": "lungs breathing bronchi alveoli air trachea",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; air dots tiny",
-"props": "id,t,b=0,out=false,c=['#ffd0c4','#e8688c','#7c1c64']",
+"props": "id,t,b=0,c=['#ff9c64','#ff4c3c','#b81454']",
 "from": [
 [
 "r10",
@@ -7148,7 +7148,7 @@
 "words": "muscle sarcomere actin myosin contraction fibre",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; needs a voice line",
-"props": "id,t,y,h=120,q=0,x=640,L=430,c=['#ff5c84','#ffd45c','#8c1c7c']",
+"props": "id,t,q=0",
 "from": [
 [
 "r6",
@@ -7162,7 +7162,7 @@
 "words": "bone marrow femur spongy skeleton blood",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; ",
-"props": "id,t,c=['#fffbe8','#f4d8a8','#b87c74']",
+"props": "id,t,c=['#fff4c8','#ffd48c','#e07c6c']",
 "from": [
 [
 "r3",
@@ -7176,7 +7176,7 @@
 "words": "nerve hand touch signal finger median",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; bones partly hidden",
-"props": "id,t,touch=3,c=['#7cf0f0','#1c6c9c','#0c2460']",
+"props": "id,t,touch=.55,c=['#4ce4f0','#1484c4','#123c94']",
 "from": [
 [
 "r3",
@@ -7190,7 +7190,7 @@
 "words": "fetus baby womb unborn embryo pregnancy",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; hands simple",
-"props": "id,t,c=['#fffbe0','#ffb494','#c4487c'],children",
+"props": "id,t,c=['#ffd8a4','#ff9470','#d83c74'],children",
 "from": [
 [
 "r9",
@@ -7204,7 +7204,7 @@
 "words": "umbilical cord placenta artery vein birth",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; ",
-"props": "id,t,P,w=17",
+"props": "id,t,P,w=22",
 "from": [
 [
 "r9",
@@ -7660,7 +7660,7 @@
 "words": "market stall awning seller fruit street",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; cloth hides some faces",
-"props": "id,t,x,y,k=1,w=340,h=330,c=['#f43c4c','#fcf0dc'],goods=['#fc8c2c','#f43c3c','#7ccc3c','#fcd43c'],man=['#fcc43c','#3c3c8c','#c87850','#2c0c24','#3c1c34'],head={h",
+"props": "id,t,x,y,k=1,w=340,h=330,c=['#f43c4c','#fcf0dc'],goods=['#fc8c2c','#f43c3c','#7ccc3c','#fcd43c'],man=['#fcc43c','#3c3c8c','#c87850','#2c0c24','#3c1c34'],head={hair:'curl',skull:'round',mood:1",
 "from": [
 [
 "r5",
@@ -7808,55 +7808,13 @@
 ]
 ]
 },
-"Whale": {
-"file": "beasts.tsx",
-"what": "big whale, the beat runs from breast to flukes, long arms",
-"words": "whale sea swim giant ocean calf",
-"mark": "good",
-"fault": "drawn from the real thing, light after the shot named; far fluke stands up like a fin at some moments",
-"props": "id,t,x,y,k=1,f=1,beat=1.5,c=['#a8f8fc','#2c6cc8','#101c6c','#c8e8f4','#5c94cc']",
-"from": [
-[
-"r7",
-7
-]
-]
-},
-"Shark": {
-"file": "beasts.tsx",
-"what": "shark from the side, tail gets short and long, light and dark",
-"words": "shark sea predator teeth fin danger",
-"mark": "good",
-"fault": "drawn from the real thing, light after the shot named; body wave is quiet in stills, the tail carries it; mouth looks a little friendly",
-"props": "id,t,x,y,k=1,f=1,beat=3,c=['#b8fcf0','#3c7ca4','#143c64','#d8f0ec']",
-"from": [
-[
-"r7",
-15
-]
-]
-},
-"Snake": {
-"file": "beasts.tsx",
-"what": "snake on its own track, tongue flicks",
-"words": "snake crawl reptile tongue pattern wave",
-"mark": "good",
-"fault": "drawn from the real thing, light after the shot named; ground is seen from above, trees from the side",
-"props": "id,t,x,y,k=1,f=1,v=150,L=760,c=['#f4fc8c','#2cb45c','#0c4c54','#fcc43c','#7c1c54']",
-"from": [
-[
-"r7",
-57
-]
-]
-},
 "OrbWeb": {
 "file": "beasts.tsx",
 "what": "wheel web with dew and one winding thread",
 "words": "web net thread dew trap silk",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; nothing seen",
-"props": "id,t,x,y,r=300,n=19,rows=13,c='#e8dcfc',dew='#fff8dc',gap=.16",
+"props": "id,t,x,y,r=640,A,rows=[.24,.52,.84],gone=['1_1','3_2'],c='#d0b4ff',hot='#ffe49c',shake=0",
 "from": [
 [
 "r2",
@@ -7870,39 +7828,11 @@
 "words": "spider legs web hunter crawl eight",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; pattern on the back is simple",
-"props": "id,t,x,y,a=0,k=1,way=0,c=['#fcd49c','#c8542c','#4c1434','#fcecc0','#2c0c2c']",
+"props": "id,t,x,y,a=0,k=1,way=0,sh=1,c=['#ffb83c','#fc5c24','#b01c3c','#54083c','#fff0a8']",
 "from": [
 [
 "r2",
 5
-]
-]
-},
-"DustFlower": {
-"file": "beasts.tsx",
-"what": "wide flower with petals and a heart of dust; `plain` = cheap version",
-"words": "flower petals pollen bloom garden daisy",
-"mark": "good",
-"fault": "drawn from the real thing, light after the shot named; the plain version is flat close up",
-"props": "id,t,x,y,k=1,n=13,stem=300,flat=.46,lean=0,plain=0,c=['#ffe4f0','#fc6cac','#b81c7c','#fcd434','#c8641c','#2c8c4c']",
-"from": [
-[
-"r9",
-22
-]
-]
-},
-"Bee": {
-"file": "beasts.tsx",
-"what": "bee from the side, wings too fast to see, pollen on the legs",
-"words": "bee honey insect wings pollen stripes",
-"mark": "good",
-"fault": "drawn from the real thing, light after the shot named; only its pollen leg touches the petal",
-"props": "id,t,x,y,k=1,f=1,tilt=0,c=['#fff0a0','#fcac1c','#a8480c','#2c1024','#e8f8fc']",
-"from": [
-[
-"r9",
-22
 ]
 ]
 },
@@ -7920,227 +7850,17 @@
 ]
 ]
 },
-"RunHorse": {
-"file": "beasts.tsx",
-"what": "horse at gallop, four contacts and then all in the air",
-"words": "horse gallop run mane speed ride",
-"mark": "good",
-"fault": "drawn from the real thing, light after the shot named; chest and rump a little smooth; mane is one dark mass",
-"props": "id,t,x,y,k=1,f=1,pace=1.5,c=['#ffd88c','#b84c24','#4c1434','#2c0c2c','#1c0820']",
-"from": [
-[
-"r5",
-10
-]
-]
-},
-"Lion": {
-"file": "beasts.tsx",
-"what": "lion walks; `roar` 0-1 opens the jaw",
-"words": "lion roar mane king walk savanna",
-"mark": "good",
-"fault": "drawn from the real thing, light after the shot named; when the mouth is closed a little tongue still shows",
-"props": "id,t,x,y,k=1,f=1,pace=.62,roar=0,c=['#fff0a8','#e89434','#a0441c','#7c2414','#3c0c1c','#f8c06c']",
-"from": [
-[
-"r5",
-80
-]
-]
-},
-"Wolf": {
-"file": "beasts.tsx",
-"what": "wolf stands and howls at the moon",
-"words": "wolf howl moon night pack lonely",
-"mark": "weak",
-"fault": "drawn from the real thing, light after the shot named; legs look a little like cut paper (hard light strips), head small for the neck",
-"props": "id,t,x,y,k=1,f=1,call=1,c=['#c8ecfc','#48549c','#14123c','#8c9ccc','#a8c8fc']",
-"from": [
-[
-"r7",
-21
-]
-]
-},
-"Elephant": {
-"file": "beasts.tsx",
-"what": "elephant walks, trunk late, ear beats; `small` = calf",
-"words": "elephant trunk tusk heavy walk ear",
-"mark": "good",
-"fault": "drawn from the real thing, light after the shot named; far feet mix with near feet when they pass",
-"props": "id,t,x,y,k=1,f=1,pace=.5,small=0,c=['#fcf0c0','#8c84ac','#3c3068','#fff4d8','#c8789c']",
-"from": [
-[
-"r11",
-1
-]
-]
-},
-"Cow": {
-"file": "beasts.tsx",
-"what": "cow chews, tail and ear move",
-"words": "cow milk farm chew patches udder",
-"mark": "good",
-"fault": "drawn from the real thing, light after the shot named; neck a little thin",
-"props": "id,t,x,y,k=1,f=1,c=['#ffffff','#f0ecf4','#8c7cb8','#4c2444','#fca4b4','#e8d0a0']",
-"from": [
-[
-"r11",
-1
-]
-]
-},
-"Sheep": {
-"file": "beasts.tsx",
-"what": "sheep with wool, eats grass",
-"words": "sheep wool graze farm flock lamb",
-"mark": "good",
-"fault": "drawn from the real thing, light after the shot named; nothing seen",
-"props": "id,t,x,y,k=1,f=1,c=['#ffffff','#f4e8dc','#b494c0','#3c2444']",
-"from": [
-[
-"r11",
-1
-]
-]
-},
-"Hen": {
-"file": "beasts.tsx",
-"what": "hen walks with held head, `peck` 0-1",
-"words": "hen chicken peck farm feather comb",
-"mark": "good",
-"fault": "drawn from the real thing, light after the shot named; the peck goes down only about halfway in the stills",
-"props": "id,t,x,y,k=1,f=1,pace=1.1,peck=0,c=['#fff0c0','#e8743c','#8c2434','#2c3c6c','#f42c44','#fcbc34']",
-"from": [
-[
-"r5",
-45
-]
-]
-},
-"Chick": {
-"file": "beasts.tsx",
-"what": "small chick runs after",
-"words": "chick baby small yellow run follow",
-"mark": "good",
-"fault": "drawn from the real thing, light after the shot named; nothing seen",
-"props": "id,t,x,y,k=1,f=1,s=0,c=['#fffcd0','#fcd434','#d8841c','#f46c2c']",
-"from": [
-[
-"r5",
-45
-]
-]
-},
-"HuntDino": {
-"file": "beasts.tsx",
-"what": "two-legged feathered hunter, stiff tail",
-"words": "dinosaur hunter raptor run teeth feathers",
-"mark": "good",
-"fault": "drawn from the real thing, light after the shot named; far arm hardly seen; belly edge hard",
-"props": "id,t,x,y,k=1,f=1,pace=1.35,bite=.4,c=['#fcf08c','#1c9c84','#0c3c5c','#0c2c4c','#fc5c34','#f4d49c']",
-"from": [
-[
-"r5",
-10
-]
-]
-},
-"TreeDino": {
-"file": "beasts.tsx",
-"what": "long-necked giant eats from a tree",
-"words": "dinosaur neck giant leaves tall eat",
-"mark": "good",
-"fault": "drawn from the real thing, light after the shot named; stands still, only neck, tail and jaw move",
-"props": "id,t,x,y,k=1,f=1,reach=-66,leaf='#5cd43c',c=['#fcf4a4','#4c8cc4','#1c2c74','#2c5ca4','#b8dcd4']",
-"from": [
-[
-"r11",
-1
-]
-]
-},
 "FlyDino": {
 "file": "beasts.tsx",
 "what": "flying dinosaur, the wing tip comes after the arm",
 "words": "pterosaur flying wing beak sky glide",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; wing covers the body on the down beat",
-"props": "id,t,x,y,k=1,f=1,beat=3.6,c=['#fff4b8','#a83c5c','#3c1444','#e85c4c','#fcb45c','#fcd45c']",
+"props": "id,t,x,y,k=1,f=1,beat=3.6,pitch=30,yaw=18,c=['#fff4b8','#a83c5c','#3c1444','#e85c4c','#fcb45c','#fcd45c']",
 "from": [
 [
 "r6",
 35
-]
-]
-},
-"TripodAnt": {
-"file": "beasts.tsx",
-"what": "ant, three feet stand while three go, carries a leaf",
-"words": "ant insect leaf carry work legs",
-"mark": "good",
-"fault": "drawn from the real thing, light after the shot named; near and far legs cross and get tight for a moment",
-"props": "id,t,x,y,k=1,f=1,pace=1.5,load=1,c=['#ffd0a0','#b83c24','#3c0c2c','#6c1c2c'],leaf=['#d8fc6c','#54c43c','#146c4c']",
-"from": [
-[
-"r2",
-22
-]
-]
-},
-"Camel": {
-"file": "beasts.tsx",
-"what": "camel goes left pair then right pair, cloth late",
-"words": "camel desert hump caravan sand walk",
-"mark": "good",
-"fault": "drawn from the real thing, light after the shot named; nothing seen",
-"props": "id,t,x,y,k=1,f=1,pace=.58,cloth=1,c=['#fff0b8','#d88c3c','#8c3c34','#a85424','#4c1c2c'],cl2=['#fc4c5c','#fcc43c','#2ca49c']",
-"from": [
-[
-"r5",
-10
-]
-]
-},
-"Penguin": {
-"file": "beasts.tsx",
-"what": "penguin waddles, stands, or slides on its belly (`slide`)",
-"words": "penguin ice cold slide waddle flock",
-"mark": "good",
-"fault": "drawn from the real thing, light after the shot named; sliding one: head joint is steep",
-"props": "id,t,x,y,k=1,f=1,ph=0,goes=1,slide=0,c=['#a8e4fc','#2c3468','#0c0c34','#fffaf0','#b4b4e4','#fcc43c','#fc7c4c']",
-"from": [
-[
-"r5",
-13
-]
-]
-},
-"RoofTree": {
-"file": "beasts.tsx",
-"what": "flat-roofed tree, every id is another tree",
-"words": "acacia tree savanna shade Africa dry",
-"mark": "good",
-"fault": "drawn from the real thing, light after the shot named; nothing seen",
-"props": "id,t,x,y,k=1,c=['#fcc45c','#7c5c2c','#3c2434'],trunk='#2c1024'",
-"from": [
-[
-"r5",
-10
-]
-]
-},
-"Sink": {
-"file": "beasts.tsx",
-"what": "not exported: darkens all that is far from the light",
-"words": "vignette dark focus light quiet edge",
-"mark": "good",
-"fault": "drawn from the real thing, light after the shot named; nothing seen",
-"props": "id,x,y,r=720,c='#12042c',o=.7",
-"from": [
-[
-"r7",
-7
 ]
 ]
 },
@@ -9897,6 +9617,1462 @@
 [
 "r7",
 71
+]
+]
+},
+"WhalePass": {
+"file": "beasts.tsx",
+"what": "big whale, the beat runs from breast to flukes, long arms",
+"words": "whale sea swim giant ocean calf",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,beat=1.7,c=['#5cb8ff','#1c50e8','#1c2cb4','#0c1470','#b4f0ff','#4c98f4']",
+"from": [
+[
+"r7",
+7
+]
+]
+},
+"SharkFront": {
+"file": "beasts.tsx",
+"what": "shark from the side, tail gets short and long, light and dark",
+"words": "shark sea predator teeth fin danger",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,x,y,k=1,beat=3.1,jaw=0,c=['#4cd4d8','#1488a8','#0c5c88','#083860','#e0fff0','#7cdcd0']",
+"from": [
+[
+"r7",
+15
+]
+]
+},
+"SnakeGlide": {
+"file": "beasts.tsx",
+"what": "snake on its own track, tongue flicks",
+"words": "snake crawl reptile tongue pattern wave",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,s,t,turn=0,up=0,tk=0,c=['#ffdc54','#fcac1c','#e4581c','#8c0c4c','#ffe8a0'],dark='#4c0830',x=640,hor=226,F=500",
+"from": [
+[
+"r7",
+57
+]
+]
+},
+"BeeBig": {
+"file": "beasts.tsx",
+"what": "bee from the side, wings too fast to see, pollen on the legs",
+"words": "bee honey insect wings pollen stripes",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,x,y,k=1,tilt=0,dust=0,land=0,c=['#ffe45c','#ffb41c','#e8641c','#38083c','#e4f4ff']",
+"from": [
+[
+"r9",
+22
+]
+]
+},
+"HorseRun": {
+"file": "beasts.tsx",
+"what": "horse at gallop, four contacts and then all in the air",
+"words": "horse gallop run mane speed ride",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,w,t,x,y,k=1,legs,c=['#ff9440','#e43434','#a81844','#54105c','#38064c','#6c0c50','#b42454','#16022c']",
+"from": [
+[
+"r5",
+10
+]
+]
+},
+"LionFront": {
+"file": "beasts.tsx",
+"what": "lion walks; `roar` 0-1 opens the jaw",
+"words": "lion roar mane king walk savanna",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,x,y,k=1,pace=.46,look=0,jaw=0,c=['#ffd868','#fcac28','#e06018','#b01c28','#74102c','#40062c']",
+"from": [
+[
+"r5",
+80
+]
+]
+},
+"WolfCall": {
+"file": "beasts.tsx",
+"what": "wolf stands and howls at the moon",
+"words": "wolf howl moon night pack lonely",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,up=1,jaw=1,ear=1,c=['#7c9cfc','#2c30a8','#1c1478','#0c0444','#e83c74']",
+"from": [
+[
+"r7",
+21
+]
+]
+},
+"ElephantFront": {
+"file": "beasts.tsx",
+"what": "elephant walks, trunk late, ear beats; `small` = calf",
+"words": "elephant trunk tusk heavy walk ear",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,x,y,k=1,pace=.42,s0=.1,calf=0,sd=1,c=['#b468fc','#7c34e0','#5418b0','#300c74','#e444b0','#fff0c8']",
+"from": [
+[
+"r11",
+1
+]
+]
+},
+"CowHead": {
+"file": "beasts.tsx",
+"what": "cow chews, tail and ear move",
+"words": "cow milk farm chew patches udder",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,O,a,ch,c",
+"from": [
+[
+"r11",
+1
+]
+]
+},
+"SheepHead": {
+"file": "beasts.tsx",
+"what": "sheep with wool, eats grass",
+"words": "sheep wool graze farm flock lamb",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,O,a,ch,f=1,c",
+"from": [
+[
+"r11",
+1
+]
+]
+},
+"HenBig": {
+"file": "beasts.tsx",
+"what": "hen walks with held head, `peck` 0-1",
+"words": "hen chicken peck farm feather comb",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,x,y,k=1,w=0,dn=0,sd=1,c=['#ffb03c','#fc6420','#c42430','#5c0c4c','#fc1c44','#ffd83c']",
+"from": [
+[
+"r5",
+45
+]
+]
+},
+"ChickBig": {
+"file": "beasts.tsx",
+"what": "small chick runs after",
+"words": "chick baby small yellow run follow",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,x,y,k=1,f=1,s=0,run=1,dn=0,c=['#fff48c','#ffcc24','#f08414','#f4481c']",
+"from": [
+[
+"r5",
+45
+]
+]
+},
+"Raptor": {
+"file": "beasts.tsx",
+"what": "two-legged feathered hunter, stiff tail",
+"words": "dinosaur hunter raptor run teeth feathers",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,w,x,y,k=1,bite=0,c=['#6ca4ff','#3454f4','#2024a4','#140c5c','#ff6c2c','#8ce4fc']",
+"from": [
+[
+"r5",
+10
+]
+]
+},
+"LongHead": {
+"file": "beasts.tsx",
+"what": "long-necked giant eats from a tree",
+"words": "dinosaur neck giant leaves tall eat",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,O,a,jaw,c,leaf=1",
+"from": [
+[
+"r11",
+1
+]
+]
+},
+"AntBig": {
+"file": "beasts.tsx",
+"what": "ant, three feet stand while three go, carries a leaf",
+"words": "ant insect leaf carry work legs",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,x,y,k=1,pace=1.35,lite=0,sd=1,c=['#ff9c3c','#e8341c','#a0142c','#480830'],lf=['#d8fc4c','#6cd42c','#1c9450']",
+"from": [
+[
+"r2",
+22
+]
+]
+},
+"CamelWalk": {
+"file": "beasts.tsx",
+"what": "camel goes left pair then right pair, cloth late",
+"words": "camel desert hump caravan sand walk",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,x,y,k=1,f=1,pace=.5,s0=0,fat=0,sd=1,far:lite=0,c=['#ffcc54','#fc9424','#d4441c','#7c1434','#fff08c']",
+"from": [
+[
+"r5",
+10
+]
+]
+},
+"PenguinSide": {
+"file": "beasts.tsx",
+"what": "penguin waddles, stands, or slides on its belly (`slide`)",
+"words": "penguin ice cold slide waddle flock",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,x,y,k=1,f=1,w=0,bow=0,wing=0,bill=0,chick=0,cry=0,sd=1,c=['#5c74fc','#28209c','#140c5c','#f0e8ff','#a48cfc','#ffc02c','#fc6c3c']",
+"from": [
+[
+"r5",
+13
+]
+]
+},
+"PenguinSlide": {
+"file": "beasts.tsx",
+"what": "penguin slides on its belly",
+"words": "penguin slide ice belly",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,x,y,k=1,c=['#5c74fc','#28209c','#140c5c','#ece4ff','#a48cfc','#ffc02c','#fc6c3c']",
+"from": []
+},
+"RaptorFront": {
+"file": "beasts.tsx",
+"what": "two-legged hunter with open jaw, near",
+"words": "dinosaur hunter teeth jaw near",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,w,x,y,k=1,bite=0,c=['#6ca4ff','#3454f4','#2024a4','#140c5c','#ff6c2c','#8ce4fc']",
+"from": []
+},
+"Prey": {
+"file": "beasts.tsx",
+"what": "small two-legged runner flees",
+"words": "dinosaur small run flee",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "t,x,y,k=1,s=0,c=['#ffb03c','#f0641c','#7c1c3c']",
+"from": []
+},
+"Gazelle": {
+"file": "beasts.tsx",
+"what": "far gazelle silhouette leaps",
+"words": "gazelle leap flee far",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "x,y,k=1,f=1,t,hop=0,c='#c8341c'",
+"from": []
+},
+"RunFox": {
+"file": "forces.tsx",
+"what": "fox-like canine flees at gallop",
+"words": "fox wolf dog run flee fire",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,x,y,k=1,c=['#5c6cc8','#2c2c7c','#140c44'],hot='#ff9c2c'",
+"from": []
+},
+"RamNear": {
+"file": "forces.tsx",
+"what": "ram with curled horns, frightened",
+"words": "ram sheep horn mountain fear",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,x,y,k=1,cry=0,q=[.9,-.1],c=['#ffd49c','#c86c3c','#6c1c44'],w=['#fff0c8','#e8a46c','#a04454']",
+"from": []
+},
+"WetCat": {
+"file": "forces.tsx",
+"what": "cat with bristled tail, afraid of water",
+"words": "cat fear wet roof",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,x,y,k=1,q=[0,.4],c=['#ffc45c','#f0702c','#8c1c4c']",
+"from": []
+},
+"FallParrot": {
+"file": "forces.tsx",
+"what": "parrot flies off",
+"words": "parrot bird jungle fly",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,x,y,k=1,r=0",
+"from": []
+},
+"SkiFlee": {
+"file": "forces.tsx",
+"what": "skier flees, knees bent, side view",
+"words": "ski skier snow flee winter",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,x,y,k=1,c=['#ff9c5c','#f0342c','#8c0c4c']",
+"from": []
+},
+"RunWoman": {
+"file": "forces.tsx",
+"what": "woman recoils in fright",
+"words": "woman fear recoil hands",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,x,y,k=1,r=-17,c=['#5ce4d4','#0c8c94','#0a4c64'],sk=['#ffb48c','#c8604c'],hr='#3c1034'",
+"from": []
+},
+"WindWalker": {
+"file": "forces.tsx",
+"what": "person in scarf points into the wind",
+"words": "desert wind scarf person",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,x,y,k=1,r=8,c=['#5cd4e0','#1c84b4','#124474'],scarf=['#fff4c8','#f4c45c'],sk=['#c8683c','#8c3834']",
+"from": []
+},
+"AwayMini": {
+"file": "wheels.tsx",
+"what": "small far walkers, each other clothes",
+"words": "walk street far crowd",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,x,y,k=1,c,ph=0,bag=0,sh='#a41c54',lx=1",
+"from": []
+},
+"MarketWalker": {
+"file": "wheels.tsx",
+"what": "market people: bearded man, woman with basket, old man with cane",
+"words": "market people walk crowd",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,x,y,k=1,kind='cap',ph=0,f=1,sh='#ec8c30',c",
+"from": []
+},
+"RunnerTop": {
+"file": "common.tsx",
+"what": "runner seen from above",
+"words": "run runner above flee",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,x,y,a=0,k=1.15,speed=.65,legs=.86,sh=[.42,.3],vp=[600,330],c=['#1c9cb4','#1cc4d4','#0c6c94'],leg=['#3c2cc4','#2c1c94'],skin=['#fcb48c','#e07c5c'],hair=['#3c1048','#8c2c5c'],pack=['#f4544c','#fc9474','#a42c64']",
+"from": []
+},
+"Juror": {
+"file": "common.tsx",
+"what": "five different jurors with faces",
+"words": "jury court people faces",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,x,y,k=1,m=1,r=0,look,s,h,co,mood='calm',w=0,shut=0",
+"from": []
+},
+"PopCastle": {
+"file": "common.tsx",
+"what": "paper castle rises from a book",
+"words": "castle paper book story",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id",
+"from": []
+},
+"DiveBoat": {
+"file": "beasts.tsx",
+"what": "small research submarine",
+"words": "submarine sea light deep",
+"mark": "good",
+"fault": "approved by the user in its whole scene; drawn for that view and size only",
+"props": "id,t,x,y,k=1,a=0",
+"from": []
+},
+"trainbridge": {
+"file": "wheels.tsx",
+"what": "whole picture: steam train comes over a stone bridge at sunset",
+"words": "train railway steam bridge travel sunset",
+"mark": "good",
+"fault": "seen by the user as number 1; example/wheels",
+"kind": true,
+"from": [
+[
+"r5",
+12
+]
+]
+},
+"cargosea": {
+"file": "wheels.tsx",
+"what": "whole picture: cargo ship and a sailor at sea",
+"words": "ship cargo sea sailor trade ocean",
+"mark": "good",
+"fault": "seen by the user as number 2; example/wheels",
+"kind": true,
+"from": [
+[
+"r6",
+35
+]
+]
+},
+"subbeam": {
+"file": "wheels.tsx",
+"what": "whole picture: submarine with a beam in the deep",
+"words": "submarine deep sea light explore",
+"mark": "good",
+"fault": "seen by the user as number 3; example/wheels",
+"kind": true,
+"from": [
+[
+"r7",
+58
+]
+]
+},
+"heliflight": {
+"file": "wheels.tsx",
+"what": "whole picture: rescue helicopter lifts a person, a signal flare",
+"words": "helicopter rescue mountain night flare emergency",
+"mark": "good",
+"fault": "seen by the user as number 4; example/wheels",
+"kind": true,
+"from": [
+[
+"r7",
+7
+]
+]
+},
+"bikerider": {
+"file": "wheels.tsx",
+"what": "whole picture: person rides a bicycle",
+"words": "bicycle bike ride cycle road",
+"mark": "good",
+"fault": "seen by the user as number 5; example/wheels",
+"kind": true,
+"from": [
+[
+"r5",
+10
+]
+]
+},
+"motoride": {
+"file": "wheels.tsx",
+"what": "whole picture: person rides a motorbike",
+"words": "motorbike motorcycle speed road night",
+"mark": "good",
+"fault": "seen by the user as number 6; example/wheels",
+"kind": true,
+"from": [
+[
+"r6",
+223
+]
+]
+},
+"oildusk": {
+"file": "wheels.tsx",
+"what": "whole picture: oil pump at dusk, a worker waves",
+"words": "oil pump energy petrol fuel worker",
+"mark": "good",
+"fault": "seen by the user as number 7; example/wheels",
+"kind": true,
+"from": [
+[
+"r5",
+12
+]
+]
+},
+"redrover": {
+"file": "wheels.tsx",
+"what": "whole picture: rover on a red planet",
+"words": "mars rover planet space explore",
+"mark": "good",
+"fault": "seen by the user as number 8; example/wheels",
+"kind": true,
+"from": [
+[
+"r3",
+33
+]
+]
+},
+"cranesite": {
+"file": "wheels.tsx",
+"what": "whole picture: worker guides a beam high over a city",
+"words": "crane building construction worker city",
+"mark": "good",
+"fault": "seen by the user as number 9; example/wheels",
+"kind": true,
+"from": [
+[
+"r5",
+51
+]
+]
+},
+"boxport": {
+"file": "wheels.tsx",
+"what": "whole picture: container port with a signal man",
+"words": "port container trade harbour logistics",
+"mark": "good",
+"fault": "seen by the user as number 10; example/wheels",
+"kind": true,
+"from": [
+[
+"r7",
+57
+]
+]
+},
+"planerise": {
+"file": "wheels.tsx",
+"what": "whole picture: plane takes off over a child on its father",
+"words": "plane airport flight takeoff child father",
+"mark": "good",
+"fault": "seen by the user as number 11; example/wheels",
+"kind": true,
+"from": [
+[
+"r5",
+58
+]
+]
+},
+"barnfarm": {
+"file": "wheels.tsx",
+"what": "whole picture: tractor in a field before a barn",
+"words": "farm tractor field barn harvest",
+"mark": "good",
+"fault": "seen by the user as number 12; example/wheels",
+"kind": true,
+"from": [
+[
+"r7",
+45
+]
+]
+},
+"rockcastle": {
+"file": "wheels.tsx",
+"what": "whole picture: old man with lamp before a castle, drawbridge falls",
+"words": "castle night medieval king gate old",
+"mark": "good",
+"fault": "seen by the user as number 13; example/wheels",
+"kind": true,
+"from": [
+[
+"r5",
+12
+]
+]
+},
+"oldtemple": {
+"file": "wheels.tsx",
+"what": "whole picture: ancient temple with a fire",
+"words": "temple ancient greek ruin history fire",
+"mark": "good",
+"fault": "seen by the user as number 14; example/wheels",
+"kind": true,
+"from": [
+[
+"r5",
+12
+]
+]
+},
+"awnstreet": {
+"file": "wheels.tsx",
+"what": "whole picture: fruit market, woman picks an orange",
+"words": "market fruit shop food street trade",
+"mark": "good",
+"fault": "seen by the user as number 15; example/wheels",
+"kind": true,
+"from": [
+[
+"r5",
+53
+]
+]
+},
+"homekitchen": {
+"file": "wheels.tsx",
+"what": "whole picture: kitchen, pot boils",
+"words": "kitchen cook pot home steam food",
+"mark": "good",
+"fault": "seen by the user as number 16; example/wheels",
+"kind": true,
+"from": [
+[
+"r5",
+53
+]
+]
+},
+"schoolroom": {
+"file": "wheels.tsx",
+"what": "whole picture: class with globe and children",
+"words": "school class teacher child learn globe",
+"mark": "good",
+"fault": "seen by the user as number 17; example/wheels",
+"kind": true,
+"from": [
+[
+"r4",
+0
+]
+]
+},
+"daystreet": {
+"file": "wheels.tsx",
+"what": "whole picture: woman walks a dog in the evening street",
+"words": "street city walk dog evening",
+"mark": "good",
+"fault": "seen by the user as number 18; example/wheels",
+"kind": true,
+"from": [
+[
+"r7",
+21
+]
+]
+},
+"robotwalk": {
+"file": "wheels.tsx",
+"what": "whole picture: robot walks through a corridor",
+"words": "robot machine future ai walk",
+"mark": "good",
+"fault": "seen by the user as number 19; example/wheels",
+"kind": true,
+"from": [
+[
+"r6",
+224
+]
+]
+},
+"gearline": {
+"file": "wheels.tsx",
+"what": "whole picture: factory line with wheels and arms",
+"words": "factory gear machine industry robot arm",
+"mark": "good",
+"fault": "seen by the user as number 20; example/wheels",
+"kind": true,
+"from": [
+[
+"r6",
+1
+]
+]
+},
+"whaleswim": {
+"file": "beasts.tsx",
+"what": "whole picture: whale passes over a small boat",
+"words": "whale sea ocean giant swim",
+"mark": "good",
+"fault": "seen by the user as number 21; example/beasts",
+"kind": true,
+"from": [
+[
+"r7",
+7
+]
+]
+},
+"sharkside": {
+"file": "beasts.tsx",
+"what": "whole picture: shark in the sea",
+"words": "shark sea danger teeth predator",
+"mark": "good",
+"fault": "seen by the user as number 22; example/beasts",
+"kind": true,
+"from": [
+[
+"r7",
+15
+]
+]
+},
+"snakecrawl": {
+"file": "beasts.tsx",
+"what": "whole picture: snake glides through a jungle",
+"words": "snake jungle reptile crawl",
+"mark": "good",
+"fault": "seen by the user as number 23; example/beasts",
+"kind": true,
+"from": [
+[
+"r7",
+57
+]
+]
+},
+"spiderweb": {
+"file": "beasts.tsx",
+"what": "whole picture: spider in its web with a lantern",
+"words": "spider web insect night trap",
+"mark": "good",
+"fault": "seen by the user as number 24; example/beasts",
+"kind": true,
+"from": [
+[
+"r2",
+5
+]
+]
+},
+"beeflower": {
+"file": "beasts.tsx",
+"what": "whole picture: bee on a flower",
+"words": "bee flower honey pollen insect garden",
+"mark": "good",
+"fault": "seen by the user as number 25; example/beasts",
+"kind": true,
+"from": [
+[
+"r9",
+22
+]
+]
+},
+"butterflyfly": {
+"file": "beasts.tsx",
+"what": "whole picture: butterfly flies over flowers",
+"words": "butterfly flower fly spring insect",
+"mark": "good",
+"fault": "seen by the user as number 26; example/beasts",
+"kind": true,
+"from": [
+[
+"r5",
+69
+]
+]
+},
+"horserun": {
+"file": "beasts.tsx",
+"what": "whole picture: horse runs from a fire",
+"words": "horse run gallop fire flee",
+"mark": "good",
+"fault": "seen by the user as number 27; example/beasts",
+"kind": true,
+"from": [
+[
+"r5",
+10
+]
+]
+},
+"lionwalk": {
+"file": "beasts.tsx",
+"what": "whole picture: lion comes near",
+"words": "lion savanna king predator africa",
+"mark": "good",
+"fault": "seen by the user as number 28; example/beasts",
+"kind": true,
+"from": [
+[
+"r5",
+80
+]
+]
+},
+"wolfhowl": {
+"file": "beasts.tsx",
+"what": "whole picture: wolf howls before the moon",
+"words": "wolf howl moon night lonely",
+"mark": "good",
+"fault": "seen by the user as number 29; example/beasts",
+"kind": true,
+"from": [
+[
+"r7",
+21
+]
+]
+},
+"elephantwalk": {
+"file": "beasts.tsx",
+"what": "whole picture: elephant walks near",
+"words": "elephant trunk savanna heavy africa",
+"mark": "good",
+"fault": "seen by the user as number 30; example/beasts",
+"kind": true,
+"from": [
+[
+"r11",
+1
+]
+]
+},
+"meadowtwo": {
+"file": "beasts.tsx",
+"what": "whole picture: cow and sheep on a meadow",
+"words": "cow sheep farm meadow milk grass",
+"mark": "good",
+"fault": "seen by the user as number 31; example/beasts",
+"kind": true,
+"from": [
+[
+"r11",
+1
+]
+]
+},
+"henyard": {
+"file": "beasts.tsx",
+"what": "whole picture: hen with chicks in a yard",
+"words": "hen chicken chick farm egg",
+"mark": "good",
+"fault": "seen by the user as number 32; example/beasts",
+"kind": true,
+"from": [
+[
+"r5",
+45
+]
+]
+},
+"dinohunt": {
+"file": "beasts.tsx",
+"what": "whole picture: hunting dinosaur chases small ones",
+"words": "dinosaur hunt raptor teeth prehistoric",
+"mark": "good",
+"fault": "seen by the user as number 33; example/beasts",
+"kind": true,
+"from": [
+[
+"r5",
+10
+]
+]
+},
+"dinotree": {
+"file": "beasts.tsx",
+"what": "whole picture: long-necked dinosaur eats from a tree",
+"words": "dinosaur giant neck tree prehistoric",
+"mark": "good",
+"fault": "seen by the user as number 34; example/beasts",
+"kind": true,
+"from": [
+[
+"r11",
+1
+]
+]
+},
+"dinofly": {
+"file": "beasts.tsx",
+"what": "whole picture: flying reptile over the land",
+"words": "dinosaur fly wing reptile prehistoric",
+"mark": "good",
+"fault": "seen by the user as number 35; example/beasts",
+"kind": true,
+"from": [
+[
+"r6",
+35
+]
+]
+},
+"antwalk": {
+"file": "beasts.tsx",
+"what": "whole picture: ants carry leaves",
+"words": "ant insect work leaf colony",
+"mark": "good",
+"fault": "seen by the user as number 36; example/beasts",
+"kind": true,
+"from": [
+[
+"r2",
+22
+]
+]
+},
+"camelwalk": {
+"file": "beasts.tsx",
+"what": "whole picture: camel walks in the desert",
+"words": "camel desert walk sand caravan",
+"mark": "good",
+"fault": "seen by the user as number 37; example/beasts",
+"kind": true,
+"from": [
+[
+"r5",
+10
+]
+]
+},
+"penguinice": {
+"file": "beasts.tsx",
+"what": "whole picture: penguins on the ice",
+"words": "penguin ice cold antarctic slide",
+"mark": "good",
+"fault": "seen by the user as number 38; example/beasts",
+"kind": true,
+"from": [
+[
+"r5",
+13
+]
+]
+},
+"eyecut": {
+"file": "common.tsx",
+"what": "whole picture: eye cut open, light goes in",
+"words": "eye light lens sight body anatomy",
+"mark": "good",
+"fault": "seen by the user as number 39; example/common",
+"kind": true,
+"from": []
+},
+"toothcut": {
+"file": "common.tsx",
+"what": "whole picture: tooth cut open, a hole grows",
+"words": "tooth decay dentist mouth pain",
+"mark": "good",
+"fault": "seen by the user as number 40; example/common",
+"kind": true,
+"from": []
+},
+"bloodrun": {
+"file": "common.tsx",
+"what": "whole picture: blood cells run through a vessel",
+"words": "blood vessel cell body flow",
+"mark": "good",
+"fault": "seen by the user as number 41; example/common",
+"kind": true,
+"from": []
+},
+"atomshells": {
+"file": "common.tsx",
+"what": "whole picture: atom with runners on shells",
+"words": "atom electron nucleus physics matter",
+"mark": "good",
+"fault": "seen by the user as number 42; example/common",
+"kind": true,
+"from": []
+},
+"moonnear": {
+"file": "common.tsx",
+"what": "whole picture: the moon from near",
+"words": "moon space crater night",
+"mark": "good",
+"fault": "seen by the user as number 43; example/common",
+"kind": true,
+"from": []
+},
+"sunfamily": {
+"file": "common.tsx",
+"what": "whole picture: sun and its planets",
+"words": "sun planet solar system space orbit",
+"mark": "good",
+"fault": "seen by the user as number 44; example/common",
+"kind": true,
+"from": []
+},
+"skywatcher": {
+"file": "common.tsx",
+"what": "whole picture: person looks at the stars through a telescope",
+"words": "telescope star night astronomy observe",
+"mark": "good",
+"fault": "seen by the user as number 45; example/common",
+"kind": true,
+"from": []
+},
+"hungbridge": {
+"file": "common.tsx",
+"what": "whole picture: hanging bridge over deep water",
+"words": "bridge river city engineering",
+"mark": "good",
+"fault": "seen by the user as number 46; example/common",
+"kind": true,
+"from": []
+},
+"clockwall": {
+"file": "common.tsx",
+"what": "whole picture: clock on a wall",
+"words": "clock time hour wait",
+"mark": "good",
+"fault": "seen by the user as number 47; example/common",
+"kind": true,
+"from": []
+},
+"cogtrain": {
+"file": "common.tsx",
+"what": "whole picture: wheels turn wheels",
+"words": "gear cog machine work system",
+"mark": "good",
+"fault": "seen by the user as number 48; example/common",
+"kind": true,
+"from": []
+},
+"handphone": {
+"file": "common.tsx",
+"what": "whole picture: hand holds a phone, pictures fly out",
+"words": "phone screen social media hand scroll",
+"mark": "good",
+"fault": "seen by the user as number 49; example/common",
+"kind": true,
+"from": []
+},
+"greenpower": {
+"file": "common.tsx",
+"what": "whole picture: wind wheels and sun panels",
+"words": "wind sun solar energy green power climate",
+"mark": "good",
+"fault": "seen by the user as number 50; example/common",
+"kind": true,
+"from": []
+},
+"openbook": {
+"file": "common.tsx",
+"what": "whole picture: open book, a castle rises",
+"words": "book story read page learn",
+"mark": "good",
+"fault": "example/common",
+"kind": true,
+"from": []
+},
+"keylock": {
+"file": "common.tsx",
+"what": "whole picture: key turns in a lock cut open",
+"words": "key lock door secret security password",
+"mark": "good",
+"fault": "seen by the user as number 51; example/common",
+"kind": true,
+"from": []
+},
+"magnetpull": {
+"file": "common.tsx",
+"what": "whole picture: magnet pulls metal",
+"words": "magnet iron force attract metal",
+"mark": "good",
+"fault": "seen by the user as number 52; example/common",
+"kind": true,
+"from": []
+},
+"steelsafe": {
+"file": "common.tsx",
+"what": "whole picture: safe opens before a woman, gold inside",
+"words": "safe bank money gold vault",
+"mark": "good",
+"fault": "seen by the user as number 53; example/common",
+"kind": true,
+"from": []
+},
+"boxtv": {
+"file": "common.tsx",
+"what": "whole picture: cat before an old television",
+"words": "television tv screen cat news",
+"mark": "good",
+"fault": "seen by the user as number 54; example/common",
+"kind": true,
+"from": []
+},
+"filmcam": {
+"file": "common.tsx",
+"what": "whole picture: cameraman films a stage",
+"words": "camera film cinema movie studio",
+"mark": "good",
+"fault": "seen by the user as number 55; example/common",
+"kind": true,
+"from": []
+},
+"fourblade": {
+"file": "common.tsx",
+"what": "whole picture: drone follows a runner from above",
+"words": "drone watch runner surveillance fly",
+"mark": "good",
+"fault": "seen by the user as number 56; example/common",
+"kind": true,
+"from": []
+},
+"skincut": {
+"file": "common.tsx",
+"what": "whole picture: skin cut open with hair and layers",
+"words": "skin hair layer body anatomy",
+"mark": "good",
+"fault": "seen by the user as number 57; example/common",
+"kind": true,
+"from": []
+},
+"earcut": {
+"file": "common.tsx",
+"what": "whole picture: ear cut open, sound goes in",
+"words": "ear sound hearing body anatomy",
+"mark": "good",
+"fault": "seen by the user as number 58; example/common",
+"kind": true,
+"from": []
+},
+"chessfight": {
+"file": "common.tsx",
+"what": "whole picture: white knight throws the king",
+"words": "chess strategy game war king win",
+"mark": "good",
+"fault": "seen by the user as number 59; example/common",
+"kind": true,
+"from": []
+},
+"lawhammer": {
+"file": "common.tsx",
+"what": "whole picture: judge's hammer falls before a jury",
+"words": "court law judge jury hammer justice",
+"mark": "good",
+"fault": "seen by the user as number 60; example/common",
+"kind": true,
+"from": []
+},
+"cellbars": {
+"file": "common.tsx",
+"what": "whole picture: prisoner behind bars",
+"words": "prison jail crime lock alone",
+"mark": "good",
+"fault": "seen by the user as number 61; example/common",
+"kind": true,
+"from": []
+},
+"warrocket": {
+"file": "common.tsx",
+"what": "whole picture: rocket flies over a town",
+"words": "rocket war missile bomb town",
+"mark": "good",
+"fault": "seen by the user as number 62; example/common",
+"kind": true,
+"from": []
+},
+"bigwave": {
+"file": "forces.tsx",
+"what": "whole picture: giant wave before a small ship",
+"words": "tsunami wave sea danger boat",
+"mark": "good",
+"fault": "seen by the user as number 63; example/forces",
+"kind": true,
+"from": [
+[
+"r6",
+35
+]
+]
+},
+"twister": {
+"file": "forces.tsx",
+"what": "whole picture: whirlwind over a farm, lightning",
+"words": "tornado storm wind lightning farm",
+"mark": "good",
+"fault": "seen by the user as number 64; example/forces",
+"kind": true,
+"from": [
+[
+"r7",
+22
+]
+]
+},
+"dunesand": {
+"file": "forces.tsx",
+"what": "whole picture: person points over a dune, far caravan",
+"words": "desert sand dune heat caravan",
+"mark": "good",
+"fault": "seen by the user as number 65; example/forces",
+"kind": true,
+"from": [
+[
+"r2",
+2
+]
+]
+},
+"bergunder": {
+"file": "forces.tsx",
+"what": "whole picture: iceberg above and under water",
+"words": "iceberg ice hidden water deep",
+"mark": "good",
+"fault": "seen by the user as number 66; example/forces",
+"kind": true,
+"from": [
+[
+"r5",
+9
+]
+]
+},
+"bergbreak": {
+"file": "forces.tsx",
+"what": "whole picture: ice front breaks into the sea",
+"words": "ice glacier melt climate break",
+"mark": "good",
+"fault": "seen by the user as number 67; example/forces",
+"kind": true,
+"from": [
+[
+"r7",
+81
+]
+]
+},
+"landslide": {
+"file": "forces.tsx",
+"what": "whole picture: hill slides on a house, ram flees",
+"words": "landslide mud mountain rain disaster",
+"mark": "good",
+"fault": "seen by the user as number 68; example/forces",
+"kind": true,
+"from": [
+[
+"r7",
+22
+]
+]
+},
+"quaketown": {
+"file": "forces.tsx",
+"what": "whole picture: earthquake, houses fall, woman flees",
+"words": "earthquake city fall crack disaster",
+"mark": "good",
+"fault": "seen by the user as number 69; example/forces",
+"kind": true,
+"from": [
+[
+"r7",
+22
+]
+]
+},
+"firewood": {
+"file": "forces.tsx",
+"what": "whole picture: forest burns, animal flees",
+"words": "fire forest burn flee disaster",
+"mark": "good",
+"fault": "seen by the user as number 70; example/forces",
+"kind": true,
+"from": [
+[
+"r7",
+57
+]
+]
+},
+"junglefall": {
+"file": "forces.tsx",
+"what": "whole picture: waterfall in the jungle, parrot",
+"words": "waterfall jungle water river nature",
+"mark": "good",
+"fault": "seen by the user as number 71; example/forces",
+"kind": true,
+"from": [
+[
+"r2",
+22
+]
+]
+},
+"floodstreet": {
+"file": "forces.tsx",
+"what": "whole picture: street under water, cat on a car",
+"words": "flood rain street water car disaster",
+"mark": "good",
+"fault": "seen by the user as number 72; example/forces",
+"kind": true,
+"from": [
+[
+"r11",
+10
+]
+]
+},
+"glassbreak": {
+"file": "forces.tsx",
+"what": "whole picture: ball breaks a window",
+"words": "glass break window crash accident",
+"mark": "good",
+"fault": "seen by the user as number 73; example/forces",
+"kind": true,
+"from": [
+[
+"r7",
+78
+]
+]
+},
+"snowslide": {
+"file": "forces.tsx",
+"what": "whole picture: avalanche behind a skier",
+"words": "avalanche snow mountain ski winter",
+"mark": "good",
+"fault": "seen by the user as number 74; example/forces",
+"kind": true,
+"from": [
+[
+"r7",
+81
+]
+]
+},
+"stormwaves": {
+"file": "forces.tsx",
+"what": "whole picture: ship in a storm",
+"words": "storm ship wave sea danger",
+"mark": "good",
+"fault": "seen by the user as number 75; example/forces",
+"kind": true,
+"from": [
+[
+"r7",
+45
+]
+]
+},
+"heartopen": {
+"file": "forces.tsx",
+"what": "whole picture: heart opened, rooms and flow",
+"words": "heart blood beat organ body",
+"mark": "good",
+"fault": "seen by the user as number 76; example/forces",
+"kind": true,
+"from": [
+[
+"r10",
+6
+]
+]
+},
+"stomachcut": {
+"file": "forces.tsx",
+"what": "whole picture: stomach cut open",
+"words": "stomach food digestion acid organ",
+"mark": "good",
+"fault": "seen by the user as number 77; example/forces",
+"kind": true,
+"from": [
+[
+"r8",
+12
+]
+]
+},
+"livernear": {
+"file": "forces.tsx",
+"what": "whole picture: liver from near",
+"words": "liver organ alcohol body",
+"mark": "good",
+"fault": "seen by the user as number 78; example/forces",
+"kind": true,
+"from": [
+[
+"r9",
+7
+]
+]
+},
+"bowelhairs": {
+"file": "forces.tsx",
+"what": "whole picture: hairs of the bowel take up food",
+"words": "gut bowel intestine digestion food",
+"mark": "good",
+"fault": "seen by the user as number 79; example/forces",
+"kind": true,
+"from": [
+[
+"r9",
+13
+]
+]
+},
+"lungfill": {
+"file": "forces.tsx",
+"what": "whole picture: lungs fill with air",
+"words": "lung breath air organ oxygen",
+"mark": "good",
+"fault": "seen by the user as number 80; example/forces",
+"kind": true,
+"from": [
+[
+"r10",
+6
+]
+]
+},
+"musclepull": {
+"file": "forces.tsx",
+"what": "whole picture: threads of a muscle pull",
+"words": "muscle strength fibre body training",
+"mark": "good",
+"fault": "seen by the user as number 81; example/forces",
+"kind": true,
+"from": [
+[
+"r6",
+224
+]
+]
+},
+"bonecut": {
+"file": "forces.tsx",
+"what": "whole picture: bone cut open",
+"words": "bone marrow skeleton body",
+"mark": "good",
+"fault": "seen by the user as number 82; example/forces",
+"kind": true,
+"from": [
+[
+"r3",
+35
+]
+]
+},
+"nervehand": {
+"file": "forces.tsx",
+"what": "whole picture: signal runs through a nerve to the hand",
+"words": "nerve signal hand brain body",
+"mark": "good",
+"fault": "seen by the user as number 83; example/forces",
+"kind": true,
+"from": [
+[
+"r3",
+24
+]
+]
+},
+"wombcord": {
+"file": "forces.tsx",
+"what": "whole picture: unborn child on its cord",
+"words": "womb baby child birth pregnant",
+"mark": "good",
+"fault": "seen by the user as number 84; example/forces",
+"kind": true,
+"from": [
+[
+"r9",
+2
 ]
 ]
 }
