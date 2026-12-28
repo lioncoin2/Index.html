@@ -141,7 +141,7 @@ def cues(i):
     out = [[n, t, round(v * (1 if n in KEEP else 1.5 if n in ('germs', 'cells', 'drip', 'squish') and T0 < t < 16 else q), 3)] + o for n, t, v, *o in out]
     T = s['turn']['t']; add('thud', T, .65); add('riser', T - 1.4, .22, d=1.3); base = json.load(open(f'{H}/cues/ear.json'))
     q = {k: base[k] for k in ('eq', 'dur', 'dip', 'tune', 'pulse', 'beat', 'swell') if k in base}; last = max([x for a in st['inside']['bad'] for x in times(a) if x < 16] or [14]); first = round(T + .8, 2)
-    q.update(key=s.get('key', 0), cues=sorted(out + s.get('sound', []), key=lambda c: c[1]), beats=[first, round(first + .8 * int((15.7 - first) / .8), 2), 1.0], hold=[[T - 1.35, T - .05, 110, .5, 196], [17.1, 18.4, 123, .5, 98], [18.3, 19.3, 98, .6], [19.2, 20.1, 103.83, .42], [20.0, 21.95, 98, .4], [21.85, 22.6, 147, .4, 175], [22.6, 24.1, 103.83, .45]], tiles=flat_tiles(base['tiles']), fill=[*base['fill'][:1], [-90] * 48, [-90] * 48], bands=[[-1, 25, 500, 2000, -5]]); q.update(s.get('mix', {}))
+    q.update(key=s.get('key', 0), cues=sorted(out + s.get('sound', []), key=lambda c: c[1]), beats=[first, round(first + .8 * int((15.7 - first) / .8), 2), 1.0], hold=[[T - 1.35, T - .05, 110, .5, 196], [17.1, 18.4, 123, .5, 98], [18.3, 19.3, 98, .6], [19.2, 20.1, 103.83, .42], [20.0, 21.95, 98, .13], [21.85, 22.6, 147, .4, 175], [22.6, 24.1, 103.83, .45]], tiles=flat_tiles(base['tiles']), fill=[*base['fill'][:1], [-90] * 48, [-90] * 48], bands=[[-1, 25, 500, 2000, -5]]); q.update(s.get('mix', {}))
     json.dump(q, open(f'{H}/cues/{i}.json', 'w')); print(f'cues/{i}.json: {len(q["cues"])} sounds, drum from {q["beats"][0]} to {q["beats"][1]}')
 
 

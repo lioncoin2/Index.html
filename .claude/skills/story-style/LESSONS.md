@@ -499,3 +499,15 @@ Fourth version of `scratch`: 7 of 10 from a fourth judge. Fifth version:
 | hairs in clumps with bald places | random positions | evenly spread sequence with random length and angle (`fuzz`) |
 | sounds of cells, germs and pus too faint after the turn | every accompanying sound was lowered by the same factor | after the turn these are raised by half instead of lowered (`scenario.py cues`) |
 
+Fifth version of `scratch`: 7 of 10 from a fifth judge. Sixth version:
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| blood a hard plug, pus breaks through it with a torn edge | two opaque fluids cut through each other | one see-through fluid that changes colour from the middle outwards (`pool` with to, mix, dome as times), level with the skin; the germs are seen inside it |
+| the hand hovers | no contact | under each nail the skin gives way and lies in shadow (built into the `claw` tool) |
+| two loose fingers hold the ice, a whole hand scratches above | two different ways of drawing a hand in one picture | the same hand in both panels (`pack`, hand = size) |
+| ragged white seams between the fingers | each point of the skin followed only the nearest finger | the pull is shared between neighbouring fingers |
+| hair ends in a straight line, bald oval where the bite will be | hard limits | hair gets thinner and shorter towards the edge, bald only at the bite itself |
+| the hush before the loop: -36 dB in version 4 (hole), -19 dB in version 5 (none) | judged by ear words, not by the references | measured in six references at 21.0 to 21.5 s: -27 to -29 dB; aim at that |
+| nerve completely dark at the end of the good side | looks like a cure; the tip only promises less swelling | a faint glow stays |
+
