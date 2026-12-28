@@ -2115,7 +2115,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "x,y,s=1,f=1,id,c=['#6a18b0','#4c1078','#a81c74','#ff3460'],ring='#e80c50',o=1,d='M0,-214 C44,-210 60,-150 62,-80 C64,-20 72,18 100,58 C108,84 98,100 74,100 H0Z',rc=[-57,17,156]",
+"props": "x,y,s=1,f=1,id,c=['#6a18b0','#4c1078','#a81c74','#ff3460'],ring='#e80c50',o=1,d='M0,-214 C44,-210 60,-150 62,-80 C64,-20 72,18 100,58 C108,84 98,100 74,100 H0Z'",
 "from": [
 [
 "r6",
@@ -2427,7 +2427,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "x,y,s=1,form='bean',pal='teal',pal2,mixK=0,t=0,id,look=[0,0],open=1,slit=.42,light='#ffffff',bits=1,glow=1,crescent=1,tilt=0,ey=-2,er=23,body=1,flat=0,eyeC='#020004',sv=1",
+"props": "x,y,s=1,form='bean',pal='teal',pal2,mixK=0,t=0,id,look=[0,0],open=1,slit=.42,light='#ffffff',bits=1,glow=1,crescent=1,tilt=0,ey=-2,er=23,body=1,flat=0,eyeC='#02",
 "from": [
 [
 "r6",
@@ -2957,7 +2957,7 @@
 "words": "planet earth core layers cell section",
 "mark": "weak",
 "fault": "core needs marbling (kind flow), blots look like a cow",
-"props": "id,t,x=1120,y=760,r=720,rim=['#a4ffdc','#58c0b0','#1e9a78','#10a0fa'],shell='#16a4b8',dark='#1a0638',belt=['#101a5c','#20065c','#48105c'],hot=['#ffd03a','#ff8a10','#d8480c','#5a1020'],edge='#6cff7a',core=['#ffffff','#f4f0d0']",
+"props": "id,t,x=1120,y=760,r=720,rim=['#a4ffdc','#58c0b0','#1e9a78','#10a0fa'],shell='#16a4b8',dark='#1a0638',belt=['#101a5c','#20065c','#48105c'],hot=['#ffd03a','#ff8a1",
 "from": [
 [
 "r7",
@@ -3199,7 +3199,7 @@
 "words": "nerve neuron brain cell net network",
 "mark": "good",
 "fault": "",
-"props": "id,t,P=[[90,60],[330,-10],[640,150],[420,330],[930,40],[1180,190],[860,370],[1130,480],[560,570],[190,470],[830,690],[1240,740],[40,740]],J=[[0,3],[1,2],[2,3],[2,4],[4,5],[2,6],[5,7],[6,7],[6,8],[3,8],[3,9],[8,9],[8,10],[7,10],[7,11],[9,12],[0,1],[5,4]],c=['#0c5c88','#10a0c0','#0c6c94','#fae010'],w=32,r=70,dirt=1,run=0,rc='#f4f020'",
+"props": "id,t,P=[[90,60],[330,-10],[640,150],[420,330],[930,40],[1180,190],[860,370],[1130,480],[560,570],[190,470],[830,690],[1240,740],[40,740]],J=[[0,3],[1,2],[2,3],[",
 "from": [
 [
 "r10",
@@ -5103,7 +5103,7 @@
 "words": "planet layer core inside earth",
 "mark": "good",
 "fault": "",
-"props": "id,t,x=1340,y=900,r=1000,c=[['#5ce8c0',1],['#14b0c4',.975],['#0c8ca0',.93],['#140c5c',.9],['#24043c',.86],['#fcac1c',.7],['#f4780c',.66],['#fca82c',.42],['#fcf49c',.32],['#a8f8dc',.26]],u=1",
+"props": "id,t,x=1340,y=900,r=1000,c=[['#5ce8c0',1],['#14b0c4',.975],['#0c8ca0',.93],['#140c5c',.9],['#24043c',.86],['#fcac1c',.7],['#f4780c',.66],['#fca82c',.42],['#fcf4",
 "from": [
 [
 "r7",
@@ -6095,7 +6095,7 @@
 "words": "planet layers shells core cut",
 "mark": "good",
 "fault": "",
-"props": "id,t,x=640,y=360,k=1,open=1,shells=[[230,170,['#8c9cd8','#3c4478','#141838'],'#1c2044'],[166,96,['#fcf09c','#fcac1c','#c85c0c'],'#7c1c14'],[106,56,['#c8bcfc','#6c5ca8','#2c2454'],'#14103c']],core=['#c8fcfc','#3c9cb4','#0c3454']",
+"props": "id,t,x=640,y=360,k=1,open=1,shells=[[230,170,['#8c9cd8','#3c4478','#141838'],'#1c2044'],[166,96,['#fcf09c','#fcac1c','#c85c0c'],'#7c1c14'],[106,56,['#c8bcfc','#",
 "from": [
 [
 "r7",
@@ -6475,7 +6475,7 @@
 "words": "atom electron core physics",
 "mark": "good",
 "fault": "drawn from the real thing, light redrawn; seen by the user in its scene; no studied shot of the same thing",
-"props": "id,t,x=640,y=360,k=1,jump=0,c=['#fc3c5c','#3c6cfc','#fcf46c']",
+"props": "id,t,x=640,y=360,k=1,jump=0,a0=.5,lag=0,level=0,c=['#fc3c5c','#3c6cfc','#fcf46c']",
 "from": []
 },
 "MoonNear": {
@@ -6565,7 +6565,7 @@
 "words": "battery power charge energy",
 "mark": "good",
 "fault": "drawn from the real thing, light redrawn; seen by the user in its scene; no studied shot of the same thing",
-"props": "id,t,x,y,k=1,u=.7",
+"props": "id,t,x,y,k=1,u=.7,soft:sf=0",
 "from": []
 },
 "OpenBook": {
@@ -6646,7 +6646,7 @@
 "words": "ear sound hear body",
 "mark": "good",
 "fault": "drawn from the real thing, light redrawn; seen by the user in its scene; no studied shot of the same thing",
-"props": "id,t,beats=[.55,1.65]",
+"props": "id,t,beats=[.55,1.65],pace=620,lead=.62",
 "from": []
 },
 "ChessMan": {
@@ -6719,7 +6719,7 @@
 "words": "wave tsunami breaker curl surf foam",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; falling lip lands as a straight foam column",
-"props": "id,t,x=0,y=0,k=1,at=.15,d=2.8,c=['#b4fff0','#14c4dc','#0a50b4']",
+"props": "id,t,x=0,y=0,k=1,at=.15,d=2.8,over=0,c=['#b4fff0','#14c4dc','#0a50b4']",
 "from": [
 [
 "r6",
@@ -6845,7 +6845,7 @@
 "words": "splash water impact drops fountain burst",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; happens once",
-"props": "id,t,x,y,at=1,w=200,h=240,d=.5,c=['#ffffff','#a8c8ff','#6c74f0','#3c34c8']",
+"props": "id,t,x,y,at=1,w=200,h=240,d=.5,life=2.4,c=['#ffffff','#a8c8ff','#6c74f0','#3c34c8']",
 "from": [
 [
 "r7",
@@ -7660,7 +7660,7 @@
 "words": "market stall awning seller fruit street",
 "mark": "good",
 "fault": "drawn from the real thing, light after the shot named; cloth hides some faces",
-"props": "id,t,x,y,k=1,w=340,h=330,c=['#f43c4c','#fcf0dc'],goods=['#fc8c2c','#f43c3c','#7ccc3c','#fcd43c'],man=['#fcc43c','#3c3c8c','#c87850','#2c0c24','#3c1c34'],head={hair:'curl',skull:'round',mood:1",
+"props": "id,t,x,y,k=1,w=340,h=330,c=['#f43c4c','#fcf0dc'],goods=['#fc8c2c','#f43c3c','#7ccc3c','#fcd43c'],man=['#fcc43c','#3c3c8c','#c87850','#2c0c24','#3c1c34'],head={h",
 "from": [
 [
 "r5",
@@ -9696,7 +9696,7 @@
 "words": "lion roar mane king walk savanna",
 "mark": "good",
 "fault": "approved by the user in its whole scene; drawn for that view and size only",
-"props": "id,t,x,y,k=1,pace=.46,look=0,jaw=0,c=['#ffd868','#fcac28','#e06018','#b01c28','#74102c','#40062c']",
+"props": "id,t,x,y,k=1,w:w1=0,w0=0,D=1000,hy=164,look=0,jaw=0,c=['#ffd868','#fcac28','#e06018','#b01c28','#74102c','#40062c']",
 "from": [
 [
 "r5",
@@ -9724,7 +9724,7 @@
 "words": "elephant trunk tusk heavy walk ear",
 "mark": "good",
 "fault": "approved by the user in its whole scene; drawn for that view and size only",
-"props": "id,t,x,y,k=1,pace=.42,s0=.1,calf=0,sd=1,c=['#b468fc','#7c34e0','#5418b0','#300c74','#e444b0','#fff0c8']",
+"props": "id,t,x,y,k=1,w:w1=0,w0=0,D=1870,hy=162,rest=0,calf=0,sd=1,c=['#b468fc','#7c34e0','#5418b0','#300c74','#e444b0','#fff0c8']",
 "from": [
 [
 "r11",
@@ -9780,7 +9780,7 @@
 "words": "chick baby small yellow run follow",
 "mark": "good",
 "fault": "approved by the user in its whole scene; drawn for that view and size only",
-"props": "id,t,x,y,k=1,f=1,s=0,run=1,dn=0,c=['#fff48c','#ffcc24','#f08414','#f4481c']",
+"props": "id,t,x,y,k=1,f=1,s=0,run=1,way=0,dn=0,c=['#fff48c','#ffcc24','#f08414','#f4481c']",
 "from": [
 [
 "r5",
@@ -9850,7 +9850,7 @@
 "words": "penguin ice cold slide waddle flock",
 "mark": "good",
 "fault": "approved by the user in its whole scene; drawn for that view and size only",
-"props": "id,t,x,y,k=1,f=1,w=0,bow=0,wing=0,bill=0,chick=0,cry=0,sd=1,c=['#5c74fc','#28209c','#140c5c','#f0e8ff','#a48cfc','#ffc02c','#fc6c3c']",
+"props": "id,t,x,y,k=1,f=1,w=0,bow=0,wing=0,bill=0,chick=0,cry=0,step=[0,0,0,0],sd=1,c=['#5c74fc','#28209c','#140c5c','#f0e8ff','#a48cfc','#ffc02c','#fc6c3c']",
 "from": [
 [
 "r5",
@@ -9882,7 +9882,7 @@
 "words": "dinosaur small run flee",
 "mark": "good",
 "fault": "approved by the user in its whole scene; drawn for that view and size only",
-"props": "t,x,y,k=1,s=0,c=['#ffb03c','#f0641c','#7c1c3c']",
+"props": "x,y,k=1,way=0,s=0,c=['#ffb03c','#f0641c','#7c1c3c']",
 "from": []
 },
 "Gazelle": {
@@ -9981,7 +9981,7 @@
 "words": "run runner above flee",
 "mark": "good",
 "fault": "approved by the user in its whole scene; drawn for that view and size only",
-"props": "id,t,x,y,a=0,k=1.15,speed=.65,legs=.86,sh=[.42,.3],vp=[600,330],c=['#1c9cb4','#1cc4d4','#0c6c94'],leg=['#3c2cc4','#2c1c94'],skin=['#fcb48c','#e07c5c'],hair=['#3c1048','#8c2c5c'],pack=['#f4544c','#fc9474','#a42c64']",
+"props": "id,t,x,y,a=0,k=1.15,speed=.65,legs=.86,sh=[.42,.3],vp=[600,330],c=['#1c9cb4','#1cc4d4','#0c6c94'],leg=['#3c2cc4','#2c1c94'],skin=['#fcb48c','#e07c5c'],hair=['#3",
 "from": []
 },
 "Juror": {
