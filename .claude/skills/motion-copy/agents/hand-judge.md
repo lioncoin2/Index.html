@@ -16,4 +16,4 @@ You see only the folder of mixed pictures (`tools/exam.py mix`). You are not tol
 **Hand over:** under 600 words, last line `F01=1,F02=2,...`. The director runs `tools/exam.py score` with it and writes the result into `HAND.md`.
 **Never:** praise, guess who made what, soften, look for the key.
 
-**Laws:** `RULES.md` stands above this brief. Name the number of every law your work breaks when you hand over.
+**Laws:** you do not read `RULES.md`, `HAND.md` or anything else: earlier scores stand there and a judge who has seen a number is no longer blind. The director names the laws.

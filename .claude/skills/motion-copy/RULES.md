@@ -38,7 +38,7 @@ Honest limit of the check: all eleven whole films pass, but of 196 short stretch
 ## E Eyes (the machine cannot see these; keeper: `agents/eye-keeper.md`)
 `rules.py look FILM` puts out one picture of every scene, a fresh `eye-keeper` answers, `rules.py eyes FILM answers.txt` stores it. A scene falls with a `no` in E1 or with two other `no`. The keeper never repairs. Faces are drawn by `face-drawer`.
 Test of the keeper (28 mixed pictures, blind, `rules.py measure_eyes`): it refused 0 of 14 studied pictures and 8 of 14 of ours. It said no to E1 for 0 of 5 studied faces and 3 of 5 of ours, to E2 for 0 of 10 and 7 of 10. E4 does not tell the two apart (.20 and .23): one no there weighs little. A second round with faces only refused 0 of 8 of ours and 1 of 8 studied ones, wrongly: it took the blunt capsules of the studied faces for a fault of E2; the brief says so now. One keeper each time: test again when the brief changes.
-1. Does each person have a head, face and feeling of their own? (was 25-38 of 100; faces by `face-drawer` 57, not yet inside a film)
+1. Does each person have a head, face and feeling of their own? (first results in `HAND.md`)
 2. Do the outlines of bodies and big things swell and taper, or are they ruler and circle? (Folds and brows are blunt capsules.) No seams at the joints.
 3. Is each shadow drawn after its own form, on the side away from the light? No equal strip on everything.
 4. Does the light come from a thing in the picture, and does it colour what it hits?
@@ -57,7 +57,7 @@ Test of the keeper (28 mixed pictures, blind, `rules.py measure_eyes`): it refus
 
 ## J Judge and user
 J1 No last render before a blind judge has sorted it (`exam.py mix`, fresh `hand-judge`).
-J2 Goal 65 of 100 (set by us, not measured; the record is 53). Below it: repair, or show the user the number and write down their yes (`rules.py user`). Never write that yes without their words.
+J2 Goal 65 of 100 (set by us, not measured; results so far: `HAND.md`). Below it: repair, or show the user the number and write down their yes (`rules.py user`). Never write that yes without their words.
 J3 Tell the user the defects first, with the number.
 J4 Never the channel's characters, faces, logo, music or sentences.
 
