@@ -117,6 +117,7 @@ The light is an actor too: when the story turns, move it, change its colour (gre
 | animals; faults: realistic anatomy with facets, same rim on each, jaw lost in the moon, floating teeth | 45, 57 | 50 | 63 | 48 | 45 | 55 | 52 | 21 of 21, twice |
 | everyday things; faults: light triangles out of the tree, loose felt, shade slabs off the rocket, mask-like woman | 60, 60 | 63 | 65 | 55 | 49 | 60 | 57 | 22 of 22, twice |
 | nature and organs; faults: ram's horn off the skull, tube wolf, wave cut straight, detached forearm | 58, 50 | 57 | 58 | 54 | 44 | 54 | 52 | 22 of 22, twice |
+| the film `hundred-years` (14 scenes, draft 5), against r5hd, r6, r7; two judges, two seeds. Faults named by both: one warm-dark pair per scene where the studied films set four or five saturated hues side by side; people half realistic (age lines, modelled nose and ear, single knuckles) instead of one clean form with simple eyes; light from a lamp with flat beam and floor pool instead of things that shine themselves; props built literally with straight edges; one hero on empty ground, no near blurred layer | 40, 45 | 46 | 41 | 44 | 31 | 49 | 44 | 24 of 24, twice |
 
 **Movement exam** (since `strips`: ten frames of 2 s in one picture, 10 studied and 8 of ours mixed; small pictures, so not to be compared with the rows above)
 | faces, state | drawing | movement | found |
