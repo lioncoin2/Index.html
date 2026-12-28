@@ -449,6 +449,9 @@
     "known": "a child with a toy duck, and a laboratory with glass flasks",
     "way": "the house is cut open: room above, lab below",
     "name": "AI LAB on the wall, HER MEDICINE? on the capsule"
+   },
+   "law": {
+    "C2": "the user asked for four or five colours together in this film"
    }
   },
   {
@@ -652,7 +655,10 @@
     "name": "growth, AI helper on, AI off"
    },
    "after": 0.95,
-   "face": "sorrow"
+   "face": "sorrow",
+   "law": {
+    "C2": "the user asked for four or five colours together in this film"
+   }
   },
   {
    "id": "s08",
@@ -789,7 +795,10 @@
      "shot": 44
     }
    ],
-   "tells": "A man dreams of fifteen hours of work a week, and the desk of today is still full at night."
+   "tells": "A man dreams of fifteen hours of work a week, and the desk of today is still full at night.",
+   "law": {
+    "C2": "the user asked for four or five colours together in this film"
+   }
   },
   {
    "id": "s10",
@@ -908,7 +917,10 @@
      "shot": 4
     }
    ],
-   "tells": "The light comes back and falls on more doors than stay dark."
+   "tells": "The light comes back and falls on more doors than stay dark.",
+   "law": {
+    "C2": "the user asked for four or five colours together in this film"
+   }
   },
   {
    "id": "s12",
@@ -986,7 +998,8 @@
    ],
    "tells": "An old woman greets the morning in a green city where machines work.",
    "law": {
-    "C8": "bars of sunlight on the water and stones of the arch are counted as rims, they are not light edges"
+    "C8": "bars of sunlight on the water and stones of the arch are counted as rims, they are not light edges",
+    "C2": "the user asked for four or five colours together in this film"
    }
   },
   {
@@ -1054,7 +1067,10 @@
     }
    ],
    "tells": "An old woman paints happily and badly while nobody needs it.",
-   "face": "bliss"
+   "face": "bliss",
+   "law": {
+    "C2": "the user asked for four or five colours together in this film"
+   }
   },
   {
    "id": "s14",
