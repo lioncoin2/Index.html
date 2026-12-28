@@ -137,6 +137,7 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | `red` | x, y, r, **k** 0 to 1.2 |
 | `tint` | x, y, r, ry, color, **k**; or wave [seconds between two rings, how far, thickness]: rings that run out from x, y (cold, heat); or front (keys: the height down to which the colour has sunk) with press (0 to 1, light on its lower edge): calmer than rings, use it for cold |
 | `chill` | small ice cubes that sink into the flesh: n, w (half width), front (keys: how deep they get, same as in `tint`), **k**, per (seconds for one way down), color |
+| `itch` | small violet balls (histamine) that leave the vessel, rise to the ends of the nerve and burst there: x, low (as in `nerve`), n, **k** (how many are on the way), pace (how fast), per, color |
 | `hole` | x, w, depth, **open** 0 to 1, color |
 | `pocket` | room under the skin: x, w, **h**, **fill** 1 to 0, **mend** 0 to 1 (new skin creeps from both edges to the middle; 2 = healed and gone), color |
 | `hair` | x, lean, **len** above the skin, **lift**, **curl** 0 to 1, side, **tip** (.1 = sharp), cuts [seconds], color `white`, thick, root, sleeve |

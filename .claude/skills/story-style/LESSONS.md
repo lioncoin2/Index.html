@@ -860,3 +860,16 @@ Round 20, v1, the brain (four tries laid beside the reference at 3.5, 8 and 14.5
 
 Rule: natural folds are never equally deep everywhere. Let a slow noise carry the depth, from flat to full.
 The picture section too was off: head 18 px left and 22 px higher in the original between 8 and 13 s; camera target moved, not the head.
+
+Scratch film, blind pair 29: v29 7.8, v28 7.5, judge 72 % sure = a small gain. What won: the bite stays bright in the first two seconds, dry skin flies, white cells leave the vessel in clumps, the mark is gone before the insect lands.
+
+| What still cost marks | What v30 does (not judged yet) |
+|---|---|
+| the glow of the nerve could be pain, current or heat: "itch is not readable" | a visible cause: `itch`, violet balls of histamine from the vessel to the nerve (source 7 of the scenario) |
+| the nerve glows equally from 7 to 16 s, so it stops meaning anything | dark for a moment at each stroke, then brighter than before: scratching helps briefly, then it is worse |
+| blue side nearly still from 5 to 13 s | fewer and slower violet balls with the cold: something to follow, and the reason why the itch goes |
+| ice cubes inside the flesh read as ice entering the body | `chill` taken out again; cold is only the front, its effect is shown on the violet balls |
+| flakes like paper confetti | skin-coloured, curled, narrower, fewer, no shadow of their own, gone earlier |
+| pale wedges on the back of the hand, stripe on the forearm | ridges lower, gloss about half |
+
+Rule: a feeling (itch, pain, tiredness) needs a visible sender, a way and a receiver. A glow alone means nothing.
