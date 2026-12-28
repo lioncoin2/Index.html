@@ -730,3 +730,14 @@ Round 19, v5 (seen beside the reference at the same second):
 | cheek without a round light | cheek too flat and wide | smaller in width, larger in depth (2.2, 2.25, 2.72): the round light comes by itself |
 | scab a smooth bean | noise .34 | flat body with noise .5 in the outline and .7 in the height |
 | fingers let go too soon, narrow notches | press ended at 5.75 s | press until 6.25 s, dents wider (.42) and farther out (1.38) |
+
+Twenty-third against the twenty-second version, same way of judging: 8.0 against 7.7, 80 percent sure (mark that stays, quieter cuts). Twenty-fourth version:
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| fingers like bamboo | capsules in a row: every seam swells into a ring, whatever the radius | ONE body along a curved line: height and thickness are smooth functions of the length, joints only .05 to .08 thicker; tip and body meet with the same radius and plain `min` |
+| infection too small and tidy | germs in a clump, cells in a ring round it | germs 120 over 1.5 by .66, cells from .15 outwards, so that they touch and cover |
+| ice panel stands still | waves too faint | waves k 1 and .2 wide, cubes melt to .42, thicker cloth |
+| scab flat with a notch | height .012, no shine | height .034, `wet` .5, other seed; the swelling beats once (h .56, .68, .6) |
+| old mark and new sting mixed up | mark faded while the mosquito drank | it fades while the mosquito lands (-3.6 to -3.0) |
+| hairs like pen strokes at the wrist | too many, too even | 1500, stronger taper, area moved up the arm (.85) |
