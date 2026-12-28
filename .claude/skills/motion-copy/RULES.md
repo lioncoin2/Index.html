@@ -45,11 +45,12 @@ Proof: two blind judges found all 24 of 24 pictures of the film `hundred-years` 
 | H4 no cream over everything | under 3.3 % | machine |
 | H5 few cut facets, rich small stuff in NEAR tones of the ground | hard edges under .143 | machine |
 | H6 the fourth colour is a thing, no speck | over 2.8 % of all strong colour | machine |
-| H7 people are simple and round: one head form, white eyes with dark pupil, blunt brows, sleeves and arms as one soft sausage, mitten hands; no modelled nose, wrinkles, knuckles | `ORIGINALS.md` 1 | eyes |
+| H7a Large faces (over a fifteenth of the picture) are drawn like the eight approved ones (`things/faces.tsx`, `FaceBig`) and the FEELING OF THE EVENT gives the colour of skin, room and light: `library/face_worlds.json`. The scene says it: `"face":"fear"` | said by the user on seeing the eight: "I like the colours of the faces for each event, we adopt them" | machine (`face` is one of the eight), eyes |
+| H7b Small people are simple and round: one head form, dark eyes, blunt brows, arm as one soft sausage, mitten hands; they take the same colours | `ORIGINALS.md` 1 | eyes |
 | H8 no ruler edge longer than a third of the picture except floor, table, screen; corners round, legs and beams swell or taper | `ORIGINALS.md` 2 | eyes |
 | H9 in every scene one thing SHINES by itself: white heart, coloured air, its colour on the neighbours | `ORIGINALS.md` 3 | eyes |
 | H10 no hero alone on an empty ground: 15-30 small things that belong to the place, sunk into the ground's colour, one or two with a joke, and one near thing cropped at the edge | `ORIGINALS.md` 4 | eyes |
-One H-law may be broken by a film. C1 and C2 stand: one hue still rules, the others are clothes, things and light.
+A scene with `face` is not counted for H2 and H4: the approved colours of effort, doubt and bliss go over them, and the user's yes stands above a measurement. One H-law may be broken by a film. C1 and C2 stand: one hue still rules, the others are clothes, things and light.
 
 ## E Eyes (the machine cannot see these; keeper: `agents/eye-keeper.md`)
 `rules.py look FILM` puts out one picture of every scene, a fresh `eye-keeper` answers, `rules.py eyes FILM answers.txt` stores it. A scene falls with a `no` in E1 or with two other `no`. The keeper never repairs. Faces are drawn by `face-drawer`.

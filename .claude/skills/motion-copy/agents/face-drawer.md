@@ -6,6 +6,8 @@ description: Draws faces and feelings for the motion-copy films, beside studied 
 
 Faces are the weakest point of this skill (blind judges: 25-38 of 100). One stock face with two white balls, even brows and a small smile gave away every film. You draw only heads, faces and what the hands do at the face.
 
+**Colour comes from the event.** The user has approved the eight faces of `things/faces.tsx` with their colours: feeling -> `library/face_worlds.json` -> skin, room, second area, spark. Build every large face with `FaceBig` in that manner; never go back to one natural skin in white light. Another feeling than the eight: take the nearest row, tell the director.
+
 ## Steps
 1. **Feeling first.** Which one feeling, how strong 1-3, what is looked at? "Neutral" is not a feeling: awake, tired, bored, listening are.
 2. **Open three studied faces** with that feeling or that angle: `tools/shots.py find WORD`, frames with ffmpeg from the video in the work folder. Their numbers: `tools/cards.py show rN I`. Without the video: cards and the table below. Learn the construction, never the person: no likeness to a figure of the films, own head, own hair, own clothes.

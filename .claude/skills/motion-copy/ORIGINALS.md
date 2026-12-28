@@ -3,13 +3,16 @@ Read before drawing anything; it stands above `HAND.md`, `LOOK.md` and the older
 The look the user has already approved in other pictures (`library/look_lock.json`) is not repainted because of this page.
 
 ## 1. People
+**Large faces: the eight approved ones are the model** (`things/faces.tsx`: `FaceBig`; kinds `faceeffort facefear facedoubt facesorrow facewonder faceanger facebliss facepain`; pictures locked in `look_lock.json`). The user chose them and their colours; no judge and no number overrides that. First the event, then its feeling, then its row in `library/face_worlds.json`: ONE light colours skin, hair, clothes and room together, a second large area stands against it, one small thing clashes. The same person changes colour when the feeling changes, and keeps skull, hair form and clothes, so that they are recognised. Folds, a shaped nose and fingers as in the eight are right there.
+**Small people** (table) are simpler and take the same colours; `Toon` in `bright.tsx` is only for them.
+
 | part | how |
 |---|---|
 | head | one closed round form, wide at the cheeks, large (a third of a small person). Skin orange-peach, tan or deep; in a coloured light the WHOLE person takes that colour (all blue in a dark office, pink and mint on a yellow ground) |
 | hair | one mass with two or three bumps, any strong colour: wine, blue, green, orange, pink |
 | eyes | large face: white ovals, big navy pupil that touches the lid, one white dot. Small person: two dark round dots |
 | brows, folds, mouth | blunt capsules; mouth a short capsule until something happens, then a big form with one row of teeth |
-| nose | nothing, or a short hook in the shade colour; blush spots on the cheeks |
+| nose (small people) | nothing, or a short hook in the shade colour; blush spots on the cheeks |
 | arm | upper arm and forearm one sausage; the near forearm one step hotter; short puffed or rolled sleeve |
 | hand | block with three or four fat fingers, no nails, no knuckles |
 | body | egg or bean, trousers wide like balloons, tiny shoes |

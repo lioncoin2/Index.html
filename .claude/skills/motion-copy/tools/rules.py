@@ -64,6 +64,7 @@ def plan(F,d):
             if len(str(s.get('tells','')).split())<4: E.append(f"U5 scene {s['id']}: no `tells`: the one sentence a viewer without sound should be able to say")
             w=HID.findall(' '.join(T.get(i,'') for i in s.get('lines',[]))); h=s.get('hidden') or {}; m=[k for k in('known','way','name') if not str(h.get(k,'')).strip()]
             if w and m: E.append(f"U1 scene {s['id']} speaks of something no eye sees ({w[0]}): `hidden` lacks {', '.join(m)} (known thing first, way into it, everyday name written on it)")
+    fw=json.load(open(S+'/library/face_worlds.json')); E+=[f"H7 scene {s['id']}: face \"{s['face']}\" is none of "+' '.join(k for k in fw if k!='_') for s in sc if s.get('face') and s['face'] not in fw]
     t=[s['id'] for s in sc if any(abs(k.get('r',0))>2 for k in s.get('camera') or [])]
     if len(t)>max(2,len(sc)/3): E.append(f'P3 {len(t)} of {len(sc)} scenes are tilted, one in three at most: '+' '.join(t))
     big=lambda s:next((l.get('kind') for l in s['layers'] if l.get('type')=='object'),None)
@@ -145,7 +146,7 @@ def check(d):
         L=[x for x,s in zip(A,tm) if c not in ex[s['id']]] or A; v=val(L,k); lo,hi=T[k]; bad=not lo<=v<=hi; n+=bad; out[c]=round(v,2); print(f"{c:5}{name:32}{v:7.2f}  {lo} - {hi}  {'BROKEN' if bad else 'kept'}")
         if bad: w=sorted(zip(A,tm),key=lambda x:x[0][k],reverse=v>hi)[:6]; print('       worst:',' '.join(f"{s['id']}={x[k]:.2f}" for x,s in w),'->',how); 
     v=change(A); bad=v<T['change'][0]; n+=bad; out['C9']=round(v,2); print(f"{'C9':5}{'neighbours differ in hue or light':32}{v:6.2f}  {T['change'][0]} - 1  {'BROKEN' if bad else 'kept'}")
-    import hues; m,o=hues.check(A,[s['id'] for s in tm],ex); out|=o
+    import hues; m,o=hues.check(A,[s['id'] for s in tm],{s['id']:(s.get('law') or {})|({'H2':'approved face','H4':'approved face'} if s.get('face') else {}) for s in F['scenes']}); out|=o
     [print('BROKEN',e) for e in E]; ok=not E and n<=T['allowed'] and m<=1; J={}
     if os.path.exists(d+'/laws.json'): J={k:v for k,v in json.load(open(d+'/laws.json')).items() if k in('judge','user','eyes','bodies','told')}
     json.dump(dict(film=stamp(d),numbers=out,broken=n+m,plan=E,ok=ok,**J),open(d+'/laws.json','w'),ensure_ascii=False,indent=1); print(f"{n} colour and form laws broken ({T['allowed']} allowed: no studied film breaks more), {m} H-laws broken (1 allowed), {len(E)} plan laws broken:",'PASS' if ok else 'FAIL'); return ok

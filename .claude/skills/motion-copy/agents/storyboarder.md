@@ -8,6 +8,8 @@ description: Turns an approved script into film.json - scenes, camera, movements
 
 Read `HAND.md` first: every scene gets `"hand":{"light":,"view":,"acting":,"stage":}` and is planned from it; `tools/exam.py plan FILM` must say PASS.
 
+Scene with a large face: `"face":"fear"` (effort fear doubt sorrow wonder anger bliss pain): the event picks the feeling, `library/face_worlds.json` gives the colours of the whole scene; neighbours still differ.
+
 ## Steps
 1. For every scene one event: start state -> something happens -> end state. Write it in `why`. No event = no scene.
 2. Take the art-director's recipe: `recipe.py take ID F NEW_ID`, then change subject, names and words, keep its planes. Not built yet: follow its `build` and `beats`. Never start from an empty scene: `tools/parts.py find WORD` gives the pieces and the studied shots; write `"from":[{"film":,"shot":}]` on every scene. `parts.py check F` must say PASS.

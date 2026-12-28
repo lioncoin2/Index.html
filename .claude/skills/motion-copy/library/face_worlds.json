@@ -1,0 +1,11 @@
+{
+"_": "Colours of a face by what happens, approved by the user. One light colours the WHOLE person: skin [light, body, shade, deep]; ground = room; against = second large area (cloth, hair or far light) that stands against the skin; spark = small thing in a clashing colour. Worked example = kind in engine/src/things/faces.tsx, locked in look_lock.json.",
+"effort": {"kind": "faceeffort", "for": "fine work, concentration, search", "skin": ["#ffb45c", "#f4783c", "#c83c34", "#8c1438"], "ground": ["#5c0c34", "#38042c", "#ff9c3c"], "against": "#b8202c", "spark": "#1cb4b8"},
+"fear": {"kind": "facefear", "for": "danger, shock, bad news", "skin": ["#4cd4c4", "#1c98a0", "#0c6880", "#063c5c"], "ground": ["#04445c", "#021c30"], "against": "#ff3430", "spark": "#ff9c5c"},
+"doubt": {"kind": "facedoubt", "for": "doubt, a claim that may be false, choice", "skin": ["#e8702c", "#b4401c", "#84241c", "#560c24"], "ground": ["#ffb80c", "#ff7c1c"], "against": "#480430", "spark": "#2c5cf0"},
+"sorrow": {"kind": "facesorrow", "for": "loss, tiredness, loneliness, failure", "skin": ["#8cb8ff", "#4c78f0", "#2c48c8", "#1c1c84"], "ground": ["#1424a0", "#0c0c58"], "against": "#a0246c", "spark": "#ff3c74"},
+"wonder": {"kind": "facewonder", "for": "discovery, hope, life, growth", "skin": ["#fcf088", "#ecbc3c", "#c89a34", "#7c5c24"], "ground": ["#1ca45c", "#022c2c"], "against": "#0c8c7c", "spark": "#ff6c7c"},
+"anger": {"kind": "faceanger", "for": "anger, injustice, quarrel", "skin": ["#ffa064", "#f8603c", "#c8243c", "#80083c"], "ground": ["#ff2820", "#ffb02c"], "against": "#1c0c50", "spark": "#0c6c8c"},
+"bliss": {"kind": "facebliss", "for": "calm, joy, morning, contentment", "skin": ["#ffc48c", "#ff9470", "#f0606c", "#b82468"], "ground": ["#ff74a4", "#ffcc74"], "against": "#6c0860", "spark": "#1ca48c"},
+"pain": {"kind": "facepain", "for": "pain, blow, illness", "skin": ["#e49cff", "#b058f0", "#7828c8", "#440c90"], "ground": ["#ff2c84", "#5418dc"], "against": "#280464", "spark": "#ff7c2c"}
+}
