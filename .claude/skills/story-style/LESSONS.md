@@ -803,3 +803,15 @@ Round 19, v3, v4, v7, ear:
 | v7: many small cracks | cells a third larger, lines darker, fewer and deeper clefts, larger flakes that curl more |
 | v3: leaves flat and pale | leaves a fifth smaller, darker base, few light ones |
 | ear: sideburn like fur, pus like a worm | short hairs with one direction; radius of the trickle uneven, thin in the middle |
+
+Scratch film, blind pair 25: v25 7.9, v24 7.8, judge only 57 % sure = no real gain. The infection and the buzz got better, the scab and the cold did not.
+
+| What did not work | What v26 does |
+|---|---|
+| a scab that slides off and fades looks like a sticker, and it leaves while the place is still swollen (wrong as medicine too) | crust, pustules and redness shrink together, a small dent stays (`scab` without `fall`) |
+| a pale blue over pink flesh turns mauve, like a bruise | a cyan colour (#80e4ff) with k near .7, one front with a bright lower edge |
+| blue side without events from 6 to 12 s | `chill`: small specks of cold sink from the cloth down to the front, the nerve goes quiet as they pass |
+| first picture shows only a red bump | the first stroke begins before the loop point, so picture 1 has the nails on the bite and the bite still in sight |
+| too many things at the end of the infection | a third fewer cells and germs, the nerve steps back when the cells come |
+
+Rule: when several things change in one version and the judge sees no gain, look which single change cost what the others won, and take that one back.
