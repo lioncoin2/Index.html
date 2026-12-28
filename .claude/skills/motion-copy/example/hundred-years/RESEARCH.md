@@ -1,0 +1,11 @@
+# Facts (opened 28 Dec 2026)
+| id | claim | source | what it does NOT say |
+|---|---|---|---|
+| f1 | Survey of AI researchers made in 2023: median 50% year for full automation of labour ("all occupations are fully automatable": machines do each better and more cheaply) is 2116; 774 people answered this question | https://arxiv.org/html/2401.02843v3 section 3.2.2 | not a prophecy; not that the jobs will be given to machines, only that they could; it is an average forecast that reaches 50% there, not the middle answer; asked about "every task" instead of "every occupation" the survey got 2047 (1,714 answers), and the paper does not know why |
+| f2 | "68.3% thought good outcomes from superhuman AI are more likely than bad" | same, abstract | not that they are sure |
+| f3 | "Between 37.8% and 51.4% of respondents gave at least a 10% chance to advanced AI leading to outcomes as bad as human extinction" | same, abstract | not that they expect it |
+| f4 | Over 200 million predicted protein structures, nearly all catalogued proteins known to science (July 2022). "Determining the 3D structure of a protein used to take many months or years, it now takes seconds" (Eric Topol, quoted there) | https://deepmind.google/en/blog/alphafold-reveals-the-structure-of-the-protein-universe/ | predictions, not measurements; a shape is a help for finding drugs, not a medicine |
+| f5 | Four centres in Poland, 19 experienced doctors: in bowel examinations WITHOUT the AI helper the share in which at least one adenoma (a growth that can become cancer) was found fell from 28.4% before to 22.4% in the three months after the helper came | https://gi.org/journals-publications/ebgi/zhou_sep2025/ (summary; the paper is Lancet Gastroenterol Hepatol 2025;10:896-903) | observational, one country, other causes possible; no harm to patients shown; a search result names a later study from Norway without this drop |
+| f6 | Keynes, 1930, thinking a hundred years ahead: "Three-hour shifts or a fifteen-hour week may put off the problem for a great while" | https://www.marxists.org/reference/subject/economics/keynes/1930/our-grandchildren.htm | not a promise and no date for it |
+| f7 | same essay: man's "real, his permanent problem - how to use his freedom from pressing economic cares" | same | |
+| f8 | 2116 - 2026 = 90 | arithmetic | |

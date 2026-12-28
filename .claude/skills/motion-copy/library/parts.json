@@ -11178,6 +11178,230 @@
 "mark": "good",
 "fault": "not yet seen by the user",
 "from": []
+},
+"LoneStool": {
+"file": "century1.tsx",
+"what": "wooden stool on four turned legs, lit seat",
+"words": "stool chair seat wood empty",
+"mark": "weak",
+"fault": "new, seen only by its maker and the director; no blind judge yet",
+"props": "id,x,y,k=1,turn=24,c=['#ffe49c','#f0903c','#a43440','#4c0c4c']",
+"from": [
+[
+"r5",
+20
+]
+]
+},
+"MachArm": {
+"file": "century1.tsx",
+"what": "white-violet machine arm: heavy foot, two limbs, lamp joint, claw",
+"words": "robot arm machine claw factory",
+"mark": "weak",
+"fault": "new, seen only by its maker and the director; no blind judge yet; no studied frame of an arm, own design",
+"props": "id,t=0,x,y,tx,ty,ta=90,k=1,s=1,l=[190,170],c=SHELL,to=[-.5,-.85],grip=.3,up=1,lamp=1,rim=5,held,behind,tool='claw'",
+"from": [
+[
+"r5",
+20
+]
+]
+},
+"Workshop": {
+"file": "century1.tsx",
+"what": "hall as wide as a town with working arms and one cone of light",
+"words": "workshop factory hall town arms",
+"mark": "weak",
+"fault": "new, seen only by its maker and the director; no blind judge yet",
+"props": "t,id,open=0,warm=0,beam=1,dim,every=-9,children",
+"from": [
+[
+"r5",
+20
+]
+]
+},
+"FigureDrum": {
+"file": "century1.tsx",
+"what": "drum with figures on its rim that turns to the next number",
+"words": "counter year number drum odometer",
+"mark": "weak",
+"fault": "near paper slips large; new, seen only by its maker and the director; no blind judge yet",
+"props": "id,x,y,w,r,p,slope=-.07,ink='#3c1430',tones=['#fff6d4','#ffdc94','#ec9c4c','#a4483c','#4c1c40','#180c2c'],cap=1",
+"from": [
+[
+"r5",
+55
+]
+]
+},
+"SunCoin": {
+"file": "century1.tsx",
+"what": "thick gold coin with a sun and a moon side, turns in depth",
+"words": "coin gold money sun moon toss",
+"mark": "weak",
+"fault": "new, seen only by its maker and the director; no blind judge yet",
+"props": "id,x,y,r=100,a=0,tilt=0,h=.13,light=.3,c=GOLD",
+"from": [
+[
+"r5",
+42
+]
+]
+},
+"OldHead": {
+"file": "century4.tsx",
+"what": "old woman's large head with bun and round glasses, laughs, squints, tongue out",
+"words": "old woman grandmother face glasses",
+"mark": "weak",
+"fault": "new, seen only by its maker and the director; no blind judge yet",
+"props": "id,t,A,sk=['#ffd49c','#ff9a68','#e85c50','#a02848'],hr=['#fff8e4','#f8d4d0','#c886b8']",
+"from": [
+[
+"r5",
+29
+]
+]
+},
+"BrushHand": {
+"file": "century4.tsx",
+"what": "hand round a wide brush with sleeve",
+"words": "hand brush paint",
+"mark": "weak",
+"fault": "new, seen only by its maker and the director; no blind judge yet",
+"props": "id,x,y,h,size,f=1,part,c,l",
+"from": [
+[
+"r5",
+29
+]
+]
+},
+"RealCat": {
+"file": "century4.tsx",
+"what": "sitting violet cat, looks and turns away",
+"words": "cat pet",
+"mark": "weak",
+"fault": "new, seen only by its maker and the director; no blind judge yet; no studied frame, own design",
+"props": "id,t,x,y,k=1,turn=0,lid=0,up=0,c=['#ff9c5c','#5a28a8','#34106c','#7a40cc']",
+"from": [
+[
+"r5",
+29
+]
+]
+},
+"TownView": {
+"file": "century4.tsx",
+"what": "bay with garden towers, train and gas bags, night to morning",
+"words": "town city future towers garden bay",
+"mark": "weak",
+"fault": "new, seen only by its maker and the director; no blind judge yet",
+"props": "id,t,p,sun=0,day",
+"from": [
+[
+"r5",
+59
+]
+]
+},
+"HealDog": {
+"file": "century4.tsx",
+"what": "sitting dog gives a paw to be bound",
+"words": "dog paw bandage heal",
+"mark": "weak",
+"fault": "new, seen only by its maker and the director; no blind judge yet",
+"props": "id,t,ok=0,paw,c=['#ffe68c','#ffac2c','#d85c2c','#9c2c3c']",
+"from": [
+[
+"r5",
+78
+]
+]
+},
+"RedBike": {
+"file": "century4.tsx",
+"what": "orange bicycle with basket, side view",
+"words": "bicycle bike wheel",
+"mark": "weak",
+"fault": "new, seen only by its maker and the director; no blind judge yet; no studied frame, own design",
+"props": "id,x,y,k=1,roll=0,stand=1,bell=0",
+"from": [
+[
+"r5",
+20
+]
+]
+},
+"SleepBaby": {
+"file": "century1.tsx",
+"what": "sleeping baby's head on a pillow",
+"words": "baby child sleep cradle face",
+"mark": "weak",
+"fault": "new, own drawing and not from the face store; no blind judge yet",
+"props": "id,t,x,y,k=1,r=52,a=40,c=['#ffe8c4','#ffb08c','#e0687c','#8c2460']",
+"from": [
+[
+"r10",
+2
+]
+]
+},
+"BabyLeg": {
+"file": "century2.tsx",
+"what": "small foot in a sock with the leg to the knee, takes a step",
+"words": "foot leg child baby walk sock",
+"mark": "weak",
+"fault": "steps invented, no recorded walk; new, seen only by its maker and the director; no blind judge yet",
+"props": "id,x,y,s,f,up,tip,hip,sq=0,under=0",
+"from": [
+[
+"r3",
+16
+]
+]
+},
+"Diver": {
+"file": "century2.tsx",
+"what": "small diving machine with one lamp, screw and grippers",
+"words": "submarine machine robot dive",
+"mark": "weak",
+"fault": "new, seen only by its maker and the director; no blind judge yet",
+"props": "t,on=1,grab=0",
+"from": [
+[
+"r3",
+8
+]
+]
+},
+"ScanArm": {
+"file": "century2.tsx",
+"what": "machine arm with a fan of light",
+"words": "scan scanner arm light",
+"mark": "weak",
+"fault": "new, seen only by its maker and the director; no blind judge yet",
+"props": "on",
+"from": [
+[
+"r5",
+38
+]
+]
+},
+"Polyp": {
+"file": "century2.tsx",
+"what": "growth on a stalk in a wet tunnel",
+"words": "polyp growth bowel tumour",
+"mark": "weak",
+"fault": "new, seen only by its maker and the director; no blind judge yet",
+"props": "id,x,y,s,q,rf,z,dark=0,sw=0,seed=0",
+"from": [
+[
+"r7",
+59
+]
+]
 }
 }
 }

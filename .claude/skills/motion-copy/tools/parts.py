@@ -24,6 +24,9 @@ def bodies():
     for p in sorted(glob.glob(T+'*.tsx')):
         s=open(p).read(); b=os.path.basename(p); m=list(re.finditer(r'^ (?:/\*\*.*?\*/\s*)?([a-z]\w*):\(',s,re.M|re.S))
         for x,y in zip(m,m[1:]+[None]): K[x[1]]=(b,s[x.start():y.start() if y else len(s)])
+        for x in m:   # a kind may only call its drawing: rust({l,t,id}) -> read that function too
+            g=re.match(r'[^\n]*?=>\s*([a-z]\w*)\(\{',s[x.start():]); h=g and re.search(rf'^const {g[1]}\s*=.*?(?=^(?:export )?const |^export default|\Z)',s,re.M|re.S)
+            if h: K[x[1]]=(b,K[x[1]][1]+h[0])
         c=list(re.finditer(r'^(?:/\*\*(.*?)\*/\n)?(?:export )?const ([A-Z]\w+)\s*(?::any)?=\s*\(([^\n]*)',s,re.M))
         for x,y in zip(c,c[1:]+[None]): N.setdefault(x[2],(b,s[x.start():y.start() if y else len(s)],(x[1] or '').strip(),(re.match(r'\{([^}]*)\}',x[3]) or [0,''])[1]))
     return K,N
