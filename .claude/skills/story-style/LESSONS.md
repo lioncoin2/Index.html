@@ -387,3 +387,22 @@ Round-15 marks: sleep 7.5, nose hair 8, buying 8.5, white hair 8, pimple 7.5, sh
 | pus comes out as a cloud | all balls at once | first a narrow column, then large balls beside the neck, then piles |
 | a bump under a plaster pokes through it | the height was read at the resting place of the plaster | read the height at the moved place, at the same second |
 | a thing that bends is missing, only its shadow is there | three.js hides a mesh by its first shape (frustum culling); film workers start at different seconds, so the stills are right and the film is wrong | `frustumCulled = false` on every mesh whose corners move; read `last-vs-first` of `loop_check.py` after the full film |
+
+## Round 17 (corrections after two new judges on round 16)
+Round-16 marks: sleep 7.5, nose hair 8, buying 8.5, white hair 8, pimple 7.5, shaving 8, shower 8, ear (own topic) 8.5, blister (own topic, from a file) 7. Only the shower film rose, by one point: the two rounds before were spent on many small things. From now on the largest visible difference first, checked with ours above and the reference below at the same second.
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| liquid from a wound looks like floating beads | round balls, slow fall, no contact with the skin | drops stretched along their way, fall in .3 to .5 s, then a flat wet spot on the skin (`jet`), outside a wet trace (`trickle`) |
+| liquid in a room under the skin looks like a grey stone | flat floor, one tone | curved floor, a bright waterline, a dark line at the floor, three white glints that move with the level |
+| new skin looks like a string of beads | cells drawn as balls in a row | one tongue of skin from each edge, thick at the edge, thin at its front, with a fine cell pattern as bump |
+| a heel looks like a balloon | the free body mesh has no bones or tendons | `relief`: tendon as a ridge with a groove beside it, ankle bone, two creases, and a shadow on the background |
+| things float over the cut | they were put in front of the cut face (z over 0), where there is no skin | whatever lies on the skin gets z below 0 |
+| a tool comes from nowhere | no hand | two fingertips on it (`hold`) |
+| water in a cut is a flat colour | same surface again, a hair higher | give the film a height that is round at its rim, a darker rim line and a white strip inside it |
+| rain looks like glass rods | hard capsules | soft streaks, 1.2 to 1.5 times wider, only a tenth of them hard |
+| flakes look like petals | curved and cream | flat, five corners, nearly white, 40 percent smaller, more of them |
+| wet skin shines in large patches | bump too coarse | finer and stronger bump under the same gloss: the light breaks into small points |
+| tree leaves look like pebbles | lumps with many faces | flat pointed eight-face leaves, a third fewer, sky between them |
+| a hiss or a click that the reference does not have | the levels were only lifted, never cut | `tools/trim.py REF NEW CUES`: half seconds and layers that are more than 7 dB too loud get a cut |
+| an act twice in one film got the other one's colour | a script changed "all acts of this kind" | name the act by kind and time, look at the stills once more after every script |

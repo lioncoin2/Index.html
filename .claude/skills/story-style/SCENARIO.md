@@ -137,12 +137,13 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | `red` | x, y, r, **k** 0 to 1.2 |
 | `tint` | x, y, r, ry, color, **k** |
 | `hole` | x, w, depth, **open** 0 to 1, color |
-| `pocket` | room under the skin: x, w, **h**, **fill** 1 to 0, **mend** 0 to 1 (2 = healed and gone), color |
+| `pocket` | room under the skin: x, w, **h**, **fill** 1 to 0, **mend** 0 to 1 (new skin creeps from both edges to the middle; 2 = healed and gone), color |
 | `hair` | x, lean, **len** above the skin, **lift**, **curl** 0 to 1, side, **tip** (.1 = sharp), cuts [seconds], color `white`, thick, root, sleeve |
 | `plug` | blood in a root channel: x, **k**, **wide**, **tan** 0 to 1 |
-| `germs` `balls` `flakes` | n, from, spread, to, r [x, y], t [first, last], travel, via [x, y] (through an opening), on `"skin"`, die [first, last], keep (share that stays), arc, color, size, seed |
+| `germs` `balls` `flakes` | n, from, spread, to, r [x, y], t [first, last], travel, via [x, y] (through an opening), on `"skin"` or on `"sheet"` (they lie on the plaster and leave with it), flat (.4 = pressed flat), die [first, last], keep (share that stays), arc, color, size, seed |
+| `jet` | liquid that shoots out of an opening, falls at once and lies flat and wet on the skin: x, y (over the skin), t [first, last], up (speed), g, out (half width of the landing), n, color. For every liquid that leaves a wound: balls that float are read as bubbles |
 | `cells` | n, to, r [in, out], sy, t, side (-1 left, 1 right), leave [first, last] |
-| `blob` | x, y, r [x, y, z], **k**, color, on |
+| `blob` | x, y, r [x, y, z], **k**, color, on, lump (.4 = uneven lump, not a smooth ball) |
 | `sheet` `layer` | plaster, gel, foam, oil on the skin: x, w, **th**, **up**, **dx**, color, opacity, gloss |
 | `flow` | path [[x, y], ...], w, **k** 0 to 1, color |
 | `fibres` | scar: x, w, y0, y1, **k** |
@@ -154,8 +155,10 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | `bump` `dome` | x, y, w, **h** (dome: a full blister) |
 | `red` `paint` | x, y, r, **k**, color |
 | `blob` `drops` | x, y, r, **k** / n, t, color |
+| `trickle` | wet trace that runs down over the skin: path [[x, y], ...], **k** 0 to 1, w, color, opacity, **fade** |
 | `plaster` | w, h, deg, t [on, off], **up**, **dx**, **dy** |
-| `tool` | path [second, x, y, z, ...], **deg**, **tilt** |
+| `tool` | path [second, x, y, z, ...], **deg**, **tilt**, scale; `hold` 2.2 puts two fingers on it at that distance from the tip, `grip` where the coloured handle of the needle begins |
+| `relief` (beside `part`) | bones, tendons, creases the plain body lacks: [{x, y, wx, wy, deg, h}], h minus = groove, `lines` n = fine creases. `wall` false: no shadow on the background |
 **Ledger films** have no inside and outside. Their stage is one part, `ledger` (yard with a pile of notes, a counter, two signs, one thing; `p_ledger.json` is a full example, the numbers at the top of `src/v3.js` are the mower film):
 | ledger | values |
 |---|---|

@@ -15,7 +15,7 @@ flat = lambda v: v if isinstance(v, list) else []
 def times(a):  # seconds at which an act of the stage does something
     k = 3 if a['do'] == 'tool' else 2; out = set()
     if 't' in a: out |= {a['t'][0], a['t'][1]}
-    if 't' in a and a['do'] in ('germs', 'balls', 'flakes', 'cells'): out |= {a['t'][0] + 1.5 * j for j in range(int((a['t'][1] - a['t'][0]) / 1.5) + 1)}  # a swarm keeps arriving
+    if 't' in a and a['do'] in ('germs', 'balls', 'jet', 'flakes', 'cells'): out |= {a['t'][0] + 1.5 * j for j in range(int((a['t'][1] - a['t'][0]) / 1.5) + 1)}  # a swarm keeps arriving
     for n, v in a.items():
         if n in ('t', 'at', 'to', 'from', 'r', 'via', 'die', 'leave') or not isinstance(v, list): continue
         if n == 'cuts': out |= set(v); continue
@@ -120,7 +120,7 @@ def cues(i):
                     p = a['path']; w = 4 if place == 'outside' else 3; stop = [p[j:j + w] for j in range(0, len(p), w)]; m = min(range(len(stop)), key=lambda j: stop[j][2]) if len(stop) > 2 else 0; n, v = TOOL[a['kind']]; add(n, stop[m][0], v * g, **({'d': round(max(.4, stop[-2][0] - stop[m][0]), 2)} if n == 'scrape' else {})); add('whoosh', stop[0][0], .2 * g, d=.4)
                 elif d == 'germs': add('germs', a['t'][0], .55 * g, d=round(a['t'][1] - a['t'][0] + 1, 1), rate=min(15, max(4, a.get('n', 40) // 5)))
                 elif d == 'cells': add('cells', a['t'][0], .45 * g, d=round(a['t'][1] - a['t'][0] + 1.5, 1))
-                elif d in ('balls', 'drops'): n = 5 if d == 'balls' else 4; [add('drip', a['t'][0] + (a['t'][1] - a['t'][0]) * j / n, .25 * g) for j in range(n)]
+                elif d in ('balls', 'drops', 'jet'): n = 4 if d == 'drops' else 5; d == 'jet' and add('squish', a['t'][0], .35 * g, d=.7); [add('drip', a['t'][0] + (a['t'][1] - a['t'][0]) * j / n, .25 * g) for j in range(n)]
                 elif d == 'flakes': add('crackle', a['t'][0], .25 * g, d=round(a['t'][1] - a['t'][0] + .6, 1), rate=22)
                 elif d in ('sheet', 'plaster') and ts: up = a.get('up'); add('thud', up[-1 - (len(up) > 4 and place == 'inside')*4 - 1] if isinstance(up, list) and len(up) >= 6 else ts[min(1, len(ts) - 1)], .25 * g)
                 elif d in ('blob', 'plug') and place == 'inside' and ts: add('squish', ts[0], .35 * g, d=.6)

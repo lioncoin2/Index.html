@@ -45,6 +45,7 @@ python3 tools/fine.py OURS.mp4 cues/ID.json REF.mp4  # after balance.sh: four la
 tools/cmpt.sh ID REF.mp4 1,7,18 OUT.png                  # drawing: ours and the reference at the same seconds, full size, side by side
 python3 tools/region.py PAIR.png tissue,100,300,300,420  # drawing: colour and fine contrast of one box, ours against the reference (PAIR.png from one second)
 python3 tools/holes.py REF.mp4 OURS.mp4 [cues/ID.json]    # sound: moments in which one layer drops out; with the cue file it writes "fill" and the next mix has no holes
+python3 tools/trim.py REF.mp4 OURS_sound.mp4 cues/ID.json  # sound: the opposite, cuts what is more than 7 dB louder than the reference
 python3 tools/camtrack.py VIDEO FROM TO [good|bad] [ZOOM_AT_FROM] # camera of any film as numbers (zoom and shift), ready for glide()
 tools/finish.sh ID OUT [REF.mp4]                         # sound, side by side, loop and flicker checks in one go
 ```
