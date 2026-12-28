@@ -476,3 +476,14 @@ Second version of `scratch`: 7 of 10 from a new judge (colour and camera 8, stor
 | nerve ran through a hair root | nobody looked where the line ends | follow every line to its end |
 | effects drown | everything sounded all the time | what only accompanies is played at .3 (`quiet` in the scenario); between effects it is nearly still |
 
+Third version of `scratch`: 6.5 of 10 from a third judge (each judge sees the film for the first time, so the marks swing by about half a point; the faults count more than the mark). Fourth version:
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| a bare ice cube looks out of the cloth and lies on the skin | shown so that one sees it is ice; it showed the very thing the tip warns of | nothing in the picture may contradict the tip: closed cloth, the cubes only as bumps with cold blue damp patches (`pack`) |
+| deep cuts outside at 2.4 s, whole skin inside at 2.7 s | the end was already shown at the beginning | before the cut only what is true at the start of the inside act: light, pink scratches (`scratch` with raw, opacity); the deep ones come at 16.6 s |
+| fingers like stacked rings with loose ends at the knuckle | finished single fingers pushed into a hand | skin of fingers and hand modelled as one piece, only the nails added, a roll of skin over the root of each nail (`claw`) |
+| the turn is hidden | the finger stood in front of the tear | finger gone .2 s after the tear, drops above the skin line |
+| tones never stop | the held notes (`fill`) of the ear film were still in every scenario film | only the lowest layer is kept |
+| germs rain on the ice | suggests that the ice keeps germs away | few there; the many land on the closed skin afterwards, that is the point |
+
