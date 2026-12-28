@@ -77,6 +77,10 @@ The light is an actor too: when the story turns, move it, change its colour (gre
 |---|---|---|---|
 | springs, new hands; faults: camera stands, mouths do not take part, broken overlaps | 84 | 66 | 8 of 8 |
 | camera, anticipation, mouths, light over all; other judge; faults: blink in a still face, body does not answer, fist pops in, light dot on each nose | 73 | 62 | 8 of 8 |
+| whole face in the blink, chin, body; two judges; faults: finger beside the claw, wrist cut off, picture changes twice as much as studied (13 grey levels against 6) | 70, 76 | 60, 63 | 8 of 8, twice |
+| head calmed (`tools/pace.py` 9.7 -> 7.2), contacts hold; two judges; faults: head without weight (3 degrees, studied 13), eyes miss the falling petal, pose held, light inside a closed outline, corner plants | 72, 76 | 60, 60 | 8 of 8, twice |
+
+Five judges, four states: movement 60-66 each time. Single repairs of what a judge names do not lift the number, and two judges can ask for the opposite (slower, faster): what decides is the measured studied face. The studied half comes back with the same few people, two strips carry captions; that helps every judge to sort.
 
 The second judge of the last row put all twelve of our pictures into the better group and four studied pictures into the weaker one: the first exam that did not find us. The first judge of the row found all, at 68. One such result is no proof; the next exam needs more than four scenes. Eleven pairs (studied frame above, copy below) got 67 on average: layout 85, shapes 66, light 80, detail 63, finish 66; people 45, spray, coins and boats 57.
 

@@ -323,21 +323,25 @@ Brow, pupil, eye white and mouth followed by colour in each 2nd-4th frame of r5:
 | lids | first of all; open in .2 s | 0, 18, .66 |
 | eyes | jump, 2-4 frames, never glide | .02, 34, 1 |
 | brows | .07 s after the lids; 60 px in .27 s, a fifth too far, back, still | .07, 12, .5 |
-| mouth | .1-.2 s after the brows; turns 50 degrees and wanders 77 px when the head turns | .16, 11, 1; opening 20, .66 |
-| head | 40-100 px, .4 s down, .9 s up | .1, 7, .62 |
-| chin | drops with a fright, is pressed up by strain and a smile | .14, 14, .5 (set by eye) |
-| body | goes after the head | .16, 5.5, .75 (set by eye) |
-| hand | starts before the head when it is the cause | .06, 10, .58 (set by eye) |
+| mouth | .1-.2 s after the brows; turns 50 degrees and wanders 77 px when the head turns | .14, 8.5, .9 |
+| head | 40-100 px, .4 s down, .9 s up | .1, 5.4, .66 |
+| chin | drops with a fright, is pressed up by strain and a smile | .16, 9, .6 (set by eye) |
+| body | goes after the head | .2, 4.5, .75 (set by eye) |
+| hand | starts before the head when it is the cause | .08, 7, .62 (set by eye) |
 
 - **Nothing stands.** In twelve studied face shots less than 1 of 100 frames has no movement of a part; ours of the first round 9-38. Between two beats the whole head drifts on, 15 px/s when calm, 30-50 under tension, always one way, not back and forth.
 - **A new look is a new drawing of the whole face**, not of the pupils: in r5:17 brows go 62 px up, eyes 30, mouth turns from +20 to -30 degrees, whites sink from 105 to 70 high. All of it together says "looks away".
 - **The blink hides the change**: lids shut at the end of one pose, the face comes out of the blink in the next one, 45-75 px away.
 - **Under strain the pose goes on growing**: brows turn from 25 to 49 degrees in 1.7 s, the mouth from 8 to 19, on top a tremble of 3-6 px each 2nd frame. One eye comes out of the blink narrower than it went in, the other wider.
 - Two changes in 3 s, not more; between them only drift and one blink.
-- **A little back before going** (`feel` does it): head, body and hand first go .17 of the way against the movement, for .3 s.
+- **A little back before going** (`feel` does it): head, body and hand first go .12 of the way against the movement, for .3 s.
 - **The camera is never locked**: `push` of `play` brings the picture 4-6 % nearer in 2-3 s, ground less, near things more.
 - **A blink belongs to the whole face**: brows sink 15 px, cheeks and under-lids rise 10, chin and mouth corners give a little, each some hundredths of a second after the lids. Lids that shut over an unmoved face were named by two blind judges.
 - **The skull gives way**: `sq` 1.05 and `chin` 1 in a fright or wonder, `sq` .96 and `cheek` 1 under strain or in a smile.
 - **A thing has its reason in the picture**: eyes follow the falling petal, the cup comes to the nose before the eyes open, the shoulder rises before the fist.
 - Drops fly off once and are gone; a loop is seen at once.
-(The last six are answers to two blind judges, sizes set by eye, not measured.)
+- **The head tilts and hardly travels**: one tilt of 8-12 degrees in a shot, .4 s; way in px only half of that (`HEAD` in `acting.tsx`). Travel makes the picture jump, no tilt makes the head weightless.
+- **Pace** (M, `tools/pace.py VIDEO`): grey change per .2 s in ten studied faces mean 1.8-10, most 4-7, peak 5-15.
+- **Contact is computed, not placed**: what holds or pinches gets its place from the hand, its turn about the wrist included.
+- A shot ends in another pose than it began.
+(The lines without M from "A little back" on are answers to two blind judges, sizes set by eye, not measured.)
