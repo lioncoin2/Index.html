@@ -5,10 +5,10 @@ const fatTex = () => once('fat5', () => { const r = rng(5), pts = [], n = 17; fo
 export const PINK = C(0xf2ada2), CREAM = C(0xf4e0d0), OCHRE = C(0xc4845c), HOT = C(0xc9211c), WARM = new T.Color(1.05, 1.05, .97), EDGE = new T.Color();
 
 // skin seen from above: soft grey hollows between the folds, fine fibres along them, and a thin line where one fold lies over the next
-const topTex = (rough, half, depth, seed) => once('top' + [half, depth, seed], () => { const W = 2048, H = 320, X = u => lerp(-half, half, u), Z = v => -depth * (1 - v);
+const topTex = (rough, half, depth, seed) => once('topB' + [half, depth, seed], () => { const W = 2048, H = 320, X = u => lerp(-half, half, u), Z = v => -depth * (1 - v);
   const F = relief((u, v) => { const x = X(u), z = Z(v), s = v + .16 * rough(x, z) + .03 * Math.sin(x * 1.9); return .42 * noise(u * 30 + v * 3, s * 30, 3) + .34 * noise(u * 26 + v * 4 + .8 * s, s * 95, 6) + .3 * noise(u * 60 + v * 4, s * 150, 8); }, W, H, .0004, .005, 1.5);
-  const line = (x, z) => { let k = 1; for (const [x0, len, z0, z1] of [[-3.2, 3.1, -.1, -1.9], [.05, 2.1, -.25, -2.3], [2.5, 2.4, -.2, -2.2], [-5.4, 1.9, -.4, -2.2]]) { const a = (x - x0 - (seed % 3) * .12) / len; if (a < 0 || a > 1) continue; const zl = lerp(z0, z1, a ** 1.25) + .1 * Math.sin(a * 9), d = z - zl, f = ss(0, .12, a) * ss(1, .8, a); const wd = lerp(.16, .5, noise(a * 5 + x0, 3, 5)); k *= 1 - f * .3 * ss(.05, -.02, d) * Math.exp(d / wd * (d < 0)); k += f * .05 * Math.exp(-(((d - .16) / .11) ** 2)); } return k; };
-  return tex(W, H, (u, v) => { const x = X(u), z = Z(v), h = rough(x, z), ao = h - .25 * (rough(x - .3, z) + rough(x + .3, z) + rough(x, z - .4) + rough(x, z + .4)), sl = rough(x - .06, z - .1) - rough(x + .06, z + .1); const k = clamp((1.03 + .9 * clamp(ao, -.05, .03) - .35 * clamp(sl, -.05, .05) - clamp(F(u, v) * .13, -.035, .05) - .11 * ss(.5, .22, noise((x + z * 1.25) * 1.25 + seed, (x - z) * .42 + 4, 7)) - .07 * ss(.5, .25, noise((x + z * 1.1) * 2.6 + seed, (x - z) * .8 + 9, 2))) * line(x, z)); const g = clamp((.97 - k) * 2.2); return [clamp(k + .03 - .02 * g), clamp(k + .03 + .02 * g), clamp(k + .03 + .06 * g)]; }, { mirror: false }); });
+  const line = (x, z) => { let k = 1; for (const [x0, len, z0, z1] of [[-3.2, 3.1, -.1, -1.9], [.05, 2.1, -.25, -2.3], [2.5, 2.4, -.2, -2.2], [-5.4, 1.9, -.4, -2.2]]) { const a = (x - x0 - (seed % 3) * .12) / len; if (a < 0 || a > 1) continue; const zl = lerp(z0, z1, a ** 1.25) + .1 * Math.sin(a * 9), d = z - zl, f = ss(0, .12, a) * ss(1, .8, a); const wd = lerp(.16, .5, noise(a * 5 + x0, 3, 5)); k *= 1 - f * .17 * ss(.05, -.02, d) * Math.exp(d / wd * (d < 0)); k += f * .05 * Math.exp(-(((d - .16) / .11) ** 2)); } return k; };
+  return tex(W, H, (u, v) => { const x = X(u), z = Z(v), h = rough(x, z), ao = h - .25 * (rough(x - .3, z) + rough(x + .3, z) + rough(x, z - .4) + rough(x, z + .4)), sl = rough(x - .06, z - .1) - rough(x + .06, z + .1); const k = clamp((1.03 + .9 * clamp(ao, -.05, .03) - .35 * clamp(sl, -.05, .05) - clamp(F(u, v) * .2, -.05, .075) - .08 * ss(.5, .22, noise((x + z * 1.25) * 1.25 + seed, (x - z) * .42 + 4, 7)) - .07 * ss(.5, .25, noise((x + z * 1.1) * 2.6 + seed, (x - z) * .8 + 9, 2))) * line(x, z)); const g = clamp((.97 - k) * 2.2); return [clamp(k + .035), clamp(k + .03 + .015 * g), clamp(k + .025 + .045 * g)]; }, { mirror: false }); });
 
 export class Section {
   // y0: front edge of the surface; yv: height of the red vessel; waveX: shift of the vessel wave
@@ -24,8 +24,8 @@ export class Section {
     for (let i = 0; i < uvF.count; i++) uvF.setXY(i, uvF.getX(i) * 1.35 - .17, (1 - Math.pow(1 - uvF.getY(i), 1.5)) * .62);
     scene.add(this.topM, this.frontM);
     const w = dy => Array.from({ length: 41 }, (_, i) => { const x = lerp(-half, half, i / 40); return V(x, yv + dy + this.wave(x), .1); });
-    this.red = mesh(tube(w(0), .114, { seg: 200, rad: 16 }), mat({ color: 0xe03038, roughness: .32, clearcoat: .35, clearcoatRoughness: .3 }));
-    this.blue = mesh(tube(w(-.34), .114, { seg: 200, rad: 16 }), mat({ color: 0x506ace, roughness: .35, clearcoat: .35, clearcoatRoughness: .3 }));
+    this.red = mesh(tube(w(0), .114, { seg: 200, rad: 16 }), mat({ color: 0xe03038, roughness: .38, clearcoat: .25, clearcoatRoughness: .4 }));
+    this.blue = mesh(tube(w(-.34), .114, { seg: 200, rad: 16 }), mat({ color: 0x506ace, roughness: .4, clearcoat: .25, clearcoatRoughness: .4 }));
     scene.add(this.red, this.blue);
     if (fat) { const m = fatTex(), b = once('fatBump', () => { const t = tissueBump().clone(); t.repeat.set(1.7, .33); t.needsUpdate = true; return t; }); this.fatM = mesh(new T.PlaneGeometry(half * 2, 1.9), mat({ map: m, bumpMap: b, bumpScale: 3.2, roughness: .55 }), { cast: false, pos: [0, yv - 1.0, -.16] }); scene.add(this.fatM); }
     this.update();

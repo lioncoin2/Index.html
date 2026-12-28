@@ -75,7 +75,7 @@ export const mat = (o = {}) => new T.MeshPhysicalMaterial({ roughness: .5, ...o 
     ` + c.slice(b); }
 export function lights(scene, { key = 2.0, sky = 1.6, dir = [-3.4, 6, 8], skyC = 0xffffff, gndC = 0xe0c2b8, keyC = 0xfff4ea, area = 5.5, bias = -.0006, fill = .5, lamp = .06 } = {}) {
   const h = new T.HemisphereLight(skyC, gndC, sky); scene.add(h);
-  const l = new T.DirectionalLight(keyC, key); l.position.set(...dir); l.castShadow = true; l.shadow.mapSize.set(2048, 2048); Object.assign(l.shadow.camera, { left: -area, right: area, top: area, bottom: -area, near: .1, far: 30 }); l.shadow.bias = bias; l.shadow.normalBias = .02; l.shadow.radius = lamp / (2 * area); l.shadow.intensity = .62; scene.add(l, l.target);
+  const l = new T.DirectionalLight(keyC, key); l.position.set(...dir); l.castShadow = true; l.shadow.mapSize.set(2048, 2048); Object.assign(l.shadow.camera, { left: -area, right: area, top: area, bottom: -area, near: .1, far: 30 }); l.shadow.bias = bias; l.shadow.normalBias = .02; l.shadow.radius = lamp / (2 * area); l.shadow.intensity = .74; scene.add(l, l.target);
   const f2 = new T.DirectionalLight(0xdfe9ff, fill); f2.position.set(5, 1, 5); scene.add(f2);
   return { h, l, f2 };
 }
@@ -107,13 +107,13 @@ export class Crowd {
   done() { this.m.instanceMatrix.needsUpdate = true; }
 }
 export const crumple = () => once('crumple', () => tex(512, 256, (u, v) => { const a = Math.abs(fbm(u * 10, v * 5, 3, 2) - .5) * 2.4, b = noise(u * 20, v * 10, 8); return clamp(.65 * a + .35 * b); }, { srgb: false }));
-export const germs = (n, sc) => new Crowd(new T.CapsuleGeometry(.08, .15, 6, 16), mat({ color: 0x68da48, roughness: .36, emissive: 0x3a8626, emissiveIntensity: .35 }), n, sc);
-// white blood cell: a small ball of flat facets, cool white, each facet a little lighter or darker (no speckle)
-const cellGeo = () => once('cell14', () => { const g = new T.IcosahedronGeometry(1, 13), p = g.attributes.position, n = g.attributes.normal, cc = new Float32Array(p.count * 3), r = (x, y, z) => .178 * (1 + .09 * (noise(x * 2.1 + 7, y * 2.1 + 7, z * 2.1 + 7) - .5) + .085 * (noise(x * 4.6 + 3, y * 4.6 + 5, z * 4.6 + 9) - .5) + .035 * (noise(x * 10 + 13, y * 10 + 5, z * 10 + 9) - .5)), a = new T.Vector3(), t1 = new T.Vector3(), t2 = new T.Vector3(), q0 = new T.Vector3(), q1 = new T.Vector3(), q2 = new T.Vector3(), E = .04, on = (o, v) => { o.copy(v).normalize(); return o.multiplyScalar(r(o.x, o.y, o.z)); };
-  for (let i = 0; i < p.count; i++) { a.fromBufferAttribute(p, i).normalize(); (Math.abs(a.y) < .8 ? t1.set(0, 1, 0) : t1.set(1, 0, 0)).cross(a).normalize(); t2.copy(a).cross(t1); on(q0, a); on(q1, q1.copy(a).addScaledVector(t1, E)); on(q2, q2.copy(a).addScaledVector(t2, E)); q1.sub(q0); q2.sub(q0); q1.cross(q2).normalize(); if (q1.dot(a) < 0) q1.negate(); p.setXYZ(i, q0.x, q0.y, q0.z); n.setXYZ(i, q1.x, q1.y, q1.z);
-    const h = noise(a.x * 4.6 + 3, a.y * 4.6 + 5, a.z * 4.6 + 9), k = noise(a.x * 9 + 1, a.y * 9 + 6, a.z * 9 + 2), w = clamp(ss(.2, .55, h) * .75 + ss(.25, .65, k) * .35); cc.set([lerp(.66, 1, w), lerp(.73, 1, w), lerp(.83, 1, w)], i * 3); }
-  g.setAttribute('color', new T.BufferAttribute(cc, 3)); return g; }); // crumpled ball: pits are blue-grey
-export const cells = (n, sc) => new Crowd(cellGeo(), mat({ color: 0xecf5fc, vertexColors: true, roughness: .3, clearcoat: .55, clearcoatRoughness: .3, emissive: 0x7f97ae, emissiveIntensity: .08 }), n, sc);
+export const germs = (n, sc) => new Crowd(new T.CapsuleGeometry(.08, .15, 6, 16), mat({ color: 0x68da48, roughness: .3, clearcoat: .4, clearcoatRoughness: .25, emissive: 0x3a8626, emissiveIntensity: .32 }), n, sc);
+// white blood cell: a glossy ball with a smooth outline and dark, irregular creases
+const cellGeo = () => once('cell20', () => { const g = new T.IcosahedronGeometry(1, 26), p = g.attributes.position, n = g.attributes.normal, cc = new Float32Array(p.count * 3), W = (x, y, z) => .5 * noise(x * 2.3 + 3, y * 2.3 + 5, z * 2.3 + 9), F = (x, y, z) => { const w = W(x, y, z); return clamp(.62 * ss(.28, .66, noise(x * 2.1 + 7 + w, y * 3 + 7, z * 2.1 + 7 - w)) + .38 * ss(.25, .7, noise(x * 6 + 3 + w, y * 8.5 + 5 - w, z * 6 + 9))); }, r = (x, y, z) => .178 * (1 + .075 * F(x, y, z) + .05 * (noise(x * 1.9 + 7, y * 1.9 + 2, z * 1.9 + 4) - .5)), a = new T.Vector3(), t1 = new T.Vector3(), t2 = new T.Vector3(), q0 = new T.Vector3(), q1 = new T.Vector3(), q2 = new T.Vector3(), E = .035, on = (o, v) => { o.copy(v).normalize(); return o.multiplyScalar(r(o.x, o.y, o.z)); };
+  for (let i = 0; i < p.count; i++) { a.fromBufferAttribute(p, i).normalize(); (Math.abs(a.y) < .8 ? t1.set(0, 1, 0) : t1.set(1, 0, 0)).cross(a).normalize(); t2.copy(a).cross(t1); on(q0, a); on(q1, q1.copy(a).addScaledVector(t1, E)); on(q2, q2.copy(a).addScaledVector(t2, E)); q1.sub(q0); q2.sub(q0); q1.cross(q2).normalize(); if (q1.dot(a) < 0) q1.negate(); const R0 = .178 * (1.035 + .012 * F(a.x, a.y, a.z)); p.setXYZ(i, a.x * R0, a.y * R0, a.z * R0); n.setXYZ(i, q1.x, q1.y, q1.z);
+    const w = clamp(ss(.0, .42, F(a.x, a.y, a.z)) * .7 + .34); cc.set([lerp(.34, .97, w), lerp(.42, 1, w), lerp(.49, 1, w)], i * 3); }
+  g.setAttribute('color', new T.BufferAttribute(cc, 3)); return g; }); // smooth outline, creases only in the shading and the colour
+export const cells = (n, sc) => new Crowd(cellGeo(), mat({ color: 0xeff8ff, vertexColors: true, roughness: .26, metalness: .15, clearcoat: .6, clearcoatRoughness: .16, emissive: 0x8fa9c2, emissiveIntensity: .17 }), n, sc);
 export const pus = (n, sc) => new Crowd(new T.SphereGeometry(.1, 24, 18), mat({ color: 0xf2dfa0, roughness: .38, emissive: 0x6b5a28, emissiveIntensity: .25 }), n, sc);
 
 // ---------- sculpting: smooth union of solids -> smooth mesh
