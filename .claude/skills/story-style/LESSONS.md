@@ -704,6 +704,6 @@ Twenty-first against the twentieth version, same way of judging: 7.5 against 7.0
 | mosquito hovers, three feet in the air | it stood level on a round arm | it leans as the skin slopes there (height left and right of the body), shorter legs, a small up and down while it drinks |
 | the fight stands still at the end | germs only grow smaller | a second swarm of `germs`, size .26, from 12.9 s: broken pieces; only 12 percent of the whole ones stay; the nerve calms |
 | red patch with a hard rim | several reds add up and are cut off at .92 | in `body.js` red above .5 now approaches .92 slowly |
-| skin dull | clearcoat rough | `outside` option `gloss` .7: a wide wet light as in v5 |
+| skin dull | clearcoat rough | `outside` option `gloss` .5: a wide wet light as in v5 (.7 burns out at the edge of the arm) |
 | hairs like commas | thick, bent, standing up | a third thinner, flat on the skin, more of them, more uneven |
 | whoosh at the cuts too bright | up to 2.6 kHz | up to 1.5 kHz |

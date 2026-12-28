@@ -1069,7 +1069,7 @@
    "rings": 4,
    "crop": 6.4,
    "wall": false,
-   "gloss": 0.7,
+   "gloss": 0.5,
    "light": [
     4.2,
     5.4,
