@@ -314,3 +314,20 @@ Real footage teaches MOVEMENT only. How a thing is drawn comes from the studied 
 | heaped clouds, time-lapse | drift .006 h/s, boil up .010 | they grow faster than they travel |
 
 Common to all of them: (1) the start is the fastest part, only fire that lifts something waits; (2) the outline is ready long before the inside; (3) what hangs on comes last, a third of a beat late; (4) big = slow; (5) nothing stands quite still, but the swing is only 3-10%.
+
+## How a face really moves (M, `engine/src/things/act.tsx`)
+Brow, pupil, eye white and mouth followed by colour in each 2nd-4th frame of r5:17, r5:19, r7:35, r7:73 (px on a 1280 px stage). A spring drawn through the curves meets them within .4-1.6 px, so a face is written as beats (`feel(t, rest, [[time, pose], ..])`) and never as sines.
+
+| part | how it goes | spring: delay s, speed, damping |
+|---|---|---|
+| lids | first of all; open in .2 s | 0, 18, .66 |
+| eyes | jump, 2-4 frames, never glide | .02, 34, 1 |
+| brows | .07 s after the lids; 60 px in .27 s, a fifth too far, back, still | .07, 12, .5 |
+| mouth | .1-.2 s after the brows; turns 50 degrees and wanders 77 px when the head turns | .16, 11, 1; opening 20, .66 |
+| head | 40-100 px, .4 s down, .9 s up | .05, 8, .75 |
+
+- **Nothing stands.** In twelve studied face shots less than 1 of 100 frames has no movement of a part; ours of the first round 9-38. Between two beats the whole head drifts on, 15 px/s when calm, 30-50 under tension, always one way, not back and forth.
+- **A new look is a new drawing of the whole face**, not of the pupils: in r5:17 brows go 62 px up, eyes 30, mouth turns from +20 to -30 degrees, whites sink from 105 to 70 high. All of it together says "looks away".
+- **The blink hides the change**: lids shut at the end of one pose, the face comes out of the blink in the next one, 45-75 px away.
+- **Under strain the pose goes on growing**: brows turn from 25 to 49 degrees in 1.7 s, the mouth from 8 to 19, on top a tremble of 3-6 px each 2nd frame. One eye comes out of the blink narrower than it went in, the other wider.
+- Two changes in 3 s, not more; between them only drift and one blink.
