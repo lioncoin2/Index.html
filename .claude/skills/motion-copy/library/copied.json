@@ -772,6 +772,30 @@
    },
    {
     "shots": [
+     146,
+     146
+    ],
+    "scene": "systems/s07",
+    "weak": "names missing"
+   },
+   {
+    "shots": [
+     153,
+     153
+    ],
+    "scene": "systems/s08",
+    "weak": "face replaced by a tower"
+   },
+   {
+    "shots": [
+     158,
+     158
+    ],
+    "scene": "systems/s09",
+    "weak": ""
+   },
+   {
+    "shots": [
      164,
      164
     ],
@@ -788,6 +812,22 @@
    },
    {
     "shots": [
+     191,
+     191
+    ],
+    "scene": "systems/s01",
+    "weak": ""
+   },
+   {
+    "shots": [
+     194,
+     194
+    ],
+    "scene": "systems/s02",
+    "weak": ""
+   },
+   {
+    "shots": [
      196,
      196
     ],
@@ -796,11 +836,51 @@
    },
    {
     "shots": [
+     205,
+     205
+    ],
+    "scene": "systems/s03",
+    "weak": "guest on the board left out"
+   },
+   {
+    "shots": [
      209,
      209
     ],
     "scene": "made/s12",
     "weak": "words missing"
+   },
+   {
+    "shots": [
+     213,
+     213
+    ],
+    "scene": "systems/s10",
+    "weak": "own figures"
+   },
+   {
+    "shots": [
+     215,
+     215
+    ],
+    "scene": "systems/s04",
+    "weak": ""
+   },
+   {
+    "shots": [
+     221,
+     221
+    ],
+    "scene": "systems/s05",
+    "weak": ""
+   },
+   {
+    "shots": [
+     226,
+     226
+    ],
+    "scene": "systems/s06",
+    "weak": ""
    }
   ],
   "r7": [
@@ -838,6 +918,14 @@
    },
    {
     "shots": [
+     20,
+     20
+    ],
+    "scene": "systems/s15",
+    "weak": "words as dashes, helper left out"
+   },
+   {
+    "shots": [
      21,
      21
     ],
@@ -870,6 +958,14 @@
    },
    {
     "shots": [
+     52,
+     52
+    ],
+    "scene": "systems/s14",
+    "weak": "helper left out"
+   },
+   {
+    "shots": [
      57,
      57
     ],
@@ -883,6 +979,14 @@
     ],
     "scene": "depths/s01",
     "weak": "only the whirl after 2 s; fall into it, second figure and near blurred shapes missing"
+   },
+   {
+    "shots": [
+     79,
+     79
+    ],
+    "scene": "systems/s11",
+    "weak": ""
    },
    {
     "shots": [
@@ -910,6 +1014,14 @@
    },
    {
     "shots": [
+     90,
+     90
+    ],
+    "scene": "systems/s12",
+    "weak": "number missing"
+   },
+   {
+    "shots": [
      100,
      100
     ],
@@ -918,11 +1030,35 @@
    },
    {
     "shots": [
+     101,
+     101
+    ],
+    "scene": "systems/s16",
+    "weak": "words missing"
+   },
+   {
+    "shots": [
+     105,
+     105
+    ],
+    "scene": "systems/s17",
+    "weak": ""
+   },
+   {
+    "shots": [
      106,
      106
     ],
     "scene": "depths/s11",
     "weak": "core needs marbling, signs missing"
+   },
+   {
+    "shots": [
+     113,
+     113
+    ],
+    "scene": "systems/s13",
+    "weak": "helper left out"
    }
   ],
   "r3": [
@@ -952,6 +1088,14 @@
    },
    {
     "shots": [
+     24,
+     24
+    ],
+    "scene": "systems/s22",
+    "weak": ""
+   },
+   {
+    "shots": [
      32,
      32
     ],
@@ -978,6 +1122,14 @@
    },
    {
     "shots": [
+     7,
+     7
+    ],
+    "scene": "systems/s26",
+    "weak": ""
+   },
+   {
+    "shots": [
      10,
      10
     ],
@@ -994,6 +1146,14 @@
    }
   ],
   "r10": [
+   {
+    "shots": [
+     6,
+     6
+    ],
+    "scene": "systems/s23",
+    "weak": "upright picture made wide"
+   },
    {
     "shots": [
      7,
@@ -1018,6 +1178,14 @@
      4
     ],
     "scene": "living/s08",
+    "weak": "upright picture made wide"
+   },
+   {
+    "shots": [
+     12,
+     12
+    ],
+    "scene": "systems/s25",
     "weak": "upright picture made wide"
    }
   ],
@@ -1056,6 +1224,14 @@
    },
    {
     "shots": [
+     24,
+     24
+    ],
+    "scene": "systems/s18",
+    "weak": ""
+   },
+   {
+    "shots": [
      26,
      26
     ],
@@ -1072,10 +1248,26 @@
    },
    {
     "shots": [
+     38,
+     38
+    ],
+    "scene": "systems/s19",
+    "weak": ""
+   },
+   {
+    "shots": [
      42,
      42
     ],
     "scene": "made/s05",
+    "weak": ""
+   },
+   {
+    "shots": [
+     48,
+     48
+    ],
+    "scene": "systems/s20",
     "weak": ""
    },
    {
@@ -1133,9 +1325,25 @@
     ],
     "scene": "made/s06",
     "weak": "picture of letters is free"
+   },
+   {
+    "shots": [
+     64,
+     64
+    ],
+    "scene": "systems/s21",
+    "weak": "words as dashes"
    }
   ],
   "r11": [
+   {
+    "shots": [
+     9,
+     9
+    ],
+    "scene": "systems/s28",
+    "weak": "upper and lower half apart"
+   },
    {
     "shots": [
      14,
@@ -1143,6 +1351,24 @@
     ],
     "scene": "living/s15",
     "weak": "meter and bird missing"
+   },
+   {
+    "shots": [
+     19,
+     19
+    ],
+    "scene": "systems/s30",
+    "weak": ""
+   }
+  ],
+  "r4": [
+   {
+    "shots": [
+     10,
+     10
+    ],
+    "scene": "systems/s27",
+    "weak": ""
    }
   ]
  }

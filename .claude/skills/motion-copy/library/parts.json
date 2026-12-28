@@ -4390,6 +4390,550 @@
 52
 ]
 ]
+},
+"RackWall": {
+"file": "systems.tsx",
+"what": "wall of data cabinets into the depth, lamps, one can burn",
+"words": "server data computer room machine office",
+"mark": "good",
+"fault": "",
+"props": "id,t,xs,T,B,hot=-1,side,c=['#042474','#0428b4','#010a34','#0c74a4']",
+"from": [
+[
+"r6",
+191
+]
+]
+},
+"PlainHalf": {
+"file": "systems.tsx",
+"what": "half person without a face in flat blues, can hold papers",
+"words": "person woman man scientist people",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,o=1,papers=false,hair=0,c=['#64bcf0','#3898d4','#12325c','#3c5c98','#2c3c68']",
+"from": [
+[
+"r6",
+194
+]
+]
+},
+"MazePlate": {
+"file": "systems.tsx",
+"what": "maze seen aslant, lit way grows to a flag",
+"words": "maze way game map search",
+"mark": "good",
+"fault": "",
+"props": "id,t,x=628,y=140,s=42,n=10,u=1",
+"from": [
+[
+"r6",
+205
+]
+]
+},
+"LandBall": {
+"file": "systems.tsx",
+"what": "earth with real coasts, turns, can glow red from below",
+"words": "earth globe world planet map",
+"mark": "good",
+"fault": "",
+"props": "id,t,x,y,r=200,hot=0,lon=20,turn=7,tilt=12,c=['#1ce82c','#9cfc1c','#dcfcf8','#0c74b4']",
+"from": [
+[
+"r6",
+215
+],
+[
+"r6",
+218
+]
+]
+},
+"RedCrack": {
+"file": "systems.tsx",
+"what": "angular crack of light with bits",
+"words": "lightning electric crack attack break",
+"mark": "good",
+"fault": "",
+"props": "id,t,P,u=1,w=9,c='#fc1c5c',twigs=true",
+"from": [
+[
+"r6",
+215
+],
+[
+"r6",
+146
+]
+]
+},
+"HitBurst": {
+"file": "systems.tsx",
+"what": "white burst where something strikes",
+"words": "explosion hit spark",
+"mark": "good",
+"fault": "",
+"props": "id,t,x,y,r=46",
+"from": [
+[
+"r6",
+215
+]
+]
+},
+"CircuitMat": {
+"file": "systems.tsx",
+"what": "mat of circuit lines, runs of red light",
+"words": "circuit chip electronics computer",
+"mark": "good",
+"fault": "",
+"props": "id,t,c='#5c0ca8',runs=[],hot='#fc2c4c'",
+"from": [
+[
+"r6",
+221
+]
+]
+},
+"FrontLaptop": {
+"file": "systems.tsx",
+"what": "laptop from the front, room for a picture on its screen",
+"words": "laptop computer screen work",
+"mark": "good",
+"fault": "",
+"props": "id,t,x,y,k=1,c=['#74f0f4','#0c6c5c','#5c9c78','#5cd8b8','#0c9c9c'],children",
+"from": [
+[
+"r6",
+226
+]
+]
+},
+"DeskBits": {
+"file": "systems.tsx",
+"what": "page with a pen and a mouse on a desk",
+"words": "desk paper pen mouse office",
+"mark": "good",
+"fault": "",
+"props": "x1=130,y1=640,x2=1180,y2=640",
+"from": [
+[
+"r6",
+226
+]
+]
+},
+"HexTower": {
+"file": "systems.tsx",
+"what": "six sided tower with lit lid",
+"words": "chip machine tower data store",
+"mark": "good",
+"fault": "",
+"props": "id,t,x,y,k=1,c=['#fc0c84','#8c0c84','#3c0c4c']",
+"from": [
+[
+"r6",
+146
+]
+]
+},
+"HoleCube": {
+"file": "systems.tsx",
+"what": "smiling cube with holes and a cloud",
+"words": "cloud computer cube box",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,cloud=true",
+"from": [
+[
+"r6",
+146
+]
+]
+},
+"NameCard": {
+"file": "systems.tsx",
+"what": "card with a figure and lines",
+"words": "card person account identity",
+"mark": "good",
+"fault": "",
+"props": "x,y,w=180,k=1,on=1,c=['#1cdce4','#3490b8','#3404b4']",
+"from": [
+[
+"r6",
+153
+],
+[
+"r6",
+151
+]
+]
+},
+"PadLock": {
+"file": "systems.tsx",
+"what": "lock that opens, round or square",
+"words": "lock key safe security",
+"mark": "good",
+"fault": "",
+"props": "x,y,k=1,open=0,c=['#ffffff','#3c1cf0','#3c1c6c'],box=false",
+"from": [
+[
+"r6",
+153
+]
+]
+},
+"BallStem": {
+"file": "systems.tsx",
+"what": "stem with lamps and balls",
+"words": "net tree molecule data plant",
+"mark": "good",
+"fault": "",
+"props": "id,t,x,w=24,n=13,c=['#f8881c','#c85c0c','#e8740c'],o=1,lit=0,r=[20,46],twigs=true",
+"from": [
+[
+"r6",
+158
+],
+[
+"r6",
+156
+]
+]
+},
+"CupCrowd": {
+"file": "systems.tsx",
+"what": "crowd of cups with one eye that look at one place",
+"words": "crowd audience people monster",
+"mark": "good",
+"fault": "",
+"props": "id,t,at=[640,440],from=230,to=740,skip",
+"from": [
+[
+"r6",
+213
+]
+]
+},
+"DashPond": {
+"file": "systems.tsx",
+"what": "dashed pond of balls pressed from all sides",
+"words": "atom molecule pressure liquid",
+"mark": "good",
+"fault": "more bays in the original",
+"props": "id,t,squeeze=0",
+"from": [
+[
+"r7",
+79
+]
+]
+},
+"ThreadDome": {
+"file": "systems.tsx",
+"what": "big ball of pastel threads with a bore line",
+"words": "planet core inside layer drill",
+"mark": "good",
+"fault": "",
+"props": "id,t,x=640,y=740,r=640,u=.5",
+"from": [
+[
+"r7",
+90
+]
+]
+},
+"CutFrame": {
+"file": "systems.tsx",
+"what": "frame with cut corners, asleep or chosen",
+"words": "board choice frame game screen",
+"mark": "good",
+"fault": "",
+"props": "id,t,x,y,w=440,h=330,state=0,c=['#1c98a8','#1c0c44'],children",
+"from": [
+[
+"r7",
+113
+],
+[
+"r7",
+93
+],
+[
+"r7",
+52
+]
+]
+},
+"TechWall": {
+"file": "systems.tsx",
+"what": "wall with lines, lamps, bars",
+"words": "board wall screen electronics",
+"mark": "good",
+"fault": "",
+"props": "id,t,c=['#0c8c80','#0c4c6c','#0c1c5c','#04044c']",
+"from": [
+[
+"r7",
+113
+],
+[
+"r7",
+93
+],
+[
+"r7",
+52
+]
+]
+},
+"GaugeGlass": {
+"file": "systems.tsx",
+"what": "face plate of an instrument",
+"words": "instrument gauge glass window",
+"mark": "good",
+"fault": "",
+"props": "children,c=['#8cc8b8','#34607c','#000000']",
+"from": [
+[
+"r7",
+20
+],
+[
+"r7",
+66
+]
+]
+},
+"SignTile": {
+"file": "systems.tsx",
+"what": "sign tile: wind, cloud, heat, drop, bolt",
+"words": "sign icon weather wind heat rain",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,form=0,c='#5cb0e8',on=0",
+"from": [
+[
+"r7",
+20
+]
+]
+},
+"AirScale": {
+"file": "systems.tsx",
+"what": "height scale through layers of air",
+"words": "air layer depth height sky chart",
+"mark": "good",
+"fault": "",
+"props": "id,t,u=.6",
+"from": [
+[
+"r7",
+101
+]
+]
+},
+"LoopGraph": {
+"file": "systems.tsx",
+"what": "axes with two bows that part and close",
+"words": "chart graph line curve",
+"mark": "good",
+"fault": "",
+"props": "id,t,u=1",
+"from": [
+[
+"r5",
+24
+]
+]
+},
+"TwistLight": {
+"file": "systems.tsx",
+"what": "two lines wound round each other with bright knots",
+"words": "dna braid light rope",
+"mark": "good",
+"fault": "",
+"props": "id,t,P0=[-40,760],P1=[1320,-40],A=74,n=5,u=1",
+"from": [
+[
+"r5",
+38
+]
+]
+},
+"PullPush": {
+"file": "systems.tsx",
+"what": "two round signs: pull in and push out",
+"words": "force gravity pressure sign",
+"mark": "good",
+"fault": "",
+"props": "t",
+"from": [
+[
+"r5",
+48
+]
+]
+},
+"TalkPane": {
+"file": "systems.tsx",
+"what": "pane of talk with bright rim, writes itself",
+"words": "chat phone message screen",
+"mark": "good",
+"fault": "",
+"props": "id,t,u=1,c='#1cfc4c'",
+"from": [
+[
+"r5",
+64
+],
+[
+"r5",
+65
+]
+]
+},
+"NetBody": {
+"file": "systems.tsx",
+"what": "body with a net of vessels and swollen places",
+"words": "body vessel nerve blood person",
+"mark": "good",
+"fault": "arms and hands simpler",
+"props": "id,t,x=640,y=0,u=1",
+"from": [
+[
+"r3",
+24
+]
+]
+},
+"OpenHead": {
+"file": "systems.tsx",
+"what": "head cut open: skull, brain, teeth, throat",
+"words": "head skull brain teeth mouth bone body",
+"mark": "good",
+"fault": "",
+"props": "id,t,x=640,y=330,k=1,lungs=true,c=['#2c3c98','#fcb41c','#e44cb4','#d80c94','#0c6c98']",
+"from": [
+[
+"r10",
+6
+]
+]
+},
+"LungPair": {
+"file": "systems.tsx",
+"what": "two lungs, pipe and heart, breathes and beats",
+"words": "lung heart breath organ body",
+"mark": "good",
+"fault": "heart small and simple in the film too",
+"props": "id,t,x,y,k=1,c=['#fc6c4c','#fc9c7c','#e41c74','#c80cb4']",
+"from": [
+[
+"r10",
+6
+]
+]
+},
+"FillOrgan": {
+"file": "systems.tsx",
+"what": "hollow organ with thick wall that fills and empties",
+"words": "bladder organ stomach water",
+"mark": "good",
+"fault": "",
+"props": "id,t,x,y,k=1,level=.55,c=['#80083c','#fc3c9c','#94047c','#fcc00c','#f00c4c']",
+"from": [
+[
+"r8",
+12
+]
+]
+},
+"RoomCell": {
+"file": "systems.tsx",
+"what": "big cell at the picture edge, thick two-tone skin",
+"words": "cell body virus",
+"mark": "good",
+"fault": "",
+"props": "id,t,x=800,y=420,k=1,rim=['#e80c94','#7c0c94'],tear=1",
+"from": [
+[
+"r2",
+7
+]
+]
+},
+"HookCell": {
+"file": "systems.tsx",
+"what": "cell with forked hooks and a swarm of loose hooks",
+"words": "cell immune antibody vaccine",
+"mark": "good",
+"fault": "",
+"props": "id,t,x=640,y=350,k=1,n=16,swarm=34",
+"from": [
+[
+"r4",
+10
+]
+]
+},
+"CrackPlain": {
+"file": "systems.tsx",
+"what": "ground split by drought",
+"words": "drought desert ground earth",
+"mark": "good",
+"fault": "",
+"props": "id,y=330,c=['#6c1c1c','#f0901c','#d8701c','#a8481c']",
+"from": [
+[
+"r11",
+9
+]
+]
+},
+"RoadCar": {
+"file": "systems.tsx",
+"what": "van, car, lorry seen aside, wheels turn",
+"words": "car truck lorry van bus road traffic",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,form=0,run=0,c",
+"from": [
+[
+"r11",
+9
+]
+]
+},
+"HarvestPots": {
+"file": "systems.tsx",
+"what": "baskets and bowl with harvest",
+"words": "food corn harvest vegetable field farm",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1",
+"from": [
+[
+"r11",
+9
+]
+]
+},
+"NotePile": {
+"file": "systems.tsx",
+"what": "pack of notes that grows",
+"words": "money note cash bank economy",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,n=5,c=['#2cd864','#4cf47c','#0c8c4c','#1cb458']",
+"from": [
+[
+"r11",
+19
+]
+]
 }
 }
 }

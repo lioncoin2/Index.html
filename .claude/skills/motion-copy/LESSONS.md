@@ -289,6 +289,18 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md`; change them there. R
 9. A quote gets a stage: diamond with the face, name typed, both slide left, box opens to the right, text at 8 letters a second. 18 s without a cut hold because something is typed or moves all the time.
 10. Nothing stands still: on screens that look calm the bodies float 4-8 px and 40-60 small bars drift 14-30 px a second. Our first version had .1-.5 of that movement and looked dead although the layout was right. Measure movement of every calm scene.
 
+## systems
+1. A row of cabinets is one wall: only the height of its upper and lower edge changes with x; every door, lamp and bar is cut from that wall. The floor is the same wall upside down at .16.
+2. The earth is drawn from real coast points in degrees and turned; hand-made spots look like leaves. Around every coast lies a belt of lighter sea, .13 of the radius wide.
+3. Cracks of light: white core, coloured halo twice as wide, corners instead of bows, square bits jump out. Where one strikes stands a white star whose edge changes 14 times a second.
+4. Lines of a circuit run in bundles of 3 to 6 with the same bends; three directions only (up, across, aslant 30 degrees). The one line that matters is red, twice as bright, and carries running dashes.
+5. Body cut open: outline in dark blue, flesh in petrol, and only the organs in warm colours. Bone rim yellow, brain in two pinks with folds as thick short bows.
+6. A net in the body reads by light: green threads, orange dots at every joint, red swellings that beat.
+7. A crowd that looks at one thing: eyes in the far half only, the near half shows plain backs in brighter colours.
+8. Boards of choice: frames with cut corners; the chosen one has a thick green rim and white dashes that run round, the locked one is dark with a lock.
+9. Broken ground: plates in rows that grow towards the camera, each with a darker edge below; joints half as wide as one thinks.
+10. Turning bands of colour need blur and a few sharp small bits on top, else they look like paint strokes.
+
 ## village
 1. A scene seen before comes back smaller, in a card on a dark floor: the viewer knows it, so 6 s are enough and the card says "this is an example".
 2. Illness in a net: one point, seven still seconds, then everything in .4 s. Points turn first, lines after them.

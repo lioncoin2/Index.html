@@ -1,0 +1,853 @@
+{
+ "title": "Systems, body, road and field",
+ "exam": true,
+ "lines": [],
+ "pictures": {},
+ "rigs": {},
+ "scenes": [
+  {
+   "id": "s01",
+   "lines": [],
+   "sec": 3,
+   "world": "indigo",
+   "why": "the place where it all runs",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 191
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "serverhall",
+     "id": "serverhall",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s02",
+   "lines": [],
+   "sec": 3,
+   "world": "data-red",
+   "why": "three who know",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 194
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "threewitness",
+     "id": "threewitness",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s03",
+   "lines": [],
+   "sec": 3,
+   "world": "data-red",
+   "why": "a way through",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 205
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "mazewalk",
+     "id": "mazewalk",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s04",
+   "lines": [],
+   "sec": 3,
+   "world": "data-red",
+   "why": "it reaches the whole world",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 215
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "globecrack",
+     "id": "globecrack",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s05",
+   "lines": [],
+   "sec": 3,
+   "world": "data-red",
+   "why": "it spreads through the lines",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 221
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "circuitmat",
+     "id": "circuitmat",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s06",
+   "lines": [],
+   "sec": 3,
+   "world": "data-red",
+   "why": "it loads on one desk",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 226
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "laptopdesk",
+     "id": "laptopdesk",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s07",
+   "lines": [],
+   "sec": 3,
+   "world": "data-red",
+   "why": "it leaps to the next machine",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 146
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "towerleap",
+     "id": "towerleap",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s08",
+   "lines": [],
+   "sec": 3,
+   "world": "data-red",
+   "why": "from one to the other up to the lock",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 153
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "cardchain",
+     "id": "cardchain",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s09",
+   "lines": [],
+   "sec": 3,
+   "world": "data-red",
+   "why": "a forest of knots",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 158
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "ballstems",
+     "id": "ballstems",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s10",
+   "lines": [],
+   "sec": 3,
+   "world": "data-red",
+   "why": "all look at one thing",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 213
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "eyecrowd",
+     "id": "eyecrowd",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s11",
+   "lines": [],
+   "sec": 3,
+   "world": "space",
+   "why": "pressed from all sides",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 79
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "icepress",
+     "id": "icepress",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s12",
+   "lines": [],
+   "sec": 3,
+   "world": "gold",
+   "why": "a line goes down",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 90
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "bore",
+     "id": "bore",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s13",
+   "lines": [],
+   "sec": 3,
+   "world": "indigo",
+   "why": "where to next",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 113
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "choiceboard",
+     "id": "choiceboard",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s14",
+   "lines": [],
+   "sec": 3,
+   "world": "indigo",
+   "why": "one is open, one is locked",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 52
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "twoboards",
+     "id": "twoboards",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s15",
+   "lines": [],
+   "sec": 3,
+   "world": "space",
+   "why": "what waits there",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 20
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "gaugelist",
+     "id": "gaugelist",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s16",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "how deep we are",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 101
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "airscale",
+     "id": "airscale",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s17",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "all runs together",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 105
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "colourwhirl",
+     "id": "colourwhirl",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s18",
+   "lines": [],
+   "sec": 3,
+   "world": "day-violet",
+   "why": "two go apart and meet again",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 24
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "loopgraph",
+     "id": "loopgraph",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s19",
+   "lines": [],
+   "sec": 3,
+   "world": "day-violet",
+   "why": "two that carry each other",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 38
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "twistlight",
+     "id": "twistlight",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s20",
+   "lines": [],
+   "sec": 3,
+   "world": "white-ice",
+   "why": "pull and push in balance",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 48
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "pullpush",
+     "id": "pullpush",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s21",
+   "lines": [],
+   "sec": 3,
+   "world": "screens",
+   "why": "a question and its answer",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 64
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "talkpane",
+     "id": "talkpane",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s22",
+   "lines": [],
+   "sec": 3,
+   "world": "indigo",
+   "why": "the net runs through the whole body",
+   "from": [
+    {
+     "film": "r3",
+     "shot": 24
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "netbody",
+     "id": "netbody",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s23",
+   "lines": [],
+   "sec": 3,
+   "world": "white-ice",
+   "why": "inside the head",
+   "from": [
+    {
+     "film": "r10",
+     "shot": 6
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "openhead",
+     "id": "openhead",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s24",
+   "lines": [],
+   "sec": 3,
+   "world": "indigo",
+   "why": "breath and beat",
+   "from": [
+    {
+     "film": "r10",
+     "shot": 6
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "lungheart",
+     "id": "lungheart",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s25",
+   "lines": [],
+   "sec": 3,
+   "world": "indigo",
+   "why": "it fills and empties",
+   "from": [
+    {
+     "film": "r8",
+     "shot": 12
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "fillorgan",
+     "id": "fillorgan",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s26",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "a room with thick walls",
+   "from": [
+    {
+     "film": "r2",
+     "shot": 7
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "roomcell",
+     "id": "roomcell",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s27",
+   "lines": [],
+   "sec": 3,
+   "world": "thought-violet",
+   "why": "hooks for every guest",
+   "from": [
+    {
+     "film": "r4",
+     "shot": 10
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "hookcell",
+     "id": "hookcell",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s28",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "all want to leave",
+   "from": [
+    {
+     "film": "r11",
+     "shot": 9
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "dryroad",
+     "id": "dryroad",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s29",
+   "lines": [],
+   "sec": 3,
+   "world": "white-ice",
+   "why": "what the ground gave",
+   "from": [
+    {
+     "film": "r11",
+     "shot": 9
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "harvest",
+     "id": "harvest",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s30",
+   "lines": [],
+   "sec": 3,
+   "world": "teal-surface",
+   "why": "what comes back",
+   "from": [
+    {
+     "film": "r11",
+     "shot": 19
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "notepile",
+     "id": "notepile",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  }
+ ],
+ "start": 0,
+ "w": 1920,
+ "h": 1080,
+ "lang": "en"
+}
