@@ -973,3 +973,16 @@ Rule: face shifts add up. Look at the strongest second of every feeling at 1000 
 | stomach as a closed sack | the way out was missing | a piece of bowel goes on behind it |
 
 Rule: before the full film, put the last picture before each cut beside the first one after it and ask what the thing in the story has done in between.
+
+### `side`, seventh version (judge on version 6: 7.8/10, another judge than for version 5: 8.4; marks of two judges differ, so look at the faults, not at the half point)
+
+| what was seen | real cause | what was done |
+|---|---|---|
+| the inside stalls for 6 s | the acid came to the same place twice | every surge goes further: a third, two thirds, the whole gullet; the redness stays where the acid has been |
+| pain read as sleepy | half shut lids and high brows; ready-made face shapes too soft after smoothing | own option `pain`: brow and cheek press on the lid, brows run in and down, folds between them; in between one wide open look |
+| sweat in the air | place taken from the face at rest | every drop is pinned to a point of the skin and moves with it |
+| the same fin at every splash | narrow bump, same height | flat broad wave that piles up on the wall, another height each time |
+| acid in the see-through gullet had another colour | mixed with the shirt behind it | covers fully, same colour, slanted front |
+
+Rule: something that happens three times must go further each time. Rule: pain = squeezed shut, never half shut.
+
