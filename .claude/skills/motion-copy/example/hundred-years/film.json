@@ -10,12 +10,12 @@
   {
    "id": "l1",
    "text": "If machines could do every job a hundred years from now, what would be left for us?",
-   "gap": 0.7
+   "gap": 1.1
   },
   {
    "id": "l2",
    "text": "In 2023, hundreds of AI researchers guessed when that could happen: taken together, even odds by the year twenty one sixteen.",
-   "gap": 0.5,
+   "gap": 0.85,
    "fact": {
     "source": "https://arxiv.org/html/2401.02843v3"
    }
@@ -101,7 +101,7 @@
   {
    "id": "l15",
    "text": "Nobody needs her to. She just wants to.",
-   "gap": 2.2
+   "gap": 1.7
   },
   {
    "id": "l16",
@@ -739,7 +739,8 @@
     }
    ],
    "join": {
-    "type": "through"
+    "type": "through",
+    "d": 0.4
    },
    "sound": [
     {

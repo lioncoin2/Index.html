@@ -32,7 +32,7 @@ def moment(v,sc,T,where):
     if m[3]:
         w=MEAS.get(m[1],{}).get('words'); tx=LINES[m[1]]['text']; q=tx.find(m[3])
         if q<0: raise SystemExit(f'{where}: "{m[3]}" is not in line {m[1]}')
-        k=nw(tx[:q]); t=a+(w[k] if w and k<len(w) else (b-a)*q/len(tx))
+        k=len((tx[:q]+'x').split())-1; t=a+(w[k] if w and k<len(w) else (b-a)*q/len(tx))
     return round(t+float((m[4] or '0').replace(' ',''))-sc['_from'],3)
 TK={'t','sickAt','sharpAt','labelAt','at','from','to','partAt','hotAt','lossAt','raysAt','safeAt','healAt','netAt','lightAt','jamAt','openAt','capAt','endAt','goldAt','litAt','headsOut','hereAt','signAt','hotEnd','badAt','goodAt','flagAt','holeAt','beamsAt','wakeAt','dryAt','swipeAt','paperOut','drawAt','slideAt','cleanAt','dotAt','popAt','mummyAt'}
 def walk(o,sc,T,w):

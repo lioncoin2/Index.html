@@ -379,3 +379,8 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md`; change them there. R
 1. Compute the joints: put hands and feet on the real pedal, crank or tool, then get the angles from the two lengths (`sitK`, `bend`). A rider is drawn twice: whole behind the machine, then the near limbs in front.
 2. Things that pass carry their own number, not their place in the row (`pass()`), so size, lean and colour stay with the thing and no two are alike.
 3. The near dark shape stands in the lower quarter or a corner; in the first round it crossed the main thing in five scenes.
+
+## hundred years (first film whose pictures were all drawn for one script)
+1. The moment of a word was counted one word too late for every apostrophe before it ("she'll", "let's"): pictures and sounds came up to .9 s after their word, and `film.py motion` still said PASS. `moment()` now counts words as the recording does. After every voice change check two late words of the longest line against the loudness of the recording.
+2. The way of drawing held in all 14 pictures, but the root of the arm failed in every scene that showed a person. Give a person's arms to body-drawer first and show the strip to body-keeper before the film is put together.
+3. Count small forms and rims (`cards.py`) while drawing: all four drawers came out over the studied middle, and repairing afterwards costs a second round.
