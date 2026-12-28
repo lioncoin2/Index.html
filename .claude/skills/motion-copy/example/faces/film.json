@@ -1,0 +1,237 @@
+{
+ "title": "Eight faces, eight feelings",
+ "exam": true,
+ "lines": [],
+ "pictures": {},
+ "rigs": {},
+ "scenes": [
+  {
+   "id": "s01",
+   "lines": [],
+   "sec": 3,
+   "world": "ember",
+   "why": "one tiny screw takes the whole man",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "faceeffort",
+     "id": "faceeffort",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r5",
+     "shot": 19
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "lines": [],
+   "sec": 3,
+   "world": "void",
+   "why": "the danger is seen in her eyes before it is seen itself",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "facefear",
+     "id": "facefear",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r5",
+     "shot": 63
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "lines": [],
+   "sec": 3,
+   "world": "gold",
+   "why": "she does not trust what she is offered",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "facedoubt",
+     "id": "facedoubt",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r8",
+     "shot": 20
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "lines": [],
+   "sec": 3,
+   "world": "night",
+   "why": "he looks at what he could not keep alive",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "facesorrow",
+     "id": "facesorrow",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r9",
+     "shot": 18
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "lines": [],
+   "sec": 3,
+   "world": "swamp",
+   "why": "something small is alive in his hands",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "facewonder",
+     "id": "facewonder",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r5",
+     "shot": 33
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "lines": [],
+   "sec": 3,
+   "world": "blood",
+   "why": "one mosquito is enough",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "faceanger",
+     "id": "faceanger",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r7",
+     "shot": 71
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "a warm cup and nothing else to do",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "facebliss",
+     "id": "facebliss",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r8",
+     "shot": 20
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "lines": [],
+   "sec": 3,
+   "world": "indigo",
+   "why": "the hammer hit the wrong nail",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "facepain",
+     "id": "facepain",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r7",
+     "shot": 43
+    }
+   ]
+  }
+ ],
+ "start": 0,
+ "w": 1920,
+ "h": 1080,
+ "lang": "en"
+}

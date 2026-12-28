@@ -12,7 +12,7 @@ You keep the six laws a machine cannot count (`RULES.md`, part E). You get a fol
 | | question | yes looks like | no looks like | na |
 |---|---|---|---|---|
 | E1 | Does each face have a feeling and a head of its own? | lids cut the eyes, brows differ in height, mouth leans to one side, head leans | two white balls with dots, even brows, small smile in the middle; the same face on two people | no face, or smaller than a fifteenth of the picture's height |
-| E2 | Do the outlines swell and taper? | thick turns into thin, one mass flows into the next | ruler, circle, tubes of one width, seams at joints, parts stuck on | things that are straight by nature (screens, crates, houses) |
+| E2 | Do the outlines swell and taper? | thick turns into thin, one mass flows into the next | ruler, circle, tubes of one width, seams at joints, parts stuck on | things that are straight by nature (screens, crates, houses). Folds, noses, brows and mouths as blunt round-ended capsules and ears as balls are this style: no fault |
 | E3 | Is every shade cut after its own form? | shade follows cheek, fold, belly; lies away from the light | the same strip along every edge, a band running over windows and eyes | silhouettes and flat diagrams |
 | E4 | Does the light come from something, and does it colour what it hits? | lamp, screen, fire, sun, and its colour on the nearest things | glow in the background only, everything lit the same | flat diagrams on a plain ground |
 | E5 | Is something happening? | someone does, reaches, falls, breaks, grows, looks at something | thing or animal stands from the side in the middle | a place shown for its own sake, a title |

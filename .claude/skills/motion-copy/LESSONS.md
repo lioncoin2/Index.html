@@ -173,6 +173,17 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md`; change them there. R
 8. A skeleton reads by its joints: two small balls side by side at each bone end, ribs behind each other in two shades.
 9. A face very near shows three bands of skin from dark to light towards the light, and a white rim outside.
 
+## faces
+1. Folds and mouth lines that run out to a point look like bought clip art. The studied ones are short, fat, with round ends: `Fold` keeps the ends at 62 of 100 of the middle.
+2. An even ring round the eye turns into goggles. The socket is a second form, pushed down and to one side; under a tired eye it is a half disc.
+3. A nose that begins with a straight cut looks glued on. It has to run out of the skin at the root (`NoseBig`), and may never lie half transparent over the white of the far eye.
+4. Skin in the colour of the shade reads as a goblin. In light from below the shade stays in the hue of the skin and only the field takes the other hue; the white of the eye takes the light too.
+5. Hard forms alone look flat beside the studied frame: there the light floods hair, face and hand together. `Flood` lies over all, dark shapes in front of the light are drawn after it.
+6. Brows stand on the hair, in a lighter tone than it, else they are lost.
+7. The same under-eye line, round cheek and ear in each face give away one hand. Each person gets only some of them.
+8. Hair that falls straight down on both sides is a hood. It needs ends that swing out and an uneven fringe.
+9. A cause has to be alive or readable at once: a hit thumb was neither, a crab on the finger is.
+
 ## flags
 1. A rule is explained by three cases in one unbroken place: has a flag = amber, 1.5 s; has none = red, 1.1 s; gives its flags away = red, longest (2.9 s). Nobody has to say the rule.
 2. Same beam, same place on the floor, only the colour changes: amber opens in .16 s, red turns the whole room red with it (rim, bits, glow), so the good case stays small and the bad one fills the picture.

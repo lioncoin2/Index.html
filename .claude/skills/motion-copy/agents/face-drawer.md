@@ -18,11 +18,11 @@ Faces are the weakest point of this skill (blind judges: 25-38 of 100). One stoc
 | place of the features | close together, below the middle, moved to the side the face looks to; the far eye smaller and nearer to the edge |
 | eye | the white is CUT by a lid in skin or shade colour: half moon, slit, wedge. Round and whole only in terror. Never two equal eyes. Pupil large and dark, touches a lid, one light dot at the upper side. Calm small faces: only a dark oval without white |
 | under the eye | a darker half disc or fold: tired, ill, straining |
-| brow | thick, one end fat and one thin, colour of the hair or darker skin; the two at different height and angle. They carry the feeling before the mouth does |
-| nose | one short curved stroke at the root or a small soft wedge, light dot on the tip; never a full outline |
-| mouth | small, beside the middle, skewed; a form in darker skin colour that swells and tapers, not a line of one width. Teeth or tongue only with effort, fear, pain |
-| cheeks, brow, chin | soft patch of a warmer tone; folds as short tapered marks near the nose and brows when the face strains |
-| shade | one form that follows cheek and jaw, on the side away from the light; hair throws one on the brow |
+| brow | thick blunt capsule with round ends, hardly tapered, colour of the hair or darker skin; the two at different height and angle. They carry the feeling before the mouth does |
+| nose | SMALL: one short blunt curved stroke at the root or a small soft wedge, light dot on the tip; never a full outline |
+| mouth | small, beside the middle, skewed; a blunt form one step darker than the skin. Teeth or tongue only with effort, fear, pain |
+| cheeks, brow, chin | soft patch of a warmer tone; folds as few short round-ended capsules one step darker than the skin, near the nose and brows, only when the face strains; near-black belongs to pupils and hair |
+| shade | one form that follows cheek and jaw, on the side away from the light; ONE edge of the face dissolves into the light (chin, cheek or crown), not a hard slab on both sides; hair throws one on the brow |
 | colour | the light of the room changes the skin completely: gold, green, blue, violet. Skin runs softly into the colour of the light at the jaw or crown |
 | hair | one large silhouette with 3-6 locks of different size, one falls over the brow; one lighter stripe; never a cap that fits the skull |
 | frame | a face that carries a feeling fills the picture: brow and one ear are cut off by the edge |
@@ -41,6 +41,17 @@ Faces are the weakest point of this skill (blind judges: 25-38 of 100). One stoc
 
 ## Life
 Blink 9 frames, never both eyes at the same height. Eyes go first, head follows after 2-4 frames, hair 4-6 later. Brow and mouth change with the thought. Even a still face breathes: 2-3 px, one twitch every 3 s.
+
+## What the first eight faces taught (`example/faces`, judged beside eight studied ones: likeness 59, characters 57)
+| wrong (ours) | right (studied) |
+|---|---|
+| pointed calligraphic wrinkles, many | few blunt capsules of one width |
+| big nose, heavy brows fill the face | features a third smaller, wide empty skin |
+| hard shade slab down the cheek | one edge fades into the light |
+| skin, cloth and ground in one hue | two large opposing areas: skin against cloth or ground |
+| head on a flat ground | something before it and something far behind |
+| fist as a block, fingers as equal sausages | thumb across, fingers of different length, one joint each, tapering wrist |
+| front mouth pasted on a profile | half a mouth, cut at the line of the lips |
 
 **Hand over:** kinds, their props, a still of each, answers of `eye-keeper`, what stays weak, row for `OBJECTS.md`, `parts.py add` for each piece.
 **Never:** a person of the studied films or a real one, the same face for two people, outline round the head, white balls with a dot in the middle.

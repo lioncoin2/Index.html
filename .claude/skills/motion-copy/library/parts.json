@@ -8107,6 +8107,62 @@
 7
 ]
 ]
+},
+"FaceBig": {
+"file": "faces.tsx",
+"what": "large face with its own head, lids, brows, mouth, hair, room light",
+"words": "face head portrait emotion feeling person close-up",
+"mark": "good",
+"fault": "big nose, tapered folds, hard shade slab",
+"props": "id,s",
+"from": [
+[
+"r7",
+73
+]
+]
+},
+"LidEye": {
+"file": "faces.tsx",
+"what": "eye whose white is cut by lids, look, blink",
+"words": "eye lid look blink pupil",
+"mark": "good",
+"fault": "",
+"props": "id,x,y,rx,ry,a=0,up=[-1.2,-1.2,-1.2],lo=[1.2,1.2,1.2],look=[0,0],pr=[24,30],c,shut=0,meet=[.1,.45,.1],line=5,ring,spark,glint=[-.5,-.55,.36],inner",
+"from": [
+[
+"r7",
+71
+]
+]
+},
+"MouthForm": {
+"file": "faces.tsx",
+"what": "mouth as a form that changes from one feeling to another",
+"words": "mouth lips teeth tongue speak",
+"mark": "good",
+"fault": "front view only, wrong on a profile",
+"props": "id,x,y,w=100,k=1,a=0,f,c,teeth=0,gap=5,tongue=0,line=[13,18,20,20,20,18,13]",
+"from": [
+[
+"r5",
+19
+]
+]
+},
+"PawBig": {
+"file": "faces.tsx",
+"what": "large hand near a face",
+"words": "hand fingers thumb hold",
+"mark": "weak",
+"fault": "fist is a block, fingers alike",
+"props": "palm,back=[],front=[],fold=[],nail=[],c",
+"from": [
+[
+"r5",
+17
+]
+]
 }
 }
 }
