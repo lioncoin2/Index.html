@@ -28,11 +28,11 @@
     0,
     2.7
    ],
-   "link": "both have eaten late and want to sleep",
-   "bad": "the sleeper rolls onto the right side, facing us; the stomach shines through above the gullet",
-   "good": "the same sleeper rolls onto the left side, away from us; the stomach shines through below the gullet",
+   "link": "a late meal lies in the stomach, and both turn over to sleep",
+   "bad": "rolls onto the right side, facing us; the clear stomach shines through, its liquid tips over the opening and the first of it enters the gullet",
+   "good": "rolls onto the left side, away from us; the liquid settles in the bag below the opening",
    "camera": "from above at the side, pushes in on the belly",
-   "sound": "cloth, breath, low rise"
+   "sound": "cloth, liquid thrown from side to side"
   },
   {
    "t": [
@@ -77,9 +77,9 @@
    ],
    "link": "because the ring stays weak and nothing pulls the acid back, it runs all the way",
    "bad": "the ring gives way, acid runs up to the throat and fizzes",
-   "good": "the biggest splash falls back, the ring closes",
+   "good": "the biggest splash falls back, the ring closes; the camera goes to the stomach at work",
    "camera": "pushes in on the opening",
-   "sound": "thud, drum",
+   "sound": "thud, drum, wet splashes",
    "source": 2
   },
   {
@@ -88,33 +88,33 @@
     16.6
    ],
    "link": "because acid keeps lying on it, the lining becomes inflamed",
-   "bad": "the wall is red and swollen with small sores, acid still stands in it",
-   "good": "pink and clean, a wave of swallowing passes",
-   "camera": "nearest, on the gullet",
+   "bad": "the wall swells, craters open in it, acid still runs over them",
+   "good": "the acid jumps three more times and falls back, the stomach kneads the food small, its level sinks",
+   "camera": "each panel on its own subject: gullet | whole stomach",
    "sound": "fizz / calm notes",
    "source": 4
   },
   {
    "t": [
     16.6,
-    21.4
+    21.6
    ],
    "link": "because of that, the night looks like this",
-   "bad": "wakes in pain, sits up and presses the chest, a red line burns under the shirt",
-   "good": "sleeps on calmly, rolls onto the back, a small smile",
-   "camera": "pulls back out of the belly",
-   "sound": "low falling tone / breath"
+   "bad": "face to face: eyes torn open, coughs, sweats, fist on the chest, the gullet glows through skin and shirt",
+   "good": "face to face: asleep on the left cheek, rosy, a smile that grows",
+   "camera": "cut to both faces at the same second, slow push",
+   "sound": "gasp, coughs, fizz / breath"
   },
   {
    "t": [
-    21.4,
+    21.6,
     24
    ],
-   "link": "back to the start",
-   "bad": "sinks back onto the pillow, the plate of the late dinner still beside the bed",
-   "good": "lies on the back and breathes",
-   "camera": "arrives at the first picture",
-   "sound": "hush, rising tone"
+   "link": "the next evening: the same late meal goes down",
+   "bad": "bites slide down the gullet, the stomach fills, the eyes close",
+   "good": "the same",
+   "camera": "cut to the bed, arrives at the first picture",
+   "sound": "gulps, then hush"
   }
  ],
  "sources": [

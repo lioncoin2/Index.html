@@ -82,11 +82,15 @@ def tick(**o): return norm(click(1900, .025) + .5 * band(noise(.025), 1500, 7000
 def cash(**o): x = np.zeros(int(1.1 * SR)); add(x, band(noise(.06), 1500, 8000) * env(.06, .001, .05), 0); add(x, chime((2093, 2637)), .07); return norm(x)
 def fail(**o): x = np.zeros(int(1.1 * SR)); [add(x, buzz(.34, f) * .8, i * .3) for i, f in enumerate((196, 155.6))]; return norm(x)
 def smack(**o): return norm(band(noise(.12), 300, 3500) * env(.12, .001, .11) + .6 * sweep(260, 90, .12) * env(.12, .001, .11))
+def cough(f=165, **o):  # a cough: the burst of air, then a short pressed voice; two formants make it a throat
+    d = .42; t = tt(d); air = band(noise(d), 450, 3800) * env(d, .004, .16, 1.5); p = np.cumsum(np.interp(t, [0, .06, d], [f * 1.5, f * 1.15, f * .7])) / SR; v = sum(np.sin(2 * np.pi * p * k) / k ** .7 for k in range(1, 14)) + .5 * noise(d); v = band(v, 380, 1000) + .7 * band(v, 1100, 2100); return norm(.9 * norm(air) + .75 * norm(v * np.clip((t - .035) / .02, 0, 1) * env(d, .001, .33)))
+def gasp(d=.5, **o): t = tt(d) / d; return norm((band(noise(d), 700, 2600) * (.4 + .6 * t) + .7 * band(noise(d), 2600, 5200) * t) * np.sin(np.pi * t ** 1.5) ** 1.2)  # air drawn in with a start
+def slosh(d=.9, **o): return norm(band(noise(d), 260, 1500) * np.sin(np.pi * tt(d) / d) ** 2 * (.55 + .45 * np.sin(2 * np.pi * 5.5 * tt(d))) + .8 * band(grains(d, 38, lambda r: sweep(260 + 500 * r.rand(), 600 + 1100 * r.rand(), .07) * env(.07, .01, .055), 9)[:int(d * SR)], 200, 3000))  # liquid thrown from side to side
 def yawn(**o): t = tt(1.3); f = np.interp(t, [0, .35, 1.3], [170, 235, 105]); p = np.cumsum(f) / SR; return norm(band(sum(np.sin(2 * np.pi * p * k) / k for k in range(1, 9)) + .3 * noise(1.3), 150, 1100) * env(1.3, .2, .8))
 def crickets(d=6., **o): t = tt(d); return norm(np.sin(2 * np.pi * 4300 * t) * np.clip(np.sin(2 * np.pi * 26 * t), 0, 1) * (np.sin(2 * np.pi * 1.4 * t) > .35) * env(d, .5, .8, 1))
-FX = {k: v for k, v in globals().items() if callable(v) and k in 'snip pluck glide pop plop whoosh thud boom riser squish breath scrape crackle germs cells sizzle water drip chime shimmer heart beat buzz motor flutter tick cash fail smack yawn crickets'.split()}
+FX = {k: v for k, v in globals().items() if callable(v) and k in 'snip pluck glide pop plop whoosh thud boom riser squish breath scrape crackle germs cells sizzle water drip chime shimmer heart beat buzz motor flutter tick cash fail smack yawn crickets cough gasp slosh'.split()}
 
-HARD = {'beat', 'thud'}  # only these may strike; everything else swells in, as in the references
+HARD = {'beat', 'thud', 'cough'}  # only these may strike; everything else swells in, as in the references (a cough is a strike by nature)
 SOFT = {'boom': .28, 'heart': .05, 'snip': .03, 'smack': .03, 'cash': .03, 'plop': .12, 'pop': .06, 'drip': .05}  # seconds of swelling; .02 for the rest
 
 
