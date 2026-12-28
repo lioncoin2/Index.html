@@ -107,7 +107,7 @@ def seen(d,v,only):
             if not ok: sys.exit(f"no frame in {s['id']}")
             h,w=I.shape[:2]; I=I[:int(h*.83)]; k=(720 if w>h else 420)/w; R.append(cv2.resize(I,None,fx=k,fy=k,interpolation=cv2.INTER_AREA))
         m=3 if w>h else 6; cv2.imwrite(f'{D}/{n:02}.jpg',np.vstack([np.hstack(R[i:i+m]) for i in range(0,6,m)]),[1,88]); O.append((f'{n:02}',s['id'],ln[s['id']]))
-    json.dump({n:i for n,i,_ in O},open(d+'/told_key.json','w')); open(d+'/told_lines.txt','w').write('\n'.join(f'{n} | {t}' for n,_,t in O)+'\n'); print(len(O),'sheets in',D)
+    json.dump({n:i for n,i,_ in O},open(d+'/told_key.json','w')); open(d+'/told_lines.txt','w').write('in the order of the film\n'+'\n'.join(f'{n} | {t}' for n,i,t in sorted(O,key=lambda o:list(ln).index(o[1])))+'\n'); print(len(O),'sheets in',D)
 def told(d,f):
     F=json.load(open(d+'/film.json')); K=json.load(open(d+'/told_key.json')); A={K.get(k,k):x for k,x in answers(f,'U',4).items()}; L=d+'/laws.json'; J=json.load(open(L)) if os.path.exists(L) else {}; ids=[s['id'] for s in F['scenes']]; miss=[i for i in ids if i not in A]
     if miss: sys.exit(f'no answer for {miss}')
