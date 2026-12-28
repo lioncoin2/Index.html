@@ -18,14 +18,15 @@ Eight scenes of 3 s, each one large face with the small thing that causes the fe
 - A profile gets half a mouth, cut by the outline of the head (`clipPath` hd), teeth smaller to the back.
 
 ## How a face is moved
-All timing stands in `act_effort` .. `act_pain` at the top of `faces.tsx`; the drawings hold no time. Every field can also be set from the film for a test: `"act": {"turn": -1}` in the layer. Fields:
+All timing stands in `act_effort` .. `act_pain` in `things/acting.tsx` (poses at times, joined by the springs of `things/act.tsx`); the drawings hold no time. Hands: `things/paws.tsx`. Every field can also be set from the film for a test: `"act": {"turn": -1}` in the layer. Fields:
 - `turn`, `nod` -1..1 (safe to 1.5): parts move by `DEPTH`, far eye narrower, far ear behind the head. `tilt` degrees, `sq` height of the head, `lag` degrees of the hair, `move` [x,y].
 - `look` [x,y], `shutL/R` 0..1, `openL/R` height of the eye (.65..1.25), `browL/R` [x,y,degrees], `mouth` 0..1.
 - `off` {eyes, brows, mouth, nose, cheeks, folds, hair, ears: [x,y]}: px a part travels besides the turn.
+- `jaw` -1..1: chin down and face narrower, or up and cheeks wider. `cam`, `camFar`, `camNear`: size of the picture, the ground, the near things.
 - `body`, `hand`, `thing`, `near`, `far` [x,y,degrees]. `x`: numbers of this one face, listed above each function.
 
 ## Still weak
-- Hands: a fist as a block, fingers as equal sausages; they are exchanged for `paws.tsx`.
 - The profile of `facepain` turns only a little: nose and mouth belong to the outline.
-- The outline of the head keeps its form in a turn; only the parts travel.
-- The timing is still the first one, carried over; the acting has to be written new.
+- The outline of the head changes with the chin, not with the turn; in a turn only the parts travel.
+- `facepain` moves faster than the studied faces (202 px/s, they 167 at most).
+- Middle forms 21.5, law C6 allows 20.5; `faceeffort` has 29.

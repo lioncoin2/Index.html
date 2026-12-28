@@ -369,4 +369,4 @@ Vehicles, machines, places (`example/wheels`): `trainbridge` `cargosea` `subbeam
 
 Animals (`example/beasts`): `whaleswim` `sharkside` `snakecrawl` `spiderweb` `beeflower` `butterflyfly` `horserun` `lionwalk` `wolfhowl` `elephantwalk` `meadowtwo` `henyard` `dinohunt` `dinotree` `dinofly` `antwalk` `camelwalk` `penguinice`
 
-Large faces with a feeling and its cause (`example/faces`): `faceeffort` · `facefear` · `facedoubt` · `facesorrow` · `facewonder` · `faceanger` · `facebliss` · `facepain`. Each person is fixed; new people are built from `FaceBig` and its parts in `things/faces.tsx`. Weak: hands, one-hue pictures, the head hardly turns.
+Large faces with a feeling and its cause (`example/faces`): `faceeffort` · `facefear` · `facedoubt` · `facesorrow` · `facewonder` · `faceanger` · `facebliss` · `facepain`. Each person is fixed; new people are built from `FaceBig` and its parts in `things/faces.tsx`. Acting: `things/acting.tsx`. Hands, all moved by `act`: `PawTweezer`, `PawBlanket`, `PawMushroom`, `PawCheek`, `PawCradle`, `PawCup`, `PawPinched`, `PawFist` in `things/paws.tsx`. Weak: the outline of the head does not turn, `facepain` is restless.

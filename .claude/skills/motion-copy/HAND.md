@@ -72,6 +72,12 @@ The light is an actor too: when the story turns, move it, change its colour (gre
 | the vehicles, places and forces once more, same drawings, now with a studied colour ladder where natural colours stood, camera close and tilted; faults named: one face for all, straight outlines, edge strip on everything, tilt and dust dots in every picture | 53 | 52 | 55 | 54 | 38 | 58 | 56 | 24 of 24 |
 | eight large faces by `face-drawer` beside eight studied faces (judge had heard of a face test, so only half blind; two known characters came back in the studied half) | 59 | 62 | 55 | 60 | 57 | 58 | 63 | 16 of 16 |
 
+**Movement exam** (since `strips`: ten frames of 2 s in one picture, 10 studied and 8 of ours mixed; small pictures, so not to be compared with the rows above)
+| faces, state | drawing | movement | found |
+|---|---|---|---|
+| springs, new hands; faults: camera stands, mouths do not take part, broken overlaps | 84 | 66 | 8 of 8 |
+| camera, anticipation, mouths, light over all; other judge; faults: blink in a still face, body does not answer, fist pops in, light dot on each nose | 73 | 62 | 8 of 8 |
+
 The second judge of the last row put all twelve of our pictures into the better group and four studied pictures into the weaker one: the first exam that did not find us. The first judge of the row found all, at 68. One such result is no proof; the next exam needs more than four scenes. Eleven pairs (studied frame above, copy below) got 67 on average: layout 85, shapes 66, light 80, detail 63, finish 66; people 45, spray, coins and boats 57.
 
 One judge differs from another by about 5, and one round from the next by about 10 even where nothing was changed (finish fell from 62 to 48 in the last row while only people were redrawn), so a step counts only when it is larger than that. The last row proves no gain for people: arms, hands and acting stay the first reason. People who carry a film are therefore ordered as pictures (`PROMPTS.md`, people sheet); drawn ones stay for small, far and dark figures. The first row was an easier exam and cannot be compared exactly.

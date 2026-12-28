@@ -40,6 +40,7 @@ Faces are the weakest point of this skill (blind judges: 25-38 of 100). One stoc
 | pain | pressed, folds between / shut, thick curved lash line / none / skewed, clenched / turned away |
 
 ## Life
+Write the acting as poses at times in `things/acting.tsx` with `play`; never sines, never timing inside a drawing. Laws and springs: `MOVES.md`, "How a face really moves". Hands come from `things/paws.tsx`.
 Blink 9 frames, never both eyes at the same height. Eyes go first, head follows after 2-4 frames, hair 4-6 later. Brow and mouth change with the thought. Even a still face breathes: 2-3 px, one twitch every 3 s.
 
 ## What the first eight faces taught (`example/faces`, judged beside eight studied ones: likeness 59, characters 57)
@@ -50,6 +51,9 @@ Blink 9 frames, never both eyes at the same height. Eyes go first, head follows 
 | hard shade slab down the cheek | one edge fades into the light |
 | skin, cloth and ground in one hue | two large opposing areas: skin against cloth or ground |
 | head on a flat ground | something before it and something far behind |
+| holes of skin or stray spikes where brow, fringe and band meet | the fringe closed behind the brow, tested with the brow at its highest |
+| light dot on every nose, airbrush on every cheek | the dot in at most three of eight; in half of the faces one hard shadow form over a quarter of the face |
+| lids move in a still face | brow, cheek, chin and mouth answer each blink |
 | fist as a block, fingers as equal sausages | thumb across, fingers of different length, one joint each, tapering wrist |
 | front mouth pasted on a profile | half a mouth, cut at the line of the lips |
 

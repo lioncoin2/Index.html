@@ -662,6 +662,10 @@
 [
 "r6",
 72
+],
+[
+"r6",
+191
 ]
 ]
 },
@@ -1865,7 +1869,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "x,y,s=1,i,t,id,c,o=1",
+"props": "p,r,c",
 "from": [
 [
 "r6",
@@ -2773,7 +2777,7 @@
 "words": "leaf plant branch foreground",
 "mark": "good",
 "fault": "",
-"props": "id,t,x,y,r=0,k=1,n=11,c=[['#1c8c98','#12627c'],['#28a894','#167a80'],['#174a8c','#10306c']],stem='#10306c'",
+"props": "x,y,a,l,w,c",
 "from": [
 [
 "r5",
@@ -2911,7 +2915,7 @@
 "words": "fog mist gas sand",
 "mark": "good",
 "fault": "",
-"props": "id,t,y=600,h=90,c='#6cff7a'",
+"props": "id,t,p,c,o=.2,d",
 "from": [
 [
 "r7",
@@ -4040,10 +4044,6 @@
 [
 "r5",
 42
-],
-[
-"r5",
-39
 ]
 ]
 },
@@ -4128,10 +4128,6 @@
 [
 "r7",
 82
-],
-[
-"r7",
-99
 ]
 ]
 },
@@ -4202,10 +4198,6 @@
 [
 "r6",
 209
-],
-[
-"r6",
-147
 ]
 ]
 },
@@ -4444,10 +4436,6 @@
 [
 "r6",
 215
-],
-[
-"r6",
-218
 ]
 ]
 },
@@ -4536,6 +4524,10 @@
 [
 "r6",
 146
+],
+[
+"r6",
+153
 ]
 ]
 },
@@ -4564,10 +4556,6 @@
 [
 "r6",
 153
-],
-[
-"r6",
-151
 ]
 ]
 },
@@ -4582,6 +4570,14 @@
 [
 "r6",
 153
+],
+[
+"r7",
+113
+],
+[
+"r7",
+52
 ]
 ]
 },
@@ -4596,10 +4592,6 @@
 [
 "r6",
 158
-],
-[
-"r6",
-156
 ]
 ]
 },
@@ -4659,10 +4651,6 @@
 ],
 [
 "r7",
-93
-],
-[
-"r7",
 52
 ]
 ]
@@ -4681,10 +4669,6 @@
 ],
 [
 "r7",
-93
-],
-[
-"r7",
 52
 ]
 ]
@@ -4700,10 +4684,6 @@
 [
 "r7",
 20
-],
-[
-"r7",
-66
 ]
 ]
 },
@@ -4788,10 +4768,6 @@
 [
 "r5",
 64
-],
-[
-"r5",
-65
 ]
 ]
 },
@@ -5086,6 +5062,10 @@
 [
 "r1",
 20
+],
+[
+"r11",
+3
 ]
 ]
 },
@@ -5114,10 +5094,6 @@
 [
 "r4",
 33
-],
-[
-"r4",
-28
 ]
 ]
 },
@@ -5132,14 +5108,6 @@
 [
 "r7",
 50
-],
-[
-"r7",
-76
-],
-[
-"r7",
-86
 ]
 ]
 },
@@ -5154,10 +5122,6 @@
 [
 "r7",
 61
-],
-[
-"r7",
-62
 ]
 ]
 },
@@ -5298,14 +5262,6 @@
 [
 "r11",
 4
-],
-[
-"r11",
-13
-],
-[
-"r11",
-2
 ]
 ]
 },
@@ -5529,11 +5485,11 @@
 "from": [
 [
 "r11",
-10
+11
 ],
 [
 "r11",
-11
+10
 ]
 ]
 },
@@ -5855,11 +5811,11 @@
 "from": [
 [
 "r11",
-0
+7
 ],
 [
 "r11",
-7
+0
 ]
 ]
 },
@@ -6172,10 +6128,6 @@
 [
 "r9",
 4
-],
-[
-"r9",
-8
 ]
 ]
 },
@@ -6201,6 +6153,10 @@
 "fault": "",
 "props": "id,x,y,k=1",
 "from": [
+[
+"r5",
+53
+],
 [
 "r10",
 21
@@ -6367,15 +6323,55 @@
 "words": "light rim shade gradient form lit glow edge",
 "mark": "good",
 "fault": "",
-"props": "id,d,c,dx=9,dy=9,g,children,...q",
+"props": "id,d,c,dx=9,dy=9,g,sh=2.6,children,...q",
 "from": [
 [
-"r9",
+"r5",
+8
+],
+[
+"r2",
+22
+],
+[
+"r5",
+53
+],
+[
+"r7",
+1
+],
+[
+"r7",
 7
 ],
 [
+"r7",
+45
+],
+[
+"r2",
+13
+],
+[
+"r11",
+2
+],
+[
+"r3",
+35
+],
+[
 "r9",
-10
+19
+],
+[
+"r8",
+15
+],
+[
+"r5",
+79
 ]
 ]
 },
@@ -6393,7 +6389,47 @@
 ],
 [
 "r5",
-75
+12
+],
+[
+"r2",
+23
+],
+[
+"r7",
+1
+],
+[
+"r7",
+45
+],
+[
+"r7",
+86
+],
+[
+"r9",
+7
+],
+[
+"r9",
+4
+],
+[
+"r9",
+10
+],
+[
+"r11",
+2
+],
+[
+"r11",
+15
+],
+[
+"r4",
+3
 ]
 ]
 },
@@ -8128,7 +8164,7 @@
 "words": "eye lid look blink pupil",
 "mark": "good",
 "fault": "",
-"props": "id,x,y,rx,ry,a=0,up=[-1.2,-1.2,-1.2],lo=[1.2,1.2,1.2],look=[0,0],pr=[24,30],c,shut=0,meet=[.1,.45,.1],line=5,ring,spark,glint=[-.5,-.55,.36],inner",
+"props": "id,x,y,rx,ry,a=0,up=[-1.2,-1.2,-1.2],lo=[1.2,1.2,1.2],look=[0,0],pr=[24,30],c,shut=0,meet=[.1,.45,.1],line=5,lift=0,ring,spark,glint=[-.5,-.55,.36],inner",
 "from": [
 [
 "r7",
@@ -8142,7 +8178,7 @@
 "words": "mouth lips teeth tongue speak",
 "mark": "good",
 "fault": "front view only, wrong on a profile",
-"props": "id,x,y,w=100,k=1,a=0,f,c,teeth=0,gap=5,tongue=0,line=[13,18,20,20,20,18,13]",
+"props": "id,x,y,w=100,k=1,a=0,f,c,teeth=0,gap=5,tongue=0,line=[13,18,20,20,20,18,13],tk=1,form",
 "from": [
 [
 "r5",
@@ -8161,6 +8197,1594 @@
 [
 "r5",
 17
+]
+]
+},
+"towerleap": {
+"file": "systems.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+146
+]
+]
+},
+"cardchain": {
+"file": "systems.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+153
+]
+]
+},
+"ballstems": {
+"file": "systems.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+158
+]
+]
+},
+"readinglight": {
+"file": "works.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+164
+]
+]
+},
+"newspile": {
+"file": "places.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+171
+]
+]
+},
+"stagelight": {
+"file": "works.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+187
+]
+]
+},
+"threewitness": {
+"file": "systems.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+194
+]
+]
+},
+"papertowers": {
+"file": "works.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+196
+]
+]
+},
+"mazewalk": {
+"file": "systems.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+205
+]
+]
+},
+"signplates": {
+"file": "works.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+209
+]
+]
+},
+"eyecrowd": {
+"file": "systems.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+213
+]
+]
+},
+"globecrack": {
+"file": "systems.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+215
+]
+]
+},
+"circuitmat": {
+"file": "systems.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+221
+]
+]
+},
+"laptopdesk": {
+"file": "systems.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+226
+]
+]
+},
+"stonesea": {
+"file": "found.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+1
+]
+]
+},
+"flightdeck": {
+"file": "works.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+2
+]
+]
+},
+"stormland": {
+"file": "places.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+3
+]
+]
+},
+"stormeye": {
+"file": "found.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+7
+]
+]
+},
+"gaugelist": {
+"file": "systems.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+20
+]
+]
+},
+"visorrings": {
+"file": "places.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+33
+]
+]
+},
+"suithead": {
+"file": "places.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+35
+]
+]
+},
+"rayhills": {
+"file": "found.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+45
+]
+]
+},
+"planetcut": {
+"file": "everyday.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+50
+]
+]
+},
+"twoboards": {
+"file": "systems.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+52
+]
+]
+},
+"eyenear": {
+"file": "everyday.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+61
+]
+]
+},
+"icepress": {
+"file": "systems.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+79
+]
+]
+},
+"balllattice": {
+"file": "places.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+80
+]
+]
+},
+"gemhand": {
+"file": "works.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+82
+]
+]
+},
+"ballshells": {
+"file": "found.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+86
+]
+]
+},
+"blockshaft": {
+"file": "places.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+89
+]
+]
+},
+"bore": {
+"file": "systems.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+90
+]
+]
+},
+"airscale": {
+"file": "systems.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+101
+]
+]
+},
+"colourwhirl": {
+"file": "systems.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+105
+]
+]
+},
+"choiceboard": {
+"file": "systems.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+113
+]
+]
+},
+"netbody": {
+"file": "systems.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r3",
+24
+]
+]
+},
+"growthwall": {
+"file": "found.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r3",
+35
+]
+]
+},
+"firemount": {
+"file": "everyday.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r2",
+1
+]
+]
+},
+"skycar": {
+"file": "places.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r2",
+3
+]
+]
+},
+"roomcell": {
+"file": "systems.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r2",
+7
+]
+]
+},
+"runghelix": {
+"file": "places.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r2",
+12
+]
+]
+},
+"stringroad": {
+"file": "found.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r2",
+13
+]
+]
+},
+"crowdone": {
+"file": "places.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r2",
+17
+]
+]
+},
+"pondnight": {
+"file": "found.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r2",
+22
+]
+]
+},
+"famthree": {
+"file": "found.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r2",
+23
+]
+]
+},
+"sickward": {
+"file": "everyday.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r2",
+34
+]
+]
+},
+"foodcounter": {
+"file": "everyday.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r10",
+5
+]
+]
+},
+"openhead": {
+"file": "systems.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r10",
+6
+]
+]
+},
+"dolphinhead": {
+"file": "everyday.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r10",
+19
+]
+]
+},
+"burgershop": {
+"file": "found.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r10",
+21
+]
+]
+},
+"fillorgan": {
+"file": "systems.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r8",
+12
+]
+]
+},
+"shearcut": {
+"file": "places.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r8",
+13
+]
+]
+},
+"sidewalk": {
+"file": "found.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r8",
+15
+]
+]
+},
+"sinkbody": {
+"file": "places.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r8",
+17
+]
+]
+},
+"cloudburst": {
+"file": "found.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+8
+]
+]
+},
+"galaxies": {
+"file": "found.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+11
+]
+]
+},
+"hottown": {
+"file": "found.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+12
+]
+]
+},
+"snowday": {
+"file": "everyday.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+13
+]
+]
+},
+"swampisle": {
+"file": "places.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+14
+]
+]
+},
+"pencilhand": {
+"file": "works.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+15
+]
+]
+},
+"loopgraph": {
+"file": "systems.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+24
+]
+]
+},
+"musicroom": {
+"file": "works.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+26
+]
+]
+},
+"paintroom": {
+"file": "works.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+28
+]
+]
+},
+"typetable": {
+"file": "places.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+30
+]
+]
+},
+"twistlight": {
+"file": "systems.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+38
+]
+]
+},
+"coinhand": {
+"file": "works.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+42
+]
+]
+},
+"workshop": {
+"file": "everyday.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+45
+]
+]
+},
+"pullpush": {
+"file": "systems.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+48
+]
+]
+},
+"raybench": {
+"file": "works.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+50
+]
+]
+},
+"carplant": {
+"file": "works.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+51
+]
+]
+},
+"firstfire": {
+"file": "works.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+52
+]
+]
+},
+"eatplace": {
+"file": "found.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+53
+]
+]
+},
+"reactorcut": {
+"file": "works.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+55
+]
+]
+},
+"starjet": {
+"file": "places.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+57
+]
+]
+},
+"cloudship": {
+"file": "works.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+58
+]
+]
+},
+"worldbreak": {
+"file": "works.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+59
+]
+]
+},
+"typeclose": {
+"file": "works.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+61
+]
+]
+},
+"talkpane": {
+"file": "systems.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+64
+]
+]
+},
+"boughbirds": {
+"file": "found.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+79
+]
+]
+},
+"tapglobe": {
+"file": "places.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r11",
+0
+]
+]
+},
+"sunlake": {
+"file": "places.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r11",
+1
+]
+]
+},
+"rainmeadow": {
+"file": "found.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r11",
+2
+]
+]
+},
+"pipeworlds": {
+"file": "everyday.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r11",
+3
+]
+]
+},
+"raintank": {
+"file": "everyday.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r11",
+4
+]
+]
+},
+"earthwater": {
+"file": "places.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r11",
+6
+]
+]
+},
+"drytap": {
+"file": "places.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r11",
+7
+]
+]
+},
+"dryroad": {
+"file": "systems.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r11",
+9
+]
+]
+},
+"twobanks": {
+"file": "everyday.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r11",
+10
+]
+]
+},
+"cloudblast": {
+"file": "everyday.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r11",
+11
+]
+]
+},
+"waterring": {
+"file": "found.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r11",
+15
+]
+]
+},
+"coinbox": {
+"file": "places.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r11",
+18
+]
+]
+},
+"notepile": {
+"file": "systems.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r11",
+19
+]
+]
+},
+"drysea": {
+"file": "everyday.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r11",
+21
+]
+]
+},
+"dishtray": {
+"file": "found.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r4",
+3
+]
+]
+},
+"needleday": {
+"file": "everyday.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r4",
+8
+]
+]
+},
+"hookcell": {
+"file": "systems.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r4",
+10
+]
+]
+},
+"pillrow": {
+"file": "everyday.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r4",
+20
+]
+]
+},
+"bonepair": {
+"file": "everyday.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r4",
+21
+]
+]
+},
+"jartable": {
+"file": "everyday.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r4",
+24
+]
+]
+},
+"hotmap": {
+"file": "everyday.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r4",
+27
+]
+]
+},
+"timestems": {
+"file": "places.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r4",
+30
+]
+]
+},
+"parceldrop": {
+"file": "everyday.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r4",
+33
+]
+]
+},
+"redbeds": {
+"file": "everyday.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r1",
+5
+]
+]
+},
+"graveline": {
+"file": "places.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r1",
+16
+]
+]
+},
+"microlab": {
+"file": "everyday.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r1",
+20
+]
+]
+},
+"wombwhole": {
+"file": "found.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r9",
+4
+]
+]
+},
+"wombnear": {
+"file": "found.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r9",
+7
+]
+]
+},
+"eggfield": {
+"file": "found.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r9",
+10
+]
+]
+},
+"couchnight": {
+"file": "everyday.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r9",
+16
+]
+]
+},
+"nervecup": {
+"file": "places.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r9",
+17
+]
+]
+},
+"stormheap": {
+"file": "found.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r9",
+19
+]
+]
+},
+"Back": {
+"file": "found.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,c,x=640,y=360,r=820",
+"from": [
+[
+"r2",
+23
+],
+[
+"r2",
+22
+],
+[
+"r5",
+53
+],
+[
+"r2",
+13
+],
+[
+"r11",
+15
+],
+[
+"r5",
+79
+]
+]
+},
+"DarkTower": {
+"file": "places.tsx",
+"what": "tower of a dark town with lit windows. r2 3",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,w,h",
+"from": [
+[
+"r2",
+3
 ]
 ]
 }
