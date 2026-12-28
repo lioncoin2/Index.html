@@ -314,3 +314,8 @@ The user: the toe is not a human foot, the film does not show how and why it hap
 | the turn looks like a swap of shape | six quiet seconds, then everything in 0.1 s | spread the approach over the whole time before, let the stab be small, go on slowly after it |
 | liquid looks like a stone or a worm | one solid that is moved | many small balls of different size: a heap where it forms, a thin row on the way, a flat heap where it comes out |
 | the viewer loses the place at the cut | the body is suddenly open | take the front off like a slice in the first half second of the inside view |
+| the cut face looks like a flat diagram | one plane with a normal that always points at the viewer | give every tissue a height (bone rim up, sponge holes down, fat lobes round, skin edge raised) and compute the normals; tilt the camera to 14-17 degrees |
+| the slice that opens the body looks like a ball | an invented shape | use the outside model itself, clipped at the cut plane, in the same place and scale; only then slide it away |
+| liquid made of balls looks like popcorn | each ball is its own object | mesh the balls anew for each picture as one smooth union; thin where it travels, wide where it rests |
+| a wound opens away from the thing that makes it | the end place was used from the start | tie the place of the wound to the moving tip |
+| the stab still looks like a swap | the skin waited at its final place | let the skin give way in front of the tip, then tear and close over it |
