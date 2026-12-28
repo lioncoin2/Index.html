@@ -30,7 +30,11 @@ def mix():
     J=[]
     for i,f in enumerate(refs): m=n//len(refs)+(i<n%len(refs)); w=(D[f]*.93-15)/m; J+=[(f,15+w*j,15+w*(j+1),j) for j in range(m)]
     with X(3) as e: L+=[x for x in e.map(pick,J) if x]
-    T={p:sum(s['sec'] for s in json.load(open(p+'/film.json'))['scenes']) if all('sec' in s for s in json.load(open(p+'/film.json'))['scenes']) else 0 for p in ours}; tot=sum(T.values()); k={p:max(1,round(n*T[p]/tot)) for p in ours}
+    def long(p):   # scenes that take their length from the voice have no sec: then the clock of film.py counts
+        q=json.load(open(p+'/film.json'))['scenes']
+        if all('sec' in s for s in q): return sum(s['sec'] for s in q)
+        import re; return max(float(x) for x in re.findall(r'\d+\.\d+',sp.run([sys.executable,S+'/tools/film.py','times',p],capture_output=True,text=True,check=True).stdout))
+    T={p:long(p) for p in ours}; tot=sum(T.values()); k={p:max(1,round(n*T[p]/tot)) for p in ours}
     for p in ours:
         w=T[p]/k[p]; todo={j:0 for j in range(k[p])}
         for _ in range(3):
