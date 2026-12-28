@@ -11,6 +11,7 @@ description: Lists every thing that appears in a reference video (diseases, viru
 4. Movement that keeps its shape: `track_flow.py`.
 5. Decide: engine (simple, returns, or fills the background) or picture (face, one time, much detail).
 6. Every thing that is not a character or a logo becomes a piece: own function in `parts.tsx` with colours and movement as properties, compared side by side with its frame, then `tools/parts.py add NAME FILM SHOT "what" "words" MARK "fault"`; `parts.py missing` says which kinds still lack a good one.
+   What was read (colours of the light end, body and shade, size, place, bend) stands in `library/cards/rN.json`; for a new film run `tools/cards.py measure` first and look with `show`.
    Draw it with `RimLit` and `GlowPool` from `found.tsx`: light falls on the form and its colour lies on the neighbours.
 7. Row in `OBJECTS.md` for each, and a building order for `takhayyuli`: silhouette, parts, movement, sick state, the frame times to compare with.
 
