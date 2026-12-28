@@ -649,6 +649,70 @@
     ],
     "scene": "rebels/s07",
     "weak": "first half details .75"
+   },
+   {
+    "shots": [
+     123,
+     123
+    ],
+    "scene": "crowd/s01",
+    "weak": "see example/crowd/NOTES.md"
+   },
+   {
+    "shots": [
+     124,
+     126
+    ],
+    "scene": "crowd/s02",
+    "weak": "see example/crowd/NOTES.md"
+   },
+   {
+    "shots": [
+     127,
+     128
+    ],
+    "scene": "crowd/s03",
+    "weak": "see example/crowd/NOTES.md"
+   },
+   {
+    "shots": [
+     129,
+     130
+    ],
+    "scene": "crowd/s04",
+    "weak": "see example/crowd/NOTES.md"
+   },
+   {
+    "shots": [
+     131,
+     133
+    ],
+    "scene": "crowd/s05",
+    "weak": "see example/crowd/NOTES.md"
+   },
+   {
+    "shots": [
+     134,
+     134
+    ],
+    "scene": "crowd/s06",
+    "weak": "see example/crowd/NOTES.md"
+   },
+   {
+    "shots": [
+     135,
+     135
+    ],
+    "scene": "crowd/s07",
+    "weak": "see example/crowd/NOTES.md"
+   },
+   {
+    "shots": [
+     136,
+     136
+    ],
+    "scene": "crowd/s08",
+    "weak": "see example/crowd/NOTES.md"
    }
   ]
  }

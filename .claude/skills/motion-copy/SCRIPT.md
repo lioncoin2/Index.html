@@ -113,3 +113,6 @@ Order for 60-75 s (208 words): question 2.5 s · how it works 14 s in four pictu
 
 In all four: the claim is a title on frame 0 · 200-225 words · 22-25 shots · hope or a joke in the last third · the end shows the start again or everything at once · the hardest fact gets the smallest figure or the stillest picture.
 Tables: `library/scripts/r8.md` to `r11.md`.
+
+### Measured against, not only read
+`tools/script.py check FILE --form=F` says whether a script runs like the studied ones (speed, sentences, pauses, greeting); `library/script.json` holds the numbers of all eleven, no sentence. It cannot hear a missing "but" or a script that speaks to nobody. Our first script failed 9 of 12 rows: too slow and chopped into 6-word cries.

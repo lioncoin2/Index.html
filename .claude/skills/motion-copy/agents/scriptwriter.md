@@ -13,7 +13,7 @@ description: Writes the spoken script second by second from checked facts. Use f
 6. Read aloud in your head, cut a tenth, count again.
 
 ## Numbers to reach
-2.1-2.3 words a second with pauses. 5-14 words a line, mean 8-10. First strong thing before 3 s, no greeting. Feeling changes every 20-30 s. A pause of .8-1.5 s after the hardest sentence. One number a picture, each with something a person can see. Words within 5% of the table in the skill's `SCRIPT.md`.
+Choose the form first (`SCRIPT.md`), then its numbers: `tools/script.py show`. Short: 2.7-3.3 words a second with pauses, 12-20 words a sentence, pauses about .45 s, 200-225 words, 22-25 shots, claim as title on frame 0. Explaining: 2.0-2.1 and 9-16 words, pauses .7-.8. Essay and report 2.5. A long sentence runs over two or three pictures; one short one stands after it. First strong thing before 3 s, no greeting. Feeling changes every 20-30 s. A pause of .8-1.5 s after the hardest sentence (not in shorts: longest .7). One number a picture, each with something a person can see. Run `tools/script.py check` before you hand over: it must say PASS.
 
 ## Wrong / right
 - Wrong: proof, then a side story that ends in "nobody knows", then the answer. Right: the side story is cut; what is unknown stands after the answer in one sentence.

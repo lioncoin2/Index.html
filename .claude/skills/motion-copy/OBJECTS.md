@@ -184,7 +184,7 @@ Parts for new scenes in `things/gate.tsx`: `circuit(cols, rows, cell, seed, trie
 ## Shared board (whole pictures: `x:640,y:360,w:1280`, `depth:0`; times are scene times)
 | thing | what it is | how it lives | own fields |
 |---|---|---|---|
-| **overheard** | an eye opens into two halves, light branches, a sentence typed between; violet woven light | halves run apart in .4 s | say [lines] cps head note |
+| **overheard** | an eye opens into two halves, light branches, a sentence typed between; violet woven light | halves run apart in .4 s | say [lines] cps head note, half "bell" (cut-open bodies), ltr |
 | **roster** | eighteen loose small ones jump into three rows and get names | names typed after landing | names [18] note, rosterAt (wiped in over the layer below) |
 | **folderpath** | a folder shows its letter, a line of light runs from folder to folder, hundreds at the edge | camera back once | letterAt pathAt |
 | **heartnote** | two of them near, a note with a heart pops between | camera slowly nearer | noteAt |
@@ -203,6 +203,14 @@ Parts for new scenes in `things/gate.tsx`: `circuit(cols, rows, cell, seed, trie
 | **hushcrowd** | eighteen in a pool of light, eight flags, judge | judge fades in, flags drop, judge leans over | judgeAt hideAt leanAt sayAt say |
 | **foldercard** | small one on a tilted card, 6 then 14 folders | folders join, all turns pink from the middle, card bends | joinAt leanAt badAt |
 | **gatenight** | six-sided gate full of folders, 1100 points | points gather, one line shoots in | shootAt |
+| **redtree** | tree of red lines with platforms, small ones and labyrinths | grows upwards with the camera, false flag comes near, falls to tiles | fallAt |
+| **crowdpillar** | crowd of 18, judge above | heap, column, one is handed over, judge turns red | heapAt upAt openAt burnAt |
+| **threestage** | three one-eyed on a stage under beams, in a laptop | grow near, camera jumps back out of the screen | outAt |
+| **knotnet** | net of nodes between two cut halves | lights in waves | - |
+| **twocut** | two bodies cut open, faceted virus | opens, closes, copies itself till the picture is full | cutAt closeAt leaveAt copyAt |
+| **callers** | two big ones above, seven small below | call, seven turn to dust one by one | top bottom dustAt |
+| **skullgate** | six-sided gate with 118 folders among points | folders turn to skulls, all turns red | redAt |
+| Tiles / HalfEye / Capsid | parts of `roots.tsx`: anything falls to tiles; half of a body; faceted virus | k 0-1 | used by your own kinds |
 | **twinname** | two with one name, weights, folders, gate below | second builds itself of strips, folders fly in a bow, camera sinks to the gate | buildD weightAt nameAt nameOut throwAt goAt gateAt name second note |
 
 `nameplate` (Store and gate) can also: `short:1` (flat box, one line), `form pal` (other body), `heads [3 lines]` (code on top), `swarm:1` (thousands of points and ninety folders in the store).

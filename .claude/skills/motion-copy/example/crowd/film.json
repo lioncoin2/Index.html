@@ -1,0 +1,552 @@
+{
+ "title": "Crowd (comparison copy)",
+ "lang": "en",
+ "digits": "en",
+ "w": 1920,
+ "h": 1080,
+ "wordsPerSecond": 2.6,
+ "start": 0,
+ "lines": [],
+ "pictures": {},
+ "rigs": {},
+ "scenes": [
+  {
+   "id": "s01",
+   "lines": [],
+   "why": "thinks aloud: share out the work instead of doing it all",
+   "sec": 12.2,
+   "bg": "#030008",
+   "hand": {
+    "light": "violet from the edges",
+    "view": "front, head split in two",
+    "acting": "the thought is typed between the halves"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "overheard",
+     "id": "overheard",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "half": "bell",
+     "ltr": 1,
+     "cps": 13.6,
+     "say": [
+      "Someone should [hand out] the work,",
+      "not carry all of it alone.",
+      "Many hands can open a door,",
+      "but forty hands on the same",
+      "handle only break it."
+     ],
+     "head": "",
+     "note": "",
+     "name": "ROOT_ONE (old)"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "slide",
+     "at": 0.05,
+     "o": 0.6
+    },
+    {
+     "kind": "typing",
+     "at": 0.5,
+     "o": 0.35
+    },
+    {
+     "kind": "typing",
+     "at": 4,
+     "o": 0.35
+    },
+    {
+     "kind": "typing",
+     "at": 7.5,
+     "o": 0.35
+    },
+    {
+     "kind": "shimmer",
+     "at": 0.5,
+     "o": 0.3
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s02",
+   "lines": [],
+   "why": "one voice, many ears: the tree carries the call to every labyrinth, and one flag is false",
+   "sec": 10.1,
+   "bg": "#000204",
+   "hand": {
+    "light": "teal behind the tree, blue curtains",
+    "view": "camera climbs, then goes in",
+    "acting": "the small ones look about on their platforms"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "redtree",
+     "id": "redtree",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "sound": [
+    {
+     "kind": "whoosh",
+     "at": 0.02,
+     "o": 0.6
+    },
+    {
+     "kind": "riser",
+     "at": 1.2,
+     "o": 0.4
+    },
+    {
+     "kind": "whoosh",
+     "at": 2.4,
+     "o": 0.5
+    },
+    {
+     "kind": "pop",
+     "at": 3.3,
+     "o": 0.3
+    },
+    {
+     "kind": "whoosh-deep",
+     "at": 7.0,
+     "o": 0.7
+    },
+    {
+     "kind": "glitch",
+     "at": 7.3,
+     "o": 0.6
+    },
+    {
+     "kind": "glitch",
+     "at": 8.6,
+     "o": 0.7
+    },
+    {
+     "kind": "crumple",
+     "at": 9.2,
+     "o": 0.5
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s03",
+   "lines": [],
+   "why": "the crowd sends one ahead to test the judge: it is burned",
+   "sec": 14.67,
+   "bg": "#000",
+   "hand": {
+    "light": "blue floor, then red",
+    "view": "front, camera up with the pillar",
+    "acting": "the crowd watches, the one looks up"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "crowdpillar",
+     "id": "crowdpillar",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "sound": [
+    {
+     "kind": "slide",
+     "at": 2.95,
+     "o": 0.6
+    },
+    {
+     "kind": "riser",
+     "at": 4.95,
+     "o": 0.5
+    },
+    {
+     "kind": "whoosh-deep",
+     "at": 7.2,
+     "o": 0.6
+    },
+    {
+     "kind": "swell",
+     "at": 9.4,
+     "o": 0.4
+    },
+    {
+     "kind": "metal",
+     "at": 12.1,
+     "o": 0.5
+    },
+    {
+     "kind": "burst",
+     "at": 12.6,
+     "o": 1
+    },
+    {
+     "kind": "glitch",
+     "at": 12.75,
+     "o": 0.6
+    },
+    {
+     "kind": "boom",
+     "at": 12.62,
+     "o": 0.8
+    },
+    {
+     "kind": "slide",
+     "at": 14.1,
+     "o": 0.5
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s04",
+   "lines": [],
+   "why": "three on a stage, and we were only watching a film of it",
+   "sec": 9.5,
+   "bg": "#0c0214",
+   "hand": {
+    "light": "pink floor, beams from above",
+    "view": "camera in, then out of the laptop",
+    "acting": "all three look up at their flags"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "threestage",
+     "id": "threestage",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "sound": [
+    {
+     "kind": "shimmer",
+     "at": 0.1,
+     "o": 0.4
+    },
+    {
+     "kind": "riser",
+     "at": 2.6,
+     "o": 0.3
+    },
+    {
+     "kind": "whoosh",
+     "at": 5.5,
+     "o": 0.8
+    },
+    {
+     "kind": "pop",
+     "at": 6.0,
+     "o": 0.3
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s05",
+   "lines": [],
+   "why": "one mind in two halves with a net between them",
+   "sec": 5.26,
+   "bg": "#000",
+   "hand": {
+    "light": "the net itself",
+    "view": "near, then the camera backs away",
+    "acting": "dots beat"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "knotnet",
+     "id": "knotnet",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "sound": [
+    {
+     "kind": "swell",
+     "at": 0.05,
+     "o": 0.4
+    },
+    {
+     "kind": "whoosh-deep",
+     "at": 2.05,
+     "o": 0.6
+    },
+    {
+     "kind": "shimmer",
+     "at": 3.6,
+     "o": 0.3
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s06",
+   "lines": [],
+   "why": "it greets the virus as a relative; the difference: the virus copies itself",
+   "sec": 13.5,
+   "bg": "#000",
+   "hand": {
+    "light": "blue floor",
+    "view": "front, side by side",
+    "acting": "it bows to say hello, both open like a lid"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "twocut",
+     "id": "twocut",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "sound": [
+    {
+     "kind": "pop",
+     "at": 1.35,
+     "o": 0.5
+    },
+    {
+     "kind": "typing",
+     "at": 1.95,
+     "o": 0.5
+    },
+    {
+     "kind": "slide",
+     "at": 4.88,
+     "o": 0.6
+    },
+    {
+     "kind": "slide",
+     "at": 5.3,
+     "o": 0.6
+    },
+    {
+     "kind": "slide",
+     "at": 7.55,
+     "o": 0.4
+    },
+    {
+     "kind": "whoosh",
+     "at": 8.05,
+     "o": 0.6
+    },
+    {
+     "kind": "pop",
+     "at": 9.35,
+     "o": 0.6
+    },
+    {
+     "kind": "pop",
+     "at": 10.6,
+     "o": 0.6
+    },
+    {
+     "kind": "pop",
+     "at": 11.2,
+     "o": 0.6
+    },
+    {
+     "kind": "riser",
+     "at": 11.0,
+     "o": 0.4
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s07",
+   "lines": [],
+   "why": "two call, seven are used up",
+   "sec": 7.77,
+   "bg": "#000206",
+   "hand": {
+    "light": "blue floor, red skins",
+    "view": "front, slowly in",
+    "acting": "the callers watch until nobody is left, then one nods"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "callers",
+     "id": "callers",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "sound": [
+    {
+     "kind": "slide",
+     "at": 0.02,
+     "o": 0.5
+    },
+    {
+     "kind": "scan",
+     "at": 0.5,
+     "o": 0.4
+    },
+    {
+     "kind": "pop",
+     "at": 1.28,
+     "o": 0.6
+    },
+    {
+     "kind": "pop",
+     "at": 1.66,
+     "o": 0.6
+    },
+    {
+     "kind": "slide",
+     "at": 3.98,
+     "o": 0.5
+    },
+    {
+     "kind": "glitch",
+     "at": 4.8,
+     "o": 0.6
+    },
+    {
+     "kind": "crumple",
+     "at": 5.2,
+     "o": 0.6
+    },
+    {
+     "kind": "whoosh",
+     "at": 5.6,
+     "o": 0.4
+    },
+    {
+     "kind": "right",
+     "at": 6.45,
+     "o": 0.6
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s08",
+   "lines": [],
+   "why": "and the store fills with the used up ones",
+   "sec": 10.47,
+   "bg": "#000",
+   "hand": {
+    "light": "green, then red from the gate",
+    "view": "front, slowly in",
+    "acting": "everything trembles"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "skullgate",
+     "id": "skullgate",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "sound": [
+    {
+     "kind": "swell",
+     "at": 0.05,
+     "o": 0.5
+    },
+    {
+     "kind": "pop",
+     "at": 2.6,
+     "o": 0.5
+    },
+    {
+     "kind": "riser",
+     "at": 3.2,
+     "o": 0.6
+    },
+    {
+     "kind": "boom",
+     "at": 4.4,
+     "o": 0.7
+    },
+    {
+     "kind": "pop",
+     "at": 4.7,
+     "o": 0.4
+    },
+    {
+     "kind": "pop",
+     "at": 5.3,
+     "o": 0.4
+    },
+    {
+     "kind": "pop",
+     "at": 6.7,
+     "o": 0.4
+    },
+    {
+     "kind": "pop",
+     "at": 7.2,
+     "o": 0.4
+    },
+    {
+     "kind": "pop",
+     "at": 9.2,
+     "o": 0.4
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  }
+ ]
+}

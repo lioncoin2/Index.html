@@ -8,7 +8,7 @@ Agents use much of the user's plan. Start only the roles below, and for a film u
 | 1 topic | director | `NOTES.md`: topic, length, dialect, audience, one-sentence goal, what the user rejected before | - |
 | 2 facts | researcher | `RESEARCH.md` | every number has a page that was opened |
 | 3 script | scriptwriter | `SCRIPT.md`, second by second | - |
-| 4 attack | script-critic (fresh) | verdict and repairs | PASS, or one rewrite and again |
+| 4 attack | script-critic (fresh) | `tools/script.py check` first, then verdict and repairs | numbers of the form met, then PASS, or one rewrite and again |
 | 5a cast | continuity-keeper | `cast.json`: one look, name and habit for everything that comes back | complete |
 | 5a style | art-director | job, recipe, colour world, things and source (engine or picture) for every scene | `recipe.py plan` = PASS, neighbours differ |
 | 5b things | takhayyuli, only if `OBJECTS.md` lacks one | looked up (or compared, if it has no picture), cut to 3-5 signs, drawn, kept in `library/imagined.json` | a stranger names it without a word, no certain error, 7 of 10 |
