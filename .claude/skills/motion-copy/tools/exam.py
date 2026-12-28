@@ -48,14 +48,18 @@ def score():
     for m in g: best=max(best,sum((G[k]==m)==(K[k][0]=='ref') for k in G))
     print(f'{best} of {len(G)} on the right side = {best/len(G)*100:.0f} % (50 = cannot tell)'); [print(k,G[k],*K[k]) for k in sorted(G)]
 def plan():
-    P=json.load(open(a[2]+'/film.json')); E=[]; F=0; V={}
+    P=json.load(open(a[2]+'/film.json')); E=[]; F=0; V={}; ST=[]
     for s in P['scenes']:
-        h=s.get('hand') or {}; miss=[k for k in('light','view','acting') if not h.get(k)]
+        h=s.get('hand') or {}; miss=[k for k in('light','view','acting','stage') if not h.get(k)]
         if miss: E.append(f"{s['id']}: no {', '.join(miss)}")
         if h.get('view')=='front': F+=1
+        ST.append((s['id'],str(h.get('stage','')).lower().strip()))
         x=h.get('acting','').lower(); V.setdefault(x,[]).append(s['id'])
     n=len(P['scenes']); alone=sum((s.get('hand') or {}).get('acting','').startswith('nobody') for s in P['scenes'])
     if F>max(1,n/4): E.append(f'{F} of {n} scenes from the front (limit one in four)')
+    D=[i for i,x in ST if x=='disc']
+    if len(D)>max(1,n/4): E.append(f'{len(D)} of {n} scenes have the pale disc behind the hero (limit one in four)')
+    [E.append(f'{i}, {j}: the same stage twice running') for (i,x),(j,y) in zip(ST,ST[1:]) if x and x==y]
     if alone>n/2: E.append(f'nobody acts in {alone} of {n} scenes')
     [E.append(f"{', '.join(v)}: the same acting") for x,v in V.items() if len(v)>1 and x and not x.startswith('nobody')]
     print('\n'.join(E+['FAIL' if E else 'PASS'])); raise SystemExit(bool(E))

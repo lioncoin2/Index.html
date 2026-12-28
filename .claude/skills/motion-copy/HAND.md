@@ -44,9 +44,16 @@ The light is an actor too: when the story turns, move it, change its colour (gre
 - Shade blurred like an airbrush (both judges, first reason) / shade cut with a sharp edge.
 - Grade over the captions: they turn grey / captions above it.
 
+## Learned from the clean exam
+- **Kept laws are not the same hand.** All four groups broke at most one law of colour and form and stood at 40-45. The laws keep a picture from going wrong, they do not make it rich. "Too much wiped away" was measured too and is not the reason: middle forms, small stuff and soft edges lie inside the range of the studied films.
+- **Shade over a finished form is multiplied by a bright pure colour, never mixed in.** Mixed in, dark parts turn milky and the whole thing looks fogged (lion, first trial). Multiplied, yellow sinks into red and dark stays dark.
+- Light thrown up from the ground must be another colour than the ground behind, or the outline melts.
+- A patch of light on the ground needs a window, door or lamp that throws it. Without one it reads as a mistake.
+- Exam: `--ref` only wide films; `--skip=r5hd:290-386,r7:0-9,r7:280-371,r7:755-840,r6:1242-1304` (start marks, adverts, shop). Look at the studied half before the judge gets it. Rows above the clean exam may hold such pictures; do not compare across.
+
 ## Gate
-1. `tools/exam.py plan FILM`: every scene has `"hand":{"light":"lamp over the table","view":"angle","acting":"she feeds the machine, he doubts"}`; at most one in four `front`; people not in the same pose twice.
-2. `tools/exam.py mix ...` with a new seed, then a fresh judge (`agents/hand-judge.md`). Two judges, two seeds. Compare with the results below; lower than the last one = not finished.
+1. `tools/exam.py plan FILM`: every scene has `"hand":{"light":"lamp over the table","view":"angle","acting":"she feeds the machine, he doubts","stage":"through"}`; at most one in four `front`; people not in the same pose twice. `stage` = `disc` (pale sun or moon behind the hero, one in four at most: 0 of 48 studied exam pictures had it, 7 of 12 of ours), `dark` (near black, the subject glows), `pattern` (one repeated form fills the picture), `crop` (one form fills 70 %), `diagonal`, `through` (seen through a frame, bars, a window), `symmetry`, `panels`, `above`, `below`; never the same twice running.
+2. `tools/exam.py mix ...` (wide films only, skip list above) with a new seed, then a fresh judge (`agents/hand-judge.md`). Two judges, two seeds. Compare with the results below; lower than the last one = not finished.
 
 ## Results (blind judges, likeness of our pictures to the studied films, 100 = same hand)
 | what was changed before it | total | shapes | light, colour | detail | people | depth | finish | told apart |
@@ -71,6 +78,10 @@ The light is an actor too: when the story turns, move it, change its colour (gre
 | eighteen animals; faults named: neutral stand from the side, limbs with seams, even rim | 36 | 35 | 35 | 40 | 25 | 35 | 45 | 24 of 24 |
 | the vehicles, places and forces once more, same drawings, now with a studied colour ladder where natural colours stood, camera close and tilted; faults named: one face for all, straight outlines, edge strip on everything, tilt and dust dots in every picture | 53 | 52 | 55 | 54 | 38 | 58 | 56 | 24 of 24 |
 | eight large faces by `face-drawer` beside eight studied faces (judge had heard of a face test, so only half blind; two known characters came back in the studied half) | 59 | 62 | 55 | 60 | 57 | 58 | 63 | 16 of 16 |
+| **clean exam from here on** (no tall films pressed flat, no adverts, no captions; `exam.py` now refuses tall films, the skip lists are in the row below); after the redraw by the laws: everyday things | 45 | 52 | 60 | 35 | 25 | 45 | 50 | 24 of 24 |
+| same exam: vehicles and places | 43 | 55 | 50 | 35 | 30 | 45 | 45 | 24 of 24 |
+| same exam: forces and organs | 43 | 58 | 45 | 35 | 15 | 45 | 42 | 22 of 22 |
+| same exam: animals, second round. Faults named by all four: light touches nothing; forms over 200 px carry no marks; one stage (pale disc, gradient, hero in the middle); pegs instead of people, blank stares; open joins. Answer: `engine/src/things/light.tsx` | 40 | 45 | 48 | 30 | 35 | 38 | 42 | 24 of 24 |
 
 **Movement exam** (since `strips`: ten frames of 2 s in one picture, 10 studied and 8 of ours mixed; small pictures, so not to be compared with the rows above)
 | faces, state | drawing | movement | found |

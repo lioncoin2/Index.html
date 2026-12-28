@@ -61,7 +61,7 @@ Keys: a field holds its first given value before that key. A thing that only fad
 |---|---|
 | scene `"light":{"x":640,"y":200,"r":820,"c":"#ffd27a","sh":"#2a1a80","k":.6,"l":.2,"keys":[...]}` | last layer: far from x,y everything sinks into `sh`; captions stay clear |
 | object layer `"lit":{"to":[-.7,-.7],"c":"#ffb43c","sh":"#2a0a6e","w":3,"s":14,"k":.5}` | cut shade and rim on any thing |
-| scene `"hand":{"light":,"view":,"acting":}` | said in words, read by `tools/exam.py plan` |
+| scene `"hand":{"light":,"view":,"acting":,"stage":}` | said in words, read by `tools/exam.py plan` |
 `MUTE=1` before any `film.py` command leaves captions and writing out (for the blind exam). Drawing kit for own scenes: `engine/src/things/hand.tsx`, rules in `HAND.md`.
 
 **Types and lost things:** `tools/types.sh [WORD]` after every change of the engine; it must end with PASS. It also fails when a film uses a thing that is gone. Before writing a new file in `things/` look whether the name is taken: `places.tsx` was once written over an older file and two scenes were lost for a day (now `rooms.tsx`).
