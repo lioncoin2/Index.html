@@ -32,6 +32,7 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - Words said "like her", the mother was green and the children red. The seven questions of `STYLE.md` found it, no number did. `germs 2`
 - The name "one survived" stood there before the others had died: start the sentence later (`before`), not the label. `germs 3`
 - The user did not understand two scenes that every keeper had passed: a protein, and a ride through a bowel. Both opened in a place no eye has seen, with no known thing before, no name on it, and nobody acting. All who checked knew the script. Since then: `tells` and `hidden` in the plan (machine), `stranger` on the draft, `RULES.md` part U. `hundred-years 4`
+- What made the redrawn scenes rich, the same in all: a thing gets a character (counter with an eye, clock that acts), each repeated thing its own small story (ten doors: cat, boots, wreath), the light tells the turn (attic, gates, doctor blue), and the end of a scene hands a thing to the next (the tongue throws the coin). `hundred-years 9`
 - An idea without a picture is said by a movement, not by a symbol: the loaf drops, notes lift it, it drops again. One still of it reads as trade. `imagined 2`
 - The same table twice is the proof: first the honest list, then the same rows with a burning boat on top. Second time the rows are already half in at the cut, nobody has to read them again. `prize 1`
 - Upright: subject in the upper two thirds, spoken words at 73%, nothing important below. `short 7`
@@ -54,6 +55,8 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - Look first at pairs (left studied, right ours) of 10-20 moments, repair everything seen in one go, then measure; two rounds of pictures and one of numbers were enough. `escape 1`
 - Arabic writing line: the mark stands after the word by letter width (narrow letters half). `escape 6`
 - A line of marks, a clump of balls, a string of beads mean nothing by themselves. A number that counts ("AGE 41") or a plate with a name costs one second and makes the picture speak. `hundred-years 5`
+- Drawers working side by side each invent their own plate, pool of light, guitar and hand. Before the next film they take them from `parts.py find`. `hundred-years 11`
+- A drawer changed a claim while making a table shorter ("doctors got used to AI"; the study only says that the helper came). Words and numbers on the picture are read against `RESEARCH.md` after every redraw. `hundred-years 12`
 - A process of the body holds 30 s when it is counted: sign with 1/3, 2/3, 3/3 at the same place, one bar for each force. Without the sign the same pictures look like repetition. `month 1`
 - Loss told as the end of a game round (golden sign, "round 2 of about 400") is light and true at once. `month 8`
 - A threshold that gives clean curves can follow the wrong thing (a post instead of the bird, the bush instead of the wing). Look at the outline on six frames before one number is believed. `nature 5`
@@ -117,6 +120,8 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - A storm between two flashes is not black: keep .4 of the glow, only the bolt goes out. `found 5`
 - Count small forms and rims (`cards.py`) while drawing: all four drawers came out over the studied middle, and repairing afterwards costs a second round. `hundred-years 3`
 - "Too few colours" was my first explanation of the low score and measuring proved it wrong: the number of hues was right, wine-brown shade, cream and hard facets were not (`tools/hues.py`). Measure before redrawing. `hundred-years 7`
+- Eight drawers at once, each with ONE new file, one task sheet, its own colour list and the studied frames open, redrew 14 scenes in about 15 minutes, and none came back flat. The sheet is `guide/DRAW-TASK.md`: use it again. `hundred-years 8`
+- Hard edges stay above the studied films in 12 of 14 scenes after two or three rounds. Compression is not the reason (measured: same number after encoding). Writing, thin repeated parts and dark-on-bright small things make it: fewer and thicker parts, small stuff two tones from its ground, before softening anything. `hundred-years 10`
 - A shadow, a scale or a mirror shows two sizes of one thing at once: good for fear, prices, rumours. `imagined 3`
 - A thing needs its own place at once (folds of the body, floor of the sea, rushing clouds). On a plain colour the same drawing looked half finished. `imagined 6`
 - A mirrored limb needs its side mirrored too: the left arms were sheared and their suckers swam beside them, seen only by the second stranger. Count the limbs in three moments. `imagined 7`

@@ -284,6 +284,24 @@ Whole pictures unless a width is given. Helpers to use again in new things, at t
 | **pulsar** | BandBall, Threads with funnels of strands, faint Rings, two RayBeams on indigo night | beam swings 10 degrees in .3 s | beat lean r |
 | **cupflame** | bowl of nested crescents with capsules in a round lab (Hatch), two arms with a rim in the colour of the flame, soft shadow, blurred cable near | dies: rose goes, shrinks, two crescents, one, dark | outAt outD |
 
+## The hundred years (`things/bright1-8.tsx`, whole pictures; first ones drawn by the H-laws; colour plan = ground / hero / others / light)
+| thing | what happens | colour plan |
+|---|---|---|
+| **h_stool** | robot arms cook and build in a hall, then light on an empty stool | hall violet-indigo / house orange-coral / arms violet, cyan joints / light mint |
+| **h_left** | things people do for love gather round the empty stool | hall violet / things coral, orange, pink, yellow / light turquoise pool |
+| **h_year** | machine with an eye swallows guesses and rolls out a year | ground teal-indigo / body coral to yellow / slips lime / funnel pink |
+| **h_coin** | thick coin tossed over a village | sky violet-magenta / coin gold with coral rim / clouds blue and pink / plate cyan |
+| **h_crib** | sleeping baby in a cradle; a line of light counts age 8, 30, 67 up to 90 | room violet-indigo / cradle coral-orange, blanket lime / lamp yellow / moonlight turquoise |
+| **h_hunt** | above a child learns to walk, below AI robots test liquids until one pill is right | above orange-pink, below blue-teal / clothes lime, socks mint / liquids lime, pink, orange |
+| **h_lock** | from a child into the body: a protein whose shape nobody knows, found by the AI, pill fits | ground violet-magenta / balls navy, then coral-pink / man orange, blue, green by feeling / light cyan |
+| **h_exam** | doctor and AI helper at a bowel examination; helper off, he misses the growth | room blue, green, blue by feeling / bowel magenta / growth orange / helper cyan |
+| **h_rust** | attic: her bicycle rusts and falls apart, string snaps | attic indigo-blue / bicycle coral / guitar orange / light turquoise / ivy lime |
+| **h_week** | clock promises a 15 hour week, then drowns in paper at night | day yellow-orange, night violet / clock coral / table blue / lamp and bells turquoise |
+| **h_doors** | ring of ten doors, one black one breaks open onto an empty street | hall magenta-violet / doors blue, pink, violet / danger green on black / lamps yellow |
+| **h_turn** | two of three gates open to morning, one stays shut | night violet-blue, then meadow lime / gates sky blue / stone orange / sun yellow |
+
+Pieces out of them for other films, 49 of them (`parts.py find WORD`, `parts.py show NAME`): ToyBike, ToyGuitar, SeatStool, Slips, SproutBed, ToyKnight, ToyBall, ToyArm, ToyBrush, ToolWall, ToyBrick, WorkHall, RollDrum, EyeDial, PaperHeap, GlossBalls, ToyPill, Vessel, Villi, CellPal, ScanLamp, SeekerMan, Snail, ToyGirl, DocFace, LampEye, DocMitt, AtticJunk, Ivy, WallPhoto, ClockMan, HolidayChair, ToyCup, FlyPaper, DeskScreen, WheelRoll, FaceMedal, NightPlant, ToyBird, ToyDuck, BabyAsleep, Molecule, LabGlass, LabBot, ToyCog, ToyCoin.
+
 ## Tried and kept: test sheets, first builds (whole pictures; not finished scenes)
 | thing | what it is | use |
 |---|---|---|

@@ -11402,6 +11402,482 @@
 59
 ]
 ]
+},
+"ToyBike": {
+"file": "bright1.tsx",
+"what": "bicycle with basket and bell, stands or rolls",
+"words": "bike bicycle ride wheel",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "id,x,y,k=1,roll=0,stand=1,bell=0"
+},
+"ToyGuitar": {
+"file": "bright1.tsx",
+"what": "guitar, hums",
+"words": "guitar music",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "id,hum=0"
+},
+"SeatStool": {
+"file": "bright1.tsx",
+"what": "stool with cushion and apron: an empty seat of a person",
+"words": "stool chair seat empty",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "id,x,y,k=1,turn=24,lit=1,apron=0,sway=0,glow"
+},
+"Slips": {
+"file": "bright1.tsx",
+"what": "pair of slippers",
+"words": "slippers shoes",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "id,x,y,k=1,lit=1,hop=[0,0]"
+},
+"SproutBed": {
+"file": "bright1.tsx",
+"what": "heap of earth with spade and growing sprout",
+"words": "plant sprout garden spade grow",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "id,t=0,sprout=0,leaf=0,sway=0,quiver=0"
+},
+"ToyKnight": {
+"file": "bright1.tsx",
+"what": "chess knight",
+"words": "chess horse game",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "id"
+},
+"ToyBall": {
+"file": "bright1.tsx",
+"what": "football",
+"words": "ball football play",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "id,r=38,a=0"
+},
+"ToyArm": {
+"file": "bright1.tsx",
+"what": "robot arm, two joints, claw goes to a point and holds a thing",
+"words": "robot arm machine claw factory",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "id,t=0,x,y,tx,ty,ta=90,k=1,s=1,l=[190,170],c=VIO,j=COR,d='#241070',to=[-.5,-.85],glow,grip=.3,foot=1,lamp=1,held,shine=1"
+},
+"ToyBrush": {
+"file": "bright1.tsx",
+"what": "paint brush",
+"words": "brush paint",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "load='#ffcc28'"
+},
+"ToolWall": {
+"file": "bright1.tsx",
+"what": "wall of tools, shelves, lamps, window in tones of the ground",
+"words": "workshop tools shelf background",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "t,id,open=0,warm=0,dk=0"
+},
+"ToyBrick": {
+"file": "bright1.tsx",
+"what": "brick",
+"words": "brick build",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "c=INK.orange"
+},
+"WorkHall": {
+"file": "bright1.tsx",
+"what": "hall of a workshop",
+"words": "workshop factory room",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "t,id,every=-9,dk=0"
+},
+"RollDrum": {
+"file": "bright2.tsx",
+"what": "counter drum with rolling digits",
+"words": "number year counter digits date",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "id,x,y,w,r,p,v=0,rim,first,last,lit=1"
+},
+"EyeDial": {
+"file": "bright2.tsx",
+"what": "one eye in a dial that looks and doubts",
+"words": "eye look machine face",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "id,x,y,r=80,look=[0,0],lid=.2,low=0,brow=0,lean=0,big=1"
+},
+"PaperHeap": {
+"file": "bright2.tsx",
+"what": "heap of papers in quiet tones",
+"words": "paper heap ground",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "id,x,y,w,h,n=16,c"
+},
+"ToyCog": {
+"file": "bright2.tsx",
+"what": "soft gear",
+"words": "gear cog machine",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "id,x,y,r=100,n=10,a=0,c=['#4c34c4','#2c1c94'],hole='#241c84',web=5"
+},
+"ToyCoin": {
+"file": "bright2.tsx",
+"what": "thick coin that turns, sun and moon side",
+"words": "coin money chance luck toss",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "id,x,y,r=100,a=0,tilt=0,h=.17,cy='#2ce4ff',pk='#ff4cc0',o=1"
+},
+"GlossBalls": {
+"file": "bright4.tsx",
+"what": "cluster of glossy balls (protein, molecule)",
+"words": "protein molecule atom cluster balls",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "id,L,P=PINK,sh=['#ffffff',.72]"
+},
+"ToyPill": {
+"file": "bright4.tsx",
+"what": "capsule",
+"words": "medicine pill drug capsule",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "id,a=0,k=1"
+},
+"Vessel": {
+"file": "bright4.tsx",
+"what": "blood vessel with cells running",
+"words": "blood vessel vein body",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "P,t,c=['#5414a8','#c030cc'],s=0,v=.05,n=30,o=.34"
+},
+"Villi": {
+"file": "bright4.tsx",
+"what": "fringe of bowel wall",
+"words": "bowel tissue wall body",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "id,t,y,h=90,w=62,c,f=1,x0=-60,x1=1340,sw=1"
+},
+"CellPal": {
+"file": "bright4.tsx",
+"what": "small cell with a face",
+"words": "cell bacteria small friend",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "id,t,x,y,k=1,look=[0,0],w=0,c=['#8cfce0','#2cccc0','#1468c0']"
+},
+"ScanLamp": {
+"file": "bright4.tsx",
+"what": "lamp of the AI that lights a thing",
+"words": "scan lamp light AI",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "id,on,t"
+},
+"SeekerMan": {
+"file": "bright4.tsx",
+"what": "old researcher with torch, colour by feeling",
+"words": "researcher scientist man old torch",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "id,t,q,P,awe=0,k1=0,k2=0,T1=0,on=0,sr=0,wd=[0,0]"
+},
+"Snail": {
+"file": "bright4.tsx",
+"what": "snail (waiting)",
+"words": "snail slow wait",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "id,t,x,y"
+},
+"ToyGirl": {
+"file": "bright4.tsx",
+"what": "child, orange hair with tuft",
+"words": "girl child kid",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "id,t,x=0,u=0"
+},
+"DocFace": {
+"file": "bright5.tsx",
+"what": "large face of a bearded doctor, FaceBig, colour by feeling",
+"words": "doctor face man beard",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "id,sk,hr,far,wow=0,sad=0,shock=0,shut=0,look=[0,0],turn=0,nod=0,tilt=0,lag=0,sq=1,brow=0"
+},
+"LampEye": {
+"file": "bright5.tsx",
+"what": "small eye helper on a screen, awake or asleep",
+"words": "AI helper eye camera",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "id,on,lid,look"
+},
+"AtticJunk": {
+"file": "bright6.tsx",
+"what": "boxes, trophies, toys in the dark",
+"words": "attic junk box background",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "k,x,y,s=1,a=0,c"
+},
+"Ivy": {
+"file": "bright6.tsx",
+"what": "ivy that grows along a line",
+"words": "ivy plant leaves time",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "id,t,P,n=12,s=1,grown=1,seed='',w=5,dim"
+},
+"WallPhoto": {
+"file": "bright6.tsx",
+"what": "framed photo of a child on a bicycle",
+"words": "photo frame memory",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "id,t"
+},
+"ClockMan": {
+"file": "bright6.tsx",
+"what": "alarm clock with face, arms, legs, acts",
+"words": "clock time alarm work hours",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "id,t,x,y,r,h,m,ring=0,F,q,held,sweat=0"
+},
+"ToyCup": {
+"file": "bright6.tsx",
+"what": "cup, steams",
+"words": "cup coffee tea",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "id,x,y,k=1,r=0,c,steam,t=0"
+},
+"FlyPaper": {
+"file": "bright6.tsx",
+"what": "sheet of paper with lines",
+"words": "paper sheet work",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "x,y,k=1,r=0,f=.62,g,e,ink,n=4"
+},
+"DeskScreen": {
+"file": "bright6.tsx",
+"what": "screen with chart or chat",
+"words": "screen computer monitor chart",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "id,t,x,y,w,h,r=0,c,kind=0"
+},
+"WheelRoll": {
+"file": "bright6.tsx",
+"what": "wheel that comes off and rolls away",
+"words": "wheel roll break",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "t,x,y,a,go"
+},
+"FaceMedal": {
+"file": "bright7.tsx",
+"what": "portrait medallion",
+"words": "portrait people wall",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "i,see,wide,c"
+},
+"NightPlant": {
+"file": "bright7.tsx",
+"what": "flowers that wake in light",
+"words": "flower plant grass light",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "k,w,b=0,c"
+},
+"ToyBird": {
+"file": "bright7.tsx",
+"what": "flying bird",
+"words": "bird fly",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": "x,y,k,ph,c,a=0,t"
+},
+"h_stool": {
+"file": "bright1.tsx",
+"what": "robot arms cook and build in a hall, then light on an empty stool",
+"words": "robot machine work empty stool workshop",
+"mark": "new",
+"fault": "edges harder than studied (.13-.21, limit .143)",
+"kind": true,
+"colours": "hall violet-indigo | house orange-coral | arms violet, cyan joints | light mint"
+},
+"h_left": {
+"file": "bright1.tsx",
+"what": "things people do for love gather round the empty stool",
+"words": "bicycle guitar hobby free time meaning",
+"mark": "new",
+"fault": "edges harder than studied (.13-.21, limit .143)",
+"kind": true,
+"colours": "hall violet | things coral, orange, pink, yellow | light turquoise pool"
+},
+"h_year": {
+"file": "bright2.tsx",
+"what": "machine with an eye swallows guesses and rolls out a year",
+"words": "year forecast date guess machine number",
+"mark": "new",
+"fault": "edges harder than studied (.13-.21, limit .143)",
+"kind": true,
+"colours": "ground teal-indigo | body coral to yellow | slips lime | funnel pink"
+},
+"h_coin": {
+"file": "bright2.tsx",
+"what": "thick coin tossed over a village",
+"words": "coin chance luck 50 percent night village",
+"mark": "new",
+"fault": "edges harder than studied (.13-.21, limit .143)",
+"kind": true,
+"colours": "sky violet-magenta | coin gold with coral rim | clouds blue and pink | plate cyan"
+},
+"h_lock": {
+"file": "bright4.tsx",
+"what": "from a child into the body: a protein whose shape nobody knows, found by the AI, pill fits",
+"words": "protein molecule medicine drug research body",
+"mark": "new",
+"fault": "edges harder than studied (.13-.21, limit .143)",
+"kind": true,
+"colours": "ground violet-magenta | balls navy, then coral-pink | man orange, blue, green by feeling | light cyan"
+},
+"h_exam": {
+"file": "bright5.tsx",
+"what": "doctor and AI helper at a bowel examination; helper off, he misses the growth",
+"words": "doctor hospital examination screen camera bowel skill loss",
+"mark": "new",
+"fault": "edges harder than studied (.13-.21, limit .143)",
+"kind": true,
+"colours": "room blue, green, blue by feeling | bowel magenta | growth orange | helper cyan"
+},
+"h_rust": {
+"file": "bright6.tsx",
+"what": "attic: her bicycle rusts and falls apart, string snaps",
+"words": "rust forget skill lost attic time bicycle",
+"mark": "new",
+"fault": "edges harder than studied (.13-.21, limit .143)",
+"kind": true,
+"colours": "attic indigo-blue | bicycle coral | guitar orange | light turquoise | ivy lime"
+},
+"h_week": {
+"file": "bright6.tsx",
+"what": "clock promises a 15 hour week, then drowns in paper at night",
+"words": "work hours week clock office promise 1930",
+"mark": "new",
+"fault": "edges harder than studied (.13-.21, limit .143)",
+"kind": true,
+"colours": "day yellow-orange, night violet | clock coral | table blue | lamp and bells turquoise"
+},
+"h_doors": {
+"file": "bright7.tsx",
+"what": "ring of ten doors, one black one breaks open onto an empty street",
+"words": "risk danger chance one in ten doors extinction",
+"mark": "new",
+"fault": "edges harder than studied (.13-.21, limit .143)",
+"kind": true,
+"colours": "hall magenta-violet | doors blue, pink, violet | danger green on black | lamps yellow"
+},
+"h_turn": {
+"file": "bright7.tsx",
+"what": "two of three gates open to morning, one stays shut",
+"words": "hope future good gate door morning majority",
+"mark": "new",
+"fault": "edges harder than studied (.13-.21, limit .143)",
+"kind": true,
+"colours": "night violet-blue, then meadow lime | gates sky blue | stone orange | sun yellow"
+},
+"DocMitt": {
+"file": "bright5.tsx",
+"what": "large hand of the doctor",
+"words": "hand palm large",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": ""
+},
+"HolidayChair": {
+"file": "bright6.tsx",
+"what": "deck chair that opens",
+"words": "deck chair holiday rest",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": ""
+},
+"ToyDuck": {
+"file": "bright3.tsx",
+"what": "toy duck, awake or asleep",
+"words": "duck toy child bird",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": ""
+},
+"BabyAsleep": {
+"file": "bright3.tsx",
+"what": "head of a sleeping baby, bliss colours",
+"words": "baby sleep child face",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": ""
+},
+"Molecule": {
+"file": "bright3.tsx",
+"what": "small molecule",
+"words": "molecule atom chemistry",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": ""
+},
+"LabGlass": {
+"file": "bright3.tsx",
+"what": "lab glass with coloured bubbling liquid",
+"words": "flask test tube lab chemistry medicine",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": ""
+},
+"LabBot": {
+"file": "bright3.tsx",
+"what": "flying lab robot with lamp eye and two claws",
+"words": "robot lab AI drone",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": ""
+},
+"h_crib": {
+"file": "bright3.tsx",
+"what": "sleeping baby in a cradle; a line of light counts age 8, 30, 67 up to 90",
+"words": "baby child sleep birth age years life night",
+"mark": "new",
+"fault": "edges .19 (limit .143)",
+"kind": true,
+"colours": "room violet-indigo / cradle coral-orange, blanket lime / lamp yellow / moonlight turquoise"
+},
+"h_hunt": {
+"file": "bright3.tsx",
+"what": "above a child learns to walk, below AI robots test liquids until one pill is right",
+"words": "medicine drug search lab AI robot child walk",
+"mark": "new",
+"fault": "edges .19 (limit .143)",
+"kind": true,
+"colours": "above orange-pink, below blue-teal / clothes lime, socks mint / liquids lime, pink, orange"
 }
 }
 }

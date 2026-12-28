@@ -1,0 +1,27 @@
+#!/bin/bash
+# preview.sh OUT.jpg COLS FILE kind@second [kind@second ...]     FILM=folder in front gives the moments of the spoken words
+# Pictures of whole-picture kinds straight from engine/src/things/FILE.tsx in seconds, without building a film. For drawers: look at 8 moments, large.
+# preview.sh ba OUT.jpg OLD.jpg NEW.jpg [OLD NEW ...]            before / after, side by side, for the user
+S="$(cd "$(dirname "$0")/.." && pwd)"; C="$HOME/.cache/motion-copy"; PY="$C/venv/bin/python"
+if [ "$1" = ba ]; then shift; exec "$PY" - "$@" <<'P'
+import sys; from PIL import Image,ImageDraw
+o,*L=sys.argv[1:]; n=len(L)//2; O=Image.new('RGB',(1940,560*n),'#111')
+for i,f in enumerate(L):
+    im=Image.open(f).convert('RGB').resize((960,540)); d=ImageDraw.Draw(im); d.rectangle((0,490,190,540),fill='#000'); d.text((12,494),'AFTER' if i%2 else 'BEFORE',fill='#fff',font_size=38); O.paste(im,(i%2*980,i//2*560))
+O.save(o,quality=90)
+P
+fi
+[ $# -ge 4 ] || { sed -n 2,5p "$0"; exit 2; }
+O="$(realpath -m "$1")"; N=$2; F=$3; shift 3; W="$(mktemp -d "$C/pv.XXXX")"; ln -s "$S/engine/src" "$W/src"; ln -s "$C/node_modules" "$W/node_modules"
+[ -n "$FILM" ] && "$PY" "$S/tools/film.py" cues "$FILM" > "$W/cues.json" || echo '{}' > "$W/cues.json"
+cat > "$W/a.tsx" <<'T'
+import React from 'react';import {renderToStaticMarkup as R} from 'react-dom/server';import {writeFileSync,readFileSync} from 'fs';
+const C=JSON.parse(readFileSync('cues.json','utf8')),[file,...a]=process.argv.slice(2),M:any=await import('./src/things/'+file),G=M[file]||M.default;
+writeFileSync('o.json',JSON.stringify(a.map((q,i)=>{const [k,t]=q.split('@');if(!G[k])throw 'no kind '+k+' in '+file;return R(<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="-100 -56.25 200 112.5">{G[k]({t:+t,id:'z'+i,l:{...(C[k]||{}),kind:k}})}</svg>)})));
+T
+cat > "$W/b.js" <<'T'
+const {chromium}=require('playwright'),fs=require('fs');(async()=>{const [out,cols]=process.argv.slice(2),L=JSON.parse(fs.readFileSync('o.json')),n=+cols||2,D='node_modules/@fontsource/ibm-plex-sans-arabic/files/';
+const face=['latin','arabic'].map(s=>'@font-face{font-family:"IBM Plex Sans Arabic";font-weight:700;src:url(data:font/woff2;base64,'+fs.readFileSync(D+'ibm-plex-sans-arabic-'+s+'-700-normal.woff2').toString('base64')+');unicode-range:'+(s=='latin'?'U+0000-05FF,U+2000-22FF':'U+0600-06FF,U+FB50-FEFF')+'}').join('');
+const b=await chromium.launch(),p=await b.newPage({viewport:{width:1280*n,height:720*Math.ceil(L.length/n)}});await p.setContent('<style>'+face+'body{margin:0;display:grid;grid-template-columns:repeat('+n+',1280px)}</style>'+L.map(s=>'<div style="height:720px;overflow:hidden">'+s+'</div>').join(''));await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:out,type:'jpeg',quality:92});await b.close()})()
+T
+export PATH="$HOME/.bun/bin:$PATH"; (cd "$W" && bun run --preserve-symlinks a.tsx "$F" "$@" && node b.js "$O" "$N" && echo "$O"); R=$?; rm -r "$W"; exit $R

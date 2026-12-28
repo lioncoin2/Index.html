@@ -372,6 +372,9 @@ def status():
     if os.path.exists(D+'/NOTES.md'): print(open(D+'/NOTES.md').read())
 def times():
     _,sc,_=resolve(); print(json.dumps([{k:s.get(k) for k in('id','from','to','lead','world')} for s in sc]))
+def cues():
+    """kind -> seconds of its spoken words in the scene, length of the scene: for preview.sh"""
+    T,_=timeline(); print(json.dumps({l['kind']:dict(cues=[moment(q,s,T,s['id']) for q in l['cues']],dur=round(s['_to']-s['_from'],2)) for s in P['scenes'] for l in s['layers'] if l.get('cues') and l.get('kind')}))
 def at(l,t):
     """where a layer is at second t of its scene: x, y, half width, opacity; None when a measured track moves it"""
     if l.get('track'): return None
@@ -454,4 +457,4 @@ def cast():
     for w in W: print('look at',w)
     print('PASS' if not E else f'{len(E)} errors'); sys.exit(1 if E else 0)
 if cmd=='check': sys.exit(1 if check() else 0)
-dict(assets=assets,voice=voice,build=build,still=still,render=render,status=status,motion=motion,cast=cast,times=times)[cmd]()
+dict(assets=assets,voice=voice,build=build,still=still,render=render,status=status,motion=motion,cast=cast,times=times,cues=cues)[cmd]()

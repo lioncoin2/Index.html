@@ -1,0 +1,12 @@
+# Task sheet for drawers (copy, fill in, send)
+Used for the fourteen scenes of `example/hundred-years`. One drawer = one or two scenes = one new file `engine/src/things/NAME.tsx`; up to eight at once on 4 cores. In each message: scenes, file and kind names, colour list (ground shared out so that neighbours differ), cast, studied frames that fit.
+
+**Read:** `tools/know.py pages face-drawer | body-drawer | takhayyuli` (the one that fits), `things/bright.tsx` (shared pieces), `tools/parts.py find WORD` for every thing in the scene, then at least six studied frames in full size. Learn construction, never copy a person, animal, logo or picture.
+**Make:** kinds `name:({l,t,id})=>...` wrapped in `<Full>`, exported as `NAME:any={..}` and `NAMEColors:any={..}`. No other file is changed, no git. Pieces others can use are `export const` with a name of their own.
+**Keep** when redrawing: what the picture tells, every word and number (never shorten a claim), order and moment of events (`l.cues`, `l.dur`), recorded movement, camera. Lowest 17 % free for captions, nothing important within 20 px of the edge.
+**Paint:** the H-laws. Four or five strong colour families, shade violet, indigo or teal, round thick toy-like forms, one thing that shines and colours its neighbours, 15-30 quiet small things near the tone of the ground, one cropped near thing, one or two jokes. A thing may be a character. Each repeated thing has its own small story. The light changes when the story turns.
+**People:** large face: feeling of the event -> `library/face_worlds.json`, `FaceBig`. Small: `Toon`. Joints by the B-laws. Same person, same skull, hair, clothes in all scenes.
+**Edges** (limit .143, broken by 12 of 14 scenes the first time): few thick parts instead of many thin ones, small stuff two tones from its ground, no white on dark except the words.
+**Look:** `FILM=folder tools/preview.sh OUT.jpg COLS NAME kind@second ..`: eight moments, large; faces, hands, joints enlarged. `tools/hues.py show PICTURE` at 60 % of the scene. Would a stranger think one studio drew both? Repair at least twice. One preview at a time, no video. At the end `tools/types.sh` once.
+**Hand over:** one sheet of six moments per scene, the numbers, what is weak, under 120 words.
+**Director afterwards:** look at every sheet, read words and numbers against `RESEARCH.md`, register file, kinds and pieces (`BRAIN.md`, "Nothing learned is lost"), show the user before / after (`tools/preview.sh ba`).

@@ -51,6 +51,7 @@ def kinds():
     K={}
     for f in glob.glob(S+'/engine/src/things/*.tsx')+[S+'/engine/src/objects.tsx']:
         for m in re.finditer(r'(?m)^ {0,2}([a-zA-Z_]\w*):\s*\(\{[^)]*\)\s*=>',open(f).read()): K[m[1]]=os.path.basename(f)
+        for m in re.finditer(r'(?m)^export const \w+Colors:any=\{([^}]*)\}',open(f).read()): K.update({x:os.path.basename(f) for x in re.findall(r'(\w+):',m[1])})
     return K
 def check():
     E=[]; md=[os.path.relpath(p,S) for d in ('','agents/','guide/','lookup/','history/') for p in glob.glob(S+'/'+d+'*.md') if not os.path.islink(p)]
