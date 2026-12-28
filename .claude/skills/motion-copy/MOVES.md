@@ -205,6 +205,24 @@ Our old standing drift (6 px, 3.7 s a round) was three times too slow for a smal
 - **Fly through a thing** (E): camera goes into a bright point in .25 s, blurred, and comes out in the next size.
 - **Turn into a shape** (E): person goes black in .3 s while the organ lights up in the same place.
 
+## From R9, R10, R11 (three shorts; px of the 540x960 frame; by eye on a grid, times from the frames)
+- **Step sign:** swings in from above in .25 s, tilted, stands straight after .15 s more; its number is a second small plate below.
+- **Line, then glow:** inner line is drawn red in .6 s, then burns yellow .3 s, then the rest gets dark.
+- **Out through a lens:** round picture grows from the point that is spoken of, .4 s, until its edge leaves the picture: we are inside, no cut.
+- **One by one into the dark:** .4-.5 s apart, colour turns in .2 s, a closed eye is the last thing.
+- **Pattern becomes person:** pattern goes on moving while the dark round it is cut to a body in .4 s; then the pattern fades into real clothes in .3 s.
+- **Rise through layers:** 2400 px in 3 s in three pushes with rests between; near clouds go 1.3 times as fast.
+- **Light as a switch:** one frame, then rays that turn; things make a small jump.
+- **Plug docks:** .24 s flight, .06 s between two plugs, needle goes in .06 s later in .14 s.
+- **Flood:** front 0 to 1080 in 1.5 s, slow at first; its back follows .4 s later.
+- **Seas in a globe:** level falls evenly .66 of the ball in 1.8 s, rises again in 1.8 s with two pushes.
+- **Weather comes in:** clouds from both sides in .35 s, over the mark by 18 px, back in .15 s; rain .3 s later, slanted 20 degrees.
+- **Rush along pipes:** 2230 px in 2 s, fastest in the middle, last 120 px take .4 s.
+- **Letters swim, then stand:** .8 s loose in the liquid, .45 s together, hidden by a burst, then the name 7 degrees tilted, arrow drawn in .3 s.
+- **Blast:** one white frame, 90% of its size in .25 s, then 5% a second; camera leaves it after .7 s straight up, 900 px in .9 s.
+- **A day in 5 s:** sun even on a bow, sky changes in the last third only, digits run 3 s and stand 1 s.
+- **Ring:** ride on the line 1.8 s near, then back to .47 of the size in .7 s; the last place pops while we go back.
+
 ## The camera, over all 570 shots of the seven films (`tools/shots.py numbers [TAG]`; M)
 A shot stands in only 22 of 100. It goes in (30) or back (35), usually with a slide (49), 2.7% of size a second. The way is nearly even with soft ends: 17% done after a fifth of the shot, 39, 65, 85 (202 shots). Shots begin hard 58, fast 14, slow 27.
 

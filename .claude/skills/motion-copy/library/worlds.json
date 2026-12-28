@@ -521,5 +521,133 @@
   ],
   "for": "plain stage for a whole person who moves; below the water line #070032 the body is one flat #ec0054",
   "seen": "r8 47.2-55.7"
+ },
+ "organ-pink": {
+  "bg": "linear-gradient(#5200e8,#6e10ff 60%,#a050ff)",
+  "ink": "#ffffff",
+  "good": "#fcd21c",
+  "bad": "#c0001a",
+  "extra": [
+   "#f22fb0",
+   "#d60c88",
+   "#3a0030"
+  ],
+  "for": "inside of the body, friendly: one pink organ on plain violet, dark red only for blood",
+  "seen": "r9 4.4-21.5 33-41"
+ },
+ "egg-yellow": {
+  "bg": "linear-gradient(#f8b800,#fbdc80 68%,#fdf0c8)",
+  "ink": "#ffffff",
+  "good": "#24f0b8",
+  "bad": "#3a1a80",
+  "extra": [
+   "#f020f0",
+   "#b81098",
+   "#f58a9a"
+  ],
+  "for": "a choice between many equal things; the lost ones turn dark violet",
+  "seen": "r9 21.5-27.8"
+ },
+ "pattern-violet": {
+  "bg": "#7040f6",
+  "ink": "#ffffff",
+  "good": "#ffe01a",
+  "bad": "#fa3a6a",
+  "extra": [
+   "#5a2ae0"
+  ],
+  "for": "a feeling without a picture: curls, triangles, dots that rise",
+  "seen": "r9 40.7-45.7"
+ },
+ "storm-navy": {
+  "bg": "#040024",
+  "ink": "#ffffff",
+  "good": "#f0a468",
+  "bad": "#0e1a5c",
+  "extra": [
+   "#13296c",
+   "#172f7a",
+   "#3c00cc"
+  ],
+  "for": "the hardest moment of a short: layers of clouds, light only from inside",
+  "seen": "r9 58-62.4"
+ },
+ "section-cyan": {
+  "bg": "#1ed6ff",
+  "ink": "#ffffff",
+  "good": "#4af0b0",
+  "bad": "#a00a9a",
+  "extra": [
+   "#0c6496",
+   "#f22a9c",
+   "#ffb81c",
+   "#f8443c"
+  ],
+  "for": "person cut open like a manual: many full colours, bright empty field",
+  "seen": "r10 14.7-20 22-25.8"
+ },
+ "nerve-black": {
+  "bg": "#000000",
+  "ink": "#ffffff",
+  "good": "#30fcff",
+  "bad": "#ffe00a",
+  "extra": [
+   "#0a5a8c",
+   "#0e9abc"
+  ],
+  "for": "net on black; the event brings the light",
+  "seen": "r10 25.8-36"
+ },
+ "tap-night": {
+  "bg": "#0c0432",
+  "ink": "#ffffff",
+  "good": "#2ae6ff",
+  "bad": "#3a10c4",
+  "extra": [
+   "#1478f4",
+   "#18d428",
+   "#b4f410"
+  ],
+  "for": "globe alone: hook, price, small share",
+  "seen": "r11 0-1.8 50-55 64-70"
+ },
+ "lake-day": {
+  "bg": "linear-gradient(#10dcff,#18fff4 55%,#30f4c0)",
+  "ink": "#ffffff",
+  "good": "#60ecff",
+  "bad": "#f00a78",
+  "extra": [
+   "#ffee1a",
+   "#10b050",
+   "#a89cf4"
+  ],
+  "for": "weather as persons over a green land; loss turns the ground pink",
+  "seen": "r11 1.8-9.2 38.6-40.2 73-78"
+ },
+ "account-blue": {
+  "bg": "linear-gradient(#050070,#02004a)",
+  "ink": "#ffffff",
+  "good": "#10f4ff",
+  "bad": "#f00a0a",
+  "extra": [
+   "#1090ff",
+   "#3006b4",
+   "#3aa8ff"
+  ],
+  "for": "a stock that goes down: tank, account, storage",
+  "seen": "r11 9.2-17"
+ },
+ "ground-cut": {
+  "bg": "linear-gradient(#6e1a30,#7a1238 20%,#48102c)",
+  "ink": "#ffffff",
+  "good": "#18bcf0",
+  "bad": "#f0207a",
+  "extra": [
+   "#38ecf0",
+   "#40c050",
+   "#b43e14"
+  ],
+  "for": "what lies under our feet: bright strip of day above, dark red below",
+  "seen": "r11 17-21.5 40-45"
  }
 }

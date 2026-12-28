@@ -1,0 +1,547 @@
+{
+ "title": "Dry tap (upright comparison copy, eight scenes)",
+ "lang": "en",
+ "digits": "en",
+ "w": 1080,
+ "h": 1920,
+ "wordsPerSecond": 2.8,
+ "start": 0,
+ "lines": [],
+ "pictures": {},
+ "rigs": {},
+ "scenes": [
+  {
+   "id": "s01",
+   "lines": [],
+   "why": "the whole problem in one picture: a tap on the globe, seas sink",
+   "sec": 1.8,
+   "bg": "#040024",
+   "hand": {
+    "light": "flat on night blue",
+    "view": "front, small globe, title above",
+    "acting": "globe sways, seas sink, water runs"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "globetap",
+     "id": "globetap",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "words": []
+    }
+   ],
+   "sound": [
+    {
+     "kind": "whoosh",
+     "at": 0.0,
+     "o": 0.4
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s02",
+   "lines": [],
+   "why": "need against supply: the lake empties and turns red; then rain as payment into an account",
+   "sec": 7.43,
+   "bg": "#040024",
+   "hand": {
+    "light": "bright day",
+    "view": "front, then up to the sun",
+    "acting": "sun watches the lake, cross clouds push in"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "lakerain",
+     "id": "lakerain",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "words": [
+      [
+       0.3,
+       "Every year"
+      ],
+      [
+       1.1,
+       "we ask for more"
+      ],
+      [
+       2.0,
+       "than the sky"
+      ],
+      [
+       2.7,
+       "gives back."
+      ],
+      [
+       4.1,
+       "Think of a bank."
+      ],
+      [
+       5.3,
+       "Rain pays in,"
+      ],
+      [
+       6.3,
+       "drop by drop."
+      ]
+     ]
+    }
+   ],
+   "sound": [
+    {
+     "kind": "pop",
+     "at": 2.95,
+     "o": 0.4
+    },
+    {
+     "kind": "whoosh",
+     "at": 4.1,
+     "o": 0.35
+    },
+    {
+     "kind": "whoosh",
+     "at": 5.95,
+     "o": 0.4
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s03",
+   "lines": [],
+   "why": "who takes out; the camera follows the pipes to the account itself; its name",
+   "sec": 7.77,
+   "bg": "#040024",
+   "hand": {
+    "light": "deep blue, light from the tank",
+    "view": "front, rush upward",
+    "acting": "windows grow, level sinks, clouds rain with shut eyes"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "pipestank",
+     "id": "pipestank",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "words": [
+      [
+       0.1,
+       "But cities,"
+      ],
+      [
+       0.8,
+       "factories and farms"
+      ],
+      [
+       1.9,
+       "take out"
+      ],
+      [
+       2.6,
+       "far more"
+      ],
+      [
+       3.4,
+       "than comes in."
+      ],
+      [
+       4.6,
+       "There is a word"
+      ],
+      [
+       5.4,
+       "for that:"
+      ],
+      [
+       6.3,
+       "overdraft."
+      ]
+     ]
+    }
+   ],
+   "sound": [
+    {
+     "kind": "pop",
+     "at": 0.1,
+     "o": 0.3
+    },
+    {
+     "kind": "pop",
+     "at": 0.2,
+     "o": 0.3
+    },
+    {
+     "kind": "whoosh",
+     "at": 2.3,
+     "o": 0.45
+    },
+    {
+     "kind": "pop",
+     "at": 5.1,
+     "o": 0.25
+    },
+    {
+     "kind": "boom",
+     "at": 6.45,
+     "o": 0.5
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s04",
+   "lines": [],
+   "why": "proof under our feet: the water between the stones sinks",
+   "sec": 4.53,
+   "bg": "#040024",
+   "hand": {
+    "light": "day above, dark ground",
+    "view": "cut through the ground",
+    "acting": "water surface runs and sinks, name goes with it"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "aquifersink",
+     "id": "aquifersink",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "words": [
+      [
+       0.2,
+       "Under the ground"
+      ],
+      [
+       1.1,
+       "it is the same:"
+      ],
+      [
+       2.1,
+       "the level falls"
+      ],
+      [
+       3.1,
+       "and stays down."
+      ]
+     ]
+    }
+   ],
+   "sound": [
+    {
+     "kind": "pop",
+     "at": 0.1,
+     "o": 0.35
+    },
+    {
+     "kind": "whoosh",
+     "at": 0.4,
+     "o": 0.25
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s05",
+   "lines": [],
+   "why": "loss, then the turn: camera leaves the blast for the sky",
+   "sec": 3.87,
+   "bg": "#040024",
+   "hand": {
+    "light": "blast lights the valley, then day",
+    "view": "front, then straight up",
+    "acting": "clouds of the blast swell, sun and clouds worry"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "blastsky",
+     "id": "blastsky",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "words": [
+      [
+       0.2,
+       "Nobody is"
+      ],
+      [
+       0.8,
+       "outside of this."
+      ],
+      [
+       1.9,
+       "But the story"
+      ],
+      [
+       2.7,
+       "is not over."
+      ]
+     ]
+    }
+   ],
+   "sound": [
+    {
+     "kind": "boom",
+     "at": 0.05,
+     "o": 0.55
+    },
+    {
+     "kind": "whoosh",
+     "at": 1.4,
+     "o": 0.4
+    },
+    {
+     "kind": "pop",
+     "at": 2.8,
+     "o": 0.35
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s06",
+   "lines": [],
+   "why": "repair one: measure what is taken, one whole day in five seconds",
+   "sec": 5.0,
+   "bg": "#040024",
+   "hand": {
+    "light": "day turns to evening",
+    "view": "cut through the ground, pump in front",
+    "acting": "frog pulls the lever, sun crosses, digits run"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "meterday",
+     "id": "meterday",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "name": "US Wells|In One Day",
+     "words": [
+      [
+       0.3,
+       "First: count it."
+      ],
+      [
+       1.4,
+       "Put a meter"
+      ],
+      [
+       2.3,
+       "on every well"
+      ],
+      [
+       3.3,
+       "and set"
+      ],
+      [
+       3.9,
+       "a limit."
+      ]
+     ]
+    }
+   ],
+   "sound": [
+    {
+     "kind": "flip",
+     "at": 0.45,
+     "o": 0.35
+    },
+    {
+     "kind": "whoosh",
+     "at": 1,
+     "o": 0.25
+    },
+    {
+     "kind": "pop",
+     "at": 4.4,
+     "o": 0.3
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s07",
+   "lines": [],
+   "why": "repair two: water goes round; the camera follows the line, then shows the ring",
+   "sec": 4.7,
+   "bg": "#040024",
+   "hand": {
+    "light": "even night blue",
+    "view": "from above at a slant",
+    "acting": "places pop up, drops travel round"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "ringplaces",
+     "id": "ringplaces",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "words": [
+      [
+       0.2,
+       "Second:"
+      ],
+      [
+       0.8,
+       "use it twice."
+      ],
+      [
+       1.7,
+       "Clean it"
+      ],
+      [
+       2.5,
+       "and send it back"
+      ],
+      [
+       3.6,
+       "round again."
+      ]
+     ]
+    }
+   ],
+   "sound": [
+    {
+     "kind": "pop",
+     "at": 0.42,
+     "o": 0.3
+    },
+    {
+     "kind": "pop",
+     "at": 0.9,
+     "o": 0.3
+    },
+    {
+     "kind": "pop",
+     "at": 1.75,
+     "o": 0.3
+    },
+    {
+     "kind": "pop",
+     "at": 2.15,
+     "o": 0.3
+    },
+    {
+     "kind": "whoosh",
+     "at": 1.9,
+     "o": 0.3
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s08",
+   "lines": [],
+   "why": "the price is small, the seas come back",
+   "sec": 5.7,
+   "bg": "#040024",
+   "hand": {
+    "light": "light bursts from behind the globe",
+    "view": "front, slowly nearer",
+    "acting": "seas rise, rays turn"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "globefill",
+     "id": "globefill",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "words": [
+      [
+       0.2,
+       "The price"
+      ],
+      [
+       1.0,
+       "is smaller"
+      ],
+      [
+       1.8,
+       "than the loss,"
+      ],
+      [
+       3.0,
+       "and the seas"
+      ],
+      [
+       4.0,
+       "come back."
+      ]
+     ]
+    }
+   ],
+   "sound": [
+    {
+     "kind": "whoosh",
+     "at": 0.8,
+     "o": 0.3
+    },
+    {
+     "kind": "shimmer",
+     "at": 2.8,
+     "o": 0.45
+    },
+    {
+     "kind": "pop",
+     "at": 3.4,
+     "o": 0.35
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  }
+ ]
+}

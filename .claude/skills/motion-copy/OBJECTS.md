@@ -266,3 +266,35 @@ A red glow under soft smoke must lie BELOW the smoke in the list, else the rende
 | **ballmix** | balls of three colours with plates | drift together, a fourth fills the gaps | names [3], mixName, mixAt, words |
 
 Parts in `things/drift.tsx`: **`Drifter`** a whole person whose limbs are one bending line, moved by any row of `library/bodies.json` (`joints(bodyRow(id,t))`) or by positions read by eye (`keyJ`); `flat` = only a shape. `Pill` name plate, `Cap` spoken words, `Dream` world.
+
+### From R9 (`example/month`, parts in `things/organ.tsx`)
+| kind | what | lives by | say |
+|---|---|---|---|
+| **glowhook** | person with a ball of light in the hands, title in rims | rays turn, arms circle, camera goes back to the whole body | title, words |
+| **organdive** | one pink organ in six sizes, signs 1/3 2/3, lens at both ends | line burns, stream falls, vessels curl, bars fill | signs, names, words |
+| **eggchoice** | seven eggs with an eye, one opens | dark goes over them, neck opens, shell crumples and sends dots | names, words |
+| **wallgrow** | wall as a slope | dots rain on it, it swells, frilly shining edge | name, words |
+| **emptybars** | two bars, question and cross signs, golden sign | bars sink, colour leaves, all falls, pattern comes up | names, words |
+| **patternsit** | full pattern that becomes a sitting person, room, table | dark is cut round it, room fades in | name, words |
+| **bulbhits** | end of a nerve, bars, balls, triangles | hits shake the bars, triangles push balls out | names, words |
+| **cloudrise** | person with aching head, storm, small person on a raining cloud | camera rises 2400 px, light in three clouds | name, note, words |
+| **medfall** | things of help in a dark circle, then light | fall and turn, land with a jump, light in one frame | words |
+| **crowdlens** | endless rows of people, round picture of the first person | camera back evenly, circle opens | words |
+
+### From R10 and R11 (`example/awake`, `example/dry-tap`, parts in `things/water.tsx`)
+| kind | what | lives by | say |
+|---|---|---|---|
+| **xraycables** | head and chest in section, button, nine cables | press, plugs dock, needles go in, heart beats | button, note, words |
+| **brainnight** | brain from the side, day-night switch | lumps grow, night, drops wash them, camera in | names [2], words |
+| **netflood** | star cells on black, lumps | flood of round edges runs through | words |
+| **halfturns** | big face, open forehead, two halves | washed in turn, eyes follow | words |
+| **globetap** | globe with a tap, title | seas sink, water runs | title [3], words |
+| **lakerain** | sun, lake, switch, cross clouds | lake empties, camera to the sun, rain | words |
+| **pipestank** | three round windows on pipes, glass tank | camera along the pipes, level falls, letters become a name, arrow | name [2], words |
+| **aquifersink** | cut ground with water between stones | level sinks with its plate | name, words |
+| **blastsky** | blast of round clouds by a river, sad sky | swells, camera straight up, speech sign | say, words |
+| **meterday** | pump with a meter, frog, cut ground | sun crosses, digits run, level sinks | name, unit, words |
+| **ringplaces** | five small places on a ring | camera rides the line, falls back | names [5], title, words |
+| **globefill** | dry globe that fills | seas rise, rays shoot out | name, words |
+
+Parts to use anywhere: **`Earth`** globe with `lvl` 0-1, **`Sun`** (look, lid, sad), **`Mood`** cloud with a face (mood 1 cross, -1 worried, shut, blush), **`SideBrain`**, **`HalfBrain`**, **`Tag`** pill of several lines that opens from the middle, `Plate`, `Sign` (step sign with number), `Bar`, `Light`, `Head`.

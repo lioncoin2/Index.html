@@ -1,0 +1,295 @@
+{
+ "title": "Awake (upright comparison copy, four scenes)",
+ "lang": "en",
+ "digits": "en",
+ "w": 1080,
+ "h": 1920,
+ "wordsPerSecond": 2.8,
+ "start": 0,
+ "lines": [],
+ "pictures": {},
+ "rigs": {},
+ "scenes": [
+  {
+   "id": "s01",
+   "lines": [],
+   "why": "the idea is taken literally: a button on the head, then the wires that would be needed",
+   "sec": 3.6,
+   "bg": "#040024",
+   "hand": {
+    "light": "flat day light, bright field behind",
+    "view": "side cut through head and chest",
+    "acting": "breathes, heart beats, cables fly in and dock"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "xraycables",
+     "id": "xraycables",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "words": [
+      [
+       0.1,
+       "One idea:"
+      ],
+      [
+       0.8,
+       "press a button"
+      ],
+      [
+       1.7,
+       "and wash the head"
+      ],
+      [
+       2.6,
+       "while you work."
+      ]
+     ]
+    }
+   ],
+   "sound": [
+    {
+     "kind": "click",
+     "at": 1.2,
+     "o": 0.5
+    },
+    {
+     "kind": "whoosh",
+     "at": 1.95,
+     "o": 0.35
+    },
+    {
+     "kind": "click",
+     "at": 2.2,
+     "o": 0.35
+    },
+    {
+     "kind": "click",
+     "at": 2.5,
+     "o": 0.35
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s02",
+   "lines": [],
+   "why": "waste grows by day, the switch turns to night and the wash begins",
+   "sec": 6.23,
+   "bg": "#040024",
+   "hand": {
+    "light": "glow behind the brain, day then night",
+    "view": "side, close at the end",
+    "acting": "brain breathes, lumps grow and melt"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "brainnight",
+     "id": "brainnight",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "words": [
+      [
+       0.3,
+       "All day long"
+      ],
+      [
+       1.2,
+       "the working brain"
+      ],
+      [
+       2.0,
+       "leaves waste behind."
+      ],
+      [
+       3.4,
+       "At night"
+      ],
+      [
+       4.1,
+       "a clear liquid"
+      ],
+      [
+       4.9,
+       "moves through"
+      ],
+      [
+       5.6,
+       "and rinses it."
+      ]
+     ]
+    }
+   ],
+   "sound": [
+    {
+     "kind": "pop",
+     "at": 0.75,
+     "o": 0.35
+    },
+    {
+     "kind": "pop",
+     "at": 1.4,
+     "o": 0.3
+    },
+    {
+     "kind": "flip",
+     "at": 3.65,
+     "o": 0.5
+    },
+    {
+     "kind": "whoosh",
+     "at": 5.8,
+     "o": 0.4
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s03",
+   "lines": [],
+   "why": "inside: the flood takes the lumps along",
+   "sec": 4.07,
+   "bg": "#040024",
+   "hand": {
+    "light": "cyan lights itself on black",
+    "view": "very close, slowly nearer",
+    "acting": "cells sway, flood runs through"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "netflood",
+     "id": "netflood",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "words": [
+      [
+       0.2,
+       "The gaps"
+      ],
+      [
+       0.8,
+       "between the cells"
+      ],
+      [
+       1.7,
+       "grow wider"
+      ],
+      [
+       2.5,
+       "and the flood"
+      ],
+      [
+       3.2,
+       "takes it along."
+      ]
+     ]
+    }
+   ],
+   "sound": [
+    {
+     "kind": "whoosh",
+     "at": 2.1,
+     "o": 0.5
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s04",
+   "lines": [],
+   "why": "the fix: one half sleeps while the other works, then they change",
+   "sec": 5.5,
+   "bg": "#040024",
+   "hand": {
+    "light": "violet glow behind the head",
+    "view": "front, large flat head",
+    "acting": "eyes look to the side that is washed, head sways"
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "halfturns",
+     "id": "halfturns",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "words": [
+      [
+       0.1,
+       "So let one half"
+      ],
+      [
+       1.0,
+       "sleep"
+      ],
+      [
+       1.8,
+       "and be cleaned"
+      ],
+      [
+       2.8,
+       "then change over"
+      ],
+      [
+       3.9,
+       "and the other"
+      ],
+      [
+       4.6,
+       "has its turn."
+      ]
+     ]
+    }
+   ],
+   "sound": [
+    {
+     "kind": "pop",
+     "at": 0.5,
+     "o": 0.45
+    },
+    {
+     "kind": "whoosh",
+     "at": 0.95,
+     "o": 0.3
+    },
+    {
+     "kind": "flip",
+     "at": 2.95,
+     "o": 0.4
+    },
+    {
+     "kind": "sparkle",
+     "at": 4.9,
+     "o": 0.35
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  }
+ ]
+}

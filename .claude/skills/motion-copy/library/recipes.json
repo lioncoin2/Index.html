@@ -3384,6 +3384,428 @@
    "shows": "upright: three groups of balls with name plates drift together, a fourth colour fills the gaps from inside",
    "beats": "plates .75 1.05 1.3, fourth 2.6 (24 balls .022 apart), its plate 3.05",
    "swap": "mixture of medicines, causes of a crisis, peoples of a city"
+  },
+  {
+   "id": "hook-light-in-hands",
+   "job": [
+    "hook",
+    "meaning"
+   ],
+   "world": [
+    "egg-yellow"
+   ],
+   "sec": [
+    4,
+    5
+   ],
+   "scene": "month/s01",
+   "seen": "r9 0-4.4",
+   "shows": "upright: huge face lit from below by a ball of light in the hands, title over the hair, then the whole person",
+   "beats": "title 0, arms circle all the time, camera back 2.57 in .3",
+   "swap": "anything not named yet: an invention, a talent, a secret"
+  },
+  {
+   "id": "numbered-steps-inside",
+   "job": [
+    "mechanism"
+   ],
+   "world": [
+    "organ-pink"
+   ],
+   "sec": [
+    12,
+    17
+   ],
+   "scene": "month/s02",
+   "seen": "r9 4.4-21.5",
+   "shows": "upright: one organ through six sizes: whole, dark with a burning line, lens, stream, very near, small, into the next lens",
+   "beats": "sign with 1/3 swings in, bar per force fills, camera in and back every 3 s",
+   "swap": "engine, oven, factory, a law on its way"
+  },
+  {
+   "id": "one-chosen-from-seven",
+   "job": [
+    "cause",
+    "turn"
+   ],
+   "world": [
+    "egg-yellow"
+   ],
+   "sec": [
+    5,
+    6.5
+   ],
+   "scene": "month/s03",
+   "seen": "r9 21.5-27.8",
+   "shows": "upright: seven equal things, dark goes over six, the last one opens and lets something out; the shell sends dots",
+   "beats": "dark .4 .9 1.6 one by one, opens 2.8, out 3.3",
+   "swap": "applicants, seeds, ideas, stars"
+  },
+  {
+   "id": "slope-grows-and-shines",
+   "job": [
+    "mechanism",
+    "victory"
+   ],
+   "world": [
+    "organ-pink"
+   ],
+   "sec": [
+    5,
+    6
+   ],
+   "scene": "month/s04",
+   "seen": "r9 27.8-33.3",
+   "shows": "upright: border runs from corner to corner, dots rain on it, it swells twice and gets a shining frilly edge",
+   "beats": "swells 1.2 and 3.25, edge 3.9",
+   "swap": "coral, ice, savings, a wall being built"
+  },
+  {
+   "id": "nobody-came-round-over",
+   "job": [
+    "loss",
+    "turn",
+    "end"
+   ],
+   "world": [
+    "organ-pink"
+   ],
+   "sec": [
+    7.5,
+    8.5
+   ],
+   "scene": "month/s05",
+   "seen": "r9 33.3-41.4",
+   "shows": "upright: question sign and cross sign, two bars empty, colour leaves, all falls, golden sign counts the round",
+   "beats": "signs .4 .8, bars 2-4, falls 5.5, sign 6.2",
+   "swap": "a season, a harvest, a match, a failed trial"
+  },
+  {
+   "id": "pattern-becomes-person",
+   "job": [
+    "person",
+    "door"
+   ],
+   "world": [
+    "pattern-violet"
+   ],
+   "sec": [
+    8,
+    9
+   ],
+   "scene": "month/s06",
+   "seen": "r9 41.4-50",
+   "shows": "upright: full pattern rises, the dark is cut round it, it is a sitting person, then the real one on a couch",
+   "beats": "cut 3.5, room 4.4, back .4 s, plate 6.35",
+   "swap": "mood, noise, memory, addiction to a screen"
+  },
+  {
+   "id": "signals-hit-the-end",
+   "job": [
+    "cause"
+   ],
+   "world": [
+    "section-cyan"
+   ],
+   "sec": [
+    5,
+    6
+   ],
+   "scene": "month/s07",
+   "seen": "r9 50-56",
+   "shows": "upright: bulb of a nerve from below, two bars shake, balls fall in holes, triangles push them out",
+   "beats": "hits .7 1.8 2.7 3 4.4",
+   "swap": "market with supply and demand, a lock with a wrong key"
+  },
+  {
+   "id": "rise-through-storm-to-one",
+   "job": [
+    "person",
+    "loss"
+   ],
+   "world": [
+    "storm-navy"
+   ],
+   "sec": [
+    6,
+    7
+   ],
+   "scene": "month/s08",
+   "seen": "r9 56-62.4",
+   "shows": "upright: person with aching head, camera rises through layers of clouds with lightning to a small person on a raining cloud",
+   "beats": "curls 1, rise 2.3-5.5, light 3.3 3.7 4",
+   "swap": "depression, exile, war seen from one child"
+  },
+  {
+   "id": "help-falls-light-goes-on",
+   "job": [
+    "hope",
+    "turn"
+   ],
+   "world": [
+    "storm-navy",
+    "egg-yellow"
+   ],
+   "sec": [
+    3.5,
+    4
+   ],
+   "scene": "month/s09",
+   "seen": "r9 62.4-66.2",
+   "shows": "upright: medicine falls into a dark circle, then the light goes on in one frame",
+   "beats": "things .3 .6 .95, light 1.73",
+   "swap": "tools, books, a letter, water"
+  },
+  {
+   "id": "crowd-then-lens-to-the-first",
+   "job": [
+    "end",
+    "access"
+   ],
+   "world": [
+    "egg-yellow"
+   ],
+   "sec": [
+    7,
+    7.5
+   ],
+   "scene": "month/s10",
+   "seen": "r9 66.2-73.6",
+   "shows": "upright: endless rows of small people, camera falls back evenly, round picture of the first person opens",
+   "beats": "back .68 in 5 s, circle 5.1 in .4 s",
+   "swap": "voters, patients, users"
+  },
+  {
+   "id": "button-then-plugs-dock",
+   "job": [
+    "joke",
+    "mechanism"
+   ],
+   "world": [
+    "section-cyan"
+   ],
+   "sec": [
+    3.5,
+    4
+   ],
+   "scene": "awake/s01",
+   "seen": "r10 14.7-18.3",
+   "shows": "upright: head and chest cut open from the side, a button is pressed over it, nine cables fly in and dock, needles go in",
+   "beats": "press 1.45, plugs 2.05-2.5 each .06 apart",
+   "swap": "school as a download, love as a plug, a city wired"
+  },
+  {
+   "id": "waste-by-day-wash-by-night",
+   "job": [
+    "mechanism",
+    "turn"
+   ],
+   "world": [
+    "section-cyan",
+    "nerve-black"
+   ],
+   "sec": [
+    6,
+    6.5
+   ],
+   "scene": "awake/s02",
+   "seen": "r10 22.2-28.4",
+   "shows": "upright: lumps grow in a brain by day, the switch slides, night, drops melt them, camera goes in",
+   "beats": "lumps .75-1.9, switch 3.65, wash 4-5.6, in 5.8",
+   "swap": "kitchen after a party, a server, a river, a mind"
+  },
+  {
+   "id": "flood-through-the-net",
+   "job": [
+    "mechanism",
+    "victory"
+   ],
+   "world": [
+    "nerve-black"
+   ],
+   "sec": [
+    4,
+    4.5
+   ],
+   "scene": "awake/s03",
+   "seen": "r10 28.4-32.5",
+   "shows": "upright: net of cells on black, yellow lumps between; a flood of round edges runs through in 1.6 s and takes them along",
+   "beats": "flood enters 2.1, gone 3.8",
+   "swap": "truth through rumours, police, spring"
+  },
+  {
+   "id": "two-halves-take-turns",
+   "job": [
+    "compare",
+    "mechanism"
+   ],
+   "world": [
+    "dream-violet"
+   ],
+   "sec": [
+    5.5,
+    6
+   ],
+   "scene": "awake/s04",
+   "seen": "r10 36.5-42",
+   "shows": "upright: calm big face, forehead opens like a window, one half is washed while the other works, then they change",
+   "beats": "window .5, wash .8-2.7, change 2.95, wash 3.2-5.2",
+   "swap": "two shifts, two partners, two engines"
+  },
+  {
+   "id": "hook-globe-with-tap",
+   "job": [
+    "hook",
+    "loss"
+   ],
+   "world": [
+    "tap-night"
+   ],
+   "sec": [
+    1.8,
+    2.5
+   ],
+   "scene": "dry-tap/s01",
+   "seen": "r11 0-1.8",
+   "shows": "upright: small globe with a tap, seas sink like in a glass, title above",
+   "beats": "water leaves the picture in .4 s, level even",
+   "swap": "money bag, head, phone battery, lungs"
+  },
+  {
+   "id": "lake-empties-weather-pays",
+   "job": [
+    "loss",
+    "compare"
+   ],
+   "world": [
+    "lake-day"
+   ],
+   "sec": [
+    7,
+    7.5
+   ],
+   "scene": "dry-tap/s02",
+   "seen": "r11 1.8-9.2",
+   "shows": "upright: sun watches a lake that sinks to pink ground, switch with one and two globes; camera to the sun, two cross clouds push in and rain",
+   "beats": "ground 1.3-3.1, second globe 2.95, clouds 5.2, rain 5.95",
+   "swap": "field, budget, a class with too few books"
+  },
+  {
+   "id": "pipes-lead-to-the-tank",
+   "job": [
+    "cause",
+    "meaning"
+   ],
+   "world": [
+    "account-blue"
+   ],
+   "sec": [
+    7.5,
+    8
+   ],
+   "scene": "dry-tap/s03",
+   "seen": "r11 9.2-17",
+   "shows": "upright: three round windows on pipes, camera rushes up the pipes to a glass tank whose level falls; swimming letters become the name, red arrow falls",
+   "beats": "windows .05 apart, rush 1.4-3.4, letters 6.07, name 6.45",
+   "swap": "bank account, battery, attention, forest"
+  },
+  {
+   "id": "level-sinks-with-its-plate",
+   "job": [
+    "number",
+    "loss"
+   ],
+   "world": [
+    "ground-cut"
+   ],
+   "sec": [
+    4.5,
+    5
+   ],
+   "scene": "dry-tap/s04",
+   "seen": "r11 17-21.5",
+   "shows": "upright: cut through the ground, water between stones sinks and carries its own plate down",
+   "beats": "plate .1, sinks 65 px a second",
+   "swap": "oil, savings, birth rate"
+  },
+  {
+   "id": "blast-then-up-to-the-sky",
+   "job": [
+    "loss",
+    "joke",
+    "turn"
+   ],
+   "world": [
+    "lake-day"
+   ],
+   "sec": [
+    3.9,
+    4.5
+   ],
+   "scene": "dry-tap/s05",
+   "seen": "r11 36.3-40.2",
+   "shows": "upright: white frame, round clouds of a blast swell, camera goes straight up to a sad sun and two worried clouds with a speech sign",
+   "beats": "flash .07, up 1.4-2.1, sign 2.8",
+   "swap": "crash of a market, a quarrel, a failed launch"
+  },
+  {
+   "id": "one-day-on-the-meter",
+   "job": [
+    "number",
+    "mechanism",
+    "hope"
+   ],
+   "world": [
+    "ground-cut"
+   ],
+   "sec": [
+    5,
+    5.5
+   ],
+   "scene": "dry-tap/s06",
+   "seen": "r11 40.2-45.2",
+   "shows": "upright: pump with a meter in front of cut ground, sun crosses the sky, digits run, water below sinks, small animal pulls the lever",
+   "beats": "sun even, digits 1-3.4 then stand",
+   "swap": "electricity of a house, steps of a person, emails"
+  },
+  {
+   "id": "ring-camera-on-the-line",
+   "job": [
+    "mechanism",
+    "hope"
+   ],
+   "world": [
+    "account-blue"
+   ],
+   "sec": [
+    4.7,
+    5.5
+   ],
+   "scene": "dry-tap/s07",
+   "seen": "r11 45.2-49.9",
+   "shows": "upright: camera rides on a line from one small place to the next, then falls back: it is a ring",
+   "beats": "places .42 .9 1.75 2.15, ring closes 2.6",
+   "swap": "circulation, seasons, recycling, money"
+  },
+  {
+   "id": "globe-fills-light-bursts",
+   "job": [
+    "hope",
+    "number",
+    "end"
+   ],
+   "world": [
+    "tap-night"
+   ],
+   "sec": [
+    5,
+    6
+   ],
+   "scene": "dry-tap/s08",
+   "seen": "r11 49.9-55.6",
+   "shows": "upright: dry globe, seas rise again, light shoots out behind, small plate",
+   "beats": "level .7-2.5, light 2.6-3.7, plate 3.4",
+   "swap": "forest map, health bar, peace"
   }
  ]
 }

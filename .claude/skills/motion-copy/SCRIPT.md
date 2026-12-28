@@ -97,3 +97,19 @@ Order for 60-75 s (208 words): question 2.5 s · how it works 14 s in four pictu
 - One person is in half of all pictures; things explain, the person feels.
 - No number is spoken. Steps on a chart have names, not figures.
 - Loop: the last frame is the first frame; the last sentence must lead back into the question.
+
+### Three more ways to build a short (R9 73.6 s, R10 70.2 s, R11 78.2 s)
+| way | order | for |
+|---|---|---|
+| **steps** (R9) | astonishing sentence 4 s · name it 6 s · step 1/3, 2/3, 3/3, 22 s · it was in vain, next round 8 s · who feels it 9 s · why 6 s · the rare worst case 6 s · help 4 s · everybody, then the first person 7 s | a process: body, factory, law |
+| **absurd wish** (R10) | wish 6 s · what it would have to replace 9 s · three repairs, each a true mechanism, 28 s · the bill 8 s · somebody in nature really does it 8 s · all repairs worn at once 11 s | "what if we never had to ..." |
+| **one comparison** (R11) | sign 2 s · need against supply 5 s · the comparison and its name 10 s · proof and cases 19 s · worst, then "not hopeless" 4 s · three repairs 15 s · price and gain 9 s · if we do nothing 9 s · the start, repaired 5 s | slow big dangers |
+| | R8 | R9 | R10 | R11 |
+|---|---|---|---|---|
+| words a second with pauses / speaking | 2.9 / 3.2 | 2.7 / 3.1 | 3.2 / 3.6 | 2.7 / 3.1 |
+| words a sentence | 13 | 18 | 15 | 13 |
+| middle pause, longest | .45 .64 | .42 .54 | .38 .64 | .42 .78 |
+| shots, seconds | 25, 71 | 25, 74 | 22, 70 | 23, 78 |
+
+In all four: the claim is a title on frame 0 · 200-225 words · 22-25 shots · hope or a joke in the last third · the end shows the start again or everything at once · the hardest fact gets the smallest figure or the stillest picture.
+Tables: `library/scripts/r8.md` to `r11.md`.

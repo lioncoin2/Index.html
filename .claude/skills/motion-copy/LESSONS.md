@@ -33,6 +33,14 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md`; change them there. R
 20. Test pictures must have the full size of the film. Ours were made at half size and lost points for a softness that the film does not have.
 21. The same shelf of small things in four scenes was named by every judge. One motif per scene, and never the same twice.
 
+## awake
+1. A cut-open head is drawn like a manual: nine flat full colours (cyan, blue, yellow, pink, violet, red), one dark rim round the whole, empty bright field. No shading.
+2. The same event in two sizes explains itself: drops on a small brain, then the flood between the cells. The camera goes in, the colour cyan stays.
+3. A flood is round edges, not a wave: circles of 46-96 px along an uneven border, some holes, 1.6 s through the picture. Spread them by a rule (golden share), pure chance leaves stripes.
+4. Star cells have short thick arms with round ends; long narrow arms become flowers.
+5. Cables: slack bows that swing 24 px and arrive .06 s apart from all sides; the plug turns to its hole.
+6. Big calm face: only eyes and mouth move while the open forehead works. The more happens inside, the less the face may do.
+
 ## board
 1. Inside of a head = one body cut in two halves that run to the edges in .4 s, the words stand between them. Violet woven light above and below, black band in the middle: the viewer knows "this is only thought" without a sound.
 2. A crowd gets human through NAMES: they float loose .7 s, then jump into rows one by one (arrivals spread over 1 s, in no order), the name is typed only after landing.
@@ -50,6 +58,15 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md`; change them there. R
 4. A dark shot has one lit island round the smallest figure; the figure is at least 40 px high.
 5. At a fast camera move, everything hangs on the world, not on the screen: take the last keys away before the move begins.
 6. A window that opens on the next place needs a head start of .7 s, because it grows slowly at first.
+
+## dry-tap
+1. One comparison carries 80 s if every later picture has a place in it: paid in, taken out, what is left. Name it only after it was seen.
+2. Weather acts: cross = inner ends of the brows low, worried = inner ends high; the mouth may stay a short line. Three persons without a body comment the story.
+3. A number sinks or rises WITH its thing: plate on the water, digits on the pump. Never beside it.
+4. Camera along a line (pipes, ring): first ride on it, then fall back and show what it was.
+5. The worst picture and the joke lie one camera move apart; straight up, .7 s, no cut.
+6. "Nearly still" pictures need moving light: rays turning at 2 degrees a second gave a fifth of the movement; they must turn 30 a second and breathe.
+7. Small things on a ring need as much detail as big ones (windows, edges, water), because the camera has been near them before.
 
 ## escape
 1. Look first at pairs (left studied, right ours) of 10-20 moments, repair everything seen in one go, then measure; two rounds of pictures and one of numbers were enough.
@@ -88,6 +105,16 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md`; change them there. R
 7. A mirrored limb needs its side mirrored too: the left arms were sheared and their suckers swam beside them, seen only by the second stranger. Count the limbs in three moments.
 8. Repairs can make a thing worse (octopus 7, then 6.5): after a repair the exam is taken again, never assumed.
 9. A small habit of drawing teaches a lie: bubbles for everything under water. Ask of each moving part what it is made of.
+
+## month
+1. A process of the body holds 30 s when it is counted: sign with 1/3, 2/3, 3/3 at the same place, one bar for each force. Without the sign the same pictures look like repetition.
+2. An organ stays interesting through SIZE, not through details: whole, line inside, lens, very near, far, lens again; new size every 3 s, same six colours.
+3. Curled vessels must be closed double loops, 30 px wide, thick line. Open waves of the same length read as cracks.
+4. A light held in the hands needs its hands in front of it and rays that turn both ways; when the camera goes back the light must grow against the body (1.65 times), or it dies.
+5. A gradient on a full picture runs from top to bottom, nearly never from the side; ours ran sideways at first and the place looked like paper.
+6. Patterns: few large things on an even grid with a small shift. Pure chance makes heaps and holes that the eye reads as a mistake.
+7. A person on or behind a thing: the whole head stays free. Our cloud hid half the face and the scene lost its feeling.
+8. Loss told as the end of a game round (golden sign, "round 2 of about 400") is light and true at once.
 
 ## prize
 1. The same table twice is the proof: first the honest list, then the same rows with a burning boat on top. Second time the rows are already half in at the cut, nobody has to read them again.

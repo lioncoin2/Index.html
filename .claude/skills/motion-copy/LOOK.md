@@ -51,3 +51,9 @@ Box, straight corners, 1 px lighter border, white bold round-ish type, 1-3 words
 - Middle light 35, richness of colour 53, the highest of all films; half of the seconds dark. Ten worlds in 71 s: each shot its own full-screen colour.
 - A landscape scene does not become upright by cutting its sides. What was beside each other goes above each other (signs over the person, words over and under the hole).
 - People are one body in five flat colours without a rim: far arm and leg one tone darker, limbs bend like hoses, head a sixth of the body.
+- R9-R11 (`library/look/r9.json` ...): light 48, 47, 40; richness 64, 47, 47. Each film: 8 worlds, the darkest right before hope.
+- **Two title forms:** R9 ink red on three rims (white, pink, deep pink), lines tilted 1-3 degrees; R11 white on one wide violet rim, last word twice as big.
+- **Names:** R9 rectangles tilted 1-2 degrees, R10 and R11 round pills; one form per film, never both.
+- **Section through a body or ground:** full flat colours, one dark outer rim, nothing shaded. **Ground:** thin bright strip of day on top, all the rest dark red.
+- **Persons without a body:** sun, clouds, frog, eggs with an eye: two whites, two pupils, brows, short mouth. That is enough for cross, asleep, worried, crying.
+- Persons keep one combination through the film: hair, top, trousers, shoes; in a dark world the same person is painted in three tones of violet.

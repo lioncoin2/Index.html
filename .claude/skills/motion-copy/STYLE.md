@@ -9,6 +9,9 @@ Everything learned lies in many files. This page is the way through them: how on
 | something that happened, a case, a mystery | report | R6 | black, few burning colours, one vocabulary of 3-4 things |
 | a place, the inside of something, a scale, a day | journey | R7 | every stop its own full-screen colour, white as the climax |
 | one question for the phone, up to 90 s | short | R8 | upright 9:16, 10 worlds in 71 s, one person, last frame = first frame |
+| a process for the phone | short, steps | R9 | upright, sign 1/3 2/3 3/3, one organ in six sizes, then the person |
+| "what if we never had to" for the phone | short, absurd wish | R10 | upright, three repairs drawn like a manual, end is a joke |
+| a slow big danger for the phone | short, one comparison | R11 | upright, in / out / rest, weather comments, start returns repaired |
 Write the form into `NOTES.md`. It decides speed, music level and share of light (`SCRIPT.md`, `SOUND.md`, `LOOK.md`). Two forms in one film only if one is a short stop inside the other.
 
 ## From a sentence to a scene: seven decisions, in this order
