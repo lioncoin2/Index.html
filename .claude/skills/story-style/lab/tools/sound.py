@@ -107,6 +107,20 @@ def bed(dur=24., bpm=75, key=0, tune=1., pulse=1., beat=.003):  # beat: detuning
     x[:n] += x[n:2 * n]; return x[:n]
 
 
+CHORDS = [(55.0, (0, 3, 7)), (65.41, (0, 4, 7)), (43.65, (0, 4, 7)), (41.2, (0, 4, 7)), (55.0, (0, 3, 7)), (73.42, (0, 3, 7)), (43.65, (0, 4, 7)), (73.42, (0, 3, 7)), (41.2, (0, 4, 7)), (41.2, (0, 4, 10))]  # the same as in bed()
+def fill(y, F, key=0, dur=24.):  # F: from holes.py, how loud three layers are at least, dB against the whole film, every half second. Where the film is weaker, a soft held chord of the bed comes up
+    n = len(y); f = np.fft.rfftfreq(n, 1 / SR); X = np.fft.rfft(y); t = tt(dur)[:n]; k = 2 ** (key / 12); rms = np.sqrt((y ** 2).mean()); h = n // 48; T = (np.arange(-1, 49) + .5) * .5
+    for (lo, hi), G in zip(((30, 100), (300, 1000), (1000, 2400)), F):
+        now = np.sqrt((np.fft.irfft(X * ((f >= lo) & (f < hi)), n)[:h * 48].reshape(48, h) ** 2).mean(1)); want = rms * 10 ** (np.array(G) / 20); a = np.sqrt(np.maximum(want ** 2 - now ** 2, 0)) * (now < want * .8); a = np.interp(t, T, np.concatenate([a[-1:], a, a[:1]])); v = np.zeros(n)
+        for i, (r, tri) in enumerate(CHORDS):
+            w = sum(np.clip((t + s - i * 2.4) / .3 + .5, 0, 1) * np.clip(((i + 1) * 2.4 - t - s) / .3 + .5, 0, 1) for s in ((0, dur) if i == 0 else (-dur, 0) if i == 9 else (0,))); s0 = np.nonzero(w > 0)[0]
+            if not len(s0): continue
+            notes = [min((r * k * m for m in (1, 1.5, 2)), key=lambda q: abs(q - 80))] if lo == 30 else [q for q in (r * k * 2 ** (s / 12 + o) for s in tri for o in range(7)) if lo * 1.1 < q < min(hi * .8, 1700)][:5]
+            v[s0] += w[s0] * sum(np.sin(2 * np.pi * q * (1 + d) * t[s0] + j * 2.1) * (1 if lo == 30 else 1 + .3 * np.sin(2 * np.pi * (.4 + .13 * j) * t[s0] + j)) for j, q in enumerate(notes) for d in ((0,) if lo == 30 else (-.0012, .0012))) / np.sqrt(max(1, len(notes)) * (1 if lo == 30 else 2) / 2)
+        y = y + a * v
+    return y
+
+
 def lufs(p):
     e = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', p, '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr
     s = e[e.rindex('Summary'):]; return float(s.split('I:')[1].split()[0]), float(s.split('Peak:')[1].split()[0])
@@ -172,6 +186,7 @@ def build(c):
     if rd: y = y * 10 ** (np.interp(t, np.arange(len(rd)) + .5, rd) / 20)
     if 'fine' in c:  # step: .075 = stairs, .001 = one smooth line. From fine.py: dB for four layers in every fifth of a second, so that swells and stops happen when they do in the reference
         F = np.array(c['fine']); T = ((np.arange(-1, len(F) + 1) + .5) * .2)[:, None] + np.array([-c.get('step', .075), c.get('step', .075)]); T = T.ravel(); y = sum(p * 10 ** (np.interp(t, T, np.repeat(np.concatenate([F[-1:, j], F[:, j], F[:1, j]]), 2)) / 20) for j, p in enumerate(split(y)))
+    if 'fill' in c: y = fill(y, c['fill'], c.get('key', 0), dur)
     return wide(y, c.get('width', -3.))
 
 

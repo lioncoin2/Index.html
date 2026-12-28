@@ -13,6 +13,11 @@ export const keys = (t, ...kv) => { // keys(t, t0,v0, t1,v1, ...) smooth between
   for (let i = 2; i < kv.length; i += 2) if (t <= kv[i]) return lerp(kv[i - 1], kv[i + 1], ss(kv[i - 2], kv[i], t));
   return kv[kv.length - 1];
 };
+export const glide = (t, ...kv) => { // like keys, but the speed never stops at a middle key: for every camera (monotone cubic, no overshoot)
+  const n = kv.length / 2, X = i => kv[2 * i], Y = i => kv[2 * i + 1], h = i => X(i + 1) - X(i), d = i => (Y(i + 1) - Y(i)) / h(i); if (t <= X(0)) return Y(0); if (t >= X(n - 1)) return Y(n - 1);
+  const m = i => { if (n < 3) return d(0); if (i === 0 || i === n - 1) { const a = i ? n - 2 : 0, b = i ? n - 3 : 1, s = ((2 * h(a) + h(b)) * d(a) - h(a) * d(b)) / (h(a) + h(b)); return s * d(a) <= 0 ? 0 : Math.abs(s) > 3 * Math.abs(d(a)) ? 3 * d(a) : s; } const a = d(i - 1), b = d(i); if (a * b <= 0) return 0; const p = 2 * h(i) + h(i - 1), q = h(i) + 2 * h(i - 1); return (p + q) / (p / a + q / b); };
+  let i = 0; while (t > X(i + 1)) i++; const H = h(i), s = (t - X(i)) / H, s2 = s * s, s3 = s2 * s; return (2 * s3 - 3 * s2 + 1) * Y(i) + (s3 - 2 * s2 + s) * H * m(i) + (3 * s2 - 2 * s3) * Y(i + 1) + (s3 - s2) * H * m(i + 1);
+};
 export const rng = s => () => { s |= 0; s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
 export const V = (x, y, z = 0) => new T.Vector3(x, y, z);
 export const P = (px, py, z = 0) => V((px - 360) / 100, (318 - py) / 100, z);

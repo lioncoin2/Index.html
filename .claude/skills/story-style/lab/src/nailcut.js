@@ -1,6 +1,6 @@
 // the big toe cut open ACROSS, seen from the front: the only cut that shows where the corner of the nail lies (in the side skin or free above it).
 // Everything is polar round the centre of the nail arch: a = degrees from straight up, positive to the left; r = radius.
-import { T, V, C, rng, lerp, ss, lin, clamp, keys, outC, bg, lights, cam, mat, mesh, tube, noise, fbm, once, germs, sd, smin, sculpt, skinMat, Crowd, tissueMap, tissueBump } from './kit.js';
+import { T, V, C, rng, lerp, ss, lin, clamp, keys, glide, outC, bg, lights, cam, mat, mesh, tube, noise, fbm, once, germs, sd, smin, sculpt, skinMat, Crowd, tissueMap, tissueBump } from './kit.js';
 import { Foot, Nail, nailMat, NX } from './foot.js';
 import { March, stream } from './parts.js';
 export const K = 1.45, SF = 8.5, STAB = 8.95, YF = .638, ZE = 1.34, AE = [-1.95, -.02]; // K: size, SF: foot unit -> this view, ZE and AE: last zoom and centre, taken over by the outside view
@@ -55,7 +55,7 @@ export function inside(side, { front, warp } = {}) {
   const RB = bad ? new Crowd(new T.SphereGeometry(.085, 20, 16), mat({ color: 0xb80f18, roughness: .18, clearcoat: .8 }), 5, scene) : null, rb = Array.from({ length: 5 }, () => ({ s: .5 + .7 * R(), w: R(), z: .12 + .2 * R() }));
   const DU = new Crowd(new T.SphereGeometry(.024, 12, 10), mat({ color: 0xd9b79c, roughness: .6 }), 24, scene), dq = Array.from({ length: 24 }, () => ({ x: (R() - .5) * 9, y: R() * 3.4, z: -2.5 + R() * 2.5, s: .6 + R() * .8, w: .5 + R() * .6, v: .5 + R(), ph: R() * 6 }));
   return { scene, camera, update(t) { CP.update(t); const hit = t >= STAB, after = Math.max(0, t - STAB - .1), quake = bad && hit ? Math.exp(-after * 7) * Math.sin((t - STAB) * 34) : 0, beat = 1 + .04 * Math.sin(t * 7.854);
-    camera.aim(keys(t, 2.7, .86 / CS, 3.4, .87, 8.6, 1.08, 9.5, 1.12, 11.6, 1.32, 16.6, ZE), [keys(t, 2.7, 0, 3.4, -.06, 8.6, -1.05, 11.4, -1.9, 16.6, AE[0]) - .08 * quake, keys(t, 2.7, -.75, 3.4, -.74, 8.6, -.3, 11.4, -.02, 16.6, AE[1]) - .05 * quake, 0], keys(t, 2.7, 9, 3.6, 16, 9, 17, 16.6, 14), lerp(6, -8, (t - 2.7) / 13.9));
+    camera.aim(glide(t, 2.7, .86 / CS, 3.4, .87, 8.6, 1.08, 9.5, 1.12, 11.6, 1.32, 16.6, ZE), [glide(t, 2.7, 0, 3.4, -.06, 8.6, -1.05, 11.4, -1.9, 16.6, AE[0]) - .08 * quake, glide(t, 2.7, -.75, 3.4, -.74, 8.6, -.3, 11.4, -.02, 16.6, AE[1]) - .05 * quake, 0], glide(t, 2.7, 9, 3.6, 16, 9, 17, 16.6, 14), lerp(6, -8, (t - 2.7) / 13.9));
     const e = tipA(t), eS = tipA(STAB - .01), ac = 42.5, wall = hit ? lerp(eS + .3, ac, outC(lin(STAB + .03, STAB + .2, t))) : Math.max(e + .3, 41.5), push = bad ? ss(5.0, 8.5, t) : 0, h = bad ? .15 + .85 * (.8 * ss(3.0, 7.4, t) + .2 * push) + .16 * quake : 0, sw = bad ? lerp(lin(9.6, 16.6, t), ss(9.6, 16.6, t), .5) * beat : 0, hurt = bad ? .4 * ss(4.4, 8.4, t) + .7 * ss(STAB, 12.5, t) : 0;
     const knock = bad ? 0 : gq.reduce((m, q, i) => { if (i < 8) return m; const v = t - q.t - 1.7 / q.sp; return m + [0, .53, 1.05].reduce((k, a, j) => k + (1 - .3 * j) * G(v, a, .07), 0); }, 0), give = .05 * Math.min(1.4, knock);
     // bad: the flesh rises in front of the short nail like a wall; the point presses a dent, goes in, and the swollen side closes over it
