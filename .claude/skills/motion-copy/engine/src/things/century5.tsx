@@ -119,7 +119,7 @@ export const century5:any={
    {lit>0&&<Halo id={id+'h2'} t={t} x={PX} y={PY} r={360} c="#ffb45c" o={.75*lit}/>}
    <g transform={`translate(${f1(PX+hx)},${f1(PY+hy)}) ${body}`}>
     {un>=1&&clear}
-    {un<1&&<g><clipPath id={id+'dk'}><path d={still}/></clipPath>{un>0&&clear}<g clipPath={sl(id+'dk')}><path d={uni(HERO,7)} fill="#8c2ca0"/><path d={uni(HERO,2,.012,.02)} fill="#16022a"/><path d={HERO.slice(1).map(([x,y,r0])=>`M${f1(x-r0*.02)},${f1(y-r0*.76)}A${f1(r0*.76)},${f1(r0*.76)} 0 0 1 ${f1(x+r0*.74)},${f1(y-r0*.16)}`).join('')} {...RD} stroke="#3c0a58" strokeWidth={13}/></g>
+    {un<1&&<g><clipPath id={id+'dk'}><path d={still}/></clipPath>{un>0&&clear}<g clipPath={sl(id+'dk')}><path d={uni(HERO,7)} fill="#64208a"/><path d={uni(HERO,2,.012,.02)} fill="#16022a"/><path d={HERO.slice(1).map(([x,y,r0])=>`M${f1(x-r0*.02)},${f1(y-r0*.76)}A${f1(r0*.76)},${f1(r0*.76)} 0 0 1 ${f1(x+r0*.74)},${f1(y-r0*.16)}`).join('')} {...RD} stroke="#3c0a58" strokeWidth={13}/></g>
     </g>}
    </g>
    {/* fog: it lies round the thing until the lamp drives it away */}{un<1&&FOG.map(([dd,col,v],i)=>{const w=go(t,BE+.02+.05*i,.34);return <g key={i} opacity={1-w} transform={`translate(${f1(PX+14*S(t*.7+i*2)+v[0]*330*w)},${f1(PY+v[1]*220*w)})`}><path d={dd} fill={col}/></g>})}
