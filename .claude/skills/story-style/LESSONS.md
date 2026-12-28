@@ -547,3 +547,14 @@ Eighth version of `scratch`: 7.3 of 10 from an eighth judge. The marks 7, 7, 7.3
 | the break at 9.2 s is given away at 6.6 s | the groove was deep and dark after the first scrapes | shallow and pale until 9.2 s, then deep with a real burst of blood |
 | shadow of the pack before the pack | it came from high up and far away | shorter, lower way in |
 
+Ninth version of `scratch`: 7.4 of 10 from a ninth judge (story 8, sound 8, drawing 6.5). Tenth version, after laying the frames beside v5 and v2 again:
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| wooden, old hand | every joint, crease and tendon was modelled as its own strong form | the references use simple soft forms: one tube per finger, joints as slight swellings, creases a third as deep, no ridge of knuckles, the same skin colour as the limb it touches |
+| sore looks like a pearl in a socket | hole with a ball in it | as in v5: one big red swelling, an uneven dark crust on it, pus on the crust, a few small yellow spots round it, no hole; flat things follow the curve of the skin (`drape`) |
+| the last part before the cut stands still | all cells had arrived at 13.4 s | second group of cells closes in on the germs until 15.9 s, the swelling grows until the cut |
+| cloth in the cut is another cloth than outside | plain grey, stiff | same white towel with blue stripes, steep sides that touch the ice, thinner layer below |
+| tear seen too briefly, blood like beans | nail gone after .15 s, small drops | nail stays near the tear for half a second, fluid wells up at once, fewer and larger drops |
+| line like a seam where a fine patch meets a coarse skin | both surfaces lie in the same place | let the patch dip under the coarse skin at its rim, and let the coarse skin sink away only well inside the patch |
+

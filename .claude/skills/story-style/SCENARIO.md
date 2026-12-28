@@ -158,7 +158,7 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | place | `part` foot, hand, arm, head, back, leg (real shapes, CC0); `at` + `dir`: the skin point nearest to `at` seen from `dir`; `scale`; `rings` 4 (four times finer skin for fine marks) with `crop` 6.4 (throws away what lies farther than that); `camera` {**zoom**, **az**, **elev**, look} |
 | `bump` `dome` | x, y, w, **h** (dome: a full blister) |
 | `red` `paint` | x, y, r, **k**, color |
-| `blob` `drops` | x, y, r, **k** / n, t, color; blob also z, lump, opacity, soft (colour of the spots in it; its rim then thins out). A blob in a hole must be smaller than the hole, otherwise its walls cut it flat |
+| `blob` `drops` | x, y, r, **k** / n, t, color; blob also z, lump, seed, opacity, drape (1 = lies along the curve of the skin, for crusts), soft (colour of the spots in it; its rim then thins out). A blob in a hole must be smaller than the hole, otherwise its walls cut it flat |
 | `trickle` | wet trace that runs down over the skin: path [[x, y], ...], **k** 0 to 1, w, color, opacity, **fade** |
 | `plaster` | w, h, deg, t [on, off], **up**, **dx**, **dy** |
 | `scratch` | red lines that nails leave: lines [[x0, y0, x1, y1], ...], w, **k** 0 to 1 drawn, **fade** 1 to 0, raw (colour of the line), opacity: light scratches and deep ones are two acts; broken 1 = grazes with gaps |
