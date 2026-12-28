@@ -51,6 +51,9 @@ Test of the keeper (28 mixed pictures, blind, `rules.py measure_eyes`): it refus
 | M1 movement comes from a measured track or a row of `MOVES.md` | motion-director |
 | M0 people move by a recorded body (`library/bodymoves`), animals by measured gaits (`library/gaits.json`); the drawing is the second layer | motion-director |
 | M2 cause is seen, effect within .2 s | `film.py motion` and eyes |
+| M5 a planted foot, wheel or floor goes at the speed of the ground; if the ground stands, the body travels | `gait.tsx` numbers, frames in a row |
+| M6 no turn or place jumps between two frames without a cause; two moves of one thing never overlap by adding | `tools/jumps.py`, then the two frames |
+| M7 what falls keeps falling, what is thrown comes down, what burns gets faster; nothing stops in the air | frames in a row |
 | M3 as much is alive at once as in the studied films | `lively.py check` |
 | S1 script meets the numbers of its form | `script.py check` |
 | S2 first 5 seconds: danger, contradiction or a strange picture, no greeting | script-critic |

@@ -58,7 +58,7 @@ def find(W):
         own=' '.join([n,q['what'],q['words']]).lower(); see=' '.join(str(shots(f)[i].get('see',''))+' '+str(shots(f)[i].get('move','')) for f,i in q.get('from',[])).lower()
         p=sum(3*bool(re.search(r'\b'+re.escape(w),own))+(w in own)+(w in see) for w in W)*{'good':1.5,'weak':1,'new':1,'no':.3}[q['mark']]
         if p: R.append((p,line(n,q)))
-    print('PIECES'); [print(' ',t) for _,t in sorted(R,key=lambda x:-x[0])[:12]]
+    print('PIECES'); [print(' ',t) for _,t in sorted(R,key=lambda x:-x[0])[:18]]
     R=[]
     for p in sorted(glob.glob(H+'/library/shots/*.json')):
         f=os.path.basename(p)[:-5]
