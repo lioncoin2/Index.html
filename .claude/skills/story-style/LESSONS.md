@@ -344,5 +344,22 @@ The user: the toe is not a human foot, the film does not show how and why it hap
 | a tool hides the result it just made | tool and result were placed at the same height | open the result a little ahead of the tool, so that both are seen in the first picture |
 | big empty cheek or wall beside the subject | the subject alone was drawn | give the empty side one real thing that belongs there (sideburn, jaw shade), not more texture |
 | goose bumps, pores, grains look like noise | too many, too small, all the same | fewer and bigger (half the number, 1.4 times the size), and clear differences in size |
-| white blood cells look like snowballs | smooth sphere | flat facets, cool white, slightly different turns |
+| white blood cells look like snowballs | smooth sphere; flat facets came nearer, but read as cut glass | a fine ball with real dents of two sizes (about 9 percent of the radius), normals taken from the same formula, and blue-grey colour in the dents (`cells()` in `kit.js`) |
 | corrections by eye go round in circles | two whole sheets compared from memory | `lab/tools/cmpt.sh` puts both pictures of the same second side by side in full size, `lab/tools/region.py` gives the numbers of one box; change only what the numbers or the eye can name |
+
+## Round 15 (corrections after two new judges on round 14)
+Round-14 marks: sleep 7, nose hair 8, buying 8.5, white hair 8, pimple 7.5, shaving 7.5, shower 7.5, ear (own topic) 8. The marks do not rise by themselves when the maker finds the film better: shaving went down although it was improved.
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| the music sounds restless next to the family, although level and tone fit | plucked notes, a bass pulse every .4 s, a detuned pad that throbs, and stairs in the gain curve; twice as many onsets as the references | one held pad: `tune` 0, `pulse` 0, `beat` .0006, `step` .001, effects quieter (`fx` .35 to .5) and with a slow start (`swell` .08); then three rounds of `fine.py`. Check with `tools/onset.py`: 9 to 16 in the band 120-350 Hz, the references have 10 to 13. Never take over the chords of a reference |
+| a shape stays wrong after several rounds of colour work | its construction is wrong | read the outline in the reference in pixels, turn it into scene units and build the solid anew (nose of the pimple film) |
+| a cut edge (bone, shell, peel) looks like a tube | a raised round band | a flat ribbon with its own colours that takes the normals of the skin below it |
+| a hard seam on the skin | the shadow of a neighbour | switch the neighbour's shadow off first, then judge the shape |
+| a shadow that has to lie at an exact place looks striped | several transparent painted layers | an invisible flat copy of the object just in front of the wall, pressed along the direction of the light: it melts into the real shadows |
+| foam has line grain like cloth or paper | bump map and the shadow the surface throws on itself | paint a porous grain into the colour, weak bump, no shadow on itself; few large diagonal folds and a lip that hangs over |
+| chrome looks like grey plastic | a metal colour has nothing to reflect | a small drawn surroundings picture with light and dark bands |
+| a closed mouth looks open | the line ends inside the lips, the lower lip is a lens, and small caps show as ripples | the line is flat in the middle, falls at the ends and runs out past the corners (1.3 times the lip); lower lip a bar with a flat lower edge; 50 or more steps along the lip |
+| tree crowns look like cut paper | flat leaves, too many, light | thick lumps with flat faces, half the number, a crown with gaps where the sky shows |
+| a line pattern on cloth looks like corduroy | one direction only | two crossed waves and a third slanted one, about 4 percent of contrast; nearly nothing on white cloth in full light |
+| helpers do not know where they come from | cells came in at the edge of the picture | they leave the vessel in groups of four, one behind the other |

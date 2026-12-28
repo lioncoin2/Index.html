@@ -24,6 +24,7 @@ python3 tools/tone.py REF.mp4 OURS.mp4                   # sound: octave levels,
 python3 tools/fit.py REF.mp4 OUT/ID.mp4 cues/ID.json     # sound: finds the "eq" by itself; order: fit, level, fit, strikes
 python3 tools/level.py REF.mp4 OURS.mp4 cues/ID.json     # sound: rise and fall per second as in the reference (mix once without "level" first)
 python3 tools/strikes.py REF.mp4 OURS.mp4                # sound: how many sudden hits; the references have 1 to 10
+python3 tools/onset.py REF.mp4 OURS.mp4                 # sound: restlessness in three bands (on..), swing in dB, bass and treble share; compare the numbers, not the notes
 python3 tools/bands.py REF.mp4 OURS.mp4                  # sound: share per band and level
 python3 tools/pitch.py OURS.mp4 REF.mp4                 # sound: strongest tone in every fifth of a second; shows missing glides and held notes ("hold" in the cues)
 python3 tools/tiles.py OURS.mp4 cues/ID.json REF.mp4...  # sound: level of nine octaves in every second, written into the cues; repeat mix and tiles 3 times (replaces fit, level, bands)
