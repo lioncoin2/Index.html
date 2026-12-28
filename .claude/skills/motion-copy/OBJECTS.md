@@ -267,6 +267,23 @@ A red glow under soft smoke must lie BELOW the smoke in the list, else the rende
 
 **The same thing for another topic:** maze = any task; store = market, bloodstream, class room; islands = shops, hospitals, countries; critter = germ, coin, voter, cell; strata and cutball = earth, tooth, skin, onion, company; board = any choice.
 
+## Forces, animals, stars (`engine/src/things/nature.tsx`; own drawings, movement measured on open footage: `library/nature.json`, `example/nature`)
+Whole pictures unless a width is given. `pace` = times faster than the measured film.
+| kind | how it is built | how it lives | keys |
+|---|---|---|---|
+| **blast** | charges, thin dark jets of unequal height, stones, pale dust at the foot | fire .5 s, jets at once wide, dust after 3.5 film seconds | at pace color2 sky |
+| **lavafount** | crater, four layers red to yellow, 380 drops, three streams | wall swells each 2.7 s, drops in arcs that darken | at n sky |
+| **geyser** | coloured pool, steam balls of three tones, white jet inside | steam first, water at waterAt, leans with wind | at pace waterAt wind |
+| **flier** (w 380) | bird from the side, eight feathers in a fan, wing passes the viewer | bends, leaps, beats, sinks; `stay:1` on its place | flyAt beat pole color2 |
+| **meadow** | sky, heaped clouds, hills, near bushes; `planes` for front and back | clouds grow and drift | planes color sky |
+| **jelly** (w 200-420) | bell with ribs, red inside, eleven threads, five arms | pushes, jumps ahead, arms late | beat rise n color2 |
+| **school** | 110-150 small fish in depth, light runs through | all one way; `gap:[x,y,r]` a hole round a hunter | n vx gap gapV |
+| **liftoff** | rocket, tower, four-layer flame, clouds to both sides | burns, then climbs; sky turns gold | at pace color |
+| **sunstorm** | rim of a sun, loops of threads with running drops, bright feet | a strand is thrown out, hangs, pales | at again |
+| **twinholes** | two discs, two arms, slow outer rings | 49 degrees a second; `closer:[[t,share]]` | turn closer tilt |
+| **pulsar** (w 330) | white core, field threads, two beams | beam swings 10 degrees in .3 s | beat lean long |
+| **cupflame** (w 560) | bowl of light, rose above, blue below, dark drop in it | dies: shrinks, splits, one crescent | outAt outD |
+
 ## Upright whole pictures (`example/short`, x 360, y 640, w 720; learned from R8)
 | kind | what | lives by | say |
 |---|---|---|---|

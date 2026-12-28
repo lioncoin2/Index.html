@@ -30,6 +30,7 @@ First use on a machine: `tools/setup.sh` (then always `~/.cache/motion-copy/venv
    | `track_points.py` | parts that turn, bend or are partly hidden | about 0.5 s per frame |
    | `track_body.py` | a whole person, ten joints, on a one-coloured body or a person in several flat colours (`parts`, `--soft` for limbs without joints); you give a pose every .3-.4 s | about 15 s for 1 s of film |
    | `track_color.py` | parts that change their shape: brow, lid, mouth, bolt, flame, in flat drawings; found by colour in each frame, where trackers fail | 1 s for 1 s of film |
+   | `track_shape.py` | the outline of things that grow, burst, pulse or beat (blast, geyser, flame, jellyfish, wing); rise, peak and beat; also for open footage of real things | 1 s for 1 s of film |
    | `track_eye_pair.py` | a face with two bright pupils | instant |
    | `grid.py` | reading by eye where all fail | - |
    Low certainty or a fit error above 4 px is a wrong track, not a track.
@@ -60,3 +61,4 @@ Missing pictures show as named boxes and missing voice as planned timing, so the
 - A thing is tested in a real scene and measured before it gets its row in `OBJECTS.md`. The first `cloudgate` met 2 of 9 rows of `match.py` although it looked fine alone; it lacked the wind, the curls and the flat banks.
 - Leave shop and sponsor parts of a film out of all numbers and out of `seen`.
 - A living marble is drawn on a canvas inside the svg (`flow`); svg filters gave cut edges and ripples.
+- Most films are about things, not people (the user, 28 December 2026): look for measured movement of the THING first (`library/nature.json`, `MOVES.md` last chapter). Missing one? Open footage: images.nasa.gov (API without key), archive.org with a public domain licence (`licenseurl:*publicdomain*`), commons.wikimedia.org (refuses many downloads in a row: one file, then wait). Keep numbers, page, maker and licence; never the film.

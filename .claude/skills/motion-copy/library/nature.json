@@ -1,0 +1,992 @@
+{
+ "about": "Movement of things that are not people, measured on open footage with tools/track_shape.py and tracks of flow. Only numbers are kept, no picture. Lengths are shares of the picture height, times are seconds of the film as published.",
+ "measured": {
+  "blast": {
+   "kind": "blast",
+   "of": {
+    "page": "https://archive.org/details/CEP00091",
+    "title": "Big Underground Explosion 1",
+    "by": "U.S. Atomic Energy Commission",
+    "licence": "public domain"
+   },
+   "speed": "real time",
+   "sure": "outline checked by eye",
+   "curves": {
+    "h": [
+     [
+      0,
+      0
+     ],
+     [
+      0.17,
+      0.108
+     ],
+     [
+      1.13,
+      0.258
+     ],
+     [
+      2.1,
+      0.331
+     ],
+     [
+      3.1,
+      0.389
+     ],
+     [
+      4.1,
+      0.45
+     ],
+     [
+      5.07,
+      0.486
+     ],
+     [
+      6,
+      0.55
+     ]
+    ],
+    "w": [
+     [
+      0,
+      0.6
+     ],
+     [
+      0.07,
+      0.89
+     ],
+     [
+      1.1,
+      1.0
+     ],
+     [
+      3.1,
+      1.1
+     ],
+     [
+      5,
+      1.21
+     ],
+     [
+      6,
+      1.31
+     ]
+    ]
+   },
+   "rule": "width first (90% in .3 s), height slower and slower (half of it in the first sixth); pale dust climbs from the FOOT later, the top stands and sinks slowly"
+  },
+  "lavafount": {
+   "kind": "lavafount",
+   "of": {
+    "page": "https://archive.org/details/SF107",
+    "title": "Lava Fountain 1 (Standard 4:3)",
+    "by": "Art Carter",
+    "licence": "public domain"
+   },
+   "speed": "real time",
+   "sure": "the beat is weak (.21-.26), the size is good",
+   "numbers": {
+    "h": [
+     0.55,
+     0.66
+    ],
+    "w": [
+     0.76,
+     0.9
+    ],
+    "beatH": 2.7,
+    "beatW": 2.17,
+    "lean": 2.6,
+    "drops": 0.23
+   },
+   "rule": "a wall, wider than high, that never falls: it swells by 3-4% and its top swings; drops rise in the middle and fall at the rims"
+  },
+  "lavafall": {
+   "kind": null,
+   "of": {
+    "page": "https://archive.org/details/SF105",
+    "title": "Hot Lava Flows Into The Ocean (Standard 4:3)",
+    "by": "Art Carter",
+    "licence": "public domain"
+   },
+   "speed": "real time",
+   "sure": "flow in bands",
+   "numbers": {
+    "vTop": 0.14,
+    "vBottom": 0.83
+   },
+   "rule": "what falls gets faster all the way down (six times between the lip and the foot)"
+  },
+  "geyser": {
+   "kind": "geyser",
+   "of": {
+    "page": "https://archive.org/details/nps-video-yell-old-faithful-initial-eruption",
+    "title": "Old Faithful (initial eruption) (Yellowstone National Park, NPS video)",
+    "by": "NPS/Neal Herbert",
+    "licence": "public domain"
+   },
+   "speed": "real time",
+   "sure": "outline of steam against sky only partly right, height good; pulse .33",
+   "curves": {
+    "h": [
+     [
+      0,
+      0.05
+     ],
+     [
+      2.2,
+      0.239
+     ],
+     [
+      4.4,
+      0.428
+     ],
+     [
+      8.9,
+      0.472
+     ],
+     [
+      13.4,
+      0.606
+     ],
+     [
+      17.8,
+      0.717
+     ],
+     [
+      24.5,
+      0.767
+     ],
+     [
+      29,
+      0.797
+     ]
+    ]
+   },
+   "numbers": {
+    "waterAt": 15,
+    "pulse": 1.7
+   },
+   "rule": "steam first, the white jet inside only at half of the time; half height in the first eighth; the cloud leans with the wind"
+  },
+  "steam": {
+   "kind": null,
+   "of": {
+    "page": "https://archive.org/details/nps-video-yell-sawmill-geyser",
+    "title": "Sawmill Geyser (Yellowstone National Park, NPS video)",
+    "by": "NPS/Neal Herbert",
+    "licence": "public domain"
+   },
+   "speed": "real time",
+   "sure": "flow in bands",
+   "numbers": {
+    "v": [
+     0.012,
+     0.045
+    ]
+   },
+   "rule": "steam climbs very slowly beside the water: 1-5% of the picture height a second"
+  },
+  "birdTakeoff": {
+   "kind": "flier",
+   "of": {
+    "page": "https://archive.org/details/CEP512",
+    "title": "Big Bird Flies Away (Slow Motion) (Wide Screen 16:9)",
+    "by": "C. E. Price",
+    "licence": "public domain"
+   },
+   "speed": "slow motion, factor not given by the maker",
+   "sure": "outline checked by eye",
+   "curves": {
+    "xy": [
+     [
+      0,
+      0.435,
+      0.67
+     ],
+     [
+      0.5,
+      0.495,
+      0.57
+     ],
+     [
+      0.8,
+      0.576,
+      0.62
+     ],
+     [
+      1.1,
+      0.672,
+      0.51
+     ],
+     [
+      1.3,
+      0.75,
+      0.59
+     ],
+     [
+      1.63,
+      0.85,
+      0.6
+     ],
+     [
+      1.83,
+      0.94,
+      0.61
+     ],
+     [
+      2.03,
+      1.04,
+      0.69
+     ]
+    ]
+   },
+   "numbers": {
+    "beat": 0.7,
+    "crouch": 0.35
+   },
+   "rule": "bends forward, wings straight up .25-.3 s before the feet leave; the first beat is the leap; body rises while the wings go down and sinks while they rise; drops after the third beat"
+  },
+  "bushbird": {
+   "kind": "flier",
+   "of": {
+    "page": "https://archive.org/details/CEP436",
+    "title": "Bird Flies Off Bush - Slow Motion (Wide Screen 16:9)",
+    "by": "C. E. Price",
+    "licence": "public domain"
+   },
+   "speed": "slow motion, factor not given by the maker",
+   "sure": "good for the first .9 s only",
+   "numbers": {
+    "wingsUpBeforeFeet": 0.25
+   },
+   "rule": "looks, crouches, wings up, then the feet leave"
+  },
+  "jelly": {
+   "kind": "jelly",
+   "of": {
+    "page": "https://archive.org/details/noaa-oe-video-video-shorts-ex1907-d4-jelly",
+    "title": "Helmet Jelly - NOAA Ocean Exploration",
+    "by": "United States. National Oceanic and Atmospheric Administrati",
+    "licence": "public domain"
+   },
+   "speed": "real time",
+   "sure": ".59",
+   "numbers": {
+    "beat": [
+     1.3,
+     1.4
+    ],
+    "areaSwing": 0.1
+   },
+   "rule": "one push each 1.4 s, body sways with the same beat, arms trail"
+  },
+  "shark": {
+   "kind": null,
+   "of": {
+    "page": "https://archive.org/details/noaa-oe-video-video-shorts-ex2206-shark",
+    "title": "Bluntnose Sixgill Shark: August 25, 2022 - NOAA Ocean Exploration",
+    "by": "United States. National Oceanic and Atmospheric Administrati",
+    "licence": "public domain"
+   },
+   "speed": "real time",
+   "sure": "weak: the shots are too short for a whole beat",
+   "numbers": {
+    "beat": 2.5,
+    "lean": [
+     -23,
+     -14
+    ]
+   },
+   "rule": "a very big fish: one slow sweep of the tail in about 2.5 s, body hardly bends"
+  },
+  "school": {
+   "kind": "school",
+   "of": {
+    "page": "https://archive.org/details/noaa-oe-video-video-shorts-ex1907-squids",
+    "title": "Illex Squid School: November 17, 2019 - NOAA Ocean Exploration",
+    "by": "United States. National Oceanic and Atmospheric Administrati",
+    "licence": "public domain"
+   },
+   "speed": "real time",
+   "sure": "flow",
+   "numbers": {
+    "v": 0.098,
+    "v90": 0.218,
+    "spread": 0.035
+   },
+   "rule": "all one way, speeds differ up to twice, nobody turns alone"
+  },
+  "liftoff": {
+   "kind": "liftoff",
+   "of": {
+    "page": "https://images.nasa.gov/details/KSC-20221116--MH-FMX-01-0001-Artemis_1_slowmo_liftoff-3314595",
+    "title": "Artemis I Slow Motion Liftoff",
+    "by": "NASA KSC",
+    "licence": "public domain"
+   },
+   "speed": "slow motion, factor not given",
+   "sure": "outline of the light, good",
+   "curves": {
+    "flame": [
+     [
+      0,
+      0
+     ],
+     [
+      2.9,
+      0.114
+     ],
+     [
+      5.8,
+      0.169
+     ],
+     [
+      8.7,
+      0.25
+     ],
+     [
+      14.6,
+      0.26
+     ],
+     [
+      17.5,
+      0.33
+     ],
+     [
+      20.4,
+      0.41
+     ],
+     [
+      23.3,
+      0.56
+     ],
+     [
+      26.3,
+      0.7
+     ],
+     [
+      29.2,
+      0.8
+     ]
+    ],
+    "flameW": [
+     [
+      2.9,
+      0.11
+     ],
+     [
+      8.7,
+      0.24
+     ],
+     [
+      14.6,
+      0.29
+     ],
+     [
+      20.4,
+      0.36
+     ],
+     [
+      29,
+      0.44
+     ]
+    ]
+   },
+   "rule": "fire burns a third of the time before anything moves; then it climbs evenly and slowly; clouds roll to both sides, the light on everything grows with the flame"
+  },
+  "cupflame": {
+   "kind": "cupflame",
+   "of": {
+    "page": "https://images.nasa.gov/details/SoFIE-GEL",
+    "title": "SoFIE-GEL - flame appearing to spin itself into extinction",
+    "by": "NASA JSC",
+    "licence": "public domain"
+   },
+   "speed": "real time",
+   "sure": "outline checked by eye",
+   "curves": {
+    "h": [
+     [
+      0,
+      0.65
+     ],
+     [
+      2.5,
+      0.52
+     ],
+     [
+      6,
+      0.41
+     ],
+     [
+      13,
+      0.33
+     ],
+     [
+      20,
+      0.25
+     ],
+     [
+      27,
+      0.2
+     ]
+    ]
+   },
+   "numbers": {
+    "steady": 11.3,
+    "split": 20.7,
+    "out": 34
+   },
+   "rule": "without weight a flame is a bowl and stands still; rose goes first, blue last; shrinks fast then slowly, splits in two at two thirds, the last crescent sits on one side"
+  },
+  "plasmaRain": {
+   "kind": "sunstorm",
+   "of": {
+    "page": "https://images.nasa.gov/details/GSFC_20160624_IRIS_m12292_PlasmaRain",
+    "title": "Solar Highlights of 2016/2017: Plasma Rain",
+    "by": "NASA GSFC",
+    "licence": "public domain"
+   },
+   "speed": "sped up by the makers, factor not read",
+   "sure": "far edge good",
+   "curves": {
+    "far": [
+     [
+      0,
+      0.61
+     ],
+     [
+      1.7,
+      0.61
+     ],
+     [
+      1.83,
+      0.78
+     ],
+     [
+      2.2,
+      0.86
+     ]
+    ]
+   },
+   "rule": "loops at the rim swell for 1.7 s, then a strand is out within .4 s, hangs, and falls back as arcs"
+  },
+  "archEruption": {
+   "kind": "sunstorm",
+   "of": {
+    "page": "https://images.nasa.gov/details/GSFC_20150630_SDO_m11908_ArchingEruption",
+    "title": "Arching Eruption",
+    "by": "NASA GSFC",
+    "licence": "public domain"
+   },
+   "speed": "sped up by the makers, factor not read",
+   "sure": "flow",
+   "numbers": {
+    "peak": 0.072
+   },
+   "rule": "fastest in the middle of the eruption, slow before and after"
+  },
+  "twinholes": {
+   "kind": "twinholes",
+   "of": {
+    "page": "https://images.nasa.gov/details/GSFC_20181002_SMBH_m13043_Simulation",
+    "title": "New Simulation Sheds Light on Spiraling Supermassive Black Holes",
+    "by": "NASA GSFC",
+    "licence": "public domain"
+   },
+   "speed": "simulation",
+   "sure": ".9 over one half turn",
+   "numbers": {
+    "degPerSec": 49,
+    "half": 3.8
+   },
+   "rule": "even turning, one arm behind each, black gap in the middle"
+  },
+  "pulsar": {
+   "kind": "pulsar",
+   "of": {
+    "page": "https://images.nasa.gov/details/GSFC_20181010_FERMI_m13058_Pulsar4K",
+    "title": "Simulations Create New Insights Into Pulsars",
+    "by": "NASA GSFC",
+    "licence": "public domain"
+   },
+   "speed": "simulation",
+   "sure": ".97",
+   "numbers": {
+    "beat": 0.3,
+    "swing": 10
+   },
+   "rule": "the beams swing 10 degrees to each side in .3 s about the middle; only the beam moves fast"
+  },
+  "cover": {
+   "kind": null,
+   "of": {
+    "page": "https://images.nasa.gov/details/High%20Speed%20of%20FBC%20Deployment",
+    "title": "High Speed of FBC Deployment",
+    "by": "NASA GRC",
+    "licence": "public domain"
+   },
+   "speed": "133 times slowed (4000 frames a second played at 29.97)",
+   "sure": "outline only partly right",
+   "numbers": {
+    "realSeconds": 0.053
+   },
+   "rule": "a lid that is shot off: the lid leaves flat, the net behind it bulges, the straps whip last"
+  },
+  "cumulus": {
+   "kind": "meadow",
+   "of": {
+    "page": "https://archive.org/details/CEP386",
+    "title": "cumulus time-lapse",
+    "by": "C. E. Price",
+    "licence": "public domain"
+   },
+   "speed": "time-lapse",
+   "sure": "flow",
+   "numbers": {
+    "drift": 0.006,
+    "up": 0.01
+   },
+   "rule": "heaped clouds boil upward at the top and drift slower than they boil"
+  }
+ },
+ "openNotMeasured": [
+  {
+   "k": "octopus",
+   "page": "https://archive.org/details/noaa-oe-video-video-shorts-ex1907-dumbo1",
+   "title": "Dumbo Octopus - NOAA Ocean Exploration",
+   "by": "United States. National Oceanic and Atmospheric Administrati",
+   "licence": "public domain"
+  },
+  {
+   "k": "comb",
+   "page": "https://archive.org/details/noaa-oe-video-video-playlist-arctic-comb",
+   "title": "Comb Jelly - NOAA Ocean Exploration",
+   "by": "United States. National Oceanic and Atmospheric Administrati",
+   "licence": "public domain"
+  },
+  {
+   "k": "squid",
+   "page": "https://archive.org/details/noaa-oe-video-video-shorts-ex1502-squid-d2",
+   "title": "Squid Encounter - NOAA Ocean Exploration",
+   "by": "United States. National Oceanic and Atmospheric Administrati",
+   "licence": "public domain"
+  },
+  {
+   "k": "siphon",
+   "page": "https://archive.org/details/noaa-oe-video-video-shorts-ex1708-siphonophore",
+   "title": "Siphonophore - NOAA Ocean Exploration",
+   "by": "United States. National Oceanic and Atmospheric Administrati",
+   "licence": "public domain"
+  },
+  {
+   "k": "vent",
+   "page": "https://archive.org/details/noaa-oe-video-edu-themes-vents-and-volcanoes-media-video-multimedia-hydrothermal",
+   "title": "Hydrothermal Vent - NOAA Ocean Exploration",
+   "by": "United States. National Oceanic and Atmospheric Administrati",
+   "licence": "public domain"
+  },
+  {
+   "k": "bison",
+   "page": "https://archive.org/details/nps-video-yell-bison-along-the-lamar-river",
+   "title": "Bison along the Lamar River (Yellowstone National Park, NPS video)",
+   "by": "NPS/Neal Herbert",
+   "licence": "public domain"
+  },
+  {
+   "k": "bisonrun",
+   "page": "https://archive.org/details/nps-video-yell-bison-migrating",
+   "title": "Bison migrating (Yellowstone National Park, NPS video)",
+   "by": "NPS/Neal Herbert",
+   "licence": "public domain"
+  },
+  {
+   "k": "elk",
+   "page": "https://archive.org/details/nps-video-yell-elk-bugle-one",
+   "title": "Elk Bugle One (Yellowstone National Park, NPS video)",
+   "by": "NPS/Neal Herbert",
+   "licence": "public domain"
+  },
+  {
+   "k": "canyonclouds",
+   "page": "https://archive.org/details/nps-video-grca-clouds-sweeping-across-bright-angel-fault---time-lapse",
+   "title": "Clouds Sweeping Across Bright Angel Fault - Time-lapse (Grand Canyon National Park, NPS video)",
+   "by": "NPS Video: Blum, Wang and Well",
+   "licence": "public domain"
+  },
+  {
+   "k": "inversion",
+   "page": "https://archive.org/details/nps-video-grca-inversion-clouds-forming---time-lapse",
+   "title": "Inversion Clouds Forming - Time-lapse (Grand Canyon National Park, NPS video)",
+   "by": "NPS Video: M Quinn",
+   "licence": "public domain"
+  },
+  {
+   "k": "tank",
+   "page": "https://images.nasa.gov/details/MSFC_2020_XP_SLS_V_0130_PD002-Test-Case-TTF-4697%20LOX%20Tank%20Test-to-Failure%20color-1_06242020_timelapse",
+   "title": "Engineers Break SLS Rocket Propellant Tank On Purpose",
+   "by": "NASA MSFC",
+   "licence": "public domain"
+  },
+  {
+   "k": "ice",
+   "page": "https://images.nasa.gov/details/Rotor%20Test%20High%20Speed%20Video%20of%20Ice%20Shed",
+   "title": "Rotor Test High Speed Video of Ice Shed",
+   "by": "NASA GRC",
+   "licence": "public domain"
+  },
+  {
+   "k": "bubbles",
+   "page": "https://images.nasa.gov/details/art002m1200950026_SHARED_Returned_0025_Z9_019_Wiseman",
+   "title": "Fun with Water Bubbles",
+   "by": "NASA JSC",
+   "licence": "public domain"
+  },
+  {
+   "k": "saffire",
+   "page": "https://images.nasa.gov/details/GRC-2021-CN-00008",
+   "title": "Saffire-V Experiment January 2021",
+   "by": "NASA GRC",
+   "licence": "public domain"
+  },
+  {
+   "k": "storms",
+   "page": "https://images.nasa.gov/details/GSFC_20171113_Hurricanes_m12772_Aerosols",
+   "title": "2017 Hurricanes and Aerosols Simulation",
+   "by": "NASA GSFC",
+   "licence": "public domain"
+  },
+  {
+   "k": "rover",
+   "page": "https://images.nasa.gov/details/JPL-20201006-M2020f-0001-Twin%20Rover%20Gets%20to%20Work",
+   "title": "Twin of NASA’s Perseverance Mars Rover Now on the Move",
+   "by": "NASA JPL",
+   "licence": "public domain"
+  },
+  {
+   "k": "crash",
+   "page": "https://images.nasa.gov/details/LRC-2025-V-06242025-RVLT-Gantry-Drop-Test-With-Slate-V0002050",
+   "title": "NASA Drop Test Supports Safer Air Taxi Designs",
+   "by": "NASA LaRC",
+   "licence": "public domain"
+  }
+ ],
+ "commonsNotFetched": [
+  {
+   "title": "040 Eqi glacier calving filmed in slow motion (Greenland) Video by Giles Laurent.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:040_Eqi_glacier_calving_filmed_in_slow_motion_(Greenland)_Video_by_Giles_Laurent.webm",
+   "by": "Giles Laurent",
+   "licence": "CC BY-SA 4.0",
+   "sec": 38.3
+  },
+  {
+   "title": "A school of juvenile common bleak (Alburnus alburnus) swimming in shallow water of the Drina river.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:A_school_of_juvenile_common_bleak_(Alburnus_alburnus)_swimming_in_shallow_water_of_the_Drina_river.webm",
+   "by": "Liquid Art",
+   "licence": "CC BY-SA 4.0",
+   "sec": 21.0
+  },
+  {
+   "title": "Adder . Hen snake. Vipera berus video.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Adder_._Hen_snake._Vipera_berus_video.webm",
+   "by": "https://www.flickr.com/photos/gails_pictures/",
+   "licence": "CC BY 2.0",
+   "sec": 17.8
+  },
+  {
+   "title": "AfE-Tower Blasting Close-Up in 240-fps Slow-Motion.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:AfE-Tower_Blasting_Close-Up_in_240-fps_Slow-Motion.webm",
+   "by": "Winrich Tränkner",
+   "licence": "CC BY 2.0",
+   "sec": 63.6
+  },
+  {
+   "title": "Animation - FumeFX Spinning Fire HD 2014.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Animation_-_FumeFX_Spinning_Fire_HD_2014.webm",
+   "by": "Loki 3D",
+   "licence": "CC BY 3.0",
+   "sec": 6.7
+  },
+  {
+   "title": "April 22, 2025 — Kīlauea Episode 18 Lava Fountaining Video.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:April_22,_2025_%E2%80%94_K%C4%ABlauea_Episode_18_Lava_Fountaining_Video.webm",
+   "by": "USGS video by H. Winslow and M. Patrick",
+   "licence": "Public domain",
+   "sec": 56.4
+  },
+  {
+   "title": "Artemis II Liftoff Slow Motion (KSC-20260401-MH-FMX01-M19827).webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Artemis_II_Liftoff_Slow_Motion_(KSC-20260401-MH-FMX01-M19827).webm",
+   "by": "NASA Kennedy Space Center",
+   "licence": "Public domain",
+   "sec": 113.4
+  },
+  {
+   "title": "Breaking glass with sound.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Breaking_glass_with_sound.webm",
+   "by": "https://www.youtube.com/user/TrevorCox",
+   "licence": "CC BY 3.0",
+   "sec": 143.2
+  },
+  {
+   "title": "Cebrennus rechenbergi.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Cebrennus_rechenbergi.webm",
+   "by": "Sci-News.com,clip edited by Funke",
+   "licence": "CC BY 3.0",
+   "sec": 22.7
+  },
+  {
+   "title": "Crashing waves in the San Juan Islands (40007700135).webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Crashing_waves_in_the_San_Juan_Islands_(40007700135).webm",
+   "by": "BLM Oregon &amp; Washington",
+   "licence": "Public domain",
+   "sec": 65.2
+  },
+  {
+   "title": "Crystal jelly (Aequorea victoria).webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Crystal_jelly_(Aequorea_victoria).webm",
+   "by": "Jim G",
+   "licence": "CC BY 2.0",
+   "sec": 5.7
+  },
+  {
+   "title": "Demolition of Rugeley cooling towers - 2021-06-06.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Demolition_of_Rugeley_cooling_towers_-_2021-06-06.webm",
+   "by": "Voice of Clam",
+   "licence": "Public domain",
+   "sec": 105.6
+  },
+  {
+   "title": "Dragonfly in ultra slow motion.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Dragonfly_in_ultra_slow_motion.webm",
+   "by": "Joris Schaap",
+   "licence": "CC BY 3.0",
+   "sec": 22.2
+  },
+  {
+   "title": "Fire 1000 fps.ogv",
+   "page": "https://commons.wikimedia.org/wiki/File:Fire_1000_fps.ogv",
+   "by": "Mark Kilby",
+   "licence": "CC BY-SA 3.0",
+   "sec": 32.1
+  },
+  {
+   "title": "Fire burning.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Fire_burning.webm",
+   "by": "Gpkp",
+   "licence": "CC BY-SA 4.0",
+   "sec": 60.8
+  },
+  {
+   "title": "Flyingswallow.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Flyingswallow.webm",
+   "by": "Zachzr",
+   "licence": "CC BY-SA 4.0",
+   "sec": 31.7
+  },
+  {
+   "title": "Germination of two little plants.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Germination_of_two_little_plants.webm",
+   "by": "Quasipodo",
+   "licence": "CC BY-SA 3.0",
+   "sec": 11.5
+  },
+  {
+   "title": "Gigaset Smartphone Production III - Screwing the back of the Smart Phones.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Gigaset_Smartphone_Production_III_-_Screwing_the_back_of_the_Smart_Phones.webm",
+   "by": "Sound: Kathinka Engels, Photo/Video: Inke Pickhard",
+   "licence": "CC BY 3.0",
+   "sec": 49.7
+  },
+  {
+   "title": "Grill box fire 240fps.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Grill_box_fire_240fps.webm",
+   "by": "GolhaMedia",
+   "licence": "CC BY-SA 4.0",
+   "sec": 10.9
+  },
+  {
+   "title": "Hibiscus Blooming Time Lapse.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Hibiscus_Blooming_Time_Lapse.webm",
+   "by": "Mainakchatterjee.tech",
+   "licence": "CC BY-SA 4.0",
+   "sec": 29.1
+  },
+  {
+   "title": "Hurricane Satellite Animation Shows Hurricane Maria and Post-Tropical Storm Jose.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Hurricane_Satellite_Animation_Shows_Hurricane_Maria_and_Post-Tropical_Storm_Jose.webm",
+   "by": "NASA Video",
+   "licence": "Public domain",
+   "sec": 21.7
+  },
+  {
+   "title": "Ink drops in water.ogv",
+   "page": "https://commons.wikimedia.org/wiki/File:Ink_drops_in_water.ogv",
+   "by": "M0tty",
+   "licence": "CC BY-SA 4.0",
+   "sec": 130.6
+  },
+  {
+   "title": "Kaminfeuer.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Kaminfeuer.webm",
+   "by": "Larvis",
+   "licence": "CC BY-SA 4.0",
+   "sec": 11.0
+  },
+  {
+   "title": "Laysan albatross takes off (54765778696).webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Laysan_albatross_takes_off_(54765778696).webm",
+   "by": "USFWS Pacific",
+   "licence": "Public domain",
+   "sec": 23.0
+  },
+  {
+   "title": "Liftoff in UHD of SpaceX Falcon 9 on CRS-10 Mission.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Liftoff_in_UHD_of_SpaceX_Falcon_9_on_CRS-10_Mission.webm",
+   "by": "NASAKennedy",
+   "licence": "Public domain",
+   "sec": 35.0
+  },
+  {
+   "title": "LightningStrike240FPS.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:LightningStrike240FPS.webm",
+   "by": "GalaxyDoge72",
+   "licence": "CC BY-SA 4.0",
+   "sec": 11.3
+  },
+  {
+   "title": "Lightning in Slow Motion (Free to Use HD Stock Video Footage).webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Lightning_in_Slow_Motion_(Free_to_Use_HD_Stock_Video_Footage).webm",
+   "by": "Jeffrey Beach",
+   "licence": "CC BY 3.0",
+   "sec": 45.7
+  },
+  {
+   "title": "Lightning strikes in slow motion (240fps) in Muurame, Finland.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Lightning_strikes_in_slow_motion_(240fps)_in_Muurame,_Finland.webm",
+   "by": "MrNousia",
+   "licence": "CC BY 3.0",
+   "sec": 8.1
+  },
+  {
+   "title": "Lima Bean Time Lapse.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Lima_Bean_Time_Lapse.webm",
+   "by": "David Marvin",
+   "licence": "CC BY 3.0",
+   "sec": 119.0
+  },
+  {
+   "title": "Lion's mane jellyfish (Cyanea capillata).webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Lion%27s_mane_jellyfish_(Cyanea_capillata).webm",
+   "by": "Jim G",
+   "licence": "CC BY 2.0",
+   "sec": 8.5
+  },
+  {
+   "title": "Locomotive 53808 West Somerset Steam Railway.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Locomotive_53808_West_Somerset_Steam_Railway.webm",
+   "by": "UAV XTC",
+   "licence": "CC BY 3.0",
+   "sec": 13.0
+  },
+  {
+   "title": "Movie 1. Heart beating.ogv",
+   "page": "https://commons.wikimedia.org/wiki/File:Movie_1._Heart_beating.ogv",
+   "by": "National Institute of Genetics",
+   "licence": "CC BY 3.0",
+   "sec": 21.5
+  },
+  {
+   "title": "Muybridge race horse.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Muybridge_race_horse.webm",
+   "by": "Eadweard Muybridge",
+   "licence": "Public domain",
+   "sec": 22.6
+  },
+  {
+   "title": "Papilio xuthus flying x40 SlowMotion.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Papilio_xuthus_flying_x40_SlowMotion.webm",
+   "by": "Phonon.b",
+   "licence": "CC BY-SA 4.0",
+   "sec": 9.3
+  },
+  {
+   "title": "Philippines Landslide.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Philippines_Landslide.webm",
+   "by": "VOA News",
+   "licence": "Public domain",
+   "sec": 51.9
+  },
+  {
+   "title": "Red weaver ants transporting a dead gecko, in Laos (video).webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_weaver_ants_transporting_a_dead_gecko,_in_Laos_(video).webm",
+   "by": "Basile Morin",
+   "licence": "CC BY 4.0",
+   "sec": 145.7
+  },
+  {
+   "title": "Salamandra salamandra locomotion.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Salamandra_salamandra_locomotion.webm",
+   "by": "Miltos Gikas",
+   "licence": "CC BY 2.0",
+   "sec": 53.1
+  },
+  {
+   "title": "Slow Motion Giant AquaGlove Water Balloon Burst.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Slow_Motion_Giant_AquaGlove_Water_Balloon_Burst.webm",
+   "by": "https://www.youtube.com/user/i0i",
+   "licence": "CC BY 3.0",
+   "sec": 3.6
+  },
+  {
+   "title": "Slow motion of running greyhound.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Slow_motion_of_running_greyhound.webm",
+   "by": "Supreme Chungus",
+   "licence": "CC BY-SA 4.0",
+   "sec": 13.9
+  },
+  {
+   "title": "Smoke 1 --FREE FOOTAGE--.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Smoke_1_--FREE_FOOTAGE--.webm",
+   "by": "VFX FOOTAGE",
+   "licence": "CC BY 3.0",
+   "sec": 60
+  },
+  {
+   "title": "Strong waves from hurricane Erin at white crest beach, Wellfleet, MA august 22, 2025.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Strong_waves_from_hurricane_Erin_at_white_crest_beach,_Wellfleet,_MA_august_22,_2025.webm",
+   "by": "Magpieturtle",
+   "licence": "CC BY 4.0",
+   "sec": 16.9
+  },
+  {
+   "title": "Tornado Capivari 2025.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Tornado_Capivari_2025.webm",
+   "by": "A.O Mapping",
+   "licence": "CC BY 4.0",
+   "sec": 18.7
+  },
+  {
+   "title": "Ultra slow-motion video of glass tea cup smashed on concrete floor.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Ultra_slow-motion_video_of_glass_tea_cup_smashed_on_concrete_floor.webm",
+   "by": "Pittigrilli",
+   "licence": "CC BY-SA 4.0",
+   "sec": 40
+  },
+  {
+   "title": "Watch Movement.ogv",
+   "page": "https://commons.wikimedia.org/wiki/File:Watch_Movement.ogv",
+   "by": ".mw-parser-output .messagebox{margin:4px 0;width:a",
+   "licence": "CC BY-SA 3.0",
+   "sec": 14.7
+  },
+  {
+   "title": "Нейтрофил крови человека фагоцитирует бактерию.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B5%D0%B9%D1%82%D1%80%D0%BE%D1%84%D0%B8%D0%BB_%D0%BA%D1%80%D0%BE%D0%B2%D0%B8_%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA%D0%B0_%D1%84%D0%B0%D0%B3%D0%BE%D1%86%D0%B8%D1%82%D0%B8%D1%80%D1%83%D0%B5%D1%82_%D0%B1%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%8E.webm",
+   "by": "Andrei Savitsky",
+   "licence": "CC BY 4.0",
+   "sec": 57.8
+  }
+ ]
+}

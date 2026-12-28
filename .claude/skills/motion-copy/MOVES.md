@@ -291,3 +291,26 @@ Figures and pictures up to 500 px now do this in the engine when no `idle` is gi
 | holding still on purpose | 3 | 6 | 2.1 |
 
 Ours, measured the same way: `example/sun-journey` 4 things, field 46 = as alive as the films. `example/germ-secret` 2 things, field 5 = poorer than every studied film; its scenes g, e, d and b have a crowd or a map but hardly one thing with a way of its own and nothing that flows behind.
+
+## Things that are not people, from open footage (M; numbers, curves, makers and licences in `library/nature.json`; h = share of the picture height)
+Real footage teaches MOVEMENT only. How a thing is drawn comes from the studied films, never from the footage.
+| move | what was measured | build it so |
+|---|---|---|
+| ground blast | width 90% in .3 s; height .11 at .2 s, .26 at 1.1, .39 at 3.1, .49 at 5.1 | width at once, height slower and slower; thin dark jets of very different height; pale dust from the FOOT after 3.5 s, the top stands |
+| lava fountain | .55-.66 h high, .76-.90 wide; top swings each 2.7 s, width each 2.2 s, 3-4% only | a wall, not a point; drops rise in the middle, fall at the rims |
+| falling lava | .14 h/s at the lip, .83 at the foot | whatever falls gets six times faster on the way |
+| geyser | half height after 1/8 of the time; the white jet shows only at half of the time | steam first, water late, cloud leans with the wind |
+| steam alone | .012-.045 h/s | almost still beside the water |
+| bird leaves | bends .35 s, wings up .25-.3 s before the feet leave, beat .7 s (slow motion) | first beat = the leap; body UP while wings go DOWN; sinks after the third beat |
+| jellyfish | one push each 1.3-1.4 s, area 10% smaller | a third closing, two thirds opening; arms a third of a push late, tips last |
+| very big fish | one tail sweep about 2.5 s (weak) | big = slow |
+| school | .10 h/s in the middle, .22 the fastest, direction all the same | speeds differ up to twice, directions do not |
+| rocket | flame .11 h, then .26 for six seconds, then .8; nothing moves in the first third | light and fire long before movement; even, slow climb; clouds to both sides |
+| flame without weight | bowl .65 h, still; after the end 80% in 2.5 s, 63% in 6, 38% in 20, split in two at 2/3 | rose goes first, blue last, one crescent is left |
+| strand off the sun | rim swells 1.7 s, then out by .25 h in .4 s, hangs 1 s, sinks | long swelling, sudden throw, slow way back |
+| two black holes | 49 degrees a second, even | rings outside turn slower |
+| pulsar | beam 10 degrees each side in .3 s | only the beam is fast |
+| lid shot off (133 times slowed) | off in .05 s | lid flat, net bulges behind, straps whip last |
+| heaped clouds, time-lapse | drift .006 h/s, boil up .010 | they grow faster than they travel |
+
+Common to all of them: (1) the start is the fastest part, only fire that lifts something waits; (2) the outline is ready long before the inside; (3) what hangs on comes last, a third of a beat late; (4) big = slow; (5) nothing stands quite still, but the swing is only 3-10%.

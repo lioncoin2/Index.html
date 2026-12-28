@@ -18,6 +18,8 @@ Draw with the parts of `HAND.md` (`Lit`, `cam`, `Box3`, `Actor`, `Motif`): sharp
 `tools/imagine.py refs OUT "two words" 6 SOURCE`, one call at a time, two words at most (four words found nothing). wellcome = body and medicine, nasa = machines and space, inat = animals and plants by latin name, commons = everything, often too busy. Wanted: the whole from outside, the same thing cut open or from the side, the thing at work. A machine or an organ also needs one page that says what each part does and what flows where. LOOK at the sheet. Nothing fits: other words, other source, then ask the user for one picture.
 Take from the pictures knowledge (how many, where, in what order, which is thicker), never lines: no tracing, no copy of one photo. Keep pictures outside the skill, only their pages in `library/imagined.json`.
 
+**Movement too:** first `library/nature.json` and the last chapter of `MOVES.md`; missing there: one piece of open footage of the real thing (NASA, archive.org public domain), `tools/track_shape.py`, LOOK at its outline, keep curve + page + maker + licence + how much the film was slowed. The footage gives movement only, the way of drawing stays the house style.
+
 ## 2b. Compare (no picture)
 Write the idea as one sentence with a cause and a result ("the same loaf needs more and more notes"). Then three pictures of daily life that DO this. Take the one where: the movement itself is the idea; nothing else could be meant; a child knows the objects; it can go wrong or turn. Throw away the first one everybody uses if it only decorates (a balloon with the word on it, a question mark, a brain). Write down the two losers and why.
 

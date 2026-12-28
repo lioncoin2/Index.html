@@ -94,6 +94,15 @@ def events(sc):
         if l.get('kind')=='overheard' and l.get('ltr'): E+=[.36+sum(map(len,l.get('say',[])[:j]))/l.get('cps',22) for j in range(len(l.get('say',[]))+1)]
         if l.get('kind')=='cardlesson': E+=[c[0]+d for c in l.get('cardsAt',[[.5],[2.3],[6.0]]) for d in(0,.45,1.05)]+[l.get('rush',[3.9,5.9])[0]+x*.5 for x in range(5)]
         if l.get('kind')=='firsttalk': p=l.get('stepsAt',2.7); E+=[max(0,q[2]) for q in l.get('chat',[])]+[p,p+.75,p+1.07,p+1.39,p+1.75]
+        # forces of nature: their own measured moments (things/nature.tsx, library/nature.json)
+        if k=='blast': p=l.get('pace',2.4); E+=[l.get('at',.6)+x/p for x in(0,1.1,3.4,6,8.5)]
+        if k=='lavafount': E+=[l.get('at',0),l.get('at',0)+.7,l.get('at',0)+1.4,l.get('at',0)+2.9]
+        if k=='geyser': p=l.get('pace',4); E+=[l.get('at',.5),l.get('at',.5)+4.4/p,l.get('at',.5)+11/p,l.get('waterAt',l.get('at',.5)+17/p)]
+        if k=='flier': E+=[l.get('flyAt',1)-.5]+[l.get('flyAt',1)+l.get('beat',.7)*i for i in range(12)]
+        if k=='liftoff': p=l.get('pace',3.4); E+=[l.get('at',1)+x/p for x in(2,8,14,20,27)]
+        if k=='sunstorm': E+=[l.get('at',1.8)+x+l.get('again',4.2)*i for i in range(9) for x in(0,1.3)]
+        if k=='cupflame' and 'outAt' in l: E+=[l['outAt']+l.get('outD',6)*x for x in(0,.26,.55,.85)]
+        if k=='twinholes' and 'closer' in l: E+=[q[0] for q in l['closer']]
         if l.get('kind')=='kidney': E+=[v for v in(l.get('cutAt'),l.get('sickAt')) if v is not None]
         if l.get('kind')=='jetengine': E+=[max(0,l.get('fireAt',0))]+([l['boostAt']] if 'boostAt' in l else [])
         if l.get('kind')=='octopus': E+=[v for v in(l.get('changeAt'),) if v is not None]

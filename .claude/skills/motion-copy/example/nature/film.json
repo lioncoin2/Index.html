@@ -1,0 +1,572 @@
+{
+ "title": "nature",
+ "exam": true,
+ "start": 0,
+ "lines": [],
+ "pictures": {},
+ "rigs": {},
+ "w": 1920,
+ "h": 1080,
+ "lang": "en",
+ "scenes": [
+  {
+   "id": "n1",
+   "lines": [],
+   "sec": 5.2,
+   "world": "indigo",
+   "why": "the ground explodes: jets first, dust from the foot later",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "blast",
+     "id": "blast",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "at": 0.7
+    },
+    {
+     "type": "label",
+     "id": "nm",
+     "text": "GROUND BLAST",
+     "color": "#120636",
+     "ink": "#ffffff",
+     "size": 40,
+     "x": 640,
+     "y": 656,
+     "depth": 0,
+     "idle": 0,
+     "quiet": true,
+     "border": "#120636",
+     "in": {
+      "type": "pop",
+      "at": 0.3,
+      "d": 0.25
+     }
+    }
+   ],
+   "sound": [
+    {
+     "at": 0.7,
+     "kind": "boom",
+     "o": 1
+    }
+   ],
+   "after": 0
+  },
+  {
+   "id": "n2",
+   "lines": [],
+   "sec": 5,
+   "world": "ember",
+   "why": "fire that stands like a wall and swells",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "lavafount",
+     "id": "lavafount",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "at": 0.15
+    },
+    {
+     "type": "label",
+     "id": "nm",
+     "text": "LAVA FOUNTAIN",
+     "color": "#120636",
+     "ink": "#ffffff",
+     "size": 40,
+     "x": 640,
+     "y": 656,
+     "depth": 0,
+     "idle": 0,
+     "quiet": true,
+     "border": "#120636",
+     "in": {
+      "type": "pop",
+      "at": 0.3,
+      "d": 0.25
+     }
+    }
+   ],
+   "sound": [
+    {
+     "at": 0.2,
+     "kind": "sub",
+     "o": 0.9
+    }
+   ],
+   "after": 0
+  },
+  {
+   "id": "n3",
+   "lines": [],
+   "sec": 6.4,
+   "world": "deep",
+   "why": "steam first, water late",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "geyser",
+     "id": "geyser",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "at": 0.4
+    },
+    {
+     "type": "label",
+     "id": "nm",
+     "text": "GEYSER",
+     "color": "#0b3a6a",
+     "ink": "#ffffff",
+     "size": 40,
+     "x": 640,
+     "y": 656,
+     "depth": 0,
+     "idle": 0,
+     "quiet": true,
+     "border": "#0b3a6a",
+     "in": {
+      "type": "pop",
+      "at": 0.3,
+      "d": 0.25
+     }
+    }
+   ],
+   "sound": [
+    {
+     "at": 0.4,
+     "kind": "riser",
+     "o": 0.8
+    }
+   ],
+   "after": 0
+  },
+  {
+   "id": "n4",
+   "lines": [],
+   "sec": 5.4,
+   "world": "ember",
+   "why": "fire long before movement",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "liftoff",
+     "id": "liftoff",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "at": 0.5,
+     "pace": 5.6
+    },
+    {
+     "type": "label",
+     "id": "nm",
+     "text": "LIFTOFF",
+     "color": "#120636",
+     "ink": "#ffffff",
+     "size": 40,
+     "x": 640,
+     "y": 656,
+     "depth": 0,
+     "idle": 0,
+     "quiet": true,
+     "border": "#120636",
+     "in": {
+      "type": "pop",
+      "at": 0.3,
+      "d": 0.25
+     }
+    }
+   ],
+   "sound": [
+    {
+     "at": 0.6,
+     "kind": "sub",
+     "o": 1
+    }
+   ],
+   "after": 0
+  },
+  {
+   "id": "n5",
+   "lines": [],
+   "sec": 4.6,
+   "world": "paper",
+   "why": "it bends before it jumps, rises when the wings go down",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "meadow",
+     "id": "meadow",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "planes": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "type": "object",
+     "kind": "flier",
+     "id": "bird",
+     "pole": 1,
+     "x": 330,
+     "y": 440,
+     "w": 380,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "flyAt": 1.2
+    },
+    {
+     "type": "object",
+     "kind": "meadow",
+     "id": "near",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "planes": [
+      3
+     ]
+    },
+    {
+     "type": "label",
+     "id": "nm",
+     "text": "TAKE-OFF",
+     "color": "#120636",
+     "ink": "#ffffff",
+     "size": 40,
+     "x": 640,
+     "y": 656,
+     "depth": 0,
+     "idle": 0,
+     "quiet": true,
+     "border": "#120636",
+     "in": {
+      "type": "pop",
+      "at": 0.3,
+      "d": 0.25
+     }
+    }
+   ],
+   "sound": [
+    {
+     "at": 1.2,
+     "kind": "whoosh",
+     "o": 0.9
+    }
+   ],
+   "after": 0
+  },
+  {
+   "id": "n6",
+   "lines": [],
+   "sec": 5.2,
+   "world": "deep",
+   "why": "one push each 1.4 s, the arms follow",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "school",
+     "id": "school",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "gap": [
+      -100,
+      340,
+      150
+     ],
+     "gapV": 60,
+     "n": 110
+    },
+    {
+     "type": "object",
+     "kind": "jelly",
+     "id": "jelly",
+     "x": 470,
+     "y": 380,
+     "w": 420,
+     "idle": 0,
+     "depth": 0.4,
+     "quiet": true,
+     "rise": 46,
+     "color": "#7ac0ff"
+    },
+    {
+     "type": "object",
+     "kind": "jelly",
+     "id": "j2",
+     "x": 960,
+     "y": 300,
+     "w": 210,
+     "idle": 0,
+     "depth": 0.4,
+     "quiet": true,
+     "rise": 40,
+     "color": "#c08aff",
+     "beat": 1.25
+    },
+    {
+     "type": "label",
+     "id": "nm",
+     "text": "JELLYFISH",
+     "color": "#120636",
+     "ink": "#ffffff",
+     "size": 40,
+     "x": 640,
+     "y": 656,
+     "depth": 0,
+     "idle": 0,
+     "quiet": true,
+     "border": "#120636",
+     "in": {
+      "type": "pop",
+      "at": 0.3,
+      "d": 0.25
+     }
+    }
+   ],
+   "sound": [
+    {
+     "at": 0.1,
+     "kind": "pop",
+     "o": 0.7
+    }
+   ],
+   "after": 0
+  },
+  {
+   "id": "n7",
+   "lines": [],
+   "sec": 5.6,
+   "world": "space",
+   "why": "a strand tears off in .4 s, hangs, sinks back",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "sunstorm",
+     "id": "sunstorm",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "at": 1.4
+    },
+    {
+     "type": "label",
+     "id": "nm",
+     "text": "SOLAR STORM",
+     "color": "#120636",
+     "ink": "#ffffff",
+     "size": 40,
+     "x": 640,
+     "y": 656,
+     "depth": 0,
+     "idle": 0,
+     "quiet": true,
+     "border": "#120636",
+     "in": {
+      "type": "pop",
+      "at": 0.3,
+      "d": 0.25
+     }
+    }
+   ],
+   "sound": [
+    {
+     "at": 1.4,
+     "kind": "whoosh",
+     "o": 1
+    }
+   ],
+   "after": 0
+  },
+  {
+   "id": "n8",
+   "lines": [],
+   "sec": 5.2,
+   "world": "void",
+   "why": "two black holes, 49 degrees a second",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "twinholes",
+     "id": "twinholes",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "closer": [
+      [
+       0,
+       1
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       5.2,
+       0.55
+      ]
+     ]
+    },
+    {
+     "type": "label",
+     "id": "nm",
+     "text": "TWO BLACK HOLES",
+     "color": "#120636",
+     "ink": "#ffffff",
+     "size": 40,
+     "x": 640,
+     "y": 656,
+     "depth": 0,
+     "idle": 0,
+     "quiet": true,
+     "border": "#120636",
+     "in": {
+      "type": "pop",
+      "at": 0.3,
+      "d": 0.25
+     }
+    }
+   ],
+   "sound": [
+    {
+     "at": 0,
+     "kind": "sub",
+     "o": 0.8
+    }
+   ],
+   "after": 0
+  },
+  {
+   "id": "n9",
+   "lines": [],
+   "sec": 4.2,
+   "world": "space",
+   "why": "beams swing ten degrees in .3 s",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "pulsar",
+     "id": "pulsar",
+     "x": 640,
+     "y": 340,
+     "w": 330,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "color": "#5a8aff"
+    },
+    {
+     "type": "label",
+     "id": "nm",
+     "text": "PULSAR",
+     "color": "#120636",
+     "ink": "#ffffff",
+     "size": 40,
+     "x": 640,
+     "y": 656,
+     "depth": 0,
+     "idle": 0,
+     "quiet": true,
+     "border": "#120636",
+     "in": {
+      "type": "pop",
+      "at": 0.3,
+      "d": 0.25
+     }
+    }
+   ],
+   "sound": [
+    {
+     "at": 0,
+     "kind": "scan",
+     "o": 0.8
+    }
+   ],
+   "after": 0
+  },
+  {
+   "id": "n10",
+   "lines": [],
+   "sec": 5.4,
+   "world": "void",
+   "why": "a flame without weight dies in two halves",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "cupflame",
+     "id": "cupflame",
+     "x": 640,
+     "y": 330,
+     "w": 560,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "outAt": 0.8,
+     "outD": 4.3
+    },
+    {
+     "type": "label",
+     "id": "nm",
+     "text": "FLAME IN SPACE",
+     "color": "#120636",
+     "ink": "#ffffff",
+     "size": 40,
+     "x": 640,
+     "y": 656,
+     "depth": 0,
+     "idle": 0,
+     "quiet": true,
+     "border": "#120636",
+     "in": {
+      "type": "pop",
+      "at": 0.3,
+      "d": 0.25
+     }
+    }
+   ],
+   "sound": [
+    {
+     "at": 0.8,
+     "kind": "swell",
+     "o": 0.6
+    }
+   ],
+   "after": 0
+  }
+ ]
+}
