@@ -11111,6 +11111,33 @@
 "fault": "for people up to half the height of the picture; larger ones need a trunk of their own",
 "props": "id,t,x,y,k=1,f=1,move='walk',speed,phase,yaw,c=[top,legs,skin,hair,lit side],hand={},dress=0,head,held,back,trim,shadow,age,wide=1",
 "from": []
+},
+"Walker": {
+"file": "bodies.tsx",
+"what": "one large walking person, half from the side, built like the walkers of the studied films: egg trunk, tube legs, near arm before the trunk",
+"words": "person walk woman man street large body legs",
+"mark": "good",
+"fault": "only walks, only seen half from the side; not yet seen by the user",
+"props": "id,t,k=1,f=1,speed,phase,yaw=-62,dip=0,lean=-6,c={top,arm,far,leg,legf,skin,shoe,shoef,sole,solef},hold=[x,y],grip,head,neck,mark",
+"from": []
+},
+"PointHand": {
+"file": "bodies.tsx",
+"what": "hand that points with one long finger, thumb above, other fingers rolled in",
+"words": "hand point finger show teacher",
+"mark": "good",
+"fault": "only the pointing pose; not yet seen by the user",
+"props": "x,y,a=0,m=1,k=1,c=[light,body,shade]",
+"from": []
+},
+"RestHand": {
+"file": "bodies.tsx",
+"what": "hanging hand of a large person with four short curled fingers",
+"words": "hand hang rest walk",
+"mark": "good",
+"fault": "not for near views; not yet seen by the user",
+"props": "x,y,a=90,m=1,k=1,c=[light,body,shade]",
+"from": []
 }
 }
 }
