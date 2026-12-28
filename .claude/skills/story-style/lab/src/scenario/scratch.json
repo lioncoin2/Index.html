@@ -1,0 +1,1251 @@
+{
+ "title": "Mosquito bite: scratch it or cool it?",
+ "pattern": "opening",
+ "goal": "make the itch of a mosquito bite go away",
+ "change": "nails scrape the bite / a cold pack in a cloth lies on the bite",
+ "place": "forearm, skin cut open from the side",
+ "number": {
+  "what": "depth of the opening in the top layer of the skin",
+  "bad": "grows with each round of scratching, then breaks through",
+  "good": "none"
+ },
+ "threat": "germs from the nails and from the skin",
+ "because": "Because nails take the top layer away while the itch gets stronger, one scratches again and deeper until germs can enter; cold calms the bite and the skin stays closed.",
+ "hero": "the top layer of the skin over the bite, and the itch nerve below it",
+ "verdict": "most know it and do it anyway",
+ "chain": [
+  {
+   "t": [
+    0,
+    2.7
+   ],
+   "link": "both want the itch gone",
+   "bad": "three fingers scratch across the red bite, red lines appear",
+   "good": "a cold pack in a cloth is pressed on the bite",
+   "camera": "forearm with hand, from above; slow push in",
+   "sound": "scrape, scrape, scrape / soft tap"
+  },
+  {
+   "t": [
+    2.7,
+    4.6
+   ],
+   "link": "because the bite itches, the nerve fires and the hand reacts",
+   "bad": "a nail scrapes over the bite and takes a first layer with it",
+   "good": "a cloth with ice comes down on the bite",
+   "camera": "side on, 15 degrees above, wide",
+   "sound": "scrape, crackle / soft tap",
+   "source": 3
+  },
+  {
+   "t": [
+    4.6,
+    7
+   ],
+   "link": "because scratching irritates the skin, the itch comes back stronger and the nail comes back too",
+   "bad": "second and third scrape, the nerve glows brighter each time, the groove gets deeper",
+   "good": "cold sinks in, the nerve grows quiet, the swelling goes down",
+   "camera": "same, hardly moving",
+   "sound": "scrape, rising tone / glassy notes",
+   "source": 3
+  },
+  {
+   "t": [
+    7,
+    9.2
+   ],
+   "link": "because the top layer is thin now, germs from the nail stay in the groove",
+   "bad": "green germs drop from the nail into the groove",
+   "good": "the same germs land on the cloth and the closed skin",
+   "camera": "begins to come closer",
+   "sound": "small rising ticks",
+   "source": 2
+  },
+  {
+   "t": [
+    9.2,
+    12.6
+   ],
+   "link": "because the last scrape goes through the skin, the way is open",
+   "bad": "the groove tears open, blood, germs go down, deep red spreads, white cells arrive",
+   "good": "almost flat, the nerve is dark",
+   "camera": "push to 1.17 with the tear in the middle",
+   "sound": "thud, drum every 0.8 s",
+   "source": 2
+  },
+  {
+   "t": [
+    12.6,
+    16.6
+   ],
+   "link": "because the body fights the germs, pus gathers and the place swells",
+   "bad": "yellow pus fills the wound, white cells round it",
+   "good": "the cloth goes away and the germs with it, skin closed and calm",
+   "camera": "nearest, then still",
+   "sound": "drum ends",
+   "source": 1
+  },
+  {
+   "t": [
+    16.6,
+    19.1
+   ],
+   "link": "because of that, the arm looks like this",
+   "bad": "open sore in the middle of the scratch lines, wide redness",
+   "good": "skin closed, a small pink spot",
+   "camera": "from the other side, swings back",
+   "sound": "low falling tone"
+  },
+  {
+   "t": [
+    19.1,
+    24
+   ],
+   "link": "back to the start",
+   "bad": "the sore is gone, a mosquito stings the arm, the bite swells, the fingers return",
+   "good": "a mosquito stings the arm, the bite swells, the cold pack returns",
+   "camera": "arrives at the first picture",
+   "sound": "hush, rising tone"
+  }
+ ],
+ "turn": {
+  "t": 9.2,
+  "what": "the nail breaks through the skin"
+ },
+ "proof": "the open sore lies exactly in the scratch lines the nails made",
+ "tip": "Ice pack wrapped in a cloth, or a clean cloth soaked in cold water, up to 20 minutes.",
+ "not_for": "Spreading redness, heat, pus or fever: see a doctor. Swollen lips or tongue, trouble breathing: emergency number.",
+ "friend": "the friend who scratches until it bleeds",
+ "caption": "Mosquito bite: scratch it or cool it? 🦟 Scratching can feel good for a moment, but it can make the itch worse, so you scratch again. Scratched until it bleeds, the skin is open and germs from your nails can get in. Most bites heal without that. Tip: an ice pack wrapped in a cloth, up to 20 minutes, can bring the swelling down. Spreading redness, heat, pus or fever: see a doctor. Send this to the friend who scratches until it bleeds. Exaggerated 3D animation for education, not medical advice. #mosquitobite #itch #skin #3danimation #humanbody",
+ "sources": [
+  {
+   "id": 1,
+   "claim": "do not scratch the bite, it could get infected; ice pack wrapped in a cloth or a cold wet cloth for up to 20 minutes if it is swollen; an infected bite may become more swollen and painful, pus or fluid: get help",
+   "url": "https://www.nhs.uk/conditions/insect-bites-and-stings/"
+  },
+  {
+   "id": 2,
+   "claim": "scratching a mosquito bite to the point of bleeding can open the door for a bacterial skin infection; the germs come from the hands; ice packs bring the inflammation down; wide redness, pus, warmth, fever: see a doctor",
+   "url": "https://health.clevelandclinic.org/what-happens-when-a-mosquito-bite-gets-infected-and-what-to-do/"
+  },
+  {
+   "id": 3,
+   "claim": "scratching makes the itch worse and can lead to open sores and bacterial infections (said there of eczema)",
+   "url": "https://health.clevelandclinic.org/how-to-stop-eczema-itching"
+  },
+  {
+   "id": 4,
+   "claim": "in mice: scratching makes pain nerves release a substance that wakes mast cells, more inflammation; the same study found fewer staph bacteria on scratched skin, but the damage probably outweighs that when the itch is chronic",
+   "url": "https://www.medschool.pitt.edu/news/why-you-shouldn-t-scratch-itchy-rash-new-study-explains"
+  },
+  {
+   "id": 5,
+   "claim": "do not scratch, it could get infected; says at least 20 minutes of cold, where the page of source 1 says up to 20",
+   "url": "https://111.wales.nhs.uk/insectbitesandstings/"
+  }
+ ],
+ "stage": {
+  "inside": {
+   "y0": 0.15,
+   "focus": [
+    0,
+    -0.1
+   ],
+   "hairs": [
+    -3.3,
+    2.9
+   ],
+   "bad": [
+    {
+     "do": "swell",
+     "w": 1.35,
+     "h": [
+      2.7,
+      0.5,
+      6,
+      0.55,
+      9.2,
+      0.62,
+      13,
+      0.95
+     ]
+    },
+    {
+     "do": "red",
+     "x": 0,
+     "y": -0.35,
+     "r": 1.5,
+     "k": [
+      2.7,
+      0.3,
+      4.6,
+      0.42,
+      6.4,
+      0.62,
+      9.1,
+      0.75,
+      9.6,
+      0.95,
+      12.5,
+      1.15
+     ]
+    },
+    {
+     "do": "red",
+     "x": 0,
+     "y": -0.7,
+     "r": 2.8,
+     "k": [
+      9.2,
+      0,
+      13,
+      0.7
+     ]
+    },
+    {
+     "do": "nerve",
+     "x": 0.05,
+     "k": [
+      2.7,
+      0.45,
+      3.3,
+      0.45,
+      3.6,
+      0.1,
+      4.3,
+      0.7,
+      4.65,
+      0.7,
+      4.9,
+      0.2,
+      5.6,
+      0.9,
+      5.95,
+      0.9,
+      6.2,
+      0.35,
+      7,
+      1.05,
+      8.6,
+      1.2,
+      16.6,
+      1.2
+     ]
+    },
+    {
+     "do": "scrape",
+     "x0": -1.0,
+     "x1": 0.95,
+     "depth": 0.09,
+     "seed": 1,
+     "k": [
+      3.2,
+      0,
+      3.7,
+      1
+     ]
+    },
+    {
+     "do": "scrape",
+     "x0": -0.85,
+     "x1": 0.85,
+     "depth": 0.12,
+     "seed": 4,
+     "k": [
+      4.55,
+      0,
+      5.0,
+      1
+     ]
+    },
+    {
+     "do": "scrape",
+     "x0": -0.75,
+     "x1": 0.75,
+     "depth": 0.13,
+     "seed": 7,
+     "k": [
+      5.85,
+      0,
+      6.3,
+      1
+     ]
+    },
+    {
+     "do": "hole",
+     "x": 0.12,
+     "w": 0.42,
+     "depth": 0.62,
+     "open": [
+      9.12,
+      0,
+      9.45,
+      0.9,
+      13,
+      1.1
+     ]
+    },
+    {
+     "do": "tool",
+     "kind": "nail",
+     "on": "skin",
+     "deg": 68,
+     "path": [
+      2.7,
+      -1.6,
+      2.4,
+      3.18,
+      -1.05,
+      0.02,
+      3.7,
+      0.95,
+      -0.03,
+      4.05,
+      0.5,
+      1.0,
+      4.5,
+      -0.9,
+      0.02,
+      5.0,
+      0.85,
+      -0.03,
+      5.4,
+      0.4,
+      1.0,
+      5.8,
+      -0.8,
+      0.02,
+      6.3,
+      0.75,
+      -0.03,
+      7.0,
+      1.7,
+      1.6,
+      8.3,
+      1.2,
+      1.7,
+      8.85,
+      -0.75,
+      0.05,
+      9.12,
+      -0.1,
+      -0.05,
+      9.5,
+      0.8,
+      0.05,
+      10.3,
+      3.2,
+      4.6
+     ]
+    },
+    {
+     "do": "flakes",
+     "n": 14,
+     "from": [
+      0,
+      0.75
+     ],
+     "spread": 0.7,
+     "to": [
+      1.7,
+      0.03
+     ],
+     "on": "skin",
+     "r": [
+      1.0,
+      0.03
+     ],
+     "arc": 0.8,
+     "travel": 0.8,
+     "t": [
+      3.35,
+      3.8
+     ],
+     "size": 1.0,
+     "flat": 0.35,
+     "die": [
+      4.1,
+      4.6
+     ],
+     "seed": 2
+    },
+    {
+     "do": "flakes",
+     "n": 14,
+     "from": [
+      0,
+      0.75
+     ],
+     "spread": 0.7,
+     "to": [
+      1.7,
+      0.03
+     ],
+     "on": "skin",
+     "r": [
+      1.0,
+      0.03
+     ],
+     "arc": 0.8,
+     "travel": 0.8,
+     "t": [
+      4.7,
+      5.1
+     ],
+     "size": 1.05,
+     "flat": 0.35,
+     "die": [
+      5.4,
+      5.9
+     ],
+     "seed": 3
+    },
+    {
+     "do": "flakes",
+     "n": 14,
+     "from": [
+      0,
+      0.75
+     ],
+     "spread": 0.7,
+     "to": [
+      1.7,
+      0.03
+     ],
+     "on": "skin",
+     "r": [
+      1.0,
+      0.03
+     ],
+     "arc": 0.8,
+     "travel": 0.8,
+     "t": [
+      6.0,
+      6.4
+     ],
+     "size": 1.05,
+     "flat": 0.35,
+     "die": [
+      6.8,
+      7.3
+     ],
+     "seed": 6
+    },
+    {
+     "do": "germs",
+     "n": 34,
+     "from": [
+      0.7,
+      1.9
+     ],
+     "spread": 0.5,
+     "to": [
+      0,
+      0.3
+     ],
+     "r": [
+      0.75,
+      0.05
+     ],
+     "on": "skin",
+     "t": [
+      6.3,
+      8.7
+     ],
+     "travel": 0.9,
+     "seed": 4,
+     "size": 0.8
+    },
+    {
+     "do": "germs",
+     "n": 44,
+     "from": [
+      0.1,
+      0.3
+     ],
+     "spread": 0.3,
+     "to": [
+      0.1,
+      -0.55
+     ],
+     "r": [
+      1.5,
+      0.55
+     ],
+     "t": [
+      9.6,
+      12.6
+     ],
+     "travel": 1.5,
+     "die": [
+      13.4,
+      16.4
+     ],
+     "keep": 0.5,
+     "seed": 9,
+     "size": 0.8
+    },
+    {
+     "do": "jet",
+     "color": "blood",
+     "n": 16,
+     "x": 0.12,
+     "y": 0.05,
+     "t": [
+      9.15,
+      9.8
+     ],
+     "up": 2.0,
+     "g": 14,
+     "out": 1.1,
+     "seed": 3
+    },
+    {
+     "do": "cells",
+     "n": 16,
+     "to": [
+      0.1,
+      -0.6
+     ],
+     "r": [
+      0.9,
+      1.8
+     ],
+     "sy": 0.65,
+     "t": [
+      10.0,
+      13.4
+     ]
+    },
+    {
+     "do": "blob",
+     "color": "#efdf9c",
+     "x": 0.12,
+     "y": 0.42,
+     "z": -0.28,
+     "r": [
+      0.5,
+      0.24,
+      0.5
+     ],
+     "k": [
+      12.0,
+      0,
+      14.4,
+      1
+     ],
+     "lump": 0.1,
+     "opacity": 0.94
+    },
+    {
+     "do": "jet",
+     "color": "pus",
+     "n": 14,
+     "x": 0.12,
+     "y": 0.45,
+     "t": [
+      14.2,
+      16.3
+     ],
+     "up": 1.3,
+     "g": 13,
+     "out": 1.0,
+     "seed": 7
+    }
+   ],
+   "good": [
+    {
+     "do": "swell",
+     "w": 1.35,
+     "h": [
+      2.7,
+      0.5,
+      4.2,
+      0.48,
+      8,
+      0.22,
+      11,
+      0.06,
+      13,
+      0
+     ]
+    },
+    {
+     "do": "red",
+     "x": 0,
+     "y": -0.35,
+     "r": 1.5,
+     "k": [
+      2.7,
+      0.3,
+      4.2,
+      0.3,
+      8,
+      0.12,
+      12,
+      0
+     ]
+    },
+    {
+     "do": "nerve",
+     "x": 0.05,
+     "k": [
+      2.7,
+      0.45,
+      4.0,
+      0.5,
+      6,
+      0.25,
+      8.5,
+      0.05,
+      9.5,
+      0
+     ]
+    },
+    {
+     "do": "tint",
+     "color": "#7fb4e6",
+     "x": 0,
+     "y": -0.1,
+     "r": 2.1,
+     "ry": 1.3,
+     "k": [
+      4.0,
+      0,
+      6.2,
+      0.38,
+      9.5,
+      0.45,
+      12.4,
+      0.4,
+      15,
+      0
+     ]
+    },
+    {
+     "do": "sheet",
+     "w": 1.75,
+     "color": "#d9e6ee",
+     "th": 0.13,
+     "up": [
+      2.7,
+      3.0,
+      3.8,
+      0,
+      13.2,
+      0,
+      15.2,
+      5.4
+     ],
+     "dx": [
+      13.2,
+      0,
+      15.2,
+      2.4
+     ]
+    },
+    {
+     "do": "ice",
+     "k": [
+      4,
+      1,
+      13.2,
+      0.55
+     ]
+    },
+    {
+     "do": "germs",
+     "n": 34,
+     "from": [
+      0.2,
+      4.4
+     ],
+     "spread": 2.6,
+     "to": [
+      0,
+      0.4
+     ],
+     "r": [
+      1.6,
+      0.05
+     ],
+     "on": "sheet",
+     "t": [
+      6.3,
+      8.7
+     ],
+     "seed": 4,
+     "size": 0.8
+    },
+    {
+     "do": "germs",
+     "n": 16,
+     "from": [
+      0.2,
+      4.4
+     ],
+     "spread": 2.4,
+     "to": [
+      0,
+      0.24
+     ],
+     "r": [
+      2.0,
+      0.04
+     ],
+     "on": "skin",
+     "t": [
+      14.3,
+      15.9
+     ],
+     "seed": 12,
+     "size": 0.8
+    }
+   ]
+  },
+  "outside": {
+   "part": "arm",
+   "at": [
+    0.5,
+    -0.75,
+    0.9
+   ],
+   "dir": [
+    1,
+    0.8,
+    -0.2
+   ],
+   "up": [
+    0,
+    1,
+    0.6
+   ],
+   "scale": 2.0,
+   "near": 3,
+   "rings": 4,
+   "crop": 6.4,
+   "wall": false,
+   "camera": {
+    "zoom": [
+     -7.4,
+     1.42,
+     -3,
+     1.24,
+     0,
+     1.32,
+     2.7,
+     1.8
+    ],
+    "look": [
+     -0.42,
+     0.02,
+     0
+    ],
+    "az": [
+     -7.4,
+     -12,
+     -2,
+     6,
+     2.7,
+     14
+    ]
+   },
+   "both": [
+    {
+     "do": "fuzz",
+     "n": 420,
+     "deg": 184,
+     "len": 0.15,
+     "area": [
+      2.3,
+      0.95
+     ],
+     "x": 0.6,
+     "free": 0.75
+    },
+    {
+     "do": "mosquito",
+     "x": 0.02,
+     "y": 0.0,
+     "deg": 12,
+     "size": 0.85,
+     "t": [
+      -3.8,
+      -3.0,
+      -2.0,
+      -1.45
+     ]
+    }
+   ],
+   "bad": [
+    {
+     "do": "bump",
+     "w": 0.44,
+     "h": [
+      -2.5,
+      0,
+      -1.0,
+      0.26
+     ]
+    },
+    {
+     "do": "red",
+     "r": 0.42,
+     "k": [
+      -2.5,
+      0,
+      -1.0,
+      0.3
+     ]
+    },
+    {
+     "do": "paint",
+     "color": "#a83a30",
+     "r": 0.03,
+     "k": [
+      -2.5,
+      0,
+      -1.0,
+      0.7
+     ]
+    },
+    {
+     "do": "red",
+     "r": 0.62,
+     "k": [
+      -2.5,
+      0,
+      -1.0,
+      0.55,
+      2.4,
+      0.8
+     ]
+    },
+    {
+     "do": "red",
+     "r": 1.35,
+     "k": [
+      -7.4,
+      0.95,
+      -4.9,
+      0.95,
+      -4.1,
+      0
+     ]
+    },
+    {
+     "do": "bump",
+     "w": 0.7,
+     "h": [
+      -7.4,
+      0.13,
+      -4.9,
+      0.13,
+      -4.1,
+      0
+     ]
+    },
+    {
+     "do": "scratch",
+     "lines": [
+      [
+       0.04,
+       -0.662,
+       0.697,
+       0.39
+      ],
+      [
+       -0.329,
+       -0.526,
+       0.329,
+       0.526
+      ],
+      [
+       -0.623,
+       -0.271,
+       0.034,
+       0.781
+      ]
+     ],
+     "k": [
+      -9,
+      1
+     ],
+     "fade": [
+      -7.4,
+      1,
+      -4.9,
+      1,
+      -4.1,
+      0
+     ]
+    },
+    {
+     "do": "scratch",
+     "lines": [
+      [
+       0.04,
+       -0.662,
+       0.697,
+       0.39
+      ],
+      [
+       -0.329,
+       -0.526,
+       0.329,
+       0.526
+      ],
+      [
+       -0.623,
+       -0.271,
+       0.034,
+       0.781
+      ]
+     ],
+     "k": [
+      0,
+      0,
+      0.42,
+      1
+     ],
+     "w": 0.026,
+     "fade": 0.55
+    },
+    {
+     "do": "scratch",
+     "lines": [
+      [
+       0.09,
+       -0.702,
+       0.747,
+       0.35
+      ],
+      [
+       -0.279,
+       -0.566,
+       0.379,
+       0.486
+      ],
+      [
+       -0.573,
+       -0.311,
+       0.084,
+       0.741
+      ]
+     ],
+     "k": [
+      0.78,
+      0,
+      1.2,
+      1
+     ],
+     "w": 0.032,
+     "fade": 0.8
+    },
+    {
+     "do": "scratch",
+     "lines": [
+      [
+       0.01,
+       -0.612,
+       0.667,
+       0.44
+      ],
+      [
+       -0.359,
+       -0.476,
+       0.299,
+       0.576
+      ],
+      [
+       -0.653,
+       -0.221,
+       0.004,
+       0.831
+      ]
+     ],
+     "k": [
+      1.56,
+      0,
+      1.98,
+      1
+     ],
+     "w": 0.036
+    },
+    {
+     "do": "paint",
+     "color": "#a3262a",
+     "x": 0.03,
+     "y": 0.02,
+     "r": 0.3,
+     "k": [
+      -7.4,
+      0.8,
+      -4.9,
+      0.8,
+      -4.1,
+      0
+     ]
+    },
+    {
+     "do": "paint",
+     "color": "#a3262a",
+     "x": -0.17,
+     "y": -0.2,
+     "r": 0.17,
+     "k": [
+      -7.4,
+      0.75,
+      -4.9,
+      0.75,
+      -4.1,
+      0
+     ]
+    },
+    {
+     "do": "paint",
+     "color": "#7a1518",
+     "x": 0.12,
+     "y": 0.12,
+     "r": 0.13,
+     "k": [
+      -7.4,
+      0.8,
+      -4.9,
+      0.8,
+      -4.1,
+      0
+     ]
+    },
+    {
+     "do": "bump",
+     "w": 0.24,
+     "h": [
+      -7.4,
+      -0.07,
+      -4.9,
+      -0.07,
+      -4.1,
+      0
+     ]
+    },
+    {
+     "do": "paint",
+     "color": "#dcb46a",
+     "x": -0.06,
+     "y": -0.05,
+     "r": 0.13,
+     "k": [
+      -7.4,
+      0.8,
+      -4.9,
+      0.8,
+      -4.1,
+      0
+     ]
+    },
+    {
+     "do": "paint",
+     "color": "#dcb46a",
+     "x": 0.09,
+     "y": -0.1,
+     "r": 0.09,
+     "k": [
+      -7.4,
+      0.8,
+      -4.9,
+      0.8,
+      -4.1,
+      0
+     ]
+    },
+    {
+     "do": "paint",
+     "color": "#dcb46a",
+     "x": -0.02,
+     "y": 0.1,
+     "r": 0.08,
+     "k": [
+      -7.4,
+      0.8,
+      -4.9,
+      0.8,
+      -4.1,
+      0
+     ]
+    },
+    {
+     "do": "blob",
+     "color": "#e2c283",
+     "x": -0.05,
+     "y": -0.05,
+     "r": [
+      0.11,
+      0.09,
+      0.035
+     ],
+     "opacity": 0.7,
+     "k": [
+      -7.4,
+      1,
+      -4.9,
+      1,
+      -4.2,
+      0
+     ]
+    },
+    {
+     "do": "blob",
+     "color": "#c0322f",
+     "x": 0.15,
+     "y": 0.02,
+     "r": [
+      0.07,
+      0.1,
+      0.03
+     ],
+     "opacity": 0.7,
+     "k": [
+      -7.4,
+      1,
+      -4.9,
+      1,
+      -4.2,
+      0
+     ]
+    },
+    {
+     "do": "tool",
+     "kind": "claw",
+     "path": [
+      -1.15,
+      2.332,
+      3.731,
+      2.4,
+      -0.35,
+      -0.329,
+      -0.526,
+      0.45,
+      -0.02,
+      -0.329,
+      -0.526,
+      0.04,
+      0.42,
+      0.329,
+      0.526,
+      0.04,
+      0.6,
+      0.053,
+      0.085,
+      0.4,
+      0.78,
+      -0.329,
+      -0.526,
+      0.05,
+      1.2,
+      0.329,
+      0.526,
+      0.04,
+      1.38,
+      0.053,
+      0.085,
+      0.4,
+      1.56,
+      -0.329,
+      -0.526,
+      0.05,
+      1.98,
+      0.329,
+      0.526,
+      0.05,
+      2.7,
+      2.332,
+      3.731,
+      2.4
+     ],
+     "deg": 58,
+     "tilt": 34,
+     "scale": 0.52
+    }
+   ],
+   "good": [
+    {
+     "do": "bump",
+     "w": 0.44,
+     "h": [
+      -2.5,
+      0,
+      -1.0,
+      0.26
+     ]
+    },
+    {
+     "do": "red",
+     "r": 0.42,
+     "k": [
+      -2.5,
+      0,
+      -1.0,
+      0.3
+     ]
+    },
+    {
+     "do": "paint",
+     "color": "#a83a30",
+     "r": 0.03,
+     "k": [
+      -2.5,
+      0,
+      -1.0,
+      0.7
+     ]
+    },
+    {
+     "do": "red",
+     "r": 0.62,
+     "k": [
+      -7.4,
+      0.16,
+      -2.5,
+      0.1,
+      -1.0,
+      0.55,
+      2.4,
+      0.5
+     ]
+    },
+    {
+     "do": "pack",
+     "t": [
+      -1.2,
+      9
+     ],
+     "up": [
+      -1.2,
+      2.8,
+      -0.2,
+      0.7,
+      0.8,
+      0.0
+     ],
+     "dx": [
+      -1.2,
+      3.6,
+      -0.2,
+      0.5,
+      0.8,
+      0
+     ],
+     "dy": [
+      -1.2,
+      2.6,
+      -0.2,
+      0.4,
+      0.8,
+      0
+     ]
+    }
+   ]
+  }
+ }
+}

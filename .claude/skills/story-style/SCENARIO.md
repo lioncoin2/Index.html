@@ -109,7 +109,7 @@ Bad panel | good panel. The letters name the job of the row: **H** hook, **A** a
 Choose by asking: what does the wrong way **leave behind**?
 | pattern | it leaves | sentence | running stage | fits for example |
 |---|---|---|---|---|
-| **opening** | a hole or tear | because it opens X, Y gets in | `blister` | pulling, squeezing, piercing, scratching |
+| **opening** | a hole or tear | because it opens X, Y gets in | `blister`, `scratch` | pulling, squeezing, piercing, scratching |
 | **repeat** | a weaker thing each time | because it is done again and again, X gets less each round | `p_repeat` | pulling, bleaching, rubbing |
 | **regrow** | a wrong shape | because it is cut like this, it grows into the wrong place | `p_regrow` | shaving, nails, pruning |
 | **shield** | a missing layer | because the layer goes, what was held inside gets out | `p_shield` | hot water, strong soap, cleaning pans |
@@ -146,17 +146,25 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | `blob` | x, y, r [x, y, z], **k**, color, on, lump (.4 = uneven lump, not a smooth ball) |
 | `sheet` `layer` | plaster, gel, foam, oil on the skin: x, w, **th**, **up**, **dx**, color, opacity, gloss |
 | `flow` | path [[x, y], ...], w, **k** 0 to 1, color |
+| `nerve` | the nerve that feels, branches right under the skin, light runs along it: x, **k** 0 calm to 1.2 blazing |
+| `scrape` | a tool scrapes a layer off: x0, x1, depth (this stroke), **k** 0 to 1 how far it has come, **heal**. Several strokes add up |
+| `ice` | ice cubes that lie on the `sheet` written before it and leave with it: at [[x, z, turn], ...], size, **k** 1 to 0 melting |
 | `fibres` | scar: x, w, y0, y1, **k** |
-| `tool` | kind needle, swab, tweezers, scissors, razor, finger; path [second, x, y, ...]; **deg**, **open**, on `"skin"` |
+| `tool` | kind needle, swab, tweezers, scissors, razor, finger, nail (one finger from the side, edge of the nail at the point, germs under it); path [second, x, y, ...]; **deg**, **open**, on `"skin"` |
 
 | outside | values |
 |---|---|
-| place | `part` foot, hand, arm, head, back, leg (real shapes, CC0); `at` + `dir`: the skin point nearest to `at` seen from `dir`; `scale`; `camera` {**zoom**, **az**, **elev**, look} |
+| place | `part` foot, hand, arm, head, back, leg (real shapes, CC0); `at` + `dir`: the skin point nearest to `at` seen from `dir`; `scale`; `rings` 4 (four times finer skin for fine marks) with `crop` 6.4 (throws away what lies farther than that); `camera` {**zoom**, **az**, **elev**, look} |
 | `bump` `dome` | x, y, w, **h** (dome: a full blister) |
 | `red` `paint` | x, y, r, **k**, color |
 | `blob` `drops` | x, y, r, **k** / n, t, color |
 | `trickle` | wet trace that runs down over the skin: path [[x, y], ...], **k** 0 to 1, w, color, opacity, **fade** |
 | `plaster` | w, h, deg, t [on, off], **up**, **dx**, **dy** |
+| `scratch` | red lines that nails leave: lines [[x0, y0, x1, y1], ...], w, **k** 0 to 1 drawn, **fade** 1 to 0. Fine lines need `rings` 4 beside `part` |
+| `fuzz` | the short hairs of an arm or leg: n, deg (along the limb), len, area [x, y], free (radius without hairs round the spot) |
+| `pack` | ice in a folded cloth held by two fingers: t [on, off], **up**, **dx**, **dy** |
+| `mosquito` | lands, stings, leaves: t [seen from, stands from, leaves at, gone at], x, y, deg, size, from, to |
+| `tool` kind `claw` | three fingers that scratch, nails up: path as for `tool`, deg = towards the hand |
 | `tool` | path [second, x, y, z, ...], **deg**, **tilt**, scale; `hold` 2.2 puts two fingers on it at that distance from the tip, `grip` where the coloured handle of the needle begins |
 | `relief` (beside `part`) | bones, tendons, creases the plain body lacks: [{x, y, wx, wy, deg, h}], h minus = groove, `lines` n = fine creases. `wall` false: no shadow on the background |
 **Ledger films** have no inside and outside. Their stage is one part, `ledger` (yard with a pile of notes, a counter, two signs, one thing; `p_ledger.json` is a full example, the numbers at the top of `src/v3.js` are the mower film):

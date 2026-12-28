@@ -17,7 +17,7 @@ def times(a):  # seconds at which an act of the stage does something
     if 't' in a: out |= {a['t'][0], a['t'][1]}
     if 't' in a and a['do'] in ('germs', 'balls', 'jet', 'flakes', 'cells'): out |= {a['t'][0] + 1.5 * j for j in range(int((a['t'][1] - a['t'][0]) / 1.5) + 1)}  # a swarm keeps arriving
     for n, v in a.items():
-        if n in ('t', 'at', 'to', 'from', 'r', 'via', 'die', 'leave') or not isinstance(v, list): continue
+        if n in ('t', 'at', 'to', 'from', 'r', 'via', 'die', 'leave', 'lines', 'area') or not isinstance(v, list): continue
         if n == 'cuts': out |= set(v); continue
         if n == 'path' and a['do'] in ('flow', 'trickle'): continue
         s = len([1 for _ in v]) and (k if n == 'path' else 2); key = [v[i:i + s] for i in range(0, len(v), s)]; out |= {q[0] for i, q in enumerate(key) if i and q[1:] != key[i - 1][1:]}
@@ -110,7 +110,7 @@ def cues(i):
     s = load(i); st = s['stage']
     if 'ledger' in st: return cues_ledger(i, s, st['ledger'])
     out = [['whoosh', 2.55, .45], ['boom', 2.7, .6], ['whoosh', 16.45, .45], ['boom', 16.6, .5], ['riser', 22.3, .3, {'d': 1.6}]]; add = lambda n, t, v, **o: out.append([n, round(t % 24, 2), v] + ([o] if o else []))
-    TOOL = {'needle': ('pop', .4), 'swab': ('squish', .4), 'tweezers': ('pluck', .5), 'scissors': ('snip', .5), 'razor': ('scrape', .35), 'finger': ('squish', .4)}; used = []
+    TOOL = {'needle': ('pop', .4), 'swab': ('squish', .4), 'tweezers': ('pluck', .5), 'scissors': ('snip', .5), 'razor': ('scrape', .35), 'finger': ('squish', .4), 'claw': ('scrape', 0), 'nail': ('scrape', 0)}; used = []
     for place in ('outside', 'inside'):
         for side in ('bad', 'good', 'both'):
             g = .75 if side == 'good' else 1
@@ -118,6 +118,12 @@ def cues(i):
                 d = a['do']; ts = sorted(times(a)); k = (a.get('t') or ts or [0, 0]); f = lambda t: t
                 if d == 'tool':
                     p = a['path']; w = 4 if place == 'outside' else 3; stop = [p[j:j + w] for j in range(0, len(p), w)]; m = min(range(len(stop)), key=lambda j: stop[j][2]) if len(stop) > 2 else 0; n, v = TOOL[a['kind']]; add(n, stop[m][0], v * g, **({'d': round(max(.4, stop[-2][0] - stop[m][0]), 2)} if n == 'scrape' else {})); add('whoosh', stop[0][0], .2 * g, d=.4)
+                elif d == 'scratch' and len(a['k']) > 2: add('scrape', a['k'][0], .5 * g, d=round(a['k'][2] - a['k'][0] + .15, 2))
+                elif d == 'scrape': add('scrape', a['k'][0], .55 * g, d=round(a['k'][2] - a['k'][0] + .15, 2)); add('thud', a['k'][0] + .05, .25 * g)
+                elif d == 'nerve': [add('shimmer', a['k'][j], .16 * g, d=round(min(3., a['k'][j + 2] - a['k'][j] + 1), 1)) for j in range(0, len(a['k']) - 3, 2) if a['k'][j + 3] - a['k'][j + 1] > .2]
+                elif d == 'mosquito': add('buzz', a['t'][0], .2 * g, d=round(a['t'][1] - a['t'][0] + .1, 2), f=420); add('buzz', a['t'][2], .2 * g, d=round(a['t'][3] - a['t'][2], 2), f=460); add('tick', a['t'][1] + .1, .3 * g)
+                elif d == 'pack': add('squish', [q for q in a['up'][0::2]][-1], .35 * g, d=.5)
+                elif d == 'ice': add('crackle', a['k'][0] + .1, .12 * g, d=4, rate=5); add('chime', a['k'][0], .16 * g, notes=(1568, 2093))
                 elif d == 'germs': add('germs', a['t'][0], .55 * g, d=round(a['t'][1] - a['t'][0] + 1, 1), rate=min(15, max(4, a.get('n', 40) // 5)))
                 elif d == 'cells': add('cells', a['t'][0], .45 * g, d=round(a['t'][1] - a['t'][0] + 1.5, 1))
                 elif d in ('balls', 'drops', 'jet'): n = 4 if d == 'drops' else 5; d == 'jet' and add('squish', a['t'][0], .35 * g, d=.7); [add('drip', a['t'][0] + (a['t'][1] - a['t'][0]) * j / n, .25 * g) for j in range(n)]

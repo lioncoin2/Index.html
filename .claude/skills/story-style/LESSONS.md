@@ -434,3 +434,20 @@ More from the same round, found by cutting a 400-pixel window out of both films:
 | pink tissue looks flat next to the original | bump too weak under a coloured map | `bumpScale` 3.4 in the cut |
 | hair in the cut is a smooth rubber tube | grooves only along the hair, 14 sides | short uneven grain, 24 sides, a small sharp highlight on the bulb |
 | rumble below 76 Hz that nobody asked for, 15 to 30 dB over the original | the limiter and the moving levels make new low tones out of clean ones | `tools/trim.py REF NEW CUES --low`; the mixer makes these cuts last, after the limiter |
+
+## Round 19 (after two new judges and the second mixing exam on round 18)
+Round-18 marks: sleep 7, nose hair 7, buying 8, white hair 7.5, pimple 6.5, shaving 6.5, shower 7.5, ear (own topic) 7.5, blister (own topic, from a file) 6.5. New judges, stricter than the last ones. Mixing exam: 28 of 28 pictures sorted right, so a trained eye still tells every rebuild from its original (50 percent would mean nobody can tell). Seen alone each film was taken for one of the same series.
+Signs that gave the copies away, strongest first: words on signs, hair as thick separate pieces, skin like airbrushed plastic, faces and noses (tip as a ball, thin nostril wing), the cream top layer too smooth and too thin, particles all alike and heaped, props without small parts, everything too clean.
+The same fault in several films: chord notes vanish at 17 to 19 s between 500 and 2000 Hz (6 to 25 dB too quiet); shadows on skin brown where the originals are cool grey.
+
+### Own topic from one sentence: scratching the skin (`scratch`)
+| What was seen | Cause | What to do |
+|---|---|---|
+| nobody could know why the arm itches | the bite was covered by the hand in the first picture | show the cause where the loop closes: a mosquito lands, stings and leaves at 20 to 22.5 s, then the hand comes back |
+| the wound looked as if it healed under the mosquito | two events at once | one thing is over (clean skin for at least .3 s) before the next begins |
+| fingers end in the air | the finger solid is cut at 8.6 of its own units | `len` 13 to 18, so that they leave the picture |
+| fine lines on the skin look like screws | the net of points is coarser than the line, and the line was pushed into the surface | `rings` 4 and `crop`, lines mostly as colour |
+| pus like a potato or an egg | a round lump in front of the cut | a low pool inside the wound (z -.28, flat) |
+| the lower film is empty after 13 s | nothing left to tell | the same germs fall on the bare, closed skin and find no way in: the message once more |
+| a claim that sounds sure rests on mice | one study told by two news pages | count studies, not pages; name mice in the notes, draw only what health services say of people |
+
