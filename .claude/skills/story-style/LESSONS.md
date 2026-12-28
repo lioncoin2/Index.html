@@ -558,3 +558,14 @@ Ninth version of `scratch`: 7.4 of 10 from a ninth judge (story 8, sound 8, draw
 | tear seen too briefly, blood like beans | nail gone after .15 s, small drops | nail stays near the tear for half a second, fluid wells up at once, fewer and larger drops |
 | line like a seam where a fine patch meets a coarse skin | both surfaces lie in the same place | let the patch dip under the coarse skin at its rim, and let the coarse skin sink away only well inside the patch |
 
+Tenth version of `scratch`: 7.3 of 10 from a tenth judge. Eleventh version:
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| four fingers are one block with knuckles | a whole hand was modelled in a picture that has room for fingertips only | as in v5: few, large, long fingers that stand apart and leave the picture before the knuckles come (`claw` now three) |
+| joints like knobs | every joined form swells at the seam by itself, and an extra form for the joint lay on top | no extra form at the joint, small rounding (.16 to .26) |
+| hole in a finger | the box in which the form is sampled ended below its highest point | box 1.5 times as high as the finger is thick |
+| pus like a cork | hard lower end | the lower end fades into the tissue, germs and cells stand round the wound and not round the nerve, the nerve grows dim |
+| pack lands and flies off alone | the hand was only in the outside picture | a finger presses it down and lifts it in the cut too |
+| sore shrinks to a dot | its size went to 0 | it fades (`fade`) at full size |
+

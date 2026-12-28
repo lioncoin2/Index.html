@@ -151,14 +151,14 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | `pool` | x, w (half width looked at), rim (where the rim is measured), top (how far below the rim), **dome** (height of the arch), to + **mix** 0 to 1 (second colour, for example blood that turns into pus), **k** 0 to 1, color, opacity: blood or pus that fills an opening from the bottom, level on top |
 | `ice` | ice cubes that lie on the `sheet` written before it and leave with it: at [[x, z, turn], ...], size, **k** 1 to 0 melting; a cloth hugs them, **sag** 1.16 to 1 = it settles when it lands |
 | `fibres` | scar: x, w, y0, y1, **k** |
-| `tool` | kind needle, swab, tweezers, scissors, razor, finger, nail (one finger from the side, edge of the nail at the point, germs under it); path [second, x, y, ...]; **deg**, **open**, on `"skin"` |
+| `tool` | kind needle, swab, tweezers, scissors, razor, finger, nail (one finger from the side, edge of the nail at the point, germs under it; `germs` 0 and deg 33 = a clean finger that presses something down); path [second, x, y, ...]; **deg**, **open**, on `"skin"` |
 
 | outside | values |
 |---|---|
 | place | `part` foot, hand, arm, head, back, leg (real shapes, CC0); `at` + `dir`: the skin point nearest to `at` seen from `dir`; `scale`; `rings` 4 (four times finer skin for fine marks) with `crop` 6.4 (throws away what lies farther than that); `camera` {**zoom**, **az**, **elev**, look} |
 | `bump` `dome` | x, y, w, **h** (dome: a full blister) |
 | `red` `paint` | x, y, r, **k**, color |
-| `blob` `drops` | x, y, r, **k** / n, t, color; blob also z, lump, seed, opacity, drape (1 = lies along the curve of the skin, for crusts), soft (colour of the spots in it; its rim then thins out). A blob in a hole must be smaller than the hole, otherwise its walls cut it flat |
+| `blob` `drops` | x, y, r, **k** / n, t, color; blob also z, lump, seed, opacity, drape (1 = lies along the curve of the skin, for crusts), fade (1 to 0: goes pale at full size, better than shrinking), soft (colour of the spots in it; its rim then thins out). A blob in a hole must be smaller than the hole, otherwise its walls cut it flat |
 | `trickle` | wet trace that runs down over the skin: path [[x, y], ...], **k** 0 to 1, w, color, opacity, **fade** |
 | `plaster` | w, h, deg, t [on, off], **up**, **dx**, **dy** |
 | `scratch` | red lines that nails leave: lines [[x0, y0, x1, y1], ...], w, **k** 0 to 1 drawn, **fade** 1 to 0, raw (colour of the line), opacity: light scratches and deep ones are two acts; broken 1 = grazes with gaps |
