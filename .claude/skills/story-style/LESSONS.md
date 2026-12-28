@@ -658,3 +658,17 @@ Seventeenth version of `scratch`: 8.0 of 10 from a seventeenth judge, the best s
 | pus inside is an ochre block | colour too dark for the light in there | nearly white `to` colour, it climbs for 2.9 s |
 | left finger hovers | the arm falls away under it | `roll` on the hand, path .06 deeper |
 | little blue balls beside the pack say nothing | decoration | gone; the rings of cold are stronger |
+
+Eighteenth version of `scratch`: 7.9 of 10 from an eighteenth judge (v15 7.9, v17 8.0: small repairs no longer move the mark; what is drawn wrongly from the ground up has to be drawn again). Nineteenth version, every point first laid beside the reference picture:
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| fingers on the pack look like two legs | both came straight down, nails on the outer edge | v5 at 5 s: they come in from the upper corners (`deg` 122, the second one `flip`), the broad nail looks at the viewer (`face` 2.2), the tips point down and inwards |
+| crust like beans, dates, beads (seven versions) | a crust was always a squeezed ball | own act `scab`: a thin sheet that takes its height from the skin point by point, ragged outline, knobbly, dark in the hollows. It lies along the scratch |
+| heads of pus like a necklace | a ring at one distance | five of different size, far apart, each with its own bump and red |
+| bare arm reads as a heel | camera low and near, no thumb in the picture | `elev` -16 instead of -32, zoom 1.3: thumb, wrist and arm always in the picture |
+| sting hidden under the head, then a plank | it went straight down | long, thin, pale, forwards and down; its shadow meets it at the tip; the animal stands further back so that the tip is where the bump rises |
+| scratch marks airbrushed | the paint round the line was wider than the line | `welt` .035 (was .06), core darker |
+| everything piles up in the middle third | white cells in a tight ring | ring 1.0 to 1.75, fewer in front, three quarters of the germs go |
+| cold makes the nerve quite dark | says more than the caption | some sparks return after the pack is gone |
+| emergency signs only in the scenario | | now in the caption, checked on the NHS page |

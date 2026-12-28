@@ -159,6 +159,7 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | `bump` `dome` | x, y, w, **h** (dome: a full blister) |
 | `red` `paint` | x, y, r, **k**, color |
 | `blob` `drops` | x, y, r, **k** / n, t, color; blob also z, lump, seed, opacity, drape (1 = lies along the curve of the skin, for crusts), fade (1 to 0: goes pale at full size, better than shrinking), soft (colour of the spots in it; its rim then thins out, `rim` .3 firm to .72 wide), edge (colour its rim takes from the flesh round it: wounds, pus; lift it by z .03), deg (turned), rough (.45 = dry shine, crusts), dull (1 = no gloss). A blob in a hole must be smaller than the hole, otherwise its walls cut it flat |
+| `scab` | dried crust that lies on the skin: r [half length, half width], deg, h (thickness), **k** how much of it, fade, color, dark, seed |
 | `trickle` | wet trace that runs down over the skin: path [[x, y], ...], **k** 0 to 1, w, color, opacity, **fade** |
 | `plaster` | w, h, deg, t [on, off], **up**, **dx**, **dy** |
 | `scratch` | red lines that nails leave: lines [[x0, y0, x1, y1], ...], w, **k** 0 to 1 drawn, **fade** 1 to 0, raw (colour of the line), opacity: light scratches and deep ones are two acts; broken 1 = grazes with gaps |
@@ -166,6 +167,8 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | `pack` | ice in a folded cloth held by a hand (hand = its size): t [on, off], **up**, **dx**, **dy** |
 | `mosquito` | lands, stings, leaves: t [seen from, stands from, leaves at, gone at], x, y, deg, size, from, to |
 | `tool` kind `claw` | a hand that scratches, seen from the back: path as for `tool`, deg = towards the hand, **open** 0 to 1 = the fingers curl one after another; roll = degrees the hand leans, + lowers the finger nearest the thumb |
+| `tool` kind `nail` | one finger from the side; face = how far the nail turns to the viewer (.75 edge, 2.2 broad), flip = the same finger from the other side |
+| `scratch` welt | half width of the red paint round a line (.035 narrow, .06 soft) |
 | `tool` | path [second, x, y, z, ...], **deg**, **tilt**, scale; `hold` 2.2 puts two fingers on it at that distance from the tip, `grip` where the coloured handle of the needle begins |
 | `relief` (beside `part`) | bones, tendons, creases the plain body lacks: [{x, y, wx, wy, deg, h}], h minus = groove, `lines` n = fine creases. `wall` false: no shadow on the background. `sky` .8 = soft light from all sides, less = stronger forms. `nails` with `face: 'y'` for a nail that looks upwards (x and y are then x and z) |
 **Ledger films** have no inside and outside. Their stage is one part, `ledger` (yard with a pile of notes, a counter, two signs, one thing; `p_ledger.json` is a full example, the numbers at the top of `src/v3.js` are the mower film):
