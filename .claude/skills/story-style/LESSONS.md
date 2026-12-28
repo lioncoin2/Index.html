@@ -286,4 +286,7 @@ The user: the toe is not a human foot, the film does not show how and why it hap
 | jagged line where a plate meets the skin | the skin was cut away at the plate's edge in one mesh step | begin the hollow a little outside the edge and fade it over two or three mesh steps |
 | age spots instead of living skin | noise with a hard threshold | skin life comes from redness at tips, knuckles and joints, raised veins and tendons, fine creases; no spots |
 | a white tip painted on every nail looks like a manicure | hard, bright, wide border | thin, creamy, soft border; only the long nail shows a wide free edge |
+| crowds (germs, cells, pus) bury the cause | large items centred on the wound | items at two thirds of the size, centred below the hero object; the hero stays free until the last inside second |
+| a drop on living skin floats or sinks like a bean | one rigid shape placed by hand | a thin sheet that takes its height from the skin under it every frame (`Ooze` in `nail.js`) |
+| three seconds after the cut into the body nothing happens and viewers leave | each step waited for the one before | overlap the steps: the next one starts while the last still moves |
 
