@@ -8,7 +8,7 @@
  * m      fig = props for Figure (body view hands reach) | x y s = travel and size in figure units | pt([forward,up,left]) = a place of the move in the figure's own numbers | dur, u = place in the clip
  * Travel is in the picture: put things at x + k*(travel). feetOf(name) = where and when the feet (hands) stand: steps, rungs. */
 import React from 'react';
-import {Figure,Ground} from './figure';
+import {Figure,Ground,rig} from './figure';
 import D from './bodymoves.json';
 type V=number[];type Ch=Record<string,number>;
 const U=118,R=Math.PI/180,C=Math.cos,S=Math.sin,H=Math.hypot,cl=(v:number,a=0,b=1)=>Math.max(a,Math.min(b,v)),lp=(a:number,b:number,k:number)=>a+(b-a)*k,wr=(a:number)=>((a+540)%360+360)%360-180;
@@ -60,6 +60,11 @@ export const moveAt=(name:string,t:number,q:MoveOpt={})=>{
  const reach:any={},hands:any={...(HAND[name]||{l:'open',r:'open'})};if(q.mirror){const l=hands.l;hands.l=hands.r;hands.r=l}
  if(pure>.98&&side)for(const [s0,f,e,...p] of a.M.hands){const s=q.mirror?(s0==='l'?'r':'l'):s0,w=a.M.loop&&f<=0&&e>=a.M.dur?1:cl(Math.min((a.tt-f)/.13+1,(e-a.tt)/.13+1));if(w>0&&w>=(b['hand'+s+'on']||0)){const w2=w*w*(3-2*w),c=a.M.cyc;reach[s]=pt([p[0]*U+a.n*c[0],p[1]*U+a.n*(c[2]||0),(p[2]*U+a.n*c[1])*(q.mirror?-1:1)]);b['hand'+s+'on']=w2}}
  return {fig:{body:b,view:[a.cy,0,FF],pose:'stand',hands,breath:.6,...(reach.l||reach.r?{reach}:{})} as any,x,y,s,pt,dur:a.M.dur as number,u:a.tt as number,round:a.n as number,k}};
+/** joints of the recorded body for a drawing of its own that is no Figure: figure units, x to the right, y down (0 = floor), z toward the viewer.
+ * J.l / J.r = {sh el ha hip kn an heel toe}, J.sc neck between the shoulders, J.nb root of the neck, J.hd middle of the head, J.pel pelvis; J.v = [x,z] speed a second.
+ * The person stays in place and the ground runs backward with J.v (go=true: travels). Feet that stand move exactly with the ground. */
+export const jointsOf=(name:string,t:number,q:MoveOpt&{go?:boolean}={})=>{const o={...q,depth:false},y=q.yaw??80,m=moveAt(name,t,{...o,yaw:y}),w=moveAt(name,t,{...o,yaw:y+90}),FF=1e5,g:any=rig({id:'j',t:0,breath:0,blinks:[],...m.fig,reach:undefined,view:[y,0,FF],age:q.age,build:q.build}),L=lengthOf(name),sp=q.speed??1,tt=Math.max(0,t-(q.start||0)),st=1+((q.big??1)-1)*.6,v=L.loop?[(L.cycle[0]*S(y*R)+L.cycle[1]*C(y*R))*st*sp/L.dur*m.k,(L.cycle[0]*C(y*R)-L.cycle[1]*S(y*R))*st*sp/L.dur*m.k]:[0,0],T=q.go?0:tt,dx=m.x-v[0]*T,dz=w.x-v[1]*T,P=(a:V):V=>[a[0]+dx,a[1]+m.y,FF*(1-1/a[2])+dz],side=(s:'l'|'r')=>{const a=g.A[s],b=g.G[s];return {sh:P(a.a),el:P(a.e),ha:P(a.b),hip:P(b.a),kn:P(b.e),an:P(b.b),heel:P(b.heel),toe:P(b.tip)}};
+ return {l:side('l'),r:side('r'),sc:P(g.sc),nb:P(g.nb),hd:P(g.Hd),pel:P(g.hip),v,m,yaw:g.yaw as number,ht:g.ht as number,u:m.u,dur:m.dur}};
 /** where the figure stands in the picture */
 export const at=(m:{x:number,y:number,s:number},x=0,y=0,k=1)=>`translate(${x+m.x*k},${y+m.y*k}) scale(${m.s*k})`;
 /** a person who moves as recorded. shadow = colour of the shadow on the floor; go={false}: stays in place (treadmill) */
