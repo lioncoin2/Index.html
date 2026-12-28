@@ -11878,6 +11878,88 @@
 "fault": "edges .19 (limit .143)",
 "kind": true,
 "colours": "above orange-pink, below blue-teal / clothes lime, socks mint / liquids lime, pink, orange"
+},
+"OldHead8": {
+"file": "bright8.tsx",
+"what": "large head of an old woman, bliss colours, FaceBig",
+"words": "old woman grandmother face joy",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": ""
+},
+"Gran": {
+"file": "bright8.tsx",
+"what": "small old woman, bun and pink glasses",
+"words": "old woman grandmother",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": ""
+},
+"SleeveOne": {
+"file": "bright8.tsx",
+"what": "sleeve and arm as one tube",
+"words": "arm sleeve",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": ""
+},
+"BrushFist": {
+"file": "bright8.tsx",
+"what": "fist that holds a brush",
+"words": "hand fist brush paint",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": ""
+},
+"BotArm": {
+"file": "bright8.tsx",
+"what": "robot arm of tubes through points",
+"words": "robot arm machine",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": ""
+},
+"PaintCat": {
+"file": "bright8.tsx",
+"what": "cat that watches, turns the head",
+"words": "cat pet animal",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": ""
+},
+"Plant8": {
+"file": "bright8.tsx",
+"what": "plants in three kinds",
+"words": "plant tree garden",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": ""
+},
+"Tower8": {
+"file": "bright8.tsx",
+"what": "round toy tower with windows",
+"words": "building house city tower",
+"mark": "new",
+"fault": "not yet judged by a blind eye",
+"props": ""
+},
+"h_town": {
+"file": "bright8.tsx",
+"what": "robots cook, build and heal in a bright town, old woman waves from the balcony",
+"words": "city town future robots cook build heal balcony old",
+"mark": "new",
+"fault": "edges harder than studied",
+"kind": true,
+"colours": "sky blue-cyan / towers in five hues / robots violet / clothes magenta, lime"
+},
+"h_paint": {
+"file": "bright8.tsx",
+"what": "at dawn an old woman paints badly and happily, the cat judges",
+"words": "paint art joy hobby old woman morning window cat",
+"mark": "new",
+"fault": "edges harder than studied",
+"kind": true,
+"colours": "room pink-gold (bliss) / cardigan violet-magenta / picture blue-green / plants green"
 }
 }
 }

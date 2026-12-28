@@ -299,8 +299,10 @@ Whole pictures unless a width is given. Helpers to use again in new things, at t
 | **h_week** | clock promises a 15 hour week, then drowns in paper at night | day yellow-orange, night violet / clock coral / table blue / lamp and bells turquoise |
 | **h_doors** | ring of ten doors, one black one breaks open onto an empty street | hall magenta-violet / doors blue, pink, violet / danger green on black / lamps yellow |
 | **h_turn** | two of three gates open to morning, one stays shut | night violet-blue, then meadow lime / gates sky blue / stone orange / sun yellow |
+| **h_town** | robots cook, build and heal in a bright town, old woman waves from the balcony | sky blue-cyan / towers in five hues / robots violet / clothes magenta, lime |
+| **h_paint** | at dawn an old woman paints badly and happily, the cat judges | room pink-gold (bliss) / cardigan violet-magenta / picture blue-green / plants green |
 
-Pieces out of them for other films, 49 of them (`parts.py find WORD`, `parts.py show NAME`): ToyBike, ToyGuitar, SeatStool, Slips, SproutBed, ToyKnight, ToyBall, ToyArm, ToyBrush, ToolWall, ToyBrick, WorkHall, RollDrum, EyeDial, PaperHeap, GlossBalls, ToyPill, Vessel, Villi, CellPal, ScanLamp, SeekerMan, Snail, ToyGirl, DocFace, LampEye, DocMitt, AtticJunk, Ivy, WallPhoto, ClockMan, HolidayChair, ToyCup, FlyPaper, DeskScreen, WheelRoll, FaceMedal, NightPlant, ToyBird, ToyDuck, BabyAsleep, Molecule, LabGlass, LabBot, ToyCog, ToyCoin.
+Pieces out of them for other films, 57 of them (`parts.py find WORD`, `parts.py show NAME`): ToyBike, ToyGuitar, SeatStool, Slips, SproutBed, ToyKnight, ToyBall, ToyArm, ToyBrush, ToolWall, ToyBrick, WorkHall, RollDrum, EyeDial, PaperHeap, GlossBalls, ToyPill, Vessel, Villi, CellPal, ScanLamp, SeekerMan, Snail, ToyGirl, DocFace, LampEye, DocMitt, AtticJunk, Ivy, WallPhoto, ClockMan, HolidayChair, ToyCup, FlyPaper, DeskScreen, WheelRoll, FaceMedal, NightPlant, ToyBird, ToyDuck, BabyAsleep, Molecule, LabGlass, LabBot, OldHead8, Gran, SleeveOne, BrushFist, BotArm, PaintCat, Plant8, Tower8, ToyCog, ToyCoin.
 
 ## Tried and kept: test sheets, first builds (whole pictures; not finished scenes)
 | thing | what it is | use |
@@ -308,7 +310,7 @@ Pieces out of them for other films, 49 of them (`parts.py find WORD`, `parts.py 
 | **actors**, **pawone**, **pawsheet**, **toons** | sheets: every pose and face of `Actor`, one hand large, all hands, the simple heads | look before drawing people |
 | **mvwalk**, **mvrun**, **mvstairs**, **mvladder**, **mvlift**, **mvpush**, **mvthink**, **mvscare** | recorded movements worn by a plain figure (`moved.tsx`) | choose layer one of a person |
 | **figsofa**, **figcrowd**, **figcar**, **figcliff**, **figjar**, **figmap**, **figdust**, **figtaste**, **figglow** | the figure kit in nine places (`figure.tsx`); judges: 48, hard shade over the face, thin necks | only as warning and for the places; people from `bodies.tsx` |
-| **c_stool**, **c_year**, **c_coin**, **c_crib**, **c_hunt**, **c_scope**, **c_fold**, **c_lock**, **c_exam**, **c_rust**, **c_week**, **c_doors**, **c_turn**, **c_town**, **c_paint**, **c_left** | first build of the film of the hundred years (`century1-6.tsx`): stool, calendar, coin, cradle, search in the bowel, lens, folding, protein as lock, doctor, robot, week, doors, turn, town, painting woman; judges 40, 45 | being redrawn as `h_*` in `bright1-8.tsx` |
+| **c_stool**, **c_year**, **c_coin**, **c_crib**, **c_hunt**, **c_scope**, **c_fold**, **c_lock**, **c_exam**, **c_rust**, **c_week**, **c_doors**, **c_turn**, **c_town**, **c_paint**, **c_left** | first build of the film of the hundred years (`century1-6.tsx`): stool, calendar, coin, cradle, search in the bowel, lens, folding, protein as lock, doctor, robot, week, doors, turn, town, painting woman; judges 40, 45 | replaced by `h_*` in `bright1-8.tsx`; kept for some of their parts |
 
 ## Upright whole pictures (`example/short`, x 360, y 640, w 720; learned from R8)
 | kind | what | lives by | say |

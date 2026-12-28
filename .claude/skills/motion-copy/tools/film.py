@@ -51,7 +51,7 @@ def pics():
         if e: r[n]['w'],r[n]['h']=Image.open(q).size
     return r
 def worlds(): return json.load(open(S+'/library/worlds.json'))
-THINGS={k for f in glob.glob(S+'/engine/src/things/*.tsx') for k in re.findall(r'^ (\w+):\(\{',open(f).read(),re.M)}
+THINGS={k for f in glob.glob(S+'/engine/src/things/*.tsx') for z in [open(f).read()] for k in re.findall(r'^ (\w+):\(\{',z,re.M)+[x for c in re.findall(r'^export const \w+Colors:any=\{([^}]*)\}',z,re.M) for x in re.findall(r'(\w+):',c)]}
 def used(o,k):
     if isinstance(o,dict):
         for a,b in o.items():

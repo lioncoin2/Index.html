@@ -127,7 +127,7 @@
    "layers": [
     {
      "type": "object",
-     "kind": "c_stool",
+     "kind": "h_stool",
      "id": "c_stool",
      "x": 640,
      "y": 360,
@@ -194,7 +194,7 @@
    "layers": [
     {
      "type": "object",
-     "kind": "c_year",
+     "kind": "h_year",
      "id": "c_year",
      "x": 640,
      "y": 360,
@@ -261,7 +261,7 @@
    "layers": [
     {
      "type": "object",
-     "kind": "c_coin",
+     "kind": "h_coin",
      "id": "c_coin",
      "x": 640,
      "y": 360,
@@ -315,7 +315,7 @@
    "layers": [
     {
      "type": "object",
-     "kind": "c_crib",
+     "kind": "h_crib",
      "id": "c_crib",
      "x": 640,
      "y": 360,
@@ -379,7 +379,7 @@
    "layers": [
     {
      "type": "object",
-     "kind": "c_hunt",
+     "kind": "h_hunt",
      "id": "c_hunt",
      "x": 640,
      "y": 360,
@@ -461,7 +461,7 @@
    "layers": [
     {
      "type": "object",
-     "kind": "c_lock",
+     "kind": "h_lock",
      "id": "c_lock",
      "x": 640,
      "y": 360,
@@ -571,7 +571,7 @@
    "layers": [
     {
      "type": "object",
-     "kind": "c_exam",
+     "kind": "h_exam",
      "id": "c_exam",
      "x": 640,
      "y": 360,
@@ -651,7 +651,8 @@
     "way": "a line leads from the belly to the screen that shows the inside",
     "name": "growth, AI helper on, AI off"
    },
-   "after": 0.95
+   "after": 0.95,
+   "face": "sorrow"
   },
   {
    "id": "s08",
@@ -663,7 +664,7 @@
    "layers": [
     {
      "type": "object",
-     "kind": "c_rust",
+     "kind": "h_rust",
      "id": "c_rust",
      "x": 640,
      "y": 360,
@@ -725,7 +726,7 @@
    "layers": [
     {
      "type": "object",
-     "kind": "c_week",
+     "kind": "h_week",
      "id": "c_week",
      "x": 640,
      "y": 360,
@@ -800,7 +801,7 @@
    "layers": [
     {
      "type": "object",
-     "kind": "c_doors",
+     "kind": "h_doors",
      "id": "c_doors",
      "x": 640,
      "y": 360,
@@ -861,7 +862,7 @@
    "layers": [
     {
      "type": "object",
-     "kind": "c_turn",
+     "kind": "h_turn",
      "id": "c_turn",
      "x": 640,
      "y": 360,
@@ -919,7 +920,7 @@
    "layers": [
     {
      "type": "object",
-     "kind": "c_town",
+     "kind": "h_town",
      "id": "c_town",
      "x": 640,
      "y": 360,
@@ -999,7 +1000,7 @@
    "layers": [
     {
      "type": "object",
-     "kind": "c_paint",
+     "kind": "h_paint",
      "id": "c_paint",
      "x": 640,
      "y": 360,
@@ -1052,7 +1053,8 @@
      "shot": 30
     }
    ],
-   "tells": "An old woman paints happily and badly while nobody needs it."
+   "tells": "An old woman paints happily and badly while nobody needs it.",
+   "face": "bliss"
   },
   {
    "id": "s14",
@@ -1065,7 +1067,7 @@
    "layers": [
     {
      "type": "object",
-     "kind": "c_left",
+     "kind": "h_left",
      "id": "c_left",
      "x": 640,
      "y": 360,
