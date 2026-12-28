@@ -135,7 +135,7 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 |---|---|
 | `swell` | **x**, w, **h** (h minus = dent, for a finger that presses) |
 | `red` | x, y, r, **k** 0 to 1.2 |
-| `tint` | x, y, r, ry, color, **k** |
+| `tint` | x, y, r, ry, color, **k**; or wave [seconds between two rings, how far, thickness]: rings that run out from x, y (cold, heat) |
 | `hole` | x, w, depth, **open** 0 to 1, color |
 | `pocket` | room under the skin: x, w, **h**, **fill** 1 to 0, **mend** 0 to 1 (new skin creeps from both edges to the middle; 2 = healed and gone), color |
 | `hair` | x, lean, **len** above the skin, **lift**, **curl** 0 to 1, side, **tip** (.1 = sharp), cuts [seconds], color `white`, thick, root, sleeve |
@@ -158,7 +158,7 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | place | `part` foot, hand, arm, head, back, leg (real shapes, CC0); `at` + `dir`: the skin point nearest to `at` seen from `dir`; `scale`; `rings` 4 (four times finer skin for fine marks) with `crop` 6.4 (throws away what lies farther than that); `camera` {**zoom**, **az**, **elev**, look} |
 | `bump` `dome` | x, y, w, **h** (dome: a full blister) |
 | `red` `paint` | x, y, r, **k**, color |
-| `blob` `drops` | x, y, r, **k** / n, t, color; blob also z, lump, seed, opacity, drape (1 = lies along the curve of the skin, for crusts), fade (1 to 0: goes pale at full size, better than shrinking), soft (colour of the spots in it; its rim then thins out, `rim` .3 firm to .72 wide), dull (1 = no gloss). A blob in a hole must be smaller than the hole, otherwise its walls cut it flat |
+| `blob` `drops` | x, y, r, **k** / n, t, color; blob also z, lump, seed, opacity, drape (1 = lies along the curve of the skin, for crusts), fade (1 to 0: goes pale at full size, better than shrinking), soft (colour of the spots in it; its rim then thins out, `rim` .3 firm to .72 wide), edge (colour its rim takes from the flesh round it: wounds, pus; lift it by z .03), deg (turned), dull (1 = no gloss). A blob in a hole must be smaller than the hole, otherwise its walls cut it flat |
 | `trickle` | wet trace that runs down over the skin: path [[x, y], ...], **k** 0 to 1, w, color, opacity, **fade** |
 | `plaster` | w, h, deg, t [on, off], **up**, **dx**, **dy** |
 | `scratch` | red lines that nails leave: lines [[x0, y0, x1, y1], ...], w, **k** 0 to 1 drawn, **fade** 1 to 0, raw (colour of the line), opacity: light scratches and deep ones are two acts; broken 1 = grazes with gaps |

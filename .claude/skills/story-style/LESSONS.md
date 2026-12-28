@@ -632,3 +632,16 @@ Fifteenth version of `scratch`: 7.9 of 10 from a fifteenth judge, the best so fa
 | thick rolls behind the nails, the same streak on each nail | folds .08 thick, one copy | folds .045, each nail its own window of light |
 | the pack rises on one fingertip | one finger that only pushes | two fingers from above, the second one with `flip`: they pinch |
 | lowest octave too strong | | `low` -4 dB; a soft wet sound while the pus rises |
+
+Sixteenth version of `scratch`: 7.8 of 10 from a sixteenth judge (v15 had 7.9: the same within the spread of the judges). Seventeenth version:
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| the nail floats in front of the skin it scrapes | `z` .45, and its path is longer than the groove | `z` .12, path ends where the groove ends |
+| pus like a pebble, for the fifth time | a body with its own hard outline laid on the skin | paint the wound into the skin (`paint`, `red`, a wide `scratch` line), one low dome of pus whose rim takes the colour of the flesh (`edge`), lifted a little (`z` .03) or the coloured rim is buried |
+| the sore does not lie in the scratch line | the line was cut off at the sore and too pale | one dark tear runs under the pus along the middle line |
+| mosquito with a hook for a mouth, legs in the air | thick curved tube, feet too far out | thin straight needle, feet nearer and lower, a small dent in the skin |
+| germs gone for half a second at the hit | the blood covered the old ones before the new ones came | the swarm starts at 8.9 s from the nail |
+| blue side stands still from 6 to 12 s | only slow changes | `tint` with `wave`: rings of cold run down from the pack; the swelling goes down further |
+| cold quiets the itch nerve: no source | | looked up: CDC says an ice pack reduces swelling and itching; source and caption added |
+| almost no bright sounds while the cells arrive | ticks of .02 s are too short to be heard under the drum | 13 small `pop` notes, uneven in time, -40 dB like the references |
