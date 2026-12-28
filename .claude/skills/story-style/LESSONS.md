@@ -258,3 +258,17 @@ Add one line per lesson. Delete a line that proves wrong.
 | a sound that should stop still rings for a fifth of a second | levels were interpolated from the middle of one step to the middle of the next | `sound.py` holds each step and changes within .05 s |
 | a stick narrows where a finger holds it | the finger cut into the stick | move the finger away until the full width of the stick shows |
 | foam looks like clay | smooth surface, small difference between lit and shaded parts | fine noise in the thickness, stronger bump, lit part at full white, shaded part about a third darker |
+
+## Toenail film (second film made from a topic name)
+| symptom | cause | cure |
+|---|---|---|
+| a cut piece disappears in the air | it was hidden after a fixed time while still in the picture | let the tool carry the piece out; run a jump test over all frames (a change over twice the local median that is no cut and no fast tool) |
+| a piece slides through the tool that cut it | piece and tool move on their own paths | one path: the piece takes the place and turn of the jaws from the moment of the cut |
+| the tool sinks into skin like into fog | only the tool moves | calculate the lower outline of the tool and keep the skin under it (`y1` in `nail.js`) |
+| the inside tool is not recognised | only the biting part was drawn | draw the parts people know it by: pin, lever, bright edges |
+| the good side breaks its own rule (nail shorter than the toe) | the advice was read, the picture not measured against it | write the advice as a line in the picture and compare: free edge level with the tip of the toe |
+| the result shot is dead for five seconds | the result is complete in its first frame | start it half developed and close to the spot, let it grow for two seconds, bring the last sign (pus) one second later, camera pulls back |
+| inside and outside look like two different places | hard cut between them | before the cut the camera moves to the exact spot, after the inside act it starts from the same spot |
+| germs leave the good side by themselves | no cause was drawn | something takes them away: they sit on the free edge and leave with the clipping |
+| stair pattern on smooth skin | a colour edge narrower than the mesh step, not a shadow | make colour edges at least three mesh steps wide; test by switching the shadow off once |
+| a slit in the side of a cut body | end cap bulges, the front cap is straight | the bulge starts at zero on the first row |
