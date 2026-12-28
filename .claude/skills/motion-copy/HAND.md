@@ -69,6 +69,7 @@ The light is an actor too: when the story turns, move it, change its colour (gre
 | twenty-seven left-over things, first go with an even rim; faults named: rim is a sticker, paper-doll people with one face, one thing on an empty glow, copies of one shape, mid-bright all over. Answered by the fading rim + hard shadow in `RimLit` and by `PoseOne`; not judged again yet | 44 | 48 | 57 | 38 | 28 | 40 | 50 | 23 of 23 |
 | sixty new things from knowledge (vehicles, places, forces, people who do something), quality up to 6; faults named: natural colours, a post card, whole side view in the centre, same light recipe on all | 38 | 45 | 30 | 50 | 25 | 40 | 50 | 25 of 25 |
 | eighteen animals; faults named: neutral stand from the side, limbs with seams, even rim | 36 | 35 | 35 | 40 | 25 | 35 | 45 | 24 of 24 |
+| the vehicles, places and forces once more, same drawings, now with a studied colour ladder where natural colours stood, camera close and tilted; faults named: one face for all, straight outlines, edge strip on everything, tilt and dust dots in every picture | 53 | 52 | 55 | 54 | 38 | 58 | 56 | 24 of 24 |
 
 The second judge of the last row put all twelve of our pictures into the better group and four studied pictures into the weaker one: the first exam that did not find us. The first judge of the row found all, at 68. One such result is no proof; the next exam needs more than four scenes. Eleven pairs (studied frame above, copy below) got 67 on average: layout 85, shapes 66, light 80, detail 63, finish 66; people 45, spray, coins and boats 57.
 
