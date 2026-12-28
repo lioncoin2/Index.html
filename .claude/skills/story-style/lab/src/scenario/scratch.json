@@ -9,7 +9,7 @@
   "bad": "grows with each round of scratching, then breaks through",
   "good": "none"
  },
- "threat": "germs from the nails and from the skin",
+ "threat": "germs from the nails and from the skin itself",
  "because": "Because nails take the top layer away while the itch gets stronger, one scratches again and deeper until germs can enter; cold calms the bite and the skin stays closed.",
  "hero": "the top layer of the skin over the bite, and the itch nerve below it",
  "verdict": "most know it and do it anyway",
@@ -56,7 +56,7 @@
    ],
    "link": "because the top layer is thin now, germs from the nail stay in the groove",
    "bad": "green germs drop from the nail into the groove",
-   "good": "the same germs land on the cloth and the closed skin",
+   "good": "germs lie on the skin here too, but the skin is closed",
    "camera": "begins to come closer",
    "sound": "small rising ticks",
    "source": 2
@@ -80,7 +80,7 @@
    ],
    "link": "because the body fights the germs, pus gathers and the place swells",
    "bad": "yellow pus fills the wound, white cells round it",
-   "good": "the cloth goes away and the germs with it, skin closed and calm",
+   "good": "the cloth goes away, the germs still lie outside on the closed, calm skin",
    "camera": "nearest, then still",
    "sound": "drum ends",
    "source": 1
@@ -91,7 +91,7 @@
     19.1
    ],
    "link": "because of that, the arm looks like this",
-   "bad": "open sore in the middle of the scratch lines, wide redness",
+   "bad": "the scratch lines open to a sore, it swells, redness spreads, pus comes up",
    "good": "skin closed, a small pink spot",
    "camera": "from the other side, swings back",
    "sound": "low falling tone"
@@ -338,33 +338,33 @@
       3.0,
       0,
       3.2,
-      -0.16,
+      -0.3,
       3.66,
-      -0.13,
+      -0.24,
       3.8,
       0,
       4.4,
       0,
       4.55,
-      -0.18,
+      -0.32,
       4.95,
-      -0.14,
+      -0.26,
       5.1,
       0,
       5.7,
       0,
       5.85,
-      -0.18,
+      -0.32,
       6.25,
-      -0.14,
+      -0.26,
       6.4,
       0,
       8.7,
       0,
       8.82,
-      -0.2,
+      -0.34,
       9.12,
-      -0.16,
+      -0.26,
       9.25,
       0
      ]
@@ -375,7 +375,8 @@
      "x": 0.05,
      "w": 0.85,
      "rim": 0.75,
-     "top": 0.2,
+     "top": 0.07,
+     "dome": 0.13,
      "opacity": 0.95,
      "k": [
       9.3,
@@ -584,14 +585,14 @@
     {
      "do": "jet",
      "color": "#d0262b",
-     "n": 44,
+     "n": 24,
      "x": 0.05,
      "y": 0.25,
      "t": [
       9.05,
-      9.75
+      9.6
      ],
-     "up": 6.2,
+     "up": 5.2,
      "g": 15,
      "out": 1.5,
      "splat": 0,
@@ -746,61 +747,39 @@
       4,
       1,
       13.2,
-      0.55
+      0.6
+     ],
+     "sag": [
+      3.5,
+      1.16,
+      3.95,
+      0.9,
+      4.3,
+      1.0
      ]
     },
     {
      "do": "germs",
-     "n": 9,
+     "n": 22,
      "from": [
-      0.2,
-      4.4
+      0,
+      0.6
      ],
-     "spread": 2.6,
+     "spread": 3.4,
      "to": [
       0,
-      0.4
+      0.2
      ],
      "r": [
-      1.6,
-      0.05
-     ],
-     "on": "sheet",
-     "t": [
-      6.3,
-      8.7
-     ],
-     "seed": 4,
-     "size": 0.8
-    },
-    {
-     "do": "germs",
-     "n": 26,
-     "from": [
-      0.2,
-      4.4
-     ],
-     "spread": 2.6,
-     "to": [
-      0,
-      0.24
-     ],
-     "r": [
-      2.0,
-      0.04
+      3.5,
+      0.03
      ],
      "on": "skin",
      "t": [
-      13.7,
-      15.2
-     ],
-     "travel": 0.9,
-     "dx": [
-      15.0,
       0,
-      16.6,
-      1.5
+      0.4
      ],
+     "travel": 0.5,
      "seed": 12,
      "size": 0.8
     }
@@ -836,8 +815,10 @@
    "camera": {
     "zoom": [
      -7.4,
-     1.42,
-     -3,
+     1.2,
+     -5.2,
+     1.62,
+     -2.9,
      1.24,
      0,
      1.32,
@@ -851,7 +832,9 @@
     ],
     "az": [
      -7.4,
-     -12,
+     -24,
+     -4.6,
+     -2,
      -2,
      6,
      2.7,
@@ -934,15 +917,15 @@
    "bad": [
     {
      "do": "fuzz",
-     "n": 420,
+     "n": 760,
      "deg": 184,
-     "len": 0.11,
+     "len": 0.12,
      "area": [
       2.3,
       0.95
      ],
      "x": 0.6,
-     "free": 0.75
+     "free": 0.5
     },
     {
      "do": "bump",
@@ -992,6 +975,8 @@
      "r": 1.35,
      "k": [
       -7.4,
+      0.35,
+      -6.2,
       0.95,
       -4.9,
       0.95,
@@ -1004,7 +989,9 @@
      "w": 0.62,
      "h": [
       -7.4,
-      0.24,
+      0.07,
+      -6.0,
+      0.3,
       -4.9,
       0.24,
       -4.1,
@@ -1045,13 +1032,57 @@
      ],
      "fade": [
       -7.4,
-      0.95,
+      0.8,
+      -6.4,
+      0.8,
       -4.9,
-      0.95,
+      0.8,
       -4.1,
       0
      ],
-     "w": 0.036
+     "w": 0.012,
+     "raw": "#cf4c42",
+     "opacity": 0.7
+    },
+    {
+     "do": "scratch",
+     "lines": [
+      [
+       -0.318,
+       -0.509,
+       0.233,
+       0.373
+      ],
+      [
+       0.136,
+       -0.763,
+       0.681,
+       0.108
+      ],
+      [
+       0.657,
+       -0.861,
+       1.09,
+       -0.168
+      ]
+     ],
+     "k": [
+      -9,
+      1
+     ],
+     "fade": [
+      -7.4,
+      0,
+      -6.3,
+      0.9,
+      -4.9,
+      0.9,
+      -4.1,
+      0
+     ],
+     "w": 0.034,
+     "broken": 1,
+     "raw": "#a82a28"
     },
     {
      "do": "scratch",
@@ -1171,46 +1202,15 @@
      "opacity": 0.7
     },
     {
-     "do": "paint",
-     "color": "#a3262a",
-     "x": 0.02,
-     "y": 0.0,
-     "r": 0.24,
-     "k": [
-      -7.4,
-      0.85,
+     "do": "bump",
+     "w": 0.33,
+     "h": [
+      -7.3,
+      0,
+      -5.9,
+      0.13,
       -4.9,
-      0.85,
-      -4.1,
-      0
-     ]
-    },
-    {
-     "do": "paint",
-     "color": "#8c1f22",
-     "x": -0.1,
-     "y": -0.17,
-     "r": 0.13,
-     "k": [
-      -7.4,
-      0.85,
-      -4.9,
-      0.85,
-      -4.1,
-      0
-     ]
-    },
-    {
-     "do": "paint",
-     "color": "#7a1518",
-     "x": 0.12,
-     "y": 0.17,
-     "r": 0.12,
-     "k": [
-      -7.4,
-      0.85,
-      -4.9,
-      0.85,
+      0.13,
       -4.1,
       0
      ]
@@ -1219,59 +1219,67 @@
      "do": "bump",
      "w": 0.17,
      "h": [
-      -7.4,
-      -0.05,
+      -7.3,
+      0,
+      -6.1,
+      -0.2,
       -4.9,
-      -0.05,
+      -0.2,
       -4.1,
       0
      ]
     },
     {
      "do": "paint",
-     "color": "#dcb468",
-     "x": 0.03,
-     "y": 0.05,
+     "color": "#b3262a",
+     "x": 0.02,
+     "y": 0.0,
+     "r": 0.21,
+     "k": [
+      -7.3,
+      0,
+      -6.4,
+      0.95,
+      -4.9,
+      0.95,
+      -4.1,
+      0
+     ]
+    },
+    {
+     "do": "paint",
+     "color": "#6d1216",
+     "x": 0.02,
+     "y": 0.0,
      "r": 0.12,
      "k": [
-      -7.4,
-      0.9,
+      -7.2,
+      0,
+      -6.2,
+      0.95,
       -4.9,
-      0.9,
-      -4.1,
-      0
-     ]
-    },
-    {
-     "do": "paint",
-     "color": "#dcb468",
-     "x": -0.04,
-     "y": -0.07,
-     "r": 0.1,
-     "k": [
-      -7.4,
-      0.85,
-      -4.9,
-      0.85,
+      0.95,
       -4.1,
       0
      ]
     },
     {
      "do": "blob",
-     "color": "#ecd690",
-     "x": 0.03,
-     "y": 0.04,
+     "color": "#b02428",
+     "x": 0.0,
+     "y": -0.0,
      "r": [
-      0.11,
-      0.13,
-      0.055
+      0.17,
+      0.19,
+      0.05
      ],
-     "lump": 0.07,
-     "z": 0.015,
-     "opacity": 0.85,
+     "lump": 0.04,
+     "z": 0.0,
+     "opacity": 0.8,
      "k": [
-      -7.4,
+      -7.0,
+      0,
+      -6.3,
       1,
       -4.9,
       1,
@@ -1281,19 +1289,21 @@
     },
     {
      "do": "blob",
-     "color": "#ecd690",
-     "x": -0.05,
-     "y": -0.08,
+     "color": "#dcbc68",
+     "x": 0.01,
+     "y": 0.005,
      "r": [
-      0.075,
-      0.065,
-      0.04
+      0.13,
+      0.145,
+      0.068
      ],
-     "lump": 0.07,
-     "z": 0.012,
-     "opacity": 0.85,
+     "lump": 0.13,
+     "z": 0.022,
+     "opacity": 0.84,
      "k": [
-      -7.4,
+      -6.6,
+      0,
+      -5.6,
       1,
       -4.9,
       1,
@@ -1352,21 +1362,41 @@
      ],
      "deg": 58,
      "tilt": 24,
+     "open": [
+      -0.9,
+      0.3,
+      0,
+      0.1,
+      0.3,
+      0,
+      0.74,
+      1,
+      1.04,
+      0,
+      1.48,
+      1,
+      1.76,
+      0,
+      2.16,
+      1,
+      2.7,
+      0.3
+     ],
      "scale": 0.52
     }
    ],
    "good": [
     {
      "do": "fuzz",
-     "n": 420,
+     "n": 760,
      "deg": 184,
-     "len": 0.11,
+     "len": 0.12,
      "area": [
       2.3,
       0.95
      ],
      "x": 0.6,
-     "free": 0.75,
+     "free": 0.5,
      "under": [
       0.55,
       9,
@@ -1381,9 +1411,11 @@
      "w": 0.44,
      "h": [
       -7.4,
-      0.09,
+      0.17,
+      -5.4,
+      0.08,
       -4.9,
-      0.09,
+      0.08,
       -3.9,
       0,
       -2.5,
@@ -1418,9 +1450,11 @@
      "r": 0.5,
      "k": [
       -7.4,
-      0.5,
+      0.62,
+      -5.4,
+      0.42,
       -4.9,
-      0.45,
+      0.4,
       -3.9,
       0.0,
       -2.5,

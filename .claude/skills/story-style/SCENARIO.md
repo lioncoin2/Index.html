@@ -149,7 +149,7 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | `nerve` | the nerve that feels, branches right under the skin, light runs along it: x, **k** 0 calm to 1.2 blazing |
 | `scrape` | a tool scrapes a layer off: x0, x1, depth (this stroke), **k** 0 to 1 how far it has come, **heal**. Several strokes add up; make each one narrower and deeper |
 | `pool` | x, w (half width looked at), rim (where the rim is measured), top (how far below the rim), dome (height of the arch), **k** 0 to 1, color, opacity: blood or pus that fills an opening from the bottom, level on top |
-| `ice` | ice cubes that lie on the `sheet` written before it and leave with it: at [[x, z, turn], ...], size, **k** 1 to 0 melting; a thin cloth hangs over them |
+| `ice` | ice cubes that lie on the `sheet` written before it and leave with it: at [[x, z, turn], ...], size, **k** 1 to 0 melting; a cloth hugs them, **sag** 1.16 to 1 = it settles when it lands |
 | `fibres` | scar: x, w, y0, y1, **k** |
 | `tool` | kind needle, swab, tweezers, scissors, razor, finger, nail (one finger from the side, edge of the nail at the point, germs under it); path [second, x, y, ...]; **deg**, **open**, on `"skin"` |
 
@@ -161,11 +161,11 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 | `blob` `drops` | x, y, r, **k** / n, t, color |
 | `trickle` | wet trace that runs down over the skin: path [[x, y], ...], **k** 0 to 1, w, color, opacity, **fade** |
 | `plaster` | w, h, deg, t [on, off], **up**, **dx**, **dy** |
-| `scratch` | red lines that nails leave: lines [[x0, y0, x1, y1], ...], w, **k** 0 to 1 drawn, **fade** 1 to 0, raw (colour of the line), opacity: light scratches and deep ones are two acts |
+| `scratch` | red lines that nails leave: lines [[x0, y0, x1, y1], ...], w, **k** 0 to 1 drawn, **fade** 1 to 0, raw (colour of the line), opacity: light scratches and deep ones are two acts; broken 1 = grazes with gaps |
 | `fuzz` | the short hairs of an arm or leg: n, deg (along the limb), len, area [x, y], free (radius without hairs round the spot), under [from, to, x, y, half width, half height] (hidden while something lies on them) |
 | `pack` | ice in a folded cloth held by two fingers: t [on, off], **up**, **dx**, **dy** |
 | `mosquito` | lands, stings, leaves: t [seen from, stands from, leaves at, gone at], x, y, deg, size, from, to |
-| `tool` kind `claw` | a hand that scratches, seen from the back: path as for `tool`, deg = towards the hand |
+| `tool` kind `claw` | a hand that scratches, seen from the back: path as for `tool`, deg = towards the hand, **open** 0 to 1 = the fingers curl one after another |
 | `tool` | path [second, x, y, z, ...], **deg**, **tilt**, scale; `hold` 2.2 puts two fingers on it at that distance from the tip, `grip` where the coloured handle of the needle begins |
 | `relief` (beside `part`) | bones, tendons, creases the plain body lacks: [{x, y, wx, wy, deg, h}], h minus = groove, `lines` n = fine creases. `wall` false: no shadow on the background |
 **Ledger films** have no inside and outside. Their stage is one part, `ledger` (yard with a pile of notes, a counter, two signs, one thing; `p_ledger.json` is a full example, the numbers at the top of `src/v3.js` are the mower film):

@@ -487,3 +487,15 @@ Third version of `scratch`: 6.5 of 10 from a third judge (each judge sees the fi
 | tones never stop | the held notes (`fill`) of the ear film were still in every scenario film | only the lowest layer is kept |
 | germs rain on the ice | suggests that the ice keeps germs away | few there; the many land on the closed skin afterwards, that is the point |
 
+Fourth version of `scratch`: 7 of 10 from a fourth judge. Fifth version:
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| the result at 16.6 s stands still | sore, redness and pus were all there on the first frame after the cut | the result happens on screen: start from the light scratches, then the lines open, the sore rises, pus comes last (about 1.8 s); camera swings 22 degrees in the same time |
+| the scratching hand is a stamp | one pose for three strokes | `open` of the `claw` tool curls the fingers one after another during each stroke |
+| the ice looks like a plastic tub | thin stiff shell with air round the cubes | thicker cloth close to the cubes, uneven folds, `sag`: it settles when it lands |
+| germs fall out of the air on the good side | put there to show the difference | they lie on the skin from the start and stay there; the difference is closed skin, not the ice |
+| blood jumps like hard seeds | only a jet | fewer drops, the pool wells up over the rim (`dome`) |
+| hairs in clumps with bald places | random positions | evenly spread sequence with random length and angle (`fuzz`) |
+| sounds of cells, germs and pus too faint after the turn | every accompanying sound was lowered by the same factor | after the turn these are raised by half instead of lowered (`scenario.py cues`) |
+
