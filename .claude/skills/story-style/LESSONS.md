@@ -524,3 +524,13 @@ Sixth version of `scratch`: 7.3 of 10 from a sixth judge. Seventh version:
 | nails stuck on, their root like a wire | a separate roll of skin | the fold is part of the finger's own shape |
 | sound after the turn first too soft, then 7 dB too loud | the germs began before the time limit of the rule; then the factor was guessed | measure 800 to 2500 Hz per half second against two references after each change (theirs: about -30 to -37 dB) |
 
+Seventh version of `scratch`: 7.4 of 10 from a seventh judge. Eighth version:
+
+| What was seen | Cause | What to do |
+|---|---|---|
+| the hand reads as toes when only the tips are in the picture | first joint 3.5 half widths behind the tip, the back of the hand right after it | measured proportions of a finger: nail root at 2.1, last joint at 3.1, middle joint at 6, knuckle at 10 to 11 half widths (`claw`); the middle joint is the highest point |
+| after the cut the injury starts again from nothing, for half a second the good side looks worse | everything began at zero to show it growing | the red, swollen, open bite is there on the first frame, only the pus and the depth grow; the good spot starts paler |
+| deep line runs over the rim of the sore | drawn straight through | lines stop at the rim, stubs shorter than half a line are left out |
+| germs in the middle only on the good side | hidden from the start on the bad side | same germs until the first scrape |
+| all scrapes sound alike | one noise for seven strokes | each stroke gets its own pitch and rate (`scenario.py cues`) |
+
