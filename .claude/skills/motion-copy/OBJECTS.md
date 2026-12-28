@@ -362,3 +362,9 @@ What the films still held (`example/found`, drawn with light on every form): `ga
 Common things, not studied, weak until judged (`example/common`): eyecut toothcut bloodrun atomshells moonnear sunfamily skywatcher hungbridge clockwall cogtrain handphone greenpower openbook keylock magnetpull steelsafe boxtv filmcam fourblade skincut earcut chessfight lawhammer cellbars warrocket
 
 People who do something, one jointed body with lists of poses (`example/doers`): `ballkick` · `swimsea` · `boxring` · `hammersite` · `oldbench` (old person, stick, dog) · `dancefloor`
+
+Forces of nature and organs (`example/forces`): `bigwave` `twister` `dunesand` `bergunder` `bergbreak` `landslide` `quaketown` `firewood` `junglefall` `floodstreet` `glassbreak` `snowslide` `stormwaves` `heartopen` `stomachcut` `livernear` `bowelhairs` `lungfill` `musclepull` `bonecut` `nervehand` `wombcord`
+
+Vehicles, machines, places (`example/wheels`): `trainbridge` `cargosea` `subbeam` `heliflight` `bikerider` `motoride` `oildusk` `redrover` `cranesite` `boxport` `planerise` `barnfarm` `rockcastle` `oldtemple` `awnstreet` `homekitchen` `schoolroom` `daystreet` `robotwalk` `gearline`
+
+Animals (`example/beasts`): `whaleswim` `sharkside` `snakecrawl` `spiderweb` `beeflower` `butterflyfly` `horserun` `lionwalk` `wolfhowl` `elephantwalk` `meadowtwo` `henyard` `dinohunt` `dinotree` `dinofly` `antwalk` `camelwalk` `penguinice`

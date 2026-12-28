@@ -1,0 +1,569 @@
+{
+ "title": "Things with wheels and places",
+ "exam": true,
+ "lines": [],
+ "pictures": {},
+ "rigs": {},
+ "scenes": [
+  {
+   "id": "s01",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "a line cuts through the land",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "trainbridge",
+     "id": "trainbridge",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r5",
+     "shot": 12
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "lines": [],
+   "sec": 3,
+   "world": "lake-day",
+   "why": "one ship carries a town",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "cargosea",
+     "id": "cargosea",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r6",
+     "shot": 35
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "lines": [],
+   "sec": 3,
+   "world": "deep",
+   "why": "light goes where no sun is",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "subbeam",
+     "id": "subbeam",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r7",
+     "shot": 58
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "lines": [],
+   "sec": 3,
+   "world": "day-violet",
+   "why": "help comes from above",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "heliflight",
+     "id": "heliflight",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r7",
+     "shot": 7
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "lines": [],
+   "sec": 3,
+   "world": "honey",
+   "why": "two wheels and one body",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "bikerider",
+     "id": "bikerider",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r5",
+     "shot": 10
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "lines": [],
+   "sec": 3,
+   "world": "club-orange",
+   "why": "faster than the evening",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "motoride",
+     "id": "motoride",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r6",
+     "shot": 223
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "lines": [],
+   "sec": 3,
+   "world": "ember",
+   "why": "it nods all night",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "oildusk",
+     "id": "oildusk",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r5",
+     "shot": 12
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "lines": [],
+   "sec": 3,
+   "world": "gold",
+   "why": "nobody is here but the machine",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "redrover",
+     "id": "redrover",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r3",
+     "shot": 33
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "lines": [],
+   "sec": 3,
+   "world": "lake-day",
+   "why": "a house grows from the top",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "cranesite",
+     "id": "cranesite",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r5",
+     "shot": 51
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "lines": [],
+   "sec": 3,
+   "world": "day-violet",
+   "why": "all goods pass one gate",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "boxport",
+     "id": "boxport",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r7",
+     "shot": 57
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "lines": [],
+   "sec": 3,
+   "world": "lake-day",
+   "why": "the ground lets go",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "planerise",
+     "id": "planerise",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r5",
+     "shot": 58
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "lines": [],
+   "sec": 3,
+   "world": "lime-page",
+   "why": "here the bread begins",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "barnfarm",
+     "id": "barnfarm",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r7",
+     "shot": 45
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "lines": [],
+   "sec": 3,
+   "world": "day-violet",
+   "why": "who sits high is safe",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "rockcastle",
+     "id": "rockcastle",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r5",
+     "shot": 12
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "the fire is still kept",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "oldtemple",
+     "id": "oldtemple",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r5",
+     "shot": 12
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "lines": [],
+   "sec": 3,
+   "world": "honey",
+   "why": "everybody needs something",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "awnstreet",
+     "id": "awnstreet",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r5",
+     "shot": 53
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "home is where it steams",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "homekitchen",
+     "id": "homekitchen",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r5",
+     "shot": 53
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "a hand goes up",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "schoolroom",
+     "id": "schoolroom",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r4",
+     "shot": 0
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "lines": [],
+   "sec": 3,
+   "world": "lake-day",
+   "why": "you walk to work",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "daystreet",
+     "id": "daystreet",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r7",
+     "shot": 21
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "lines": [],
+   "sec": 3,
+   "world": "indigo",
+   "why": "it learned to walk",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "robotwalk",
+     "id": "robotwalk",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r6",
+     "shot": 224
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "lines": [],
+   "sec": 3,
+   "world": "maze-night",
+   "why": "one wheel turns them all",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "gearline",
+     "id": "gearline",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r6",
+     "shot": 1
+    }
+   ]
+  }
+ ]
+}

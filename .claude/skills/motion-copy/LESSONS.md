@@ -82,6 +82,12 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md`; change them there. R
 11. A long shot (18 s) holds because its subject changes five times: name, judge, rain, ball, face.
 12. Living at rest: a lean of 6 degrees and a hop of 3 px per body. With 2.5 degrees only .44 of the studied fields moved.
 
+## beasts
+1. Solve the leg from the foot: fix the foot on the sliding ground, then find hock and knee from it, hind knee forward and fore elbow back (`lg`, `ik`). Then feet do not slide and joints do not come apart.
+2. Body, neck and near legs are one path of parts that turn the same way (`cap`, `tube`, `shp`), lit once with `BeastLit`; `RimLit` would cut holes where parts overlap.
+3. Look at five moments inside one step, not at one still: a tail or a leg can be right at one moment and wrong at the next.
+4. One layer that darkens everything far from the light (`Sink`) and a seed per tree answer "mid-bright everywhere" and "copies of one shape".
+
 ## board
 1. Inside of a head = one body cut in two halves that run to the edges in .4 s, the words stand between them. Violet woven light above and below, black band in the middle: the viewer knows "this is only thought" without a sound.
 2. A crowd gets human through NAMES: they float loose .7 s, then jump into rows one by one (arrivals spread over 1 s, in no order), the name is typed only after landing.
@@ -179,6 +185,11 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md`; change them there. R
 9. Thought becomes readable in three steps in the same two boxes: signs (2.8 s still), a roll of .7 s, code (3 s), then boxes jump into speech bubbles. The eye goes to the second box first, then up to the first, body tilts 13 and -20 degrees.
 10. A tall thing gets a master: camera falls back .65 in 7 s without a stop, at 3.1 the judge fades in behind the rays, looks right, left, then at us.
 11. Thirty-three rewards: flags run left to right .12 s apart, row by row; the big light opens before the first row is finished, so number and light grow together.
+
+## forces
+1. Several outlines in one path (a hand of capsules) need `RimLit sh={0}`: the shadow leaves dark patches where the parts overlap. Put a shadow copy of the limb under it.
+2. A hose or an organ is cut off straight, never with a smooth closing curve, else its end looks torn; every seam lies behind the next vessel.
+3. Sponge, bone and foam are holes cut out of one light shape; drawn as crossing lines they look like noodles.
 
 ## found
 1. A list of what is missing is made with the eyes on the sheets of all shots, not from the notes of the shots: galaxies, a family, the womb, a walking person and a place to eat stood in the films but in no list.
@@ -352,3 +363,8 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md`; change them there. R
 7. Three failures in a row must not be equal: 2.7 s waiting, .35 s, .8 s; the body changes colour with the last one.
 8. Near face, slit of an eye, one red ray through the picture, short sentence in brackets: threat in 2 s.
 9. Wall of eyes: every eye looks somewhere else, all blink alone. Camera back in three steps, word melts on the last.
+
+## wheels
+1. Compute the joints: put hands and feet on the real pedal, crank or tool, then get the angles from the two lengths (`sitK`, `bend`). A rider is drawn twice: whole behind the machine, then the near limbs in front.
+2. Things that pass carry their own number, not their place in the row (`pass()`), so size, lean and colour stay with the thing and no two are alike.
+3. The near dark shape stands in the lower quarter or a corner; in the first round it crossed the main thing in five scenes.

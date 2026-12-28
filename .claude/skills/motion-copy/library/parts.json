@@ -6676,6 +6676,1437 @@
 "fault": "not judged yet",
 "props": "x,y,r=34,a=0",
 "from": []
+},
+"CurlWave": {
+"file": "forces.tsx",
+"what": "ship-high wave that curls and breaks",
+"words": "wave tsunami breaker curl surf foam",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; falling lip lands as a straight foam column",
+"props": "id,t,x=0,y=0,k=1,at=.2,d=2.7,c=['#d8fff0','#12a8b8','#0a2c78']",
+"from": [
+[
+"r6",
+35
+]
+]
+},
+"SmallTrawler": {
+"file": "forces.tsx",
+"what": "small fishing boat",
+"words": "boat trawler fishing ship cabin rocking",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; ",
+"props": "id,t,x,y,k=1,r=0,c=['#ffd0a0','#e8402c','#6c1040']",
+"from": [
+[
+"r6",
+35
+]
+]
+},
+"SwellRow": {
+"file": "forces.tsx",
+"what": "row of water heaps",
+"words": "water swell sea waves flood surface",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; a layer, not a subject",
+"props": "id,t,y,a=20,l=220,v=40,c=['#d8fff0','#1494b4','#0a3478'],foam=true,sharp=1,dy=8",
+"from": [
+[
+"r6",
+35
+]
+]
+},
+"WindFunnel": {
+"file": "forces.tsx",
+"what": "tornado from the side",
+"words": "tornado funnel twister whirlwind storm debris",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; dust at the foot like stones",
+"props": "id,t,x=640,y=590,h=470,c=['#e8e0f0','#8478a8','#2c2050'],lift=true",
+"from": [
+[
+"r7",
+22
+]
+]
+},
+"FarmHome": {
+"file": "forces.tsx",
+"what": "small red farmhouse",
+"words": "farm barn house cottage home red",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; front view only",
+"props": "id,t,x,y,k=1,r=0",
+"from": [
+[
+"r7",
+22
+]
+]
+},
+"SandDune": {
+"file": "forces.tsx",
+"what": "dune, lit half and shaded half, sand smoke",
+"words": "desert dune sand wind ripples dry",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; wind streaks thin",
+"props": "id,t,x,y,w=500,h=200,m=1,c=['#fff0b0','#fcb03c','#e07820'],sh=['#a83c4c','#5c1c54'],smoke=1",
+"from": [
+[
+"r2",
+2
+]
+]
+},
+"IceBlock": {
+"file": "forces.tsx",
+"what": "ice berg above and under water",
+"words": "iceberg ice arctic underwater hidden cold",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; ",
+"props": "id,t,x,y,w=400,a=170,b=300,r=0,c=['#ffffff','#a8e4fc','#5c7ce0'],u=['#8cfcf4','#2cb4e4','#1438a8'],dry=false",
+"from": [
+[
+"r5",
+9
+]
+]
+},
+"FarWhale": {
+"file": "forces.tsx",
+"what": "whale, far off",
+"words": "whale sea animal deep swim tail",
+"mark": "weak",
+"fault": "drawn from the real thing, light after the shot named; tail thin; only for far away",
+"props": "id,t,x,y,k=1,c=['#5cd4f0','#1c4ca8','#0c1c68']",
+"from": [
+[
+"r5",
+9
+]
+]
+},
+"IceFront": {
+"file": "forces.tsx",
+"what": "front of an ice river, a tower breaks off",
+"words": "glacier calving ice cliff collapse melting",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; ribs of the wall even",
+"props": "id,t,y=520,at=.5,c=['#fff4e0','#a0e0fc','#4c64d0']",
+"from": [
+[
+"r7",
+81
+]
+]
+},
+"SplashCrown": {
+"file": "forces.tsx",
+"what": "water thrown up by a falling mass",
+"words": "splash water impact drops fountain burst",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; happens once",
+"props": "id,t,x,y,at=1,w=200,h=240,c=['#ffffff','#9cdcf8','#4c78dc']",
+"from": [
+[
+"r7",
+81
+]
+]
+},
+"PineOne": {
+"file": "forces.tsx",
+"what": "pine, each id its own outline",
+"words": "pine tree forest fir conifer wood",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; ",
+"props": "id,t,x,y,k=1,r=0,sh=0,c=['#b4f08c','#1c8c5c','#0c3c50']",
+"from": [
+[
+"r7",
+22
+]
+]
+},
+"SlidingHill": {
+"file": "forces.tsx",
+"what": "grass blocks and trees ride down on mud",
+"words": "landslide mud slope collapse hill soil",
+"mark": "weak",
+"fault": "drawn from the real thing, light after the shot named; mud is one long loaf",
+"props": "id,t,at=.35,d=2.5,g",
+"from": [
+[
+"r7",
+22
+]
+]
+},
+"ShakeHouse": {
+"file": "forces.tsx",
+"what": "town house that shakes and cracks",
+"words": "house building town windows crack shake",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; front view only",
+"props": "id,t,x,y,w=130,h=220,q=0,br=0,sty=0,r=0,c=['#ffe0b0','#f07c4c','#8c2c5c'],roof=['#d8c8ff','#6c4cb0','#341c6c'],on='#ffe46c',lit=.62",
+"from": [
+[
+"r7",
+22
+]
+]
+},
+"SwayLamp": {
+"file": "forces.tsx",
+"what": "street lamp that swings",
+"words": "lamp street light post night sway",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; ",
+"props": "t,x,y,h=190,r=0,c='#2c1c54',on='#fff0a0'",
+"from": [
+[
+"r7",
+22
+]
+]
+},
+"DriftCar": {
+"file": "forces.tsx",
+"what": "car from the side",
+"words": "car vehicle road drive float side",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; simple",
+"props": "id,x,y,k=1,r=0,way=0,c=['#ffd8c0','#f0484c','#6c1448'],lamp=false",
+"from": [
+[
+"r7",
+22
+]
+]
+},
+"GroundRift": {
+"file": "forces.tsx",
+"what": "ground tears open",
+"words": "earthquake crack fissure ground split chasm",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; inner wall flat",
+"props": "id,t,e,x=640,y=446,c=['#ffd49c','#b85c4c','#5c1c4c']",
+"from": [
+[
+"r7",
+22
+]
+]
+},
+"BlazeWall": {
+"file": "forces.tsx",
+"what": "wall of flames",
+"words": "fire flames burn blaze wildfire heat",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; foot flat: hide it behind ground",
+"props": "id,t,x,y,w=400,h=200,n=9,c=['#e0281c','#fc7c14','#ffcc2c','#fff8b0'],o=1",
+"from": [
+[
+"r7",
+57
+]
+]
+},
+"FallCurtain": {
+"file": "forces.tsx",
+"what": "waterfall with foam",
+"words": "waterfall cascade falls river mist water",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; upper edge even",
+"props": "id,t,x,y,w=230,h=420,c=['#ffffff','#7ce4f4','#1c84c4']",
+"from": [
+[
+"r2",
+22
+]
+]
+},
+"PaneBreak": {
+"file": "forces.tsx",
+"what": "pane: cracks, then splinters",
+"words": "glass shatter crack splinter window slow",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; cracks look like a web",
+"props": "id,t,x=600,y=330,at=.3,br=1,c=['#ffffff','#8ce4f4','#3c7cdc']",
+"from": [
+[
+"r7",
+78
+]
+]
+},
+"SnowRush": {
+"file": "forces.tsx",
+"what": "rolling snow cloud",
+"words": "avalanche snow slide mountain powder rush",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; ",
+"props": "id,t,g,x0=330,xF,c=['#ffffff','#cfe2ff','#6c88e4']",
+"from": [
+[
+"r7",
+81
+]
+]
+},
+"HookSea": {
+"file": "forces.tsx",
+"what": "hooked storm waves with foam fingers",
+"words": "storm sea waves ocean foam rough",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; ",
+"props": "id,t,y,a=70,l=300,v=70,c=['#c8fff4','#147ca4','#0a2460'],cap='#ffffff'",
+"from": [
+[
+"r7",
+45
+]
+]
+},
+"StormShip": {
+"file": "forces.tsx",
+"what": "cargo ship with lit windows",
+"words": "ship cargo vessel storm containers sea",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; ",
+"props": "id,t,x,y,k=1,r=0",
+"from": [
+[
+"r7",
+45
+]
+]
+},
+"BloodDisc": {
+"file": "forces.tsx",
+"what": "blood cell",
+"words": "blood cell red disc flow vein",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; ",
+"props": "x,y,r=9,a=0,c=['#ff9c94','#f02c44','#a40c3c']",
+"from": [
+[
+"r10",
+6
+]
+]
+},
+"NearFolds": {
+"file": "forces.tsx",
+"what": "blurred tissue in the corners",
+"words": "foreground tissue frame dark blur organ",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; much alike in all organ scenes",
+"props": "id,t,c=['#4c0c4c','#24063c'],at=[0,1,2,3]",
+"from": [
+[
+"r10",
+6
+]
+]
+},
+"VeinTwigs": {
+"file": "forces.tsx",
+"what": "branching vessel",
+"words": "vein artery branch capillary vessel network",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; ",
+"props": "id,t=0,x,y,a=0,L=90,w=9,n=4,c='#d8246c',o=1,sp=34",
+"from": [
+[
+"r10",
+6
+]
+]
+},
+"CutHose": {
+"file": "forces.tsx",
+"what": "hose with cut wall",
+"words": "tube pipe artery hose cut vessel",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; ",
+"props": "id,P,w=30,wall=8,c=['#ffd0c8','#f05c74','#a01c5c'],inn=['#8c0c3c','#c01840'],a=0,b=1,n=22",
+"from": []
+},
+"HeartRooms": {
+"file": "forces.tsx",
+"what": "heart cut open, four rooms, four valves",
+"words": "heart valves chambers blood pump ventricle",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; cells bunch at the bottom left",
+"props": "id,t,P=1.1",
+"from": [
+[
+"r10",
+6
+]
+]
+},
+"StomachCut": {
+"file": "forces.tsx",
+"what": "stomach with food and duodenum",
+"words": "stomach digestion food acid churn gut",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; gullet pokes into the stomach",
+"props": "id,t,c=['#ffd8c8','#f4708c','#a4246c']",
+"from": [
+[
+"r8",
+12
+]
+]
+},
+"LiverWhole": {
+"file": "forces.tsx",
+"what": "liver with vessel trees and gall bladder",
+"words": "liver detox bile portal vein gallbladder",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; vessels close to too much",
+"props": "id,t,c=['#ffb890','#c8404c','#641044']",
+"from": [
+[
+"r9",
+7
+]
+]
+},
+"GutHair": {
+"file": "forces.tsx",
+"what": "hair of the bowel cut open",
+"words": "villi intestine bowel absorb nutrients gut lining",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; a row looks even",
+"props": "id,t,x,y,h=360,w=62,r=0,c=['#ffd0c0','#f4688c','#a01c68'],open=true",
+"from": [
+[
+"r9",
+13
+]
+]
+},
+"LungTree": {
+"file": "forces.tsx",
+"what": "lungs, trachea, branches, air sacs",
+"words": "lungs breathing bronchi alveoli air trachea",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; air dots tiny",
+"props": "id,t,b=0,out=false,c=['#ffd0c4','#e8688c','#7c1c64']",
+"from": [
+[
+"r10",
+6
+]
+]
+},
+"PullThreads": {
+"file": "forces.tsx",
+"what": "muscle threads that slide",
+"words": "muscle sarcomere actin myosin contraction fibre",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; needs a voice line",
+"props": "id,t,y,h=120,q=0,x=640,L=430,c=['#ff5c84','#ffd45c','#8c1c7c']",
+"from": [
+[
+"r6",
+224
+]
+]
+},
+"BoneCut": {
+"file": "forces.tsx",
+"what": "top of the thigh bone cut open",
+"words": "bone marrow femur spongy skeleton blood",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; ",
+"props": "id,t,c=['#fffbe8','#f4d8a8','#b87c74']",
+"from": [
+[
+"r3",
+35
+]
+]
+},
+"NerveHand": {
+"file": "forces.tsx",
+"what": "hand with lit nerves",
+"words": "nerve hand touch signal finger median",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; bones partly hidden",
+"props": "id,t,touch=3,c=['#7cf0f0','#1c6c9c','#0c2460']",
+"from": [
+[
+"r3",
+24
+]
+]
+},
+"CurledChild": {
+"file": "forces.tsx",
+"what": "unborn child",
+"words": "fetus baby womb unborn embryo pregnancy",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; hands simple",
+"props": "id,t,c=['#fffbe0','#ffb494','#c4487c'],children",
+"from": [
+[
+"r9",
+2
+]
+]
+},
+"TwistCord": {
+"file": "forces.tsx",
+"what": "cord, two arteries wound round one vein",
+"words": "umbilical cord placenta artery vein birth",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; ",
+"props": "id,t,P,w=17",
+"from": [
+[
+"r9",
+2
+]
+]
+},
+"LandPlane": {
+"file": "wheels.tsx",
+"what": "passing hill plane",
+"words": "hill land ridge plane pass horizon",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; a pale rim makes it look like a wave",
+"props": "id,t,y,h=50,st=120,v=40,c,dx=-8,dy=9,f=1.9",
+"from": [
+[
+"r5",
+12
+]
+]
+},
+"HeapCloud": {
+"file": "wheels.tsx",
+"what": "heap cloud, flat foot",
+"words": "cloud heap sky day fair cumulus",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; foot is a straight cut",
+"props": "id,x,y,w=220,h=80,c=['#ffffff','#e8f0fc','#a8c4f0'],dx=8,dy=9,n=7,o=1",
+"from": [
+[
+"r5",
+12
+]
+]
+},
+"CrownTree": {
+"file": "wheels.tsx",
+"what": "round tree, sways",
+"words": "tree crown park leaf autumn green",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; same inner patches on every tree",
+"props": "id,t,x,y,k=1,c=['#d8f47c','#4cb84c','#14685c'],stem='#5c2c3c',dx=8,dy=9,w=1",
+"from": [
+[
+"r5",
+10
+]
+]
+},
+"FirTree": {
+"file": "wheels.tsx",
+"what": "ragged fir",
+"words": "fir pine forest snow winter needle",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; -",
+"props": "id,x,y,h=160,c=['#8cf4d4','#1c7c7c','#0c3c5c'],dx=6,dy=4",
+"from": [
+[
+"r5",
+12
+]
+]
+},
+"CrestRow": {
+"file": "wheels.tsx",
+"what": "sea swell row",
+"words": "sea wave swell water crest row",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; crest line has one thickness",
+"props": "id,t,y,h=9,len=90,v=1,c,dx=0,dy=5",
+"from": [
+[
+"r6",
+35
+]
+]
+},
+"SpokeWheel": {
+"file": "wheels.tsx",
+"what": "wheel with spokes",
+"words": "wheel spoke tyre rim turn axle",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; -",
+"props": "x=0,y=0,r=40,a=0,n=8,c=['#fcd49c','#5c2c6c','#1c0c34'],w=.16,sw=.06,dx=-4",
+"from": []
+},
+"LimbPiece": {
+"file": "wheels.tsx",
+"what": "arm or leg part, light stays put",
+"words": "limb arm leg joint part bone",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; needs lx much bigger than ly",
+"props": "id,a,b,w=20,w2=16,c,lx=-7,ly=2,children",
+"from": []
+},
+"SteamEngine": {
+"file": "wheels.tsx",
+"what": "steam engine, working rods",
+"words": "train engine steam locomotive rail rods",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; domes partly hidden",
+"props": "id,t,x,y,k=1,v=520,c=['#d42c4c','#34185c','#fcc45c'],dx=-9",
+"from": [
+[
+"r5",
+12
+]
+]
+},
+"CoalCar": {
+"file": "wheels.tsx",
+"what": "coal tender",
+"words": "coal tender train wagon rail car",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; -",
+"props": "id,t,x,y,k=1,v=520,c='#34185c',dx=-9",
+"from": [
+[
+"r5",
+12
+]
+]
+},
+"PassengerCar": {
+"file": "wheels.tsx",
+"what": "passenger car",
+"words": "train car carriage window traveller rail",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; -",
+"props": "id,t,x,y,k=1,v=520,c='#d42c4c',dx=-9",
+"from": [
+[
+"r5",
+12
+]
+]
+},
+"SmokeTrail": {
+"file": "wheels.tsx",
+"what": "smoke behind a chimney",
+"words": "smoke steam trail puff chimney wake",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; puffs line up like a string",
+"props": "id,t,x,y,n=16,L=900,up=130,r=[16,84],c=['#fce0b4','#e89ca4','#8c4c94'],dx=-10,rate=.55",
+"from": [
+[
+"r5",
+12
+]
+]
+},
+"ArchBridge": {
+"file": "wheels.tsx",
+"what": "arched stone bridge, passes",
+"words": "bridge arch viaduct stone rail river",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; few stones drawn",
+"props": "id,t,y=500,v=520,gap=250,c=['#fcc48c','#a84c74','#4c1c5c']",
+"from": [
+[
+"r5",
+12
+]
+]
+},
+"FreightBox": {
+"file": "wheels.tsx",
+"what": "container",
+"words": "container box freight cargo port steel",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; -",
+"props": "id,x,y,w=70,h=30,c='#f4543c',dx=5",
+"from": []
+},
+"FreightStack": {
+"file": "wheels.tsx",
+"what": "container heap",
+"words": "containers stack heap cargo port yard",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; -",
+"props": "id,x,y,cols=5,rows=4,w=70,h=30,gone=.25",
+"from": [
+[
+"r7",
+57
+]
+]
+},
+"CargoShip": {
+"file": "wheels.tsx",
+"what": "container ship, side",
+"words": "ship cargo sea container hull bow",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; no shade on the stacks",
+"props": "id,t,x,y,k=1,c=['#2c4cb0','#d8344c'],dx=9,go2=1",
+"from": [
+[
+"r6",
+35
+]
+]
+},
+"WingBird": {
+"file": "wheels.tsx",
+"what": "gull",
+"words": "gull bird sea fly wing sky",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; only a sign, for far away",
+"props": "t,x,y,k=1,c='#ffffff',i=0",
+"from": [
+[
+"r6",
+35
+]
+]
+},
+"DeepBoat": {
+"file": "wheels.tsx",
+"what": "submarine with beam",
+"words": "submarine deep sea screw porthole beam",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; friendly research boat, not a navy one",
+"props": "id,t,x,y,k=1,c=['#fcb82c','#c8582c'],beam=1,dx=-8",
+"from": [
+[
+"r7",
+58
+]
+]
+},
+"DartFish": {
+"file": "wheels.tsx",
+"what": "small fish, swims left",
+"words": "fish small swim school sea dart",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; -",
+"props": "t,x,y,k=1,c='#fc9c5c',i=0",
+"from": [
+[
+"r7",
+58
+]
+]
+},
+"RescueHeli": {
+"file": "wheels.tsx",
+"what": "helicopter, helper on rope",
+"words": "helicopter rescue rotor rope mountain fly",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; helper hangs by one hand, no sling",
+"props": "id,t,x,y,k=1,c=['#f43c4c','#fcf4ec'],rope=1,dx=-9",
+"from": [
+[
+"r7",
+7
+]
+]
+},
+"PedalRider": {
+"file": "wheels.tsx",
+"what": "bicycle and rider, feet on pedals",
+"words": "bicycle bike rider cyclist pedal wheel",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; face turned to the viewer",
+"props": "id,t,x,y,k=1,v=400,c=['#1cb4a4','#34289c','#f4906c','#8c1434','#fc4c5c'],bike='#fcd43c',lit=1",
+"from": [
+[
+"r5",
+10
+]
+]
+},
+"MotorRider": {
+"file": "wheels.tsx",
+"what": "motor cycle and rider",
+"words": "motorcycle motor bike rider headlight road",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; open helmet, face to viewer",
+"props": "id,t,x,y,k=1,v=900,c=['#f42c54','#3c2470','#fcb43c'],dx=-8,beam=1",
+"from": [
+[
+"r6",
+223
+]
+]
+},
+"NodPump": {
+"file": "wheels.tsx",
+"what": "oil pump, real crank linkage",
+"words": "oil pump jack beam well field",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; -",
+"props": "id,t,x,y,k=1,f=1,ph=0,pace=1.5,c=['#d8443c','#4c1c4c','#fc9c4c'],dx=-9",
+"from": [
+[
+"r5",
+12
+]
+]
+},
+"SixRover": {
+"file": "wheels.tsx",
+"what": "rover, six wheels on rockers",
+"words": "rover mars planet robot wheels space",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; head looks a little like a toy",
+"props": "id,t,x,base=560,k=1,v=46,g=marsY,c=['#f4ecdc','#d88c3c','#34305c'],dx=8",
+"from": [
+[
+"r3",
+33
+]
+]
+},
+"TallCrane": {
+"file": "wheels.tsx",
+"what": "tower crane, load swings",
+"words": "crane tower building lift hook site",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; jib does not turn round",
+"props": "id,t,x,y,h=520,k=1,f=1,c=['#fcc42c','#a8542c'],load=1,jib=430,ph=0,dx=8,lift=.3",
+"from": [
+[
+"r5",
+51
+]
+]
+},
+"MixerTruck": {
+"file": "wheels.tsx",
+"what": "concrete truck",
+"words": "truck concrete mixer drum building site",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; -",
+"props": "id,t,x,y,k=1,v=0,c=['#2c9cc8','#fcf0dc','#f4643c'],dx=7",
+"from": [
+[
+"r5",
+51
+]
+]
+},
+"QuayCrane": {
+"file": "wheels.tsx",
+"what": "harbour gantry crane",
+"words": "crane harbour gantry port container quay",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; box never reaches the ship deck",
+"props": "id,t,x,y,k=1,c=['#f4543c','#8c1c54'],ph=0,dx=8,f=1",
+"from": [
+[
+"r7",
+57
+]
+]
+},
+"LiftPlane": {
+"file": "wheels.tsx",
+"what": "airliner, gear goes in",
+"words": "plane airliner take off airport jet",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; far wing very small",
+"props": "id,t,x,y,k=1,r=0,gear=1,c=['#fcf8f4','#f4443c','#2c4cb8'],dx=-7",
+"from": [
+[
+"r5",
+58
+]
+]
+},
+"FieldTractor": {
+"file": "wheels.tsx",
+"what": "tractor, driver, plough",
+"words": "tractor farm field plough driver soil",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; plough blades simple",
+"props": "id,t,x,y,k=1,v=90,c=['#d8342c','#fcc43c'],dx=8,plough=1",
+"from": [
+[
+"r7",
+45
+]
+]
+},
+"RedBarn": {
+"file": "wheels.tsx",
+"what": "barn with silo",
+"words": "barn farm silo red hay door",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; -",
+"props": "id,x,y,k=1,c=['#d8343c','#fcf4ec','#6c3c6c'],dx=8",
+"from": [
+[
+"r7",
+45
+]
+]
+},
+"FarmVane": {
+"file": "wheels.tsx",
+"what": "farm wind wheel",
+"words": "wind wheel vane farm water mill",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; -",
+"props": "t,x,y,k=1,c=['#fcf4ec','#8c5c94','#f4643c']",
+"from": [
+[
+"r7",
+45
+]
+]
+},
+"CliffCastle": {
+"file": "wheels.tsx",
+"what": "castle on a rock",
+"words": "castle rock tower flag fortress king",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; rock less rich than the walls",
+"props": "id,t,x,y,k=1,c=['#a86cb4','#5c2c84','#e84c5c'],rim='#fcd8a0',dx=-9",
+"from": [
+[
+"r5",
+12
+]
+]
+},
+"PillarTemple": {
+"file": "wheels.tsx",
+"what": "temple over its corner",
+"words": "temple column ancient gable steps fire",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; inside is only dark",
+"props": "id,t,x=0,y=0,k=1,c=['#fcc47c','#b45c8c','#4c1c6c'],fire='#fc8c3c',broken=6",
+"from": [
+[
+"r5",
+12
+]
+]
+},
+"FruitCrate": {
+"file": "wheels.tsx",
+"what": "crate of fruit",
+"words": "fruit crate box market orange apple",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; -",
+"props": "id,x,y,w=110,k=1,few=0,c='#f4643c',wood='#a8643c'",
+"from": []
+},
+"AwningStall": {
+"file": "wheels.tsx",
+"what": "market stall with seller",
+"words": "market stall awning seller fruit street",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; cloth hides some faces",
+"props": "id,t,x,y,k=1,w=340,h=330,c=['#f43c4c','#fcf0dc'],goods=['#fc8c2c','#f43c3c','#7ccc3c','#fcd43c'],man=['#fcc43c','#3c3c8c','#c87850','#2c0c24','#3c1c34'],head={h",
+"from": [
+[
+"r5",
+53
+]
+]
+},
+"PotBoil": {
+"file": "wheels.tsx",
+"what": "pot that boils",
+"words": "pot boil steam lid cook flame",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; -",
+"props": "id,t,x,y,k=1,c='#e8403c',steam=1,dx=7",
+"from": [
+[
+"r5",
+53
+]
+]
+},
+"HomeStove": {
+"file": "wheels.tsx",
+"what": "stove, oven lit",
+"words": "stove oven kitchen cook bread home",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; -",
+"props": "id,t,x,y,k=1,c=['#fcf0e0','#3c2c64'],dx=7",
+"from": [
+[
+"r5",
+53
+]
+]
+},
+"DeskGlobe": {
+"file": "wheels.tsx",
+"what": "globe that turns",
+"words": "globe earth school turn desk world",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; land is invented",
+"props": "id,t,x,y,k=1",
+"from": [
+[
+"r4",
+0
+]
+]
+},
+"BackChild": {
+"file": "wheels.tsx",
+"what": "child from behind, hand up",
+"words": "child pupil behind school hand hair",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; -",
+"props": "id,t,x,y,k=1,hair='short',up=0,c=['#fcb42c','#c8704c','#34143c'],dx=8,f=1",
+"from": [
+[
+"r4",
+0
+]
+]
+},
+"StreetCar": {
+"file": "wheels.tsx",
+"what": "car, front or back",
+"words": "car street traffic front back drive",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; only straight from front or back",
+"props": "id,t,x,y,k=1,c='#f4443c',back=0,dx=-7,van=0",
+"from": [
+[
+"r7",
+21
+]
+]
+},
+"AwayWalker": {
+"file": "wheels.tsx",
+"what": "walker from behind",
+"words": "walker behind away street person bag",
+"mark": "weak",
+"fault": "drawn from the real thing, light after the shot named; stiff, only for small use",
+"props": "id,t,x,y,k=1,c=['#3c6cd8','#2c1c54','#c87850','#2c0c24'],pace=1,bag=0,dx=-6",
+"from": [
+[
+"r7",
+21
+]
+]
+},
+"StrideBot": {
+"file": "wheels.tsx",
+"what": "own robot, feet stay on floor",
+"words": "robot walk humanoid stride machine android",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; -",
+"props": "id,t,x,y,k=1,pace=.8,c=['#f0ecf4','#34245c','#fc7c3c','#3cf4dc'],lx=-8",
+"from": [
+[
+"r6",
+224
+]
+]
+},
+"ToothWheel": {
+"file": "wheels.tsx",
+"what": "gear",
+"words": "gear cog tooth wheel machine turn",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; -",
+"props": "x,y,n=16,r=120,h=13,a=0,holes='arms',c=['#fcd48c','#d8703c','#6c1c54'],m=5",
+"from": [
+[
+"r6",
+1
+]
+]
+},
+"LineArm": {
+"file": "wheels.tsx",
+"what": "factory arm, reaches a point",
+"words": "robot arm factory line weld claw",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; -",
+"props": "id,t,x,y,tx,ty,k=1,s=1,l=[190,170],c=['#fc8c2c','#3c1c64'],tool='claw',grip=0,lx=6",
+"from": [
+[
+"r6",
+1
+]
+]
+},
+"BeastLit": {
+"file": "beasts.tsx",
+"what": "light on a body of many melted parts: fading rim plus one hard shadow",
+"words": "light rim shadow body union shade",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; two clips per use, so not for hundreds of small things",
+"props": "id,d,c,dx=9,dy=9,g,sh=1.5,children,...q",
+"from": [
+[
+"r7",
+57
+]
+]
+},
+"Whale": {
+"file": "beasts.tsx",
+"what": "big whale, the beat runs from breast to flukes, long arms",
+"words": "whale sea swim giant ocean calf",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; far fluke stands up like a fin at some moments",
+"props": "id,t,x,y,k=1,f=1,beat=1.5,c=['#a8f8fc','#2c6cc8','#101c6c','#c8e8f4','#5c94cc']",
+"from": [
+[
+"r7",
+7
+]
+]
+},
+"Shark": {
+"file": "beasts.tsx",
+"what": "shark from the side, tail gets short and long, light and dark",
+"words": "shark sea predator teeth fin danger",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; body wave is quiet in stills, the tail carries it; mouth looks a little friendly",
+"props": "id,t,x,y,k=1,f=1,beat=3,c=['#b8fcf0','#3c7ca4','#143c64','#d8f0ec']",
+"from": [
+[
+"r7",
+15
+]
+]
+},
+"Snake": {
+"file": "beasts.tsx",
+"what": "snake on its own track, tongue flicks",
+"words": "snake crawl reptile tongue pattern wave",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; ground is seen from above, trees from the side",
+"props": "id,t,x,y,k=1,f=1,v=150,L=760,c=['#f4fc8c','#2cb45c','#0c4c54','#fcc43c','#7c1c54']",
+"from": [
+[
+"r7",
+57
+]
+]
+},
+"OrbWeb": {
+"file": "beasts.tsx",
+"what": "wheel web with dew and one winding thread",
+"words": "web net thread dew trap silk",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; nothing seen",
+"props": "id,t,x,y,r=300,n=19,rows=13,c='#e8dcfc',dew='#fff8dc',gap=.16",
+"from": [
+[
+"r2",
+5
+]
+]
+},
+"WebSpider": {
+"file": "beasts.tsx",
+"what": "spider from above, eight legs, four and four",
+"words": "spider legs web hunter crawl eight",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; pattern on the back is simple",
+"props": "id,t,x,y,a=0,k=1,way=0,c=['#fcd49c','#c8542c','#4c1434','#fcecc0','#2c0c2c']",
+"from": [
+[
+"r2",
+5
+]
+]
+},
+"DustFlower": {
+"file": "beasts.tsx",
+"what": "wide flower with petals and a heart of dust; `plain` = cheap version",
+"words": "flower petals pollen bloom garden daisy",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; the plain version is flat close up",
+"props": "id,t,x,y,k=1,n=13,stem=300,flat=.46,lean=0,plain=0,c=['#ffe4f0','#fc6cac','#b81c7c','#fcd434','#c8641c','#2c8c4c']",
+"from": [
+[
+"r9",
+22
+]
+]
+},
+"Bee": {
+"file": "beasts.tsx",
+"what": "bee from the side, wings too fast to see, pollen on the legs",
+"words": "bee honey insect wings pollen stripes",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; only its pollen leg touches the petal",
+"props": "id,t,x,y,k=1,f=1,tilt=0,c=['#fff0a0','#fcac1c','#a8480c','#2c1024','#e8f8fc']",
+"from": [
+[
+"r9",
+22
+]
+]
+},
+"Butterfly": {
+"file": "beasts.tsx",
+"what": "butterfly, hind wings late, body sinks and rises",
+"words": "butterfly wings flutter insect fly monarch",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; grey edge on the far side of the wings at some moments",
+"props": "id,t,x,y,k=1,turn=-28,yaw=34,beat=9,c=['#fff0b0','#fc8c2c','#c82c5c','#2c0c4c','#fcf4e0']",
+"from": [
+[
+"r5",
+69
+]
+]
+},
+"RunHorse": {
+"file": "beasts.tsx",
+"what": "horse at gallop, four contacts and then all in the air",
+"words": "horse gallop run mane speed ride",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; chest and rump a little smooth; mane is one dark mass",
+"props": "id,t,x,y,k=1,f=1,pace=1.5,c=['#ffd88c','#b84c24','#4c1434','#2c0c2c','#1c0820']",
+"from": [
+[
+"r5",
+10
+]
+]
+},
+"Lion": {
+"file": "beasts.tsx",
+"what": "lion walks; `roar` 0-1 opens the jaw",
+"words": "lion roar mane king walk savanna",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; when the mouth is closed a little tongue still shows",
+"props": "id,t,x,y,k=1,f=1,pace=.62,roar=0,c=['#fff0a8','#e89434','#a0441c','#7c2414','#3c0c1c','#f8c06c']",
+"from": [
+[
+"r5",
+80
+]
+]
+},
+"Wolf": {
+"file": "beasts.tsx",
+"what": "wolf stands and howls at the moon",
+"words": "wolf howl moon night pack lonely",
+"mark": "weak",
+"fault": "drawn from the real thing, light after the shot named; legs look a little like cut paper (hard light strips), head small for the neck",
+"props": "id,t,x,y,k=1,f=1,call=1,c=['#c8ecfc','#48549c','#14123c','#8c9ccc','#a8c8fc']",
+"from": [
+[
+"r7",
+21
+]
+]
+},
+"Elephant": {
+"file": "beasts.tsx",
+"what": "elephant walks, trunk late, ear beats; `small` = calf",
+"words": "elephant trunk tusk heavy walk ear",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; far feet mix with near feet when they pass",
+"props": "id,t,x,y,k=1,f=1,pace=.5,small=0,c=['#fcf0c0','#8c84ac','#3c3068','#fff4d8','#c8789c']",
+"from": [
+[
+"r11",
+1
+]
+]
+},
+"Cow": {
+"file": "beasts.tsx",
+"what": "cow chews, tail and ear move",
+"words": "cow milk farm chew patches udder",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; neck a little thin",
+"props": "id,t,x,y,k=1,f=1,c=['#ffffff','#f0ecf4','#8c7cb8','#4c2444','#fca4b4','#e8d0a0']",
+"from": [
+[
+"r11",
+1
+]
+]
+},
+"Sheep": {
+"file": "beasts.tsx",
+"what": "sheep with wool, eats grass",
+"words": "sheep wool graze farm flock lamb",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; nothing seen",
+"props": "id,t,x,y,k=1,f=1,c=['#ffffff','#f4e8dc','#b494c0','#3c2444']",
+"from": [
+[
+"r11",
+1
+]
+]
+},
+"Hen": {
+"file": "beasts.tsx",
+"what": "hen walks with held head, `peck` 0-1",
+"words": "hen chicken peck farm feather comb",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; the peck goes down only about halfway in the stills",
+"props": "id,t,x,y,k=1,f=1,pace=1.1,peck=0,c=['#fff0c0','#e8743c','#8c2434','#2c3c6c','#f42c44','#fcbc34']",
+"from": [
+[
+"r5",
+45
+]
+]
+},
+"Chick": {
+"file": "beasts.tsx",
+"what": "small chick runs after",
+"words": "chick baby small yellow run follow",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; nothing seen",
+"props": "id,t,x,y,k=1,f=1,s=0,c=['#fffcd0','#fcd434','#d8841c','#f46c2c']",
+"from": [
+[
+"r5",
+45
+]
+]
+},
+"HuntDino": {
+"file": "beasts.tsx",
+"what": "two-legged feathered hunter, stiff tail",
+"words": "dinosaur hunter raptor run teeth feathers",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; far arm hardly seen; belly edge hard",
+"props": "id,t,x,y,k=1,f=1,pace=1.35,bite=.4,c=['#fcf08c','#1c9c84','#0c3c5c','#0c2c4c','#fc5c34','#f4d49c']",
+"from": [
+[
+"r5",
+10
+]
+]
+},
+"TreeDino": {
+"file": "beasts.tsx",
+"what": "long-necked giant eats from a tree",
+"words": "dinosaur neck giant leaves tall eat",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; stands still, only neck, tail and jaw move",
+"props": "id,t,x,y,k=1,f=1,reach=-66,leaf='#5cd43c',c=['#fcf4a4','#4c8cc4','#1c2c74','#2c5ca4','#b8dcd4']",
+"from": [
+[
+"r11",
+1
+]
+]
+},
+"FlyDino": {
+"file": "beasts.tsx",
+"what": "flying dinosaur, the wing tip comes after the arm",
+"words": "pterosaur flying wing beak sky glide",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; wing covers the body on the down beat",
+"props": "id,t,x,y,k=1,f=1,beat=3.6,c=['#fff4b8','#a83c5c','#3c1444','#e85c4c','#fcb45c','#fcd45c']",
+"from": [
+[
+"r6",
+35
+]
+]
+},
+"TripodAnt": {
+"file": "beasts.tsx",
+"what": "ant, three feet stand while three go, carries a leaf",
+"words": "ant insect leaf carry work legs",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; near and far legs cross and get tight for a moment",
+"props": "id,t,x,y,k=1,f=1,pace=1.5,load=1,c=['#ffd0a0','#b83c24','#3c0c2c','#6c1c2c'],leaf=['#d8fc6c','#54c43c','#146c4c']",
+"from": [
+[
+"r2",
+22
+]
+]
+},
+"Camel": {
+"file": "beasts.tsx",
+"what": "camel goes left pair then right pair, cloth late",
+"words": "camel desert hump caravan sand walk",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; nothing seen",
+"props": "id,t,x,y,k=1,f=1,pace=.58,cloth=1,c=['#fff0b8','#d88c3c','#8c3c34','#a85424','#4c1c2c'],cl2=['#fc4c5c','#fcc43c','#2ca49c']",
+"from": [
+[
+"r5",
+10
+]
+]
+},
+"Penguin": {
+"file": "beasts.tsx",
+"what": "penguin waddles, stands, or slides on its belly (`slide`)",
+"words": "penguin ice cold slide waddle flock",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; sliding one: head joint is steep",
+"props": "id,t,x,y,k=1,f=1,ph=0,goes=1,slide=0,c=['#a8e4fc','#2c3468','#0c0c34','#fffaf0','#b4b4e4','#fcc43c','#fc7c4c']",
+"from": [
+[
+"r5",
+13
+]
+]
+},
+"RoofTree": {
+"file": "beasts.tsx",
+"what": "flat-roofed tree, every id is another tree",
+"words": "acacia tree savanna shade Africa dry",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; nothing seen",
+"props": "id,t,x,y,k=1,c=['#fcc45c','#7c5c2c','#3c2434'],trunk='#2c1024'",
+"from": [
+[
+"r5",
+10
+]
+]
+},
+"Sink": {
+"file": "beasts.tsx",
+"what": "not exported: darkens all that is far from the light",
+"words": "vignette dark focus light quiet edge",
+"mark": "good",
+"fault": "drawn from the real thing, light after the shot named; nothing seen",
+"props": "id,x,y,r=720,c='#12042c',o=.7",
+"from": [
+[
+"r7",
+7
+]
+]
 }
 }
 }

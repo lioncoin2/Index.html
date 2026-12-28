@@ -1,0 +1,517 @@
+{
+ "title": "Beasts",
+ "exam": true,
+ "lines": [],
+ "pictures": {},
+ "rigs": {},
+ "scenes": [
+  {
+   "id": "s01",
+   "lines": [],
+   "sec": 3,
+   "world": "isles-blue",
+   "why": "its beat starts in the breast and ends in the tail",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "whaleswim",
+     "id": "whaleswim",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r7",
+     "shot": 7
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "lines": [],
+   "sec": 3,
+   "world": "teal-surface",
+   "why": "one sweep of the tail and the small ones part",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "sharkside",
+     "id": "sharkside",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r7",
+     "shot": 15
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "no legs, the ground itself pushes it",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "snakecrawl",
+     "id": "snakecrawl",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r7",
+     "shot": 57
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "lines": [],
+   "sec": 3,
+   "world": "dream-violet",
+   "why": "every thread tells it where the food is",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "spiderweb",
+     "id": "spiderweb",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r2",
+     "shot": 5
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "lines": [],
+   "sec": 3,
+   "world": "lake-day",
+   "why": "it comes for sugar and carries dust",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "beeflower",
+     "id": "beeflower",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r9",
+     "shot": 22
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "lines": [],
+   "sec": 3,
+   "world": "dream-violet",
+   "why": "it falls a little with every beat",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "butterflyfly",
+     "id": "butterflyfly",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r5",
+     "shot": 69
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "lines": [],
+   "sec": 3,
+   "world": "ember",
+   "why": "once in every step no foot touches the ground",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "horserun",
+     "id": "horserun",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r5",
+     "shot": 10
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "lines": [],
+   "sec": 3,
+   "world": "warm",
+   "why": "it walks slowly because nobody hunts it",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "lionwalk",
+     "id": "lionwalk",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r5",
+     "shot": 80
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "lines": [],
+   "sec": 3,
+   "world": "night",
+   "why": "one voice looks for the others",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "wolfhowl",
+     "id": "wolfhowl",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r7",
+     "shot": 21
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "lines": [],
+   "sec": 3,
+   "world": "lime-page",
+   "why": "the heaviest one steps the softest",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "elephantwalk",
+     "id": "elephantwalk",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r11",
+     "shot": 1
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "lines": [],
+   "sec": 3,
+   "world": "lake-day",
+   "why": "two mouths, one meadow",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "meadowtwo",
+     "id": "meadowtwo",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r11",
+     "shot": 1
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "lines": [],
+   "sec": 3,
+   "world": "honey",
+   "why": "where she goes, five go",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "henyard",
+     "id": "henyard",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r5",
+     "shot": 45
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "lines": [],
+   "sec": 3,
+   "world": "ember",
+   "why": "the tail holds the balance, the legs do the rest",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "dinohunt",
+     "id": "dinohunt",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r5",
+     "shot": 10
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "lines": [],
+   "sec": 3,
+   "world": "lake-day",
+   "why": "nobody else reaches this food",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "dinotree",
+     "id": "dinotree",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r11",
+     "shot": 1
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "lines": [],
+   "sec": 3,
+   "world": "isles-blue",
+   "why": "one finger carries the whole wing",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "dinofly",
+     "id": "dinofly",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r6",
+     "shot": 35
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "lines": [],
+   "sec": 3,
+   "world": "swamp",
+   "why": "three feet stand while three feet go",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "antwalk",
+     "id": "antwalk",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r2",
+     "shot": 22
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "lines": [],
+   "sec": 3,
+   "world": "gold",
+   "why": "it carries its food through the sand",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "camelwalk",
+     "id": "camelwalk",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r5",
+     "shot": 10
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "lines": [],
+   "sec": 3,
+   "world": "day-violet",
+   "why": "slow on two feet, fast on the belly",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "penguinice",
+     "id": "penguinice",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r5",
+     "shot": 13
+    }
+   ]
+  }
+ ],
+ "start": 0,
+ "w": 1920,
+ "h": 1080,
+ "lang": "en"
+}

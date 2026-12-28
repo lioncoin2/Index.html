@@ -144,6 +144,482 @@
      "shot": 81
     }
    ]
+  },
+  {
+   "id": "s06",
+   "lines": [],
+   "sec": 3,
+   "world": "honey",
+   "why": "the hill lets go",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "landslide",
+     "id": "landslide",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r7",
+     "shot": 22
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "lines": [],
+   "sec": 3,
+   "world": "dread",
+   "why": "the ground is no ground any more",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "quaketown",
+     "id": "quaketown",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r7",
+     "shot": 22
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "lines": [],
+   "sec": 3,
+   "world": "fire-haze",
+   "why": "the whole wood is one flame",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "firewood",
+     "id": "firewood",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r7",
+     "shot": 57
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "lines": [],
+   "sec": 3,
+   "world": "swamp",
+   "why": "it never stops falling",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "junglefall",
+     "id": "junglefall",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r2",
+     "shot": 22
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "lines": [],
+   "sec": 3,
+   "world": "storm-navy",
+   "why": "the street is a river now",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "floodstreet",
+     "id": "floodstreet",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r11",
+     "shot": 10
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "lines": [],
+   "sec": 3,
+   "world": "day-violet",
+   "why": "first the cracks, then the splinters",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "glassbreak",
+     "id": "glassbreak",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r7",
+     "shot": 78
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "lines": [],
+   "sec": 3,
+   "world": "white-ice",
+   "why": "one crack and the white side comes down",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "snowslide",
+     "id": "snowslide",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r7",
+     "shot": 81
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "lines": [],
+   "sec": 3,
+   "world": "storm-navy",
+   "why": "the ship is a small thing now",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "stormwaves",
+     "id": "stormwaves",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r7",
+     "shot": 45
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "lines": [],
+   "sec": 3,
+   "world": "organ-pink",
+   "why": "two pumps in one, never at rest",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "heartopen",
+     "id": "heartopen",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r10",
+     "shot": 6
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "lines": [],
+   "sec": 3,
+   "world": "flesh",
+   "why": "it kneads until nothing keeps its shape",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "stomachcut",
+     "id": "stomachcut",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r8",
+     "shot": 12
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "lines": [],
+   "sec": 3,
+   "world": "flesh",
+   "why": "what comes in dirty leaves it clean",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "livernear",
+     "id": "livernear",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r9",
+     "shot": 7
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "lines": [],
+   "sec": 3,
+   "world": "cut-pink",
+   "why": "thousands of fingers pick up the meal",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "bowelhairs",
+     "id": "bowelhairs",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r9",
+     "shot": 13
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "lines": [],
+   "sec": 3,
+   "world": "organ-pink",
+   "why": "every branch ends in a room for air",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "lungfill",
+     "id": "lungfill",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r10",
+     "shot": 6
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "lines": [],
+   "sec": 3,
+   "world": "flesh",
+   "why": "nothing gets shorter, everything slides",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "musclepull",
+     "id": "musclepull",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r6",
+     "shot": 224
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "lines": [],
+   "sec": 3,
+   "world": "flesh",
+   "why": "inside the hard bone blood is made",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "bonecut",
+     "id": "bonecut",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r3",
+     "shot": 35
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "lines": [],
+   "sec": 3,
+   "world": "nerve-black",
+   "why": "one touch and the whole arm knows",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "nervehand",
+     "id": "nervehand",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r3",
+     "shot": 24
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "lines": [],
+   "sec": 3,
+   "world": "organ-pink",
+   "why": "everything it needs comes down one rope",
+   "layers": [
+    {
+     "type": "object",
+     "kind": "wombcord",
+     "id": "wombcord",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": [],
+   "from": [
+    {
+     "film": "r9",
+     "shot": 2
+    }
+   ]
   }
  ],
  "start": 0,

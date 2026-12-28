@@ -14,20 +14,30 @@
    "small heart": [
     "LungPair"
    ],
-   "big heart that beats, chambers and valves": [],
-   "stomach": [],
-   "liver": [],
+   "big heart that beats, chambers and valves": [
+    "HeartRooms"
+   ],
+   "stomach": [
+    "StomachCut"
+   ],
+   "liver": [
+    "LiverWhole"
+   ],
    "kidney": [
     "kidney"
    ],
-   "bowel": [],
+   "bowel": [
+    "GutHair"
+   ],
    "bladder": [
     "FillOrgan"
    ],
    "skeleton": [
     "BoneMan"
    ],
-   "muscles": [],
+   "muscles": [
+    "PullThreads"
+   ],
    "eye near": [
     "EyeNear"
    ],
@@ -56,7 +66,9 @@
    "net of vessels": [
     "NetBody"
    ],
-   "unborn child": [],
+   "unborn child": [
+    "CurledChild"
+   ],
    "strand of life": [
     "RungHelix"
    ]
@@ -128,16 +140,36 @@
    "jelly fish": [
     "jelly"
    ],
-   "whale": [],
-   "shark": [],
-   "snake": [],
-   "spider": [],
-   "bee and butterfly": [],
-   "horse": [],
-   "lion or wolf that runs": [],
-   "elephant": [],
-   "cow, sheep, hen": [],
-   "hunting dinosaur": []
+   "whale": [
+    "Whale"
+   ],
+   "shark": [
+    "Shark"
+   ],
+   "snake": [
+    "Snake"
+   ],
+   "spider": [
+    "WebSpider"
+   ],
+   "bee and butterfly": [
+    "Bee"
+   ],
+   "horse": [
+    "RunHorse"
+   ],
+   "lion or wolf that runs": [
+    "Lion"
+   ],
+   "elephant": [
+    "Elephant"
+   ],
+   "cow, sheep, hen": [
+    "Cow"
+   ],
+   "hunting dinosaur": [
+    "HuntDino"
+   ]
   },
   "people": {
    "stands and talks": [
@@ -181,7 +213,9 @@
    "works with the hands on a site": [
     "PoseOne"
    ],
-   "child at school": [],
+   "child at school": [
+    "BackChild"
+   ],
    "old person": [
     "HeadOne"
    ],
@@ -244,20 +278,36 @@
    "sea with big waves": [
     "SwirlSea!"
    ],
-   "ship-high wave that breaks": [],
+   "ship-high wave that breaks": [
+    "CurlWave"
+   ],
    "whirl storm seen from above": [
     "StormLand"
    ],
-   "tornado": [],
-   "sand desert with dunes": [],
-   "ice land and ice bergs": [],
-   "land slide, earth quake": [],
-   "wood fire": [],
+   "tornado": [
+    "WindFunnel"
+   ],
+   "sand desert with dunes": [
+    "SandDune"
+   ],
+   "ice land and ice bergs": [
+    "IceBlock"
+   ],
+   "land slide, earth quake": [
+    "SlidingHill"
+   ],
+   "wood fire": [
+    "BlazeWall"
+   ],
    "spring that shoots up": [
     "geyser"
    ],
-   "waterfall": [],
-   "flood in a street": [],
+   "waterfall": [
+    "FallCurtain"
+   ],
+   "flood in a street": [
+    "DriftCar"
+   ],
    "night sky with moon": [
     "Night"
    ]
@@ -284,7 +334,9 @@
    "space station and satellite": [
     "SpaceHouse"
    ],
-   "rover on another planet": [],
+   "rover on another planet": [
+    "SixRover"
+   ],
    "moon near": [
     "MoonNear"
    ],
@@ -345,27 +397,46 @@
    "bridge": [
     "HungBridge"
    ],
-   "school room": [],
+   "school room": [
+    "BackChild"
+   ],
    "market or shop": [
+    "AwningStall",
     "BurgerCounter"
    ],
-   "kitchen": [],
-   "airport": [],
-   "harbour": [],
-   "farm with animals": [],
+   "kitchen": [
+    "HomeStove"
+   ],
+   "airport": [
+    "LiftPlane"
+   ],
+   "harbour": [
+    "QuayCrane"
+   ],
+   "farm with animals": [
+    "FieldTractor"
+   ],
    "court": [
     "LawHammer"
    ],
    "prison": [
     "cellbars"
    ],
-   "castle, old town": [],
-   "temple of the ancients": [],
+   "castle, old town": [
+    "CliffCastle"
+   ],
+   "temple of the ancients": [
+    "PillarTemple"
+   ],
    "pyramid": [
     "StonePyramid"
    ],
-   "building site with crane": [],
-   "street seen by a walker by day": []
+   "building site with crane": [
+    "TallCrane"
+   ],
+   "street seen by a walker by day": [
+    "daystreet"
+   ]
   },
   "traffic": {
    "car, van, lorry": [
@@ -393,11 +464,22 @@
    "flying car": [
     "SkyCar"
    ],
-   "train": [],
-   "big ship at sea": [],
-   "submarine": [],
-   "helicopter": [],
-   "bicycle and motor cycle": [],
+   "train": [
+    "SteamEngine"
+   ],
+   "big ship at sea": [
+    "CargoShip",
+    "StormShip"
+   ],
+   "submarine": [
+    "DeepBoat"
+   ],
+   "helicopter": [
+    "RescueHeli"
+   ],
+   "bicycle and motor cycle": [
+    "PedalRider"
+   ],
    "rocket weapon": [
     "WarRocket"
    ],
@@ -440,11 +522,15 @@
    "battery, solar field, wind wheel": [
     "PowerCell"
    ],
-   "oil pump": [],
+   "oil pump": [
+    "NodPump"
+   ],
    "camera": [
     "FilmCam"
    ],
-   "robot that walks": []
+   "robot that walks": [
+    "StrideBot"
+   ]
   },
   "money and food": {
    "notes": [
@@ -528,7 +614,9 @@
    "bomb and mushroom cloud": [
     "PuffBlast"
    ],
-   "glass that breaks": [],
+   "glass that breaks": [
+    "PaneBreak"
+   ],
    "flag that waves": [
     "flagline"
    ],
