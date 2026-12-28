@@ -386,3 +386,4 @@ Round-15 marks: sleep 7.5, nose hair 8, buying 8.5, white hair 8, pimple 7.5, sh
 | a nail looks painted on | same normals as the finger | crisp rounded base, clean half-moon, thin cuticle (`finger({ crisp: 1 })`) |
 | pus comes out as a cloud | all balls at once | first a narrow column, then large balls beside the neck, then piles |
 | a bump under a plaster pokes through it | the height was read at the resting place of the plaster | read the height at the moved place, at the same second |
+| a thing that bends is missing, only its shadow is there | three.js hides a mesh by its first shape (frustum culling); film workers start at different seconds, so the stills are right and the film is wrong | `frustumCulled = false` on every mesh whose corners move; read `last-vs-first` of `loop_check.py` after the full film |
