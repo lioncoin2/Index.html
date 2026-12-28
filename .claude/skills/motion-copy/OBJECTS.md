@@ -349,3 +349,5 @@ All are whole pictures (x 640, y 360, w 1280). `cues` = list of moments of spoke
 Also there: `who(i)` the same person for the same number, `YOU`/`YF` the viewer figure, `walk(t)` a walk for `Actor`.
 
 Parts to use anywhere: **`Earth`** globe with `lvl` 0-1, **`Sun`** (look, lid, sad), **`Mood`** cloud with a face (mood 1 cross, -1 worried, shut, blush), **`SideBrain`**, **`HalfBrain`**, **`Tag`** pill of several lines that opens from the middle, `Plate`, `Sign` (step sign with number), `Bar`, `Light`, `Head`.
+
+**Places rebuilt from single studied shots** (whole pictures, `example/depths`): `whirlfall` r7 59 · `fieldball` r7 84 · `ringball` r7 16 · `firesea` r7 57 · `hatchroom` r7 4 · `heapblast` r11 11. Their pieces, with properties and marks, are in the store: `tools/parts.py find WORD`.

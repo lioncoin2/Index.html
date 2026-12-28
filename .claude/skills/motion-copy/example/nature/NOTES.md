@@ -14,3 +14,9 @@ Learned while drawing it:
 11. The pictures of the exam also caught moments nobody had looked at: the first tenths of the steam were a twisted scrap. Look at the first .5 s of everything that grows.
 12. Copies are seen at once: one tree in four sizes, one plate in rows, one stamp as a cloud. Four kinds of trees cost ten lines.
 13. Open after three rounds (60, 60): wall of the test chamber is still one plate repeated, stones are fans of triangles instead of 3-5 broad rounded planes, field threads change tone abruptly, too many accents of equal strength. Four scenes repeated in 12 pictures are told apart easily; twelve different scenes would test the hand better.
+14. Three rounds of repairs without a studied frame open: 49, 60, 60. The same four subjects put together from pieces that were drawn beside studied frames changed more in one hour than in all three rounds. Order: find the shot, open it, copy its matter as a piece, then build the subject from pieces.
+15. Which film the piece comes from decides too: a valley after the plainest phone film (r11 1) was the worst of four scenes (40 and 48) among pictures of r5-r7. Take all pieces of one scene from films of the same richness.
+16. Cloud, steam, tree crown and bush are ONE closed line of uneven arcs (`lobed`), then the same line again, smaller and pushed away from the light, in 3-4 tones. Not a heap of circles.
+17. Light must touch: a coloured edge on every arm, stone and leaf that faces the source, a spill on the wall, a soft shadow behind. Both judges named its absence first.
+18. Round drops with a crescent of light look like eyes. Drops are plain.
+19. A patch where lines meet (funnel, knot) is drawn as 11 separate strands, not as a filled wedge.

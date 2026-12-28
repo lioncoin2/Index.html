@@ -11,8 +11,8 @@ Agents use much of the user's plan. Start only the roles below, and for a film u
 | 4 attack | script-critic (fresh) | `tools/script.py check` first, then verdict and repairs | numbers of the form met, then PASS, or one rewrite and again |
 | 5a cast | continuity-keeper | `cast.json`: one look, name and habit for everything that comes back | complete |
 | 5a style | art-director | job, recipe, colour world, things and source (engine or picture) for every scene | `recipe.py plan` = PASS, neighbours differ |
-| 5b things | takhayyuli, only if `OBJECTS.md` lacks one | looked up (or compared, if it has no picture), cut to 3-5 signs, drawn, kept in `library/imagined.json` | a stranger names it without a word, no certain error, 7 of 10 |
-| 5c plan | storyboarder | `film.json` with picture prompts and rigs | `film.py check`, `cast` and `motion` = PASS |
+| 5b things | takhayyuli, only if store (`parts.py find`) and `OBJECTS.md` lack one | looked up (or compared, if it has no picture), cut to 3-5 signs, put together from pieces beside the studied frame, kept in `library/imagined.json` and `parts.json` | a stranger names it without a word, no certain error, 7 of 10 |
+| 5c plan | storyboarder | `film.json` with picture prompts and rigs | `parts.py check`, `film.py check`, `cast` and `motion` = PASS |
 | 6 moving storyboard | director, then motion-director | `film.py render F draft.mp4 --draft`: whole film with boxes in place of pictures; `film.py motion F draft.mp4` | motion-director PASS, judge, then the user says yes |
 | 7 order | director | `film.py assets F` -> `ORDER.md`: pictures and voice text, one list | the user makes them |
 | 8 pictures and voice arrive | animator | `pics.py`, rigs fitted, `film.py voice` | every picture looked at |

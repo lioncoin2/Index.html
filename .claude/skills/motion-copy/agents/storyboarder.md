@@ -8,7 +8,7 @@ Read `HAND.md` first: every scene gets `"hand":{"light":,"view":,"acting":}` and
 
 ## Steps
 1. For every scene one event: start state -> something happens -> end state. Write it in `why`. No event = no scene.
-2. Take the art-director's recipe: `recipe.py take ID F NEW_ID`, then change subject, names and words, keep its planes. Not built yet: follow its `build` and `beats`. Never start from an empty scene.
+2. Take the art-director's recipe: `recipe.py take ID F NEW_ID`, then change subject, names and words, keep its planes. Not built yet: follow its `build` and `beats`. Never start from an empty scene: `tools/parts.py find WORD` gives the pieces and the studied shots; write `"from":[{"film":,"shot":}]` on every scene. `parts.py check F` must say PASS.
 3. Lines word for word from the script, `fact.source` from the research.
 4. Hang every change on the word that causes it (`"l4:كلمة"`), .1-.2 s before it. Never a plain number where a word exists.
 5. Whatever changes gets a `cause`: id of what touches it, or `"inside: reason"`.

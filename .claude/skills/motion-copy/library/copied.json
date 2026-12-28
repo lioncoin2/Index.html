@@ -770,6 +770,48 @@
     "scene": "ball/s07",
     "weak": "see example/ball/NOTES.md"
    }
+  ],
+  "r7": [
+   {
+    "shots": [
+     4,
+     4
+    ],
+    "scene": "depths/s05",
+    "weak": "room and door without the two figures"
+   },
+   {
+    "shots": [
+     16,
+     16
+    ],
+    "scene": "depths/s03",
+    "weak": "bands too even, dust on the ring missing"
+   },
+   {
+    "shots": [
+     57,
+     57
+    ],
+    "scene": "depths/s04",
+    "weak": "sky grain, rounder ends of the bands, falling figures missing"
+   },
+   {
+    "shots": [
+     59,
+     59
+    ],
+    "scene": "depths/s01",
+    "weak": "only the whirl after 2 s; fall into it, second figure and near blurred shapes missing"
+   },
+   {
+    "shots": [
+     84,
+     84
+    ],
+    "scene": "depths/s02",
+    "weak": "first half only; loops at the loose ends missing"
+   }
   ]
  }
 }

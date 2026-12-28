@@ -14,11 +14,13 @@ Everything learned lies in many files. This page is the way through them: how on
 | a slow big danger for the phone | short, one comparison | R11 | upright, in / out / rest, weather comments, start returns repaired |
 Write the form into `NOTES.md`. It decides speed, music level and share of light (`SCRIPT.md`, `SOUND.md`, `LOOK.md`). Two forms in one film only if one is a short stop inside the other.
 
+**The one rule that was missing: no scene from an empty page.** A new subject drawn from rules and numbers got 49-60 of 100 from blind judges; the reason was always that nobody had a studied frame open while drawing. So every scene is drawn AFTER a named shot and FROM the store of pieces (`library/parts.json`, `tools/parts.py`): `parts.py find WORD`, open the frames of the best three shots in full size, take the nearest pieces, draw only what is missing, put original and drawing side by side, repair until form, colour and shade agree. The new piece goes into the store at once.
+
 ## From a sentence to a scene: seven decisions, in this order
 1. **Job.** What must this sentence do? (hook number compare cause mechanism spread person history places role turn loss victory hope access joke meaning door end) A sentence with two jobs is two sentences.
-2. **Recipe.** `tools/recipe.py find JOB [WORLD]`. Finished ones first: `recipe.py take ID FILM NEW_ID` copies a working scene. Not built yet: the row says from which layers. No recipe fits: take the nearest and change the subject; only then invent. Write `"recipe":"ID"` on the scene.
+2. **Recipe.** `tools/recipe.py find JOB [WORLD]`. Finished ones first: `recipe.py take ID FILM NEW_ID` copies a working scene. Not built yet: the row says from which layers. No recipe fits: take the nearest and change the subject; only then invent. Write `"recipe":"ID"` on the scene, and `"from":[{"film":"r7","shot":84}]`: the studied shots it is drawn after (`parts.py check FILM` refuses a scene without them).
 3. **World.** One colour world by the feeling (`LOOK.md`, `library/worlds.json`), `"world":"..."` on the scene. The neighbour before it must differ in light or hue.
-4. **Subject.** One thing, 40-60% of the height, from `OBJECTS.md`. The subject changes with the topic, its construction does not: simple body, 3-5 tones, one part that never stops, one colour that means bad.
+4. **Subject.** One thing, 40-60% of the height, built from the pieces of `parts.py find`, then from `OBJECTS.md`. The subject changes with the topic, its construction does not: simple body, 3-5 tones, one part that never stops, one colour that means bad.
 5. **Light, view, acting** (`HAND.md`): where the light comes from and on whom it lands, from which angle the room is seen, who does what with which feeling. Write it on the scene: `"hand":{"light":,"view":,"acting":}`.
    **Planes.** Haze, far things, middle, subject, things on it, near blurred shapes, light. Say what stands on each. A recipe keeps its planes when its subject is exchanged: whoever takes them out gets the cheap look back.
 6. **Event.** Start state -> cause that is seen -> change within .2 s -> 1 s of rest. Movement from `MOVES.md`, each change on its word.
@@ -27,7 +29,8 @@ Write the form into `NOTES.md`. It decides speed, music level and share of light
 ## Rhythm of a whole film
 Shots: half of all between 2.2 and 7 s, middle 4.1 (570 shots; the length by kind is in the camera table of `MOVES.md`), scenes 5-14 s. Something sudden every 7-15 s. Never the same recipe twice in a row; a recipe that returns on purpose (graph, map, three equal scenes) returns to the same place. Dark, dark, dark, light. Feeling changes every 20-30 s. The villain is rationed. `tools/recipe.py plan FILM` shows the row of jobs, recipes and worlds: read it as a sentence; three times the same job in a row is a list, not a story.
 
-## Three gates, all needed
+## Four gates, all needed
+**Pieces:** `tools/parts.py check FILM`: every scene names its studied shot and every thing in it is copied, a learned recipe, or built from pieces of the store. `film.py check` runs it for every film outside `example/`.
 **Hand:** `tools/exam.py plan FILM` (every scene names light, view, acting), then `tools/exam.py mix` and a fresh `hand-judge`. `HAND.md`. The two gates below passed a film that a blind judge put aside picture by picture.
 **Numbers:** `tools/style.py check FILM video.mp4`. The whole film must be as rich, dark and lively as the studied films (R1-R7; learned again after R7: the early weak film is still refused, three rows below); the lines per scene say what to change. What it can and cannot do was tested: it refuses our early "too simple" films and lets the rebuilt scenes through, but it cannot see whether a thing is well drawn or whether the story is understood.
 `tools/lively.py check FILM video.mp4`: how many things go their own way at once, second by second, against 3091 measured seconds. It lets the sun journey through and refuses the germ secret (2 things in place of 4, a quarter of the flowing background).
@@ -45,6 +48,7 @@ Shots: half of all between 2.2 and 7 s, middle 4.1 (570 shots; the length by kin
 |---|---|---|
 | Rules | this page, `LOOK.md`, `SCRIPT.md`, `MOVES.md`, `SOUND.md` | taste changes with every session |
 | Recipes that can be copied | `library/recipes.json`, `example/*/film.json` | every scene starts from nothing and gets poor |
+| A store of pieces beside their shots | `engine/src/things/parts.tsx`, `library/parts.json`, `tools/parts.py missing` | a new subject falls out of the style |
 | A kit of things | `engine/src/things/`, `OBJECTS.md` | pictures of ten styles in one film |
 | Measured movement | `library/tracks/`, `library/bodies.json` | things slide like paper |
 | One cast | the film's `cast.json` | the hero changes his face |

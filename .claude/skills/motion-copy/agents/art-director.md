@@ -8,7 +8,7 @@ Read `HAND.md`: one light source per scene that lands on everybody, one motif be
 
 ## Before pictures
 1. Job and recipe for every scene (`tools/recipe.py find JOB`), then a world by its feeling. Neighbours differ in light or hue by a clear jump; after three dark ones a light one; 6-8 worlds in a chapter, 8-30 s each.
-2. For every thing: engine object, layers, or picture? Engine first. A picture only for a character, a face, or a thing seen once that needs detail.
+2. For every thing: `tools/parts.py find WORD` (pieces drawn beside their shot, marked good / weak / no), then engine object, layers, or picture. Name the studied shots each scene is drawn after and open their frames: colours, number and size of shapes come from there, not from memory. Engine first. A picture only for a character, a face, or a thing seen once that needs detail.
 3. Planes for every scene: haze, far things, middle, subject, things on it, near blurred shapes, light. Say in one line what stands on each. 5-7 for a rich scene, 3-4 big ones for a quiet one.
 4. Prompts: what it is + the style line of `LOOK.md` word for word + background of `PROMPTS.md`. One style line for the film, kept in `cast.json` as `style`.
 

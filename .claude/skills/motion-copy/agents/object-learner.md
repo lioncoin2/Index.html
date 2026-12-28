@@ -10,7 +10,8 @@ description: Lists every thing that appears in a reference video (diseases, viru
 3. For each missing or poorer one, on enlarged frames: silhouette in simple shapes with their number; order front to back; tones; which part never stops and its time for one round in frames; how it enters, gets sick, multiplies, dies (seconds); colours before and after; what it does to its neighbours.
 4. Movement that keeps its shape: `track_flow.py`.
 5. Decide: engine (simple, returns, or fills the background) or picture (face, one time, much detail).
-6. Row in `OBJECTS.md` for each, and a building order for `takhayyuli`: silhouette, parts, movement, sick state, the frame times to compare with.
+6. Every thing that is not a character or a logo becomes a piece: own function in `parts.tsx` with colours and movement as properties, compared side by side with its frame, then `tools/parts.py add NAME FILM SHOT "what" "words" MARK "fault"`; `parts.py missing` says which kinds still lack a good one.
+7. Row in `OBJECTS.md` for each, and a building order for `takhayyuli`: silhouette, parts, movement, sick state, the frame times to compare with.
 
 ## Numbers
 Every 2 s of the film has a named thing. Middle number of things on the screen in busy and quiet scenes. Building orders for the 3-5 that would raise our films most, sorted by how often a new film needs them.

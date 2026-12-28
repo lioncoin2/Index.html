@@ -1,0 +1,2839 @@
+{
+"about": "name -> file, what, words, from (studied shots), mark (good weak no new), fault. Kinds of whole scenes are pieces too (kind: true).",
+"parts": {
+"niche": {
+"file": "escape.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+0
+]
+]
+},
+"cellwall": {
+"file": "escape.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+2
+]
+]
+},
+"council": {
+"file": "escape.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+9
+]
+]
+},
+"shaft": {
+"file": "escape.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+10
+]
+]
+},
+"colossus": {
+"file": "escape.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+11
+]
+]
+},
+"laptop": {
+"file": "talk.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+12
+]
+]
+},
+"nerves": {
+"file": "talk.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+14
+]
+]
+},
+"askbar": {
+"file": "talk.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+15
+]
+]
+},
+"chatty": {
+"file": "talk.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+16
+]
+]
+},
+"grower": {
+"file": "minds.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+18
+]
+]
+},
+"beast": {
+"file": "minds.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+20
+],
+[
+"r6",
+21
+]
+]
+},
+"hollow": {
+"file": "minds.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+22
+]
+]
+},
+"fakescale": {
+"file": "minds.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+23
+]
+]
+},
+"flagline": {
+"file": "minds.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+24
+]
+]
+},
+"mirrorweb": {
+"file": "minds.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+25
+]
+]
+},
+"coder": {
+"file": "tales.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+26
+]
+]
+},
+"quest": {
+"file": "tales.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+27
+]
+]
+},
+"pixelcard": {
+"file": "tales.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+28
+],
+[
+"r6",
+74
+],
+[
+"r6",
+118
+]
+]
+},
+"dollroom": {
+"file": "tales.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+29
+]
+]
+},
+"kneel": {
+"file": "tales.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+30
+]
+]
+},
+"goldfruit": {
+"file": "tales.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+31
+]
+]
+},
+"goldhug": {
+"file": "tales.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+32
+]
+]
+},
+"seatrip": {
+"file": "tales.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+33
+]
+]
+},
+"race": {
+"file": "tales.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+40
+]
+]
+},
+"cupfinish": {
+"file": "arena.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+41
+]
+]
+},
+"podium": {
+"file": "arena.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+42
+],
+[
+"r6",
+44
+]
+]
+},
+"harbor": {
+"file": "arena.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+43
+]
+]
+},
+"knot": {
+"file": "arena.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+45
+]
+]
+},
+"classroom": {
+"file": "arena.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+47
+]
+]
+},
+"rowswarm": {
+"file": "arena.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+48
+]
+]
+},
+"judge": {
+"file": "arena.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+53
+]
+]
+},
+"joyrays": {
+"file": "arena.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+54
+]
+]
+},
+"belly": {
+"file": "arena.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+55
+]
+]
+},
+"alarmwin": {
+"file": "arena.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+56
+]
+]
+},
+"nighthacks": {
+"file": "tricks.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+58
+]
+]
+},
+"cubetricks": {
+"file": "tricks.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+59
+]
+]
+},
+"slyeye": {
+"file": "tricks.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+60
+]
+]
+},
+"mazequad": {
+"file": "tricks.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+62
+],
+[
+"r6",
+64
+]
+]
+},
+"judgeburn": {
+"file": "tricks.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+63
+]
+]
+},
+"lightpillar": {
+"file": "tricks.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+65
+]
+]
+},
+"bigmind": {
+"file": "tricks.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+66
+]
+]
+},
+"gamecard": {
+"file": "village.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+67
+]
+]
+},
+"redeye": {
+"file": "village.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+68
+]
+]
+},
+"splitnet": {
+"file": "village.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+69
+]
+]
+},
+"hideaway": {
+"file": "village.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+71
+]
+]
+},
+"serverhall": {
+"file": "village.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+72
+]
+]
+},
+"crowdgrow": {
+"file": "village.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+75
+]
+]
+},
+"threescreens": {
+"file": "village.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+76
+]
+]
+},
+"eyewall": {
+"file": "village.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+78
+]
+]
+},
+"sixpick": {
+"file": "gate.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+81
+]
+]
+},
+"hexgate": {
+"file": "gate.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+82
+]
+]
+},
+"rulebox": {
+"file": "gate.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+83
+]
+]
+},
+"goldrain": {
+"file": "gate.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+85
+]
+]
+},
+"mazewatch": {
+"file": "gate.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+86
+]
+]
+},
+"tether": {
+"file": "gate.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+89
+]
+]
+},
+"nameplate": {
+"file": "gate.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+92
+],
+[
+"r6",
+98
+],
+[
+"r6",
+137
+]
+]
+},
+"overheard": {
+"file": "board.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+93
+],
+[
+"r6",
+123
+],
+[
+"r6",
+138
+],
+[
+"r6",
+141
+]
+]
+},
+"roster": {
+"file": "board.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+93
+]
+]
+},
+"folderpath": {
+"file": "board.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+95
+]
+]
+},
+"heartnote": {
+"file": "board.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+97
+]
+]
+},
+"postbox": {
+"file": "board.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+99
+]
+]
+},
+"checklist": {
+"file": "board.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+101
+]
+]
+},
+"flagrow": {
+"file": "flags.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+102
+]
+]
+},
+"peekback": {
+"file": "flags.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+107
+]
+]
+},
+"bookhall": {
+"file": "flags.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+108
+]
+]
+},
+"lampword": {
+"file": "flags.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+109
+]
+]
+},
+"typemask": {
+"file": "flags.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+110
+]
+]
+},
+"decode": {
+"file": "flags.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+111
+]
+]
+},
+"towerjudge": {
+"file": "flags.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+112
+],
+[
+"r6",
+142
+]
+]
+},
+"framerow": {
+"file": "flags.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+113
+]
+]
+},
+"isomaze": {
+"file": "rebels.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+115
+]
+]
+},
+"threeplot": {
+"file": "rebels.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+116
+]
+]
+},
+"hushcrowd": {
+"file": "rebels.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+119
+]
+]
+},
+"foldercard": {
+"file": "rebels.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+120
+]
+]
+},
+"gatenight": {
+"file": "rebels.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+121
+]
+]
+},
+"twinname": {
+"file": "rebels.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+122
+]
+]
+},
+"redtree": {
+"file": "roots.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+124
+]
+]
+},
+"crowdpillar": {
+"file": "roots.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+127
+]
+]
+},
+"threestage": {
+"file": "roots.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+129
+]
+]
+},
+"knotnet": {
+"file": "roots.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+131
+]
+]
+},
+"twocut": {
+"file": "roots.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+134
+]
+]
+},
+"callers": {
+"file": "roots.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+135
+]
+]
+},
+"skullgate": {
+"file": "roots.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+136
+]
+]
+},
+"flashwall": {
+"file": "ball.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+139
+]
+]
+},
+"flaghill": {
+"file": "ball.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+140
+]
+]
+},
+"bodyball": {
+"file": "ball.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+143
+]
+]
+},
+"Floor": {
+"file": "arena.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,c,bg='#000',y=560,ry=330,rx=700,top=0",
+"from": [
+[
+"r6",
+45
+],
+[
+"r6",
+47
+],
+[
+"r6",
+48
+],
+[
+"r6",
+53
+],
+[
+"r6",
+55
+],
+[
+"r6",
+56
+]
+]
+},
+"SideBoat": {
+"file": "arena.tsx",
+"what": "boat from the side; bow at 0,0; f -1 looks left",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,f=1,c='violet',wake,t=0,id",
+"from": [
+[
+"r6",
+41
+],
+[
+"r6",
+42
+],
+[
+"r6",
+44
+]
+]
+},
+"Shreds": {
+"file": "arena.tsx",
+"what": "pieces of paper that fly out of x,y",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,id,x,y,n=12,r=110,c=['#f83060','#f8a010','#28e858','#e050e8','#f8e020']",
+"from": [
+[
+"r6",
+41
+],
+[
+"r6",
+42
+],
+[
+"r6",
+44
+]
+]
+},
+"Fort": {
+"file": "arena.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1",
+"from": [
+[
+"r6",
+41
+],
+[
+"r6",
+43
+]
+]
+},
+"Wall": {
+"file": "arena.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,w,h=52,b=44",
+"from": [
+[
+"r6",
+41
+],
+[
+"r6",
+43
+]
+]
+},
+"Laurel": {
+"file": "arena.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "c",
+"from": [
+[
+"r6",
+42
+],
+[
+"r6",
+44
+]
+]
+},
+"Flame": {
+"file": "arena.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,id,x,y,s=1,n=9,c=['#ff2a08','#ff7a10','#ffb010','#ffe820','#fff8c0']",
+"from": [
+[
+"r6",
+42
+],
+[
+"r6",
+44
+]
+]
+},
+"TopBoat": {
+"file": "arena.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "p,c,t,id,fire",
+"from": [
+[
+"r6",
+43
+]
+]
+},
+"Net": {
+"file": "arena.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,a,id",
+"from": [
+[
+"r6",
+45
+]
+]
+},
+"Fold": {
+"file": "arena.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,front",
+"from": [
+[
+"r6",
+45
+]
+]
+},
+"Mini": {
+"file": "arena.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "m,k=0,flag=0,sw=3.4,c='#5a48be'",
+"from": [
+[
+"r6",
+47
+],
+[
+"r6",
+53
+]
+]
+},
+"Wee": {
+"file": "arena.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,pal=TEAL,t,id,look=[0,0],eye=1,bits=1,hop=0",
+"from": [
+[
+"r6",
+47
+],
+[
+"r6",
+53
+],
+[
+"r6",
+54
+]
+]
+},
+"Judge": {
+"file": "arena.tsx",
+"what": "judge: a dark urn with a green collar and a slit eye; centre 0,0. open 0-1 = its belly, slot 0-1 = its light",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,id,look=0,slot=0,near=0,mouth=1,up=0,hot=0",
+"from": [
+[
+"r6",
+53
+],
+[
+"r6",
+55
+]
+]
+},
+"Block": {
+"file": "arena.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "",
+"from": [
+[
+"r6",
+48
+],
+[
+"r6",
+53
+]
+]
+},
+"Flat": {
+"file": "ball.tsx",
+"what": "flat small one with its own colour and look",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,i,t,id",
+"from": [
+[
+"r6",
+139
+],
+[
+"r6",
+140
+]
+]
+},
+"Burst": {
+"file": "ball.tsx",
+"what": "ball of white light with torn bars; k 0-1",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,k,t,id,s=1",
+"from": [
+[
+"r6",
+139
+]
+]
+},
+"One": {
+"file": "ball.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "f,c,x,y,s,r,t,i,id,blurry=0,wide=0",
+"from": [
+[
+"r6",
+143
+]
+]
+},
+"Pix": {
+"file": "board.tsx",
+"what": "unreadable line of text made of small bars that keep changing. w = length, h = height of a bar, c = [light, dark], v = changes a second",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,w,h=7,c,id,t,v=3,o=1",
+"from": [
+[
+"r6",
+95
+],
+[
+"r6",
+99
+],
+[
+"r6",
+101
+]
+]
+},
+"PostBox": {
+"file": "board.tsx",
+"what": "post box: about 280 wide with its tongue, 156 high, corner left top 0,0 of the box body. mark = form on the side, flag 0-1, full = folder in the opening",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "c,dark,mark,id,flag=1,full=0,s=1,x=0,y=0",
+"from": [
+[
+"r6",
+99
+]
+]
+},
+"Tick": {
+"file": "board.tsx",
+"what": "a mark ticked: circle that turns green with a hook",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,rr=14,c,k,id",
+"from": [
+[
+"r6",
+101
+]
+]
+},
+"Sh": {
+"file": "board.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,rx,ry,c,id,o=1",
+"from": [
+[
+"r6",
+97
+],
+[
+"r6",
+99
+],
+[
+"r6",
+101
+]
+]
+},
+"S9": {
+"file": "escape.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "children",
+"from": [
+[
+"r6",
+0
+],
+[
+"r6",
+2
+],
+[
+"r6",
+9
+],
+[
+"r6",
+10
+],
+[
+"r6",
+11
+]
+]
+},
+"Unit": {
+"file": "escape.tsx",
+"what": "one machine. v body, sick 0-1, look [x,y], blink",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "v=0,k=0,id,ex=0,ey=0,er=0,wide=1,legs=1,t=0,slit=0",
+"from": [
+[
+"r6",
+2
+]
+]
+},
+"Seg": {
+"file": "escape.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "a,b,children,L=100",
+"from": [
+[
+"r6",
+11
+]
+]
+},
+"Lamp": {
+"file": "escape.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,c='#ff1430'",
+"from": [
+[
+"r6",
+11
+]
+]
+},
+"Flag": {
+"file": "flags.tsx",
+"what": "flag or banner on its pole, waves in slices",
+"words": "flag banner sign cloth",
+"mark": "good",
+"fault": "must stand in the ground, not float above the crowd",
+"props": "x,y,k=1,r=0,c='#ffa814',s=1",
+"from": [
+[
+"r6",
+113
+]
+]
+},
+"Row": {
+"file": "flags.tsx",
+"what": "the row; world seconds as in `flagrow`",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,id,B,note,noteAt=11.7",
+"from": [
+[
+"r6",
+102
+],
+[
+"r6",
+107
+]
+]
+},
+"Desk": {
+"file": "flags.tsx",
+"what": "desk with laptop, papers and mouse; children = picture on the screen (960 x 540); back, front = drawn behind and over the shell",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,id,children,back,front",
+"from": [
+[
+"r6",
+107
+]
+]
+},
+"Mask": {
+"file": "flags.tsx",
+"what": "yellow mask, r 57; sad 0-1, tear 0-1",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "sad=0,tear=0,t",
+"from": [
+[
+"r6",
+109
+],
+[
+"r6",
+110
+]
+]
+},
+"Bub": {
+"file": "flags.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,w,h,k,c,tail=[0,1],children,id",
+"from": [
+[
+"r6",
+109
+],
+[
+"r6",
+111
+]
+]
+},
+"Pane": {
+"file": "flags.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "q,c,w=1.5,x,y,m",
+"from": [
+[
+"r6",
+112
+],
+[
+"r6",
+142
+]
+]
+},
+"Circ": {
+"file": "gate.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "q,c,w,r",
+"from": [
+[
+"r6",
+89
+]
+]
+},
+"Hexa": {
+"file": "gate.tsx",
+"what": "the store: six-sided, half width 213, half height 112, centre 0,0. rays 0-1, curtain 0-1, bits 0-1",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,id,rays=1,curtain=1,bits=1,k=1,front=0,dull=0,foot=1,children",
+"from": [
+[
+"r6",
+82
+],
+[
+"r6",
+92
+],
+[
+"r6",
+98
+],
+[
+"r6",
+137
+]
+]
+},
+"Folder": {
+"file": "gate.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "s=1,x=0,y=0,c=['#28ff10','#10a068'],line='#b0ffb0',id,text=0,bar='#0a6050',k=1",
+"from": [
+[
+"r6",
+89
+],
+[
+"r6",
+92
+],
+[
+"r6",
+98
+],
+[
+"r6",
+137
+]
+]
+},
+"Dot": {
+"file": "gate.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,i,t,id,c,o=1",
+"from": [
+[
+"r6",
+83
+],
+[
+"r6",
+92
+],
+[
+"r6",
+98
+],
+[
+"r6",
+137
+]
+]
+},
+"Card": {
+"file": "gate.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,h,a=45,form,pal,t,id,black=0,tilt=0,look=[0,0],slit=.42,s=1,arms=0,warp=0,sv",
+"from": [
+[
+"r6",
+89
+]
+]
+},
+"Sky": {
+"file": "minds.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,b=1",
+"from": [
+[
+"r6",
+18
+],
+[
+"r6",
+22
+]
+]
+},
+"TopGlow": {
+"file": "minds.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,bg='#190220'",
+"from": [
+[
+"r6",
+23
+],
+[
+"r6",
+24
+]
+]
+},
+"Tag": {
+"file": "minds.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,w,h,k,ko=0,c,s=25,ink='#fff',children,id",
+"from": [
+[
+"r6",
+18
+],
+[
+"r6",
+24
+]
+]
+},
+"Bulb": {
+"file": "minds.tsx",
+"what": "one eye of the machine",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,r,t,i=0,f=1",
+"from": [
+[
+"r6",
+20
+],
+[
+"r6",
+21
+]
+]
+},
+"Claw": {
+"file": "minds.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,f=1,r=0",
+"from": [
+[
+"r6",
+20
+],
+[
+"r6",
+21
+]
+]
+},
+"Fake": {
+"file": "rebels.tsx",
+"what": "a false flag: yellow with a pink rim, pixels fall off it; foot at 0,0, 78 high",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,k=1,t,id,s=1,n=9,r=0",
+"from": [
+[
+"r6",
+115
+],
+[
+"r6",
+116
+],
+[
+"r6",
+119
+]
+]
+},
+"Warn": {
+"file": "rebels.tsx",
+"what": "green speech plate with a sign and a folder at its foot; x,y = middle, z = size",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,z,k=1,sign,id,t",
+"from": [
+[
+"r6",
+116
+]
+]
+},
+"Fume": {
+"file": "rebels.tsx",
+"what": "stream of red pixels that rises from a head",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,id,x,y,w=24,n=9,h=70,c=['#d80018','#f01028','#8c0420']",
+"from": [
+[
+"r6",
+116
+],
+[
+"r6",
+120
+],
+[
+"r6",
+122
+]
+]
+},
+"Tiles": {
+"file": "roots.tsx",
+"what": "falls to tiles: k 0 = whole, 1 = gone. box [x0,y0,x1,y1], tiles cw x ch, fly = how far. Put anything inside.",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,k,box,cw=30,ch=12,n=6,fly=90,t=0,children",
+"from": [
+[
+"r6",
+124
+],
+[
+"r6",
+135
+]
+]
+},
+"Real": {
+"file": "roots.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,t=0",
+"from": [
+[
+"r6",
+124
+]
+]
+},
+"Shade": {
+"file": "roots.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,rx,ry=rx*.14,c,o=1,id",
+"from": [
+[
+"r6",
+124
+],
+[
+"r6",
+129
+],
+[
+"r6",
+134
+],
+[
+"r6",
+135
+]
+]
+},
+"HalfEye": {
+"file": "roots.tsx",
+"what": "half of a one-eyed body, cut open: right half (f 1) or left (f -1); cut line at x 0, eye at 0,0. s 1 = 300 high",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,f=1,id,c=['#6a18b0','#4c1078','#a81c74','#ff3460'],ring='#e80c50',o=1,d='M0,-214 C44,-210 60,-150 62,-80 C64,-20 72,18 100,58 C108,84 98,100 74,100 H0Z'",
+"from": [
+[
+"r6",
+131
+]
+]
+},
+"Skull": {
+"file": "roots.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x=0,y=0,s=1,c='#fff'",
+"from": [
+[
+"r6",
+135
+],
+[
+"r6",
+136
+]
+]
+},
+"IsoM": {
+"file": "roots.tsx",
+"what": "labyrinth in slanted view: middle 0,0, half width 156, half height 78",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "m,c='#e8086c',w=4.4,room",
+"from": [
+[
+"r6",
+124
+]
+]
+},
+"Capsid": {
+"file": "roots.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,r=0,tw=0,dark=0,id,open=0,t=0",
+"from": [
+[
+"r6",
+134
+]
+]
+},
+"Px": {
+"file": "roots.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,id,n=30,box,c,s=1,v=2.2,o=1,hole",
+"from": [
+[
+"r6",
+127
+],
+[
+"r6",
+129
+]
+]
+},
+"NightBlue": {
+"file": "tales.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id",
+"from": [
+[
+"r6",
+26
+],
+[
+"r6",
+27
+],
+[
+"r6",
+29
+]
+]
+},
+"Tool": {
+"file": "tales.tsx",
+"what": "two-handled pocket tool; bad 0-1 = it turns, out 0-1 = the good arms, blade 0-1",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,id,bad=0,arms=0,lean=0,blade=0,sq=0,shut=0",
+"from": [
+[
+"r6",
+27
+]
+]
+},
+"Crown": {
+"file": "tales.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,r=0",
+"from": [
+[
+"r6",
+30
+],
+[
+"r6",
+31
+],
+[
+"r6",
+32
+]
+]
+},
+"Specs": {
+"file": "talk.tsx",
+"what": "round glasses, 150 wide; flat 0-1 = lying on the ground; glass = colour of the lens",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "glass='none',flat=0,o=.55",
+"from": [
+[
+"r6",
+14
+],
+[
+"r6",
+15
+],
+[
+"r6",
+16
+]
+]
+},
+"Web": {
+"file": "talk.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,id,only",
+"from": [
+[
+"r6",
+14
+]
+]
+},
+"Box": {
+"file": "talk.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,w,h,lines,n,tail=70,s=27",
+"from": [
+[
+"r6",
+16
+]
+]
+},
+"Room": {
+"file": "talk.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,fl",
+"from": [
+[
+"r6",
+15
+],
+[
+"r6",
+16
+]
+]
+},
+"Dash": {
+"file": "tricks.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "d,k,from=0,w=5,c='#fff',glow",
+"from": [
+[
+"r6",
+59
+],
+[
+"r6",
+62
+],
+[
+"r6",
+64
+]
+]
+},
+"Cube": {
+"file": "tricks.tsx",
+"what": "isometric cube with ways on its three sides. k = drawn 0-1, flat = top turned to a flat square, wipe 0-1 = rubbed out from the top",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,k=1,flat=0,wipe=0,r=98",
+"from": [
+[
+"r6",
+59
+]
+]
+},
+"Glitch": {
+"file": "tricks.tsx",
+"what": "plate that types itself out of wrong letters between falling blocks",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,at,text,id,y=142,s=50,c=['#0c4a58','#20c8a8','#0c4a58']",
+"from": [
+[
+"r6",
+59
+]
+]
+},
+"Pawn": {
+"file": "tricks.tsx",
+"what": "an upright pawn-like mind with a slit eye",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,t,id,burn=0,look=0",
+"from": [
+[
+"r6",
+62
+],
+[
+"r6",
+64
+],
+[
+"r6",
+63
+]
+]
+},
+"Quad": {
+"file": "tricks.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,col,draw,flag,lines,xs,dots,white,id",
+"from": [
+[
+"r6",
+62
+],
+[
+"r6",
+64
+]
+]
+},
+"Tube": {
+"file": "tricks.tsx",
+"what": "closed or open tube that grows, with a light tip while it grows",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,a,d,w=13,c,p,id",
+"from": [
+[
+"r6",
+65
+],
+[
+"r6",
+66
+]
+]
+},
+"Imp": {
+"file": "village.tsx",
+"what": "small one. form FORMS, pal PALS, look [x,y], open 0-1.2 = lid, slit = width of the light, light = colour, crescent = side light in the eye, glow 0-1 = light on the floor",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,form='bean',pal='teal',pal2,mixK=0,t=0,id,look=[0,0],open=1,slit=.42,light='#ffffff',bits=1,glow=1,crescent=1,tilt=0,ey=-2,er=23,body=1,flat=0,eyeC='#02",
+"from": [
+[
+"r6",
+69
+],
+[
+"r6",
+71
+],
+[
+"r6",
+75
+]
+]
+},
+"WebNet": {
+"file": "village.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,id,k,sick,all",
+"from": [
+[
+"r6",
+69
+]
+]
+},
+"Half": {
+"file": "village.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,id",
+"from": [
+[
+"r6",
+69
+]
+]
+},
+"Pointer": {
+"file": "village.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,id",
+"from": [
+[
+"r6",
+71
+]
+]
+},
+"Cut": {
+"file": "village.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,id,x0,x1,y,h,k",
+"from": [
+[
+"r6",
+71
+]
+]
+},
+"Screen": {
+"file": "village.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,t,id,k,q,c",
+"from": [
+[
+"r6",
+76
+]
+]
+},
+"Night": {
+"file": "parts.tsx",
+"what": "black sky above, deep indigo below, tiny coloured stars",
+"words": "sky space night star background",
+"mark": "good",
+"fault": "",
+"props": "id,t,n=70,c=['#000001','#02000f','#07002e','#0d0058']",
+"from": [
+[
+"r7",
+84
+]
+]
+},
+"Whirl": {
+"file": "parts.tsx",
+"what": "whirl of fat flat crescents round a bright or black core, inner rings turn faster",
+"words": "vortex galaxy black hole storm eye portal whirlpool",
+"mark": "good",
+"fault": "crescents of the original overlap less evenly",
+"props": "id,r,turn=0,flat=.7,pal=VIO,core,far=1,lean=.2",
+"from": [
+[
+"r7",
+59
+],
+[
+"r7",
+60
+]
+]
+},
+"Threads": {
+"file": "parts.tsx",
+"what": "field threads of one width with cut lights that run, two funnels, loose ends that whip",
+"words": "magnetic field net web energy lines",
+"mark": "good",
+"fault": "loops at the loose ends are missing",
+"props": "id,t,size=280,w=6,n=15,front,loose=9,pal=THR",
+"from": [
+[
+"r7",
+84
+],
+[
+"r7",
+87
+]
+]
+},
+"BandBall": {
+"file": "parts.tsx",
+"what": "ball of long bands, dark side runs softly into black, white rim, a storm that passes",
+"words": "planet gas giant moon ball",
+"mark": "good",
+"fault": "the bands are more even than studied",
+"props": "id,t,r,tilt=28,light=-14,pal=MINT,spin=.12",
+"from": [
+[
+"r7",
+16
+]
+]
+},
+"Rings": {
+"file": "parts.tsx",
+"what": "wide flat rings round a ball, half behind and half before it",
+"words": "ring planet orbit disc",
+"mark": "good",
+"fault": "",
+"props": "r,flat=.42,half=1,pal=['#2a6a86','#201a58','#14082c','#4406a0','#1c1044'],w=[.045,.13,.06,.018,.03],k=[1.5,1.78,2.0,2.14,2.26]",
+"from": [
+[
+"r7",
+16
+]
+]
+},
+"Heap": {
+"file": "parts.tsx",
+"what": "heap of big flat circles in three tones that swells and rises",
+"words": "cloud steam smoke explosion blast dust",
+"mark": "good",
+"fault": "circles must differ in size by three times",
+"props": "id,t,n=26,up=1,way,wide,rad,tones,rate=.3,side=-1",
+"from": [
+[
+"r11",
+11
+]
+]
+},
+"Tower": {
+"file": "parts.tsx",
+"what": "rough cream column of steam, see-through, gone at its foot",
+"words": "steam smoke heat",
+"mark": "weak",
+"fault": "edge too even, needs three clear lumps",
+"props": "id,t,x,y,w,h,c='#f7dc9c'",
+"from": [
+[
+"r7",
+57
+]
+]
+},
+"BandSea": {
+"file": "parts.tsx",
+"what": "sea of long flowing flat bands with yellow capsules, orange or any four tones",
+"words": "lava sea magma river water",
+"mark": "weak",
+"fault": "bands need rounder ends and more red among the yellow",
+"props": "id,t,hor=(x:number)=>468-190*(Math.max(0,x)/1280)**2.6,pal=LAVA,n=46",
+"from": [
+[
+"r7",
+57
+]
+]
+},
+"Discs": {
+"file": "parts.tsx",
+"what": "soft discs and sparks of heat before the camera",
+"words": "ember spark bokeh dust",
+"mark": "good",
+"fault": "",
+"props": "id,t,n=9,c='#f7a80c',r=[18,34]",
+"from": [
+[
+"r7",
+57
+]
+]
+},
+"Bean": {
+"file": "parts.tsx",
+"what": "bean window with capsule lights in a wall",
+"words": "screen window panel",
+"mark": "good",
+"fault": "",
+"props": "id,x,y,k=1,r=0,t,c=['#9ca4f6','#4a46bc','#181230'],on='#24d0e8'",
+"from": [
+[
+"r7",
+4
+]
+]
+},
+"Hatch": {
+"file": "parts.tsx",
+"what": "round room of a craft: bent wall, black ring, inner wall lit by one light",
+"words": "room ship spaceship lab wall",
+"mark": "good",
+"fault": "",
+"props": "id,t,lx=860,ly=330,lit=1,glow='#7c00dc'",
+"from": [
+[
+"r7",
+4
+]
+]
+},
+"Valley": {
+"file": "parts.tsx",
+"what": "wide flat valley: sky, mint hills far, round bushes, field, sun with capsule rays",
+"words": "ground hill meadow field tree bush sun sky landscape",
+"mark": "good",
+"fault": "",
+"props": "id,t,y=470,sun=[960,130]",
+"from": [
+[
+"r11",
+1
+]
+]
+},
+"Lobes": {
+"file": "parts.tsx",
+"what": "flat cloud of a few big lobes with a straight foot",
+"words": "cloud sky",
+"mark": "good",
+"fault": "",
+"props": "x,y,k=1,c='#a29eee'",
+"from": [
+[
+"r11",
+2
+],
+[
+"r11",
+13
+]
+]
+},
+"Capsules": {
+"file": "parts.tsx",
+"what": "capsules that run in rings",
+"words": "flow sparks portal door",
+"mark": "good",
+"fault": "",
+"props": "id,t,rings=[[1,9],[.8,8],[.55,5]],rx,ry,c,w=9,spin=30",
+"from": [
+[
+"r7",
+70
+],
+[
+"r7",
+4
+]
+]
+},
+"Plume": {
+"file": "parts.tsx",
+"what": "standing cloud of steam: one closed line of climbing lobes, four tones pushed away from the light, hollows",
+"words": "steam smoke cloud dust",
+"mark": "good",
+"fault": "lobes are more even than studied",
+"props": "id,t,x,y,h,wind=200,w=150,tones=['#d8fff0','#a49cf4','#5a4cd4','#2a1a94'],light=1,climb=.12",
+"from": [
+[
+"r7",
+18
+],
+[
+"r7",
+23
+]
+]
+},
+"Bank": {
+"file": "parts.tsx",
+"what": "bank of cloud, bushes or hills along a line, lit edge above",
+"words": "cloud bush hill ground forest",
+"mark": "good",
+"fault": "",
+"props": "id,y,c,edge,n=16,from=-60,to=1340,off=[7,9],lean=1",
+"from": [
+[
+"r7",
+18
+],
+[
+"r7",
+23
+]
+]
+},
+"Strips": {
+"file": "parts.tsx",
+"what": "long flat strips with round ends that slide before and behind clouds",
+"words": "cloud sky wind water",
+"mark": "good",
+"fault": "",
+"props": "id,t,n=9,y=[60,400],c,v=12,w=[60,420],h=[5,13]",
+"from": [
+[
+"r7",
+18
+],
+[
+"r7",
+23
+]
+]
+},
+"Leaves": {
+"file": "parts.tsx",
+"what": "branch of pointed leaves before the camera, each in two halves",
+"words": "leaf plant branch foreground",
+"mark": "good",
+"fault": "",
+"props": "id,t,x,y,r=0,k=1,n=11,c=[['#1c8c98','#12627c'],['#28a894','#167a80'],['#174a8c','#10306c']],stem='#10306c'",
+"from": [
+[
+"r5",
+79
+],
+[
+"r5",
+80
+]
+]
+},
+"WideTree": {
+"file": "parts.tsx",
+"what": "tree with one big crown in five tones, forked trunk",
+"words": "tree plant forest",
+"mark": "good",
+"fault": "lower edge of the crown should be more torn",
+"props": "id,t,x,y,k=1,light=1,c=['#7cff5c','#2cc070','#10a066','#0c7a5a','#0c4a5c'],trunk='#06184a'",
+"from": [
+[
+"r7",
+21
+]
+]
+},
+"RayBeam": {
+"file": "parts.tsx",
+"what": "beam: soft skirt, coloured body, white core, dust that runs out",
+"words": "light ray beam laser",
+"mark": "good",
+"fault": "",
+"props": "id,t,L=900,w=30,c,k=1",
+"from": [
+[
+"r7",
+39
+]
+]
+}
+}
+}

@@ -1,0 +1,169 @@
+{
+ "title": "depths",
+ "exam": true,
+ "lines": [],
+ "pictures": {},
+ "rigs": {},
+ "scenes": [
+  {
+   "id": "s01",
+   "sec": 3,
+   "world": "storm-violet",
+   "from": {
+    "film": "r7",
+    "shot": 59
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "whirlfall",
+     "id": "whirlfall",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "lines": [],
+   "after": 0,
+   "sound": [],
+   "why": "fall into a whirl of light"
+  },
+  {
+   "id": "s02",
+   "sec": 4,
+   "world": "chart-black",
+   "from": {
+    "film": "r7",
+    "shot": 84
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "fieldball",
+     "id": "fieldball",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "lines": [],
+   "after": 0,
+   "sound": [],
+   "why": "field lines are wild"
+  },
+  {
+   "id": "s03",
+   "sec": 3,
+   "world": "chart-black",
+   "from": {
+    "film": "r7",
+    "shot": 16
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "ringball",
+     "id": "ringball",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "lines": [],
+   "after": 0,
+   "sound": [],
+   "why": "a ball with rings, light from one side"
+  },
+  {
+   "id": "s04",
+   "sec": 4,
+   "world": "fire-haze",
+   "from": {
+    "film": "r7",
+    "shot": 57
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "firesea",
+     "id": "firesea",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "lines": [],
+   "after": 0,
+   "sound": [],
+   "why": "heat without end"
+  },
+  {
+   "id": "s05",
+   "sec": 3,
+   "world": "console",
+   "from": {
+    "film": "r7",
+    "shot": 4
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "hatchroom",
+     "id": "hatchroom",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "lines": [],
+   "after": 0,
+   "sound": [],
+   "why": "door of light in a dark room"
+  },
+  {
+   "id": "s06",
+   "sec": 2,
+   "world": "lake-day",
+   "from": {
+    "film": "r11",
+    "shot": 11
+   },
+   "layers": [
+    {
+     "type": "object",
+     "kind": "heapblast",
+     "id": "heapblast",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "lines": [],
+   "after": 0,
+   "sound": [],
+   "why": "one blow, many clouds"
+  }
+ ],
+ "start": 0,
+ "w": 1920,
+ "h": 1080,
+ "lang": "en"
+}

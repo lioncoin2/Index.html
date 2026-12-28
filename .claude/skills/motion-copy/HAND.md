@@ -60,6 +60,11 @@ The light is an actor too: when the story turns, move it, change its colour (gre
 | nature, four scenes without people: one outline per tone in place of shaded balls | 49, 51 | 52 | 61 | 40 | - | 46 | 52 | all |
 | same four: lit neighbours, lobed steam, swelling threads, ball with a dark side, near dark shape | 56, 63 | 61 | 68 | 54 | - | 60 | 56 | all |
 | same four: water as one mass, four kinds of trees, hills in the colour of the sky, clamps, round nebula | 60, 60 | 57 | 68 | 60 | - | 62 | 56 | all |
+| copies of 11 scenes as they stand (made before the store of pieces) | 47 | 58 | 60 | 32 | 50 | 35 | 42 | 16 of 22 |
+| same four subjects, first time from pieces drawn beside their studied frames; valley after a phone film | 54, 61 | 63 | 63 | 47 | - | 53 | 55 | all |
+| same four: geyser rebuilt after r7 18, 21, 23 and r5 80, light on arms and wall, strands in the funnel | 68, not told apart | 72 | 74 | 58 | - | 68 | 66 | 22 of 22 and 16 of 22 |
+
+The second judge of the last row put all twelve of our pictures into the better group and four studied pictures into the weaker one: the first exam that did not find us. The first judge of the row found all, at 68. One such result is no proof; the next exam needs more than four scenes. Eleven pairs (studied frame above, copy below) got 67 on average: layout 85, shapes 66, light 80, detail 63, finish 66; people 45, spray, coins and boats 57.
 
 One judge differs from another by about 5, and one round from the next by about 10 even where nothing was changed (finish fell from 62 to 48 in the last row while only people were redrawn), so a step counts only when it is larger than that. The last row proves no gain for people: arms, hands and acting stay the first reason. People who carry a film are therefore ordered as pictures (`PROMPTS.md`, people sheet); drawn ones stay for small, far and dark figures. The first row was an easier exam and cannot be compared exactly.
 **What still gives us away, in the order of the last judges:** one head for everybody; arms like tubes with hands that do not grip; shade in straight pieces over a face; shelves and plates without an idea; everything whole and at middle distance.
