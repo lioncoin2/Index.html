@@ -7,7 +7,7 @@ export const step=(u:number,w:number,z:number)=>{if(u<=0)return 0;if(z>=.999)ret
 //             delay s, speed, damping (1 = no overshoot)
 export const FEEL:Record<string,[number,number,number]>={
  lid:[0,18,.66],look:[.02,34,1],brow:[.07,12,.5],mouth:[.16,11,.99],jaw:[.16,20,.66],head:[.05,8,.75],body:[.12,6,.85],hair:[.16,9,.38],hand:[.05,11,.62]};
-const kind=(k:string)=>k.startsWith('lid')?'lid':k.startsWith('look')?'look':k.startsWith('brow')?'brow':k.startsWith('jaw')?'jaw':k.startsWith('mouth')?'mouth':/^(turn|nod|tilt|sq)/.test(k)?'head':k.startsWith('body')?'body':k.startsWith('hair')?'hair':'hand';
+const kind=(k:string)=>k.startsWith('lid')?'lid':k.startsWith('look')?'look':k.startsWith('brow')?'brow':k.startsWith('jaw')?'jaw':k.startsWith('mouth')?'mouth':/^(turn|nod|tilt|sq|head)/.test(k)?'head':k.startsWith('body')?'body':k.startsWith('hair')?'hair':'hand';
 export const feel=(t:number,rest:Pose,beats:Beat[])=>{const r:Pose={};for(const k of Object.keys(rest)){const [d,w,z]=FEEL[kind(k)];let v=rest[k],p=rest[k];for(const [at,to,slow=1] of beats)if(to[k]!==undefined){v+=(to[k]-p)*step((t-at-d*slow)/slow,w,z);p=to[k]}r[k]=v}
  return r};
 /** slow life: three sines without a common beat, -1..1 */
