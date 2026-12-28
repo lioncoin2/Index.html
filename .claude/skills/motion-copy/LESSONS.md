@@ -44,6 +44,15 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md`; change them there. R
 8. In a recording numbers come back as digits ("2047") while the script has words; both are now spelled out before they are compared.
 9. The pause of a line in `film.json` stands AFTER it. Written as "before", all pauses sat one line too late.
 10. One heavy scene (a hundred bodies) made three of four workers wait; long films are now cut into many short pieces for the render, and what lies outside the picture is not drawn.
+11. A sentence with two numbers ("more than a third gave at least one chance in ten") needs both on screen, one after the other, and then the word for what they count. With only the second, a stranger learned the wrong number.
+12. Before a second question, take the answers of the first one down. Dark and bright cards at once told that the hall is split in two camps.
+13. The size of a change must follow its number: +98 and -20 drawn as nearly equal say "lost as much as he gained".
+14. Who types must be seen typing, and who presses must press. Letters that come by themselves lost the judge twice.
+15. Lights that are to go out are all on in the first frame. A town that fills with light while the voice says "jobs gone" tells the opposite.
+16. The good deed needs the hero in the picture: the machine itself runs over the molecules, not a light without an owner.
+17. A sign comes on its word and goes when the word is over; the same sign two seconds early gives the point away.
+18. The ending answers the joke of the middle: the machine says "Of course!" to the last order as it did before it emptied the room.
+19. Falling numbers can start above their own top when the movement swings back first (2061 before 2060): clamp both ends.
 
 ## awake
 1. A cut-open head is drawn like a manual: nine flat full colours (cyan, blue, yellow, pink, violet, red), one dark rim round the whole, empty bright field. No shading.

@@ -4215,6 +4215,44 @@
    "shows": "a dull job nobody took from us",
    "beats": "heap wobbles, sock falls on the machine",
    "swap": "calendar"
+  },
+  {
+   "id": "typed-by-her-own-hands",
+   "job": [
+    "hook",
+    "question"
+   ],
+   "world": [
+    "isles-blue"
+   ],
+   "sec": [
+    3,
+    9
+   ],
+   "scene": "ai-future/s01",
+   "seen": "own idea in the learned style (film ai-future)",
+   "shows": "she types a question at her desk, a big bar shows it, the machine watches",
+   "beats": "typing from the first frame, press, she looks up; can fly into the eye",
+   "swap": "text, answer"
+  },
+  {
+   "id": "inside-its-eye",
+   "job": [
+    "end",
+    "meaning"
+   ],
+   "world": [
+    "gold"
+   ],
+   "sec": [
+    3,
+    9
+   ],
+   "scene": "ai-future/s17",
+   "seen": "own idea in the learned style (film ai-future)",
+   "shows": "the pupil opens white, turns gold, mirrors her with others; the order stands below; one word answers",
+   "beats": "light .4, mirror, wave, blink, answer",
+   "swap": "text, answer"
   }
  ]
 }

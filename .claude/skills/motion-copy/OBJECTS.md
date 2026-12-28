@@ -313,17 +313,19 @@ Parts in `things/drift.tsx`: **`Drifter`** a whole person whose limbs are one be
 All are whole pictures (x 640, y 360, w 1280). `cues` = list of moments of spoken words (`"l3:word"`), in the order given.
 | kind | what | cues | other fields |
 |---|---|---|---|
-| **guessers** | hall of 27 people with answer cards under a round board | cards up, board | text; `mode:"vote"`: third, "1 in 10", dark, light again; redAt, swapAt |
+| **guessers** | hall of 27 people with answer cards under a round board | cards up, board | text; `mode:"vote"`: more than a third, "1 in 10", dark, light again; redAt (extinction), swapAt (2 in 3), whoAt |
 | **cointoss** | coin that lands on its edge | throw, landing | a, b, ball + ballAt |
 | **flagjump** | flag torn from a far year to a near one | stands, jump, landed | far, near, tag, tag2 |
-| **yearroad** | road with dated gates | jumps (`mode:"away"`) | gates [[text, x]] |
+| **yearroad** | road with dated gates | jumps (`mode:"away"`) | gates [[text, x]], barAt |
 | **windowtown** | 92 windows out, 170 on | out from, to, on from, to, reasons | year, why2 |
 | **hundred** | 100 people, 59 with a book, 11 of them lose it, one looks at us | 59, 11, camera, look | |
+| **askdesk** | YOU at the desk types a line into the big bar, presses, the picture can fly into the machine's eye | | text cps size typeAt pressAt zoomAt mood |
+| **eyeend** | inside its eye: YOU and others mirrored, the order below, the answer | mirror, wave, answer | text answer |
 | **duo** | the viewer figure (YOU) and the small mind before anything | come, point | px mx my ms back |
 | **askline** | empty writing line that waits | | textAt pulseAt text |
 | **lungsearch** | one of hundreds of molecules for scarred lungs | lungs, search, found, lands | |
-| **trial** | two people blow balloons, dashed line = start; then many open ones | blow, more, less, many | |
-| **doubling** | rule with a stop watch, then a strip that doubles | person, seconds, minutes, hours | plateAt watchAt fromAt |
+| **trial** | two people blow balloons, dashed line = start; then many open ones | blow, more, less, many | whyAt |
+| **doubling** | rule with a stop watch, then a strip that doubles | person, seconds, minutes, hours | plateAt watchAt fromAt x2At monthsAt |
 | **clearroom** | "clean my room" to the letter | ask, answer, sweep, done | |
 | **laundry** | mountain of clothes | sock | year, sub |
 

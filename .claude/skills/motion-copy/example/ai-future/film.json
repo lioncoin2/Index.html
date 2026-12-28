@@ -142,7 +142,7 @@
   {
    "id": "l20",
    "text": "In that first survey, more than a third gave at least one chance in ten to an ending as bad as human extinction.",
-   "gap": 2.3,
+   "gap": 1.5,
    "tone": "[short pause] [thoughtful]"
   },
   {
@@ -207,35 +207,18 @@
    "layers": [
     {
      "type": "object",
-     "kind": "askbar",
-     "id": "askbar",
+     "kind": "askdesk",
+     "id": "askdesk",
      "x": 640,
      "y": 360,
      "w": 1280,
      "idle": 0,
      "depth": 0,
      "quiet": true,
-     "ltr": 1,
-     "name": "Ask anything",
      "text": "When will AI beat us at everything?",
      "typeAt": 0.05,
-     "cps": 17,
-     "pressAt": "l1.end-0.1"
-    },
-    {
-     "type": "object",
-     "kind": "duo",
-     "id": "duo",
-     "x": 640,
-     "y": 360,
-     "w": 1280,
-     "idle": 0,
-     "depth": 0,
-     "quiet": true,
-     "cues": [
-      0.15,
-      1.3
-     ]
+     "cps": 16,
+     "pressAt": "l1.end-0.05"
     }
    ],
    "sound": [
@@ -251,7 +234,7 @@
     },
     {
      "kind": "click",
-     "at": "l1.end-0.1",
+     "at": "l1.end-0.05",
      "o": 1
     },
     {
@@ -261,9 +244,9 @@
     }
    ],
    "hand": {
-    "light": "blue room",
-    "view": "front",
-    "acting": "the bar waits and is pressed"
+    "light": "window behind her",
+    "view": "angle",
+    "acting": "she types, presses and looks up"
    },
    "after": 0.15
   },
@@ -288,9 +271,10 @@
      "idle": 0,
      "depth": 0,
      "quiet": true,
+     "whoAt": "l2:seventeen",
      "cues": [
-      "l2+0.5",
-      "l3-0.05"
+      "l2+0.4",
+      "l3+0.35"
      ],
      "text": "2047"
     }
@@ -313,18 +297,23 @@
     },
     {
      "kind": "riser",
-     "at": "l3-0.9",
+     "at": "l3-0.5",
      "o": 0.7
     },
     {
      "kind": "boom",
-     "at": "l3",
+     "at": "l3+0.35",
      "o": 0.9
     },
     {
      "kind": "shimmer",
-     "at": "l3+0.2",
+     "at": "l3+0.5",
      "o": 0.5
+    },
+    {
+     "kind": "pop",
+     "at": "l2:seventeen",
+     "o": 0.7
     }
    ],
    "hand": {
@@ -423,11 +412,11 @@
      "depth": 0,
      "quiet": true,
      "numAt": "l5:twenty sixty",
-     "windAt": "l6:one year",
+     "windAt": "l5.end+0.1",
      "cues": [
       "l5+0.9",
-      "l6:jumped",
-      "l6:closer"
+      "l6:one year",
+      "l6:thirteen"
      ],
      "tag": "asked in 2022",
      "tag2": "asked in 2023"
@@ -446,27 +435,27 @@
     },
     {
      "kind": "whoosh-deep",
-     "at": "l6:jumped",
+     "at": "l6:one year",
      "o": 0.9
     },
     {
      "kind": "tick",
-     "at": "l6:jumped+0.2",
+     "at": "l6:one year+0.3",
      "o": 0.9
     },
     {
      "kind": "tick",
-     "at": "l6:jumped+0.45",
+     "at": "l6:one year+0.7",
      "o": 0.9
     },
     {
      "kind": "tick",
-     "at": "l6:jumped+0.7",
+     "at": "l6:one year+1.1",
      "o": 0.9
     },
     {
      "kind": "boom",
-     "at": "l6:closer",
+     "at": "l6:thirteen",
      "o": 0.9
     }
    ],
@@ -616,7 +605,7 @@
     "acting": "small workers move in every window"
    },
    "join": {
-    "type": "through"
+    "type": "whip-left"
    },
    "after": 0.15
   },
@@ -715,8 +704,8 @@
      "quiet": true,
      "cues": [
       "l13",
-      "l14a",
-      "l14a:drug",
+      "l13:might",
+      "l14a:drug-0.1",
       "l14a:scarred"
      ]
     }
@@ -728,9 +717,19 @@
      "o": 0.8
     },
     {
-     "kind": "ticktock",
-     "at": "l14a",
-     "o": 0.6
+     "kind": "tick",
+     "at": "l13:might+0.4",
+     "o": 0.8
+    },
+    {
+     "kind": "tick",
+     "at": "l13:might+1",
+     "o": 0.8
+    },
+    {
+     "kind": "tick",
+     "at": "l13:might+1.6",
+     "o": 0.8
     },
     {
      "kind": "right",
@@ -778,8 +777,9 @@
      "idle": 0,
      "depth": 0,
      "quiet": true,
+     "whyAt": "l15:nobody",
      "cues": [
-      "l14",
+      "l14-0.5",
       "l14:little more",
       "l14:lost",
       "l15:hundreds-0.3"
@@ -814,7 +814,12 @@
     },
     {
      "kind": "pop",
-     "at": "l15:hundreds+0.5",
+     "at": "l15:nobody",
+     "o": 0.8
+    },
+    {
+     "kind": "pop",
+     "at": "l15:nobody+0.4",
      "o": 0.7
     }
    ],
@@ -857,7 +862,9 @@
      ],
      "plateAt": "l16:right",
      "watchAt": "l16:how long",
-     "fromAt": "l17+0.5"
+     "fromAt": "l17+0.5",
+     "x2At": "l17:doubled",
+     "monthsAt": "l17:about"
     }
    ],
    "sound": [
@@ -867,9 +874,19 @@
      "o": 0.6
     },
     {
-     "kind": "click",
+     "kind": "right",
      "at": "l16:Take",
-     "o": 0.9
+     "o": 0.7
+    },
+    {
+     "kind": "glitch",
+     "at": "l16:right",
+     "o": 0.7
+    },
+    {
+     "kind": "pop",
+     "at": "l17:doubled",
+     "o": 0.7
     },
     {
      "kind": "ticktock",
@@ -1009,7 +1026,7 @@
     "l20",
     "l21"
    ],
-   "why": "a third fear the worst; two of three still hope",
+   "why": "more than a third fear the worst; two of three still hope",
    "recipe": "hall-of-guesses",
    "world": "thought-violet",
    "bg": "#05043c",
@@ -1026,11 +1043,11 @@
      "quiet": true,
      "mode": "vote",
      "redAt": "l20:human",
-     "swapAt": "l21:good",
+     "swapAt": "l21:two",
      "cues": [
-      "l20:third",
+      "l20:more",
       "l20:one chance",
-      "l20.end+0.1",
+      "l20.end+0.35",
       "l21"
      ]
     }
@@ -1038,12 +1055,12 @@
    "sound": [
     {
      "kind": "pop",
-     "at": "l20:third",
+     "at": "l20:more",
      "o": 0.8
     },
     {
      "kind": "pop",
-     "at": "l20:third+0.3",
+     "at": "l20:more+0.3",
      "o": 0.7
     },
     {
@@ -1053,8 +1070,8 @@
     },
     {
      "kind": "boom",
-     "at": "l20.end+0.1",
-     "o": 0.7
+     "at": "l20:human",
+     "o": 0.9
     },
     {
      "kind": "sub",
@@ -1073,14 +1090,14 @@
     },
     {
      "kind": "pop",
-     "at": "l21:good",
-     "o": 0.8
+     "at": "l21:two",
+     "o": 0.9
     }
    ],
    "hand": {
     "light": "red point on the board, then warm light",
     "view": "front",
-    "acting": "the same hall; faces fall, then lift"
+    "acting": "the same hall; faces fall, cards go down, then a second question"
    },
    "join": {
     "type": "fade"
@@ -1115,8 +1132,9 @@
       "a man can do\""
      ],
      "rowSize": 32,
-     "typeAt": "l22:been wrong",
-     "cps": 11,
+     "nameAt": "l22:1965",
+     "typeAt": "l22:a future",
+     "cps": 14,
      "pushAt": "l22:any work",
      "under": "M306,160 Q240,166 176,159"
     }
@@ -1124,22 +1142,22 @@
    "sound": [
     {
      "kind": "typing",
-     "at": "l22:been wrong",
+     "at": "l22:a future",
      "o": 1
     },
     {
      "kind": "typing",
-     "at": "l22:In",
+     "at": "l22:a future+1",
      "o": 1
     },
     {
      "kind": "typing",
-     "at": "l22:In+1",
+     "at": "l22:a future+2",
      "o": 1
     },
     {
      "kind": "typing",
-     "at": "l22:In+2",
+     "at": "l22:a future+3",
      "o": 1
     },
     {
@@ -1238,10 +1256,11 @@
      "quiet": true,
      "id2": 1,
      "mode": "away",
+     "barAt": "l24:same",
      "cues": [
       "l24:date",
-      "l24:again",
-      "l24:But+0.7"
+      "l24:move",
+      "l24:But+0.3"
      ],
      "gates": [
       [
@@ -1264,13 +1283,18 @@
     },
     {
      "kind": "whoosh-toon",
-     "at": "l24:again",
+     "at": "l24:move",
      "o": 0.9
     },
     {
      "kind": "whoosh-toon",
-     "at": "l24:But+0.7",
+     "at": "l24:But+0.3",
      "o": 0.9
+    },
+    {
+     "kind": "swell",
+     "at": "l24:same",
+     "o": 0.7
     }
    ],
    "hand": {
@@ -1294,66 +1318,54 @@
    "layers": [
     {
      "type": "object",
-     "kind": "askbar",
-     "id": "askbar",
+     "kind": "askdesk",
+     "id": "askdesk",
      "x": 640,
      "y": 360,
      "w": 1280,
      "idle": 0,
      "depth": 0,
      "quiet": true,
-     "ltr": 1,
-     "name": "Your goal",
+     "mood": "wonder",
      "text": "Make everybody happy",
-     "typeAt": 0.1,
-     "cps": 15,
-     "pressAt": "l25.end+0.05"
-    },
-    {
-     "type": "object",
-     "kind": "duo",
-     "id": "duo",
-     "x": 640,
-     "y": 360,
-     "w": 1280,
-     "idle": 0,
-     "depth": 0,
-     "quiet": true,
-     "cues": [
-      0.05,
-      9
-     ],
-     "mx": 1080,
-     "my": 170,
-     "ms": 1.25
+     "size": 40,
+     "typeAt": 0.05,
+     "cps": 14,
+     "pressAt": "l25.end+0.05",
+     "zoomAt": "l25.end+0.4"
     }
    ],
    "sound": [
     {
      "kind": "typing",
-     "at": 0.1,
+     "at": 0.05,
      "o": 1
     },
     {
      "kind": "typing",
-     "at": 1.0,
+     "at": 0.9,
      "o": 0.8
     },
     {
      "kind": "click",
      "at": "l25.end+0.05",
      "o": 1
+    },
+    {
+     "kind": "whoosh-deep",
+     "at": "l25.end+0.4",
+     "o": 0.9
     }
    ],
    "hand": {
-    "light": "blue room",
-    "view": "front",
-    "acting": "she writes, it leans in and waits"
+    "light": "window behind her",
+    "view": "angle",
+    "acting": "she types and presses, then we fly into its eye"
    },
    "join": {
-    "type": "through"
+    "type": "slant"
    },
-   "after": 0.35
+   "after": 0.75
   },
   {
    "id": "s17",
@@ -1361,64 +1373,59 @@
     "l26",
     "l27"
    ],
-   "why": "it looks at us and waits for the words",
+   "why": "inside its eye we see ourselves; it answers yes to the order",
    "recipe": "the-eye-mirrors-us",
    "world": "gold",
    "bg": "#05043c",
    "layers": [
     {
      "type": "object",
-     "kind": "mirroreye",
-     "id": "mirroreye",
+     "kind": "eyeend",
+     "id": "eyeend",
      "x": 640,
      "y": 360,
      "w": 1280,
      "idle": 0,
      "depth": 0,
      "quiet": true,
-     "ltr": 1,
-     "askAt": "l26.end"
-    },
-    {
-     "type": "object",
-     "kind": "askline",
-     "id": "askline",
-     "x": 640,
-     "y": 360,
-     "w": 1280,
-     "idle": 0,
-     "depth": 0,
-     "quiet": true,
-     "textAt": "l27",
-     "pulseAt": "l27.end+0.1"
+     "cues": [
+      "l26:what",
+      "l27",
+      "l27.end+0.35"
+     ]
     }
    ],
    "sound": [
     {
-     "kind": "whoosh-deep",
+     "kind": "swell",
      "at": 0.05,
-     "o": 0.7
+     "o": 0.6
     },
     {
      "kind": "pop",
-     "at": "l27-0.2",
-     "o": 0.8
+     "at": "l26:what",
+     "o": 0.6
     },
     {
-     "kind": "click",
-     "at": "l27+0.6",
-     "o": 0.5
+     "kind": "sparkle",
+     "at": "l27",
+     "o": 0.6
     },
     {
-     "kind": "click",
-     "at": "l27.end+0.1",
-     "o": 0.8
+     "kind": "pop",
+     "at": "l27.end+0.35",
+     "o": 1
+    },
+    {
+     "kind": "sub",
+     "at": "l27.end+0.5",
+     "o": 0.7
     }
    ],
    "hand": {
     "light": "the pupil",
     "view": "close",
-    "acting": "people in the eye lift their arms"
+    "acting": "she lifts her hand, the others follow"
    },
    "join": {
     "type": "cut"
