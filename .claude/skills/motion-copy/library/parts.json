@@ -3092,6 +3092,472 @@
 21
 ]
 ]
+},
+"ArmCell": {
+"file": "life.tsx",
+"what": "guard cell with long forked wavy arms in three depths, eye-like core",
+"words": "cell immune germ microbe octopus body",
+"mark": "good",
+"fault": "arms of the original are fewer and thicker",
+"props": "id,t,x,y,r=130,look=190,o=1,c=['#5c0074','#a2007c','#dc207e','#ea6a9e'],core=['#31598e','#4c84bc','#a4e0f8']",
+"from": [
+[
+"r3",
+9
+],
+[
+"r3",
+8
+],
+[
+"r3",
+16
+]
+]
+},
+"Germs": {
+"file": "life.tsx",
+"what": "cloud of glowing points that drift",
+"words": "germ virus dust spark infection small",
+"mark": "good",
+"fault": "",
+"props": "id,t,n=46,x=[0,1280],y=[0,720],c='#ff3a28',r=4,v=14",
+"from": [
+[
+"r3",
+9
+],
+[
+"r3",
+1
+]
+]
+},
+"PaveWall": {
+"file": "life.tsx",
+"what": "wall of paving cells with soft corners, each with its core",
+"words": "cell wall tissue skin body stone",
+"mark": "good",
+"fault": "joints should vary more in width",
+"props": "id,s=170,c=['#26004e','#3a0c70','#4a1490','#5418a2'],inside=()=>true",
+"from": [
+[
+"r3",
+34
+]
+]
+},
+"SwellCell": {
+"file": "life.tsx",
+"what": "swelling cell, three skins one in the other, wet lights along the edge, roots that dig in",
+"words": "cell cancer tumor illness body organ",
+"mark": "good",
+"fault": "lights a little too straight",
+"props": "id,t,x,y,k=1,r=0,roots=true,c=['#e4147c','#a2127e','#42207c','#6c3c98','#e81070'],li='#f4a6d2'",
+"from": [
+[
+"r3",
+34
+]
+]
+},
+"RuffCell": {
+"file": "life.tsx",
+"what": "round cell with a ruff of lobes and short stubs, clear middle",
+"words": "cell immune body crowd",
+"mark": "good",
+"fault": "",
+"props": "id,t,x,y,r=130,lit=1,turn=0,k0='#062434'",
+"from": [
+[
+"r3",
+12
+]
+]
+},
+"LegCell": {
+"file": "life.tsx",
+"what": "cell on crooked legs with a crown of teeth; sickly turns it orange and hot",
+"words": "cell illness infection crowd spider",
+"mark": "good",
+"fault": "",
+"props": "id,t,x,y,r=80,o=1,sickly=0,k0='#02100e',a0=0",
+"from": [
+[
+"r3",
+23
+],
+[
+"r3",
+19
+]
+]
+},
+"KnobGerm": {
+"file": "life.tsx",
+"what": "ball with knobs all round",
+"words": "virus germ illness microbe",
+"mark": "good",
+"fault": "knobs stand too even",
+"props": "id,t,x,y,r=46,c=['#4a0c70','#d01020','#ff2a2a','#7c0c8c'],o=1",
+"from": [
+[
+"r3",
+32
+]
+]
+},
+"CellCoast": {
+"file": "life.tsx",
+"what": "coast of a giant cell with bright rim, folds, chains, balls",
+"words": "cell body coast surface",
+"mark": "good",
+"fault": "the grab at the guest is stiff",
+"props": "id,t,c=['#0cb09c','#0a8c80','#66cc68','#c0f024','#046070']",
+"from": [
+[
+"r3",
+32
+]
+]
+},
+"GreatEgg": {
+"file": "life.tsx",
+"what": "great egg with thick skin, orange rooms, burning core, sausages",
+"words": "cell egg birth sun",
+"mark": "good",
+"fault": "",
+"props": "id,t,x,y,r=400,c=['#fbdc08','#f8a428','#f0641e','#f4842a'],hot=['#ff0c0c','#7c0410','#c00c18','#f0f048']",
+"from": [
+[
+"r2",
+10
+]
+]
+},
+"Swimmer": {
+"file": "life.tsx",
+"what": "swimmer with a whip tail",
+"words": "cell sperm worm small animal tadpole",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,a=0,o=1,ph=0",
+"from": [
+[
+"r2",
+10
+]
+]
+},
+"NerveStars": {
+"file": "life.tsx",
+"what": "nerve cells as stars joined by strings, drops of dirt or running light",
+"words": "nerve neuron brain cell net network",
+"mark": "good",
+"fault": "",
+"props": "id,t,P=[[90,60],[330,-10],[640,150],[420,330],[930,40],[1180,190],[860,370],[1130,480],[560,570],[190,470],[830,690],[1240,740],[40,740]],J=[[0,3],[1,2],[2,3],[",
+"from": [
+[
+"r10",
+9
+],
+[
+"r10",
+2
+]
+]
+},
+"NerveGap": {
+"file": "life.tsx",
+"what": "gap between two nerve ends, bubbles burst, points cross into cups",
+"words": "nerve synapse brain drug cell",
+"mark": "good",
+"fault": "",
+"props": "id,t,c=['#18249c','#1a0024','#e8fc0c','#f8d80c','#b000d0']",
+"from": [
+[
+"r8",
+4
+],
+[
+"r8",
+1
+]
+]
+},
+"BrainSide": {
+"file": "life.tsx",
+"what": "brain from the side with folds, small brain below, one part can light up",
+"words": "brain organ head thought body",
+"mark": "good",
+"fault": "gap between big and small brain shows the ground",
+"props": "id,t,x,y,k=1,c=['#c4007c','#ec0084','#f434a0','#f890cc','#900078','#780064'],patch,pc=['#f6a80e','#f06410']",
+"from": [
+[
+"r10",
+7
+],
+[
+"r10",
+6
+]
+]
+},
+"HeadCables": {
+"file": "life.tsx",
+"what": "head from the side in one tone with cables on the scalp",
+"words": "head person test machine brain",
+"mark": "good",
+"fault": "",
+"props": "t,x,y,k=1,c='#46aefa',cables=true",
+"from": [
+[
+"r10",
+7
+]
+]
+},
+"CatSit": {
+"file": "life.tsx",
+"what": "cat that sits, from the front",
+"words": "cat animal pet",
+"mark": "good",
+"fault": "",
+"props": "id,t,x,y,k=1,c=['#e84e2c','#d8362c','#a01c34','#fbd8ae','#f86a3c']",
+"from": [
+[
+"r2",
+5
+]
+]
+},
+"MouseSide": {
+"file": "life.tsx",
+"what": "mouse from the side",
+"words": "mouse rat animal lab",
+"mark": "good",
+"fault": "",
+"props": "id,t,x,y,k=1,c=['#b4e2f8','#7cc0e4','#e8f8ff','#e07a9a']",
+"from": [
+[
+"r2",
+5
+]
+]
+},
+"ApeStand": {
+"file": "life.tsx",
+"what": "ape on all fours, face to us, tail in a curl",
+"words": "ape monkey animal",
+"mark": "good",
+"fault": "",
+"props": "id,t,x,y,k=1,c=['#b02c30','#8c1c34','#6c1240','#e09a68','#c43c34']",
+"from": [
+[
+"r2",
+5
+]
+]
+},
+"LongLeaf": {
+"file": "life.tsx",
+"what": "long leaf with light rib",
+"words": "leaf plant jungle",
+"mark": "good",
+"fault": "",
+"props": "k=1,x=0,y=0,r=0,c=['#24a868','#1c7c6c','#a8d840'],w=70,h=330,soft_=0",
+"from": [
+[
+"r2",
+21
+]
+]
+},
+"ShieldLeaf": {
+"file": "life.tsx",
+"what": "round shield leaf with ribs",
+"words": "leaf plant jungle",
+"mark": "good",
+"fault": "",
+"props": "k=1,x=0,y=0,r=0,c=['#0c3c84','#0a2a64','#30108c','#28b888']",
+"from": [
+[
+"r2",
+21
+]
+]
+},
+"Fern": {
+"file": "life.tsx",
+"what": "fern",
+"words": "plant leaf fern jungle",
+"mark": "good",
+"fault": "",
+"props": "k=1,x=0,y=0,r=0,t=0,c=['#1c9c5c','#7ce04c'],n=11",
+"from": [
+[
+"r2",
+21
+]
+]
+},
+"StarGrass": {
+"file": "life.tsx",
+"what": "grass like a star",
+"words": "plant grass jungle",
+"mark": "good",
+"fault": "",
+"props": "k=1,x=0,y=0,r=0,c=['#184c8c','#1c70a0'],n=9",
+"from": [
+[
+"r2",
+21
+]
+]
+},
+"RoundFish": {
+"file": "life.tsx",
+"what": "big round fish with scales in three tones",
+"words": "fish animal sea",
+"mark": "good",
+"fault": "",
+"props": "id,t,x,y,k=1,c=['#06122c','#0c3c48','#3c8c70','#fbdc94','#f8b870']",
+"from": [
+[
+"r5",
+9
+]
+]
+},
+"FishSwarm": {
+"file": "life.tsx",
+"what": "swarm of small fish",
+"words": "fish animal sea small swarm crowd",
+"mark": "good",
+"fault": "",
+"props": "id,t,x,y,n=16,w=360,h=160,k=1,c=['#1494d8','#2c64c0'],v=16,dir=1",
+"from": [
+[
+"r5",
+9
+]
+]
+},
+"Coral": {
+"file": "life.tsx",
+"what": "corals in five forms",
+"words": "coral plant sea reef animal",
+"mark": "good",
+"fault": "",
+"props": "id,t,x,y,k=1,form=0,c",
+"from": [
+[
+"r5",
+9
+]
+]
+},
+"Mesa": {
+"file": "life.tsx",
+"what": "hill of red stone with shaded side",
+"words": "rock mountain hill stone desert",
+"mark": "good",
+"fault": "",
+"props": "id,x,y,w=200,h=300,c=['#e0703c','#b84a34','#8c2c34','#125050'],foot",
+"from": [
+[
+"r5",
+10
+]
+]
+},
+"Canopy": {
+"file": "life.tsx",
+"what": "roof of a forest from above",
+"words": "tree forest jungle plant",
+"mark": "good",
+"fault": "",
+"props": "id,t,y,n=15,s=60,c=['#1c5c30','#3c8c34','#8cc43c'],from=-60,to=1340,wave=20",
+"from": [
+[
+"r5",
+10
+]
+]
+},
+"SkinFlyer": {
+"file": "life.tsx",
+"what": "old flyer with skin wings",
+"words": "dinosaur bird animal flying bat",
+"mark": "weak",
+"fault": "wings must be longer, body thinner",
+"props": "t,x,y,k=1,c=['#0c4c4c','#146c60','#f8e0a0','#e8642c'],dir=1,ph=0",
+"from": [
+[
+"r5",
+10
+]
+]
+},
+"LongNeck": {
+"file": "life.tsx",
+"what": "neck of a giant plant eater as a shape",
+"words": "dinosaur animal",
+"mark": "weak",
+"fault": "only a shape",
+"props": "t,x,y,k=1,c='#14603c',ph=0",
+"from": [
+[
+"r5",
+10
+]
+]
+},
+"Ant": {
+"file": "life.tsx",
+"what": "ant of armour with jaws and knees",
+"words": "ant insect animal bug",
+"mark": "weak",
+"fault": "head too round, warts and jaw teeth missing",
+"props": "id,t,x,y,k=1,dir=1,c=['#1c20c0','#1c50f0','#24a0fc','#0c0c70','#fcb41c'],bite=1",
+"from": [
+[
+"r5",
+3
+],
+[
+"r5",
+56
+]
+]
+},
+"CutGround": {
+"file": "life.tsx",
+"what": "ground cut open, soil with pebbles, wet stones",
+"words": "ground soil water earth",
+"mark": "good",
+"fault": "",
+"props": "id,t,y=360,c=['#2ca45c','#1c8458','#0c6440','#90343c','#b84e2c','#6c1230','#18a0dc','#24c4ec'],deep=560",
+"from": [
+[
+"r11",
+14
+]
+]
+},
+"BigPipe": {
+"file": "life.tsx",
+"what": "wide pipe with rings and falling water",
+"words": "pipe water machine factory",
+"mark": "good",
+"fault": "",
+"props": "id,t,x=0,y=250,L=760,to=640,c=['#aabcfc','#c4d4ff','#8c7cf8','#7c94e8']",
+"from": [
+[
+"r11",
+14
+]
+]
 }
 }
 }

@@ -1,0 +1,433 @@
+{
+ "title": "Living things",
+ "exam": true,
+ "lines": [],
+ "pictures": {},
+ "rigs": {},
+ "scenes": [
+  {
+   "id": "s01",
+   "lines": [],
+   "sec": 3,
+   "world": "indigo",
+   "why": "guards with long arms come",
+   "from": [
+    {
+     "film": "r3",
+     "shot": 9
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "guardarms",
+     "id": "guardarms",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s02",
+   "lines": [],
+   "sec": 3,
+   "world": "thought-violet",
+   "why": "one cell grows wild in the wall",
+   "from": [
+    {
+     "film": "r3",
+     "shot": 34
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "swellwall",
+     "id": "swellwall",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s03",
+   "lines": [],
+   "sec": 3,
+   "world": "deep",
+   "why": "one of many is chosen",
+   "from": [
+    {
+     "film": "r3",
+     "shot": 12
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "ruffwatch",
+     "id": "ruffwatch",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s04",
+   "lines": [],
+   "sec": 3,
+   "world": "swamp",
+   "why": "one is ill among healthy ones",
+   "from": [
+    {
+     "film": "r3",
+     "shot": 23
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "legcrowd",
+     "id": "legcrowd",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s05",
+   "lines": [],
+   "sec": 3,
+   "world": "teal-surface",
+   "why": "germs land on a giant coast",
+   "from": [
+    {
+     "film": "r3",
+     "shot": 32
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "germcoast",
+     "id": "germcoast",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s06",
+   "lines": [],
+   "sec": 3,
+   "world": "plasma",
+   "why": "the race to the egg",
+   "from": [
+    {
+     "film": "r2",
+     "shot": 10
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "greategg",
+     "id": "greategg",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s07",
+   "lines": [],
+   "sec": 3,
+   "world": "nerve-black",
+   "why": "dirt sticks to the nerves",
+   "from": [
+    {
+     "film": "r10",
+     "shot": 9
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "nervedirt",
+     "id": "nervedirt",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s08",
+   "lines": [],
+   "sec": 3,
+   "world": "void",
+   "why": "points cross the gap",
+   "from": [
+    {
+     "film": "r8",
+     "shot": 4
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "nervecross",
+     "id": "nervecross",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s09",
+   "lines": [],
+   "sec": 3,
+   "world": "section-cyan",
+   "why": "places of the brain get names",
+   "from": [
+    {
+     "film": "r10",
+     "shot": 7
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "brainmap",
+     "id": "brainmap",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s10",
+   "lines": [],
+   "sec": 3,
+   "world": "indigo",
+   "why": "who carried it",
+   "from": [
+    {
+     "film": "r2",
+     "shot": 5
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "beastrow",
+     "id": "beastrow",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s11",
+   "lines": [],
+   "sec": 3,
+   "world": "night",
+   "why": "something looks out of the leaves",
+   "from": [
+    {
+     "film": "r2",
+     "shot": 21
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "eyejungle",
+     "id": "eyejungle",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s12",
+   "lines": [],
+   "sec": 3,
+   "world": "indigo",
+   "why": "life in the light of the sea",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 9
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "reefsun",
+     "id": "reefsun",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s13",
+   "lines": [],
+   "sec": 3,
+   "world": "gold",
+   "why": "a world long before us",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 10
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "flyerland",
+     "id": "flyerland",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s14",
+   "lines": [],
+   "sec": 3,
+   "world": "swamp",
+   "why": "two warriors",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 3
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "antduel",
+     "id": "antduel",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s15",
+   "lines": [],
+   "sec": 3,
+   "world": "lake-day",
+   "why": "water is taken out of the ground",
+   "from": [
+    {
+     "film": "r11",
+     "shot": 14
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "pipeground",
+     "id": "pipeground",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  }
+ ],
+ "start": 0,
+ "w": 1920,
+ "h": 1080,
+ "lang": "en"
+}

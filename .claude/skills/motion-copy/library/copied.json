@@ -876,6 +876,138 @@
     "scene": "depths/s11",
     "weak": "core needs marbling, signs missing"
    }
+  ],
+  "r3": [
+   {
+    "shots": [
+     9,
+     9
+    ],
+    "scene": "living/s01",
+    "weak": "speech missing"
+   },
+   {
+    "shots": [
+     12,
+     12
+    ],
+    "scene": "living/s03",
+    "weak": ""
+   },
+   {
+    "shots": [
+     23,
+     23
+    ],
+    "scene": "living/s04",
+    "weak": "speech missing"
+   },
+   {
+    "shots": [
+     32,
+     32
+    ],
+    "scene": "living/s05",
+    "weak": "grab of the guest stiff"
+   },
+   {
+    "shots": [
+     34,
+     34
+    ],
+    "scene": "living/s02",
+    "weak": ""
+   }
+  ],
+  "r2": [
+   {
+    "shots": [
+     5,
+     5
+    ],
+    "scene": "living/s10",
+    "weak": "bird missing"
+   },
+   {
+    "shots": [
+     10,
+     10
+    ],
+    "scene": "living/s06",
+    "weak": ""
+   },
+   {
+    "shots": [
+     21,
+     21
+    ],
+    "scene": "living/s11",
+    "weak": "beetle missing"
+   }
+  ],
+  "r10": [
+   {
+    "shots": [
+     7,
+     7
+    ],
+    "scene": "living/s09",
+    "weak": "upright picture made wide"
+   },
+   {
+    "shots": [
+     9,
+     9
+    ],
+    "scene": "living/s07",
+    "weak": "upright picture made wide"
+   }
+  ],
+  "r8": [
+   {
+    "shots": [
+     4,
+     4
+    ],
+    "scene": "living/s08",
+    "weak": "upright picture made wide"
+   }
+  ],
+  "r5": [
+   {
+    "shots": [
+     3,
+     3
+    ],
+    "scene": "living/s14",
+    "weak": "ants rounder, card frame missing"
+   },
+   {
+    "shots": [
+     9,
+     9
+    ],
+    "scene": "living/s12",
+    "weak": ""
+   },
+   {
+    "shots": [
+     10,
+     10
+    ],
+    "scene": "living/s13",
+    "weak": "flyers smaller"
+   }
+  ],
+  "r11": [
+   {
+    "shots": [
+     14,
+     14
+    ],
+    "scene": "living/s15",
+    "weak": "meter and bird missing"
+   }
   ]
  }
 }

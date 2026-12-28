@@ -174,6 +174,15 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md`; change them there. R
 8. Repairs can make a thing worse (octopus 7, then 6.5): after a repair the exam is taken again, never assumed.
 9. A small habit of drawing teaches a lie: bubbles for everything under water. Ask of each moving part what it is made of.
 
+## living
+1. Body cells are never plain balls: each kind has one sign (long arms, ruff of lobes, crooked legs, knobs), the inside is a dark room with one bright ball off the middle.
+2. A crowd is the same drawing three times: one lit, some at .4, the rest at .2 of their colour towards the ground. This gives depth without blur.
+3. Joints and strings: a star body points its horns at the strings that leave it. Horns in even steps look like cog wheels.
+4. Arms of a creature need a small wave along them and a fork past the half; one clean curve reads as hair.
+5. Animals: big head, eyes far apart with one shine, three tones, legs without joints. A blink every 4 s and one part that never rests (tail, whiskers) is enough life.
+6. Under water: light falls in wide slanting bands of two tones, swarms in three sizes, the ground nearly white; dark corals only at the edges.
+7. A wide forest is made of crowns in three sizes per row, a mist band between rows, and one black branch before the camera.
+
 ## month
 1. A process of the body holds 30 s when it is counted: sign with 1/3, 2/3, 3/3 at the same place, one bar for each force. Without the sign the same pictures look like repetition.
 2. An organ stays interesting through SIZE, not through details: whole, line inside, lens, very near, far, lens again; new size every 3 s, same six colours.
