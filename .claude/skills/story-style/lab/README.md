@@ -56,7 +56,7 @@ One unit is 100 px of the panel at z = 0. The panel is 720 x 637, so x runs from
 ## Parts
 | file | gives |
 |---|---|
-| `src/kit.js` | numbers (`keys ss lin outC inC rng noise fbm`), `sculpt paint warp sd smin smax`, `tube lumpy Crowd`, `germs cells pus`, `bg lights cam mat skinMat`, textures |
+| `src/kit.js` | numbers (`glide` for cameras, `keys` for things that stop, `ss lin outC inC rng noise fbm`), `sculpt paint warp sd smin smax`, `tube lumpy Crowd`, `germs cells pus`, `bg lights cam mat skinMat`, textures |
 | `src/section.js` | `Section` (skin cut open; `update({bump, red, tint, topTint, side})`), hair with root and sleeve |
 | `src/fit/ID.json` | zoom and shift of the finished picture over time, `[second, zoom, dx, dy]` per act and side; read by `page.html`, may be missing (the page then prints a harmless 404) |
 | `src/parts.js` | `surfer` (find the surface), `GrowHair`, `March` (white cells), `stream` (cells born at one point that runs along the vessel), razor, foam, rounded box |
