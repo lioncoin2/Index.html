@@ -57,11 +57,11 @@ def pic(f,x,y,w,h):
     if s<.8: f=cv2.GaussianBlur(f,(0,0),.42/s)
     M=np.float32([[s,0,W/2-x*q*s],[0,s,h/2-y*q*s]]); return cv2.warpAffine(f,M,(W,h),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE)
 def tall(f,cx,w):
-    cx=min(1280-w/2,max(w/2,cx)); h=720*W/w; my=835+181*ez((h-1150)/600); top=my-h/2; G=np.arange(H)
+    cx=min(1280-w/2,max(w/2,cx)); h=720*W/w; my=835+181*ez((h-1150)/600)+65*(1-ez((h-650)/300)); top=my-h/2; G=np.arange(H)
     sm=cv2.resize(f,(160,90),interpolation=cv2.INTER_AREA); x0=int((cx-w/2)/8); x1=max(x0+20,int((cx+w/2)/8)); sm=sm[:,x0:x1]
     y=np.clip((G-top)/h,-.9,1.9); y=np.where(y<0,-y*.5,np.where(y>1,1-(y-1)*.5,y)).clip(0,1)      # what is above the picture mirrors its upper edge
     b=cv2.resize(sm,(27,48),interpolation=cv2.INTER_AREA).astype(np.float32); b=b*.45+b.mean(1,keepdims=True)*.55; b=cv2.GaussianBlur(b,(0,0),2.2); b=b[(y*47).astype(int)[::20]]; b=cv2.GaussianBlur(b,(0,0),2.5); b=cv2.resize(b,(W,H),interpolation=cv2.INTER_CUBIC).astype(np.float32)
-    far=np.maximum(np.maximum(top-G,G-top-h),0); b*=(1-.62*np.clip(far/420,0,1))[:,None,None]
+    far=np.maximum(np.maximum(top-G,G-top-h),0); b*=(.88-.64*np.clip(far/420,0,1))[:,None,None]
     g=b.mean(2,keepdims=True); b=np.clip(g+(b-g)*1.45,0,255); hh=int(np.ceil(h))+2; p=pic(f,cx,360,w,H if hh>H else hh); Y=np.zeros((H,W,3),np.float32); k=np.zeros(H,np.float32)
     t0=int(round(top)) if hh<=H else int(round(my-H/2)); a,bb=max(0,t0),min(H,t0+p.shape[0]); Y[a:bb]=p[a-t0:bb-t0]
     e=70.; k=np.clip(np.minimum(G-top-2,top+h-G-2)/e,0,1); k=(k*k*(3-2*k))[:,None,None].astype(np.float32); return Y*k+b*(1-k)
@@ -74,13 +74,14 @@ def frame(f,t):
     def look(s):
         K=CAM[s['id']]; x,w=K[0][1:3]
         for k in K[1:]: u=ez((t-k[0])/.6); x+=(k[1]-x)*u; w+=(k[2]-w)*u
-        return tall(f,x,w)
+        return x,w
     if q: g=two(f,q[2],q[3]); cy=962
     else:
-        g=look(s)
-        for a,b,d in ((SC[i-1] if i else None,s,s.get('lead',0)),(s,SC[i+1] if i+1<len(SC) else None,SC[i+1].get('lead',0) if i+1<len(SC) else 0)):
-            c=(b or {}).get('from',1e9)
-            if a and b and d and abs(t-c)<d: u=ez((t-c+d)/2/d); o=look(b if s is a else a); g=g*(1-u)+o*u if s is a else o*(1-u)+g*u
+        x,w=look(s)                                                        # while two scenes melt the window glides from one place to the other: two windows laid over each other showed everything twice
+        for a,b in ((SC[i-1] if i else None,s),(s,SC[i+1] if i+1<len(SC) else None)):
+            d=(b or {}).get('lead',0)
+            if a and b and d and abs(t-b['from'])<d: u=ez((t-b['from']+d)/2/d); (x0,w0),(x1,w1)=look(a),look(b); x=x0+(x1-x0)*u; w=w0+(w1-w0)*u
+        g=tall(f,x,w)
     im=Image.fromarray(cv2.cvtColor(np.clip(g,0,255).astype(np.uint8),cv2.COLOR_BGR2RGB)); d=ImageDraw.Draw(im)
     for a,b,R in HEAD:
         if not a<=t<b: continue
