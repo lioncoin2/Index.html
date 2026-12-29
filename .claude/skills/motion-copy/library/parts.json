@@ -11794,12 +11794,12 @@
 },
 "h_doors": {
 "file": "bright7.tsx",
-"what": "dark round hall, the tenth door cracks and breaks open on a ruined town",
+"what": "round hall with nine small doors that carry signs of a good future; the tenth, large, cracks and breaks open on an empty ruined town; three researchers raise a hand",
 "words": "risk danger chance one in ten doors extinction",
 "mark": "new",
-"fault": "edges and small forms over the limits",
+"fault": "round redraw by H13, blind judges have not seen it alone",
 "kind": true,
-"colours": "hall magenta-violet | doors blue, pink, violet | danger green on black | lamps yellow"
+"colours": "hall indigo and violet | doors blue, pink, teal, green | tenth door gold rim, red and orange behind | clothes blue, green, violet"
 },
 "h_turn": {
 "file": "bright7.tsx",
@@ -11844,27 +11844,27 @@
 },
 "Molecule": {
 "file": "bright3.tsx",
-"what": "molecule of flat balls and bonds",
+"what": "molecule of fat balls and bonds",
 "words": "molecule atom medicine chemistry",
 "mark": "new",
-"fault": "edges over the limit; redrawn by H12, not judged alone",
-"props": "v,c,sh"
+"fault": "round redraw by H13, blind judges have not seen it alone",
+"props": "v,c"
 },
 "LabGlass": {
 "file": "bright3.tsx",
-"what": "glass on the bench: round, cone or tube, lit or dark",
+"what": "big thick flask, round or cone, glowing liquid, what floats in it as children",
 "words": "glass flask laboratory medicine chemistry",
 "mark": "new",
-"fault": "edges over the limit; redrawn by H12, not judged alone",
-"props": "id,kind='round',r=70,h=170,lv=.6,t=0,c,lit=true,edge='#d4fff0',bub=[]"
+"fault": "round redraw by H13, blind judges have not seen it alone",
+"props": "id,kind='round',r=70,h=170,n=25,lv=.6,t=0,c,q=0,bub=[],children"
 },
 "LabBot": {
 "file": "bright3.tsx",
-"what": "searching machine: long lamp house with one round eye",
+"what": "searching machine: fat ball with one big round eye and lids, eye light, joy",
 "words": "robot search eye lamp laboratory",
 "mark": "new",
-"fault": "edges over the limit; redrawn by H12, not judged alone",
-"props": "id,on=1,warm=0,shut=0,wide=0,t=0,dark"
+"fault": "round redraw by H13, blind judges have not seen it alone",
+"props": "id,on=1,warm=0,shut=0,wide=0,joy=0,look=0,t=0"
 },
 "h_crib": {
 "file": "bright3.tsx",
@@ -11974,22 +11974,6 @@
 "fault": "edges over the limit; redrawn by H12, not judged alone",
 "props": "id,p,K,turn=0,apron=0,sway=0,up=0,high=0,far:back,near:front"
 },
-"HeapBike": {
-"file": "bright1.tsx",
-"what": "her bicycle on a board in space, turned, bell and roll",
-"words": "bicycle bike wheel",
-"mark": "new",
-"fault": "edges over the limit; redrawn by H12, not judged alone",
-"props": "p,B,K,roll=0,bell=0"
-},
-"HeapGuitar": {
-"file": "bright1.tsx",
-"what": "her guitar on a board in space",
-"words": "guitar music",
-"mark": "new",
-"fault": "edges over the limit; redrawn by H12, not judged alone",
-"props": "B,K,hum=0"
-},
 "BigArm": {
 "file": "bright1.tsx",
 "what": "huge machine arm as dark mass, only its end in the light",
@@ -12006,28 +11990,12 @@
 "fault": "edges over the limit; redrawn by H12, not judged alone",
 "props": "id,p,K,x,z,a=-100,hop=[0,0]"
 },
-"HeapSprout": {
-"file": "bright1.tsx",
-"what": "clump of earth with a sprout and the spade",
-"words": "plant garden sprout spade",
-"mark": "new",
-"fault": "edges over the limit; redrawn by H12, not judged alone",
-"props": "p,x,z,y=0,K,grow=0,leaf=0,sway=0,lean=0"
-},
-"HeapKnight": {
-"file": "bright1.tsx",
-"what": "carved chess knight, looks left",
-"words": "chess knight horse game",
-"mark": "new",
-"fault": "edges over the limit; redrawn by H12, not judged alone",
-"props": "K"
-},
 "TossCoin": {
 "file": "bright2.tsx",
 "what": "thick worn coin built in space, seen from below, sun and moon side, flat tones",
 "words": "coin toss chance money luck",
-"mark": "new",
-"fault": "edges over the limit; redrawn by H12, not judged alone",
+"mark": "weak",
+"fault": "realistic or cut form of the hard redraw (likeness 27-45): do not take it, use the round one",
 "props": "id,x,y,r=170,a=0,tilt=0,tip=28,h=.2"
 },
 "Gazer": {
@@ -12048,11 +12016,11 @@
 },
 "LabArm": {
 "file": "bright3.tsx",
-"what": "thin arm of the machine with a claw",
+"what": "arm of capsules with three fat round fingers",
 "words": "robot arm claw",
 "mark": "new",
-"fault": "edges over the limit; redrawn by H12, not judged alone",
-"props": "a,b,bend=1,g=0,grab=.4,c=['#4428b8','#26157c'],j=['#ff5c50','#9c1c58'],k=1,part"
+"fault": "round redraw by H13, blind judges have not seen it alone",
+"props": "a,b,bend=1,g=0,grab=.4,c='#6c3ce4',j='#ff6c50',f='#ff8c64',len=190,r=15"
 },
 "Lump": {
 "file": "bright4.tsx",
@@ -12074,17 +12042,17 @@
 "file": "bright5.tsx",
 "what": "doctor's head from the side, 440 high, cut by the light of a screen, looks, smiles, tires",
 "words": "doctor face man head screen light",
-"mark": "new",
-"fault": "edges over the limit; redrawn by H12, not judged alone",
+"mark": "weak",
+"fault": "realistic or cut form of the hard redraw (likeness 27-45): do not take it, use the round one",
 "props": "id,sk,hr,look=[0,0],lid=[0,0],up=0,far=0,smile=0,slack=0,lag=0"
 },
 "Paw": {
 "file": "bright5.tsx",
-"what": "hand with grouped fingers and flat patches, wrist inside the sleeve",
+"what": "thick mitten hand of round tubes with grouped fingers, wrist inside the sleeve",
 "words": "hand fingers point",
 "mark": "new",
-"fault": "edges over the limit; redrawn by H12, not judged alone",
-"props": "id,x,y,a,k=1,f=1,p,c"
+"fault": "round redraw by H13, blind judges have not seen it alone",
+"props": "id,x,y,a,k=1,f=1,p,c,l=[-.85,-.5]"
 },
 "Tunnel": {
 "file": "bright5.tsx",
@@ -12128,11 +12096,187 @@
 },
 "Shaggy": {
 "file": "bright8.tsx",
-"what": "shaggy mended dog, one torn ear, afraid to glad",
+"what": "shaggy dog of round lobes on the table, sad with a hurt paw, then glad, tongue and wagging tail",
 "words": "dog animal pet heal",
 "mark": "new",
-"fault": "edges over the limit; redrawn by H12, not judged alone",
-"props": "id,t,ok=0,paw"
+"fault": "round redraw by H13, blind judges have not seen it alone",
+"props": "id,t,ok=0,paw,hurt=1"
+},
+"LoveBike": {
+"file": "bright1.tsx",
+"what": "bicycle from the side, 400 long, thick tubes, basket with flowers, bell",
+"words": "bicycle bike wheel hobby",
+"mark": "new",
+"fault": "round redraw by H13, blind judges have not seen it alone",
+"props": "K,roll=0,bell=0"
+},
+"LoveGuitar": {
+"file": "bright1.tsx",
+"what": "round guitar on a small stand, 285 high",
+"words": "guitar music instrument hobby",
+"mark": "new",
+"fault": "round redraw by H13, blind judges have not seen it alone",
+"props": "K,hum=0"
+},
+"LoveBall": {
+"file": "bright1.tsx",
+"what": "football, spun by a",
+"words": "ball football play sport",
+"mark": "new",
+"fault": "round redraw by H13, blind judges have not seen it alone",
+"props": "K,id,a=0"
+},
+"LoveSprout": {
+"file": "bright1.tsx",
+"what": "heap of earth with a spade and a sprout that opens a leaf",
+"words": "plant garden sprout spade grow",
+"mark": "new",
+"fault": "round redraw by H13, blind judges have not seen it alone",
+"props": "K,grow=0,leaf=0,sway=0,quiver=0"
+},
+"LoveKnight": {
+"file": "bright1.tsx",
+"what": "round chess knight, looks left, 128 high",
+"words": "chess knight horse game",
+"mark": "new",
+"fault": "round redraw by H13, blind judges have not seen it alone",
+"props": "K"
+},
+"LoveBrush": {
+"file": "bright1.tsx",
+"what": "fat paint brush lying in paint",
+"words": "brush paint art",
+"mark": "new",
+"fault": "round redraw by H13, blind judges have not seen it alone",
+"props": "K"
+},
+"LoveSlips": {
+"file": "bright1.tsx",
+"what": "pair of felt slippers, toes to us, they can hop",
+"words": "slippers shoes home",
+"mark": "new",
+"fault": "round redraw by H13, blind judges have not seen it alone",
+"props": "K,hop=[0,0],out=0"
+},
+"LoveStool": {
+"file": "bright1.tsx",
+"what": "the round stool from above with the thick pink pillow, screws up and turns",
+"words": "stool chair seat pillow",
+"mark": "new",
+"fault": "round redraw by H13, blind judges have not seen it alone",
+"props": "K,turn=0,up=0,puff=0,sway=0"
+},
+"LampArm": {
+"file": "bright1.tsx",
+"what": "machine arm of round pieces with an eye and a claw that holds a thing between its fingers",
+"words": "robot arm claw machine",
+"mark": "new",
+"fault": "round redraw by H13, blind judges have not seen it alone",
+"props": "a,w,ta,s=1,l=[300,270],grip=.4,eye=1,look=0,part,KL,k=1"
+},
+"Better": {
+"file": "bright2.tsx",
+"what": "round listener who looks up at a point and holds a sign, lit or dark by L, four people",
+"words": "person listener crowd audience bet sign",
+"mark": "new",
+"fault": "round redraw by H13, blind judges have not seen it alone",
+"props": "id,n,x,y,s=1,f=1,L=1,team=0,eye,t=0"
+},
+"RollDuck": {
+"file": "bright3.tsx",
+"what": "wooden duck on wheels, all balls, on a string",
+"words": "duck toy child wheels",
+"mark": "new",
+"fault": "round redraw by H13, blind judges have not seen it alone",
+"props": "roll=0"
+},
+"Bump": {
+"file": "bright5.tsx",
+"what": "round growth on a stalk",
+"words": "growth polyp tumour bowel disease",
+"mark": "new",
+"fault": "round redraw by H13, blind judges have not seen it alone",
+"props": "id,x,y,s,q,rf,z,dark=0,sw=0"
+},
+"Sleeper": {
+"file": "bright5.tsx",
+"what": "head of a sleeping patient with a night cap, looks right",
+"words": "patient sleep bed head",
+"mark": "new",
+"fault": "round redraw by H13, blind judges have not seen it alone",
+"props": "id,c,cap,ink,b=0"
+},
+"GoodSign": {
+"file": "bright7.tsx",
+"what": "nine small signs of a good future: house, sun, sprout, heart, tree, smile, star, balloon, flower",
+"words": "sign heart tree sun house star flower balloon",
+"mark": "new",
+"fault": "round redraw by H13, blind judges have not seen it alone",
+"props": "i,t"
+},
+"Seer": {
+"file": "bright7.tsx",
+"what": "researcher half from behind, looks up to the right, raises a hand; three people or a flat silhouette",
+"words": "person researcher scientist back hand raise vote crowd",
+"mark": "new",
+"fault": "round redraw by H13, blind judges have not seen it alone",
+"props": "who,up=0,o=0,t=0,flat='',nod=0,shut=0"
+},
+"Ruin": {
+"file": "bright7.tsx",
+"what": "empty ruined town of round masses under a red sky and a low sun",
+"words": "ruin town empty extinction end sky danger",
+"mark": "new",
+"fault": "round redraw by H13, blind judges have not seen it alone",
+"props": "id,t,k"
+},
+"RoundArm": {
+"file": "bright8.tsx",
+"what": "machine arm of thick tubes with ball joints through given points",
+"words": "robot arm machine",
+"mark": "new",
+"fault": "round redraw by H13, blind judges have not seen it alone",
+"props": "P,w=30,l=[.6,-.7],c=BOT,j=JNT"
+},
+"Hand8": {
+"file": "bright8.tsx",
+"what": "round machine hand, ball with an eye and three capsule fingers, front and back part",
+"words": "robot hand claw fingers hold",
+"mark": "new",
+"fault": "round redraw by H13, blind judges have not seen it alone",
+"props": "x,y,a=0,k=1,open=0,part,c=BOT,eye='#ffd45c'"
+},
+"On": {
+"file": "bright8.tsx",
+"what": "one form in one colour with round pieces cut along its outline: the way to shade a form",
+"words": "shade form clip helper",
+"mark": "new",
+"fault": "round redraw by H13, blind judges have not seen it alone",
+"props": "id,d,c,top"
+},
+"Bush9": {
+"file": "bright8.tsx",
+"what": "round bush of three lobes with a sunny lobe",
+"words": "bush tree plant garden",
+"mark": "new",
+"fault": "round redraw by H13, blind judges have not seen it alone",
+"props": "x,y,r,c,s=0"
+},
+"Cake": {
+"file": "bright8.tsx",
+"what": "fat round pancake that turns over in the air",
+"words": "pancake food cook pan",
+"mark": "new",
+"fault": "round redraw by H13, blind judges have not seen it alone",
+"props": "x,y,a=0,r=92"
+},
+"Nana": {
+"file": "bright8.tsx",
+"what": "round laughing head of the old woman: white bun with a pin, pink round glasses, yellow collar",
+"words": "old woman granny face head laugh",
+"mark": "new",
+"fault": "round redraw by H13, blind judges have not seen it alone",
+"props": "id,t=0,shut=1,op=1,bun=0,skin=['#ffc49c','#ff9c7c','#e0588c'],hair=['#fff4e4','#f0d8f4','#a884e0']"
 }
 }
 }
