@@ -6,6 +6,10 @@
 - Not measurable from a finished mix: which instruments, which effects were used for what. Describe only what is clearly heard; do not copy a melody.
 In the engine: automatic sounds follow entrances, waves and joins; `sound:[{kind,at}]` on a scene adds one; `quiet` takes one away; the user's own music goes in `music/`.
 
+## The voice: one for all films
+The channel has its own narrator, chosen by the user: **"Channel Narrator"** in the linked ElevenLabs account (designed, category `generated`; a calm man from London). `voices_list_mine` with that name gives the `voice_id`; model `eleven_v4`, one take. Never a voice of the public library: anybody can use those. If it is ever missing or does not fit, design a new own voice, let the user choose from samples, save it, write it here.
+Order: estimate and tell the price -> only the opening with the hard names, the user listens -> the rest in pieces of whole scenes, same settings -> `film.py voice FILM` (real times replace the planned ones) -> pictures that hung on words are checked again. Recordings stay out of the public repository.
+
 ## The right sound for the thing: `tools/sfx.py` (once per machine `tools/setup.sh sound`)
 **The sound is the thing that is seen.** First plan of our 100-years film: a coin, a bicycle and a robot all got `metal`, 11 of 74 sounds were the same whoosh, 26 could not be heard under the voice. Now:
 1. `sfx.py find coin flip`: our store and the 922 sounds of Earshot (doors, animals, tools, vehicles, kitchen, weather, people, machines). An Earshot name is a kind: `{"kind":"coin/flip","at":"l3:coin"}`. It is rendered on this machine, free for any use, three takes in turn.

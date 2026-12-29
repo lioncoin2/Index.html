@@ -35,7 +35,7 @@ Agents use much of the user's plan. Start only the roles below, and for a film u
 **House style:** unless the user asks for another, every film uses `LOOK.md` + `library/worlds.json` (colours), `OBJECTS.md` (things), `MOVES.md` (movement), `SCRIPT.md` + `library/scripts/` (story) and `SOUND.md`: the films must look, move and tell like the studied ones, with our own drawings and words.
 
 Long film: one folder per chapter (`ch1/ ch2/ ...`), one `cast.json` above them, shared pictures and rigs copied from the first; steps 5-9 per chapter; after each chapter continuity-keeper runs `film.py cast ch1 ch2 ...` and writes how everything ends; join at the end. At most two agents that render at once on 4 cores.
-The user is asked only for: yes to script and storyboard, pictures, voice. Everything else is decided here and reported.
+The user is asked only for: yes to script and storyboard, pictures, voice. (The voice is fixed: `SOUND.md`, "The voice".) Everything else is decided here and reported.
 `NOTES.md` is the memory between sessions: after every step write what is done, what was decided and why, what is next. Begin every session with `film.py status F`.
 
 ## What went wrong in the first full test (check these before the judge does)
