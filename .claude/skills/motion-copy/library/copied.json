@@ -780,11 +780,43 @@
    },
    {
     "shots": [
+     147,
+     150
+    ],
+    "scene": "second-look/s11",
+    "weak": "syrup arm less splashy"
+   },
+   {
+    "shots": [
      153,
      153
     ],
     "scene": "systems/s08",
     "weak": "face replaced by a tower"
+   },
+   {
+    "shots": [
+     154,
+     154
+    ],
+    "scene": "second-look/s12",
+    "weak": "wall flatter"
+   },
+   {
+    "shots": [
+     155,
+     155
+    ],
+    "scene": "second-look/s13",
+    "weak": "flights may cross"
+   },
+   {
+    "shots": [
+     156,
+     156
+    ],
+    "scene": "second-look/s14",
+    "weak": "pump hardly reacts"
    },
    {
     "shots": [
@@ -796,11 +828,51 @@
    },
    {
     "shots": [
+     159,
+     160
+    ],
+    "scene": "second-look/s15",
+    "weak": "little gold falls"
+   },
+   {
+    "shots": [
+     161,
+     163
+    ],
+    "scene": "second-look/s16",
+    "weak": "about 20 flashes at the peak, studied 30"
+   },
+   {
+    "shots": [
      164,
      164
     ],
     "scene": "made/s10",
     "weak": ""
+   },
+   {
+    "shots": [
+     165,
+     166
+    ],
+    "scene": "second-look/s17",
+    "weak": "key sign plain"
+   },
+   {
+    "shots": [
+     168,
+     169
+    ],
+    "scene": "second-look/s18",
+    "weak": "right third stays blue"
+   },
+   {
+    "shots": [
+     170,
+     170
+    ],
+    "scene": "second-look/s19",
+    "weak": "houses simpler"
    },
    {
     "shots": [
@@ -812,11 +884,59 @@
    },
    {
     "shots": [
+     172,
+     178
+    ],
+    "scene": "second-look/s20",
+    "weak": "fewer pages"
+   },
+   {
+    "shots": [
+     179,
+     179
+    ],
+    "scene": "second-look/s21",
+    "weak": "icons plainer"
+   },
+   {
+    "shots": [
+     180,
+     180
+    ],
+    "scene": "second-look/s22",
+    "weak": "floor sparse"
+   },
+   {
+    "shots": [
+     181,
+     181
+    ],
+    "scene": "second-look/s21",
+    "weak": "icons plainer"
+   },
+   {
+    "shots": [
+     182,
+     182
+    ],
+    "scene": "second-look/s24",
+    "weak": "lamp beam short"
+   },
+   {
+    "shots": [
      183,
      183
     ],
-    "scene": "germ-secret/e",
-    "weak": "first round: matched by its seconds, not shot by shot"
+    "scene": "second-look/s23",
+    "weak": "six plates burn, not eight"
+   },
+   {
+    "shots": [
+     184,
+     189
+    ],
+    "scene": "second-look/s25",
+    "weak": "pointing arm"
    },
    {
     "shots": [
@@ -836,6 +956,14 @@
    },
    {
     "shots": [
+     192,
+     193
+    ],
+    "scene": "second-look/s26",
+    "weak": "corridor plain"
+   },
+   {
+    "shots": [
      194,
      194
     ],
@@ -852,6 +980,30 @@
    },
    {
     "shots": [
+     196,
+     200
+    ],
+    "scene": "second-look/s65",
+    "weak": "near towers plainer"
+   },
+   {
+    "shots": [
+     201,
+     203
+    ],
+    "scene": "second-look/s66",
+    "weak": "third lamp's fins like leaves"
+   },
+   {
+    "shots": [
+     204,
+     204
+    ],
+    "scene": "second-look/s67",
+    "weak": "no plate"
+   },
+   {
+    "shots": [
      205,
      205
     ],
@@ -860,11 +1012,43 @@
    },
    {
     "shots": [
+     206,
+     207
+    ],
+    "scene": "second-look/s68",
+    "weak": "floor lines less dense"
+   },
+   {
+    "shots": [
+     208,
+     208
+    ],
+    "scene": "second-look/s69",
+    "weak": "reads a little like a fruit"
+   },
+   {
+    "shots": [
      209,
      209
     ],
     "scene": "made/s12",
     "weak": "words missing"
+   },
+   {
+    "shots": [
+     210,
+     210
+    ],
+    "scene": "second-look/s70",
+    "weak": "stains alike"
+   },
+   {
+    "shots": [
+     211,
+     212
+    ],
+    "scene": "second-look/s71",
+    "weak": "arm simpler"
    },
    {
     "shots": [
@@ -884,11 +1068,35 @@
    },
    {
     "shots": [
+     217,
+     218
+    ],
+    "scene": "second-look/s72",
+    "weak": "eyes too white for the dark"
+   },
+   {
+    "shots": [
+     219,
+     220
+    ],
+    "scene": "second-look/s73",
+    "weak": "signs less bright"
+   },
+   {
+    "shots": [
      221,
      221
     ],
     "scene": "systems/s05",
     "weak": ""
+   },
+   {
+    "shots": [
+     222,
+     222
+    ],
+    "scene": "second-look/s74",
+    "weak": "circuit less parallel, few cracks"
    },
    {
     "shots": [
@@ -934,11 +1142,59 @@
    },
    {
     "shots": [
+     4,
+     5
+    ],
+    "scene": "second-look/s51",
+    "weak": "hull has less detail"
+   },
+   {
+    "shots": [
+     6,
+     6
+    ],
+    "scene": "second-look/s52",
+    "weak": "whirl grows less"
+   },
+   {
+    "shots": [
      7,
      7
     ],
     "scene": "found/s10",
     "weak": "line grows faster"
+   },
+   {
+    "shots": [
+     8,
+     8
+    ],
+    "scene": "second-look/s53",
+    "weak": "marbling thinner"
+   },
+   {
+    "shots": [
+     9,
+     9
+    ],
+    "scene": "second-look/s54",
+    "weak": "camera turns less"
+   },
+   {
+    "shots": [
+     10,
+     12
+    ],
+    "scene": "second-look/s55",
+    "weak": "no grain in the bands"
+   },
+   {
+    "shots": [
+     13,
+     14
+    ],
+    "scene": "second-look/s56",
+    "weak": ""
    },
    {
     "shots": [
@@ -958,11 +1214,19 @@
    },
    {
     "shots": [
+     17,
+     17
+    ],
+    "scene": "second-look/s57",
+    "weak": "hole looks like a flower"
+   },
+   {
+    "shots": [
      18,
      18
     ],
-    "scene": "sun-journey/e",
-    "weak": "first round: matched by its seconds, not shot by shot"
+    "scene": "second-look/s58",
+    "weak": "right side plain"
    },
    {
     "shots": [
@@ -982,6 +1246,30 @@
    },
    {
     "shots": [
+     22,
+     22
+    ],
+    "scene": "second-look/s59",
+    "weak": "no running person"
+   },
+   {
+    "shots": [
+     23,
+     23
+    ],
+    "scene": "second-look/s60",
+    "weak": "shelves more regular"
+   },
+   {
+    "shots": [
+     24,
+     31
+    ],
+    "scene": "second-look/s61",
+    "weak": "fewer streaks"
+   },
+   {
+    "shots": [
      33,
      33
     ],
@@ -998,11 +1286,35 @@
    },
    {
     "shots": [
+     36,
+     37
+    ],
+    "scene": "second-look/s34",
+    "weak": "bolt too even in width"
+   },
+   {
+    "shots": [
+     38,
+     38
+    ],
+    "scene": "second-look/s35",
+    "weak": "bolt too even in width"
+   },
+   {
+    "shots": [
      39,
      39
     ],
     "scene": "depths/s08",
     "weak": "clouds that jump away missing"
+   },
+   {
+    "shots": [
+     39,
+     40
+    ],
+    "scene": "second-look/s36",
+    "weak": "bolt too even in width"
    },
    {
     "shots": [
@@ -1022,6 +1334,14 @@
    },
    {
     "shots": [
+     44,
+     45
+    ],
+    "scene": "second-look/s37",
+    "weak": "clouds simpler"
+   },
+   {
+    "shots": [
      45,
      45
     ],
@@ -1030,11 +1350,27 @@
    },
    {
     "shots": [
+     46,
+     46
+    ],
+    "scene": "second-look/s38",
+    "weak": "clouds simpler"
+   },
+   {
+    "shots": [
      47,
      47
     ],
     "scene": "depths/s13",
     "weak": "title missing"
+   },
+   {
+    "shots": [
+     47,
+     48
+    ],
+    "scene": "second-look/s39",
+    "weak": "clouds simpler"
    },
    {
     "shots": [
@@ -1078,6 +1414,22 @@
    },
    {
     "shots": [
+     55,
+     55
+    ],
+    "scene": "second-look/s40",
+    "weak": "heat smoother, 10 s instead of 28"
+   },
+   {
+    "shots": [
+     56,
+     56
+    ],
+    "scene": "second-look/s41",
+    "weak": "less purple"
+   },
+   {
+    "shots": [
      57,
      57
     ],
@@ -1099,6 +1451,62 @@
     ],
     "scene": "everyday/s09",
     "weak": ""
+   },
+   {
+    "shots": [
+     64,
+     65
+    ],
+    "scene": "second-look/s42",
+    "weak": "background plain"
+   },
+   {
+    "shots": [
+     66,
+     67
+    ],
+    "scene": "second-look/s43",
+    "weak": "background plain"
+   },
+   {
+    "shots": [
+     70,
+     70
+    ],
+    "scene": "second-look/s44",
+    "weak": "background plain"
+   },
+   {
+    "shots": [
+     71,
+     73
+    ],
+    "scene": "second-look/s45",
+    "weak": "hand stiff"
+   },
+   {
+    "shots": [
+     74,
+     74
+    ],
+    "scene": "second-look/s46",
+    "weak": "fewer strips"
+   },
+   {
+    "shots": [
+     76,
+     76
+    ],
+    "scene": "second-look/s47",
+    "weak": "emptier"
+   },
+   {
+    "shots": [
+     77,
+     78
+    ],
+    "scene": "second-look/s48",
+    "weak": "crystals simpler"
    },
    {
     "shots": [
@@ -1166,11 +1574,19 @@
    },
    {
     "shots": [
+     91,
+     92
+    ],
+    "scene": "second-look/s49",
+    "weak": "emptier"
+   },
+   {
+    "shots": [
      93,
      93
     ],
-    "scene": "sun-journey/d",
-    "weak": "first round: matched by its seconds, not shot by shot"
+    "scene": "second-look/s50",
+    "weak": "emptier"
    },
    {
     "shots": [
@@ -1230,11 +1646,35 @@
    },
    {
     "shots": [
+     111,
+     111
+    ],
+    "scene": "second-look/s62",
+    "weak": "marbled land striped"
+   },
+   {
+    "shots": [
+     112,
+     112
+    ],
+    "scene": "second-look/s63",
+    "weak": "flakes simpler"
+   },
+   {
+    "shots": [
      113,
      113
     ],
     "scene": "systems/s13",
     "weak": "helper left out"
+   },
+   {
+    "shots": [
+     114,
+     114
+    ],
+    "scene": "second-look/s64",
+    "weak": ""
    }
   ],
   "r3": [
@@ -1468,6 +1908,14 @@
   "r10": [
    {
     "shots": [
+     0,
+     0
+    ],
+    "scene": "second-look-tall/s02",
+    "weak": "angular moustache"
+   },
+   {
+    "shots": [
      5,
      5
     ],
@@ -1524,11 +1972,27 @@
    },
    {
     "shots": [
+     12,
+     12
+    ],
+    "scene": "second-look-tall/s05",
+    "weak": "background plain"
+   },
+   {
+    "shots": [
      13,
      13
     ],
     "scene": "awake/s04",
     "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     18,
+     18
+    ],
+    "scene": "second-look-tall/s06",
+    "weak": "faces stiff"
    },
    {
     "shots": [
@@ -1550,11 +2014,35 @@
   "r8": [
    {
     "shots": [
+     0,
+     0
+    ],
+    "scene": "second-look-tall/s01",
+    "weak": "lower half empty"
+   },
+   {
+    "shots": [
      4,
      4
     ],
     "scene": "living/s08",
     "weak": "upright picture made wide"
+   },
+   {
+    "shots": [
+     5,
+     5
+    ],
+    "scene": "second-look-tall/s03",
+    "weak": "depth flatter"
+   },
+   {
+    "shots": [
+     8,
+     10
+    ],
+    "scene": "second-look-tall/s04",
+    "weak": "blobs simpler"
    },
    {
     "shots": [
@@ -1592,11 +2080,43 @@
   "r5": [
    {
     "shots": [
+     1,
+     1
+    ],
+    "scene": "second-look/s01",
+    "weak": "child's legs plainer"
+   },
+   {
+    "shots": [
      3,
      3
     ],
     "scene": "living/s14",
     "weak": "ants rounder, card frame missing"
+   },
+   {
+    "shots": [
+     4,
+     4
+    ],
+    "scene": "second-look/s02",
+    "weak": "pictures inside the cards stand still"
+   },
+   {
+    "shots": [
+     5,
+     5
+    ],
+    "scene": "second-look/s02",
+    "weak": "pictures inside the cards stand still"
+   },
+   {
+    "shots": [
+     6,
+     6
+    ],
+    "scene": "second-look/s02",
+    "weak": "pictures inside the cards stand still"
    },
    {
     "shots": [
@@ -1664,11 +2184,43 @@
    },
    {
     "shots": [
+     16,
+     16
+    ],
+    "scene": "second-look/s03",
+    "weak": "hair is one mass"
+   },
+   {
+    "shots": [
+     17,
+     17
+    ],
+    "scene": "second-look/s04",
+    "weak": "brows angry from the start"
+   },
+   {
+    "shots": [
      18,
      18
     ],
-    "scene": "two-powers/d",
-    "weak": "first round: matched by its seconds, not shot by shot"
+    "scene": "second-look/s05",
+    "weak": "front sheets less dense"
+   },
+   {
+    "shots": [
+     19,
+     19
+    ],
+    "scene": "second-look/s06",
+    "weak": "fewer skin folds"
+   },
+   {
+    "shots": [
+     20,
+     20
+    ],
+    "scene": "second-look/s07",
+    "weak": "seen from the side, theirs from above"
    },
    {
     "shots": [
@@ -1677,6 +2229,14 @@
     ],
     "scene": "two-powers/d",
     "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     22,
+     23
+    ],
+    "scene": "second-look/s27",
+    "weak": "hair a cap, body stiffer"
    },
    {
     "shots": [
@@ -1712,6 +2272,14 @@
    },
    {
     "shots": [
+     29,
+     29
+    ],
+    "scene": "second-look/s08",
+    "weak": "fewer brush layers"
+   },
+   {
+    "shots": [
      30,
      30
     ],
@@ -1744,6 +2312,14 @@
    },
    {
     "shots": [
+     40,
+     41
+    ],
+    "scene": "second-look/s28",
+    "weak": "face always three-quarter"
+   },
+   {
+    "shots": [
      42,
      42
     ],
@@ -1757,6 +2333,14 @@
     ],
     "scene": "everyday/s15",
     "weak": "bird left out"
+   },
+   {
+    "shots": [
+     47,
+     60
+    ],
+    "scene": "second-look/s09",
+    "weak": "five pictures, not fourteen"
    },
    {
     "shots": [
@@ -1843,8 +2427,16 @@
      62,
      62
     ],
-    "scene": "two-powers/a",
-    "weak": "first round: matched by its seconds, not shot by shot"
+    "scene": "second-look/s10",
+    "weak": "filling edge is a straight cut"
+   },
+   {
+    "shots": [
+     63,
+     63
+    ],
+    "scene": "second-look/s29",
+    "weak": "cut to the closed mouth skips shots 64-66"
    },
    {
     "shots": [
@@ -1856,6 +2448,22 @@
    },
    {
     "shots": [
+     67,
+     67
+    ],
+    "scene": "second-look/s29",
+    "weak": "cut to the closed mouth skips shots 64-66"
+   },
+   {
+    "shots": [
+     69,
+     71
+    ],
+    "scene": "second-look/s30",
+    "weak": "cloud bits plainer"
+   },
+   {
+    "shots": [
      75,
      75
     ],
@@ -1864,11 +2472,35 @@
    },
    {
     "shots": [
+     76,
+     77
+    ],
+    "scene": "second-look/s31",
+    "weak": "fewer small squares"
+   },
+   {
+    "shots": [
+     78,
+     78
+    ],
+    "scene": "second-look/s32",
+    "weak": "skin has less detail"
+   },
+   {
+    "shots": [
      79,
      79
     ],
     "scene": "found/s27",
     "weak": "own birds, no screen"
+   },
+   {
+    "shots": [
+     80,
+     80
+    ],
+    "scene": "second-look/s33",
+    "weak": "bark simpler"
    }
   ],
   "r11": [
@@ -1935,6 +2567,14 @@
     ],
     "scene": "places/s16",
     "weak": "upright picture made wide"
+   },
+   {
+    "shots": [
+     8,
+     8
+    ],
+    "scene": "second-look-tall/s07",
+    "weak": "coasts coarse"
    },
    {
     "shots": [
@@ -2015,6 +2655,14 @@
     ],
     "scene": "systems/s30",
     "weak": ""
+   },
+   {
+    "shots": [
+     20,
+     20
+    ],
+    "scene": "second-look-tall/s08",
+    "weak": "bottom empty; numbers must be given by the film"
    },
    {
     "shots": [
@@ -2259,8 +2907,8 @@
      7,
      7
     ],
-    "scene": "found/s13",
-    "weak": "no bar"
+    "scene": "second-look-tall/s09",
+    "weak": "fewer details"
    },
    {
     "shots": [

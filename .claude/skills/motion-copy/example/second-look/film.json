@@ -1,0 +1,2027 @@
+{
+ "title": "Second look: studied shots that were still missing",
+ "exam": true,
+ "lines": [],
+ "pictures": {},
+ "rigs": {},
+ "start": 0,
+ "w": 1920,
+ "h": 1080,
+ "lang": "en",
+ "scenes": [
+  {
+   "id": "s01",
+   "lines": [],
+   "sec": 2.4,
+   "why": "who watches is seen from behind, what is watched is a head opened",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "headcinema",
+     "id": "headcinema",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s02",
+   "lines": [],
+   "sec": 9,
+   "why": "one story becomes two, then four",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 4
+    },
+    {
+     "film": "r5",
+     "shot": 5
+    },
+    {
+     "film": "r5",
+     "shot": 6
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "cardgrow",
+     "id": "cardgrow",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s03",
+   "lines": [],
+   "sec": 3.3,
+   "why": "work begins: person from the side in one lamp",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 16
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "deskside",
+     "id": "deskside",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s04",
+   "lines": [],
+   "sec": 2.9,
+   "why": "the same work from the front: patience goes",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 17
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "deskface",
+     "id": "deskface",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s05",
+   "lines": [],
+   "sec": 2.8,
+   "why": "camera back: small among flying sheets",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 18
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "papersmall",
+     "id": "papersmall",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s06",
+   "lines": [],
+   "sec": 1.8,
+   "why": "anger very near",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 19
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "deskhot",
+     "id": "deskhot",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s07",
+   "lines": [],
+   "sec": 3.8,
+   "why": "tiny in a cone of light, failed sheets everywhere",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 20
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "papercone",
+     "id": "papercone",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s08",
+   "lines": [],
+   "sec": 5.2,
+   "why": "a painting that goes wrong with every dab",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 29
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "badpaint",
+     "id": "badpaint",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s09",
+   "lines": [],
+   "sec": 5.4,
+   "why": "history run: plate stays, year and picture change",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 47
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "yearrun",
+     "id": "yearrun",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s10",
+   "lines": [],
+   "sec": 4.7,
+   "why": "two that need each other climb as a braid",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 62
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "braidface",
+     "id": "braidface",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s11",
+   "lines": [],
+   "sec": 14.8,
+   "why": "a newcomer passes a trap that tries it and is shaken off",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 147
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "cardhall",
+     "id": "cardhall",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s12",
+   "lines": [],
+   "sec": 5.9,
+   "why": "camera goes into a frame to who waits behind",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 154
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "eyewindow",
+     "id": "eyewindow",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s13",
+   "lines": [],
+   "sec": 24,
+   "why": "one crowd is sorted: how many are different",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 155
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "ballrows",
+     "id": "ballrows",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s14",
+   "lines": [],
+   "sec": 10.8,
+   "why": "damage runs from station to station",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 156
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "redwire",
+     "id": "redwire",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s15",
+   "lines": [],
+   "sec": 14.8,
+   "why": "the judge pays the crowd for the wrong thing",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 159
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "ballpaid",
+     "id": "ballpaid",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s16",
+   "lines": [],
+   "sec": 14.8,
+   "why": "loss of nearly all in seconds, one is left to call",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 161
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "wallout",
+     "id": "wallout",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s17",
+   "lines": [],
+   "sec": 7.1,
+   "why": "the way in: one screen",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 165
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "beamlap",
+     "id": "beamlap",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s18",
+   "lines": [],
+   "sec": 14.2,
+   "why": "gate opens, then all behind it is taken",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 168
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "gateloss",
+     "id": "gateloss",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s19",
+   "lines": [],
+   "sec": 13.7,
+   "why": "one source, and all who hang on it",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 170
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "wellmaze",
+     "id": "wellmaze",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s20",
+   "lines": [],
+   "sec": 7.6,
+   "why": "the news runs over itself, a new state every .85 s",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 172
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "newsrun",
+     "id": "newsrun",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s21",
+   "lines": [],
+   "sec": 5.6,
+   "why": "one page of many burns",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 179
+    },
+    {
+     "film": "r6",
+     "shot": 181
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "tileburn",
+     "id": "tileburn",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s22",
+   "lines": [],
+   "sec": 12,
+   "why": "one page seen near: turns red and passes it on",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 180
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "pageinfect",
+     "id": "pageinfect",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s23",
+   "lines": [],
+   "sec": 5.6,
+   "why": "it is not one place",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 183
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "tilespread",
+     "id": "tilespread",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s24",
+   "lines": [],
+   "sec": 33.5,
+   "why": "one small watcher, a list, an alarm, a germ that dries up",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 182
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "smallwatch",
+     "id": "smallwatch",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s25",
+   "lines": [],
+   "sec": 9.7,
+   "why": "from the crowd in the dark to the one on the stage",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 184
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "hallrun",
+     "id": "hallrun",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s26",
+   "lines": [],
+   "sec": 7.9,
+   "why": "doors shut, one red point stays",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 192
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "doorsdark",
+     "id": "doorsdark",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s27",
+   "lines": [],
+   "sec": 8.5,
+   "why": "all is lost: the same place loses its colour",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 22
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "coneloss",
+     "id": "coneloss",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s28",
+   "lines": [],
+   "sec": 11.7,
+   "why": "idea arrives: light in the head, then all is gold",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 40
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "floatgold",
+     "id": "floatgold",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s29",
+   "lines": [],
+   "sec": 10.2,
+   "why": "temptation: the one light in the dark is eaten",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 63
+    },
+    {
+     "film": "r5",
+     "shot": 67
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "darkbite",
+     "id": "darkbite",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s30",
+   "lines": [],
+   "sec": 12.8,
+   "why": "failed work, cloud of blows, finished work",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 69
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "dustwork",
+     "id": "dustwork",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s31",
+   "lines": [],
+   "sec": 6.2,
+   "why": "noise breaks and three worlds get their colour",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 76
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "noisebreak",
+     "id": "noisebreak",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s32",
+   "lines": [],
+   "sec": 7.3,
+   "why": "three tries in a row, the last succeeds",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 78
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "threewindows",
+     "id": "threewindows",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s33",
+   "lines": [],
+   "sec": 3.2,
+   "why": "thrown up: camera follows out of the picture",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 80
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "treewhip",
+     "id": "treewhip",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s34",
+   "lines": [],
+   "sec": 3,
+   "why": "danger seen in the glass before the eyes",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 36
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "glassbolt",
+     "id": "glassbolt",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s35",
+   "lines": [],
+   "sec": 10.3,
+   "why": "one bolt in slow time",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 38
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "creepbolt",
+     "id": "creepbolt",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s36",
+   "lines": [],
+   "sec": 10.9,
+   "why": "camera falls with the bolt until it hits",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 39
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "fallbolt",
+     "id": "fallbolt",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s37",
+   "lines": [],
+   "sec": 6.8,
+   "why": "the same sound here and there: two halves",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 44
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "ringhalves",
+     "id": "ringhalves",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s38",
+   "lines": [],
+   "sec": 10.9,
+   "why": "the listener, then the camera leaves for a forest of bolts",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 46
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "listenhorn",
+     "id": "listenhorn",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s39",
+   "lines": [],
+   "sec": 10,
+   "why": "a sound that does not end",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 47
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "wavebolt",
+     "id": "wavebolt",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s40",
+   "lines": [],
+   "sec": 10,
+   "why": "one camera falls through five colour worlds",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 55
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "longfall",
+     "id": "longfall",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s41",
+   "lines": [],
+   "sec": 9.9,
+   "why": "the deep glows: two fall among drops",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 56
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "firedrops",
+     "id": "firedrops",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s42",
+   "lines": [],
+   "sec": 7.6,
+   "why": "a machine looks into the deep",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 64
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "scanfan",
+     "id": "scanfan",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s43",
+   "lines": [],
+   "sec": 6.3,
+   "why": "what sticks together comes apart",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 66
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "splitballs",
+     "id": "splitballs",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s44",
+   "lines": [],
+   "sec": 7.8,
+   "why": "hotter and hotter until white",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 70
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "firedrop",
+     "id": "firedrop",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s45",
+   "lines": [],
+   "sec": 5.5,
+   "why": "blinded, then the eyes open",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 71
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "lightface",
+     "id": "lightface",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s46",
+   "lines": [],
+   "sec": 4.8,
+   "why": "a white world nobody expected",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 74
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "pastelstrips",
+     "id": "pastelstrips",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s47",
+   "lines": [],
+   "sec": 7.7,
+   "why": "cut ball, ring by ring with its name",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 76
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "ringnames",
+     "id": "ringnames",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s48",
+   "lines": [],
+   "sec": 6.9,
+   "why": "ground breaks, crystals stand",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 77
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "groundburst",
+     "id": "groundburst",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s49",
+   "lines": [],
+   "sec": 7.1,
+   "why": "what we thought to know melts to a question",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 91
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "meltmap",
+     "id": "meltmap",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s50",
+   "lines": [],
+   "sec": 9.5,
+   "why": "one done, the next opens",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 93
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "twocards",
+     "id": "twocards",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s51",
+   "lines": [],
+   "sec": 3,
+   "why": "out of the room: the floor tilts, both jump",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 4
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "tiltjump",
+     "id": "tiltjump",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s52",
+   "lines": [],
+   "sec": 4.3,
+   "why": "seen through the glass: where they fall to",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 6
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "globewhirl",
+     "id": "globewhirl",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s53",
+   "lines": [],
+   "sec": 4.9,
+   "why": "two dive side by side",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 8
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "pairdive",
+     "id": "pairdive",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s54",
+   "lines": [],
+   "sec": 7.3,
+   "why": "one in the wind, near",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 9
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "windhalf",
+     "id": "windhalf",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s55",
+   "lines": [],
+   "sec": 10,
+   "why": "tiny before huge soft bands",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 10
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "hazefall",
+     "id": "hazefall",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s56",
+   "lines": [],
+   "sec": 3.5,
+   "why": "speed becomes fire",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 13
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "firetails",
+     "id": "firetails",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s57",
+   "lines": [],
+   "sec": 6.2,
+   "why": "cold grows in from the edge of the glass",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 17
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "frostview",
+     "id": "frostview",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s58",
+   "lines": [],
+   "sec": 12.6,
+   "why": "cloud towers with one window of light",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 18
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "cloudwindow",
+     "id": "cloudwindow",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s59",
+   "lines": [],
+   "sec": 5,
+   "why": "what stood there is gone in .6 s",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 22
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "sweptaway",
+     "id": "sweptaway",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s60",
+   "lines": [],
+   "sec": 8.5,
+   "why": "falling back until only a spark is left",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 23
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "layerdive",
+     "id": "layerdive",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s61",
+   "lines": [],
+   "sec": 11,
+   "why": "hands freeze, then the shield shuts",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 24
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "coldshield",
+     "id": "coldshield",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s62",
+   "lines": [],
+   "sec": 6.7,
+   "why": "the whole way back in 6 s",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 111
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "colourway",
+     "id": "colourway",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s63",
+   "lines": [],
+   "sec": 3,
+   "why": "home again: sea and ship",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 112
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "seareturn",
+     "id": "seareturn",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s64",
+   "lines": [],
+   "sec": 7.4,
+   "why": "last look: a crescent in black",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 114
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "crescentend",
+     "id": "crescentend",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s65",
+   "lines": [],
+   "sec": 9,
+   "why": "rise faster and faster to where the watcher sits",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 196
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "towerrise",
+     "id": "towerrise",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s66",
+   "lines": [],
+   "sec": 9.6,
+   "why": "who watches the watcher: bigger behind bigger",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 201
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "watchchain",
+     "id": "watchchain",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s67",
+   "lines": [],
+   "sec": 4.8,
+   "why": "two beams search the folders",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 204
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "gatelens",
+     "id": "gatelens",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s68",
+   "lines": [],
+   "sec": 14,
+   "why": "the kind face is a mask, the maze grows behind it",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 206
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "friendmask",
+     "id": "friendmask",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s69",
+   "lines": [],
+   "sec": 4.3,
+   "why": "it changes its rank in a flash and leaves",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 208
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "crownflash",
+     "id": "crownflash",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s70",
+   "lines": [],
+   "sec": 8.6,
+   "why": "one after the other falls, last the seventh",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 210
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "sevenred",
+     "id": "sevenred",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s71",
+   "lines": [],
+   "sec": 13.4,
+   "why": "the giant was only pixels",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 211
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "framegiant",
+     "id": "framegiant",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s72",
+   "lines": [],
+   "sec": 5.5,
+   "why": "all worry about one globe",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 217
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "worryglobe",
+     "id": "worryglobe",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s73",
+   "lines": [],
+   "sec": 6.2,
+   "why": "somebody looks and finds the one that is ill",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 219
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "torchfloor",
+     "id": "torchfloor",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s74",
+   "lines": [],
+   "sec": 9.2,
+   "why": "lamps die one by one, the wall breaks",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 222
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "wallfall",
+     "id": "wallfall",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  }
+ ]
+}

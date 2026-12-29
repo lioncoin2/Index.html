@@ -68,6 +68,11 @@ def check():
         if k!='_' and len(pack(k))/TOK>BUDGET: E.append(f'pack {k}: {len(pack(k))/TOK:.0f} tokens, more than {BUDGET}: shorten a page or give a heading')
     O=rd('lookup/OBJECTS.md'); lost=[f'{k} ({f})' for k,f in kinds().items() if not re.search(r'\b'+k+r'\b',O)]
     if lost: E.append(f'{len(lost)} drawn kinds stand in no list (row in lookup/OBJECTS.md): '+', '.join(sorted(lost)[:40]))
+    T={}   # the same kind name in two files: the later one hides the other without a word
+    for p in glob.glob(S+'/engine/src/things/*.tsx'):
+        for k in set(re.findall(r"(\w+):'#",' '.join(re.findall(r'(?m)^export const \w+Colors:any=\{([^}]*)\}',open(p).read())))): 
+            if len(re.findall(rf'\b{k}\b\s*:',open(p).read()))>1: T.setdefault(k,[]).append(os.path.basename(p))
+    E+=[f'kind {k} is drawn in two files: {", ".join(v)}; rename one' for k,v in T.items() if len(v)>1]
     if subprocess.run([sys.executable,S+'/tools/lessons.py','check'],capture_output=True).returncode: E.append('lookup/LESSONS.md is old: tools/lessons.py write')
     print('\n'.join(E) or 'PASS: every page in its place, no dead link, every pack under the budget, every kind registered'); return bool(E)
 if __name__=='__main__':

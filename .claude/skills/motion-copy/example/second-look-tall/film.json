@@ -1,0 +1,256 @@
+{
+ "title": "Second look: studied shots that were still missing",
+ "exam": true,
+ "lines": [],
+ "pictures": {},
+ "rigs": {},
+ "start": 0,
+ "w": 1080,
+ "h": 1920,
+ "lang": "en",
+ "scenes": [
+  {
+   "id": "s01",
+   "lines": [],
+   "sec": 2.9,
+   "why": "title opening: large face, thing on the table",
+   "from": [
+    {
+     "film": "r8",
+     "shot": 0
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "sinkopen",
+     "id": "sinkopen",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s02",
+   "lines": [],
+   "sec": 3,
+   "why": "title opening out of the dark with split colours",
+   "from": [
+    {
+     "film": "r10",
+     "shot": 0
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "splitopen",
+     "id": "splitopen",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s03",
+   "lines": [],
+   "sec": 3,
+   "why": "a thought runs through cells that wake",
+   "from": [
+    {
+     "film": "r8",
+     "shot": 5
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "starwake",
+     "id": "starwake",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s04",
+   "lines": [],
+   "sec": 10.3,
+   "why": "from bliss into the fall, then its name",
+   "from": [
+    {
+     "film": "r8",
+     "shot": 8
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "dreamdrop",
+     "id": "dreamdrop",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s05",
+   "lines": [],
+   "sec": 4,
+   "why": "healthy and ill, one cut, border wipes over",
+   "from": [
+    {
+     "film": "r10",
+     "shot": 12
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "trunkcut",
+     "id": "trunkcut",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s06",
+   "lines": [],
+   "sec": 3,
+   "why": "two share one head: the comparison",
+   "from": [
+    {
+     "film": "r10",
+     "shot": 18
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "halfbear",
+     "id": "halfbear",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s07",
+   "lines": [],
+   "sec": 6.3,
+   "why": "where: map slides, places pop",
+   "from": [
+    {
+     "film": "r11",
+     "shot": 8
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "mapslide",
+     "id": "mapslide",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s08",
+   "lines": [],
+   "sec": 6.2,
+   "why": "growth per region while the year changes",
+   "from": [
+    {
+     "film": "r11",
+     "shot": 20
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "mapneedles",
+     "id": "mapneedles",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s09",
+   "lines": [],
+   "sec": 8.5,
+   "why": "camera rides with a drop, falls back, lens",
+   "from": [
+    {
+     "film": "r9",
+     "shot": 7
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "hiveride",
+     "id": "hiveride",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  }
+ ]
+}

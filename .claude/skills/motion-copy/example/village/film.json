@@ -227,8 +227,8 @@
 "layers": [
 {
 "type": "object",
-"kind": "serverhall",
-"id": "serverhall",
+"kind": "serverzoom",
+"id": "serverzoom",
 "x": 640,
 "y": 360,
 "w": 1280,

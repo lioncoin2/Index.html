@@ -64,6 +64,7 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - Slow motion has to be written beside the number, or a beat of .7 s is copied as if it were real time. `nature 6`
 - Copies are seen at once: one tree in four sizes, one plate in rows, one stamp as a cloud. Four kinds of trees cost ten lines. `nature 12`
 - A page or a video window never carries a real sign: a dot and a bar say the same. `places 4`
+- The title of a phone film stands complete in frame 0, four to five lines in two sizes with a double rim; nothing writes itself in the first second. `second-look-tall 1`
 - Big words on an upright picture are narrow and high: at most half of the width for three letters, or they cover the hole they name. `short 6`
 - From one case to the number: pull back from three to a wall of hundreds in .6 s, then red ones appear one by one for 2.5 s. No number on screen. `store 7`
 - A quote gets a stage: diamond with the face, name typed, both slide left, box opens to the right, text at 8 letters a second. 18 s without a cut hold because something is typed or moves all the time. `store 9`
@@ -161,6 +162,16 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - In the moment of the cheat the red labyrinth cools to blue: the danger is over for it, so the colour of the obstacle changes, not only the actor. `rebels 2`
 - A crowd as points: three hundred to a thousand, dense at the rim of the gate, thin outside; one pink point with one white line is enough to say "one of them gets in". `rebels 9`
 - Handing over is a bow that stays drawn for 1.5 s after the things have arrived: the way is remembered. `rebels 11`
+- Out of the dark: the three colours of the picture lie apart (red -11 px, green +11, blue -22) and close within .7 s while the light comes on. `second-look-tall 2`
+- A happy world is darkened by multiplying its colours; a flat dark veil of 84 % turns them grey. `second-look-tall 4`
+- A cinema is dark in the room, never on the viewer; light, camera back and the drop into the seat begin within .1 s of each other. `second-look 4`
+- Loss of colour is one cut to a single ink: the light dies in .35 s, the body sinks to half brightness, the face stays lightest. `second-look 6`
+- A share is shown by count: 11 of about 115 in another colour, in their own row with gaps. `second-look 11`
+- A gate changes the colour of its rim .5 s before its halo. `second-look 13`
+- A page burns in .6 s: 5-7 torn bands jump every 1/15 s. Colour greys for 1.2 s before the red runs out along the lines. `second-look 18`
+- A body in a beam throws a wedge of shadow away from the source, 3.4 times wider after 1500 px. `second-look 24`
+- A cone of light looks real when what it hits gets a 15 px bright edge, cut off at the cone. `second-look 31`
+- Infection jumps: hop .72 s, flat red .14 s, then the stain; the room itself reddens only with the last one. `second-look 33`
 - A silhouette below a line is the cheapest strong picture: the same person twice, cut at the line, once in colours, once flat. `short 3`
 - Punish and pay are the same picture twice: same mazes, same judge, other colour. Only then the viewer sees that the way, not the work, is paid. `shortcut 1`
 - Edges of a picture carry a second colour (blue round the green floor light). One glow alone made the scene grey and empty. `shortcut 8`
@@ -230,6 +241,8 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - A judge needs a slit eye that looks before it acts: eye to the small one 1 s, eye to the task, eye up, then light. `prize 4`
 - Turning rays fool the camera measurement: it reported a zoom of 2.0, the body grew by 1.15. Where rays or rows turn or run, measure the body, not the field. `prize 6`
 - Two with one name: the second gets a dashed line for a name while it is still built from sixteen strips, 3.5 s; name only after the body is whole and carries the same weight. `rebels 10`
+- Two faces that share one head: the border is in after .3 s, rests .8 s, moves on; both blink at the same moment. `second-look-tall 6`
+- A kind face that lies: the mask comes in .2 s and holds 3.6 s; then a turn of 14 degrees, a warm edge from behind and the mask goes dark. `second-look 32`
 - A person drawn by the engine looks alive when three things meet: the whole body follows one measurement, limbs are one bending line and not two sticks, near and far limb have two tones. `short 1`
 - Falling is told by the ground that leaves the picture, not by the body: after .8 s the body nearly stands still. `short 4`
 - A trick must be seen with the hand that does it: cube is pressed flat, rubbed out, jumped over; one after the other, all three stay on the screen, then the name. `shortcut 3`
@@ -316,6 +329,31 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - Hiding from a judge: 3.75 s of the crowd alone, judge fades in, flags fall 1.2 s later, all in .26 s, then the judge leans in to more than twice its size in .75 s; only then somebody whispers. The crowd shrinks by a twelfth and goes aside to make room. `rebels 7`
 - Something bad taken in: folders arrive in .3 s and are green for 3.5 s; the actor leans first (.8 s before), then colour runs outwards, a second column joins and the card itself loses its corners. `rebels 8`
 - Last one alone: partner leaves to the side in 1 s, 1 s of nothing, camera sinks to the gate under it, the light goes down. `rebels 12`
+- A tumbling body turns once in 3.7 s; faster looks like a toy. `second-look-tall 3`
+- A map slides evenly at 97 px a second without easing; each name follows its point by .15 s. `second-look-tall 5`
+- Year run: the plate stays and rubber-bands (leaves in .17 s, front edge first, stretched 1.6 times; the new one lands after .13 s, its back edge .1 s later); the picture changes by an exposure burn: .13 s up, .03 s white, .17 s down, dark things vanish last. `second-look 1`
+- A picture of .9 s rests .2 s after the cut and then does one thing only; neighbouring grounds change hue. `second-look 2`
+- A new card pops from .2 to 1.09 of its size in .17 s and settles by .33 s; the old cards start to make room .26 s before it opens. Inside, the picture begins at .86 size, so its middle is seen first. `second-look 3`
+- A thrown thing stays between 330 and 470 px of the screen while the world falls 494 px in .8 s: the camera flies, not the thing. `second-look 7`
+- Work and success by the ground alone: its gradient turns upside down when work starts and goes yellow when it is done. `second-look 8`
+- After the strongest moment only the camera moves, .4 % a second for 5 s. `second-look 9`
+- Refusal: a body turns red for .8 s, swells to 1.15, is clean again within .2 s. `second-look 10`
+- Sorting a crowd: each one flies .4 s, starts .045 s after the last, all done in 1.4 s. `second-look 12`
+- Loss of many by flashes: 2, 8, 12, then 30 at once within 3.6 s, then 1.2 s of stillness; one is left. `second-look 14`
+- Damage along a line takes 2.5 s through three stations, and the last one smiles on for 4 s: the viewer knows before the figure does. `second-look 15`
+- An iris opens from one point in .5 s and doubles its size every 1/15 s. `second-look 17`
+- Doors shut .5 s one after the other; .9 s of black come before the single red point. `second-look 19`
+- Slow time: 3 s of black, then the light rises for 7 s. `second-look 20`
+- Ground breaks within .1 s, splinters rise .3 s and hang 2 s. `second-look 21`
+- A long fall: the hero stands nearly still, the world slides, 50 to 250 px a second within 5 s; one camera carries 10-28 s through five colour worlds. `second-look 22`
+- Two that stick together tremble 1.47 s and part in .15 s. `second-look 23`
+- Falling back into depth: the figure shrinks to 2 % in .6 s, the land only to half; the gap between the two makes the depth. `second-look 25`
+- When the wind hits, the lanes of dust tip from 58 to 9 degrees within .5 s, the house is gone in .6 s, then 3 s nearly nothing: the emptiness tells it. `second-look 26`
+- Cold creeps in from the finger ends: ice .8 s, pain pink 1 s; the shield shuts in .4 s and only then the camera falls back. `second-look 27`
+- Never take golden steps for angle and distance together: flakes fall into rings with gaps; take the angle by chance. `second-look 28`
+- Rise to the top: 3.4 s for the first 9 % of the way, 1.6 s for the other 91 %, the view tips from 3 to 55 degrees and the day turns black on the way. `second-look 29`
+- Bigger behind bigger: scale 1, .5, .19; each move 1.1 s and braking, then 2.3 s of rest. `second-look 30`
+- The giant: 4 s of the small one alone, camera to .45 in 3.5 s; white in .15 s, held 1.7 s, gone as pixels in .42 s. `second-look 34`
 - The turn from good to bad needs no new place: the same picture under a dark sheet (.86) in .55 s, and nobody misses the change. `short 2`
 - Points on a thread must run 150 px a second; at 50 the net looked asleep (a third of the movement). `short 5`
 - Failure needs time (10 s of lines that turn back), cheating needs one (dot, bow, flag white). The difference in length is the message. `shortcut 2`
@@ -356,3 +394,5 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - A patch where lines meet (funnel, knot) is drawn as 11 separate strands, not as a filled wedge. `nature 19`
 - Land seen from space: strokes all run to one point on the edge, thin there and 7 times as thick in front. `places 2`
 - A crowd of plain figures needs a gap as wide as a neck between two shoulders, else it reads as scales. `places 3`
+- A painting inside the drawing: flat shapes with edges torn by noise (9-34 px); wet paint keeps clean edges and so reads as new. `second-look 5`
+- A running pile of news has planes of 40, 53, 64 and 94 px a second from back to front. `second-look 16`
