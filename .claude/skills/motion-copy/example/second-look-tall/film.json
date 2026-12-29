@@ -637,6 +637,87 @@
    ],
    "after": 0,
    "sound": []
+  },
+  {
+   "id": "s24",
+   "lines": [],
+   "sec": 2.7,
+   "why": "end picture is the first picture: the short film runs on without a seam",
+   "from": [
+    {
+     "film": "r8",
+     "shot": 23
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "t_looptable",
+     "id": "t_looptable",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s25",
+   "lines": [],
+   "sec": 3.2,
+   "why": "somebody rolls a coin as large as they are",
+   "from": [
+    {
+     "film": "r11",
+     "shot": 17
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "t_coinpush",
+     "id": "t_coinpush",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s26",
+   "lines": [],
+   "sec": 4.9,
+   "why": "somebody walks in with a cup before a lake, clouds with sun glasses",
+   "from": [
+    {
+     "film": "r11",
+     "shot": 22
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "t_lakecup",
+     "id": "t_lakecup",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
   }
  ]
 }

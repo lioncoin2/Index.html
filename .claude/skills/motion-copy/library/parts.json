@@ -13,6 +13,11 @@
 "r6",
 0
 ]
+],
+"uses": [
+"S9",
+"LG",
+"Say"
 ]
 },
 "cellwall": {
@@ -27,6 +32,10 @@
 "r6",
 2
 ]
+],
+"uses": [
+"Unit",
+"S9"
 ]
 },
 "council": {
@@ -41,6 +50,10 @@
 "r6",
 9
 ]
+],
+"uses": [
+"S9",
+"LG"
 ]
 },
 "shaft": {
@@ -55,6 +68,10 @@
 "r6",
 10
 ]
+],
+"uses": [
+"S9",
+"LG"
 ]
 },
 "colossus": {
@@ -69,6 +86,13 @@
 "r6",
 11
 ]
+],
+"uses": [
+"S9",
+"LG",
+"Lamp",
+"Seg",
+"Head@escape"
 ]
 },
 "laptop": {
@@ -83,6 +107,13 @@
 "r6",
 12
 ]
+],
+"uses": [
+"S9",
+"LG",
+"Cat@talk",
+"Head",
+"Say"
 ]
 },
 "nerves": {
@@ -97,6 +128,14 @@
 "r6",
 14
 ]
+],
+"uses": [
+"S9",
+"Web",
+"Specs",
+"Win",
+"Say",
+"Plate"
 ]
 },
 "askbar": {
@@ -111,6 +150,14 @@
 "r6",
 15
 ]
+],
+"uses": [
+"S9",
+"Room",
+"LG",
+"Specs",
+"Say",
+"Plate"
 ]
 },
 "chatty": {
@@ -125,6 +172,14 @@
 "r6",
 16
 ]
+],
+"uses": [
+"Bub",
+"S9",
+"Room",
+"Say",
+"Box",
+"Specs"
 ]
 },
 "grower": {
@@ -139,6 +194,13 @@
 "r6",
 18
 ]
+],
+"uses": [
+"S9",
+"Sky@minds",
+"Bits@minds",
+"Mind@minds",
+"Tag@minds"
 ]
 },
 "beast": {
@@ -157,6 +219,14 @@
 "r6",
 21
 ]
+],
+"uses": [
+"S9",
+"Bits@minds",
+"Claw",
+"Bulb",
+"LG",
+"Say"
 ]
 },
 "hollow": {
@@ -171,6 +241,12 @@
 "r6",
 22
 ]
+],
+"uses": [
+"S9",
+"Sky@minds",
+"Bits@minds",
+"Mind@minds"
 ]
 },
 "fakescale": {
@@ -185,6 +261,11 @@
 "r6",
 23
 ]
+],
+"uses": [
+"S9",
+"TopGlow",
+"Say"
 ]
 },
 "flagline": {
@@ -199,6 +280,13 @@
 "r6",
 24
 ]
+],
+"uses": [
+"S9",
+"TopGlow",
+"Bits@minds",
+"Say",
+"Tag@minds"
 ]
 },
 "mirrorweb": {
@@ -213,6 +301,10 @@
 "r6",
 25
 ]
+],
+"uses": [
+"S9",
+"Say"
 ]
 },
 "coder": {
@@ -227,6 +319,11 @@
 "r6",
 26
 ]
+],
+"uses": [
+"S9",
+"NightBlue",
+"Hand"
 ]
 },
 "quest": {
@@ -241,6 +338,13 @@
 "r6",
 27
 ]
+],
+"uses": [
+"S9",
+"NightBlue",
+"Say",
+"Hand",
+"Tool"
 ]
 },
 "pixelcard": {
@@ -263,6 +367,12 @@
 "r6",
 118
 ]
+],
+"uses": [
+"S9",
+"LG",
+"Bits",
+"Say"
 ]
 },
 "dollroom": {
@@ -277,6 +387,13 @@
 "r6",
 29
 ]
+],
+"uses": [
+"Say",
+"S9",
+"NightBlue",
+"Star",
+"Specs"
 ]
 },
 "kneel": {
@@ -291,6 +408,13 @@
 "r6",
 30
 ]
+],
+"uses": [
+"S9",
+"Puff",
+"Pill",
+"Face",
+"Crown"
 ]
 },
 "goldfruit": {
@@ -305,6 +429,12 @@
 "r6",
 31
 ]
+],
+"uses": [
+"S9",
+"Pill",
+"Face",
+"Crown"
 ]
 },
 "goldhug": {
@@ -319,6 +449,12 @@
 "r6",
 32
 ]
+],
+"uses": [
+"S9",
+"Pill",
+"Face",
+"Crown"
 ]
 },
 "seatrip": {
@@ -333,6 +469,12 @@
 "r6",
 33
 ]
+],
+"uses": [
+"S9",
+"LG",
+"Puff",
+"Say"
 ]
 },
 "race": {
@@ -347,6 +489,10 @@
 "r6",
 40
 ]
+],
+"uses": [
+"LG",
+"S9"
 ]
 },
 "cupfinish": {
@@ -361,6 +507,14 @@
 "r6",
 41
 ]
+],
+"uses": [
+"S9",
+"SideBoat",
+"Wall",
+"Fort",
+"Say",
+"Shreds"
 ]
 },
 "podium": {
@@ -379,6 +533,15 @@
 "r6",
 44
 ]
+],
+"uses": [
+"S9",
+"LG",
+"Laurel",
+"Say",
+"Flame",
+"SideBoat",
+"Shreds"
 ]
 },
 "harbor": {
@@ -393,6 +556,12 @@
 "r6",
 43
 ]
+],
+"uses": [
+"S9",
+"Wall",
+"Fort",
+"TopBoat"
 ]
 },
 "knot": {
@@ -407,6 +576,14 @@
 "r6",
 45
 ]
+],
+"uses": [
+"S9",
+"LG",
+"Floor",
+"Fold",
+"Net",
+"Say"
 ]
 },
 "classroom": {
@@ -421,6 +598,12 @@
 "r6",
 47
 ]
+],
+"uses": [
+"S9",
+"Floor",
+"Mini",
+"Wee"
 ]
 },
 "rowswarm": {
@@ -435,6 +618,11 @@
 "r6",
 48
 ]
+],
+"uses": [
+"S9",
+"Floor",
+"Block"
 ]
 },
 "judge": {
@@ -449,6 +637,16 @@
 "r6",
 53
 ]
+],
+"uses": [
+"S9",
+"Floor",
+"Block",
+"Bits",
+"Judge",
+"Wee",
+"Mini",
+"Say"
 ]
 },
 "joyrays": {
@@ -463,6 +661,11 @@
 "r6",
 54
 ]
+],
+"uses": [
+"S9",
+"Bits",
+"Wee"
 ]
 },
 "belly": {
@@ -477,6 +680,13 @@
 "r6",
 55
 ]
+],
+"uses": [
+"S9",
+"Floor",
+"Bits",
+"Judge",
+"Say"
 ]
 },
 "alarmwin": {
@@ -491,6 +701,11 @@
 "r6",
 56
 ]
+],
+"uses": [
+"S9",
+"Floor",
+"Say"
 ]
 },
 "nighthacks": {
@@ -505,6 +720,11 @@
 "r6",
 58
 ]
+],
+"uses": [
+"S9",
+"LG",
+"Say"
 ]
 },
 "cubetricks": {
@@ -519,6 +739,16 @@
 "r6",
 59
 ]
+],
+"uses": [
+"S9",
+"Floor",
+"Cube",
+"Dot",
+"Flag",
+"Dash",
+"Wee",
+"Glitch"
 ]
 },
 "slyeye": {
@@ -533,6 +763,10 @@
 "r6",
 60
 ]
+],
+"uses": [
+"S9",
+"Floor"
 ]
 },
 "mazequad": {
@@ -551,6 +785,17 @@
 "r6",
 64
 ]
+],
+"uses": [
+"S9",
+"Floor",
+"Flag",
+"Quad",
+"Dash",
+"Bits",
+"Judge",
+"Pawn",
+"Wee"
 ]
 },
 "judgeburn": {
@@ -565,6 +810,13 @@
 "r6",
 63
 ]
+],
+"uses": [
+"S9",
+"Floor",
+"Bits",
+"Judge",
+"Pawn"
 ]
 },
 "lightpillar": {
@@ -579,6 +831,14 @@
 "r6",
 65
 ]
+],
+"uses": [
+"S9",
+"LG",
+"Judge",
+"Bits",
+"Tube",
+"Wee"
 ]
 },
 "bigmind": {
@@ -593,6 +853,12 @@
 "r6",
 66
 ]
+],
+"uses": [
+"S9",
+"Bits",
+"Tube",
+"Wee"
 ]
 },
 "gamecard": {
@@ -607,6 +873,9 @@
 "r6",
 67
 ]
+],
+"uses": [
+"S9"
 ]
 },
 "redeye": {
@@ -621,6 +890,12 @@
 "r6",
 68
 ]
+],
+"uses": [
+"S9",
+"Sky",
+"Bits",
+"Mind"
 ]
 },
 "splitnet": {
@@ -635,6 +910,13 @@
 "r6",
 69
 ]
+],
+"uses": [
+"S9",
+"LG",
+"Imp",
+"Half",
+"WebNet"
 ]
 },
 "hideaway": {
@@ -649,6 +931,13 @@
 "r6",
 71
 ]
+],
+"uses": [
+"S9",
+"Pointer",
+"Cut",
+"Imp",
+"Say"
 ]
 },
 "serverhall": {
@@ -663,6 +952,11 @@
 "r6",
 191
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"RackWall"
 ]
 },
 "crowdgrow": {
@@ -677,6 +971,10 @@
 "r6",
 75
 ]
+],
+"uses": [
+"S9",
+"Imp"
 ]
 },
 "threescreens": {
@@ -691,6 +989,13 @@
 "r6",
 76
 ]
+],
+"uses": [
+"S9",
+"LG",
+"Bits",
+"Screen",
+"Say"
 ]
 },
 "eyewall": {
@@ -705,6 +1010,10 @@
 "r6",
 78
 ]
+],
+"uses": [
+"S9",
+"Say"
 ]
 },
 "sixpick": {
@@ -719,6 +1028,11 @@
 "r6",
 81
 ]
+],
+"uses": [
+"S9",
+"Floor",
+"Imp"
 ]
 },
 "hexgate": {
@@ -733,6 +1047,12 @@
 "r6",
 82
 ]
+],
+"uses": [
+"S9",
+"LG",
+"Hexa",
+"Say"
 ]
 },
 "rulebox": {
@@ -747,6 +1067,13 @@
 "r6",
 83
 ]
+],
+"uses": [
+"S9",
+"LG",
+"Bits",
+"Say",
+"Dot"
 ]
 },
 "goldrain": {
@@ -761,6 +1088,13 @@
 "r6",
 85
 ]
+],
+"uses": [
+"S9",
+"Floor",
+"Bits",
+"Judge",
+"Imp"
 ]
 },
 "mazewatch": {
@@ -775,6 +1109,11 @@
 "r6",
 86
 ]
+],
+"uses": [
+"LG",
+"S9",
+"Say"
 ]
 },
 "tether": {
@@ -789,6 +1128,15 @@
 "r6",
 89
 ]
+],
+"uses": [
+"S9",
+"LG",
+"Floor",
+"Card",
+"Circ",
+"Folder",
+"Say"
 ]
 },
 "nameplate": {
@@ -811,6 +1159,15 @@
 "r6",
 137
 ]
+],
+"uses": [
+"S9",
+"Bits",
+"Say",
+"Folder",
+"Imp",
+"Hexa",
+"Dot"
 ]
 },
 "overheard": {
@@ -837,6 +1194,13 @@
 "r6",
 141
 ]
+],
+"uses": [
+"S9",
+"LG",
+"HalfEye",
+"Say",
+"Imp"
 ]
 },
 "roster": {
@@ -851,6 +1215,12 @@
 "r6",
 93
 ]
+],
+"uses": [
+"S9",
+"Floor",
+"Imp",
+"Say"
 ]
 },
 "folderpath": {
@@ -865,6 +1235,12 @@
 "r6",
 95
 ]
+],
+"uses": [
+"S9",
+"Bits",
+"Folder",
+"Pix"
 ]
 },
 "heartnote": {
@@ -879,6 +1255,13 @@
 "r6",
 97
 ]
+],
+"uses": [
+"S9",
+"Floor",
+"Sh",
+"Imp",
+"Folder"
 ]
 },
 "postbox": {
@@ -893,6 +1276,16 @@
 "r6",
 99
 ]
+],
+"uses": [
+"S9",
+"Floor",
+"Folder",
+"LG",
+"Sh",
+"Imp",
+"PostBox",
+"Pix"
 ]
 },
 "checklist": {
@@ -907,6 +1300,14 @@
 "r6",
 101
 ]
+],
+"uses": [
+"S9",
+"Floor",
+"Sh",
+"Imp",
+"Tick",
+"Pix"
 ]
 },
 "flagrow": {
@@ -921,6 +1322,10 @@
 "r6",
 102
 ]
+],
+"uses": [
+"S9",
+"Row"
 ]
 },
 "peekback": {
@@ -935,6 +1340,12 @@
 "r6",
 107
 ]
+],
+"uses": [
+"S9",
+"Desk",
+"Cat",
+"Row"
 ]
 },
 "bookhall": {
@@ -949,6 +1360,10 @@
 "r6",
 108
 ]
+],
+"uses": [
+"S9",
+"LG"
 ]
 },
 "lampword": {
@@ -963,6 +1378,15 @@
 "r6",
 109
 ]
+],
+"uses": [
+"S9",
+"Floor",
+"Imp",
+"Bub",
+"En",
+"Arm",
+"Mask"
 ]
 },
 "typemask": {
@@ -977,6 +1401,14 @@
 "r6",
 110
 ]
+],
+"uses": [
+"S9",
+"LG",
+"Imp",
+"Arm",
+"Mask",
+"Paw"
 ]
 },
 "decode": {
@@ -991,6 +1423,15 @@
 "r6",
 111
 ]
+],
+"uses": [
+"En",
+"S9",
+"LG",
+"Imp",
+"Bits",
+"Box",
+"Bub"
 ]
 },
 "towerjudge": {
@@ -1009,6 +1450,13 @@
 "r6",
 142
 ]
+],
+"uses": [
+"S9",
+"LG",
+"Bits",
+"Judge",
+"Pane"
 ]
 },
 "framerow": {
@@ -1023,6 +1471,13 @@
 "r6",
 113
 ]
+],
+"uses": [
+"S9",
+"Floor",
+"LG",
+"Judge",
+"Flag"
 ]
 },
 "isomaze": {
@@ -1037,6 +1492,13 @@
 "r6",
 115
 ]
+],
+"uses": [
+"S9",
+"Floor",
+"LG",
+"Fake",
+"En"
 ]
 },
 "threeplot": {
@@ -1051,6 +1513,16 @@
 "r6",
 116
 ]
+],
+"uses": [
+"S9",
+"Floor",
+"LG",
+"Fume",
+"Imp",
+"Fake",
+"Warn",
+"En"
 ]
 },
 "hushcrowd": {
@@ -1065,6 +1537,14 @@
 "r6",
 119
 ]
+],
+"uses": [
+"S9",
+"Bits",
+"Judge",
+"Imp",
+"Fake",
+"En"
 ]
 },
 "foldercard": {
@@ -1079,6 +1559,12 @@
 "r6",
 120
 ]
+],
+"uses": [
+"LG",
+"S9",
+"Bits",
+"Fume"
 ]
 },
 "gatenight": {
@@ -1093,6 +1579,11 @@
 "r6",
 121
 ]
+],
+"uses": [
+"S9",
+"Bits",
+"Hexa"
 ]
 },
 "twinname": {
@@ -1107,6 +1598,17 @@
 "r6",
 122
 ]
+],
+"uses": [
+"LG",
+"S9",
+"Floor",
+"Bits",
+"Hexa",
+"Folder",
+"Fume",
+"En",
+"Cat"
 ]
 },
 "redtree": {
@@ -1121,6 +1623,17 @@
 "r6",
 124
 ]
+],
+"uses": [
+"Full",
+"LG",
+"Shade",
+"Fume",
+"Imp",
+"Tiles",
+"IsoM",
+"Fake",
+"Real"
 ]
 },
 "crowdpillar": {
@@ -1135,6 +1648,15 @@
 "r6",
 127
 ]
+],
+"uses": [
+"Full",
+"LG",
+"Px",
+"Judge",
+"Fake",
+"Imp",
+"Flash"
 ]
 },
 "threestage": {
@@ -1149,6 +1671,13 @@
 "r6",
 129
 ]
+],
+"uses": [
+"Px",
+"Shade",
+"Imp",
+"Fake",
+"Full"
 ]
 },
 "knotnet": {
@@ -1163,6 +1692,11 @@
 "r6",
 131
 ]
+],
+"uses": [
+"Full",
+"LG",
+"HalfEye"
 ]
 },
 "twocut": {
@@ -1177,6 +1711,15 @@
 "r6",
 134
 ]
+],
+"uses": [
+"Full",
+"LG",
+"Shade",
+"Fume",
+"Imp",
+"En",
+"Capsid"
 ]
 },
 "callers": {
@@ -1191,6 +1734,17 @@
 "r6",
 135
 ]
+],
+"uses": [
+"LG",
+"En",
+"Folder",
+"Full",
+"Shade",
+"Tiles",
+"Imp",
+"Fume",
+"Skull"
 ]
 },
 "skullgate": {
@@ -1205,6 +1759,12 @@
 "r6",
 136
 ]
+],
+"uses": [
+"Full",
+"Bits",
+"Hexa",
+"Skull"
 ]
 },
 "flashwall": {
@@ -1219,6 +1779,11 @@
 "r6",
 139
 ]
+],
+"uses": [
+"Full",
+"Flat",
+"Burst"
 ]
 },
 "flaghill": {
@@ -1233,6 +1798,11 @@
 "r6",
 140
 ]
+],
+"uses": [
+"Full",
+"LG",
+"Flat"
 ]
 },
 "bodyball": {
@@ -1247,6 +1817,14 @@
 "r6",
 143
 ]
+],
+"uses": [
+"Full",
+"LG",
+"Bits",
+"Judge",
+"Say",
+"One"
 ]
 },
 "Floor": {
@@ -2608,6 +3186,10 @@
 [
 "r7",
 16
+],
+[
+"r7",
+87
 ]
 ]
 },
@@ -2621,7 +3203,7 @@
 "from": [
 [
 "r7",
-114
+85
 ],
 [
 "r7",
@@ -3615,6 +4197,11 @@
 "r7",
 4
 ]
+],
+"uses": [
+"Full",
+"Hatch",
+"Capsules"
 ]
 },
 "holesea": {
@@ -3629,6 +4216,12 @@
 "r7",
 15
 ]
+],
+"uses": [
+"Full",
+"Night",
+"SwirlSea",
+"Haze"
 ]
 },
 "ringball": {
@@ -3643,6 +4236,12 @@
 "r7",
 16
 ]
+],
+"uses": [
+"Full",
+"Night@parts",
+"Rings",
+"BandBall"
 ]
 },
 "windstreet": {
@@ -3657,6 +4256,14 @@
 "r7",
 21
 ]
+],
+"uses": [
+"Full",
+"LG",
+"Tenement",
+"WindTree",
+"StreetLamp",
+"WindDust"
 ]
 },
 "streetbolt": {
@@ -3671,6 +4278,12 @@
 "r7",
 39
 ]
+],
+"uses": [
+"Full",
+"CloudWall",
+"Bank",
+"BigBolt"
 ]
 },
 "forkwall": {
@@ -3685,6 +4298,14 @@
 "r7",
 41
 ]
+],
+"uses": [
+"Full",
+"Curtains",
+"Bank",
+"Fork",
+"Hook",
+"CloudWall"
 ]
 },
 "citywave": {
@@ -3699,6 +4320,12 @@
 "r7",
 47
 ]
+],
+"uses": [
+"Full",
+"LG",
+"Hook",
+"CityRow"
 ]
 },
 "firesea": {
@@ -3713,6 +4340,13 @@
 "r7",
 57
 ]
+],
+"uses": [
+"Full",
+"LG",
+"BandSea",
+"Tower@parts",
+"Discs"
 ]
 },
 "whirlfall": {
@@ -3727,6 +4361,11 @@
 "r7",
 59
 ]
+],
+"uses": [
+"Full",
+"Whirl",
+"LG"
 ]
 },
 "crystalland": {
@@ -3741,6 +4380,12 @@
 "r7",
 81
 ]
+],
+"uses": [
+"Full",
+"Strips",
+"CutStone",
+"Shard"
 ]
 },
 "fieldball": {
@@ -3754,7 +4399,16 @@
 [
 "r7",
 84
+],
+[
+"r7",
+87
 ]
+],
+"uses": [
+"Full",
+"Night@parts",
+"Threads"
 ]
 },
 "speckmist": {
@@ -3769,6 +4423,10 @@
 "r7",
 100
 ]
+],
+"uses": [
+"Full",
+"Mist@matter"
 ]
 },
 "layercut": {
@@ -3783,6 +4441,11 @@
 "r7",
 106
 ]
+],
+"uses": [
+"Full",
+"Night",
+"LayerBall"
 ]
 },
 "guardarms": {
@@ -3797,6 +4460,12 @@
 "r3",
 9
 ]
+],
+"uses": [
+"Full",
+"Sky",
+"Germs",
+"ArmCell"
 ]
 },
 "ruffwatch": {
@@ -3811,6 +4480,11 @@
 "r3",
 12
 ]
+],
+"uses": [
+"Full",
+"Sky",
+"RuffCell"
 ]
 },
 "legcrowd": {
@@ -3825,6 +4499,12 @@
 "r3",
 23
 ]
+],
+"uses": [
+"Full",
+"Sky",
+"LegCell",
+"Germs"
 ]
 },
 "germcoast": {
@@ -3839,6 +4519,12 @@
 "r3",
 32
 ]
+],
+"uses": [
+"Full",
+"Sky",
+"KnobGerm",
+"CellCoast"
 ]
 },
 "swellwall": {
@@ -3853,6 +4539,12 @@
 "r3",
 34
 ]
+],
+"uses": [
+"Full",
+"Sky",
+"PaveWall",
+"SwellCell"
 ]
 },
 "beastrow": {
@@ -3867,6 +4559,12 @@
 "r2",
 5
 ]
+],
+"uses": [
+"Full",
+"ApeStand",
+"CatSit",
+"MouseSide"
 ]
 },
 "greategg": {
@@ -3881,6 +4579,12 @@
 "r2",
 10
 ]
+],
+"uses": [
+"Full",
+"Sky",
+"Swimmer",
+"GreatEgg"
 ]
 },
 "eyejungle": {
@@ -3895,6 +4599,13 @@
 "r2",
 21
 ]
+],
+"uses": [
+"Full",
+"LongLeaf",
+"StarGrass",
+"ShieldLeaf",
+"Fern@life"
 ]
 },
 "brainmap": {
@@ -3909,6 +4620,11 @@
 "r10",
 7
 ]
+],
+"uses": [
+"Full",
+"HeadCables",
+"BrainSide"
 ]
 },
 "nervedirt": {
@@ -3923,6 +4639,10 @@
 "r10",
 9
 ]
+],
+"uses": [
+"Full",
+"NerveStars"
 ]
 },
 "nervecross": {
@@ -3937,6 +4657,11 @@
 "r8",
 4
 ]
+],
+"uses": [
+"Full",
+"Sky",
+"NerveGap"
 ]
 },
 "antduel": {
@@ -3951,6 +4676,11 @@
 "r5",
 3
 ]
+],
+"uses": [
+"Full",
+"Sky",
+"Ant"
 ]
 },
 "reefsun": {
@@ -3965,6 +4695,13 @@
 "r5",
 9
 ]
+],
+"uses": [
+"Full",
+"Sky",
+"FishSwarm",
+"Coral",
+"RoundFish"
 ]
 },
 "flyerland": {
@@ -3979,6 +4716,15 @@
 "r5",
 10
 ]
+],
+"uses": [
+"Full",
+"Sky",
+"Mesa",
+"Canopy",
+"LG",
+"SkinFlyer",
+"LongNeck"
 ]
 },
 "pipeground": {
@@ -3993,6 +4739,12 @@
 "r11",
 14
 ]
+],
+"uses": [
+"Full",
+"Sky",
+"CutGround",
+"BigPipe"
 ]
 },
 "Lamp": {
@@ -4566,8 +5318,8 @@
 "props": "id,t,x,y,r=200,hot=0,lon=20,turn=7,tilt=12,c=['#1ce82c','#9cfc1c','#dcfcf8','#0c74b4']",
 "from": [
 [
-"r6",
-217
+"r7",
+85
 ],
 [
 "r6",
@@ -6043,6 +6795,10 @@
 "from": [
 [
 "r11",
+22
+],
+[
+"r11",
 1
 ]
 ]
@@ -6055,6 +6811,10 @@
 "fault": "",
 "props": "t,x,y,k=1,u=1,id,c=['#1cc4fc','#5ce4fc']",
 "from": [
+[
+"r11",
+22
+],
 [
 "r11",
 1
@@ -8161,6 +8921,13 @@
 "r6",
 146
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"RedCrack",
+"HexTower",
+"HoleCube"
 ]
 },
 "cardchain": {
@@ -8175,6 +8942,14 @@
 "r6",
 153
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"HexTower",
+"NameCard",
+"LG",
+"PadLock"
 ]
 },
 "ballstems": {
@@ -8189,6 +8964,12 @@
 "r6",
 158
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"BallStem",
+"LG"
 ]
 },
 "readinglight": {
@@ -8203,6 +8984,10 @@
 "r6",
 164
 ]
+],
+"uses": [
+"Full",
+"NightReader"
 ]
 },
 "newspile": {
@@ -8217,6 +9002,12 @@
 "r6",
 171
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"FilmPage",
+"NewsSheet"
 ]
 },
 "stagelight": {
@@ -8231,6 +9022,11 @@
 "r6",
 187
 ]
+],
+"uses": [
+"Full",
+"RoundStage",
+"Speaker"
 ]
 },
 "threewitness": {
@@ -8245,6 +9041,12 @@
 "r6",
 194
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"PlainHalf",
+"LG"
 ]
 },
 "papertowers": {
@@ -8259,6 +9061,10 @@
 "r6",
 196
 ]
+],
+"uses": [
+"Full",
+"PaperPile"
 ]
 },
 "mazewalk": {
@@ -8273,6 +9079,11 @@
 "r6",
 205
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"MazePlate"
 ]
 },
 "signplates": {
@@ -8287,6 +9098,13 @@
 "r6",
 209
 ]
+],
+"uses": [
+"Full",
+"PlateFloor",
+"GoldSign",
+"JetPlane",
+"TalkCards"
 ]
 },
 "eyecrowd": {
@@ -8301,6 +9119,12 @@
 "r6",
 213
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"CupCrowd",
+"LG"
 ]
 },
 "globecrack": {
@@ -8315,6 +9139,13 @@
 "r6",
 215
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"RedCrack",
+"LandBall",
+"HitBurst"
 ]
 },
 "circuitmat": {
@@ -8329,6 +9160,10 @@
 "r6",
 221
 ]
+],
+"uses": [
+"Full",
+"CircuitMat"
 ]
 },
 "laptopdesk": {
@@ -8343,6 +9178,12 @@
 "r6",
 226
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"DeskBits",
+"FrontLaptop"
 ]
 },
 "stonesea": {
@@ -8357,6 +9198,13 @@
 "r7",
 1
 ]
+],
+"uses": [
+"Full",
+"Night",
+"GlowPool",
+"RimLit",
+"StoneSea"
 ]
 },
 "flightdeck": {
@@ -8371,6 +9219,13 @@
 "r7",
 2
 ]
+],
+"uses": [
+"Full",
+"FlightDeck",
+"Night",
+"SwirlSea",
+"SitBack"
 ]
 },
 "stormland": {
@@ -8385,6 +9240,11 @@
 "r7",
 3
 ]
+],
+"uses": [
+"Full",
+"Night",
+"StormLand"
 ]
 },
 "stormeye": {
@@ -8399,6 +9259,12 @@
 "r7",
 7
 ]
+],
+"uses": [
+"Full",
+"Down",
+"StormEye",
+"RimLit"
 ]
 },
 "gaugelist": {
@@ -8413,6 +9279,11 @@
 "r7",
 20
 ]
+],
+"uses": [
+"Full",
+"GaugeGlass",
+"SignTile"
 ]
 },
 "visorrings": {
@@ -8427,6 +9298,11 @@
 "r7",
 33
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"VisorRings"
 ]
 },
 "suithead": {
@@ -8441,6 +9317,11 @@
 "r7",
 35
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"SuitHead"
 ]
 },
 "rayhills": {
@@ -8455,6 +9336,12 @@
 "r7",
 45
 ]
+],
+"uses": [
+"Full",
+"Down",
+"GlowPool",
+"RimLit"
 ]
 },
 "planetcut": {
@@ -8469,6 +9356,11 @@
 "r7",
 50
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"PlanetCut"
 ]
 },
 "twoboards": {
@@ -8483,6 +9375,13 @@
 "r7",
 52
 ]
+],
+"uses": [
+"Full",
+"TechWall",
+"CutFrame",
+"LG",
+"PadLock"
 ]
 },
 "eyenear": {
@@ -8497,6 +9396,10 @@
 "r7",
 61
 ]
+],
+"uses": [
+"Full",
+"EyeNear"
 ]
 },
 "icepress": {
@@ -8511,6 +9414,11 @@
 "r7",
 79
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"DashPond"
 ]
 },
 "balllattice": {
@@ -8525,6 +9433,11 @@
 "r7",
 80
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"BallLattice"
 ]
 },
 "gemhand": {
@@ -8539,6 +9452,12 @@
 "r7",
 82
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"GloveHold",
+"CutGem"
 ]
 },
 "ballshells": {
@@ -8553,6 +9472,12 @@
 "r7",
 86
 ]
+],
+"uses": [
+"Full",
+"Down",
+"GlowPool",
+"BallShells"
 ]
 },
 "blockshaft": {
@@ -8567,6 +9492,10 @@
 "r7",
 89
 ]
+],
+"uses": [
+"Full",
+"BlockShaft"
 ]
 },
 "bore": {
@@ -8581,6 +9510,11 @@
 "r7",
 90
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"ThreadDome"
 ]
 },
 "airscale": {
@@ -8595,6 +9529,10 @@
 "r7",
 101
 ]
+],
+"uses": [
+"Full",
+"AirScale"
 ]
 },
 "colourwhirl": {
@@ -8609,6 +9547,9 @@
 "r7",
 105
 ]
+],
+"uses": [
+"Full"
 ]
 },
 "choiceboard": {
@@ -8623,6 +9564,12 @@
 "r7",
 113
 ]
+],
+"uses": [
+"Full",
+"TechWall",
+"CutFrame",
+"PadLock"
 ]
 },
 "netbody": {
@@ -8637,6 +9584,12 @@
 "r3",
 24
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"NetBody",
+"LG"
 ]
 },
 "growthwall": {
@@ -8651,6 +9604,13 @@
 "r3",
 35
 ]
+],
+"uses": [
+"Full",
+"Down",
+"RimLit",
+"GlowPool",
+"GrowthLump"
 ]
 },
 "firemount": {
@@ -8665,6 +9625,11 @@
 "r2",
 1
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"FireMount"
 ]
 },
 "skycar": {
@@ -8679,6 +9644,12 @@
 "r2",
 3
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"DarkTower",
+"SkyCar"
 ]
 },
 "roomcell": {
@@ -8693,6 +9664,11 @@
 "r2",
 7
 ]
+],
+"uses": [
+"Full",
+"RoomCell",
+"Germs"
 ]
 },
 "runghelix": {
@@ -8707,6 +9683,11 @@
 "r2",
 12
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"RungHelix"
 ]
 },
 "stringroad": {
@@ -8721,6 +9702,12 @@
 "r2",
 13
 ]
+],
+"uses": [
+"Full",
+"Back",
+"RimLit",
+"Unborn"
 ]
 },
 "crowdone": {
@@ -8735,6 +9722,11 @@
 "r2",
 17
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"CrowdOne"
 ]
 },
 "pondnight": {
@@ -8749,6 +9741,13 @@
 "r2",
 22
 ]
+],
+"uses": [
+"Full",
+"Back",
+"WoodApe",
+"RimLit",
+"FernLeaf"
 ]
 },
 "famthree": {
@@ -8763,6 +9762,12 @@
 "r2",
 23
 ]
+],
+"uses": [
+"Full",
+"Back",
+"GlowPool",
+"PoseOne"
 ]
 },
 "sickward": {
@@ -8777,6 +9782,14 @@
 "r2",
 34
 ]
+],
+"uses": [
+"Full",
+"CurtainFold",
+"LG",
+"Medic",
+"WardBed",
+"SideBox"
 ]
 },
 "foodcounter": {
@@ -8791,6 +9804,11 @@
 "r10",
 5
 ]
+],
+"uses": [
+"Full",
+"StackBun",
+"StrawKid"
 ]
 },
 "openhead": {
@@ -8805,6 +9823,11 @@
 "r10",
 6
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"OpenHead"
 ]
 },
 "dolphinhead": {
@@ -8819,6 +9842,11 @@
 "r10",
 19
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"DolphinFront"
 ]
 },
 "burgershop": {
@@ -8833,6 +9861,12 @@
 "r10",
 21
 ]
+],
+"uses": [
+"Full",
+"BurgerCounter",
+"PoseOne",
+"StackBread"
 ]
 },
 "fillorgan": {
@@ -8847,6 +9881,11 @@
 "r8",
 12
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"FillOrgan"
 ]
 },
 "shearcut": {
@@ -8861,6 +9900,11 @@
 "r8",
 13
 ]
+],
+"uses": [
+"Full",
+"ThornShape",
+"CutShears"
 ]
 },
 "sidewalk": {
@@ -8875,6 +9919,13 @@
 "r8",
 15
 ]
+],
+"uses": [
+"Full",
+"Down",
+"GlowPool",
+"RimLit",
+"SideWalker"
 ]
 },
 "sinkbody": {
@@ -8889,6 +9940,10 @@
 "r8",
 17
 ]
+],
+"uses": [
+"Full",
+"SinkBody"
 ]
 },
 "cloudburst": {
@@ -8903,6 +9958,13 @@
 "r5",
 8
 ]
+],
+"uses": [
+"Full",
+"Down",
+"GlowPool",
+"CloudRing",
+"RimLit"
 ]
 },
 "galaxies": {
@@ -8917,6 +9979,11 @@
 "r5",
 11
 ]
+],
+"uses": [
+"Full",
+"Down",
+"StarWheel"
 ]
 },
 "hottown": {
@@ -8931,6 +9998,12 @@
 "r5",
 12
 ]
+],
+"uses": [
+"Full",
+"Down",
+"GlowPool",
+"HotTown"
 ]
 },
 "snowday": {
@@ -8945,6 +10018,13 @@
 "r5",
 13
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"SnowFir",
+"CoatFigure",
+"PupJump"
 ]
 },
 "swampisle": {
@@ -8959,6 +10039,12 @@
 "r5",
 14
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"IsleHouse",
+"SwampArm"
 ]
 },
 "pencilhand": {
@@ -8973,6 +10059,11 @@
 "r5",
 15
 ]
+],
+"uses": [
+"Full",
+"FeltPen",
+"HandPencil"
 ]
 },
 "loopgraph": {
@@ -8987,6 +10078,11 @@
 "r5",
 24
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"LoopGraph"
 ]
 },
 "musicroom": {
@@ -9001,6 +10097,12 @@
 "r5",
 26
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"PlainChair",
+"LeanGuitar"
 ]
 },
 "paintroom": {
@@ -9015,6 +10117,13 @@
 "r5",
 28
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"EaselBack",
+"WoodStool",
+"PaintPalette"
 ]
 },
 "typetable": {
@@ -9029,6 +10138,12 @@
 "r5",
 30
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"LongTable",
+"TypeBox"
 ]
 },
 "twistlight": {
@@ -9043,6 +10158,10 @@
 "r5",
 38
 ]
+],
+"uses": [
+"Full",
+"TwistLight"
 ]
 },
 "coinhand": {
@@ -9057,6 +10176,11 @@
 "r5",
 42
 ]
+],
+"uses": [
+"Full",
+"CodeBow",
+"OpenPalm"
 ]
 },
 "workshop": {
@@ -9071,6 +10195,12 @@
 "r5",
 45
 ]
+],
+"uses": [
+"Full",
+"LG",
+"PinSheet",
+"SlantLaptop"
 ]
 },
 "pullpush": {
@@ -9085,6 +10215,11 @@
 "r5",
 48
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"PullPush"
 ]
 },
 "raybench": {
@@ -9099,6 +10234,11 @@
 "r5",
 50
 ]
+],
+"uses": [
+"Full",
+"PotPlant",
+"RayBox"
 ]
 },
 "carplant": {
@@ -9113,6 +10253,12 @@
 "r5",
 51
 ]
+],
+"uses": [
+"Full",
+"RobotArm",
+"CarShell",
+"RollBelt"
 ]
 },
 "firstfire": {
@@ -9127,6 +10273,12 @@
 "r5",
 52
 ]
+],
+"uses": [
+"Full",
+"GroundSlab",
+"Croucher",
+"StickFire"
 ]
 },
 "eatplace": {
@@ -9141,6 +10293,13 @@
 "r5",
 53
 ]
+],
+"uses": [
+"Full",
+"Back",
+"RimLit",
+"PoseOne",
+"StackBread"
 ]
 },
 "reactorcut": {
@@ -9155,6 +10314,13 @@
 "r5",
 55
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"LG",
+"Puffs",
+"CutTank"
 ]
 },
 "starjet": {
@@ -9169,6 +10335,12 @@
 "r5",
 57
 ]
+],
+"uses": [
+"Full",
+"Night",
+"StarJet",
+"SpaceRock"
 ]
 },
 "cloudship": {
@@ -9183,6 +10355,12 @@
 "r5",
 58
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"SkyBag",
+"PastelHeap"
 ]
 },
 "worldbreak": {
@@ -9197,6 +10375,11 @@
 "r5",
 59
 ]
+],
+"uses": [
+"Full",
+"Night",
+"WorldBreak"
 ]
 },
 "typeclose": {
@@ -9211,6 +10394,10 @@
 "r5",
 61
 ]
+],
+"uses": [
+"Full",
+"TypeFront"
 ]
 },
 "talkpane": {
@@ -9225,6 +10412,11 @@
 "r5",
 64
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"TalkPane"
 ]
 },
 "boughbirds": {
@@ -9239,6 +10431,12 @@
 "r5",
 79
 ]
+],
+"uses": [
+"Full",
+"Back",
+"RimLit",
+"SitBird"
 ]
 },
 "tapglobe": {
@@ -9253,6 +10451,12 @@
 "r11",
 0
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"LandBall",
+"WaterTap"
 ]
 },
 "sunlake": {
@@ -9267,6 +10471,14 @@
 "r11",
 1
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"LG",
+"FaceSun",
+"RoundLake",
+"LowBush"
 ]
 },
 "rainmeadow": {
@@ -9281,6 +10493,14 @@
 "r11",
 2
 ]
+],
+"uses": [
+"Full",
+"Down",
+"GlowPool",
+"RimLit",
+"SlantRain",
+"CrossCloud"
 ]
 },
 "pipeworlds": {
@@ -9295,6 +10515,11 @@
 "r11",
 3
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"LensWorld"
 ]
 },
 "raintank": {
@@ -9309,6 +10534,12 @@
 "r11",
 4
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"GlassTank",
+"FaceCloud"
 ]
 },
 "earthwater": {
@@ -9323,6 +10554,11 @@
 "r11",
 6
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"EarthWater"
 ]
 },
 "drytap": {
@@ -9337,6 +10573,15 @@
 "r11",
 7
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"TileHouse",
+"CrackPlain",
+"WaterTap",
+"LeanWalker",
+"WaterCan"
 ]
 },
 "dryroad": {
@@ -9351,6 +10596,12 @@
 "r11",
 9
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"CrackPlain",
+"RoadCar"
 ]
 },
 "twobanks": {
@@ -9365,6 +10616,14 @@
 "r11",
 10
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"LongRiver",
+"ToyTank",
+"ToySoldier",
+"FightJet"
 ]
 },
 "cloudblast": {
@@ -9379,6 +10638,12 @@
 "r11",
 11
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"LongRiver",
+"PuffBlast"
 ]
 },
 "waterring": {
@@ -9393,6 +10658,13 @@
 "r11",
 15
 ]
+],
+"uses": [
+"Full",
+"Back",
+"GlowPool",
+"IsoHut",
+"IsoTank"
 ]
 },
 "coinbox": {
@@ -9407,6 +10679,12 @@
 "r11",
 18
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"TileHouse",
+"CoinBox"
 ]
 },
 "notepile": {
@@ -9421,6 +10699,11 @@
 "r11",
 19
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"NotePile"
 ]
 },
 "drysea": {
@@ -9435,6 +10718,13 @@
 "r11",
 21
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"LG",
+"OldBoat",
+"LowBush"
 ]
 },
 "dishtray": {
@@ -9449,6 +10739,12 @@
 "r4",
 3
 ]
+],
+"uses": [
+"Full",
+"Down",
+"GlowPool",
+"RedDish"
 ]
 },
 "needleday": {
@@ -9463,6 +10759,12 @@
 "r4",
 8
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"Fill",
+"Needle"
 ]
 },
 "hookcell": {
@@ -9477,6 +10779,11 @@
 "r4",
 10
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"HookCell"
 ]
 },
 "pillrow": {
@@ -9491,6 +10798,12 @@
 "r4",
 20
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"PillBottle",
+"DrugBox"
 ]
 },
 "bonepair": {
@@ -9505,6 +10818,11 @@
 "r4",
 21
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"BoneMan"
 ]
 },
 "jartable": {
@@ -9519,6 +10837,11 @@
 "r4",
 24
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"PillJar"
 ]
 },
 "hotmap": {
@@ -9533,6 +10856,12 @@
 "r4",
 27
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"FlatMap",
+"LG"
 ]
 },
 "timestems": {
@@ -9547,6 +10876,12 @@
 "r4",
 30
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"TimeStems",
+"Needle"
 ]
 },
 "parceldrop": {
@@ -9561,6 +10896,11 @@
 "r4",
 33
 ]
+],
+"uses": [
+"Full",
+"Night",
+"AidParcel"
 ]
 },
 "redbeds": {
@@ -9575,6 +10915,11 @@
 "r1",
 5
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"FootBed"
 ]
 },
 "graveline": {
@@ -9589,6 +10934,13 @@
 "r1",
 16
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"StonePyramid",
+"GraveStone",
+"LongFly"
 ]
 },
 "microlab": {
@@ -9603,6 +10955,13 @@
 "r1",
 20
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"LabMan",
+"Microscope",
+"LensWorld"
 ]
 },
 "wombwhole": {
@@ -9617,6 +10976,12 @@
 "r9",
 4
 ]
+],
+"uses": [
+"Full",
+"Down",
+"GlowPool",
+"WombWhole"
 ]
 },
 "wombnear": {
@@ -9631,6 +10996,12 @@
 "r9",
 7
 ]
+],
+"uses": [
+"Full",
+"Down",
+"GlowPool",
+"WombNear"
 ]
 },
 "eggfield": {
@@ -9645,6 +11016,12 @@
 "r9",
 10
 ]
+],
+"uses": [
+"Full",
+"Down",
+"EggBag",
+"GlowPool"
 ]
 },
 "couchnight": {
@@ -9659,6 +11036,13 @@
 "r9",
 16
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"SoftCouch",
+"RoundTable",
+"SteamMug"
 ]
 },
 "nervecup": {
@@ -9673,6 +11057,11 @@
 "r9",
 17
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"NerveCup"
 ]
 },
 "stormheap": {
@@ -9687,6 +11076,12 @@
 "r9",
 19
 ]
+],
+"uses": [
+"Full",
+"Down",
+"GlowPool",
+"RimLit"
 ]
 },
 "Back": {
@@ -10314,6 +11709,14 @@
 "r5",
 12
 ]
+],
+"uses": [
+"Full",
+"Push",
+"Down",
+"Halo",
+"FirTree",
+"GlowPool"
 ]
 },
 "cargosea": {
@@ -10328,6 +11731,14 @@
 "r6",
 35
 ]
+],
+"uses": [
+"Full",
+"Push",
+"Down",
+"Cut@wheels",
+"Marks",
+"WingBird"
 ]
 },
 "subbeam": {
@@ -10342,6 +11753,18 @@
 "r7",
 58
 ]
+],
+"uses": [
+"Full",
+"Push",
+"Back",
+"Skin",
+"DartFish",
+"Lit",
+"Cut@wheels",
+"HeadS",
+"Marks",
+"Halo"
 ]
 },
 "heliflight": {
@@ -10356,6 +11779,22 @@
 "r7",
 7
 ]
+],
+"uses": [
+"Full",
+"Push",
+"Down",
+"Halo",
+"Cut@wheels",
+"HeadS",
+"Limb",
+"Mitt",
+"MittO",
+"RootLimb",
+"Marks",
+"Figure",
+"RestHand",
+"Mass@wheels"
 ]
 },
 "bikerider": {
@@ -10370,6 +11809,18 @@
 "r5",
 10
 ]
+],
+"uses": [
+"Tone",
+"Full",
+"Back",
+"Crown@wheels",
+"Marks",
+"Cut@wheels",
+"HeadS",
+"Bones",
+"Cuff",
+"Fist@wheels"
 ]
 },
 "motoride": {
@@ -10384,6 +11835,16 @@
 "r6",
 223
 ]
+],
+"uses": [
+"Full",
+"Down",
+"Halo",
+"Marks",
+"GlowPool",
+"Cut@wheels",
+"Bones",
+"Cuff"
 ]
 },
 "oildusk": {
@@ -10398,6 +11859,16 @@
 "r5",
 12
 ]
+],
+"uses": [
+"Full",
+"Push",
+"Down",
+"Halo",
+"Cut@wheels",
+"Marks",
+"Open5",
+"HatHead"
 ]
 },
 "redrover": {
@@ -10412,6 +11883,14 @@
 "r3",
 33
 ]
+],
+"uses": [
+"Full",
+"Push",
+"Down",
+"Marks",
+"Cut@wheels",
+"Halo"
 ]
 },
 "cranesite": {
@@ -10426,6 +11905,19 @@
 "r5",
 51
 ]
+],
+"uses": [
+"Full",
+"Push",
+"Down",
+"Panes",
+"WingBird",
+"Bones",
+"Cuff",
+"Holds",
+"Cut@wheels",
+"Marks",
+"HatHead"
 ]
 },
 "boxport": {
@@ -10440,6 +11932,16 @@
 "r7",
 57
 ]
+],
+"uses": [
+"LimbOne",
+"Full",
+"Push",
+"Down",
+"Marks",
+"Halo",
+"Cut@wheels",
+"Outside"
 ]
 },
 "planerise": {
@@ -10454,6 +11956,18 @@
 "r5",
 58
 ]
+],
+"uses": [
+"Full",
+"Push",
+"Down",
+"Cut@wheels",
+"GlowPool",
+"Tone",
+"HeadB",
+"Bones",
+"Cuff",
+"Mitt"
 ]
 },
 "barnfarm": {
@@ -10468,6 +11982,17 @@
 "r7",
 45
 ]
+],
+"uses": [
+"Full",
+"Push",
+"Down",
+"Halo",
+"Lit",
+"Mass@wheels",
+"Cut@wheels",
+"Marks",
+"Face34"
 ]
 },
 "rockcastle": {
@@ -10482,6 +12007,19 @@
 "r5",
 12
 ]
+],
+"uses": [
+"Full",
+"Push",
+"Down",
+"Halo",
+"Marks",
+"Limb",
+"Boot",
+"Mitt",
+"Tone",
+"HeadS",
+"Cuff"
 ]
 },
 "oldtemple": {
@@ -10496,6 +12034,14 @@
 "r5",
 12
 ]
+],
+"uses": [
+"Full",
+"Push",
+"Down",
+"Halo",
+"SleeveArm",
+"Cut@wheels"
 ]
 },
 "awnstreet": {
@@ -10510,6 +12056,15 @@
 "r5",
 53
 ]
+],
+"uses": [
+"Full",
+"Push",
+"Down",
+"Panes",
+"MarketWalker",
+"Cut@wheels",
+"Limb"
 ]
 },
 "homekitchen": {
@@ -10524,6 +12079,16 @@
 "r5",
 53
 ]
+],
+"uses": [
+"Full",
+"Push",
+"Down",
+"Halo",
+"Cut@wheels",
+"SteamSoft",
+"Marks",
+"Eye3"
 ]
 },
 "schoolroom": {
@@ -10538,6 +12103,15 @@
 "r4",
 0
 ]
+],
+"uses": [
+"Full",
+"Push",
+"Down",
+"Halo",
+"Limb",
+"PointHand",
+"Cut@wheels"
 ]
 },
 "daystreet": {
@@ -10552,6 +12126,21 @@
 "r7",
 21
 ]
+],
+"uses": [
+"Panes",
+"AwayMini",
+"Full",
+"Push",
+"Down",
+"Halo",
+"Walker",
+"Mitt",
+"HeadS",
+"Tone",
+"Marks",
+"Eye3",
+"Cut@wheels"
 ]
 },
 "robotwalk": {
@@ -10566,6 +12155,16 @@
 "r6",
 224
 ]
+],
+"uses": [
+"Full",
+"Push",
+"Down",
+"LG",
+"Halo",
+"Lit",
+"Cut@wheels",
+"Marks"
 ]
 },
 "gearline": {
@@ -10580,6 +12179,13 @@
 "r6",
 1
 ]
+],
+"uses": [
+"Lit",
+"Full",
+"Push",
+"Down",
+"Halo"
 ]
 },
 "whaleswim": {
@@ -10594,6 +12200,14 @@
 "r7",
 7
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"Halo",
+"LG",
+"WhalePass",
+"DiveBoat"
 ]
 },
 "sharkside": {
@@ -10608,6 +12222,14 @@
 "r7",
 15
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"Halo",
+"SharkFront",
+"Marks",
+"LG"
 ]
 },
 "snakecrawl": {
@@ -10622,6 +12244,15 @@
 "r7",
 57
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"LG",
+"Marks",
+"SnakeGlide",
+"Halo",
+"Mouse"
 ]
 },
 "spiderweb": {
@@ -10636,6 +12267,17 @@
 "r2",
 5
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"Marks",
+"Halo",
+"Lantern",
+"OrbWeb",
+"Form",
+"Look",
+"WebSpider"
 ]
 },
 "beeflower": {
@@ -10650,6 +12292,13 @@
 "r9",
 22
 ]
+],
+"uses": [
+"Form",
+"Full",
+"Fill",
+"Halo",
+"BeeBig"
 ]
 },
 "butterflyfly": {
@@ -10664,6 +12313,13 @@
 "r5",
 69
 ]
+],
+"uses": [
+"Marks",
+"Full",
+"Fill",
+"Halo",
+"Butterfly"
 ]
 },
 "horserun": {
@@ -10678,6 +12334,14 @@
 "r5",
 10
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"Halo",
+"Gazelle",
+"LG",
+"HorseRun"
 ]
 },
 "lionwalk": {
@@ -10692,6 +12356,16 @@
 "r5",
 80
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"GlowPool",
+"Gazelle",
+"LG",
+"Halo",
+"LionFront",
+"Near"
 ]
 },
 "wolfhowl": {
@@ -10706,6 +12380,12 @@
 "r7",
 21
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"Halo",
+"WolfCall"
 ]
 },
 "elephantwalk": {
@@ -10720,6 +12400,16 @@
 "r11",
 1
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"Hut",
+"Halo",
+"LG",
+"Marks",
+"ElephantFront",
+"Near"
 ]
 },
 "meadowtwo": {
@@ -10734,6 +12424,16 @@
 "r11",
 1
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"Halo",
+"LG",
+"Form",
+"SheepHead",
+"Marks",
+"CowHead"
 ]
 },
 "henyard": {
@@ -10748,6 +12448,15 @@
 "r5",
 45
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"Halo",
+"LG",
+"Marks",
+"ChickBig",
+"HenBig"
 ]
 },
 "dinohunt": {
@@ -10762,6 +12471,15 @@
 "r5",
 10
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"Halo",
+"LG",
+"Fern",
+"Prey",
+"RaptorFront"
 ]
 },
 "dinotree": {
@@ -10776,6 +12494,16 @@
 "r11",
 1
 ]
+],
+"uses": [
+"Form",
+"Full",
+"Fill",
+"Halo",
+"FlyDino",
+"Marks",
+"LongHead",
+"Fern"
 ]
 },
 "dinofly": {
@@ -10790,6 +12518,12 @@
 "r6",
 35
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"Halo",
+"FlyDino"
 ]
 },
 "antwalk": {
@@ -10804,6 +12538,13 @@
 "r2",
 22
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"Halo",
+"AntBig",
+"LG"
 ]
 },
 "camelwalk": {
@@ -10818,6 +12559,13 @@
 "r5",
 10
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"Halo",
+"CamelWalk",
+"CamelFront"
 ]
 },
 "penguinice": {
@@ -10832,6 +12580,13 @@
 "r5",
 13
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"PenguinSide",
+"PenguinSlide",
+"Near"
 ]
 },
 "eyecut": {
@@ -10841,7 +12596,15 @@
 "mark": "good",
 "fault": "seen by the user as number 39; example/common",
 "kind": true,
-"from": []
+"from": [],
+"uses": [
+"Full",
+"LG",
+"Push",
+"Halo",
+"Form",
+"EyeCut"
+]
 },
 "toothcut": {
 "file": "common.tsx",
@@ -10850,7 +12613,15 @@
 "mark": "good",
 "fault": "seen by the user as number 40; example/common",
 "kind": true,
-"from": []
+"from": [],
+"uses": [
+"Full",
+"LG",
+"Push",
+"Halo",
+"Form",
+"ToothCut"
+]
 },
 "bloodrun": {
 "file": "common.tsx",
@@ -10859,7 +12630,12 @@
 "mark": "good",
 "fault": "seen by the user as number 41; example/common",
 "kind": true,
-"from": []
+"from": [],
+"uses": [
+"Full",
+"Push",
+"BloodRun"
+]
 },
 "atomshells": {
 "file": "common.tsx",
@@ -10868,7 +12644,12 @@
 "mark": "good",
 "fault": "seen by the user as number 42; example/common",
 "kind": true,
-"from": []
+"from": [],
+"uses": [
+"Full",
+"Push",
+"AtomShells"
+]
 },
 "moonnear": {
 "file": "common.tsx",
@@ -10877,7 +12658,14 @@
 "mark": "good",
 "fault": "seen by the user as number 43; example/common",
 "kind": true,
-"from": []
+"from": [],
+"uses": [
+"Full",
+"LG",
+"Halo",
+"MoonNear",
+"Form"
+]
 },
 "sunfamily": {
 "file": "common.tsx",
@@ -10886,7 +12674,13 @@
 "mark": "good",
 "fault": "seen by the user as number 44; example/common",
 "kind": true,
-"from": []
+"from": [],
+"uses": [
+"Full",
+"Push",
+"SunFamily",
+"Halo"
+]
 },
 "skywatcher": {
 "file": "common.tsx",
@@ -10895,7 +12689,14 @@
 "mark": "good",
 "fault": "seen by the user as number 45; example/common",
 "kind": true,
-"from": []
+"from": [],
+"uses": [
+"Full",
+"LG",
+"Push",
+"Halo",
+"SkyWatcher"
+]
 },
 "hungbridge": {
 "file": "common.tsx",
@@ -10904,7 +12705,14 @@
 "mark": "good",
 "fault": "seen by the user as number 46; example/common",
 "kind": true,
-"from": []
+"from": [],
+"uses": [
+"Full",
+"LG",
+"Push",
+"Halo",
+"HungBridge"
+]
 },
 "clockwall": {
 "file": "common.tsx",
@@ -10913,7 +12721,17 @@
 "mark": "good",
 "fault": "seen by the user as number 47; example/common",
 "kind": true,
-"from": []
+"from": [],
+"uses": [
+"CogWheel",
+"Full",
+"LG",
+"Push",
+"Halo",
+"WallClock",
+"Stand",
+"Form"
+]
 },
 "cogtrain": {
 "file": "common.tsx",
@@ -10922,7 +12740,13 @@
 "mark": "good",
 "fault": "seen by the user as number 48; example/common",
 "kind": true,
-"from": []
+"from": [],
+"uses": [
+"Full",
+"Push",
+"CogWheel",
+"Halo"
+]
 },
 "handphone": {
 "file": "common.tsx",
@@ -10931,7 +12755,14 @@
 "mark": "good",
 "fault": "seen by the user as number 49; example/common",
 "kind": true,
-"from": []
+"from": [],
+"uses": [
+"Full",
+"LG",
+"Push",
+"Halo",
+"HandPhone"
+]
 },
 "greenpower": {
 "file": "common.tsx",
@@ -10940,7 +12771,16 @@
 "mark": "good",
 "fault": "seen by the user as number 50; example/common",
 "kind": true,
-"from": []
+"from": [],
+"uses": [
+"Full",
+"LG",
+"Push",
+"Halo",
+"WindMill",
+"SunField",
+"PowerCell"
+]
 },
 "openbook": {
 "file": "common.tsx",
@@ -10949,7 +12789,15 @@
 "mark": "good",
 "fault": "example/common",
 "kind": true,
-"from": []
+"from": [],
+"uses": [
+"Full",
+"Push",
+"Halo",
+"OpenBook",
+"PopCastle",
+"NearDark"
+]
 },
 "keylock": {
 "file": "common.tsx",
@@ -10958,7 +12806,16 @@
 "mark": "good",
 "fault": "seen by the user as number 51; example/common",
 "kind": true,
-"from": []
+"from": [],
+"uses": [
+"Full",
+"LG",
+"Push",
+"Form",
+"Fold@common",
+"OldKey",
+"Halo"
+]
 },
 "magnetpull": {
 "file": "common.tsx",
@@ -10967,7 +12824,15 @@
 "mark": "good",
 "fault": "seen by the user as number 52; example/common",
 "kind": true,
-"from": []
+"from": [],
+"uses": [
+"Full",
+"LG",
+"Push",
+"Halo",
+"PullMagnet",
+"Form"
+]
 },
 "steelsafe": {
 "file": "common.tsx",
@@ -10976,7 +12841,14 @@
 "mark": "good",
 "fault": "seen by the user as number 53; example/common",
 "kind": true,
-"from": []
+"from": [],
+"uses": [
+"Full",
+"Push",
+"SteelSafe",
+"Halo",
+"Stand"
+]
 },
 "boxtv": {
 "file": "common.tsx",
@@ -10985,7 +12857,14 @@
 "mark": "good",
 "fault": "seen by the user as number 54; example/common",
 "kind": true,
-"from": []
+"from": [],
+"uses": [
+"Full",
+"LG",
+"Push",
+"Halo",
+"BoxTV"
+]
 },
 "filmcam": {
 "file": "common.tsx",
@@ -10994,7 +12873,17 @@
 "mark": "good",
 "fault": "seen by the user as number 55; example/common",
 "kind": true,
-"from": []
+"from": [],
+"uses": [
+"Full",
+"LG",
+"Push",
+"Form",
+"Halo",
+"Mug@common",
+"FilmCam",
+"Hand5"
+]
 },
 "fourblade": {
 "file": "common.tsx",
@@ -11003,7 +12892,14 @@
 "mark": "good",
 "fault": "seen by the user as number 56; example/common",
 "kind": true,
-"from": []
+"from": [],
+"uses": [
+"Full",
+"LG",
+"Push",
+"RunnerTop",
+"FourBlade"
+]
 },
 "skincut": {
 "file": "common.tsx",
@@ -11012,7 +12908,14 @@
 "mark": "good",
 "fault": "seen by the user as number 57; example/common",
 "kind": true,
-"from": []
+"from": [],
+"uses": [
+"Full",
+"LG",
+"Halo",
+"Push",
+"SkinCut"
+]
 },
 "earcut": {
 "file": "common.tsx",
@@ -11021,7 +12924,13 @@
 "mark": "good",
 "fault": "seen by the user as number 58; example/common",
 "kind": true,
-"from": []
+"from": [],
+"uses": [
+"Full",
+"LG",
+"Push",
+"EarCut"
+]
 },
 "chessfight": {
 "file": "common.tsx",
@@ -11030,7 +12939,14 @@
 "mark": "good",
 "fault": "seen by the user as number 59; example/common",
 "kind": true,
-"from": []
+"from": [],
+"uses": [
+"Full",
+"LG",
+"Push",
+"ChessMan",
+"Halo"
+]
 },
 "lawhammer": {
 "file": "common.tsx",
@@ -11039,7 +12955,16 @@
 "mark": "good",
 "fault": "seen by the user as number 60; example/common",
 "kind": true,
-"from": []
+"from": [],
+"uses": [
+"Full",
+"Push",
+"Halo",
+"Juror",
+"Form",
+"Fold@common",
+"LawHammer"
+]
 },
 "cellbars": {
 "file": "common.tsx",
@@ -11048,7 +12973,14 @@
 "mark": "good",
 "fault": "seen by the user as number 61; example/common",
 "kind": true,
-"from": []
+"from": [],
+"uses": [
+"Full",
+"LG",
+"Push",
+"Halo",
+"Mug@common"
+]
 },
 "warrocket": {
 "file": "common.tsx",
@@ -11057,7 +12989,15 @@
 "mark": "good",
 "fault": "seen by the user as number 62; example/common",
 "kind": true,
-"from": []
+"from": [],
+"uses": [
+"Full",
+"LG",
+"Push",
+"Halo",
+"Heap",
+"WarRocket"
+]
 },
 "bigwave": {
 "file": "forces.tsx",
@@ -11071,6 +13011,19 @@
 "r6",
 35
 ]
+],
+"uses": [
+"Full",
+"Down",
+"Push",
+"GlowPool",
+"Ripples",
+"Dash",
+"CurlWave",
+"Soar",
+"SmallTrawler",
+"Wake",
+"Cut"
 ]
 },
 "twister": {
@@ -11085,6 +13038,18 @@
 "r7",
 22
 ]
+],
+"uses": [
+"Full",
+"Down",
+"Push",
+"Bolt",
+"Bits",
+"WindFunnel",
+"Cut",
+"Dust",
+"Halo",
+"FarmHome"
 ]
 },
 "dunesand": {
@@ -11099,6 +13064,19 @@
 "r2",
 2
 ]
+],
+"uses": [
+"Full",
+"Down",
+"Push",
+"Halo",
+"SandDune",
+"Bits",
+"LG",
+"RowCamel",
+"Cut",
+"Figure",
+"ScarfWrap"
 ]
 },
 "bergunder": {
@@ -11113,6 +13091,15 @@
 "r5",
 9
 ]
+],
+"uses": [
+"Full",
+"Down",
+"Push",
+"LG",
+"IceBlock",
+"Facets",
+"FarWhale"
 ]
 },
 "bergbreak": {
@@ -11127,6 +13114,21 @@
 "r7",
 81
 ]
+],
+"uses": [
+"Full",
+"Down",
+"Push",
+"LG",
+"Dash",
+"IceFront",
+"Gull",
+"Bits",
+"SplashCrown",
+"Floe",
+"Wake",
+"WatchBoat",
+"SealPup"
 ]
 },
 "landslide": {
@@ -11141,6 +13143,19 @@
 "r7",
 22
 ]
+],
+"uses": [
+"Full",
+"Down",
+"Push",
+"Halo",
+"MudTree",
+"LG",
+"Cut",
+"MudRiver",
+"Facets",
+"Dust",
+"LeapRam"
 ]
 },
 "quaketown": {
@@ -11155,6 +13170,17 @@
 "r7",
 22
 ]
+],
+"uses": [
+"Full",
+"Down",
+"Push",
+"Halo",
+"OldHouse",
+"Dust",
+"GroundRift",
+"DriftCar",
+"Figure"
 ]
 },
 "firewood": {
@@ -11169,6 +13195,18 @@
 "r7",
 57
 ]
+],
+"uses": [
+"PineOne",
+"Bits",
+"Full",
+"Down",
+"Push",
+"Halo",
+"BlazeWall",
+"CharTree",
+"LG",
+"RunFox"
 ]
 },
 "junglefall": {
@@ -11183,6 +13221,18 @@
 "r2",
 22
 ]
+],
+"uses": [
+"Full",
+"Down",
+"Push",
+"Halo",
+"Cut",
+"Bits",
+"FallCurtain",
+"LG",
+"FallParrot",
+"FernLeaf"
 ]
 },
 "floodstreet": {
@@ -11197,6 +13247,20 @@
 "r11",
 10
 ]
+],
+"uses": [
+"Bits",
+"Full",
+"Down",
+"Push",
+"Cut",
+"StreetWindow",
+"LG",
+"Shine",
+"Halo",
+"SwayLamp",
+"DriftCar",
+"WetCat"
 ]
 },
 "glassbreak": {
@@ -11211,6 +13275,17 @@
 "r7",
 78
 ]
+],
+"uses": [
+"Full",
+"Down",
+"Push",
+"Bits",
+"Figure",
+"SeamBall",
+"HolePane",
+"Halo",
+"Splinters"
 ]
 },
 "snowslide": {
@@ -11225,6 +13300,17 @@
 "r7",
 81
 ]
+],
+"uses": [
+"Full",
+"Down",
+"Push",
+"Cut",
+"Bits",
+"SnowRush",
+"PineOne",
+"Halo",
+"Figure"
 ]
 },
 "stormwaves": {
@@ -11239,6 +13325,16 @@
 "r7",
 45
 ]
+],
+"uses": [
+"Full",
+"Down",
+"Bolt",
+"Push",
+"Cut",
+"HookSea",
+"Halo",
+"StormShip"
 ]
 },
 "heartopen": {
@@ -11253,6 +13349,14 @@
 "r10",
 6
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"Push",
+"Cut",
+"VeinTwigs",
+"HeartRooms"
 ]
 },
 "stomachcut": {
@@ -11267,6 +13371,13 @@
 "r8",
 12
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"Push",
+"Cut",
+"StomachCut"
 ]
 },
 "livernear": {
@@ -11281,6 +13392,13 @@
 "r9",
 7
 ]
+],
+"uses": [
+"Full",
+"Down",
+"Push",
+"Cut",
+"LiverWhole"
 ]
 },
 "bowelhairs": {
@@ -11295,6 +13413,12 @@
 "r9",
 13
 ]
+],
+"uses": [
+"Full",
+"Down",
+"Push",
+"GutHair"
 ]
 },
 "lungfill": {
@@ -11309,6 +13433,13 @@
 "r10",
 6
 ]
+],
+"uses": [
+"Full",
+"Down",
+"Push",
+"Cut",
+"LungTree"
 ]
 },
 "musclepull": {
@@ -11323,6 +13454,12 @@
 "r6",
 224
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"Push",
+"PullThreads"
 ]
 },
 "bonecut": {
@@ -11337,6 +13474,14 @@
 "r3",
 35
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"Push",
+"Cut",
+"BoneCut",
+"BloodDisc"
 ]
 },
 "nervehand": {
@@ -11351,6 +13496,14 @@
 "r3",
 24
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"Push",
+"NerveHand",
+"Halo",
+"Bits"
 ]
 },
 "wombcord": {
@@ -11365,6 +13518,16 @@
 "r9",
 2
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"Push",
+"Cut",
+"Bits",
+"Halo",
+"CurledChild",
+"TwistCord"
 ]
 },
 "Limb": {
@@ -12117,6 +14280,20 @@
 "r5",
 22
 ]
+],
+"uses": [
+"Full",
+"Push",
+"WorkHall",
+"Beam",
+"Under",
+"SeatStool",
+"Slips",
+"ToyArm",
+"ToolWall",
+"Specks",
+"Near",
+"Plate"
 ]
 },
 "h_left": {
@@ -12132,6 +14309,22 @@
 "r5",
 20
 ]
+],
+"uses": [
+"ToyKnight",
+"Full",
+"WorkHall",
+"Beam",
+"ToolWall",
+"Under",
+"ToyBike",
+"SproutBed",
+"SeatStool",
+"ToyGuitar",
+"Slips",
+"ToyBrush",
+"ToyBall",
+"Spoon"
 ]
 },
 "h_year": {
@@ -12147,6 +14340,21 @@
 "r5",
 55
 ]
+],
+"uses": [
+"Run",
+"Soft",
+"Wash",
+"RollDrum",
+"Shine",
+"ToyCoin",
+"Full",
+"Ground",
+"ToyCog",
+"Sunk",
+"PaperHeap",
+"EyeDial",
+"Close"
 ]
 },
 "h_coin": {
@@ -12162,6 +14370,14 @@
 "r5",
 42
 ]
+],
+"uses": [
+"Run",
+"Full",
+"Wash",
+"Shine",
+"ToyCoin",
+"Close"
 ]
 },
 "h_lock": {
@@ -12185,6 +14401,22 @@
 "r3",
 24
 ]
+],
+"uses": [
+"GlossBalls",
+"Slot",
+"ToyPill",
+"Soft",
+"Villi",
+"Vessel",
+"Drift",
+"Shine",
+"CellPal",
+"Leaf",
+"Mist",
+"Say",
+"Full",
+"Ground"
 ]
 },
 "h_exam": {
@@ -12204,6 +14436,21 @@
 "r9",
 3
 ]
+],
+"uses": [
+"Soft",
+"Full",
+"Ground",
+"Shine",
+"Toon",
+"Sleeve",
+"DocMitt",
+"Tunnel",
+"LampEye",
+"DocFace",
+"Close",
+"Plate@bright5",
+"Say"
 ]
 },
 "h_rust": {
@@ -12219,6 +14466,22 @@
 "r5",
 22
 ]
+],
+"uses": [
+"Full",
+"Push",
+"Ground",
+"AtticJunk",
+"Pool",
+"Shine",
+"Ray",
+"Ivy",
+"WallPhoto",
+"Soft",
+"Guitar",
+"Tube",
+"Crust",
+"WheelRoll"
 ]
 },
 "h_week": {
@@ -12238,6 +14501,22 @@
 "r5",
 44
 ]
+],
+"uses": [
+"Full",
+"Push",
+"Ground",
+"Soft",
+"HolidayChair",
+"Table",
+"Pool",
+"Waves",
+"ClockMan",
+"ToyCup",
+"Shine",
+"Say",
+"DeskScreen",
+"FlyPaper"
 ]
 },
 "h_doors": {
@@ -12253,6 +14532,16 @@
 "r6",
 11
 ]
+],
+"uses": [
+"Run@bright7",
+"Shine",
+"Full",
+"Pool@bright7",
+"LG",
+"FaceMedal",
+"Close",
+"Say"
 ]
 },
 "h_turn": {
@@ -12268,6 +14557,17 @@
 "r7",
 4
 ]
+],
+"uses": [
+"Run@bright7",
+"Full",
+"LG",
+"Pool@bright7",
+"Shine",
+"NightPlant",
+"ToyBird",
+"Close",
+"Say"
 ]
 },
 "DocMitt": {
@@ -12339,6 +14639,21 @@
 "r10",
 2
 ]
+],
+"uses": [
+"Calm",
+"Soft",
+"Full",
+"Rod",
+"On",
+"LG",
+"Shine",
+"Ray",
+"BabyAsleep",
+"ToyDuck",
+"Say",
+"Plate@bright3",
+"Close"
 ]
 },
 "h_hunt": {
@@ -12358,6 +14673,21 @@
 "r3",
 8
 ]
+],
+"uses": [
+"Full",
+"Calm",
+"ToyDuck",
+"Shine",
+"Rod",
+"LabGlass",
+"Molecule",
+"Mark",
+"LabBot",
+"Plate@bright3",
+"Say",
+"Leg",
+"Close"
 ]
 },
 "OldHead8": {
@@ -12441,6 +14771,22 @@
 "r5",
 78
 ]
+],
+"uses": [
+"Soft",
+"LG",
+"Plant8",
+"Lamp8",
+"Full",
+"Town8",
+"Ship",
+"WingBird",
+"Balcony8",
+"Close",
+"Shine",
+"Cake",
+"BotArm",
+"Dawn"
 ]
 },
 "h_paint": {
@@ -12460,6 +14806,22 @@
 "r5",
 30
 ]
+],
+"uses": [
+"Full",
+"Flop",
+"LG",
+"Cloud8",
+"Dawn",
+"Shine",
+"Soft",
+"BadCat8",
+"BotArm",
+"PaintCat",
+"Lamp8",
+"SleeveOne",
+"OldHead8",
+"BrushFist"
 ]
 },
 "ScrewStool": {
@@ -12790,7 +15152,15 @@
 "words": "night dark year forecast date guess machine number",
 "mark": "new",
 "fault": "the user prefers the bright drawing h_year",
-"kind": true
+"kind": true,
+"uses": [
+"Listener",
+"Shoe",
+"Full",
+"Run",
+"ToyCoin",
+"On"
+]
 },
 "n_coin": {
 "file": "night2",
@@ -12798,7 +15168,14 @@
 "words": "night dark coin chance luck 50 percent night village",
 "mark": "new",
 "fault": "the user prefers the bright drawing h_coin",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"Wash",
+"Shine",
+"Better",
+"ToyCoin"
+]
 },
 "n_rust": {
 "file": "night6",
@@ -12806,7 +15183,17 @@
 "words": "night dark rust forget skill lost attic time bicycle",
 "mark": "new",
 "fault": "the user prefers the bright drawing h_rust",
-"kind": true
+"kind": true,
+"uses": [
+"Cut",
+"Full",
+"Push",
+"AtticJunk",
+"WallPhoto",
+"Guitar",
+"WheelRoll",
+"Ivy"
+]
 },
 "n_week": {
 "file": "night6",
@@ -12814,7 +15201,15 @@
 "words": "night dark work hours week clock office promise 1930",
 "mark": "new",
 "fault": "the user prefers the bright drawing h_week",
-"kind": true
+"kind": true,
+"uses": [
+"Pool",
+"OldClock",
+"Full",
+"Push",
+"DeckChair@night6",
+"Say"
+]
 },
 "n_hunt": {
 "file": "night3",
@@ -12822,7 +15217,19 @@
 "words": "night dark medicine drug search lab AI robot child walk",
 "mark": "new",
 "fault": "the user prefers the bright drawing h_hunt",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"Shine",
+"LabArm",
+"LabGlass",
+"Molecule",
+"Mark",
+"LabBot",
+"Say",
+"RollDuck",
+"Leg"
+]
 },
 "n_town": {
 "file": "night8",
@@ -12830,7 +15237,20 @@
 "words": "night dark city town future robots cook build heal balcony old",
 "mark": "new",
 "fault": "the user prefers the bright drawing h_town",
-"kind": true
+"kind": true,
+"uses": [
+"Bush9",
+"Full",
+"Town2116",
+"Ship",
+"WingBird",
+"Balcony8",
+"Cake@night8",
+"On@night8",
+"Hand8",
+"RoundArm",
+"Shaggy"
+]
 },
 "n_paint": {
 "file": "night8",
@@ -12838,7 +15258,20 @@
 "words": "night dark paint art joy hobby old woman morning window cat",
 "mark": "new",
 "fault": "the user prefers the bright drawing h_paint",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"Night8",
+"Flop",
+"Two",
+"BadCat8",
+"PaintCat",
+"BotArm",
+"SleeveOne",
+"OldHead8",
+"BrushFist",
+"Brush8"
+]
 },
 "n_doors": {
 "file": "night7",
@@ -12846,7 +15279,14 @@
 "words": "night dark risk danger chance one in ten doors extinction",
 "mark": "new",
 "fault": "the user prefers the bright drawing h_doors",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"GoodSign",
+"Ruin",
+"Seer",
+"Say"
+]
 },
 "n_stool": {
 "file": "night1",
@@ -12854,7 +15294,16 @@
 "words": "night dark robot machine work empty stool workshop",
 "mark": "new",
 "fault": "the user prefers the bright drawing h_stool",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"ScrewStool",
+"FeltSlips",
+"BigArm",
+"Shine",
+"Lamp",
+"Sign"
+]
 },
 "n_left": {
 "file": "night1",
@@ -12862,7 +15311,21 @@
 "words": "night dark bicycle guitar hobby free time meaning",
 "mark": "new",
 "fault": "the user prefers the bright drawing h_left",
-"kind": true
+"kind": true,
+"uses": [
+"Under",
+"Full",
+"LoveBike",
+"LoveSprout",
+"LoveGuitar",
+"LoveStool",
+"LoveSlips",
+"LoveBrush",
+"LoveBall",
+"LampArm",
+"LoveKnight",
+"Say"
+]
 },
 "Night8": {
 "file": "night8",
@@ -12924,6 +15387,9 @@
 "r1",
 3
 ]
+],
+"uses": [
+"Grad"
 ]
 },
 "murk": {
@@ -12966,7 +15432,8 @@
 "r1",
 17
 ]
-]
+],
+"uses": []
 },
 "bacterium": {
 "file": "cells.tsx",
@@ -12980,7 +15447,8 @@
 "r5",
 75
 ]
-]
+],
+"uses": []
 },
 "globe": {
 "file": "globe.tsx",
@@ -13002,6 +15470,10 @@
 "r1",
 3
 ]
+],
+"uses": [
+"Grad",
+"Block"
 ]
 },
 "swarm": {
@@ -13072,7 +15544,8 @@
 "r4",
 32
 ]
-]
+],
+"uses": []
 },
 "helix": {
 "file": "story.tsx",
@@ -13110,7 +15583,8 @@
 "r4",
 13
 ]
-]
+],
+"uses": []
 },
 "wedge": {
 "file": "story.tsx",
@@ -13148,7 +15622,8 @@
 "r4",
 13
 ]
-]
+],
+"uses": []
 },
 "enzyme": {
 "file": "story.tsx",
@@ -13162,7 +15637,8 @@
 "r4",
 13
 ]
-]
+],
+"uses": []
 },
 "tissue": {
 "file": "cells.tsx",
@@ -13180,6 +15656,9 @@
 "r3",
 14
 ]
+],
+"uses": [
+"Glow"
 ]
 },
 "tablehook": {
@@ -13188,7 +15667,15 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"S10",
+"LG",
+"Face",
+"En",
+"Star",
+"Cap"
+]
 },
 "starnet": {
 "file": "learn8.tsx",
@@ -13196,7 +15683,12 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"S10",
+"Pill@drift",
+"Cap"
+]
 },
 "driftoff": {
 "file": "drift.tsx",
@@ -13204,7 +15696,13 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"S10",
+"Dream",
+"Drifter",
+"Cap"
+]
 },
 "dropwhirl": {
 "file": "drift.tsx",
@@ -13212,7 +15710,14 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"S10",
+"Dream",
+"Drifter",
+"Pix",
+"Cap"
+]
 },
 "tripdive": {
 "file": "drift.tsx",
@@ -13220,7 +15725,14 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"S10",
+"LG",
+"Star",
+"Drifter",
+"Cap"
+]
 },
 "ballmix": {
 "file": "drift.tsx",
@@ -13228,7 +15740,13 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"S10",
+"LG",
+"Pill@drift",
+"Cap"
+]
 },
 "bonedance": {
 "file": "everyday.tsx",
@@ -13242,6 +15760,11 @@
 "r4",
 21
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"BoneMan"
 ]
 },
 "glowhook": {
@@ -13260,6 +15783,15 @@
 "r9",
 1
 ]
+],
+"uses": [
+"S10",
+"LG",
+"Head@organ",
+"Fist",
+"Light",
+"En@organ",
+"Sub"
 ]
 },
 "organdive": {
@@ -13294,6 +15826,17 @@
 "r9",
 9
 ]
+],
+"uses": [
+"S10",
+"LG",
+"Organ",
+"Glow",
+"Drop",
+"Plate@organ",
+"Sign@organ",
+"Bar@organ",
+"Sub"
 ]
 },
 "eggchoice": {
@@ -13312,6 +15855,16 @@
 "r9",
 12
 ]
+],
+"uses": [
+"S10",
+"DG",
+"LG",
+"Egg",
+"Plate@organ",
+"Sign@organ",
+"Bar@organ",
+"Sub"
 ]
 },
 "wallgrow": {
@@ -13326,6 +15879,14 @@
 "r9",
 13
 ]
+],
+"uses": [
+"S10",
+"DG",
+"LG",
+"Spark@organ",
+"Plate@organ",
+"Sub"
 ]
 },
 "emptybars": {
@@ -13340,6 +15901,16 @@
 "r9",
 14
 ]
+],
+"uses": [
+"S10",
+"LG",
+"Organ",
+"Bar@organ",
+"Sign@organ",
+"En@organ",
+"Pattern",
+"Sub"
 ]
 },
 "patternsit": {
@@ -13354,6 +15925,13 @@
 "r9",
 15
 ]
+],
+"uses": [
+"S10",
+"Pattern",
+"Head@organ",
+"Plate@organ",
+"Sub"
 ]
 },
 "bulbhits": {
@@ -13362,7 +15940,14 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"S10",
+"LG",
+"Bar@organ",
+"Plate@organ",
+"Sub"
+]
 },
 "cloudrise": {
 "file": "organ.tsx",
@@ -13380,6 +15965,16 @@
 "r9",
 20
 ]
+],
+"uses": [
+"S10",
+"Head@organ",
+"Fist",
+"Cloud",
+"Bolt",
+"Plate@organ",
+"En@organ",
+"Sub"
 ]
 },
 "medfall": {
@@ -13398,6 +15993,13 @@
 "r9",
 22
 ]
+],
+"uses": [
+"S10",
+"LG",
+"Med",
+"Cloud",
+"Sub"
 ]
 },
 "crowdlens": {
@@ -13416,6 +16018,13 @@
 "r9",
 24
 ]
+],
+"uses": [
+"S10",
+"GAL",
+"Sub",
+"DG",
+"Egg"
 ]
 },
 "smokehills": {
@@ -13424,7 +16033,11 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"Puff"
+]
 },
 "yard": {
 "file": "haunts.tsx",
@@ -13432,7 +16045,11 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG"
+]
 },
 "smoketail": {
 "file": "haunts.tsx",
@@ -13440,7 +16057,10 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full"
+]
 },
 "scythe": {
 "file": "haunts.tsx",
@@ -13448,7 +16068,10 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"LG"
+]
 },
 "folk": {
 "file": "people.tsx",
@@ -13456,7 +16079,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "sickroom": {
 "file": "rooms.tsx",
@@ -13474,6 +16098,11 @@
 "r1",
 24
 ]
+],
+"uses": [
+"Full",
+"Bed",
+"Drip"
 ]
 },
 "dominoes": {
@@ -13482,7 +16111,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "virus": {
 "file": "cells.tsx",
@@ -13508,7 +16138,8 @@
 "r3",
 19
 ]
-]
+],
+"uses": []
 },
 "paper": {
 "file": "press.tsx",
@@ -13516,7 +16147,10 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Say"
+]
 },
 "singer": {
 "file": "people.tsx",
@@ -13524,7 +16158,10 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Singer"
+]
 },
 "mobile": {
 "file": "press.tsx",
@@ -13532,7 +16169,12 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"LG",
+"Singer",
+"Say"
+]
 },
 "thumb": {
 "file": "press.tsx",
@@ -13540,7 +16182,10 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"LG"
+]
 },
 "scrap": {
 "file": "press.tsx",
@@ -13548,7 +16193,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "boy": {
 "file": "people.tsx",
@@ -13556,7 +16202,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "deathcurve": {
 "file": "press.tsx",
@@ -13564,7 +16211,11 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"Say"
+]
 },
 "threads": {
 "file": "haunts.tsx",
@@ -13572,7 +16223,10 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full"
+]
 },
 "girl": {
 "file": "people.tsx",
@@ -13580,7 +16234,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "coughcloud": {
 "file": "haunts.tsx",
@@ -13588,7 +16243,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "pox": {
 "file": "haunts.tsx",
@@ -13596,7 +16252,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "gnat": {
 "file": "haunts.tsx",
@@ -13604,7 +16261,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "oldtimes": {
 "file": "haunts.tsx",
@@ -13612,7 +16270,12 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"Slab",
+"Say"
+]
 },
 "street": {
 "file": "rooms.tsx",
@@ -13646,6 +16309,13 @@
 "r1",
 17
 ]
+],
+"uses": [
+"Full",
+"Shrub",
+"Block",
+"Clinic",
+"Stone"
 ]
 },
 "lab": {
@@ -13654,7 +16324,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "desk": {
 "file": "people.tsx",
@@ -13662,7 +16333,10 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Scope"
+]
 },
 "cracktitle": {
 "file": "press.tsx",
@@ -13670,7 +16344,18 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"from": [
+[
+"r2",
+0
+]
+],
+"uses": [
+"Full",
+"LG",
+"Say"
+]
 },
 "firsttalk": {
 "file": "staged.tsx",
@@ -13678,7 +16363,23 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG",
+"Box3",
+"Pool",
+"Drop",
+"Lit",
+"Mind",
+"On",
+"Say",
+"Actor",
+"Bub",
+"Dust",
+"Fronds",
+"Grade"
+]
 },
 "sametask": {
 "file": "staged.tsx",
@@ -13686,7 +16387,23 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"On",
+"Box3",
+"Say",
+"Full",
+"LG",
+"Drop",
+"Desk",
+"Beam",
+"Pool",
+"Lit",
+"Mind",
+"Fronds",
+"Actor",
+"Hand"
+]
 },
 "moviemonster": {
 "file": "origins.tsx",
@@ -13694,7 +16411,12 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"S9",
+"LG",
+"Say"
+]
 },
 "typepage": {
 "file": "staged.tsx",
@@ -13702,7 +16424,23 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Lit",
+"Taper",
+"Hand",
+"Full",
+"LG",
+"On",
+"Motif",
+"Beam",
+"Box3",
+"Pool",
+"Drop",
+"Say",
+"Dust",
+"Near"
+]
 },
 "twomonths": {
 "file": "staged.tsx",
@@ -13710,7 +16448,22 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Say",
+"Full",
+"LG",
+"On",
+"Motif",
+"Beam",
+"At",
+"Box3",
+"Drop",
+"Pool",
+"Lit",
+"Dust",
+"Grade"
+]
 },
 "cardlesson": {
 "file": "staged.tsx",
@@ -13718,7 +16471,23 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Box3",
+"Reel",
+"Full",
+"LG",
+"On",
+"Beam",
+"Drop",
+"Say",
+"Pool",
+"Actor",
+"Card",
+"Yes",
+"Dust",
+"Grade"
+]
 },
 "trainer": {
 "file": "staged.tsx",
@@ -13726,7 +16495,17 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Say",
+"Full",
+"LG",
+"Pool",
+"Photo",
+"Plate",
+"Yes",
+"Grade"
+]
 },
 "nextword": {
 "file": "learn.tsx",
@@ -13734,7 +16513,14 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"S9",
+"LG",
+"Say",
+"Lit",
+"Mind"
+]
 },
 "digitwall": {
 "file": "staged.tsx",
@@ -13742,7 +16528,15 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG",
+"On",
+"Say",
+"Actor",
+"Grade"
+]
 },
 "feeders": {
 "file": "staged.tsx",
@@ -13750,7 +16544,17 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Photo",
+"Actor",
+"Full",
+"LG",
+"Lit",
+"Mind",
+"Pool",
+"Grade"
+]
 },
 "mirroreye": {
 "file": "learn.tsx",
@@ -13758,7 +16562,12 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"S9",
+"Say",
+"Actor"
+]
 },
 "fire": {
 "file": "globe.tsx",
@@ -13766,7 +16575,10 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Grad"
+]
 },
 "dome": {
 "file": "globe.tsx",
@@ -13780,6 +16592,9 @@
 "r3",
 42
 ]
+],
+"uses": [
+"Grad"
 ]
 },
 "dendritic": {
@@ -13846,7 +16661,8 @@
 "r3",
 19
 ]
-]
+],
+"uses": []
 },
 "helper": {
 "file": "cells.tsx",
@@ -13976,6 +16792,9 @@
 "r3",
 19
 ]
+],
+"uses": [
+"Walker"
 ]
 },
 "vessel": {
@@ -13984,7 +16803,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "bcell": {
 "file": "cells.tsx",
@@ -13992,7 +16812,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "body": {
 "file": "basic.tsx",
@@ -14006,7 +16827,8 @@
 "r3",
 10
 ]
-]
+],
+"uses": []
 },
 "askdesk": {
 "file": "later.tsx",
@@ -14014,7 +16836,15 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG",
+"Actor",
+"Say",
+"Lit",
+"Mind"
+]
 },
 "guessers": {
 "file": "future.tsx",
@@ -14022,7 +16852,16 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG",
+"Say",
+"Actor",
+"Pool",
+"Dust",
+"Grade"
+]
 },
 "cointoss": {
 "file": "future.tsx",
@@ -14030,7 +16869,14 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG",
+"Say",
+"Lit",
+"Grade"
+]
 },
 "flagjump": {
 "file": "future.tsx",
@@ -14038,7 +16884,16 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Say",
+"Full",
+"LG",
+"Flag",
+"Actor",
+"Mind",
+"Grade"
+]
 },
 "yearroad": {
 "file": "future.tsx",
@@ -14046,7 +16901,18 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Say",
+"Full",
+"LG",
+"Actor",
+"Lit",
+"Mind",
+"Fronds",
+"Dust",
+"Grade"
+]
 },
 "windowtown": {
 "file": "future.tsx",
@@ -14054,7 +16920,13 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG",
+"Say",
+"Grade"
+]
 },
 "hundred": {
 "file": "future.tsx",
@@ -14062,7 +16934,14 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG",
+"Actor",
+"Say",
+"Grade"
+]
 },
 "lungsearch": {
 "file": "later.tsx",
@@ -14070,7 +16949,14 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG",
+"Tree",
+"Mind",
+"Say"
+]
 },
 "trial": {
 "file": "later.tsx",
@@ -14078,7 +16964,14 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Actor",
+"Say",
+"Full",
+"LG",
+"Man"
+]
 },
 "doubling": {
 "file": "later.tsx",
@@ -14086,7 +16979,17 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG",
+"Pool",
+"Mind",
+"Actor",
+"Say",
+"Lit",
+"Grade"
+]
 },
 "clearroom": {
 "file": "later.tsx",
@@ -14094,7 +16997,18 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Say",
+"Full",
+"LG",
+"Beam",
+"Actor",
+"Lit",
+"Mind",
+"Bub",
+"Grade"
+]
 },
 "laundry": {
 "file": "later.tsx",
@@ -14102,7 +17016,17 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG",
+"Say",
+"Beam",
+"Actor",
+"Lit",
+"Mind",
+"Grade"
+]
 },
 "eyeend": {
 "file": "later.tsx",
@@ -14110,7 +17034,13 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG",
+"Actor",
+"Say"
+]
 },
 "lungheart": {
 "file": "systems.tsx",
@@ -14124,6 +17054,11 @@
 "r10",
 6
 ]
+],
+"uses": [
+"Full",
+"Glow",
+"LungPair"
 ]
 },
 "harvest": {
@@ -14138,6 +17073,11 @@
 "r11",
 9
 ]
+],
+"uses": [
+"Full",
+"Fill",
+"HarvestPots"
 ]
 },
 "critter": {
@@ -14146,7 +17086,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "bitcloud": {
 "file": "machines.tsx",
@@ -14154,7 +17095,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "net": {
 "file": "machines.tsx",
@@ -14162,7 +17104,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "maze": {
 "file": "machines.tsx",
@@ -14170,7 +17113,10 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Flag"
+]
 },
 "horde": {
 "file": "machines.tsx",
@@ -14178,7 +17124,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "bitfield": {
 "file": "machines.tsx",
@@ -14186,7 +17133,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "thought": {
 "file": "machines.tsx",
@@ -14194,7 +17142,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "store": {
 "file": "machines.tsx",
@@ -14202,7 +17151,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "islands": {
 "file": "machines.tsx",
@@ -14210,7 +17160,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "braid": {
 "file": "drama.tsx",
@@ -14218,7 +17169,11 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"FlashDefs",
+"Flash"
+]
 },
 "nightclouds": {
 "file": "drama.tsx",
@@ -14226,7 +17181,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "swamp": {
 "file": "drama.tsx",
@@ -14248,6 +17204,9 @@
 "r5",
 75
 ]
+],
+"uses": [
+"Arm"
 ]
 },
 "islet": {
@@ -14262,6 +17221,11 @@
 "r5",
 75
 ]
+],
+"uses": [
+"Tree",
+"Shrub",
+"Clinic"
 ]
 },
 "fog": {
@@ -14276,7 +17240,8 @@
 "r5",
 75
 ]
-]
+],
+"uses": []
 },
 "lightfloor": {
 "file": "drama.tsx",
@@ -14302,7 +17267,8 @@
 "r5",
 36
 ]
-]
+],
+"uses": []
 },
 "flash": {
 "file": "drama.tsx",
@@ -14344,6 +17310,10 @@
 "r5",
 36
 ]
+],
+"uses": [
+"FlashDefs",
+"Flash"
 ]
 },
 "bottle": {
@@ -14386,7 +17356,8 @@
 "r4",
 32
 ]
-]
+],
+"uses": []
 },
 "cloudgate": {
 "file": "voyage.tsx",
@@ -14400,7 +17371,8 @@
 "r7",
 48
 ]
-]
+],
+"uses": []
 },
 "pod": {
 "file": "voyage.tsx",
@@ -14450,7 +17422,8 @@
 "r7",
 104
 ]
-]
+],
+"uses": []
 },
 "storm": {
 "file": "voyage.tsx",
@@ -14476,6 +17449,9 @@
 "r7",
 48
 ]
+],
+"uses": [
+"Bolt@voyage"
 ]
 },
 "soundwave": {
@@ -14490,7 +17466,8 @@
 "r7",
 48
 ]
-]
+],
+"uses": []
 },
 "strata": {
 "file": "voyage.tsx",
@@ -14504,6 +17481,9 @@
 "r7",
 51
 ]
+],
+"uses": [
+"Flow"
 ]
 },
 "cutball": {
@@ -14518,6 +17498,9 @@
 "r7",
 51
 ]
+],
+"uses": [
+"Flow"
 ]
 },
 "board": {
@@ -14532,7 +17515,8 @@
 "r7",
 53
 ]
-]
+],
+"uses": []
 },
 "flow": {
 "file": "voyage.tsx",
@@ -14566,6 +17550,9 @@
 "r7",
 104
 ]
+],
+"uses": [
+"Flow"
 ]
 },
 "bokeh": {
@@ -14588,7 +17575,8 @@
 "r7",
 104
 ]
-]
+],
+"uses": []
 },
 "crystals": {
 "file": "voyage.tsx",
@@ -14606,7 +17594,8 @@
 "r7",
 99
 ]
-]
+],
+"uses": []
 },
 "visor": {
 "file": "voyage.tsx",
@@ -14620,7 +17609,8 @@
 "r7",
 99
 ]
-]
+],
+"uses": []
 },
 "t_stool": {
 "file": "tall1.tsx",
@@ -14638,6 +17628,19 @@
 "r5",
 22
 ]
+],
+"uses": [
+"Tall",
+"View",
+"TallHall",
+"Cone",
+"Under",
+"SeatStool",
+"Slips",
+"Curtain",
+"ToyArm",
+"Motes",
+"NearBelt"
 ]
 },
 "t_year": {
@@ -14652,6 +17655,21 @@
 "r5",
 55
 ]
+],
+"uses": [
+"Soft",
+"Tall",
+"Ground",
+"ToyCog",
+"Sunk",
+"Run",
+"Wash",
+"PaperHeap",
+"Shine",
+"RollDrum",
+"ToyCoin",
+"EyeDial",
+"Close"
 ]
 },
 "t_coin": {
@@ -14666,6 +17684,14 @@
 "r5",
 42
 ]
+],
+"uses": [
+"Tall",
+"Run",
+"Wash",
+"SkyCloud@tall2",
+"Shine",
+"ToyCoin"
 ]
 },
 "t_crib": {
@@ -14680,6 +17706,21 @@
 "r10",
 2
 ]
+],
+"uses": [
+"Calm",
+"Soft",
+"Tall",
+"Rod",
+"On",
+"LG",
+"Shine",
+"Ray",
+"BabyAsleep",
+"ToyDuck",
+"Say",
+"Plate",
+"Close"
 ]
 },
 "t_hunt": {
@@ -14698,6 +17739,21 @@
 "r3",
 8
 ]
+],
+"uses": [
+"Tall",
+"Calm",
+"ToyDuck",
+"Shine",
+"Rod",
+"LabGlass",
+"Mark",
+"Molecule",
+"LabBot",
+"Plate",
+"Say",
+"Leg",
+"Close"
 ]
 },
 "t_lock": {
@@ -14720,6 +17776,22 @@
 "r3",
 24
 ]
+],
+"uses": [
+"GlossBalls",
+"Slot",
+"ToyPill",
+"Soft",
+"ToyGirl",
+"Shine",
+"Mist",
+"Say",
+"Tall",
+"TGround",
+"TNook",
+"Folds",
+"Drift",
+"Balloons"
 ]
 },
 "t_exam": {
@@ -14738,6 +17810,21 @@
 "r9",
 3
 ]
+],
+"uses": [
+"Shine",
+"Soft",
+"LampEye",
+"Tall",
+"Ground",
+"Tunnel",
+"Toon",
+"Sleeve",
+"DocMitt",
+"DocFace",
+"Close",
+"Plate",
+"Say"
 ]
 },
 "t_rust": {
@@ -14752,6 +17839,21 @@
 "r5",
 22
 ]
+],
+"uses": [
+"Tall",
+"Ground",
+"AtticJunk",
+"Pool",
+"Shine",
+"Ray",
+"Ivy",
+"Guitar",
+"WallPhoto",
+"Tube",
+"Crust",
+"Soft",
+"WheelRoll"
 ]
 },
 "t_week": {
@@ -14770,6 +17872,22 @@
 "r5",
 44
 ]
+],
+"uses": [
+"Soft",
+"Tall",
+"Ground",
+"TallDesk",
+"Pool",
+"Shine",
+"HolidayChair",
+"Pen",
+"Waves",
+"ClockMan",
+"ToyCup",
+"DeskScreen",
+"FlyPaper",
+"HumPhone"
 ]
 },
 "t_doors": {
@@ -14784,6 +17902,15 @@
 "r6",
 11
 ]
+],
+"uses": [
+"Run",
+"Shine",
+"FaceMedal",
+"Tall",
+"LG",
+"Pool",
+"Close"
 ]
 },
 "t_turn": {
@@ -14798,6 +17925,17 @@
 "r7",
 4
 ]
+],
+"uses": [
+"Run",
+"Tall",
+"LG",
+"Pool",
+"Shine",
+"NightPlant",
+"ToyBird",
+"SitBird@tall7",
+"Close"
 ]
 },
 "t_town": {
@@ -14816,6 +17954,22 @@
 "r5",
 78
 ]
+],
+"uses": [
+"Soft",
+"LG",
+"Plant8",
+"Lamp8",
+"Tall",
+"TownT",
+"Ship",
+"WingBird",
+"Balcony8",
+"Shine",
+"Cake",
+"BotArm",
+"Dawn",
+"Dog8"
 ]
 },
 "t_paint": {
@@ -14834,6 +17988,22 @@
 "r5",
 30
 ]
+],
+"uses": [
+"Tall",
+"Flop",
+"LG",
+"Cloud8",
+"Dawn",
+"Shine",
+"Soft",
+"BadCat8",
+"BotArm",
+"PaintCat",
+"Lamp8",
+"BrushFist",
+"Brush8",
+"FoldSleeve"
 ]
 },
 "t_left": {
@@ -14848,6 +18018,22 @@
 "r5",
 20
 ]
+],
+"uses": [
+"ToyKnight",
+"Tall",
+"View",
+"TallHall",
+"Cone",
+"Under",
+"ToyBike",
+"Curtain",
+"SproutBed",
+"SeatStool",
+"ToyGuitar",
+"Slips",
+"ToyBall",
+"Spoon"
 ]
 },
 "ballkick": {
@@ -14862,6 +18048,13 @@
 "r8",
 15
 ]
+],
+"uses": [
+"Full",
+"Down",
+"GlowPool",
+"PoseOne",
+"BallP"
 ]
 },
 "swimsea": {
@@ -14876,6 +18069,11 @@
 "r8",
 18
 ]
+],
+"uses": [
+"Full",
+"Down",
+"PoseOne"
 ]
 },
 "boxring": {
@@ -14890,6 +18088,12 @@
 "r8",
 15
 ]
+],
+"uses": [
+"Full",
+"Down",
+"GlowPool",
+"PoseOne"
 ]
 },
 "hammersite": {
@@ -14904,6 +18108,13 @@
 "r8",
 15
 ]
+],
+"uses": [
+"Full",
+"Down",
+"GlowPool",
+"RimLit",
+"PoseOne"
 ]
 },
 "oldbench": {
@@ -14918,6 +18129,13 @@
 "r8",
 15
 ]
+],
+"uses": [
+"Full",
+"Down",
+"GlowPool",
+"RimLit",
+"PoseOne"
 ]
 },
 "dancefloor": {
@@ -14932,6 +18150,11 @@
 "r8",
 7
 ]
+],
+"uses": [
+"Full",
+"Down",
+"PoseOne"
 ]
 },
 "xraycables": {
@@ -14940,7 +18163,14 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"S10",
+"LG",
+"SideBrain",
+"En",
+"SubA"
+]
 },
 "brainnight": {
 "file": "water.tsx",
@@ -14954,6 +18184,13 @@
 "r10",
 8
 ]
+],
+"uses": [
+"S10",
+"SideBrain",
+"Lump",
+"Tag@water",
+"SubA"
 ]
 },
 "netflood": {
@@ -14972,6 +18209,11 @@
 "r10",
 11
 ]
+],
+"uses": [
+"S10",
+"Lump",
+"SubA"
 ]
 },
 "halfturns": {
@@ -14985,7 +18227,17 @@
 [
 "r10",
 13
+],
+[
+"r10",
+17
 ]
+],
+"uses": [
+"S10",
+"HalfBrain",
+"Spark",
+"SubA"
 ]
 },
 "bodycave": {
@@ -14994,7 +18246,10 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"S9"
+]
 },
 "kidney": {
 "file": "imagined.tsx",
@@ -15002,7 +18257,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "skyrush": {
 "file": "imagined.tsx",
@@ -15010,7 +18266,11 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"S9",
+"LG"
+]
 },
 "jetengine": {
 "file": "imagined.tsx",
@@ -15018,7 +18278,11 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"LG",
+"Half"
+]
 },
 "seabed": {
 "file": "imagined.tsx",
@@ -15026,7 +18290,11 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"S9",
+"LG"
+]
 },
 "octopus": {
 "file": "imagined.tsx",
@@ -15034,7 +18302,10 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Arm"
+]
 },
 "priceweight": {
 "file": "staged.tsx",
@@ -15042,7 +18313,21 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG",
+"On",
+"Clutter",
+"Box3",
+"Beam",
+"Drop",
+"Pool",
+"Lit",
+"Dust",
+"Actor",
+"Grade"
+]
 },
 "fearshadow": {
 "file": "imagined.tsx",
@@ -15050,7 +18335,11 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"S9",
+"LG"
+]
 },
 "globetap": {
 "file": "water.tsx",
@@ -15058,7 +18347,12 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"S10",
+"Earth",
+"En"
+]
 },
 "lakerain": {
 "file": "water.tsx",
@@ -15066,7 +18360,15 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"S10",
+"LG",
+"Sun",
+"Bush",
+"Earth",
+"Mood"
+]
 },
 "pipestank": {
 "file": "water.tsx",
@@ -15080,6 +18382,13 @@
 "r11",
 5
 ]
+],
+"uses": [
+"S10",
+"LG",
+"Pipe",
+"Mood",
+"En"
 ]
 },
 "aquifersink": {
@@ -15088,7 +18397,13 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"S10",
+"LG",
+"Bush",
+"Tag@water"
+]
 },
 "blastsky": {
 "file": "water.tsx",
@@ -15106,6 +18421,14 @@
 "r11",
 13
 ]
+],
+"uses": [
+"S10",
+"LG",
+"Bush",
+"Sun",
+"Mood",
+"En"
 ]
 },
 "meterday": {
@@ -15114,7 +18437,15 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"S10",
+"LG",
+"Sun",
+"Bush",
+"En",
+"Tag@water"
+]
 },
 "ringplaces": {
 "file": "water.tsx",
@@ -15122,7 +18453,13 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"S10",
+"LG",
+"En",
+"Tag@water"
+]
 },
 "globefill": {
 "file": "water.tsx",
@@ -15136,6 +18473,11 @@
 "r11",
 16
 ]
+],
+"uses": [
+"S10",
+"Earth",
+"Tag@water"
 ]
 },
 "blast": {
@@ -15144,7 +18486,12 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG",
+"Puff"
+]
 },
 "lavafount": {
 "file": "nature.tsx",
@@ -15152,7 +18499,11 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG"
+]
 },
 "geyser": {
 "file": "nature.tsx",
@@ -15174,6 +18525,16 @@
 "r5",
 80
 ]
+],
+"uses": [
+"Full",
+"LG",
+"Strips",
+"Bank",
+"WideTree",
+"Plume",
+"Discs",
+"Leaves"
 ]
 },
 "liftoff": {
@@ -15182,7 +18543,12 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG",
+"Puff"
+]
 },
 "meadow": {
 "file": "nature.tsx",
@@ -15190,7 +18556,12 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG",
+"Puff"
+]
 },
 "flier": {
 "file": "nature.tsx",
@@ -15198,7 +18569,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "school": {
 "file": "nature.tsx",
@@ -15206,7 +18578,10 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full"
+]
 },
 "jelly": {
 "file": "nature.tsx",
@@ -15214,7 +18589,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "sunstorm": {
 "file": "nature.tsx",
@@ -15222,7 +18598,10 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full"
+]
 },
 "twinholes": {
 "file": "nature.tsx",
@@ -15240,6 +18619,11 @@
 "r7",
 60
 ]
+],
+"uses": [
+"Full",
+"Night",
+"Whirl"
 ]
 },
 "pulsar": {
@@ -15258,6 +18642,14 @@
 "r7",
 16
 ]
+],
+"uses": [
+"Full",
+"Night",
+"Rings",
+"Threads",
+"RayBeam",
+"BandBall"
 ]
 },
 "cupflame": {
@@ -15276,6 +18668,10 @@
 "r7",
 59
 ]
+],
+"uses": [
+"Full",
+"Hatch"
 ]
 },
 "heapblast": {
@@ -15290,6 +18686,11 @@
 "r11",
 11
 ]
+],
+"uses": [
+"Full",
+"LG",
+"Heap"
 ]
 },
 "suction": {
@@ -15308,7 +18709,8 @@
 "r4",
 32
 ]
-]
+],
+"uses": []
 },
 "shield": {
 "file": "story.tsx",
@@ -15316,7 +18718,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "parcel": {
 "file": "story.tsx",
@@ -15324,7 +18727,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "bubble": {
 "file": "story.tsx",
@@ -15332,7 +18736,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "worldmap": {
 "file": "story.tsx",
@@ -15340,7 +18745,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "skull": {
 "file": "basic.tsx",
@@ -15348,7 +18754,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "timeline": {
 "file": "story.tsx",
@@ -15356,7 +18763,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "faceeffort": {
 "file": "faces.tsx",
@@ -15370,6 +18778,19 @@
 "r5",
 19
 ]
+],
+"uses": [
+"Full",
+"UG",
+"RG",
+"All",
+"Tap",
+"Lit",
+"Flood",
+"FaceBig",
+"Fold@faces",
+"NoseBig",
+"PawTweezer"
 ]
 },
 "facefear": {
@@ -15384,6 +18805,17 @@
 "r5",
 63
 ]
+],
+"uses": [
+"Full",
+"UG",
+"All",
+"Flood",
+"FaceBig",
+"Tap",
+"Fold@faces",
+"Lit",
+"PawBlanket"
 ]
 },
 "facedoubt": {
@@ -15398,6 +18830,17 @@
 "r8",
 20
 ]
+],
+"uses": [
+"Full",
+"UG",
+"All",
+"RG",
+"FaceBig",
+"Lit",
+"Fold@faces",
+"NoseBig",
+"PawMushroom"
 ]
 },
 "facesorrow": {
@@ -15412,6 +18855,17 @@
 "r9",
 18
 ]
+],
+"uses": [
+"Full",
+"UG",
+"All",
+"Flood",
+"FaceBig",
+"NoseBig",
+"Fold@faces",
+"Tap",
+"PawCheek"
 ]
 },
 "facewonder": {
@@ -15426,6 +18880,17 @@
 "r5",
 33
 ]
+],
+"uses": [
+"Full",
+"RG",
+"All",
+"Lit",
+"Flood",
+"FaceBig",
+"Fold@faces",
+"PawCradle",
+"Tap"
 ]
 },
 "faceanger": {
@@ -15440,6 +18905,17 @@
 "r7",
 71
 ]
+],
+"uses": [
+"Full",
+"UG",
+"All",
+"RG",
+"FaceBig",
+"Fold@faces",
+"NoseBig",
+"PawFist",
+"Tap"
 ]
 },
 "facebliss": {
@@ -15454,6 +18930,16 @@
 "r8",
 20
 ]
+],
+"uses": [
+"Full",
+"UG",
+"All",
+"RG",
+"Tap",
+"FaceBig",
+"Fold@faces",
+"PawCup"
 ]
 },
 "facepain": {
@@ -15468,6 +18954,16 @@
 "r7",
 43
 ]
+],
+"uses": [
+"Full",
+"UG",
+"All",
+"RG",
+"FaceBig",
+"Fold@faces",
+"Tap",
+"PawPinched"
 ]
 },
 "golddish": {
@@ -15482,6 +18978,12 @@
 "r5",
 49
 ]
+],
+"uses": [
+"Full",
+"Down",
+"RimLit",
+"GoldDish"
 ]
 },
 "spacehouse": {
@@ -15496,6 +18998,13 @@
 "r5",
 49
 ]
+],
+"uses": [
+"Full",
+"Night",
+"GlowPool",
+"RimLit",
+"SpaceHouse"
 ]
 },
 "breadnear": {
@@ -15510,6 +19019,12 @@
 "r10",
 21
 ]
+],
+"uses": [
+"Full",
+"Back",
+"GlowPool",
+"StackBread"
 ]
 },
 "rodwater": {
@@ -15524,6 +19039,12 @@
 "r3",
 35
 ]
+],
+"uses": [
+"Full",
+"Back",
+"RimLit",
+"GreenRod"
 ]
 },
 "sidestep": {
@@ -15538,6 +19059,13 @@
 "r8",
 15
 ]
+],
+"uses": [
+"Full",
+"Down",
+"GlowPool",
+"RimLit",
+"SideWalker"
 ]
 },
 "grave": {
@@ -15546,7 +19074,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "city": {
 "file": "basic.tsx",
@@ -15554,7 +19083,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "ward": {
 "file": "anatomy.tsx",
@@ -15562,7 +19092,10 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Ward"
+]
 },
 "hills": {
 "file": "anatomy.tsx",
@@ -15570,7 +19103,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "cell": {
 "file": "cells.tsx",
@@ -15578,7 +19112,10 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Glow"
+]
 },
 "dna": {
 "file": "basic.tsx",
@@ -15586,7 +19123,10 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Ball"
+]
 },
 "leaves": {
 "file": "basic.tsx",
@@ -15594,7 +19134,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "pill": {
 "file": "basic.tsx",
@@ -15602,7 +19143,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "killer": {
 "file": "cells.tsx",
@@ -15610,7 +19152,10 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Walker"
+]
 },
 "cavity": {
 "file": "cells.tsx",
@@ -15618,7 +19163,10 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Glow"
+]
 },
 "c_stool": {
 "file": "century1.tsx",
@@ -15626,7 +19174,15 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"Push",
+"Workshop",
+"LoneStool",
+"MachArm",
+"Say"
+]
 },
 "c_year": {
 "file": "century1.tsx",
@@ -15634,7 +19190,17 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Say",
+"Full",
+"LG",
+"Push",
+"CogWheel",
+"Halo",
+"FigureDrum",
+"SunCoin"
+]
 },
 "c_coin": {
 "file": "century1.tsx",
@@ -15642,7 +19208,15 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG",
+"Halo",
+"SkyCloud",
+"SunCoin",
+"Say"
+]
 },
 "c_crib": {
 "file": "century1.tsx",
@@ -15650,7 +19224,16 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG",
+"On",
+"Halo",
+"SleepBaby",
+"LittleFist",
+"Say"
+]
 },
 "c_hunt": {
 "file": "century2.tsx",
@@ -15658,7 +19241,14 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"BabyLeg",
+"Mole",
+"Mark",
+"Say"
+]
 },
 "c_fold": {
 "file": "century2.tsx",
@@ -15666,7 +19256,15 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Pill",
+"Full",
+"Leaf",
+"Halo",
+"ScanArm",
+"Say"
+]
 },
 "c_scope": {
 "file": "century2.tsx",
@@ -15674,7 +19272,12 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Polyp",
+"Full",
+"Say"
+]
 },
 "c_rust": {
 "file": "century3.tsx",
@@ -15682,7 +19285,16 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"Push",
+"Down",
+"GlowPool",
+"Bar",
+"WebSpider",
+"ChessMan"
+]
 },
 "c_week": {
 "file": "century3.tsx",
@@ -15690,7 +19302,17 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"Push",
+"DeckChair",
+"Desk",
+"Cut",
+"Mug",
+"GlowPool",
+"Say"
+]
 },
 "c_doors": {
 "file": "century3.tsx",
@@ -15698,7 +19320,15 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"GlowPool",
+"Full",
+"Push",
+"Cut",
+"LG",
+"Say"
+]
 },
 "c_turn": {
 "file": "century3.tsx",
@@ -15706,7 +19336,18 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"Push",
+"Down",
+"GlowPool",
+"LG",
+"Cut",
+"WingBird",
+"RimLit",
+"Say"
+]
 },
 "c_paint": {
 "file": "century4.tsx",
@@ -15714,7 +19355,16 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"UG",
+"RealCat",
+"LimbOne",
+"OldHead",
+"BrushHand",
+"Brush"
+]
 },
 "c_town": {
 "file": "century4.tsx",
@@ -15722,7 +19372,16 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"TownView",
+"WingBird",
+"RG",
+"UG",
+"HealDog",
+"LimbOne"
+]
 },
 "c_left": {
 "file": "century4.tsx",
@@ -15730,7 +19389,16 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"Workshop",
+"RedBike",
+"LoneStool",
+"Brush",
+"MachArm",
+"Say"
+]
 },
 "c_lock": {
 "file": "century5.tsx",
@@ -15738,7 +19406,19 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Slot",
+"Pill",
+"Halo",
+"Leaf",
+"Say",
+"Full",
+"Other",
+"Tiny",
+"ScanArm",
+"Plate"
+]
 },
 "c_exam": {
 "file": "century6.tsx",
@@ -15746,7 +19426,16 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"Halo",
+"Tunnel",
+"Shoe",
+"Limb",
+"Plate",
+"Say"
+]
 },
 "figcrowd": {
 "file": "figure.tsx",
@@ -15754,7 +19443,21 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Strips",
+"Form",
+"Eye",
+"Hand",
+"Skin",
+"Figure",
+"Arm",
+"Leg",
+"Head",
+"Ground@figure",
+"Full",
+"LG"
+]
 },
 "figsofa": {
 "file": "figure.tsx",
@@ -15762,7 +19465,13 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG",
+"Figure",
+"Form"
+]
 },
 "figjar": {
 "file": "figure.tsx",
@@ -15770,7 +19479,12 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"Form",
+"Figure"
+]
 },
 "figdust": {
 "file": "figure.tsx",
@@ -15778,7 +19492,13 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG",
+"Figure",
+"Halo"
+]
 },
 "figcar": {
 "file": "figure.tsx",
@@ -15786,7 +19506,13 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG",
+"Form",
+"Figure"
+]
 },
 "figglow": {
 "file": "figure.tsx",
@@ -15794,7 +19520,14 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG",
+"Halo",
+"Form",
+"Figure"
+]
 },
 "figtaste": {
 "file": "figure.tsx",
@@ -15802,7 +19535,12 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"Figure",
+"Form"
+]
 },
 "figmap": {
 "file": "figure.tsx",
@@ -15810,7 +19548,12 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"Halo",
+"Figure"
+]
 },
 "figcliff": {
 "file": "figure.tsx",
@@ -15818,7 +19561,12 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG",
+"Figure"
+]
 },
 "duo": {
 "file": "future.tsx",
@@ -15826,7 +19574,13 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"Actor",
+"Lit",
+"Mind"
+]
 },
 "askline": {
 "file": "future.tsx",
@@ -15834,7 +19588,11 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"Say"
+]
 },
 "gaits": {
 "file": "gait.tsx",
@@ -15842,7 +19600,13 @@
 "words": "measured walks and runs by name, legs and arms over time",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"GroundSlab",
+"GaitShape",
+"GaitSticks"
+]
 },
 "actors": {
 "file": "hand.tsx",
@@ -15850,7 +19614,12 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Lit@hand",
+"Face",
+"Actor"
+]
 },
 "mvwalk": {
 "file": "moved.tsx",
@@ -15858,7 +19627,15 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG",
+"Halo",
+"CityRow",
+"WideTree",
+"StreetLamp"
+]
 },
 "mvrun": {
 "file": "moved.tsx",
@@ -15866,7 +19643,16 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG",
+"Halo",
+"Strips",
+"BandSea",
+"Ground",
+"Figure"
+]
 },
 "mvstairs": {
 "file": "moved.tsx",
@@ -15874,7 +19660,14 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"PaveWall",
+"RayBeam",
+"Halo",
+"Figure"
+]
 },
 "mvladder": {
 "file": "moved.tsx",
@@ -15882,7 +19675,14 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG",
+"Bank",
+"WideTree",
+"Figure"
+]
 },
 "mvlift": {
 "file": "moved.tsx",
@@ -15890,7 +19690,15 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG",
+"Block",
+"FruitCrate",
+"Ground",
+"Figure"
+]
 },
 "mvpush": {
 "file": "moved.tsx",
@@ -15898,7 +19706,15 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG",
+"Halo",
+"Mesa",
+"Ground",
+"Figure"
+]
 },
 "mvthink": {
 "file": "moved.tsx",
@@ -15906,7 +19722,13 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"Halo",
+"PaperPile",
+"Figure"
+]
 },
 "mvscare": {
 "file": "moved.tsx",
@@ -15914,7 +19736,12 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"Halo",
+"SwampArm"
+]
 },
 "shape": {
 "file": "night1.tsx",
@@ -15922,7 +19749,23 @@
 "words": "soft closed outline from points",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Say",
+"Full",
+"ScrewStool",
+"FeltSlips",
+"BigArm",
+"Shine",
+"Lamp",
+"Sign",
+"Under",
+"LoveBike",
+"LoveSprout",
+"LoveGuitar",
+"LoveStool",
+"LoveSlips"
+]
 },
 "elder": {
 "file": "people.tsx",
@@ -15930,7 +19773,10 @@
 "words": "old person, grey hair, stick",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Head"
+]
 },
 "family": {
 "file": "people.tsx",
@@ -15938,7 +19784,10 @@
 "words": "family group, parents and child",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Head"
+]
 },
 "kid": {
 "file": "people.tsx",
@@ -15946,7 +19795,10 @@
 "words": "child",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Head"
+]
 },
 "back": {
 "file": "people.tsx",
@@ -15954,7 +19806,14 @@
 "words": "person from behind",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": [
+"Full",
+"LG",
+"Drop",
+"Limb",
+"Scope"
+]
 },
 "calendar": {
 "file": "story.tsx",
@@ -15962,7 +19821,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "capsid": {
 "file": "story.tsx",
@@ -15970,7 +19830,8 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"kind": true
+"kind": true,
+"uses": []
 },
 "Head": {
 "file": "anatomy.tsx",
@@ -17985,28 +21846,8 @@
 "props": "p,x,z,y=0,w=60,d=40,dx=0,dz=0,c='#10053c',o=.45",
 "from": [
 [
-"r9",
-2
-],
-[
-"r9",
-3
-],
-[
-"r9",
-5
-],
-[
-"r9",
-6
-],
-[
-"r9",
-8
-],
-[
-"r9",
-9
+"r5",
+21
 ]
 ]
 },
@@ -18714,11 +22555,11 @@
 },
 "Folds": {
 "file": "tall4.tsx",
-"what": "",
+"what": "shadows of ridges in the ground, seen through fog: two fans of sickles, each one thick in the middle and pointed at both ends",
 "words": "folds of tissue, villi, blurred near",
 "mark": "new",
 "fault": "",
-"props": "id,t",
+"props": "c='#0c3c2c',o=.32,b=6",
 "from": [
 [
 "r9",
@@ -18931,6 +22772,10 @@
 [
 "r10",
 13
+],
+[
+"r10",
+17
 ]
 ]
 },
@@ -19254,6 +23099,18 @@
 "r6",
 147
 ]
+],
+"uses": [
+"Leaf@learn3",
+"Wire",
+"Full",
+"G2",
+"RG",
+"Rise",
+"Puddle",
+"Pump",
+"Puff@learn3",
+"Pill@learn3"
 ]
 },
 "eyewindow": {
@@ -19268,6 +23125,13 @@
 "r6",
 154
 ]
+],
+"uses": [
+"Full",
+"RG",
+"MiteDefs",
+"Mite@learn3",
+"Rise"
 ]
 },
 "ballrows": {
@@ -19282,6 +23146,15 @@
 "r6",
 155
 ]
+],
+"uses": [
+"Full",
+"RG",
+"MiteDefs",
+"Mass",
+"Mite@learn3",
+"Rise",
+"Say"
 ]
 },
 "redwire": {
@@ -19296,6 +23169,16 @@
 "r6",
 156
 ]
+],
+"uses": [
+"Full",
+"RG",
+"Rise",
+"Wire",
+"Well",
+"Pump",
+"Puff@learn3",
+"Pill@learn3"
 ]
 },
 "ballpaid": {
@@ -19310,6 +23193,15 @@
 "r6",
 159
 ]
+],
+"uses": [
+"Full",
+"RG",
+"MiteDefs",
+"Rise",
+"PayLamp",
+"Mass",
+"Mite@learn3"
 ]
 },
 "wallout": {
@@ -19324,6 +23216,18 @@
 "r6",
 161
 ]
+],
+"uses": [
+"Full",
+"RG",
+"HaloDef",
+"G2",
+"MiteDefs",
+"Mite@learn3",
+"Bloom",
+"Say",
+"Puff@learn3",
+"Pill@learn3"
 ]
 },
 "beamlap": {
@@ -19338,6 +23242,13 @@
 "r6",
 165
 ]
+],
+"uses": [
+"Full",
+"RG",
+"G2",
+"Rise",
+"FrontLaptop"
 ]
 },
 "gateloss": {
@@ -19352,6 +23263,14 @@
 "r6",
 168
 ]
+],
+"uses": [
+"Full",
+"RG",
+"G2",
+"MiteDefs",
+"Fold",
+"Mite@learn3"
 ]
 },
 "wellmaze": {
@@ -19366,6 +23285,17 @@
 "r6",
 170
 ]
+],
+"uses": [
+"Full",
+"RG",
+"Bits",
+"MazeLines",
+"Hut",
+"GR",
+"Shine",
+"WellSix",
+"Ty"
 ]
 },
 "newsrun": {
@@ -19380,6 +23310,16 @@
 "r6",
 172
 ]
+],
+"uses": [
+"NewsWin",
+"Ty",
+"Full",
+"GR",
+"Bits",
+"Toon",
+"Pumpkin",
+"WordPlate"
 ]
 },
 "tileburn": {
@@ -19398,6 +23338,12 @@
 "r6",
 181
 ]
+],
+"uses": [
+"Full",
+"PlateYard",
+"Iris",
+"PageYard"
 ]
 },
 "pageinfect": {
@@ -19412,6 +23358,12 @@
 "r6",
 180
 ]
+],
+"uses": [
+"Full",
+"PlateYard",
+"Iris",
+"PageYard"
 ]
 },
 "smallwatch": {
@@ -19426,6 +23378,15 @@
 "r6",
 182
 ]
+],
+"uses": [
+"Full",
+"RG",
+"GR",
+"Bits",
+"FoxSit",
+"Ty",
+"Germ4"
 ]
 },
 "tilespread": {
@@ -19440,6 +23401,11 @@
 "r6",
 183
 ]
+],
+"uses": [
+"Full",
+"PlateYard",
+"Shout"
 ]
 },
 "hallrun": {
@@ -19454,6 +23420,15 @@
 "r6",
 184
 ]
+],
+"uses": [
+"Full",
+"RG",
+"GR",
+"Ty",
+"CookCheer",
+"BackHead",
+"Pointer4"
 ]
 },
 "doorsdark": {
@@ -19468,6 +23443,13 @@
 "r6",
 192
 ]
+],
+"uses": [
+"Full",
+"GR",
+"Boiler",
+"RG",
+"GlassDoor"
 ]
 },
 "tiltjump": {
@@ -19482,6 +23464,12 @@
 "r7",
 4
 ]
+],
+"uses": [
+"Astro",
+"Full",
+"LG",
+"Soft"
 ]
 },
 "globewhirl": {
@@ -19496,6 +23484,11 @@
 "r7",
 6
 ]
+],
+"uses": [
+"Full",
+"GlobeView",
+"Rush"
 ]
 },
 "pairdive": {
@@ -19510,6 +23503,13 @@
 "r7",
 8
 ]
+],
+"uses": [
+"Full",
+"Marble",
+"Astro",
+"Band",
+"Depth"
 ]
 },
 "windhalf": {
@@ -19524,6 +23524,12 @@
 "r7",
 9
 ]
+],
+"uses": [
+"Band",
+"Full",
+"LG",
+"Astro"
 ]
 },
 "hazefall": {
@@ -19538,6 +23544,12 @@
 "r7",
 10
 ]
+],
+"uses": [
+"Band",
+"Full",
+"Astro",
+"Depth"
 ]
 },
 "firetails": {
@@ -19552,6 +23564,12 @@
 "r7",
 13
 ]
+],
+"uses": [
+"Full",
+"LG",
+"Band",
+"Astro"
 ]
 },
 "frostview": {
@@ -19566,6 +23584,14 @@
 "r7",
 17
 ]
+],
+"uses": [
+"FrostFern",
+"Soft",
+"Mitt",
+"Full",
+"GlobeView",
+"Say"
 ]
 },
 "cloudwindow": {
@@ -19580,6 +23606,11 @@
 "r7",
 18
 ]
+],
+"uses": [
+"Full",
+"TowerLand",
+"Spark"
 ]
 },
 "sweptaway": {
@@ -19594,6 +23625,12 @@
 "r7",
 22
 ]
+],
+"uses": [
+"Full",
+"LG",
+"HeapTree",
+"CapHouse"
 ]
 },
 "layerdive": {
@@ -19608,6 +23645,15 @@
 "r7",
 23
 ]
+],
+"uses": [
+"Shelf",
+"Full",
+"LG",
+"TowerLand",
+"Mass@learn6",
+"Astro",
+"Spark"
 ]
 },
 "coldshield": {
@@ -19622,6 +23668,12 @@
 "r7",
 24
 ]
+],
+"uses": [
+"Full",
+"LG",
+"Streaks",
+"Astro"
 ]
 },
 "glassbolt": {
@@ -19636,6 +23688,14 @@
 "r7",
 36
 ]
+],
+"uses": [
+"Full",
+"All",
+"Rad",
+"Halo@learn7",
+"BigHelmet",
+"Zap"
 ]
 },
 "creepbolt": {
@@ -19650,6 +23710,15 @@
 "r7",
 38
 ]
+],
+"uses": [
+"Full",
+"All",
+"Halo@learn7",
+"Rad",
+"Zap",
+"Hook",
+"CornerFacts"
 ]
 },
 "fallbolt": {
@@ -19664,6 +23733,14 @@
 "r7",
 39
 ]
+],
+"uses": [
+"Full",
+"All",
+"Halo@learn7",
+"Hook",
+"Zap",
+"Balloon"
 ]
 },
 "ringhalves": {
@@ -19678,6 +23755,13 @@
 "r7",
 44
 ]
+],
+"uses": [
+"Full",
+"All",
+"Halo@learn7",
+"Fork",
+"Say"
 ]
 },
 "listenhorn": {
@@ -19692,6 +23776,15 @@
 "r7",
 46
 ]
+],
+"uses": [
+"Full",
+"All",
+"Curtains",
+"Fork",
+"Halo@learn7",
+"Soft",
+"Telly"
 ]
 },
 "wavebolt": {
@@ -19706,6 +23799,15 @@
 "r7",
 47
 ]
+],
+"uses": [
+"Full",
+"All",
+"Halo@learn7",
+"Zap",
+"Fork",
+"Hook",
+"Band@learn7"
 ]
 },
 "longfall": {
@@ -19719,7 +23821,19 @@
 [
 "r7",
 55
+],
+[
+"r7",
+95
 ]
+],
+"uses": [
+"Full",
+"All",
+"HeatMap",
+"Diver",
+"Telly",
+"CornerFacts"
 ]
 },
 "firedrops": {
@@ -19734,6 +23848,13 @@
 "r7",
 56
 ]
+],
+"uses": [
+"Full",
+"Diver",
+"Halo@learn7",
+"Telly",
+"All"
 ]
 },
 "scanfan": {
@@ -19748,6 +23869,13 @@
 "r7",
 64
 ]
+],
+"uses": [
+"Full",
+"YellowDeep",
+"BigHelmet",
+"Telly",
+"Say"
 ]
 },
 "splitballs": {
@@ -19762,6 +23890,14 @@
 "r7",
 66
 ]
+],
+"uses": [
+"Full",
+"YellowDeep",
+"BigHelmet",
+"Telly",
+"InScreen",
+"BallScreen"
 ]
 },
 "firedrop": {
@@ -19776,6 +23912,15 @@
 "r7",
 70
 ]
+],
+"uses": [
+"Full",
+"All",
+"Halo@learn7",
+"Diver",
+"Telly",
+"Rad",
+"CornerFacts"
 ]
 },
 "lightface": {
@@ -19790,6 +23935,14 @@
 "r7",
 71
 ]
+],
+"uses": [
+"Full",
+"All",
+"Soft",
+"Rad",
+"DiverFace",
+"Halo@learn7"
 ]
 },
 "pastelstrips": {
@@ -19804,6 +23957,13 @@
 "r7",
 74
 ]
+],
+"uses": [
+"Full",
+"All",
+"Telly",
+"Diver",
+"Say"
 ]
 },
 "ringnames": {
@@ -19818,6 +23978,14 @@
 "r7",
 76
 ]
+],
+"uses": [
+"Full",
+"All",
+"Halo@learn7",
+"EarthRings",
+"NameLine",
+"Band@learn7"
 ]
 },
 "groundburst": {
@@ -19832,6 +24000,16 @@
 "r7",
 77
 ]
+],
+"uses": [
+"Full",
+"All",
+"Halo@learn7",
+"Soft",
+"BigHelmet",
+"Telly",
+"Shard",
+"CutStone"
 ]
 },
 "meltmap": {
@@ -19846,6 +24024,15 @@
 "r7",
 91
 ]
+],
+"uses": [
+"Full",
+"All",
+"Halo@learn7",
+"EarthRings",
+"Soft",
+"Say",
+"Band@learn7"
 ]
 },
 "twocards": {
@@ -19860,6 +24047,15 @@
 "r7",
 93
 ]
+],
+"uses": [
+"Full",
+"All",
+"CutFrame",
+"Say",
+"PadLock",
+"Halo@learn7",
+"Soft"
 ]
 },
 "colourway": {
@@ -19874,6 +24070,11 @@
 "r7",
 111
 ]
+],
+"uses": [
+"Astro",
+"Full",
+"FlakeSea"
 ]
 },
 "seareturn": {
@@ -19888,6 +24089,10 @@
 "r7",
 112
 ]
+],
+"uses": [
+"Full",
+"FlakeSea"
 ]
 },
 "crescentend": {
@@ -19902,6 +24107,11 @@
 "r7",
 114
 ]
+],
+"uses": [
+"Full",
+"BandBall",
+"RoundCraft"
 ]
 },
 "splitopen": {
@@ -19916,6 +24126,12 @@
 "r10",
 0
 ]
+],
+"uses": [
+"Tall",
+"SplitColour",
+"Sleepless",
+"RimTitle"
 ]
 },
 "trunkcut": {
@@ -19930,6 +24146,13 @@
 "r10",
 12
 ]
+],
+"uses": [
+"Halo",
+"Crown",
+"TrunkCut",
+"Say",
+"Tall"
 ]
 },
 "halfbear": {
@@ -19944,6 +24167,13 @@
 "r10",
 18
 ]
+],
+"uses": [
+"Tall",
+"Halo",
+"Sleepless",
+"Down",
+"BearFront"
 ]
 },
 "sinkopen": {
@@ -19958,6 +24188,14 @@
 "r8",
 0
 ]
+],
+"uses": [
+"Tall",
+"Down",
+"CurlGirl",
+"Cut",
+"Star4",
+"RimTitle"
 ]
 },
 "starwake": {
@@ -19972,6 +24210,12 @@
 "r8",
 5
 ]
+],
+"uses": [
+"Tall",
+"Down",
+"StarCell",
+"Say"
 ]
 },
 "dreamdrop": {
@@ -19986,6 +24230,13 @@
 "r8",
 8
 ]
+],
+"uses": [
+"Tall",
+"Goo",
+"Star4",
+"Tumbler",
+"PixelWord"
 ]
 },
 "headcinema": {
@@ -20000,6 +24251,14 @@
 "r5",
 1
 ]
+],
+"uses": [
+"Full",
+"LG",
+"Soft",
+"Toon",
+"BrainSide",
+"DropChild"
 ]
 },
 "cardgrow": {
@@ -20022,6 +24281,10 @@
 "r5",
 6
 ]
+],
+"uses": [
+"Full",
+"PicCard"
 ]
 },
 "deskside": {
@@ -20036,6 +24299,15 @@
 "r5",
 16
 ]
+],
+"uses": [
+"Full",
+"Room",
+"Lamp",
+"WorkSheet",
+"FloorPens",
+"SideDrawer",
+"Close"
 ]
 },
 "deskface": {
@@ -20064,6 +24336,15 @@
 "r5",
 18
 ]
+],
+"uses": [
+"Full",
+"Room",
+"WorkSheet",
+"FloorPens",
+"SideDrawer",
+"Storm",
+"Leaf@learn1"
 ]
 },
 "deskhot": {
@@ -20078,6 +24359,14 @@
 "r5",
 19
 ]
+],
+"uses": [
+"Full",
+"Room",
+"Lamp",
+"Soft",
+"FrontDrawer",
+"PenFist"
 ]
 },
 "papercone": {
@@ -20092,6 +24381,13 @@
 "r5",
 20
 ]
+],
+"uses": [
+"Full",
+"Room",
+"WorkSheet",
+"SideDrawer",
+"Storm"
 ]
 },
 "coneloss": {
@@ -20106,6 +24402,16 @@
 "r5",
 22
 ]
+],
+"uses": [
+"Sail",
+"Full",
+"Duo",
+"Run",
+"Crumple",
+"Soft",
+"Palm",
+"Toon"
 ]
 },
 "badpaint": {
@@ -20120,6 +24426,11 @@
 "r5",
 29
 ]
+],
+"uses": [
+"Full",
+"SadPortrait",
+"Soft"
 ]
 },
 "floatgold": {
@@ -20134,6 +24445,14 @@
 "r5",
 40
 ]
+],
+"uses": [
+"Full",
+"Run",
+"Foot",
+"ArmSleeve",
+"Palm",
+"Toon"
 ]
 },
 "yearrun": {
@@ -20148,6 +24467,11 @@
 "r5",
 47
 ]
+],
+"uses": [
+"Full",
+"Burn",
+"SwapPlate"
 ]
 },
 "braidface": {
@@ -20162,6 +24486,12 @@
 "r5",
 62
 ]
+],
+"uses": [
+"Full",
+"Ground",
+"Say",
+"FaceBraid"
 ]
 },
 "darkbite": {
@@ -20180,6 +24510,12 @@
 "r5",
 67
 ]
+],
+"uses": [
+"Full",
+"NightBadger",
+"StarGem",
+"SpoonPaw"
 ]
 },
 "dustwork": {
@@ -20194,6 +24530,15 @@
 "r5",
 69
 ]
+],
+"uses": [
+"Full",
+"Run",
+"Plinth",
+"RoughBeast",
+"FineBeast",
+"Mole@learn2",
+"WorkCloud"
 ]
 },
 "noisebreak": {
@@ -20208,6 +24553,11 @@
 "r5",
 76
 ]
+],
+"uses": [
+"Full",
+"Run",
+"Pal"
 ]
 },
 "threewindows": {
@@ -20222,6 +24572,11 @@
 "r5",
 78
 ]
+],
+"uses": [
+"Full",
+"Window",
+"BlowFace"
 ]
 },
 "treewhip": {
@@ -20236,6 +24591,15 @@
 "r5",
 80
 ]
+],
+"uses": [
+"Full",
+"Run",
+"Two",
+"Eye2",
+"Toast",
+"Big",
+"Wreath"
 ]
 },
 "mapslide": {
@@ -20250,6 +24614,12 @@
 "r11",
 8
 ]
+],
+"uses": [
+"Tall",
+"Halo",
+"NightMap",
+"Say"
 ]
 },
 "mapneedles": {
@@ -20264,6 +24634,12 @@
 "r11",
 20
 ]
+],
+"uses": [
+"Tall",
+"Halo",
+"NightMap",
+"Say"
 ]
 },
 "hiveride": {
@@ -20278,6 +24654,15 @@
 "r9",
 7
 ]
+],
+"uses": [
+"Tall",
+"Down",
+"Bloom",
+"BeeHive",
+"Bee",
+"Say",
+"Pollen"
 ]
 },
 "Bush": {
@@ -20289,12 +24674,8 @@
 "props": "x,y,s=1,g,t",
 "from": [
 [
-"r11",
-12
-],
-[
-"r11",
-13
+"r2",
+2
 ]
 ]
 },
@@ -21514,6 +25895,10 @@
 ],
 [
 "r7",
+95
+],
+[
+"r7",
 70
 ]
 ]
@@ -21580,6 +25965,10 @@
 ],
 [
 "r7",
+95
+],
+[
+"r7",
 56
 ],
 [
@@ -21615,6 +26004,10 @@
 [
 "r7",
 55
+],
+[
+"r7",
+95
 ]
 ]
 },
@@ -21626,6 +26019,10 @@
 "fault": "",
 "props": "id,t,r,melt=0,show=[0,0,0,0],flakes=150,ring=1",
 "from": [
+[
+"r7",
+85
+],
 [
 "r7",
 76
@@ -22003,6 +26400,10 @@
 [
 "r10",
 13
+],
+[
+"r10",
+17
 ]
 ]
 },
@@ -22032,6 +26433,11 @@
 "r6",
 72
 ]
+],
+"uses": [
+"S9",
+"LG",
+"Row"
 ]
 },
 "towerrise": {
@@ -22046,6 +26452,20 @@
 "r6",
 196
 ]
+],
+"uses": [
+"Squares",
+"Soft",
+"LampLens",
+"LG",
+"KindMask",
+"Lim",
+"Mark",
+"Full",
+"Bg",
+"RG",
+"DepthTower",
+"SkyLamp"
 ]
 },
 "watchchain": {
@@ -22060,6 +26480,16 @@
 "r6",
 201
 ]
+],
+"uses": [
+"Full",
+"Bg",
+"RG",
+"Beam",
+"DishLamp",
+"Ring",
+"DrumLamp",
+"WatchBox"
 ]
 },
 "gatelens": {
@@ -22074,6 +26504,17 @@
 "r6",
 204
 ]
+],
+"uses": [
+"Bg",
+"RG",
+"Full",
+"Squares",
+"LG",
+"Beam",
+"Win",
+"DrumLamp",
+"WatchBox"
 ]
 },
 "friendmask": {
@@ -22088,6 +26529,16 @@
 "r6",
 206
 ]
+],
+"uses": [
+"Full",
+"Bg",
+"RG",
+"LG",
+"RedFloor",
+"Boiler@learn5",
+"TinyTwo",
+"Say"
 ]
 },
 "crownflash": {
@@ -22102,6 +26553,14 @@
 "r6",
 208
 ]
+],
+"uses": [
+"Full",
+"RG",
+"Bg",
+"Squares",
+"Soft",
+"LampLens"
 ]
 },
 "sevenred": {
@@ -22116,6 +26575,22 @@
 "r6",
 210
 ]
+],
+"uses": [
+"Coins",
+"JetPlane",
+"TalkCards",
+"Van",
+"Pill",
+"LightBulb",
+"Lock",
+"Full",
+"LG",
+"Bg",
+"RG",
+"Stain",
+"Squares",
+"Say"
 ]
 },
 "framegiant": {
@@ -22130,6 +26605,15 @@
 "r6",
 211
 ]
+],
+"uses": [
+"LG",
+"Squares",
+"BellGiant",
+"Full",
+"Bg",
+"RG",
+"Hedge"
 ]
 },
 "worryglobe": {
@@ -22144,6 +26628,16 @@
 "r6",
 217
 ]
+],
+"uses": [
+"Full",
+"Bg",
+"RG",
+"Toon",
+"Squares",
+"RedCrack",
+"LandBall",
+"HitBurst"
 ]
 },
 "torchfloor": {
@@ -22158,6 +26652,14 @@
 "r6",
 219
 ]
+],
+"uses": [
+"Full",
+"Bg",
+"RG",
+"SignPad",
+"Squares",
+"Hedge"
 ]
 },
 "wallfall": {
@@ -22172,6 +26674,11 @@
 "r6",
 222
 ]
+],
+"uses": [
+"Full",
+"Bg",
+"RG"
 ]
 },
 "ArmSleeve": {
@@ -22588,6 +27095,15 @@
 "r3",
 1
 ]
+],
+"uses": [
+"Full",
+"All",
+"Comb",
+"Mite",
+"BeeTop",
+"DoorPlate",
+"Speech"
 ]
 },
 "oldgame": {
@@ -22602,6 +27118,17 @@
 "r3",
 2
 ]
+],
+"uses": [
+"Full",
+"All",
+"Rad",
+"Bar",
+"PX",
+"Brush",
+"Tooth",
+"Paste",
+"Sweet"
 ]
 },
 "deeplight": {
@@ -22616,6 +27143,16 @@
 "r3",
 3
 ]
+],
+"uses": [
+"Full",
+"All",
+"Rad",
+"Glow",
+"SharkFront@learn10",
+"ClownFish",
+"Horn",
+"NightCrab"
 ]
 },
 "scopehunt": {
@@ -22630,6 +27167,10 @@
 "r3",
 7
 ]
+],
+"uses": [
+"Hunt",
+"WaterBear"
 ]
 },
 "octopick": {
@@ -22644,6 +27185,15 @@
 "r3",
 8
 ]
+],
+"uses": [
+"Full",
+"All",
+"Cap",
+"Marble",
+"Shell",
+"Octo",
+"ThinName"
 ]
 },
 "scopecrab": {
@@ -22658,6 +27208,11 @@
 "r3",
 11
 ]
+],
+"uses": [
+"Hunt",
+"NightCrab",
+"Full"
 ]
 },
 "beetlewake": {
@@ -22672,6 +27227,14 @@
 "r3",
 15
 ]
+],
+"uses": [
+"Full",
+"All",
+"MossWall",
+"NightBeetle",
+"Firefly",
+"DoorPlate"
 ]
 },
 "threeglow": {
@@ -22686,6 +27249,16 @@
 "r3",
 20
 ]
+],
+"uses": [
+"Full",
+"Rad",
+"All",
+"Glow",
+"GlowJelly",
+"Sparks",
+"GlowCap",
+"GlowFish"
 ]
 },
 "cavemouth": {
@@ -22700,6 +27273,13 @@
 "r3",
 22
 ]
+],
+"uses": [
+"Full",
+"Cave",
+"Glow",
+"Tiny",
+"Soft"
 ]
 },
 "flowerbolt": {
@@ -22714,6 +27294,18 @@
 "r3",
 25
 ]
+],
+"uses": [
+"Full",
+"All",
+"Rad",
+"Glow",
+"Tiny",
+"LoopFlower",
+"Muncher",
+"Speech",
+"BallHelix",
+"Sparks"
 ]
 },
 "cavehide": {
@@ -22728,6 +27320,14 @@
 "r3",
 27
 ]
+],
+"uses": [
+"Full",
+"Cave",
+"Tiny",
+"Glow",
+"NightCrab",
+"Speech"
 ]
 },
 "glassdots": {
@@ -22742,6 +27342,13 @@
 "r3",
 28
 ]
+],
+"uses": [
+"Full",
+"DeepBlue",
+"Glow",
+"GlassBody",
+"DoorPlate"
 ]
 },
 "onestage": {
@@ -22756,6 +27363,16 @@
 "r3",
 29
 ]
+],
+"uses": [
+"Full",
+"DeepBlue",
+"Fella",
+"DoorPlate",
+"Glow",
+"GlassBody",
+"Tag",
+"UpBar"
 ]
 },
 "curverace": {
@@ -22774,6 +27391,20 @@
 "r3",
 33
 ]
+],
+"uses": [
+"Full",
+"All",
+"Rad",
+"Bokeh",
+"Say",
+"Axis",
+"HeadLine",
+"Pill",
+"Glow",
+"FoxHead",
+"HareHead",
+"DoorPlate"
 ]
 },
 "glasspair": {
@@ -22792,6 +27423,14 @@
 "r3",
 38
 ]
+],
+"uses": [
+"Full",
+"DeepBlue",
+"Glow",
+"GlassBody",
+"FatArrow",
+"DoorPlate"
 ]
 },
 "fogbuds": {
@@ -22806,6 +27445,16 @@
 "r3",
 36
 ]
+],
+"uses": [
+"Full",
+"All",
+"DiscFog",
+"Glow",
+"YeastBean",
+"Rad",
+"Soft",
+"DoorPlate"
 ]
 },
 "paperstrings": {
@@ -22820,6 +27469,14 @@
 "r3",
 39
 ]
+],
+"uses": [
+"Full",
+"All",
+"Bokeh",
+"MaskFace",
+"GripHand",
+"PaperOne"
 ]
 },
 "outgrow": {
@@ -22834,6 +27491,15 @@
 "r3",
 40
 ]
+],
+"uses": [
+"Full",
+"Rad",
+"All",
+"Bokeh",
+"Say",
+"Glow",
+"DoorPlate"
 ]
 },
 "grabtitle": {
@@ -22848,6 +27514,14 @@
 "r3",
 43
 ]
+],
+"uses": [
+"Full",
+"Rad",
+"All",
+"Looker",
+"Grabber",
+"FallTitle"
 ]
 },
 "sneezehit": {
@@ -22862,6 +27536,20 @@
 "r2",
 14
 ]
+],
+"uses": [
+"Full",
+"Rad",
+"All",
+"Cam",
+"Pup",
+"Curls",
+"Big@learn9",
+"Halo",
+"Sparks",
+"At",
+"Say",
+"Plate@learn9"
 ]
 },
 "passdown": {
@@ -22874,8 +27562,20 @@
 "from": [
 [
 "r2",
+11
+],
+[
+"r2",
 16
 ]
+],
+"uses": [
+"All",
+"Full",
+"Pawn",
+"Halo",
+"Pup",
+"Sparks"
 ]
 },
 "halvescrowd": {
@@ -22890,6 +27590,15 @@
 "r2",
 18
 ]
+],
+"uses": [
+"Full",
+"CrowdPat",
+"All",
+"Halo",
+"OneLit",
+"Rad",
+"Plate@learn9"
 ]
 },
 "sevenlit": {
@@ -22904,6 +27613,15 @@
 "r2",
 20
 ]
+],
+"uses": [
+"Full",
+"CrowdPat",
+"All",
+"Rad",
+"Halo",
+"OneLit",
+"Plate@learn9"
 ]
 },
 "stripsrace": {
@@ -22918,6 +27636,20 @@
 "r2",
 24
 ]
+],
+"uses": [
+"Full",
+"All",
+"Pane",
+"Woods",
+"Fern",
+"Toon",
+"CorkGun",
+"Grip",
+"Jar",
+"Halo",
+"LongHand",
+"Jam"
 ]
 },
 "netbehind": {
@@ -22932,6 +27664,16 @@
 "r2",
 28
 ]
+],
+"uses": [
+"Full",
+"Rad",
+"All",
+"Halo",
+"Tent",
+"Kraken",
+"NetBody",
+"Plate@learn9"
 ]
 },
 "trailfloor": {
@@ -22946,6 +27688,17 @@
 "r2",
 29
 ]
+],
+"uses": [
+"Tot",
+"City",
+"Full",
+"All",
+"Cam",
+"Rad",
+"Halo",
+"Tent",
+"Kraken"
 ]
 },
 "bedeyes": {
@@ -22960,6 +27713,15 @@
 "r2",
 31
 ]
+],
+"uses": [
+"Full",
+"All",
+"Halo",
+"Soft",
+"Foot",
+"Tent",
+"OwnHand"
 ]
 },
 "lightpage": {
@@ -22974,6 +27736,16 @@
 "r2",
 35
 ]
+],
+"uses": [
+"Full",
+"All",
+"Pane",
+"Toon",
+"Soft",
+"Tot",
+"Ward",
+"Say"
 ]
 },
 "wardleft": {
@@ -22988,6 +27760,17 @@
 "r2",
 36
 ]
+],
+"uses": [
+"Full",
+"Rad",
+"All",
+"Edge",
+"Halo",
+"Tent",
+"Kraken",
+"Ward",
+"Say"
 ]
 },
 "hundreds": {
@@ -23002,6 +27785,15 @@
 "r2",
 38
 ]
+],
+"uses": [
+"Helm",
+"Full",
+"Rad",
+"All",
+"Tent",
+"Kraken",
+"Halo"
 ]
 },
 "tossplay": {
@@ -23016,6 +27808,16 @@
 "r2",
 39
 ]
+],
+"uses": [
+"Helm",
+"Full",
+"Rad",
+"All",
+"Edge",
+"Kraken",
+"Tent",
+"At"
 ]
 },
 "couchbrain": {
@@ -23030,6 +27832,15 @@
 "r10",
 1
 ]
+],
+"uses": [
+"Tall",
+"Sleepless",
+"Shut",
+"NightBed",
+"Halo",
+"BrainSide",
+"Tag"
 ]
 },
 "gapcloud": {
@@ -23044,6 +27855,12 @@
 "r10",
 4
 ]
+],
+"uses": [
+"Tall",
+"NightBed",
+"ThinkCloud",
+"Say"
 ]
 },
 "oddthought": {
@@ -23058,6 +27875,14 @@
 "r10",
 14
 ]
+],
+"uses": [
+"Tall",
+"Down",
+"ThinkCloud",
+"Say",
+"MoonSage",
+"Sleepless"
 ]
 },
 "brainfeed": {
@@ -23072,6 +27897,15 @@
 "r10",
 16
 ]
+],
+"uses": [
+"Tall",
+"CurlGirl",
+"BrainFront",
+"PowerPill",
+"Tag",
+"StarCell",
+"Say"
 ]
 },
 "hosesuit": {
@@ -23086,6 +27920,10 @@
 "r10",
 20
 ]
+],
+"uses": [
+"Tall",
+"Hose"
 ]
 },
 "cupplug": {
@@ -23100,6 +27938,11 @@
 "r8",
 1
 ]
+],
+"uses": [
+"Tall",
+"Down",
+"Tag"
 ]
 },
 "headlit": {
@@ -23114,6 +27957,14 @@
 "r8",
 2
 ]
+],
+"uses": [
+"Tall",
+"Down",
+"Halo",
+"SideDream",
+"BrainSide",
+"Tag"
 ]
 },
 "mapgone": {
@@ -23128,6 +27979,14 @@
 "r8",
 6
 ]
+],
+"uses": [
+"Tall",
+"Down",
+"Halo",
+"BrainSide",
+"Tag",
+"Say"
 ]
 },
 "liftfloat": {
@@ -23146,6 +28005,13 @@
 "r8",
 22
 ]
+],
+"uses": [
+"Tall",
+"Down",
+"Goo",
+"Star4",
+"Loose"
 ]
 },
 "zigrest": {
@@ -23160,6 +28026,12 @@
 "r8",
 11
 ]
+],
+"uses": [
+"Tall",
+"Down",
+"Say",
+"Tag"
 ]
 },
 "cutgone": {
@@ -23174,6 +28046,12 @@
 "r8",
 14
 ]
+],
+"uses": [
+"Tall",
+"Down",
+"Say",
+"CutShears"
 ]
 },
 "airsink": {
@@ -23192,6 +28070,11 @@
 "r8",
 18
 ]
+],
+"uses": [
+"Tall",
+"Down",
+"Loose"
 ]
 },
 "stormballs": {
@@ -23206,6 +28089,13 @@
 "r8",
 19
 ]
+],
+"uses": [
+"Tall",
+"Down",
+"Halo",
+"Say",
+"Tag"
 ]
 },
 "bedtruth": {
@@ -23220,6 +28110,11 @@
 "r8",
 20
 ]
+],
+"uses": [
+"Tall",
+"Down",
+"CurlFace"
 ]
 },
 "cardflood": {
@@ -23234,6 +28129,21 @@
 "r5",
 2
 ]
+],
+"uses": [
+"Full",
+"Down",
+"Card",
+"Goo",
+"Loose",
+"Telly",
+"Halo",
+"SideDream",
+"BrainSide",
+"StarCell",
+"CurlGirl",
+"Star4",
+"DripTag"
 ]
 },
 "posttyped": {
@@ -23248,6 +28158,16 @@
 "r5",
 7
 ]
+],
+"uses": [
+"Full",
+"Down",
+"StarCell",
+"Say",
+"SeaPic",
+"Tag",
+"DripTag",
+"NightCat"
 ]
 },
 "threegold": {
@@ -23262,6 +28182,15 @@
 "r5",
 32
 ]
+],
+"uses": [
+"Star4",
+"Full",
+"Down",
+"Halo",
+"Telly",
+"Loose",
+"Diver"
 ]
 },
 "roomgold": {
@@ -23275,7 +28204,18 @@
 [
 "r5",
 34
+],
+[
+"r5",
+73
 ]
+],
+"uses": [
+"Full",
+"Halo",
+"CurlGirl",
+"PenFist",
+"Star4"
 ]
 },
 "codehost": {
@@ -23294,6 +28234,16 @@
 "r5",
 43
 ]
+],
+"uses": [
+"Full",
+"CodeBow",
+"Down",
+"HostHead",
+"KeyHand",
+"Card",
+"SeaPic",
+"Say"
 ]
 },
 "alonedark": {
@@ -23308,6 +28258,11 @@
 "r5",
 44
 ]
+],
+"uses": [
+"Full",
+"Halo",
+"HostHead"
 ]
 },
 "badbeam": {
@@ -23322,6 +28277,11 @@
 "r5",
 46
 ]
+],
+"uses": [
+"Full",
+"SlantLaptop",
+"Say"
 ]
 },
 "pixsharp": {
@@ -23336,6 +28296,19 @@
 "r5",
 65
 ]
+],
+"uses": [
+"Down",
+"Glow",
+"StarCell",
+"Say",
+"Full",
+"Win",
+"Bub",
+"Pixels",
+"Pic",
+"Halo",
+"Star4"
 ]
 },
 "titlebend": {
@@ -23350,6 +28323,16 @@
 "r4",
 0
 ]
+],
+"uses": [
+"Full",
+"Rad",
+"All",
+"Murk",
+"EaterHead",
+"Grab",
+"TwoSmall",
+"TT"
 ]
 },
 "bannerpic": {
@@ -23364,6 +28347,13 @@
 "r4",
 2
 ]
+],
+"uses": [
+"Full",
+"PageGround",
+"PagePic",
+"PicBanner",
+"PicTray"
 ]
 },
 "intopicture": {
@@ -23378,6 +28368,14 @@
 "r4",
 4
 ]
+],
+"uses": [
+"Full",
+"PageGround",
+"PagePic",
+"PicBanner",
+"PicLab",
+"PicTray"
 ]
 },
 "hazeburrs": {
@@ -23392,6 +28390,14 @@
 "r4",
 7
 ]
+],
+"uses": [
+"Full",
+"Rad",
+"All",
+"Halo",
+"Burr",
+"Zig"
 ]
 },
 "forkfit": {
@@ -23406,6 +28412,15 @@
 "r4",
 9
 ]
+],
+"uses": [
+"Full",
+"ForkRoom",
+"BendName",
+"Guest",
+"WaitFork",
+"Knock",
+"Inset"
 ]
 },
 "forkmiss": {
@@ -23420,6 +28435,15 @@
 "r4",
 11
 ]
+],
+"uses": [
+"Full",
+"ForkRoom",
+"BendName",
+"Guest",
+"WaitFork",
+"Knock",
+"Inset"
 ]
 },
 "fourclocks": {
@@ -23434,6 +28458,16 @@
 "r4",
 12
 ]
+],
+"uses": [
+"Full",
+"All",
+"Rad",
+"StudClock",
+"Say",
+"ClockInside",
+"OpenPlate",
+"PointPill"
 ]
 },
 "snapcutter": {
@@ -23448,6 +28482,20 @@
 "r4",
 14
 ]
+],
+"uses": [
+"Full",
+"All",
+"Halo",
+"FatCutter",
+"OpenPlate",
+"Soft",
+"Toon",
+"SleeveOne",
+"CutShears",
+"Stopper",
+"Knock",
+"PointPill"
 ]
 },
 "insideout": {
@@ -23462,6 +28510,14 @@
 "r4",
 16
 ]
+],
+"uses": [
+"Full",
+"Rad",
+"All",
+"Burr",
+"Eater4",
+"OpenPlate"
 ]
 },
 "ringroad": {
@@ -23476,6 +28532,15 @@
 "r4",
 18
 ]
+],
+"uses": [
+"Full",
+"All",
+"Dash",
+"RingView",
+"VField",
+"VMill",
+"VOven"
 ]
 },
 "yearslide": {
@@ -23490,6 +28555,18 @@
 "r4",
 19
 ]
+],
+"uses": [
+"Full",
+"All",
+"PagePic",
+"TasteMan",
+"WoodBack",
+"TearCal",
+"CupRow",
+"BedEnd",
+"Halo",
+"TinPot"
 ]
 },
 "glassguard": {
@@ -23504,6 +28581,15 @@
 "r4",
 22
 ]
+],
+"uses": [
+"Full",
+"All",
+"GlowBug",
+"Spark",
+"Radish",
+"GlassDome",
+"Soft"
 ]
 },
 "markedwall": {
@@ -23518,6 +28604,13 @@
 "r4",
 23
 ]
+],
+"uses": [
+"Full",
+"All",
+"Rad",
+"Halo",
+"Say"
 ]
 },
 "crowdjars": {
@@ -23532,6 +28625,16 @@
 "r4",
 25
 ]
+],
+"uses": [
+"Full",
+"All",
+"Rad",
+"Murk",
+"Burr",
+"ThornHand",
+"Halo",
+"SweetJar"
 ]
 },
 "parcellines": {
@@ -23546,6 +28649,14 @@
 "r4",
 28
 ]
+],
+"uses": [
+"Full",
+"All",
+"Halo",
+"SchoolParcel",
+"PlainPal",
+"Say"
 ]
 },
 "domefade": {
@@ -23560,6 +28671,16 @@
 "r4",
 29
 ]
+],
+"uses": [
+"Full",
+"All",
+"Rad",
+"Murk",
+"Burr",
+"Halo",
+"TownBits",
+"ThornHand"
 ]
 },
 "anchorfield": {
@@ -23574,6 +28695,19 @@
 "r1",
 0
 ]
+],
+"uses": [
+"Full",
+"All",
+"Cam",
+"Rad",
+"Field",
+"Halo",
+"Tent",
+"Kraken",
+"Anchor",
+"At",
+"Offer"
 ]
 },
 "overtiny": {
@@ -23588,6 +28722,19 @@
 "r1",
 4
 ]
+],
+"uses": [
+"Full",
+"Rad",
+"All",
+"Edge",
+"Halo",
+"Tent",
+"Kraken",
+"Granny",
+"Tot",
+"At",
+"Soft"
 ]
 },
 "rowfalls": {
@@ -23602,6 +28749,17 @@
 "r1",
 6
 ]
+],
+"uses": [
+"Full",
+"Rad",
+"All",
+"Edge",
+"Halo",
+"Tent",
+"Kraken",
+"Tot",
+"Plate@learn9"
 ]
 },
 "overone": {
@@ -23616,6 +28774,17 @@
 "r1",
 7
 ]
+],
+"uses": [
+"Full",
+"Rad",
+"All",
+"Halo",
+"Edge",
+"Kraken",
+"Tent",
+"Tot",
+"Plate@learn9"
 ]
 },
 "minewakes": {
@@ -23630,6 +28799,15 @@
 "r1",
 8
 ]
+],
+"uses": [
+"Full",
+"Rad",
+"All",
+"Halo",
+"Edge",
+"Mine",
+"Plate@learn9"
 ]
 },
 "scrapsphone": {
@@ -23644,6 +28822,19 @@
 "r1",
 9
 ]
+],
+"uses": [
+"Full",
+"Rad",
+"All",
+"Halo",
+"At",
+"Say",
+"Captain",
+"Fone",
+"Clip",
+"Thumb",
+"Scrap"
 ]
 },
 "shoulderphone": {
@@ -23658,6 +28849,19 @@
 "r1",
 11
 ]
+],
+"uses": [
+"Full",
+"Rad",
+"All",
+"Edge",
+"Cam",
+"At",
+"Fone",
+"Clip",
+"CrabClip",
+"Soft",
+"SipGirl"
 ]
 },
 "linetaken": {
@@ -23672,6 +28876,17 @@
 "r1",
 12
 ]
+],
+"uses": [
+"Full",
+"Rad",
+"All",
+"Edge",
+"Halo",
+"Kraken",
+"Say",
+"Tent",
+"Plate@learn9"
 ]
 },
 "threadplay": {
@@ -23686,6 +28901,16 @@
 "r1",
 13
 ]
+],
+"uses": [
+"Full",
+"All",
+"Edge",
+"Kraken",
+"Halo",
+"Tent",
+"At",
+"Tot"
 ]
 },
 "quayslide": {
@@ -23700,6 +28925,19 @@
 "r1",
 18
 ]
+],
+"uses": [
+"Full",
+"Rad",
+"All",
+"Kraken",
+"Soft",
+"Halo",
+"Wins",
+"Say",
+"Plate@learn9",
+"Tent",
+"Mine"
 ]
 },
 "raysup": {
@@ -23714,6 +28952,14 @@
 "r1",
 21
 ]
+],
+"uses": [
+"Full",
+"All",
+"Halo",
+"Tent",
+"Kraken",
+"City"
 ]
 },
 "Brush": {
@@ -25285,6 +30531,14 @@
 "props": "id,P,w=[44,7],c=KR.arm,cup=KR.cup,lit=1,side=1,cups=1,rim,from=0",
 "from": [
 [
+"r3",
+0
+],
+[
+"r2",
+40
+],
+[
 "r1",
 0
 ],
@@ -25323,14 +30577,6 @@
 [
 "r2",
 29
-],
-[
-"r2",
-31
-],
-[
-"r2",
-36
 ]
 ]
 },
@@ -25343,6 +30589,14 @@
 "props": "id,t=0,x=0,y=0,k=1,a=0,lit=1,eye=1,lid=.2,brow=16,look=[0,0],lean=0,glow,bag=1,skirt=1,mouth=0",
 "from": [
 [
+"r3",
+0
+],
+[
+"r2",
+40
+],
+[
 "r1",
 0
 ],
@@ -25381,14 +30635,6 @@
 [
 "r2",
 29
-],
-[
-"r2",
-36
-],
-[
-"r2",
-38
 ]
 ]
 },
@@ -25435,6 +30681,14 @@
 "props": "id,x=0,y=0,k=1,a=0,v=0,c=['#fff0dc','#f8c4a4','#b8587c'],chain=0,lit=1,flat=0,o=1",
 "from": [
 [
+"r3",
+0
+],
+[
+"r2",
+40
+],
+[
 "r1",
 0
 ]
@@ -25448,6 +30702,14 @@
 "fault": "",
 "props": "id,t=0,x=0,y=0,k=1,on=1,chain=1,a=0",
 "from": [
+[
+"r3",
+0
+],
+[
+"r2",
+40
+],
 [
 "r1",
 8
@@ -26534,6 +31796,10 @@
 ],
 [
 "r7",
+87
+],
+[
+"r7",
 16
 ]
 ]
@@ -27208,6 +32474,10 @@
 "from": [
 [
 "r7",
+85
+],
+[
+"r7",
 8
 ],
 [
@@ -27296,6 +32566,10 @@
 "fault": "",
 "props": "t,at,p,c='#fff',s=30,name,sub,lc='#fff',out=0",
 "from": [
+[
+"r7",
+85
+],
 [
 "r7",
 76
@@ -27556,6 +32830,10 @@
 "from": [
 [
 "r2",
+11
+],
+[
+"r2",
 16
 ],
 [
@@ -27709,6 +32987,1120 @@
 [
 "r2",
 31
+]
+]
+},
+"whitetop": {
+"file": "learn15.tsx",
+"what": "white land from above, two tiny ones, a trail behind them, camera back and turning",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+83
+]
+],
+"uses": [
+"Full",
+"All",
+"SlabLand",
+"Seam",
+"Prism",
+"Diver",
+"Telly",
+"Rad"
+]
+},
+"doorball": {
+"file": "learn15.tsx",
+"what": "home ball with calm lines, then it opens like a door and shows its core",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+85
+]
+],
+"uses": [
+"Full",
+"All",
+"Say",
+"DoorBall",
+"LandBall",
+"EarthRings",
+"NameLine",
+"BandBall",
+"Band"
+]
+},
+"whitefar": {
+"file": "learn15.tsx",
+"what": "the same land from the side, crystals near, the two far",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+88
+]
+],
+"uses": [
+"Full",
+"All",
+"Diver",
+"Telly",
+"GemHeap",
+"Prism",
+"Halo"
+]
+},
+"embertitle": {
+"file": "learn15.tsx",
+"what": "chapter title under a ceiling of fire",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+94
+]
+],
+"uses": [
+"All",
+"Halo",
+"FlareWord",
+"Full"
+]
+},
+"heatturn": {
+"file": "learn15.tsx",
+"what": "heat turns from red to green without a cut, two tiny ones fall through",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+96
+]
+],
+"uses": [
+"Full",
+"Folds",
+"Sweep",
+"Diver",
+"Telly",
+"Glitter"
+]
+},
+"greenslide": {
+"file": "learn15.tsx",
+"what": "two slide head down through the green",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+97
+]
+],
+"uses": [
+"Full",
+"All",
+"Folds",
+"Glitter",
+"Sweep",
+"Diver",
+"Telly"
+]
+},
+"dusthands": {
+"file": "learn15.tsx",
+"what": "through the own helmet: both hands, dust flows to us",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+98
+]
+],
+"uses": [
+"Full",
+"Rad",
+"All",
+"Glove"
+]
+},
+"marblerise": {
+"file": "learn15.tsx",
+"what": "a border of living marble rises from below",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+102
+]
+],
+"uses": [
+"Sweep",
+"Full",
+"GreenAir",
+"Airs",
+"MarbleLand",
+"Glitter",
+"Tint",
+"Diver",
+"Telly"
+]
+},
+"marbleball": {
+"file": "learn15.tsx",
+"what": "whole ball cut open with marble inside, in rings",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+107
+]
+],
+"uses": [
+"Full",
+"All",
+"Rad",
+"Halo"
+]
+},
+"marblefar": {
+"file": "learn15.tsx",
+"what": "marble to the horizon, one dark thing drifts",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+108
+]
+],
+"uses": [
+"Full",
+"All",
+"Sweep",
+"Tint",
+"Diver",
+"Telly",
+"Glitter"
+]
+},
+"darkhelper": {
+"file": "learn15.tsx",
+"what": "two before the marble, the helper goes dark and wakes again",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+109
+]
+],
+"uses": [
+"Full",
+"All",
+"Glitter",
+"Telly",
+"Rad",
+"DiverBust"
+]
+},
+"sparkup": {
+"file": "learn15.tsx",
+"what": "a spark leaves upward, the corner text runs backwards",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+110
+]
+],
+"uses": [
+"Full",
+"GreenAir",
+"Airs",
+"MarbleLand",
+"Glitter",
+"Diver",
+"Say"
+]
+},
+"blurtitle": {
+"file": "learn13.tsx",
+"what": "title words rise before a face that goes out of focus, a white line wipes it away",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r3",
+0
+],
+[
+"r2",
+40
+]
+],
+"uses": [
+"Full",
+"All",
+"Halo",
+"Kraken",
+"At",
+"Anchor",
+"Tent",
+"TallWord",
+"Mine",
+"Plate"
+]
+},
+"flythrough": {
+"file": "learn13.tsx",
+"what": "flight out of dark leaves into a bright world, somebody carries a thing",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r2",
+2
+]
+],
+"uses": [
+"Full",
+"All",
+"Bush",
+"Peeper",
+"BoatBear"
+]
+},
+"worldname": {
+"file": "learn13.tsx",
+"what": "a world with its name, the picture closes to a disc and opens the next",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r2",
+4
+]
+],
+"uses": [
+"Full",
+"FourBeasts",
+"Rad",
+"All",
+"Say"
+]
+},
+"calmdark": {
+"file": "learn13.tsx",
+"what": "calm animals turn dark, eyes glow, smoke rises",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r2",
+6
+]
+],
+"uses": [
+"Full",
+"Rad",
+"All",
+"FourBeasts",
+"Halo"
+]
+},
+"corelens": {
+"file": "learn13.tsx",
+"what": "lens on the core of a cell, then small ones leave in pulses",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r2",
+8
+]
+],
+"uses": [
+"Full",
+"Rad",
+"All"
+]
+},
+"germpair": {
+"file": "learn13.tsx",
+"what": "two cute germs talk in a lens",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r2",
+15
+]
+],
+"uses": [
+"Full",
+"All",
+"PuffPal"
+]
+},
+"anchorhill": {
+"file": "learn13.tsx",
+"what": "villain flies over a row of signs, the row becomes a hill",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r2",
+30
+]
+],
+"uses": [
+"Anchor",
+"Full",
+"All",
+"Halo",
+"Tent",
+"Kraken"
+]
+},
+"reddrown": {
+"file": "learn13.tsx",
+"what": "everything drowns in red, a planet rises, a lens opens to one room",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r2",
+33
+]
+],
+"uses": [
+"Full",
+"All",
+"Cam",
+"Halo",
+"Mine",
+"Medic",
+"WardBed"
+]
+},
+"t_looptable": {
+"file": "learn15.tsx",
+"what": "end picture is the first picture: the short film runs on without a seam",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r8",
+23
+]
+],
+"uses": [
+"Tall",
+"CurlGirl",
+"Cut"
+]
+},
+"worldwindow": {
+"file": "learn13.tsx",
+"what": "child before a window whose world changes",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+0
+]
+],
+"uses": [
+"Full",
+"Cam",
+"Halo",
+"Anchor",
+"Mine",
+"ShopWorld",
+"Telly",
+"WindowKid"
+]
+},
+"mouthfill": {
+"file": "learn13.tsx",
+"what": "a strained face fills the picture",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+21
+]
+],
+"uses": [
+"Rad",
+"Full",
+"All",
+"Cam",
+"Eye",
+"Drop"
+]
+},
+"sawplayer": {
+"file": "learn13.tsx",
+"what": "musician from near, wild drawn edges, notes as zigzag",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+27
+]
+],
+"uses": [
+"Full",
+"Rad",
+"All"
+]
+},
+"starover": {
+"file": "learn13.tsx",
+"what": "a warm star appears over somebody who gave up",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+31
+]
+],
+"uses": [
+"Full",
+"Rad",
+"All",
+"Cam",
+"WarmStars",
+"Telly"
+]
+},
+"litface": {
+"file": "learn13.tsx",
+"what": "light comes over a face from below, eyes turn gold",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+33
+],
+[
+"r5",
+72
+]
+],
+"uses": [
+"Full",
+"Rad",
+"All",
+"WarmStars",
+"CurlBoy",
+"Halo"
+]
+},
+"circlehug": {
+"file": "learn13.tsx",
+"what": "circle closes on somebody who hugs the thing",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+37
+],
+[
+"r5",
+74
+]
+],
+"uses": [
+"Full",
+"All",
+"Rad",
+"Soft",
+"Toon",
+"Halo"
+]
+},
+"screenback": {
+"file": "learn13.tsx",
+"what": "out of the screen to the one who sits before it, then the screen goes off",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+66
+],
+[
+"r5",
+68
+]
+],
+"uses": [
+"Full",
+"All",
+"Halo",
+"Cam"
+]
+},
+"t_coinpush": {
+"file": "learn13.tsx",
+"what": "somebody rolls a coin as large as they are",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r11",
+17
+]
+],
+"uses": [
+"Tall",
+"Rad",
+"Loose",
+"Say"
+]
+},
+"t_lakecup": {
+"file": "learn13.tsx",
+"what": "somebody walks in with a cup before a lake, clouds with sun glasses",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r11",
+22
+]
+],
+"uses": [
+"Tall",
+"FaceSun",
+"CoolCloud",
+"RoundLake",
+"Loose",
+"Say"
+]
+},
+"Eye": {
+"file": "figure.tsx",
+"what": "one eye with lids, slant, look and size of the pupil, used by Toon",
+"words": "eye lid pupil look face",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,rx,ry,lid,low,slope,look,pu,dk,iris,big,o,ins,pin",
+"from": [
+[
+"r5",
+21
+]
+]
+},
+"TallWord": {
+"file": "learn13.tsx",
+"what": "big words of a film title: narrow, tall, a run of two colours, one thick black side. s = height",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,s,c,w=.72,side=[7,8],children,o=1",
+"from": [
+[
+"r3",
+0
+],
+[
+"r2",
+40
+]
+]
+},
+"BoatBear": {
+"file": "learn13.tsx",
+"what": "white bear that walks towards us and carries a boat over its head: 0,0 = between the feet, 560 high with the boat",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x=0,y=0,k=1",
+"from": [
+[
+"r2",
+2
+]
+]
+},
+"Peeper": {
+"file": "learn13.tsx",
+"what": "two eyes and a back over a leaf edge: small neighbours that watch. v 0 frog, 1 snail, 2 mole, 3 butterfly",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,k=1,v=0,t,f=1",
+"from": [
+[
+"r2",
+2
+]
+]
+},
+"FourBeasts": {
+"file": "learn13.tsx",
+"what": "the three animals of `calmdark`: cat, ape, mouse, and a hare. d 0 = calm day colours, 1 = dark with burning eyes; feet at y 0, 560 wide",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,d=0,only",
+"from": [
+[
+"r2",
+4
+],
+[
+"r2",
+6
+]
+]
+},
+"PuffPal": {
+"file": "learn13.tsx",
+"what": "PUFFPAL: small round germ that looks friendly: ball with ten soft trumpets, big eyes low in the face, cheeks. r 100, trumpets to 158. mood 0 small smile, 1 mouth open with tongue; turn = where the fac",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t=0,x=0,y=0,k=1,a=0,c='mint',mood=0,face=[0,0]",
+"from": [
+[
+"r2",
+15
+]
+]
+},
+"CoolCloud": {
+"file": "learn13.tsx",
+"what": "cloud with dark glasses, 300 wide",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,k=1,c,t",
+"from": [
+[
+"r11",
+22
+]
+]
+},
+"WindowKid": {
+"file": "learn13.tsx",
+"what": "WINDOWKID: child from behind, both hands on the glass, 380 high, feet at 0,0. hop 0..1 off the ground, tip = lean of the head, lit = colour of the light in front of it",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t=0,x=0,y=0,k=1,hop=0,tip=0,lit='#8cfcf0'",
+"from": [
+[
+"r5",
+0
+]
+]
+},
+"ShopWorld": {
+"file": "learn13.tsx",
+"what": "the three worlds of the shop screen, 620 x 360 round 0,0 : 0 sea, 1 desert with a walking camel, 2 sky with balloons",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,i,t",
+"from": [
+[
+"r5",
+0
+]
+]
+},
+"WarmStars": {
+"file": "learn13.tsx",
+"what": "two stars with four points in their light: a large one in a pink cloud, a small one in a warm cloud; u 0..1 = popped in",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,k=1,u=1,c=['#ff5c9c','#ffd48c']",
+"from": [
+[
+"r5",
+31
+],
+[
+"r5",
+33
+],
+[
+"r5",
+72
+]
+]
+},
+"CurlBoy": {
+"file": "learn13.tsx",
+"what": "CURLBOY: head three quarters over something bright that lies lower right; 0,0 between the eyes, 620 high. u 0..1 light from below, gold 0..1 eyes full of light, lid 0..1, mouth 0..1 open",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,u=1,gold=1,lid=0,mouth=.5,t=0,smile=0",
+"from": [
+[
+"r5",
+33
+],
+[
+"r5",
+72
+]
+]
+},
+"Sweep": {
+"file": "learn15.tsx",
+"what": "trail of a body in the air: from the two outer points a and b of its outline the colour runs away along d and is gone",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,a,b,d,c='#0c2434',o=.75",
+"from": [
+[
+"r7",
+96
+],
+[
+"r7",
+97
+],
+[
+"r7",
+102
+],
+[
+"r7",
+108
+]
+]
+},
+"Tint": {
+"file": "learn15.tsx",
+"what": "the air of the place lies on a body: everything inside takes the colour c by the share o",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,c,o=.4,children",
+"from": [
+[
+"r7",
+102
+],
+[
+"r7",
+108
+]
+]
+},
+"Glitter": {
+"file": "learn15.tsx",
+"what": "small stars and grains that drift; v = [x, y] px per second, box = [x, y, w, h]",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,n=60,v=[0,-30],box=[-20,-20,1320,760],c=['#ffffff','#ffec5c','#7cfce0'],r=[2.5,7]",
+"from": [
+[
+"r7",
+96
+],
+[
+"r7",
+97
+],
+[
+"r7",
+102
+],
+[
+"r7",
+108
+],
+[
+"r7",
+110
+],
+[
+"r7",
+109
+]
+]
+},
+"Airs": {
+"file": "learn15.tsx",
+"what": "soft round lights of an air full of drops",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,P,c=['#5cfc9c','#b4e4c4','#34d0b0']",
+"from": [
+[
+"r7",
+102
+],
+[
+"r7",
+110
+]
+]
+},
+"Prism": {
+"file": "learn15.tsx",
+"what": "tall standing crystal, foot at 0,0, about 300 high: white body, rose light inside, one cyan seam, run of mint, dark violet side, yellow splinter at the foot. f=-1 mirrors",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x=0,y=0,k=1,f=1,sh=1,c=['#ffffff','#f8c4fc','#54f4e4','#a4f8d0','#8c54e4','#4c2cb4']",
+"from": [
+[
+"r7",
+83
+],
+[
+"r7",
+88
+]
+]
+},
+"SlabLand": {
+"file": "learn15.tsx",
+"what": "white land from above: slabs of pale colour whose tint wanders over the plane",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,z,a,cy",
+"from": [
+[
+"r7",
+83
+]
+]
+},
+"Seam": {
+"file": "learn15.tsx",
+"what": "seam of light that runs through the land and dies: broken pieces, warm glow",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,at,P,M",
+"from": [
+[
+"r7",
+83
+]
+]
+},
+"GemHeap": {
+"file": "learn15.tsx",
+"what": "heap of cut stones, foot on y=0: Q = [[x, y, size, which colours, lean]..] drawn from back to front; every stone has a top, a bright side and a dark side",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,Q,c=[['#ffffff','#dcd8fc','#b0a8ec'],['#e8fcd0','#f0fcb4','#c4d8f4'],['#f8dcfc','#e4c4f8','#b49cec'],['#c4fcf0','#a0f4e4','#98c4f0'],['#7cc8ec','#549cdc','#5",
+"from": [
+[
+"r7",
+88
+]
+]
+},
+"DoorBall": {
+"file": "learn15.tsx",
+"what": "ball that opens like a door. open 0 = whole, 1 = the cut looks at us from the side, up to 1.35. Everything beyond the cut is really turned: right edge = r cos(angle), so half a turn needs no trick. in",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,r,open=0,inside,skin,rim='#4cc8fc'",
+"from": [
+[
+"r7",
+85
+]
+]
+},
+"FlareWord": {
+"file": "learn15.tsx",
+"what": "words in flared letters of our own (A-Z, blank): thick stems with a waist, thin hair lines, wedges at the ends. x = middle, y = foot of the letters, s = height. Fill with one run of colour over ALL li",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "w,x,y,s=130,fill='#fff',gap=2,at",
+"from": [
+[
+"r7",
+94
+]
+]
+},
+"Glove": {
+"file": "learn15.tsx",
+"what": "thick glove seen from its wearer, wrist at 0,0, fingers towards +x and the thumb below. curl 0..1 closes the fingers, spread -1..1; m=-1 for the other hand (flip outside). The rim of light lies behind",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x=0,y=0,k=1,a=0,f=1,curl=0,c=['#ff6c7c','#c42c74','#64145c'],rim=['#fff42c','#8c7c1c'],cuff=['#8c98f4','#3c40e4','#1c1474'],watch=0,t=0",
+"from": [
+[
+"r7",
+98
+]
+]
+},
+"GreenAir": {
+"file": "learn15.tsx",
+"what": "green air as ground, light at the lower left",
+"words": "ground green air",
+"mark": "new",
+"fault": "",
+"props": "id",
+"from": [
+[
+"r7",
+102
+],
+[
+"r7",
+110
+]
+]
+},
+"MarbleLand": {
+"file": "learn15.tsx",
+"what": "marble under a bent edge. e(x) = height of its edge, z camera, sx sy = where the world stands. The edge is soft and takes the green of the air: no line anywhere",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,e,z=1,sx=0,sy=0,size=250,seed='marb',rim='#6cfc8c',b=15",
+"from": [
+[
+"r7",
+102
+],
+[
+"r7",
+110
+]
+]
+},
+"DiverBust": {
+"file": "learn15.tsx",
+"what": "the diver from the chest up, big helmet, 0,0 = middle of the glass; chin 0..1 brings the glove to his chin",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,face={",
+"from": [
+[
+"r7",
+109
+]
+]
+},
+"Band@learn7": {
+"file": "learn7.tsx",
+"what": "strip with the name of the picture, runs out to the right",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,at=.1,c='#ff5c8c',children",
+"from": [
+[
+"r7",
+47
+],
+[
+"r7",
+76
+],
+[
+"r7",
+91
 ]
 ]
 }

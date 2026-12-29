@@ -3816,6 +3816,766 @@
    ],
    "after": 0,
    "sound": []
+  },
+  {
+   "id": "s141",
+   "lines": [],
+   "sec": 7.1,
+   "why": "white land from above, two tiny ones, a trail behind them, camera back and turning",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 83
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "whitetop",
+     "id": "whitetop",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s142",
+   "lines": [],
+   "sec": 3.6,
+   "why": "the same land from the side, crystals near, the two far",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 88
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "whitefar",
+     "id": "whitefar",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s143",
+   "lines": [],
+   "sec": 6.2,
+   "why": "home ball with calm lines, then it opens like a door and shows its core",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 85
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "doorball",
+     "id": "doorball",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s144",
+   "lines": [],
+   "sec": 2.9,
+   "why": "chapter title under a ceiling of fire",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 94
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "embertitle",
+     "id": "embertitle",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s145",
+   "lines": [],
+   "sec": 10.7,
+   "why": "heat turns from red to green without a cut, two tiny ones fall through",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 96
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "heatturn",
+     "id": "heatturn",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s146",
+   "lines": [],
+   "sec": 2.5,
+   "why": "two slide head down through the green",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 97
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "greenslide",
+     "id": "greenslide",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s147",
+   "lines": [],
+   "sec": 3.2,
+   "why": "through the own helmet: both hands, dust flows to us",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 98
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "dusthands",
+     "id": "dusthands",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s148",
+   "lines": [],
+   "sec": 9.5,
+   "why": "a border of living marble rises from below",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 102
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "marblerise",
+     "id": "marblerise",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s149",
+   "lines": [],
+   "sec": 6.1,
+   "why": "whole ball cut open with marble inside, in rings",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 107
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "marbleball",
+     "id": "marbleball",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s150",
+   "lines": [],
+   "sec": 9.8,
+   "why": "marble to the horizon, one dark thing drifts",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 108
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "marblefar",
+     "id": "marblefar",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s151",
+   "lines": [],
+   "sec": 9.6,
+   "why": "two before the marble, the helper goes dark and wakes again",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 109
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "darkhelper",
+     "id": "darkhelper",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s152",
+   "lines": [],
+   "sec": 2.6,
+   "why": "a spark leaves upward, the corner text runs backwards",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 110
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "sparkup",
+     "id": "sparkup",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s153",
+   "lines": [],
+   "sec": 2.7,
+   "why": "film title in a crack of light, beams turn behind, then the face behind it",
+   "from": [
+    {
+     "film": "r2",
+     "shot": 0
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "cracktitle",
+     "id": "cracktitle",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s154",
+   "lines": [],
+   "sec": 4.2,
+   "why": "title words rise before a face that goes out of focus, a white line wipes it away",
+   "from": [
+    {
+     "film": "r2",
+     "shot": 40
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "blurtitle",
+     "id": "blurtitle",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s155",
+   "lines": [],
+   "sec": 2.6,
+   "why": "flight out of dark leaves into a bright world, somebody carries a thing",
+   "from": [
+    {
+     "film": "r2",
+     "shot": 2
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "flythrough",
+     "id": "flythrough",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s156",
+   "lines": [],
+   "sec": 2.9,
+   "why": "a world with its name, the picture closes to a disc and opens the next",
+   "from": [
+    {
+     "film": "r2",
+     "shot": 4
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "worldname",
+     "id": "worldname",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s157",
+   "lines": [],
+   "sec": 2.6,
+   "why": "calm animals turn dark, eyes glow, smoke rises",
+   "from": [
+    {
+     "film": "r2",
+     "shot": 6
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "calmdark",
+     "id": "calmdark",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s158",
+   "lines": [],
+   "sec": 7.5,
+   "why": "lens on the core of a cell, then small ones leave in pulses",
+   "from": [
+    {
+     "film": "r2",
+     "shot": 8
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "corelens",
+     "id": "corelens",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s159",
+   "lines": [],
+   "sec": 4.9,
+   "why": "two cute germs talk in a lens",
+   "from": [
+    {
+     "film": "r2",
+     "shot": 15
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "germpair",
+     "id": "germpair",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s160",
+   "lines": [],
+   "sec": 10.1,
+   "why": "villain flies over a row of signs, the row becomes a hill",
+   "from": [
+    {
+     "film": "r2",
+     "shot": 30
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "anchorhill",
+     "id": "anchorhill",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s161",
+   "lines": [],
+   "sec": 11.0,
+   "why": "everything drowns in red, a planet rises, a lens opens to one room",
+   "from": [
+    {
+     "film": "r2",
+     "shot": 33
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "reddrown",
+     "id": "reddrown",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s162",
+   "lines": [],
+   "sec": 6.2,
+   "why": "child before a window whose world changes",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 0
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "worldwindow",
+     "id": "worldwindow",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s163",
+   "lines": [],
+   "sec": 4.4,
+   "why": "a strained face fills the picture",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 21
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "mouthfill",
+     "id": "mouthfill",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s164",
+   "lines": [],
+   "sec": 3.2,
+   "why": "musician from near, wild drawn edges, notes as zigzag",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 27
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "sawplayer",
+     "id": "sawplayer",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s165",
+   "lines": [],
+   "sec": 3.5,
+   "why": "a warm star appears over somebody who gave up",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 31
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "starover",
+     "id": "starover",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s166",
+   "lines": [],
+   "sec": 4.1,
+   "why": "light comes over a face from below, eyes turn gold",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 33
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "litface",
+     "id": "litface",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s167",
+   "lines": [],
+   "sec": 2.5,
+   "why": "circle closes on somebody who hugs the thing",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 37
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "circlehug",
+     "id": "circlehug",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s168",
+   "lines": [],
+   "sec": 5.8,
+   "why": "out of the screen to the one who sits before it, then the screen goes off",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 66
+    },
+    {
+     "film": "r5",
+     "shot": 68
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "screenback",
+     "id": "screenback",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
   }
  ]
 }

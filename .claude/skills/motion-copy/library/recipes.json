@@ -7606,6 +7606,588 @@
    "shows": "a picture gets sharp step by step beside the wish for it",
    "beats": "measured times lie in the drawing itself; shift events with cues",
    "swap": "making of a picture by a machine"
+  },
+  {
+   "id": "look-whitetop",
+   "job": [
+    "places",
+    "wonder"
+   ],
+   "world": [
+    "white-ice"
+   ],
+   "sec": [
+    5.0,
+    9.2
+   ],
+   "scene": "second-look/s141",
+   "seen": "r7 528.63-535.7",
+   "shows": "white land from above, two tiny ones, a trail behind them, camera back and turning",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "ice, salt, dead land, unknown planet"
+  },
+  {
+   "id": "look-whitefar",
+   "job": [
+    "places"
+   ],
+   "world": [
+    "white-ice"
+   ],
+   "sec": [
+    2.5,
+    4.7
+   ],
+   "scene": "second-look/s142",
+   "seen": "r7 572.73-576.4",
+   "shows": "the same land from the side, crystals near, the two far",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "as before"
+  },
+  {
+   "id": "look-doorball",
+   "job": [
+    "mechanism",
+    "compare"
+   ],
+   "world": [
+    "chart-black"
+   ],
+   "sec": [
+    4.3,
+    8.1
+   ],
+   "scene": "second-look/s143",
+   "seen": "r7 549.97-556.1",
+   "shows": "home ball with calm lines, then it opens like a door and shows its core",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "planet, cell, battery, fruit"
+  },
+  {
+   "id": "look-embertitle",
+   "job": [
+    "chapter"
+   ],
+   "world": [
+    "ember"
+   ],
+   "sec": [
+    2.0,
+    3.8
+   ],
+   "scene": "second-look/s144",
+   "seen": "r7 606.5-609.4",
+   "shows": "chapter title under a ceiling of fire",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "title of any chapter"
+  },
+  {
+   "id": "look-heatturn",
+   "job": [
+    "bridge",
+    "places"
+   ],
+   "world": [
+    "warm"
+   ],
+   "sec": [
+    7.5,
+    13.9
+   ],
+   "scene": "second-look/s145",
+   "seen": "r7 617.3-628.0",
+   "shows": "heat turns from red to green without a cut, two tiny ones fall through",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "mood that changes, fever that falls"
+  },
+  {
+   "id": "look-greenslide",
+   "job": [
+    "person",
+    "places"
+   ],
+   "world": [
+    "swamp"
+   ],
+   "sec": [
+    1.8,
+    3.2
+   ],
+   "scene": "second-look/s146",
+   "seen": "r7 627.97-630.4",
+   "shows": "two slide head down through the green",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "fall, sleep, water"
+  },
+  {
+   "id": "look-dusthands",
+   "job": [
+    "person",
+    "wonder"
+   ],
+   "world": [
+    "swamp"
+   ],
+   "sec": [
+    2.2,
+    4.2
+   ],
+   "scene": "second-look/s147",
+   "seen": "r7 630.4-633.6",
+   "shows": "through the own helmet: both hands, dust flows to us",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "diver, doctor, smith"
+  },
+  {
+   "id": "look-marblerise",
+   "job": [
+    "turn",
+    "places"
+   ],
+   "world": [
+    "marble"
+   ],
+   "sec": [
+    6.6,
+    12.3
+   ],
+   "scene": "second-look/s148",
+   "seen": "r7 654.17-663.7",
+   "shows": "a border of living marble rises from below",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "sea of metal, dream, chaos"
+  },
+  {
+   "id": "look-marbleball",
+   "job": [
+    "reveal",
+    "places"
+   ],
+   "world": [
+    "marble"
+   ],
+   "sec": [
+    4.3,
+    7.9
+   ],
+   "scene": "second-look/s149",
+   "seen": "r7 707.3-713.4",
+   "shows": "whole ball cut open with marble inside, in rings",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "planet, eye, mind"
+  },
+  {
+   "id": "look-marblefar",
+   "job": [
+    "places",
+    "wonder"
+   ],
+   "world": [
+    "marble"
+   ],
+   "sec": [
+    6.9,
+    12.7
+   ],
+   "scene": "second-look/s150",
+   "seen": "r7 713.43-723.2",
+   "shows": "marble to the horizon, one dark thing drifts",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "core of a planet, sea, thought"
+  },
+  {
+   "id": "look-darkhelper",
+   "job": [
+    "turn",
+    "joke"
+   ],
+   "world": [
+    "marble"
+   ],
+   "sec": [
+    6.7,
+    12.5
+   ],
+   "scene": "second-look/s151",
+   "seen": "r7 723.2-732.8",
+   "shows": "two before the marble, the helper goes dark and wakes again",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "machine that fails, friend who sleeps"
+  },
+  {
+   "id": "look-sparkup",
+   "job": [
+    "bridge"
+   ],
+   "world": [
+    "swamp"
+   ],
+   "sec": [
+    1.8,
+    3.4
+   ],
+   "scene": "second-look/s152",
+   "seen": "r7 732.8-733.6",
+   "shows": "a spark leaves upward, the corner text runs backwards",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "way back, end of a journey"
+  },
+  {
+   "id": "look-t_looptable",
+   "job": [
+    "end"
+   ],
+   "world": [
+    "night"
+   ],
+   "sec": [
+    1.9,
+    3.5
+   ],
+   "scene": "second-look-tall/s24",
+   "seen": "r8 68.57-71.2",
+   "shows": "upright: end picture is the first picture: the short film runs on without a seam",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "end of every short"
+  },
+  {
+   "id": "look-cracktitle",
+   "job": [
+    "hook"
+   ],
+   "world": [
+    "dread"
+   ],
+   "sec": [
+    1.9,
+    3.5
+   ],
+   "scene": "second-look/s153",
+   "seen": "r2 0.0-0.9",
+   "shows": "film title in a crack of light, beams turn behind, then the face behind it",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "any film title about a danger"
+  },
+  {
+   "id": "look-blurtitle",
+   "job": [
+    "chapter",
+    "hook"
+   ],
+   "world": [
+    "dread"
+   ],
+   "sec": [
+    2.9,
+    5.5
+   ],
+   "scene": "second-look/s154",
+   "seen": "r2 207.47-209.3",
+   "shows": "title words rise before a face that goes out of focus, a white line wipes it away",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "any film title"
+  },
+  {
+   "id": "look-flythrough",
+   "job": [
+    "hook",
+    "places"
+   ],
+   "world": [
+    "lake-day"
+   ],
+   "sec": [
+    1.8,
+    3.4
+   ],
+   "scene": "second-look/s155",
+   "seen": "r2 2.23-3.3",
+   "shows": "flight out of dark leaves into a bright world, somebody carries a thing",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "start of any world"
+  },
+  {
+   "id": "look-worldname",
+   "job": [
+    "places",
+    "bridge"
+   ],
+   "world": [
+    "space"
+   ],
+   "sec": [
+    2.0,
+    3.8
+   ],
+   "scene": "second-look/s156",
+   "seen": "r2 5.8-7.6",
+   "shows": "a world with its name, the picture closes to a disc and opens the next",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "planet, land, company"
+  },
+  {
+   "id": "look-calmdark",
+   "job": [
+    "turn",
+    "cause"
+   ],
+   "world": [
+    "dread"
+   ],
+   "sec": [
+    1.8,
+    3.4
+   ],
+   "scene": "second-look/s157",
+   "seen": "r2 11.83-13.8",
+   "shows": "calm animals turn dark, eyes glow, smoke rises",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "carriers of an illness, friends who change"
+  },
+  {
+   "id": "look-corelens",
+   "job": [
+    "mechanism",
+    "spread"
+   ],
+   "world": [
+    "flesh"
+   ],
+   "sec": [
+    5.2,
+    9.8
+   ],
+   "scene": "second-look/s158",
+   "seen": "r2 18.43-26.0",
+   "shows": "lens on the core of a cell, then small ones leave in pulses",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "factory, phone, rumour"
+  },
+  {
+   "id": "look-germpair",
+   "job": [
+    "compare",
+    "joke"
+   ],
+   "world": [
+    "organ-pink"
+   ],
+   "sec": [
+    3.4,
+    6.4
+   ],
+   "scene": "second-look/s159",
+   "seen": "r2 64.13-69.1",
+   "shows": "two cute germs talk in a lens",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "two kinds of anything"
+  },
+  {
+   "id": "look-anchorhill",
+   "job": [
+    "loss",
+    "number"
+   ],
+   "world": [
+    "dread"
+   ],
+   "sec": [
+    7.1,
+    13.1
+   ],
+   "scene": "second-look/s160",
+   "seen": "r2 150.97-161.1",
+   "shows": "villain flies over a row of signs, the row becomes a hill",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "graves, wrecks, closed shops"
+  },
+  {
+   "id": "look-reddrown",
+   "job": [
+    "spread",
+    "person"
+   ],
+   "world": [
+    "dread"
+   ],
+   "sec": [
+    7.7,
+    14.3
+   ],
+   "scene": "second-look/s161",
+   "seen": "r2 165.77-176.7",
+   "shows": "everything drowns in red, a planet rises, a lens opens to one room",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "pandemic, crisis, war"
+  },
+  {
+   "id": "look-t_coinpush",
+   "job": [
+    "number"
+   ],
+   "world": [
+    "space"
+   ],
+   "sec": [
+    2.2,
+    4.2
+   ],
+   "scene": "second-look-tall/s25",
+   "seen": "r11 55.63-58.2",
+   "shows": "upright: somebody rolls a coin as large as they are",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "price of anything"
+  },
+  {
+   "id": "look-t_lakecup",
+   "job": [
+    "person",
+    "joke"
+   ],
+   "world": [
+    "lake-day"
+   ],
+   "sec": [
+    3.4,
+    6.4
+   ],
+   "scene": "second-look-tall/s26",
+   "seen": "r11 73.3-78.2",
+   "shows": "upright: somebody walks in with a cup before a lake, clouds with sun glasses",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "cost of a small thing"
+  },
+  {
+   "id": "look-worldwindow",
+   "job": [
+    "wonder",
+    "hook"
+   ],
+   "world": [
+    "night"
+   ],
+   "sec": [
+    4.3,
+    8.1
+   ],
+   "scene": "second-look/s162",
+   "seen": "r5 0.0-6.2",
+   "shows": "child before a window whose world changes",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "television, book, dream"
+  },
+  {
+   "id": "look-mouthfill",
+   "job": [
+    "joke",
+    "person"
+   ],
+   "world": [
+    "studio"
+   ],
+   "sec": [
+    3.1,
+    5.7
+   ],
+   "scene": "second-look/s163",
+   "seen": "r5 72.4-76.8",
+   "shows": "a strained face fills the picture",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "effort, pain, anger"
+  },
+  {
+   "id": "look-sawplayer",
+   "job": [
+    "joke"
+   ],
+   "world": [
+    "studio"
+   ],
+   "sec": [
+    2.2,
+    4.2
+   ],
+   "scene": "second-look/s164",
+   "seen": "r5 98.13-101.3",
+   "shows": "musician from near, wild drawn edges, notes as zigzag",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "noise, bad try"
+  },
+  {
+   "id": "look-starover",
+   "job": [
+    "turn",
+    "hope"
+   ],
+   "world": [
+    "studio"
+   ],
+   "sec": [
+    2.4,
+    4.5
+   ],
+   "scene": "second-look/s165",
+   "seen": "r5 111.0-114.5",
+   "shows": "a warm star appears over somebody who gave up",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "idea, help, letter"
+  },
+  {
+   "id": "look-litface",
+   "job": [
+    "discovery",
+    "wonder"
+   ],
+   "world": [
+    "studio"
+   ],
+   "sec": [
+    2.9,
+    5.3
+   ],
+   "scene": "second-look/s166",
+   "seen": "r5 116.83-120.9",
+   "shows": "light comes over a face from below, eyes turn gold",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "treasure, idea, screen"
+  },
+  {
+   "id": "look-circlehug",
+   "job": [
+    "end",
+    "person"
+   ],
+   "world": [
+    "gold"
+   ],
+   "sec": [
+    1.8,
+    3.2
+   ],
+   "scene": "second-look/s167",
+   "seen": "r5 130.17-131.7",
+   "shows": "circle closes on somebody who hugs the thing",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "success, love for a thing"
+  },
+  {
+   "id": "look-screenback",
+   "job": [
+    "turn",
+    "person"
+   ],
+   "world": [
+    "indigo"
+   ],
+   "sec": [
+    4.1,
+    7.5
+   ],
+   "scene": "second-look/s168",
+   "seen": "r5 232.57-243.4",
+   "shows": "out of the screen to the one who sits before it, then the screen goes off",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "end of a story in a machine"
   }
  ]
 }

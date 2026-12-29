@@ -3,7 +3,7 @@ recipe.py find WORD [WORD ...]       jobs (hook number cause ...), worlds or wor
 recipe.py show ID                    everything about one
 recipe.py take ID FILM_FOLDER NEW_ID copies the finished scene with its rigs and picture entries to the end of film.json (then change subject, colours, names, words, times)
 recipe.py plan FILM_FOLDER           which recipes the film uses ("recipe":"id" on a scene) and what is one-sided"""
-import sys,os,json,re
+import sys,os,json,re,math
 S=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); D=json.load(open(S+'/library/recipes.json')); R={r['id']:r for r in D['recipes']}; A=sys.argv[1:]
 def short(r): return f"{r['id']:22} {'COPY ' if 'scene' in r else 'build'} {'/'.join(r['job']):34} {'/'.join(r['world']):18} {r['sec'][0]}-{r['sec'][1]} s  {r['shows']}"
 def src(r):
@@ -15,9 +15,25 @@ def pick(o,k):
             else: yield from pick(b,k)
     elif isinstance(o,list):
         for a in o: yield from pick(a,k)
+def held():
+    """recipe -> words of everything that stands in its scene (kinds, the pieces they are drawn from)"""
+    Q=json.load(open(S+'/library/parts.json'))['parts']; o={}; f={}
+    for r in R.values():
+        if 'scene' not in r: continue
+        d,i=r['scene'].split('/'); f.setdefault(d,None)
+        if f[d] is None: p=f'{S}/example/{d}/film.json'; f[d]={x['id']:x for x in json.load(open(p))['scenes']} if os.path.exists(p) else {}
+        k=[x for x in pick(f[d].get(i,{}),'kind') if isinstance(x,str)]; k+=[u for x in k for u in Q.get(x,{}).get('uses',[])]
+        o[r['id']]=' '.join(f"{x} {Q[x]['what']} {Q[x]['words']}" for x in dict.fromkeys(k) if x in Q).lower()
+    return o
 def find(q):
-    score=lambda r:sum((3*(w in r['job'])+2*(w in r['world'])+(w in json.dumps(r,ensure_ascii=False))) for w in q); L=[r for r in R.values() if score(r)]
-    for r in sorted(L,key=lambda r:(-score(r),'scene' not in r)): print(short(r))
+    H=held(); q=[w.lower() for w in q]; one=lambda w:w[:-1] if len(w)>4 and w.endswith('s') and not w.endswith('ss') else w
+    A=[json.dumps(r,ensure_ascii=False).lower()+H.get(r['id'],'') for r in R.values()]; rare={w:math.log(1+len(A)/(1+sum(bool(re.search(r'\b'+re.escape(one(w)),x)) for x in A)))/3 for w in q}   # a word few scenes have counts more
+    def score(r):
+        t=json.dumps(r,ensure_ascii=False).lower(); h=H.get(r['id'],'')
+        return sum(3*(w in r['job'])+2*(w in r['world'])+rare[w]*(bool(re.search(r'\b'+re.escape(one(w)),t))+.8*bool(re.search(r'\b'+re.escape(one(w)),h))) for w in q)
+    L=sorted((r for r in R.values() if score(r)),key=lambda r:(-score(r),'scene' not in r))
+    for r in L[:40]: print(short(r))
+    if len(L)>40: print(f'... {len(L)-40} more: add a word')
     if not L: print('nothing; jobs are: '+', '.join(f'{k} ({v})' for k,v in D['jobs'].items()))
 def take(i,F,new):
     r=R[i]

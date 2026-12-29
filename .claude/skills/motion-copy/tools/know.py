@@ -2,7 +2,7 @@
 """The one door to everything the skill knows, so that nobody reads whole files.
 know.py pack ROLE              the brief of an agent + exactly the pages it needs (ROLE = a file of agents/, or director)
 know.py pages ROLE             the pages alone (an agent started by its own type already has its brief)
-know.py find WORD .. [in moves|things|lessons|look|hand|laws|script|exams]   single rows and lines, best first, at most 14
+know.py find WORD .. [in moves|things|lessons|look|hand|laws|script|exams]   single rows and lines, best first, at most 14; without `in` also scenes to copy and pieces to draw with
 know.py names things|moves     only the names, to see what there is
 know.py size                   what every pack costs in tokens
 know.py note lesson FILM "..." | note exam "| row |"   put something learned in its place
@@ -33,6 +33,8 @@ def units(p):
     h=''
     for q in rd(p).split('\n'):
         if q.startswith('#'): h=q.strip('# ')[:40]
+        elif len(q)>900 and q.count(' · ')>4:   # a long list of drawings: every one is a row of its own
+            for x in q.split(' · '): yield h,x.split(' stage 720x1280): ')[-1].split('`): ')[-1].strip()
         elif len(q)>25 and not re.match(r'\|[-| ]+$',q): yield h,q.strip()
 def names(w):
     if w=='things': return 'Things the engine draws (row: know.py find NAME in things): '+' '.join(dict.fromkeys(k for m in re.findall(r'(?m)^\| (\*\*[^|]*)',rd('lookup/OBJECTS.md')) for k in re.findall(r'\*\*([^*]+)\*\*',m)))
@@ -46,7 +48,14 @@ def find(a):
             l=q.lower(); n=sum(w in l for w in W)
             if n: R.append((-n,-sum(bool(re.search(r'\b'+re.escape(w)+r'\b',l[:60])) for w in W),len(q),p,h,q))
     for n,_,_,p,h,q in sorted(R)[:14]: print(f'{os.path.basename(p)[:-3]} / {h}: {q[:420]}'+(' ...' if len(q)>420 else ''))
-    print(f'({len(R)} found)'+('' if R else ' other words? also tools/parts.py find, recipe.py find, shots.py find'))
+    T=[]
+    if F==[p for k,v in C.items() if k!='exams' for p in v]:   # everything asked: scenes and pieces too
+        run=lambda t:subprocess.run([sys.executable,f'{S}/tools/{t}.py','find',*a],stdout=subprocess.PIPE,text=True).stdout.split('\n')
+        x=[l[:190] for l in run('recipe') if l.strip() and not l.startswith(('nothing','...'))][:7]; b=run('parts'); y=[l[:170] for l in b[1:b.index(next(l for l in b if l.startswith('STUDIED')))]][:7]
+        if x: print('SCENES to copy (recipe.py show|take ID)'); [print('  '+l) for l in x]
+        if y: print('PIECES to draw with (parts.py show NAME)'); [print(l) for l in y]
+        T=x+y
+    print(f'({len(R)} rows'+(f', {len(T)} scenes and pieces' if T else '')+')'+('' if R or T else ' other words? also tools/shots.py find'))
 def kinds():
     K={}
     for f in glob.glob(S+'/engine/src/things/*.tsx')+[S+'/engine/src/objects.tsx']:

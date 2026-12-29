@@ -78,6 +78,10 @@ def gather():
         if doc and not Q[n]['what']: Q[n]['what']=doc[:200]
         Q[n]['props']=prop[:160]
         if src and Q[n]['file']==f: Q[n]['from']=src[:12]
+    for k,(g,t) in K.items():   # which pieces stand in a whole picture: so that `find octopus` also brings the scenes with one
+        if k in Q and Q[k].get('kind'):
+            u=[f'{n}@{g[:-4]}' if f'{n}@{g[:-4]}' in Q else n for n in dict.fromkeys(re.findall(r'<([A-Z]\w+)[ />]',t))]
+            Q[k]['uses']=[n for n in u if n in Q][:14]
     say={}   # words for pieces that have none: their row in the catalogue, else what their scene tells
     for p in glob.glob(H+'/example/*/film.json'):
         for c in scenes(os.path.dirname(p)):
@@ -88,7 +92,7 @@ def gather():
         if not q['what'] and say.get(n): q['what']=say[n].strip()[:160]
     save(); print(len(Q),'pieces,',new,'new,',sum(not(q['what'] or q['words']) for q in Q.values()),'without a word on them')
 def save(): json.dump(S,open(F,'w'),ensure_ascii=False,indent=0)
-def line(n,q): return f"{n:12} {q['mark']:5} {q['file']:14} {q['what'] or (shots(q['from'][0][0])[q['from'][0][1]].get('see','') if q.get('from') else '')}"[:230]
+def line(n,q): return f"{n:12} {q['mark']:5} {q['file']:14} {q['what'] or q['words'] or (shots(q['from'][0][0])[q['from'][0][1]].get('see','') if q.get('from') else '')}"[:230]
 def find(W):
     W=[w.lower().rstrip('s') for w in W]; R=[]
     for n,q in Q.items():

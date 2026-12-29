@@ -1542,6 +1542,14 @@
    },
    {
     "shots": [
+     83,
+     83
+    ],
+    "scene": "second-look/s141",
+    "weak": "main crystal bigger, seams plain"
+   },
+   {
+    "shots": [
      84,
      84
     ],
@@ -1550,11 +1558,35 @@
    },
    {
     "shots": [
+     85,
+     85
+    ],
+    "scene": "second-look/s143",
+    "weak": "opens .2 s later"
+   },
+   {
+    "shots": [
      86,
      86
     ],
     "scene": "found/s12",
     "weak": "no names"
+   },
+   {
+    "shots": [
+     87,
+     87
+    ],
+    "scene": "depths/s02",
+    "weak": "the film repeats its own picture here (r7 84)"
+   },
+   {
+    "shots": [
+     88,
+     88
+    ],
+    "scene": "second-look/s142",
+    "weak": "stones flatter"
    },
    {
     "shots": [
@@ -1590,6 +1622,46 @@
    },
    {
     "shots": [
+     94,
+     94
+    ],
+    "scene": "second-look/s144",
+    "weak": "ceiling edge hard"
+   },
+   {
+    "shots": [
+     95,
+     95
+    ],
+    "scene": "second-look/s40",
+    "weak": "the film repeats its own picture here (r7 55)"
+   },
+   {
+    "shots": [
+     96,
+     96
+    ],
+    "scene": "second-look/s145",
+    "weak": "more bands, less calm"
+   },
+   {
+    "shots": [
+     97,
+     97
+    ],
+    "scene": "second-look/s146",
+    "weak": "bodies stiff"
+   },
+   {
+    "shots": [
+     98,
+     98
+    ],
+    "scene": "second-look/s147",
+    "weak": "gloves simple, camera in too little"
+   },
+   {
+    "shots": [
      99,
      99
     ],
@@ -1611,6 +1683,14 @@
     ],
     "scene": "systems/s16",
     "weak": "words missing"
+   },
+   {
+    "shots": [
+     102,
+     102
+    ],
+    "scene": "second-look/s148",
+    "weak": "bodies upright too long"
    },
    {
     "shots": [
@@ -1646,6 +1726,38 @@
    },
    {
     "shots": [
+     107,
+     107
+    ],
+    "scene": "second-look/s149",
+    "weak": "outer shell plain"
+   },
+   {
+    "shots": [
+     108,
+     108
+    ],
+    "scene": "second-look/s150",
+    "weak": "folds even in size"
+   },
+   {
+    "shots": [
+     109,
+     109
+    ],
+    "scene": "second-look/s151",
+    "weak": "finger reads as hush"
+   },
+   {
+    "shots": [
+     110,
+     110
+    ],
+    "scene": "second-look/s152",
+    "weak": "slower than theirs"
+   },
+   {
+    "shots": [
      111,
      111
     ],
@@ -1678,6 +1790,14 @@
    }
   ],
   "r3": [
+   {
+    "shots": [
+     0,
+     0
+    ],
+    "scene": "second-look/s154",
+    "weak": "the film repeats its own picture here (r2 40)"
+   },
    {
     "shots": [
      1,
@@ -1978,6 +2098,14 @@
   "r2": [
    {
     "shots": [
+     0,
+     0
+    ],
+    "scene": "second-look/s153",
+    "weak": "letters plainer"
+   },
+   {
+    "shots": [
      1,
      1
     ],
@@ -1986,10 +2114,26 @@
    },
    {
     "shots": [
+     2,
+     2
+    ],
+    "scene": "second-look/s155",
+    "weak": "flight slower"
+   },
+   {
+    "shots": [
      3,
      3
     ],
     "scene": "places/s15",
+    "weak": ""
+   },
+   {
+    "shots": [
+     4,
+     4
+    ],
+    "scene": "second-look/s156",
     "weak": ""
    },
    {
@@ -2002,6 +2146,14 @@
    },
    {
     "shots": [
+     6,
+     6
+    ],
+    "scene": "second-look/s157",
+    "weak": "smoke shows its discs"
+   },
+   {
+    "shots": [
      7,
      7
     ],
@@ -2010,11 +2162,27 @@
    },
    {
     "shots": [
+     8,
+     9
+    ],
+    "scene": "second-look/s158",
+    "weak": "outlet small"
+   },
+   {
+    "shots": [
      10,
      10
     ],
     "scene": "living/s06",
     "weak": ""
+   },
+   {
+    "shots": [
+     11,
+     11
+    ],
+    "scene": "second-look/s105",
+    "weak": "the same drawing with mode:\"pairs\""
    },
    {
     "shots": [
@@ -2039,6 +2207,14 @@
     ],
     "scene": "second-look/s106",
     "weak": "knees stiff"
+   },
+   {
+    "shots": [
+     15,
+     15
+    ],
+    "scene": "second-look/s159",
+    "weak": "background simpler"
    },
    {
     "shots": [
@@ -2122,11 +2298,27 @@
    },
    {
     "shots": [
+     30,
+     30
+    ],
+    "scene": "second-look/s160",
+    "weak": "hill runs together"
+   },
+   {
+    "shots": [
      31,
      32
     ],
     "scene": "second-look/s112",
     "weak": ""
+   },
+   {
+    "shots": [
+     33,
+     33
+    ],
+    "scene": "second-look/s161",
+    "weak": "ink flat, trail plain"
    },
    {
     "shots": [
@@ -2167,6 +2359,14 @@
     ],
     "scene": "second-look/s116",
     "weak": "arms barely throw"
+   },
+   {
+    "shots": [
+     40,
+     41
+    ],
+    "scene": "second-look/s154",
+    "weak": "blurred face flatter"
    }
   ],
   "r10": [
@@ -2281,6 +2481,14 @@
     ],
     "scene": "second-look-tall/s22",
     "weak": ""
+   },
+   {
+    "shots": [
+     17,
+     17
+    ],
+    "scene": "awake/s04",
+    "weak": "the film repeats its own picture here (r10 13)"
    },
    {
     "shots": [
@@ -2467,9 +2675,25 @@
     ],
     "scene": "second-look-tall/s13",
     "weak": ""
+   },
+   {
+    "shots": [
+     23,
+     24
+    ],
+    "scene": "second-look-tall/s24",
+    "weak": ""
    }
   ],
   "r5": [
+   {
+    "shots": [
+     0,
+     0
+    ],
+    "scene": "second-look/s162",
+    "weak": "worlds simple"
+   },
    {
     "shots": [
      1,
@@ -2632,6 +2856,14 @@
    },
    {
     "shots": [
+     21,
+     21
+    ],
+    "scene": "second-look/s163",
+    "weak": "fewer folds"
+   },
+   {
+    "shots": [
      22,
      22
     ],
@@ -2672,6 +2904,14 @@
    },
    {
     "shots": [
+     27,
+     27
+    ],
+    "scene": "second-look/s164",
+    "weak": "fiddle half hidden"
+   },
+   {
+    "shots": [
      28,
      28
     ],
@@ -2696,11 +2936,27 @@
    },
    {
     "shots": [
+     31,
+     31
+    ],
+    "scene": "second-look/s165",
+    "weak": "figure toppled, not slumped"
+   },
+   {
+    "shots": [
      32,
      32
     ],
     "scene": "second-look/s135",
     "weak": ""
+   },
+   {
+    "shots": [
+     33,
+     33
+    ],
+    "scene": "second-look/s166",
+    "weak": "hand simple"
    },
    {
     "shots": [
@@ -2725,6 +2981,14 @@
     ],
     "scene": "two-powers/d",
     "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     37,
+     37
+    ],
+    "scene": "second-look/s167",
+    "weak": "figure small"
    },
    {
     "shots": [
@@ -2912,6 +3176,14 @@
    },
    {
     "shots": [
+     66,
+     66
+    ],
+    "scene": "second-look/s168",
+    "weak": "face always from the side"
+   },
+   {
+    "shots": [
      67,
      67
     ],
@@ -2920,11 +3192,43 @@
    },
    {
     "shots": [
+     68,
+     68
+    ],
+    "scene": "second-look/s168",
+    "weak": "face always from the side"
+   },
+   {
+    "shots": [
      69,
      71
     ],
     "scene": "second-look/s30",
     "weak": "cloud bits plainer"
+   },
+   {
+    "shots": [
+     72,
+     72
+    ],
+    "scene": "second-look/s166",
+    "weak": "the film repeats its own picture here (r5 33)"
+   },
+   {
+    "shots": [
+     73,
+     73
+    ],
+    "scene": "second-look/s136",
+    "weak": "the film repeats its own picture here (r5 34)"
+   },
+   {
+    "shots": [
+     74,
+     74
+    ],
+    "scene": "second-look/s167",
+    "weak": "the film repeats its own picture here (r5 37)"
    },
    {
     "shots": [
@@ -3106,6 +3410,14 @@
    },
    {
     "shots": [
+     17,
+     17
+    ],
+    "scene": "second-look-tall/s25",
+    "weak": "lower third empty"
+   },
+   {
+    "shots": [
      18,
      18
     ],
@@ -3135,6 +3447,14 @@
     ],
     "scene": "everyday/s17",
     "weak": "upright picture made wide"
+   },
+   {
+    "shots": [
+     22,
+     22
+    ],
+    "scene": "second-look-tall/s26",
+    "weak": "front arm stiff"
    }
   ],
   "r4": [

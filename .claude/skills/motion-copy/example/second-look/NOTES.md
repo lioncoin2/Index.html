@@ -55,3 +55,13 @@ Left out on purpose: shots that repeat a rebuilt one, and shots that live only f
 50. Plates pop from scale .3 with both sides together, never as slivers.
 51. A picture gets sharp in steps: 8, 12, 16, 32, 64 squares within 1.4 s.
 52. Three who jump need three clocks: .5, .62 and .76 s.
+53. Marble is not a rainbow: one navy vein only .05 of the colour ladder wide, pale colours on both sides of it, hot colours only above .65.
+54. Red turns into green without a cut: one long ladder of 16 colours, and the window slides .35 of it in 10 s.
+55. Marble inside a cut ball needs folds about a tenth of the ball wide; larger ones look like blots.
+56. The edge of a world without a line: a mask blurred 15 px and a rim in the colour of the air, blurred 36 px.
+57. Title before a face: the face goes from sharp to 11 px blur in .6 s while the first word rises; the second comes .85 s later and lifts the first by 62 px; then only 4 % growth. A slanted white line crosses in .95 s.
+58. A flight through leaves is one camera value and planes at depths 1.6 to 9. The dark near planes are gone at 60 % of the time; the hero grows about four times.
+59. A hole that closes on a person goes from radius 470 to 178 in .55 s and back to 190; the person grows 1.4 times in the same time, or the face is lost.
+60. A screen goes off: squeezed to a line in .1 s, line for .3 s, point for .6 s, then .6 s of dark with one blink. Face and room lose their colour within .12 s.
+61. To show how many: the camera falls to .27 in 3.8 s and slides while the villain grows from .6 to 1; the gap between the two tells the number.
+62. Hand-drawn unrest: shift all edges by 13 px with a new seed 8 times a second.

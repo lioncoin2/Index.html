@@ -180,6 +180,10 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - Few in a dark crowd light up singly, .5 s apart, then 1 s of rest for the number. `second-look 43`
 - A light dies in three steps, .8 s apart, never evenly. `second-look 46`
 - The number rises .8 s before its red glow. `second-look 47`
+- Marble is not a rainbow: one navy vein only .05 of the colour ladder wide, pale colours on both sides of it, hot colours only above .65. `second-look 53`
+- Red turns into green without a cut: one long ladder of 16 colours, and the window slides .35 of it in 10 s. `second-look 54`
+- The edge of a world without a line: a mask blurred 15 px and a rim in the colour of the air, blurred 36 px. `second-look 56`
+- A flight through leaves is one camera value and planes at depths 1.6 to 9. The dark near planes are gone at 60 % of the time; the hero grows about four times. `second-look 58`
 - A silhouette below a line is the cheapest strong picture: the same person twice, cut at the line, once in colours, once flat. `short 3`
 - Punish and pay are the same picture twice: same mazes, same judge, other colour. Only then the viewer sees that the way, not the work, is paid. `shortcut 1`
 - Edges of a picture carry a second colour (blue round the green floor light). One glow alone made the scene grey and empty. `shortcut 8`
@@ -253,6 +257,8 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - A kind face that lies: the mask comes in .2 s and holds 3.6 s; then a turn of 14 degrees, a warm edge from behind and the mask goes dark. `second-look 32`
 - A giant comes by its arms: they are there first, the head follows 1.2-1.7 s later. `second-look 39`
 - Beams over a face: full strength behind it, .26 before it. `second-look 48`
+- A hole that closes on a person goes from radius 470 to 178 in .55 s and back to 190; the person grows 1.4 times in the same time, or the face is lost. `second-look 59`
+- Hand-drawn unrest: shift all edges by 13 px with a new seed 8 times a second. `second-look 62`
 - A person drawn by the engine looks alive when three things meet: the whole body follows one measurement, limbs are one bending line and not two sticks, near and far limb have two tones. `short 1`
 - Falling is told by the ground that leaves the picture, not by the body: after .8 s the body nearly stands still. `short 4`
 - A trick must be seen with the hand that does it: cube is pressed flat, rubbed out, jumped over; one after the other, all three stay on the screen, then the name. `shortcut 3`
@@ -283,6 +289,7 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - Three rounds of repairs without a studied frame open: 49, 60, 60. The same four subjects put together from pieces that were drawn beside studied frames changed more in one hour than in all three rounds. Order: find the shot, open it, copy its matter as a piece, then build the subject from pieces. `nature 14`
 - Mass is made by camera, not by speed: 1 block, a row, three rows, five rows; then the rows run against each other and the picture is cut four times without changing it. `prize 3`
 - The camera cut drops the speakers to the lower edge so that the room above them can fill: make the room before the crowd comes. `rebels 5`
+- Marble inside a cut ball needs folds about a tenth of the ball wide; larger ones look like blots. `second-look 55`
 - A row of cabinets is one wall: only the height of its upper and lower edge changes with x; every door, lamp and bar is cut from that wall. The floor is the same wall upside down at .16. `systems 1`
 
 ## movement
@@ -341,6 +348,7 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - Last one alone: partner leaves to the side in 1 s, 1 s of nothing, camera sinks to the gate under it, the light goes down. `rebels 12`
 - A tumbling body turns once in 3.7 s; faster looks like a toy. `second-look-tall 3`
 - A map slides evenly at 97 px a second without easing; each name follows its point by .15 s. `second-look-tall 5`
+- A short film that runs on without a seam: the last .25 s stands still on the exact numbers of the first picture; smile and lights in the eyes die 1.5 s before. `second-look-tall 7`
 - Year run: the plate stays and rubber-bands (leaves in .17 s, front edge first, stretched 1.6 times; the new one lands after .13 s, its back edge .1 s later); the picture changes by an exposure burn: .13 s up, .03 s white, .17 s down, dark things vanish last. `second-look 1`
 - A picture of .9 s rests .2 s after the cut and then does one thing only; neighbouring grounds change hue. `second-look 2`
 - A new card pops from .2 to 1.09 of its size in .17 s and settles by .33 s; the old cards start to make room .26 s before it opens. Inside, the picture begins at .86 size, so its middle is seen first. `second-look 3`
@@ -371,6 +379,9 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - A plate opens from a bar 10 px high in .3 s; a picture on a page becomes the scene in .72 s. `second-look 45`
 - A picture gets sharp in steps: 8, 12, 16, 32, 64 squares within 1.4 s. `second-look 51`
 - Three who jump need three clocks: .5, .62 and .76 s. `second-look 52`
+- Title before a face: the face goes from sharp to 11 px blur in .6 s while the first word rises; the second comes .85 s later and lifts the first by 62 px; then only 4 % growth. A slanted white line crosses in .95 s. `second-look 57`
+- A screen goes off: squeezed to a line in .1 s, line for .3 s, point for .6 s, then .6 s of dark with one blink. Face and room lose their colour within .12 s. `second-look 60`
+- To show how many: the camera falls to .27 in 3.8 s and slides while the villain grows from .6 to 1; the gap between the two tells the number. `second-look 61`
 - The turn from good to bad needs no new place: the same picture under a dark sheet (.86) in .55 s, and nobody misses the change. `short 2`
 - Points on a thread must run 150 px a second; at 50 the net looked asleep (a third of the movement). `short 5`
 - Failure needs time (10 s of lines that turn back), cheating needs one (dot, bow, flag white). The difference in length is the message. `shortcut 2`
