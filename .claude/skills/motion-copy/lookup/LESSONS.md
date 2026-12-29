@@ -91,6 +91,9 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - Line of light: right angles, thick at the start and thin at the tip, square sparks at the corners, all corners sway 3 px. `board 4`
 - A light that switches in one frame flashes over the whole picture: a ramp of .1-.2 s, and only the thing itself becomes bright. `borrowed-name 4`
 - A group that turns `data-flat` in mid-scene went see-through until the finish forgot its old light (mended in `softdom.ts`). `borrowed-name 9`
+- All 68 scenes were drawn before one was measured beside the studied films: light 66 instead of 19-49, 4 % dark instead of 29-78. The user saw it at once. Measure five scenes, then draw (`tools/light.py`, law H14). `borrowed-name 10`
+- Darkening a finished picture works shape by shape, not as a veil: large far shapes one deep hue, people and pages untouched. A page or person that was not marked `data-fg` sinks into the wall. `borrowed-name 11`
+- Yellow and orange walls pulled down in light turn to olive mud: large ones take the ruling hue, small ones go to amber (`deep.ts`). Sand keeps its yellow only when the scene stays light (`k` .15). `borrowed-name 12`
 - Dark blurred shapes in the corners give a first plane, but the same four corners in every scene are seen as a pattern: other corners, sizes and softness for every scene. `common 2`
 - Copies are the same body at .9 of the brightness and in another hue; darker copies turn to mud. `crowd 8`
 - A turn to red of a whole picture: matrix on everything, but the crowd of points keeps a little of its own hue (.36 of red from green), else the picture falls from 250 tones to 180. `crowd 10`

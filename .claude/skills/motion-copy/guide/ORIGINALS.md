@@ -5,7 +5,7 @@ The look the user has already approved in other pictures (`library/look_lock.jso
 ## Three looks: `rich` always, the others only when asked for by name
 | name | the user calls it | what it is | models |
 |---|---|---|---|
-| **`rich`**, the standard | «تفاصيل الغامق بألوان كثير الألوان» | every detail of `night` (crowds, planks, shelves, breaking parts, cast shadows, large turned hero), in the colours of `bright` (four to six strong families, no black, no brown); `"soft"` finish | kinds `r_..`, `rich1-10.tsx` |
+| **`rich`**, the standard | «تفاصيل الغامق بألوان كثير الألوان» | every detail of `night` (crowds, planks, shelves, breaking parts, cast shadows, large turned hero), in the colours of `bright` (four to six strong families, no black, no brown); `"soft"` finish; **since the first long film always with "Deep light" (below)** | kinds `r_..`, `rich1-10.tsx` |
 | `bright`, only by name | «ألوان أكثر» | strong colours everywhere, four or five families, rich rooms, round toy-like forms with a soft run of colour, ground coloured, not black; no `"soft"` | kinds `h_..`, `bright1-8.tsx` |
 | `night`, only when asked for by name | «ألوان أغمق» | one light, the rest sinks into nearly black (H12), few large forms, `"soft"` finish | kinds `n_..`, `night1-3, 6-8.tsx` |
 
@@ -20,6 +20,15 @@ The user, after whole films in `bright` and `night`: the colours of `bright` ple
 6. **Crowd = single people:** coat, hair, skin from lists of six; the first row takes 16 % of the ground colour, each row farther away more, up to 72 %, so that a full hall stays behind the hero. Heads seen from behind never yellow or skin-coloured: they look bald.
 7. The light stays: one source, a lit field with sharp borders, cast shadows. Lamp off = the hue turns (orange, then violet and blue), never black.
 8. Small dark flying things (papers, stones, birds) in front of the picture: middle blue or violet with a light side, never navy blocks over the whole frame. Sections 1, 2, 4, 5 hold for all three (in `bright` a run of colour inside a large form is welcome); section 3 is written for `night`, of it `bright` keeps: one source named before drawing, one hero, the camera moves its place.
+
+### Deep light: the standard finish of `rich` (H14)
+Measured after the user saw it: our film light 66 of 100, 4 % dark; the studied ones 19-49 and 29-78 %. Half of their picture is nearly black-violet, ONE hue rules, only people and lamps shine.
+1. Paint bright and in full detail as above; the engine lowers each SHAPE (`things/deep.ts`): large far ones to a deep tone of one hue, small ones half, near the light less; people, writing, sun, lamps stay lit.
+2. Scene: `"soft":{"at":[x,y],"deep":{"at":[x,y],"r":560,"hue":290,"k":0.95}}`; `at` where the hero stands, `r` 480 room - 640 land. Model: all 68 of `example/borrowed-name/film.json`.
+3. **Hue by the story:** night, prison 245-275 · secret, money, name 285-325 · danger, court 340-5 · hospital, water 195-230 · day outside 255-270. Never 40-190 (brown, olive). Neighbours differ.
+4. **Rest:** two to four day scenes of a long film stay light (`k` .15-.6).
+5. People, animals, talking things, pages, cards: `tools/mark.py FILE Piece ..` (`data-fg="1"` on the group), else they sink into the wall.
+6. **Measure five scenes before drawing the rest:** `tools/light.py check PIC ..`.
 
 ## 1. People
 **Large faces: the eight approved ones are the model** (`things/faces.tsx`: `FaceBig`; kinds `faceeffort facefear facedoubt facesorrow facewonder faceanger facebliss facepain`; pictures locked in `look_lock.json`). The user chose them and their colours; no judge and no number overrides that. First the event, then its feeling, then its row in `library/face_worlds.json`: ONE light colours skin, hair, clothes and room together, a second large area stands against it, one small thing clashes. The same person changes colour when the feeling changes, and keeps skull, hair form and clothes, so that they are recognised. Folds, a shaped nose and fingers as in the eight are right there.

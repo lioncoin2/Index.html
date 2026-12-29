@@ -11,3 +11,6 @@ Plan with words, facts, light and cue words: `film.json`. Scenes: `engine/src/th
 - Something loose that hangs behind a head (a hat in a wall portrait) reads as part of the person: take it away or move it.
 - A cue word that also stands inside another word (out in about, two in ninety-two) fires too early: `film.py check` names it; write a longer phrase.
 - A group that turns `data-flat` in mid-scene went see-through until the finish forgot its old light (mended in `softdom.ts`).
+- All 68 scenes were drawn before one was measured beside the studied films: light 66 instead of 19-49, 4 % dark instead of 29-78. The user saw it at once. Measure five scenes, then draw (`tools/light.py`, law H14).
+- Darkening a finished picture works shape by shape, not as a veil: large far shapes one deep hue, people and pages untouched. A page or person that was not marked `data-fg` sinks into the wall.
+- Yellow and orange walls pulled down in light turn to olive mud: large ones take the ruling hue, small ones go to amber (`deep.ts`). Sand keeps its yellow only when the scene stays light (`k` .15).
