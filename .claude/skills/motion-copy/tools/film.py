@@ -364,7 +364,7 @@ def build(draft=False):
     if not os.path.lexists(W+'/node_modules'): os.symlink(C+'/node_modules',W+'/node_modules')
     shutil.copytree(D+'/pictures',W+'/public/film',dirs_exist_ok=True) if os.path.isdir(D+'/pictures') else None
     env=sound(T,sc,end,W+'/public/mix.wav'); K=tracks(); use={t['id'] for t in used(sc,'track')}; z=((540,960) if TALL else (960,540)) if draft else (P.get('w',1920),P.get('h',1080))
-    json.dump(dict(mute=bool(os.environ.get('MUTE')),title=P['title'],w=z[0],h=z[1],fps=FPS,length=end,digits=P.get('digits','ar'),mix=None,scenes=sc,pictures=pics(),rigs=P.get('rigs',{}),tracks={k:K[k] for k in use},bodies={k:v for k,v in bodies().items() if k in {b['id'] for b in used(sc,'body')}},voiceEnv=env),open(W+'/src/film.json','w'),ensure_ascii=False)
+    json.dump(dict(mute=bool(os.environ.get('MUTE')),soft=json.loads(os.environ['SOFT']) if os.environ.get('SOFT') else P.get('soft',False),title=P['title'],w=z[0],h=z[1],fps=FPS,length=end,digits=P.get('digits','ar'),mix=None,scenes=sc,pictures=pics(),rigs=P.get('rigs',{}),tracks={k:K[k] for k in use},bodies={k:v for k,v in bodies().items() if k in {b['id'] for b in used(sc,'body')}},voiceEnv=env),open(W+'/src/film.json','w'),ensure_ascii=False)
     sp.run(['npx','remotion','bundle','src/index.tsx','--out-dir',W+'/bundle','--log=error',*(['--bundle-cache=false'] if os.environ.get('NOCACHE') else [])],cwd=W,check=True); return W,end
 def still():
     from PIL import Image,ImageDraw
