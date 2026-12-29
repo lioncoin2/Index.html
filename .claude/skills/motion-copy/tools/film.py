@@ -345,7 +345,10 @@ def sound(T,sc,end,out):
     else:
         t=np.arange(n)/r
         for h,v in ((55,.03),(82.4,.018),(110,.014),(164.8,.007)): mu+=v*np.sin(2*np.pi*h*t)*(1+.35*np.sin(2*np.pi*t/7+h))
-    k=int(.12*r); v=np.sqrt(np.convolve(np.pad(vo**2,(k,k)),np.ones(k)/k,'same')[k:-k])[:n] if MEAS else np.zeros(n); duck=1-.6*np.clip(v/.05,0,1); fxd=fx*.8*(1-.35*np.clip(v/.05,0,1)); mix=vo+mu*duck+fxd; fd=int(.6*r); mix[-fd:]*=np.linspace(1,0,fd); mix=np.tanh(mix*1.05)
+    k=int(.12*r); v=np.sqrt(np.convolve(np.pad(vo**2,(k,k)),np.ones(k)/k,'same')[k:-k])[:n] if MEAS else np.zeros(n); u=v
+    if P.get('duck'):                                 # {"hold":1.4 seconds the music stays down after and before a word,"low":what is left of it}: short pauses stay quiet (guide/CRAFT.md)
+        g=r//50; e=v[:n//g*g].reshape(-1,g).max(1); h=int(P['duck'].get('hold',.9)*50); u=np.repeat(np.array([e[max(0,i-h):i+h//3+1].max() for i in range(len(e))]),g); u=np.pad(u,(0,n-len(u)),'edge'); q=int(.3*r); u=np.convolve(np.pad(u,(q,q),'edge'),np.ones(q)/q,'same')[q:-q]
+    duck=1-(1-P['duck'].get('low',.4) if P.get('duck') else .6)*np.clip(u/.05,0,1); fxd=fx*.8*(1-.35*np.clip(v/.05,0,1)); mix=vo+mu*duck+fxd; fd=int(.6*r); mix[-fd:]*=np.linspace(1,0,fd); mix=np.tanh(mix*1.05)
     w=wave.open(out,'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(r); w.writeframes((mix*32000).astype(np.int16).tobytes()); w.close(); b=os.path.dirname(out)
     if os.path.basename(b)=='sound':                  # for sfx.py check: the parts of the mix
         for nm,x in (('fx',fxd),('voice',vo),('music',mu*duck)): w=wave.open(f'{b}/{nm}.wav','wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(r); w.writeframes((np.clip(x,-1,1)*32000).astype(np.int16).tobytes()); w.close()

@@ -17,6 +17,10 @@ export const blinkK=(t:number,id:string,e=3.4)=>{const u=(t+R(id+'b')*e)%e;retur
 export const kf=(k:any,t:number,d=0)=>{if(!k||!k.length)return d;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<k[i][0]){const u=(t-k[i-1][0])/(k[i][0]-k[i-1][0]);return k[i-1][1]+(k[i][1]-k[i-1][1])*u*u*(3-2*u)}return k[k.length-1][1]};
 /** whole picture in stage pixels: use with x:640,y:360,w:1280 */
 export const Full=({children}:any)=><g transform="scale(.15625) translate(-640,-360)">{children}</g>;
+/** whole TALL picture (720 wide, 1280 high, 0,0 = top left): use with x:360,y:640,w:720 in a film with w 1080, h 1920 */
+export const Tall=({children}:any)=><g transform="scale(.2777778) translate(-360,-640)">{children}</g>;
+/** time that only runs for `run` seconds after each moment of `at` and then comes to rest in `soft` seconds: give it to sway, camera, idle life, so that the picture rests between two actions (guide/CRAFT.md). Real t stays for the actions and for ONE small living thing */
+export const beat=(t:number,at:number[],run=.8,soft=.35)=>{let s=0;const d=1/60;for(let x=0;x<t;x+=d){let v=0;for(const a of at){const u=x-a;if(u>=0)v=Math.max(v,u<.12?u/.12:u<run?1:Math.max(0,1-(u-run)/soft))}s+=v*Math.min(d,t-x)}return s};
 /** up-down gradient */
 export const LG=({id,c,x=0}:any)=><linearGradient id={id} x1="0" y1="0" x2={x} y2={x?0:1}>{c.map((q:any,i:number)=><stop key={i} offset={Array.isArray(q)?q[1]:i/(c.length-1)} stopColor={Array.isArray(q)?q[0]:q} stopOpacity={Array.isArray(q)?q[2]??1:1}/>)}</linearGradient>;
 /** word inside a drawing: right to left with Arabic letters, else left to right (a="start" keeps its right edge either way) */

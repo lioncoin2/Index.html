@@ -2,6 +2,7 @@
 copy of the picture above and below, big writing stands on top, the spoken words run below.
  short.py FILM WIDE.mp4 OUT.mp4 [FROM TO]      short.py still FILM WIDE.mp4 OUT.jpg T T ..
 WIDE = SIZE=2560 film.py render FILM WIDE.mp4 --draft, which leaves out the writing of the scenes named in "bare" (their kinds must know l.bare): it goes to the top.
+WIDE may also be a film that was DRAWN tall (w 1080, h 1920): then nothing is cut, only head and words are laid on it; no cam, no split.
 The plan is "short" in film.json, times are seconds of the film or "l6:drugs-0.2":
  cam   {scene: [[time, middle x, width], ..]}  stage units (1280 wide); the first is there at once, to the others it moves in .6 s; 405 = the whole tall picture
  split [[from, to, [x,y,w], [x,y,w]], ..]      two places of the wide picture above each other
@@ -14,7 +15,7 @@ A=sys.argv[1:]; ST=A[0]=='still'; A=A[1:] if ST else A; D,V,O=A[:3]
 sys.argv=['film.py','times',D]; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import film
 T,SC,END=film.resolve(); Q=film.P['short']; W,H,FPS=1080,1920,30; CAPY=1450
 at=lambda v:film.moment(v,{'_from':0},T,'short')
-CAM={s:[[at(k[0]) if i else 0,*k[1:]] for i,k in enumerate(v)] for s,v in Q['cam'].items()}; SPLIT=[[at(q[0]),at(q[1]),*q[2:]] for q in Q.get('split',[])]; HEAD=[[at(q[0]),at(q[1]),q[2]] for q in Q.get('head',[])]
+CAM={s:[[at(k[0]) if i else 0,*k[1:]] for i,k in enumerate(v)] for s,v in Q.get('cam',{}).items()}; SPLIT=[[at(q[0]),at(q[1]),*q[2:]] for q in Q.get('split',[])]; HEAD=[[at(q[0]),at(q[1]),q[2]] for q in Q.get('head',[])]
 FF=glob.glob(film.C+'/node_modules/@fontsource/ibm-plex-sans-arabic/files/*latin-700-normal.woff')[0]
 ez=lambda u:(lambda u:u*u*(3-2*u))(min(1,max(0,u)))
 def cuts(c,n):
@@ -75,7 +76,8 @@ def frame(f,t):
         K=CAM[s['id']]; x,w=K[0][1:3]
         for k in K[1:]: u=ez((t-k[0])/.6); x+=(k[1]-x)*u; w+=(k[2]-w)*u
         return x,w
-    if q: g=two(f,q[2],q[3]); cy=962
+    if f.shape[0]>f.shape[1]: g=f if f.shape[1]==W else cv2.resize(f,(W,H),interpolation=cv2.INTER_AREA)
+    elif q: g=two(f,q[2],q[3]); cy=962
     else:
         x,w=look(s)                                                        # while two scenes melt the window glides from one place to the other: two windows laid over each other showed everything twice
         for a,b in ((SC[i-1] if i else None,s),(s,SC[i+1] if i+1<len(SC) else None)):
@@ -112,7 +114,7 @@ def part(j):
 def one(t): cv2.setNumThreads(1); return frame(next(read(round(t*FPS),1)),t).resize((360,640),Image.LANCZOS)
 if __name__=='__main__':
     m=[s['id'] for s in SC if s['id'] not in CAM]
-    if m: raise SystemExit('no camera for '+' '.join(m))
+    if m and size()[0]>size()[1]: raise SystemExit('no camera for '+' '.join(m))
     with Pool(4) as P:
         if ST:
             t=[float(x) for x in A[3:]]; I=P.map(one,t); c=min(8,len(I)); S=Image.new('RGB',(360*c,640*((len(I)+c-1)//c)))
