@@ -40,6 +40,12 @@ def bodies():
             v=(b,s[x.start():y.start() if y else len(s)],(x[1] or '').strip(),(re.match(r'\{([^}]*)\}',x[3]) or [0,''])[1])
             n=x[2] if x[2] not in N else f'{x[2]}@{b[:-4]}'   # the same name in a second file: Plate@learn9, imported from that file
             if n==x[2] or re.match(r'(?:/\*\*.*?\*/\n)?export ',x[0],re.S): N.setdefault(n,v)
+        for x in re.finditer(r'^export const \w+:any=\{.*?\};?$',s,re.M|re.S):   # any other spelling in the list of kinds: an_hens:(p)=><Hens {...p}/>, an_wash:WASH, an_square:(q)=>square(q)
+            for k,a in re.findall(r'(?:^|[{,\n])\s*([a-z]+_\w+):((?:\([^)]*\)=>)?(?:<Full>\{)?<?\w+)',x[0]):
+                a=re.search(r'\w+$',a)[0]
+                if '<' in K.get(k,('',''))[1]: continue
+                h=re.search(rf'^(?:export )?const {a}\s*(?::any)?=.*?(?=^(?:export )?const |^export default|\Z)',s,re.M|re.S)
+                if h: K[k]=(b,h[0])
     return K,N
 def scenes(d):
     p=d+'/film.json'; return json.load(open(p))['scenes'] if os.path.exists(p) else []
