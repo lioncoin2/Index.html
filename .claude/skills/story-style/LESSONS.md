@@ -1012,3 +1012,16 @@ Rule: the good side may never show the bad thing, not even nearly. Rule: to comp
 | 4 of 27 recordings were not clearly recognised by the listening model | chosen by title and numbers | `tools/ear.py` (Earshot) listens before a sound is filed; three replaced, the thud is only "plausible" |
 
 The ear did not recognise our old synthetic cough as a cough in the mix (z 0.1); the recording it does (5.1). Rule: every effect is listened to inside the mix, not only alone. Whether it is beautiful only the user can say.
+
+### `side`, eleventh version (one judge, versions 7 and 10 unlabelled: 6.3 and 6.8; sound 4.5 to 6; marks of this judge are not comparable with those of others)
+
+| what was seen | real cause | what was done |
+|---|---|---|
+| the key step was missing: a closed ring that gives way | the acid already stood past the ring in the first inside frame | it runs back, the ring shuts and stays shut for .7 s, then it gives way |
+| half the screen dead during the pain | the sleeper only breathed | nuzzles into the pillow, smacks the lips, smiles in two steps |
+| blunt brow ends with a light speck | the tube of the brow began with an open end | it starts almost at zero thickness |
+| the nose grew longer when squeezing | nose wrinkling and lid press pulled the same points | much less nose wrinkling |
+| a bared-teeth grin in the loop shot, right after peaceful sleep | chewing opened the mouth | chewing with closed lips, sleepy eyes |
+| a gullet torn after one meal | drama above truth | red and swollen with a few sores |
+
+The judge measured the loudness as -19.2 LUFS; two measurements here give -14.2 against -14.1 of the reference. Rule: check a judge's numbers before following them.
