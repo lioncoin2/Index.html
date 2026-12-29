@@ -50,6 +50,7 @@ Proof: two blind judges found all 24 of 24 pictures of the film `hundred-years` 
 | H7a Large faces (over a fifteenth of the picture) are drawn like the eight approved ones (`things/faces.tsx`, `FaceBig`) and the FEELING OF THE EVENT gives the colour of skin, room and light: `library/face_worlds.json`. The scene says it: `"face":"fear"` | said by the user on seeing the eight: "I like the colours of the faces for each event, we adopt them" | machine (`face` is one of the eight), eyes |
 | H7b Small people are simple and round: one head form, dark eyes, blunt brows, arm as one soft sausage, mitten hands; they take the same colours | `ORIGINALS.md` 1 | eyes |
 | H8 no ruler edge longer than a third of the picture except floor, table, screen; corners round, legs and beams swell or taper | `ORIGINALS.md` 2 | eyes |
+| H12 30-55 % of the picture nearly black in the ground's hue, one light with sharp borders, what it misses is repainted dark; at most two bright day scenes in a film | `ORIGINALS.md` 3; `rules.py picture`, `exam.py each` |
 | H9 in every scene one thing SHINES by itself: white heart, coloured air, its colour on the neighbours | `ORIGINALS.md` 3 | eyes |
 | H10 no hero alone on an empty ground: 15-30 small things that belong to the place, sunk into the ground's colour, one or two with a joke, and one near thing cropped at the edge | `ORIGINALS.md` 4 | eyes |
 A scene with `face` is not counted for H2 and H4: the approved colours of effort, doubt and bliss go over them, and the user's yes stands above a measurement. One H-law may be broken by a film. C1 and C2 stand: one hue still rules, the others are clothes, things and light.
@@ -108,8 +109,8 @@ Test of the keeper: `agents/stranger.md`, "Your record". It refused one of the t
 | T2 a thing sounds like itself (a coin like a coin, `sfx.py find`), one kind does not fill the film, and every sound can be heard over voice and music | `sfx.py check`, the last render refuses |
 
 ## J Judge and user
-J1 No last render before a blind judge has sorted it (`exam.py mix`, fresh `hand-judge`).
-J2 Goal 65 of 100 (set by us, not measured; results so far: `history/EXAMS.md`). Below it: repair, or show the user the number and write down their yes (`rules.py user`). Never write that yes without their words.
+J1 No last render before a blind judge has sorted it (`exam.py mix`, fresh `hand-judge`): WHOLE films only, one picture per scene. For single scenes, or old against new, `exam.py each` with two judges; hidden studied pictures must get over 90, else the judge is changed.
+J2 Goal 65 of 100 (one studied film against two others got 78, so 65 is reachable and 78 the ceiling; results: `history/EXAMS.md`). Below it: repair, or show the user the number and write down their yes (`rules.py user`). Never write that yes without their words.
 J3 Tell the user the defects first, with the number.
 J5 A repair touches the named fault only: `tools/keep.py check KIND STILL` says ok and the old picture lies beside the new one before anybody shows it. Another colour only at the user's wish (`keep.py allow KIND "why"`). The user's eye outranks the judge.
 J4 Never the channel's characters, faces, logo, music or sentences.

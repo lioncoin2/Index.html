@@ -181,8 +181,9 @@ if __name__=='__main__':
     elif a[0]=='picture':
         from multiprocessing import Pool; T=json.load(open(G)); h=json.load(open(S+'/library/hues.json'))
         with Pool(min(3,len(a)-1)) as p: R=p.map(job,a[1:])
-        print(f"{'picture':34} middle forms (<{T['mid'][1]})  small forms (<{T['small'][1]})  rims (<{T['rims'][1]})  hard edges (<.143)")
-        for f,x in R: print(f"{os.path.basename(f)[:34]:34} {x['mid']:10.0f} {x['small']:20.0f} {x['rims']:16.0f} {x['edge']:16.3f}")
+        print(f"{'picture':34} middle forms (<{T['mid'][1]})  small forms (<{T['small'][1]})  rims (<{T['rims'][1]})  hard edges (<.143)  nearly black % (25-60, H12)  middle light % (<30)")
+        def dark(f): import cv2; L=cv2.cvtColor(cv2.resize(cv2.imread(f)[20:580,20:1260],(640,289),interpolation=cv2.INTER_AREA),cv2.COLOR_BGR2LAB)[...,0]/2.55; return (L<15).mean()*100,((L>=30)&(L<65)).mean()*100
+        for f,x in R: b,m=dark(f); print(f"{os.path.basename(f)[:34]:34} {x['mid']:10.0f} {x['small']:20.0f} {x['rims']:16.0f} {x['edge']:16.3f} {b:22.0f} {m:26.0f}")
     elif a[0]=='check': sys.exit(0 if check(a[1].rstrip('/')) else 1)
     elif a[0]=='eyes': sys.exit(0 if eyes(a[1].rstrip('/'),a[2]) else 1)
     elif a[0]=='strips': strips(a[1].rstrip('/'),a[2],a[3:])

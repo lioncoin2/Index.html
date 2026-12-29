@@ -25,6 +25,13 @@ This page once said "the run inside a form is soft". That was wrong: both blind 
 
 ## 3. Light
 **One light rules the picture and the rest sinks.** Measured, 48 pictures of each of seven studied films: in 21 to 85 of 100 pictures more than half of the area is darker than lightness 25; draft 9 of `hundred-years` had 0 of 100, its darkest tenth lay at 25 where the wide films have 0 to 15. First write down the one source and what it hits; those things keep full colour, everything else goes into three close dark tones of the ground hue. Four or five colour families stay, but only the lit ones shout. Day scenes are bright all over: one or two in a film, not all.
+**Proved** (`exam.py each`, two blind judges, hidden studied pictures 97): the same scene, same things, same words, redrawn by this rule: 44 -> 76 and 67 -> 74 (`h_year`), 46 -> 74 and 61 -> 77 (`h_rust`). Nothing else we tried moved the mark. Measured in 34 studied pictures and 24 of our old ones: nearly black (lightness under 15) 42 % of the picture against 1, middle light 18 % against 53, quiet area 47 % against 31. **How the two were done:**
+1. Ground: one dark hue in three or four close tones, 30 to 55 % of the picture nearly black (`#0c0828`, `#04141c`: always a hue, never grey), the room a few large silhouettes.
+2. Light: ONE lamp, window or shining thing. Its beam is a flat clear shape with sharp sides, its pool on the floor a flat bright field in the light's colour, cut by hard cast shadows of the hero.
+3. What the light hits has full colour in two or three flat tones with cut borders. What it does not hit is REPAINTED in dark tones of the ground, also half of a thing when the border runs over it.
+4. One hero, 40 to 60 % of the height, turned (never square to the camera), everything else smaller, overlapped, cropped or a silhouette. Never a row of equal things.
+5. Shapes are not toys from a kit: a limb, tube or handle changes its width at least 1 : 2, a sharp corner stands against each long curve, no perfect circles where a drawn one can be, faces turned and uneven, no catalogue smile.
+6. Glow only on the source.
 **The camera moves its place:** from above, over a shoulder, from the floor, very close, tiny figure in a wide space. Frontal stage at most one scene in four (`HAND.md` 4). The room behind is drawn in full, three or four opaque layers that overlap, each a tone apart, no ghost silhouettes.
 The thing itself shines: white heart, its colour, a long soft tail, and that colour lies on faces and things near it. Beams are coloured (mint on violet, green on blue) and fade out; the floor under them turns into that hue with a soft edge. At most one dark floor oval.
 
