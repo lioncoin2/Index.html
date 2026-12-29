@@ -27,8 +27,8 @@ def bodies():
         for x in m:   # a kind may only call its drawing: rust({l,t,id}) -> read that function too
             g=re.match(r'[^\n]*?=>\s*([a-z]\w*)\(\{',s[x.start():]); h=g and re.search(rf'^const {g[1]}\s*=.*?(?=^(?:export )?const |^export default|\Z)',s,re.M|re.S)
             if h: K[x[1]]=(b,K[x[1]][1]+h[0])
-        for x in re.finditer(r'^export const [a-z]\w*:any=\{(.*)\};?$',s,re.M):   # all kinds in one line: {h_crib:crib, h_turn:({l,t,id}:any)=>turn({l,t,id})}
-            for k,a in re.findall(r'(\w+):(?:\([^)]*\)=>)?([a-z]\w*)(?=[(,}]|$)',x[1]):
+        for x in re.finditer(r'^(?:export )?const [a-z]\w*:any=\{(.*)\};?$',s,re.M):   # all kinds in one line: {h_crib:crib, h_turn:({l,t,id}:any)=>turn({l,t,id})}
+            for k,a in re.findall(r'(\w+):(?:\([^)]*\)=>)?([a-z]\w*)(?=[(,}]|$)',x[1]):   # const all:any={..}; counts the same
                 h=re.search(rf'^const {a}\s*(?::any)?=.*?(?=^(?:export )?const |^export default|\Z)',s,re.M|re.S)
                 if h and k not in K: K[k]=(b,h[0])
         c=list(re.finditer(r'^(?:/\*\*(.*?)\*/\n)?(?:export )?const ([A-Z]\w+)\s*(?::any)?=\s*\(([^\n]*)',s,re.M))

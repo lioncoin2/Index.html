@@ -1735,7 +1735,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "t,id,children,back,front",
+"props": "c,night=0",
 "from": [
 [
 "r6",
@@ -2409,7 +2409,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "t,a,d,w=13,c,p,id",
+"props": "a,b,w,c,m",
 "from": [
 [
 "r6",
@@ -2491,7 +2491,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "id,d,c,s,l,fill,children,...q",
+"props": "id,d,c=INK.violet,l=[-.6,-.8],g=20,h=0,children",
 "from": [
 [
 "r6",
@@ -2519,7 +2519,7 @@
 "words": "sky space night star background",
 "mark": "good",
 "fault": "",
-"props": "id,t,n=70,c=['#000001','#02000f','#07002e','#0d0058']",
+"props": "id,c=[.02,.035,.15],k=.3",
 "from": [
 [
 "r7",
@@ -2607,7 +2607,7 @@
 "words": "steam smoke heat",
 "mark": "weak",
 "fault": "edge too even, needs three clear lumps",
-"props": "id,t,x,y,w,h,c='#f7dc9c'",
+"props": "id,x,y,w,h,f=0,d=1,P",
 "from": [
 [
 "r7",
@@ -3885,7 +3885,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "x,y,s=1,c='#ff1430'",
+"props": "c,r,tilt,on,cord,under=1",
 "from": [
 [
 "r6",
@@ -11082,7 +11082,7 @@
 "words": "arm leg sleeve trousers limb elbow knee body",
 "mark": "good",
 "fault": "",
-"props": "id,a,e,b,w=[shoulder,elbow,wrist],s=.55,c=[light,body,shade],l=[-.6,-.8],g,rim=0",
+"props": "id,a,e,b,w,s,c,l=[-.6,-.8],g,rim=0",
 "from": []
 },
 "Shoe": {
@@ -11104,12 +11104,12 @@
 "from": []
 },
 "Folk": {
-"file": "bodies.tsx",
-"what": "whole small person of the second row or far away, moved by a recorded move, own head, hat, things in the hands, dress",
-"words": "person people crowd walk stand market street far man woman old body",
-"mark": "good",
-"fault": "for people up to half the height of the picture; larger ones need a trunk of their own",
-"props": "id,t,x,y,k=1,f=1,move='walk',speed,phase,yaw,c=[top,legs,skin,hair,lit side],hand={},dress=0,head,held,back,trim,shadow,age,wide=1",
+"file": "bright7.tsx",
+"what": "small researcher 175 high, eight builds, may raise a hand, same form gives the hard shadow",
+"words": "person people small vote crowd researcher",
+"mark": "new",
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "id,t,x,y,k=1,f=1,move='walk',speed=.9,phase=0,yaw=0,start=0,c,lit=1,hand={",
 "from": []
 },
 "Walker": {
@@ -11118,7 +11118,7 @@
 "words": "person walk woman man street large body legs",
 "mark": "good",
 "fault": "only walks, only seen half from the side; not yet seen by the user",
-"props": "id,t,k=1,f=1,speed,phase,yaw=-62,dip=0,lean=-6,c={top,arm,far,leg,legf,skin,shoe,shoef,sole,solef},hold=[x,y],grip,head,neck,mark",
+"props": "id,t,k=1,f=1,speed=.95,phase=.1,yaw=-62,c,hold,head,neck,mark,lean=-6,grip,dip=0",
 "from": []
 },
 "PointHand": {
@@ -11127,7 +11127,7 @@
 "words": "hand point finger show teacher",
 "mark": "good",
 "fault": "only the pointing pose; not yet seen by the user",
-"props": "x,y,a=0,m=1,k=1,c=[light,body,shade]",
+"props": "x,y,a=0,m=1,k=1,c",
 "from": []
 },
 "RestHand": {
@@ -11136,7 +11136,7 @@
 "words": "hand hang rest walk",
 "mark": "good",
 "fault": "not for near views; not yet seen by the user",
-"props": "x,y,a=90,m=1,k=1,c=[light,body,shade]",
+"props": "x,y,a=90,m=1,k=1,c",
 "from": []
 },
 "Boot": {
@@ -11145,7 +11145,8 @@
 "words": "boot shoe foot",
 "mark": "good",
 "fault": "not yet seen by the user",
-"from": []
+"from": [],
+"props": "id,kn,an,a=0,f=1,k=1,c,up=44"
 },
 "RootLimb": {
 "file": "bodies.tsx",
@@ -11153,7 +11154,8 @@
 "words": "leg arm limb root hip shoulder",
 "mark": "good",
 "fault": "not yet seen by the user",
-"from": []
+"from": [],
+"props": "id,a,e,b,w,s,c,l=[-.6,-.8],g,rim=0,in:q=[0,40]"
 },
 "LimbOne": {
 "file": "bodies.tsx",
@@ -11161,7 +11163,8 @@
 "words": "limb arm leg smooth",
 "mark": "good",
 "fault": "not yet seen by the user",
-"from": []
+"from": [],
+"props": "id,a,e,b,w,s,c,l=[-.6,-.8],g,rim=0"
 },
 "SleeveArm": {
 "file": "bodies.tsx",
@@ -11169,7 +11172,8 @@
 "words": "arm sleeve hand cuff open",
 "mark": "good",
 "fault": "not yet seen by the user",
-"from": []
+"from": [],
+"props": "id,t,s,w,l1,l2,bend=1,hw,c,skin,cuff,turn=0,f=1,size=56,pose='open',o=1,lag=0,l=[-1,-.15],g=6,rim=0"
 },
 "Outside": {
 "file": "bodies.tsx",
@@ -11177,7 +11181,8 @@
 "words": "mask behind outside arm trunk",
 "mark": "good",
 "fault": "not yet seen by the user",
-"from": []
+"from": [],
+"props": "id,d,children"
 },
 "LoneStool": {
 "file": "century1.tsx",
@@ -11199,7 +11204,7 @@
 "words": "robot arm machine claw factory",
 "mark": "weak",
 "fault": "new, seen only by its maker and the director; no blind judge yet; no studied frame of an arm, own design",
-"props": "id,t=0,x,y,tx,ty,ta=90,k=1,s=1,l=[190,170],c=SHELL,to=[-.5,-.85],grip=.3,up=1,lamp=1,rim=5,held,behind,tool='claw'",
+"props": "id,t=0,x,y,tx,ty,ta=90,k=1,s=1,l=[190,170],c=SHELL,to=[-.5,-.85],grip=.3,up=1,lamp=1,rim=5,held,behind,tool='claw',cable=false",
 "from": [
 [
 "r5",
@@ -11227,7 +11232,7 @@
 "words": "counter year number drum odometer",
 "mark": "weak",
 "fault": "near paper slips large; new, seen only by its maker and the director; no blind judge yet",
-"props": "id,x,y,w,r,p,slope=-.07,ink='#3c1430',tones=['#fff6d4','#ffdc94','#ec9c4c','#a4483c','#4c1c40','#180c2c'],cap=1",
+"props": "id,x,y,w,r,p,slope=-.07,ink='#3c1430',tones=['#fff6d4','#ffdc94','#ec9c4c','#a4483c','#4c1c40','#180c2c'],cap=1,lit",
 "from": [
 [
 "r5",
@@ -11353,7 +11358,7 @@
 "words": "foot leg child baby walk sock",
 "mark": "weak",
 "fault": "steps invented, no recorded walk; new, seen only by its maker and the director; no blind judge yet",
-"props": "id,x,y,s,f,up,tip,hip,sq=0,under=0",
+"props": "id,H,K,A,E,T,w,up=0,under=0",
 "from": [
 [
 "r3",
@@ -11537,7 +11542,7 @@
 "words": "coin money chance luck toss",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,x,y,r=100,a=0,tilt=0,h=.17,cy='#2ce4ff',pk='#ff4cc0',o=1"
+"props": "id,x,y,r=100,a=0,tilt=0,h=.17,cy='#2ce4ff',pk='#ff4cc0',o=1,flat=false"
 },
 "GlossBalls": {
 "file": "bright4.tsx",
@@ -11549,11 +11554,11 @@
 },
 "ToyPill": {
 "file": "bright4.tsx",
-"what": "capsule",
-"words": "medicine pill drug capsule",
+"what": "capsule of two halves, printed bar",
+"words": "pill capsule medicine drug",
 "mark": "new",
-"fault": "not yet judged by a blind eye",
-"props": "id,a=0,k=1"
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "a=0,k=1,d=0"
 },
 "Vessel": {
 "file": "bright4.tsx",
@@ -11581,35 +11586,35 @@
 },
 "ScanLamp": {
 "file": "bright4.tsx",
-"what": "lamp of the AI that lights a thing",
-"words": "scan lamp light AI",
+"what": "machine arm with a big blade of light",
+"words": "lamp robot scan light machine",
 "mark": "new",
-"fault": "not yet judged by a blind eye",
+"fault": "edges over the limit; redrawn by H12, not judged alone",
 "props": "id,on,t"
 },
 "SeekerMan": {
 "file": "bright4.tsx",
-"what": "old researcher with torch, colour by feeling",
+"what": "old researcher with torch, colour by feeling (dark and lit half; p = seekerPose(..))",
 "words": "researcher scientist man old torch",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,t,q,P,awe=0,k1=0,k2=0,T1=0,on=0,sr=0,wd=[0,0]"
+"props": "t,q,p,awe=0,on=1,ai=0"
 },
 "Snail": {
 "file": "bright4.tsx",
-"what": "snail (waiting)",
-"words": "snail slow wait",
+"what": "snail on a ledge: how long it takes",
+"words": "snail slow",
 "mark": "new",
-"fault": "not yet judged by a blind eye",
+"fault": "edges over the limit; redrawn by H12, not judged alone",
 "props": "id,t,x,y"
 },
 "ToyGirl": {
 "file": "bright4.tsx",
-"what": "child, orange hair with tuft",
+"what": "child, orange hair with tuft (dark and lit half; m 'd' or 'l')",
 "words": "girl child kid",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,t,x=0,u=0"
+"props": "t,m='l',u=0,w=0"
 },
 "DocFace": {
 "file": "bright5.tsx",
@@ -11641,7 +11646,7 @@
 "words": "ivy plant leaves time",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,t,P,n=12,s=1,grown=1,seed='',w=5,dim"
+"props": "id,t,P,n=12,s=1,grown=1,seed='',w=5,mass=0,dim,clump"
 },
 "WallPhoto": {
 "file": "bright6.tsx",
@@ -11717,19 +11722,19 @@
 },
 "h_stool": {
 "file": "bright1.tsx",
-"what": "robot arms cook and build in a hall, then light on an empty stool",
+"what": "night hall, one amber lamp: machine arms build a house and toss a pancake, then only an empty stool in the cone",
 "words": "robot machine work empty stool workshop",
 "mark": "new",
-"fault": "edges harder than studied (.13-.21, limit .143)",
+"fault": "edges and small forms over the limits",
 "kind": true,
 "colours": "hall violet-indigo | house orange-coral | arms violet, cyan joints | light mint"
 },
 "h_left": {
 "file": "bright1.tsx",
-"what": "things people do for love gather round the empty stool",
+"what": "the loved things land in a heap round the stool under one lamp",
 "words": "bicycle guitar hobby free time meaning",
 "mark": "new",
-"fault": "edges harder than studied (.13-.21, limit .143)",
+"fault": "edges and small forms over the limits",
 "kind": true,
 "colours": "hall violet | things coral, orange, pink, yellow | light turquoise pool"
 },
@@ -11744,28 +11749,28 @@
 },
 "h_coin": {
 "file": "bright2.tsx",
-"what": "thick coin tossed over a village",
+"what": "coin as only light in a dark hall, half bets on the sun, half on the moon",
 "words": "coin chance luck 50 percent night village",
 "mark": "new",
-"fault": "edges harder than studied (.13-.21, limit .143)",
+"fault": "edges and small forms over the limits",
 "kind": true,
 "colours": "sky violet-magenta | coin gold with coral rim | clouds blue and pink | plate cyan"
 },
 "h_lock": {
 "file": "bright4.tsx",
-"what": "from a child into the body: a protein whose shape nobody knows, found by the AI, pill fits",
+"what": "man with a torch grows old before a dark protein, the blade of a machine lights it whole, then a field of 200 million",
 "words": "protein molecule medicine drug research body",
 "mark": "new",
-"fault": "edges harder than studied (.13-.21, limit .143)",
+"fault": "edges and small forms over the limits",
 "kind": true,
 "colours": "ground violet-magenta | balls navy, then coral-pink | man orange, blue, green by feeling | light cyan"
 },
 "h_exam": {
 "file": "bright5.tsx",
-"what": "doctor and AI helper at a bowel examination; helper off, he misses the growth",
+"what": "doctor lit by the pink screen, helper eye finds growths, off: the doctor tires and misses one",
 "words": "doctor hospital examination screen camera bowel skill loss",
 "mark": "new",
-"fault": "edges harder than studied (.13-.21, limit .143)",
+"fault": "edges and small forms over the limits",
 "kind": true,
 "colours": "room blue, green, blue by feeling | bowel magenta | growth orange | helper cyan"
 },
@@ -11780,28 +11785,28 @@
 },
 "h_week": {
 "file": "bright6.tsx",
-"what": "clock promises a 15 hour week, then drowns in paper at night",
+"what": "old clock under one lamp, 15 hours, deck chair; tonight the same desk in cold screen light",
 "words": "work hours week clock office promise 1930",
 "mark": "new",
-"fault": "edges harder than studied (.13-.21, limit .143)",
+"fault": "edges and small forms over the limits",
 "kind": true,
 "colours": "day yellow-orange, night violet | clock coral | table blue | lamp and bells turquoise"
 },
 "h_doors": {
 "file": "bright7.tsx",
-"what": "ring of ten doors, one black one breaks open onto an empty street",
+"what": "dark round hall, the tenth door cracks and breaks open on a ruined town",
 "words": "risk danger chance one in ten doors extinction",
 "mark": "new",
-"fault": "edges harder than studied (.13-.21, limit .143)",
+"fault": "edges and small forms over the limits",
 "kind": true,
 "colours": "hall magenta-violet | doors blue, pink, violet | danger green on black | lamps yellow"
 },
 "h_turn": {
 "file": "bright7.tsx",
-"what": "two of three gates open to morning, one stays shut",
+"what": "same hall, two of three gates open on a sunrise, one stays barred",
 "words": "hope future good gate door morning majority",
 "mark": "new",
-"fault": "edges harder than studied (.13-.21, limit .143)",
+"fault": "edges and small forms over the limits",
 "kind": true,
 "colours": "night violet-blue, then meadow lime | gates sky blue | stone orange | sun yellow"
 },
@@ -11811,7 +11816,7 @@
 "words": "hand palm large",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": ""
+"props": "id,x,y,a,k=1,f=1,p,c,l=[-.7,-.7],nail=0"
 },
 "HolidayChair": {
 "file": "bright6.tsx",
@@ -11819,63 +11824,63 @@
 "words": "deck chair holiday rest",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": ""
+"props": "p,x,z,e,cl0,w"
 },
 "ToyDuck": {
 "file": "bright3.tsx",
-"what": "toy duck, awake or asleep",
-"words": "duck toy child bird",
+"what": "wooden duck, awake or asleep",
+"words": "duck toy child",
 "mark": "new",
-"fault": "not yet judged by a blind eye",
-"props": ""
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "asleep"
 },
 "BabyAsleep": {
 "file": "bright3.tsx",
-"what": "head of a sleeping baby, bliss colours",
-"words": "baby sleep child face",
+"what": "baby's head asleep, flat skin tones, one big tuft, breathes",
+"words": "baby child sleep born",
 "mark": "new",
-"fault": "not yet judged by a blind eye",
-"props": ""
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "b=0"
 },
 "Molecule": {
 "file": "bright3.tsx",
-"what": "small molecule",
-"words": "molecule atom chemistry",
+"what": "molecule of flat balls and bonds",
+"words": "molecule atom medicine chemistry",
 "mark": "new",
-"fault": "not yet judged by a blind eye",
-"props": ""
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "v,c,sh"
 },
 "LabGlass": {
 "file": "bright3.tsx",
-"what": "lab glass with coloured bubbling liquid",
-"words": "flask test tube lab chemistry medicine",
+"what": "glass on the bench: round, cone or tube, lit or dark",
+"words": "glass flask laboratory medicine chemistry",
 "mark": "new",
-"fault": "not yet judged by a blind eye",
-"props": ""
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "id,kind='round',r=70,h=170,lv=.6,t=0,c,lit=true,edge='#d4fff0',bub=[]"
 },
 "LabBot": {
 "file": "bright3.tsx",
-"what": "flying lab robot with lamp eye and two claws",
-"words": "robot lab AI drone",
+"what": "searching machine: long lamp house with one round eye",
+"words": "robot search eye lamp laboratory",
 "mark": "new",
-"fault": "not yet judged by a blind eye",
-"props": ""
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "id,on=1,warm=0,shut=0,wide=0,t=0,dark"
 },
 "h_crib": {
 "file": "bright3.tsx",
-"what": "sleeping baby in a cradle; a line of light counts age 8, 30, 67 up to 90",
+"what": "baby asleep in a field of moonlight, a measuring tape of ninety years runs up the wall",
 "words": "baby child sleep birth age years life night",
 "mark": "new",
-"fault": "edges .19 (limit .143)",
+"fault": "edges and small forms over the limits",
 "kind": true,
 "colours": "room violet-indigo / cradle coral-orange, blanket lime / lamp yellow / moonlight turquoise"
 },
 "h_hunt": {
 "file": "bright3.tsx",
-"what": "above a child learns to walk, below AI robots test liquids until one pill is right",
+"what": "house cut open: small feet above, below one machine shines through glass after glass",
 "words": "medicine drug search lab AI robot child walk",
 "mark": "new",
-"fault": "edges .19 (limit .143)",
+"fault": "edges and small forms over the limits",
 "kind": true,
 "colours": "above orange-pink, below blue-teal / clothes lime, socks mint / liquids lime, pink, orange"
 },
@@ -11885,7 +11890,7 @@
 "words": "old woman grandmother face joy",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": ""
+"props": "id,t,A,sk=JOY,hr=['#fff4d4','#ffd8a8','#c078b4']"
 },
 "Gran": {
 "file": "bright8.tsx",
@@ -11893,39 +11898,39 @@
 "words": "old woman grandmother",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": ""
+"props": "id,t=0,k=1,look=[.5,0],lid=.1,blink=0,brow=[0,0],sm=.6,op=0,glow,l=[.5,-.8],bun=0,hc=WH,skin=INK.peach"
 },
 "SleeveOne": {
 "file": "bright8.tsx",
-"what": "sleeve and arm as one tube",
+"what": "arm before the chest, one shade, folds",
 "words": "arm sleeve",
 "mark": "new",
-"fault": "not yet judged by a blind eye",
-"props": ""
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "id,a,e,b,w,c,l=[-.4,-.9],s=.7,lit=1,folds=3,side=0,fs=1"
 },
 "BrushFist": {
 "file": "bright8.tsx",
-"what": "fist that holds a brush",
-"words": "hand fist brush paint",
+"what": "hand that holds a brush like a pencil",
+"words": "hand brush paint hold",
 "mark": "new",
-"fault": "not yet judged by a blind eye",
-"props": ""
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "id,x,y,h,size,f=1,part,c=JOY"
 },
 "BotArm": {
 "file": "bright8.tsx",
-"what": "robot arm of tubes through points",
+"what": "arm of a machine: narrowing bones, piston, cable",
 "words": "robot arm machine",
 "mark": "new",
-"fault": "not yet judged by a blind eye",
-"props": ""
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "id,P,w=26,l=[-.6,-.8],c=INK.violet,j=INK.coral"
 },
 "PaintCat": {
 "file": "bright8.tsx",
-"what": "cat that watches, turns the head",
-"words": "cat pet animal",
+"what": "real cat, sitting, offended, eyes shine in the dark",
+"words": "cat animal pet",
 "mark": "new",
-"fault": "not yet judged by a blind eye",
-"props": ""
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "id,t,x,y,k=1,turn=0,lid=0,up=0,part,c=INK.violet,ear='#ff6cbc'"
 },
 "Plant8": {
 "file": "bright8.tsx",
@@ -11933,7 +11938,7 @@
 "words": "plant tree garden",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": ""
+"props": "id,x,y,r,k=0,c:c0,fl='#ff6cbc',sway=0"
 },
 "Tower8": {
 "file": "bright8.tsx",
@@ -11941,25 +11946,193 @@
 "words": "building house city tower",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": ""
+"props": "id,x,y,w,h,f=0,c,g,wi,wd,on=.2,t=0,far=0"
 },
 "h_town": {
 "file": "bright8.tsx",
-"what": "robots cook, build and heal in a bright town, old woman waves from the balcony",
+"what": "first sun over a town, old woman waves; three slanted pictures: cook, build, heal",
 "words": "city town future robots cook build heal balcony old",
 "mark": "new",
-"fault": "edges harder than studied",
+"fault": "edges and small forms over the limits",
 "kind": true,
 "colours": "sky blue-cyan / towers in five hues / robots violet / clothes magenta, lime"
 },
 "h_paint": {
 "file": "bright8.tsx",
-"what": "at dawn an old woman paints badly and happily, the cat judges",
+"what": "old woman paints a bad cat in the first sun, her real cat is offended",
 "words": "paint art joy hobby old woman morning window cat",
 "mark": "new",
-"fault": "edges harder than studied",
+"fault": "edges and small forms over the limits",
 "kind": true,
 "colours": "room pink-gold (bliss) / cardigan violet-magenta / picture blue-green / plants green"
+},
+"ScrewStool": {
+"file": "bright1.tsx",
+"what": "three-legged-looking screw stool, worn cushion, in space, lit half and dark half",
+"words": "stool chair seat empty",
+"mark": "new",
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "id,p,K,turn=0,apron=0,sway=0,up=0,high=0,far:back,near:front"
+},
+"HeapBike": {
+"file": "bright1.tsx",
+"what": "her bicycle on a board in space, turned, bell and roll",
+"words": "bicycle bike wheel",
+"mark": "new",
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "p,B,K,roll=0,bell=0"
+},
+"HeapGuitar": {
+"file": "bright1.tsx",
+"what": "her guitar on a board in space",
+"words": "guitar music",
+"mark": "new",
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "B,K,hum=0"
+},
+"BigArm": {
+"file": "bright1.tsx",
+"what": "huge machine arm as dark mass, only its end in the light",
+"words": "robot arm machine factory",
+"mark": "new",
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "id,b,w,ta,k=1,s=1,l=[330,300],grip=.4,K,eye=1,ec=1,held,look=0"
+},
+"FeltSlips": {
+"file": "bright1.tsx",
+"what": "felt slippers with a star on the floor",
+"words": "slippers shoes home",
+"mark": "new",
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "id,p,K,x,z,a=-100,hop=[0,0]"
+},
+"HeapSprout": {
+"file": "bright1.tsx",
+"what": "clump of earth with a sprout and the spade",
+"words": "plant garden sprout spade",
+"mark": "new",
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "p,x,z,y=0,K,grow=0,leaf=0,sway=0,lean=0"
+},
+"HeapKnight": {
+"file": "bright1.tsx",
+"what": "carved chess knight, looks left",
+"words": "chess knight horse game",
+"mark": "new",
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "K"
+},
+"TossCoin": {
+"file": "bright2.tsx",
+"what": "thick worn coin built in space, seen from below, sun and moon side, flat tones",
+"words": "coin toss chance money luck",
+"mark": "new",
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "id,x,y,r=170,a=0,tilt=0,tip=28,h=.2"
+},
+"Gazer": {
+"file": "bright2.tsx",
+"what": "somebody who looks up at a light, lit by it or dark, may hold a sign",
+"words": "person crowd look up audience people",
+"mark": "new",
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "i,x,y,s,f=1,look=0,lit=1,joy=0,team=0,sign=0,sway=0,rot=0,plain=0,big=0,hair"
+},
+"Listener": {
+"file": "bright2.tsx",
+"what": "small face of a dark audience, rises toward the light",
+"words": "audience crowd hall people",
+"mark": "good",
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "far,i,x,y,s,f,c,up=0,joy=0,sway=0"
+},
+"LabArm": {
+"file": "bright3.tsx",
+"what": "thin arm of the machine with a claw",
+"words": "robot arm claw",
+"mark": "new",
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "a,b,bend=1,g=0,grab=.4,c=['#4428b8','#26157c'],j=['#ff5c50','#9c1c58'],k=1,part"
+},
+"Lump": {
+"file": "bright4.tsx",
+"what": "protein as a cut lump: lobes, coils, strands, hard shadows",
+"words": "protein cell body shape folded",
+"mark": "new",
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "id,L=HERO,P=TRUE,l=[.75,-.65],cast=20,hole='#1c0630'"
+},
+"seekerPose": {
+"file": "bright4.tsx",
+"what": "joints of SeekerMan for a moment, give the result to him as p",
+"words": "pose researcher",
+"mark": "new",
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "t,q,P,awe=0,T1=0"
+},
+"Doc": {
+"file": "bright5.tsx",
+"what": "doctor's head from the side, 440 high, cut by the light of a screen, looks, smiles, tires",
+"words": "doctor face man head screen light",
+"mark": "new",
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "id,sk,hr,look=[0,0],lid=[0,0],up=0,far=0,smile=0,slack=0,lag=0"
+},
+"Paw": {
+"file": "bright5.tsx",
+"what": "hand with grouped fingers and flat patches, wrist inside the sleeve",
+"words": "hand fingers point",
+"mark": "new",
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "id,x,y,a,k=1,f=1,p,c"
+},
+"Tunnel": {
+"file": "bright5.tsx",
+"what": "bowel from inside: rings of flat folds that travel",
+"words": "bowel body inside tunnel",
+"mark": "new",
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "id,t,z0,PO,dim=0"
+},
+"OldClock": {
+"file": "bright6.tsx",
+"what": "dented iron alarm clock as a character: wheels, lever arms, face of dial and shutters",
+"words": "clock time alarm work hours tired",
+"mark": "new",
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "id,at,to,q,la,up=1,h,m,t,ring=0,G,n15=0"
+},
+"DeckChair": {
+"file": "bright6.tsx",
+"what": "deck chair in the room that unfolds",
+"words": "chair holiday rest leisure",
+"mark": "new",
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "O,yaw,e,to,c,wood,part"
+},
+"WorkGlove": {
+"file": "bright6.tsx",
+"what": "worn work glove of a stiff arm",
+"words": "hand glove machine",
+"mark": "new",
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "id,x,y,a,k,f=1,shape='open',q,up=1"
+},
+"CutBird": {
+"file": "bright7.tsx",
+"what": "bird of three flat pieces",
+"words": "bird fly flock freedom",
+"mark": "new",
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "x,y,k,e,a=0,f=1,c"
+},
+"Shaggy": {
+"file": "bright8.tsx",
+"what": "shaggy mended dog, one torn ear, afraid to glad",
+"words": "dog animal pet heal",
+"mark": "new",
+"fault": "edges over the limit; redrawn by H12, not judged alone",
+"props": "id,t,ok=0,paw"
 }
 }
 }
