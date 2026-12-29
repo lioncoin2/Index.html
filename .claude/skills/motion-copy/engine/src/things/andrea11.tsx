@@ -127,7 +127,7 @@ const TRAIL=({l,t,id}:any)=>{const [,ju=2.029,me=5.877,pa=8.815,ch=9.724,bo=12.5
  const wa=ride(t,[[0,[640,370,1.4]],[ch-.1,[640,398,1],1.1],[ch+.9,[640,402,.97],2.2],[bo-1.95,[640,350,1.02],.8],[bo-.62,[640,372,1.07],.7]]),ru=[go(t,ch+.12,1.15),go(t,ch+.7,1.05)],dor=(d:number)=>.17*sp(t-bo+1.75-d,17,.45)+.83*sp(t-bo+.86-d,15,.55),op=dor(0),lk=go(t,bo-1.8,.5)*(.8+.2*S(t*9)),world=<PaperWorld id={id+'w'} t={t} b={b} at={wa} run={ru} tight={t>bo-.5?sp(t-bo+.5,22,.35):.12*go(t,ch+2,.6)} open={[op,dor(.1)]} tag={[sp(t-bo+.02,15,.5),sp(t-bo-.08,15,.5)]} leak={[lk,lk]} cheque={sp(t-ch+.3,13,.6)} sign={[go(t,ch+.2,.3)*(1-go(t,ch+1,.4))+go(t,bo-.1,.2),go(t,ch+.7,.3)*(1-go(t,ch+1.6,.4))+go(t,bo-.1,.2)]}/>;
  if(t>=ch)return <Full>{world}</Full>;
  // --- lamp room
- const id0=ju+1.35,rd=go(t,id0-.25,.4)*(1-go(t,me-1.9,.4)),slide=go(t,id0+.25,1.05),at=ride(t,[[0,[112,172,2.75]],[0,[128,190,2.6],ju*.3],[ju*.17,[700,300,1],1.9],[ju-.35,[640,470,1.03],1],[ju+.7,[640,484,1.12],2.2],[id0-.35,[620,672,2.02],.6],[id0+.4,[650,678,2.12],1.4],[me-1.85,[640,470,1.5],.75],[me+.2,[640,456,1.6],2.2],[pa-.42,[640,352,1.36],.6],[pa+.42,[640,330,1.5],ch-pa-.42]]),
+ const id0=ju+1.35,rd=go(t,id0-.25,.4)*(1-go(t,me-1.9,.4)),slide=go(t,id0+.25,1.05),at=ride(t,[[0,[112,172,2.75]],[0,[128,190,2.6],ju*.3],[ju*.17,[700,300,1],1.9],[ju-.35,[640,470,1.03],1],[ju+.7,[640,484,1.12],2.2],[id0-.5,[620,672,2.02],.85],[id0+.4,[650,678,2.12],1.4],[me-2,[640,470,1.5],1],[me+.2,[640,456,1.6],2.2],[pa-.42,[640,352,1.36],.6],[pa+.42,[640,330,1.5],ch-pa-.42]]),
  chain=t<ju?26*go(t,ju-.2,.16):26*(1-sp(t-ju-.04,14,.3)),K:V=[668,312+chain],
  // right hand: chain, cup, one tap, lifts the cheque
  sweep=go(t,pa-.92,.5),lift=t<pa-.12?0:sp(t-pa+.12,11,.72),grow=go(t,pa+.42,ch-pa-.44),g2=grow*grow,late=cl((grow-.4)/.6)**2,
@@ -310,12 +310,12 @@ export const WashPlace=({name='laundry',id,t=0,at:at0=[640,380,1],...q}:any)=>{c
 
 // ================================================= scene 2
 const WASH=({l,t,id}:any)=>{const [,br=2.984,dr=8.251,rm=9.687,ho=14.316]=l?.cues||[],b=beat(t,[0,br,br+1.6,dr,rm,ho-2.2,ho],1.1,.5)+t*.2,OB=1400,OC=4020,DW=DOORX.map(x=>x+OB),
- d0=br+3.42,d5=rm-.62,td=(i:number)=>lp(d0,d5,i/5),end=ho-2.45,
- e0=(q:number)=>q*Math.min(1,br/5.976),way:V[]=[[0,20],[e0(2),372],[br+1,372],[br+2.6,1130],[d0,DW[0]],[d5,DW[5]],[rm+.3,DW[5]+300],[rm+1.1,DW[5]+640],[end,OC+120]],
+ d0=br+3.15,d5=rm-.06,td=(i:number)=>lp(d0,d5,i/5),end=ho-2.45,
+ e0=(q:number)=>q*Math.min(1,br/5.976),way:V[]=[[0,20],[e0(2),372],[br+1,372],[br+2.6,1130],[d0,DW[0]],[d5,DW[5]],[d5+.8,DW[5]+300],[d5+1.45,DW[5]+640],[end,OC+120]],
  xAt=(q:number)=>{let v=way[0][1];for(let i=1;i<way.length;i++){const [a,x0]=way[i-1],[c,x1]=way[i];if(q>=a)v=lp(x0,x1,cl((q-a)/(c-a)))}return v},hx=(xAt(t-.12)+xAt(t)*2+xAt(t+.12))/4,vel=(xAt(t+.1)-xAt(t-.1))/.2,gw=cl(vel/150),
  smug:any[]=[['cake',1044,br-.05,.6],['pot',912,br+.38,.9],['pram',764,br+.72,1.35]],
  pass=[...smug.map(q=>q[2]+q[3]*.93),br+2.5],bell=pass.map(q=>t-q),
- at=(()=>{const f=[hx+70,368,1.02],A0:V=[hx+60,496,2],A=ride(t,[[0,A0],[e0(1.35),[520,424,1.36],.95],[e0(2.9),[588,430,1.44],.7],[e0(4.15),[540,378,1.34],.8],[br-.45,[860,385,1.06],.9],[br+.6,[930,380,1.08],1.4]]),k=go(t,br+1.9,.8),B=L2(A,f,k),q=go(t,rm-.75,.75),Dm:V=[OB+2010,374,1.13+.04*go(t,rm,1.4)],E=L2(B,Dm,q),L1:V=[OC+350,372,1.16],m=go(t,rm+1.15,.95),F=L2(E,L1,m),z=go(t,ho-1.2,.7);return L2(F,[OC+846,384,1.06+.03*go(t,ho-.1,.7)],z)})(),
+ at=(()=>{const f=[hx+70,368,1.02],A0:V=[hx+60,496,2],A=ride(t,[[0,A0],[e0(1.35),[520,424,1.36],.95],[e0(2.9),[588,430,1.44],.7],[e0(4.15),[540,378,1.34],.8],[br-.45,[860,385,1.06],.9],[br+.6,[930,380,1.08],1.4]]),k=go(t,br+1.7,1.1),B=L2(A,f,k),q=go(t,d5-.3,.95),Dm:V=[OB+2010,374,1.13+.04*go(t,rm,1.4)],E=L2(B,Dm,q),L1:V=[OC+350,372,1.16],m=go(t,d5+1.4,1.2),F=L2(E,L1,m),z=go(t,ho-1.2,.7);return L2(F,[OC+846,384,1.06+.03*go(t,ho-.1,.7)],z)})(),
  x0=at[0]-680/at[2],x1=at[0]+680/at[2],on=(a:number,c:number)=>c>x0&&a<x1,view=(o:number)=>[x0-o,x1-o],
  k=(a:number)=>t<a?0:sp(t-a,15,.42),wear={scarf:k(td(0)+.02),wig:k(td(1)+.02),tie:k(td(2)+.02),hat:k(td(3)+.02),nose:k(td(4)+.02),tache:0},
  jump=cl((t-end)/.46),tiny=t>td(1)-.28&&t<td(1)+.22?S(cl((t-td(1)+.28)/.5)*Math.PI):0,flip=go(t,td(2)-.24,.46),turnU=cl((t-td(3)+.2)/.5),spin=turnU>0&&turnU<1?C(turnU*12.566):1,duck=S(cl((t-td(5)+.25)/.5)*Math.PI)*(t>td(5)-.25&&t<td(5)+.25?1:0),

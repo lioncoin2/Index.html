@@ -136,17 +136,17 @@ const ask=({l,t,id}:any)=>{const [,c1=8.321,c2=11.677,c3=14.027,c4=18.346]=l?.cu
    <g transform={`translate(0,${f1(18*b)}) rotate(${f1(5*b)} 330 700)`}><BossHead id={id+'bh'} t={t} x={318} y={400} s={.8} look={[.9,lp(.3,.75,b)]} lid={lp(.14,.52,b)}/></g>
    <Sad x={650} y={716} s={1.12} bow={b} t={t} pet={t-c2-.55}/></g></Full>}
  // --- 5 he takes it and hangs on it; 6 and the picture is only the top sheet of a calendar
- const gr=c3+.02,up=t<gr+.5?0:ov(t,gr+.5,.5,1.1),lift=up*78,sw=up>0?ring(t-gr-.6,7,5.5,1.1)+1.6*S(t*2.1)*cl(up):0,kA=ov(t,gr-.36,.38,1.1),got=t>=gr;
+ const gr=c3+.02,up=t<gr+.5?0:ov(t,gr+.5,.8,.6),cu=ez(t,gr+.4,1.3),lift=up*78,sw=up>0?ring(t-gr-.6,7,5.5,1.1)+1.6*S(t*2.1)*cl(up):0,kA=ov(t,gr-.36,.38,1.1),got=t>=gr;
  const five=()=>{const T=beat(t,[tE,gr,gr+.5],.5,.4),grip=[hA[0]-14*AS,hA[1]-10*AS],c5=got?[grip[0],grip[1]+16-lift]:[lp(690,grip[0],ez(t,gr-.3,.3))+6*S(t*2),lp(462,grip[1]+16,ez(t,gr-.3,.3))],tip=[lp(706,744,up),lp(206,212-14*up,up)+(got&&up<=0?14*S(cl((t-gr)/.5)*3.1):0)],eye=[c5[0],c5[1]-108];
-  return <SurveyRoom id={id} t={t} T={T} at={[lp(716,700,up),lp(450,430,up),lp(1.26,1.12,up)]} eye={[-1,-.1]} shade={1}>
+  return <SurveyRoom id={id} t={t} T={T} at={[lp(716,700,cu),lp(450,430,cu),lp(1.26,1.12,cu)]} eye={[-1,-.1]} shade={1}>
    <Stool x={lp(AXs,AXs+30,up)} a={14*S(cl(up)*1.57)} y={802}/><ellipse cx={AXs} cy={808} rx={lp(90,60,up)} ry={9} fill="#0c78a0"/>
    {got?null:<g><path d={`M${f1(tip[0])},${f1(tip[1])}L${f1(eye[0])},${f1(eye[1])}`} stroke="#5a24b4" strokeWidth={5}/><g transform={`translate(${f1(c5[0])},${f1(c5[1])})`}><Hook a={180} barb={1}/></g></g>}
    <g transform={`rotate(${f1(-sw)} ${f1(tip[0])} ${f1(tip[1])})`}>{got&&<path d={`M${f1(tip[0])},${f1(tip[1])}L${f1(eye[0])},${f1(eye[1])}`} stroke="#5a24b4" strokeWidth={5}/>}<Andrea id={id+'a'} t={t} x={AXs} y={STY-lift} s={AS} f={-1} walk={up>0?.3+t*1.6:0} go={cl(up)*.62*Math.exp(-(t-gr-.5)*.5)} mood={got?(t>gr+.9?'happy':'kind'):'guilty'} look={got&&up>.3?[.7,-1]:[1,.2]} arms={['down','give',kA]} held={got?<g transform={`translate(14,${f1(-10+16/AS)}) scale(${(-1/AS).toFixed(3)},${(1/AS).toFixed(3)})`}><Hook a={180} barb={1}/></g>:undefined}/></g>
    <Pico id={id+'p'} t={t} x={1130} y={804-hop(t-gr-.6,34)} s={.8} f={-1} look={[1,-1]} happy={1}/>
    <Boss id={id+'b'} t={t} x={BXs} y={806} arms="card" look={[.9,lp(.6,.2,up)]} lid={up>.5?.3:.14} held={rod(tip,1,46*up)}/></SurveyRoom>};
  if(t<tF)return <Full>{five()}</Full>;
- if(t<tH){const ST=[.02,.48,.9,1.3,1.68,2.72].map(v=>c4+v*Math.min(1,(tH-c4)/3.9)),n=ST.length,k=ez(t,tF,.95),T=beat(t,[tF,...ST],.4,.4),last=ST[n-1]+.34,push=ez(t,last+.12,tH-last),z=Math.exp(Math.log(2)*(1-k))*lp(1,1.1,push),cy=CTOP+218,at=onto([640,cy],[640,lp(360,cy+16*push,k)],z),sh=t-last,jolt=ring(sh,7,34,8),YC=['#8c48f4','#1cb4b0','#ff7c2c','#2c78f8','#3cb44c','#e8386c'];
-  const pg=ST.map(s=>{const u=(t-s)/.34;return u<0?-1:u>=1?1-.05*Math.abs(S(cl((u-1)*1.13)*3.14)):-C(cl(u)**1.7*3.1416)}),top=ST.reduce((m,s,i)=>t>=s+.34?i:m,-1);
+ if(t<tH){const ST=[-.1,.42,.94,1.46,1.98,2.56].map(v=>c4+v*Math.min(1,(tH-c4)/3.9)),n=ST.length,k=ez(t,tF,.95),T=beat(t,[tF,...ST],.4,.4),last=ST[n-1]+.5,push=ez(t,last+.12,tH-last),z=Math.exp(Math.log(2)*(1-k))*lp(1,1.1,push),cy=CTOP+218,at=onto([640,cy],[640,lp(360,cy+16*push,k)],z),sh=t-last,jolt=ring(sh,7,34,8),YC=['#8c48f4','#1cb4b0','#ff7c2c','#2c78f8','#3cb44c','#e8386c'];
+  const pg=ST.map(s=>{const u=(t-s)/.5;return u<0?-1:u>=1?1-.03*Math.abs(S(cl((u-1)*1.13)*3.14)):-C(cl(u)**1.25*3.1416)}),top=ST.reduce((m,s,i)=>t>=s+.5?i:m,-1);
   const sheet=(i:number)=><Sheet key={i} c={YC[i]} year={i===n-1?'2007':undefined} age={(i+1)/n}><Shake k={i===n-1?5:(i+1)%5} age={(i+1)/n} t={t}/></Sheet>;
   const hrt=(i:number)=>{const h0=tF+.62+i*.13,off=ST[0]+.1+i*.05,q=t-off,P=[[296,196,-14],[986,236,12],[300,470,10],[978,500,-10],[930,628,6],[352,640,-8]][i];if(t<h0)return null;const f=q>0?q*q*900:0;return f>800?null:<Heart key={i} x={P[0]+(i%2?60:-60)*cl(q)} y={P[1]+f} a={P[2]+cl(q)*70+5*S(t*3+i)} s={+pos(ov(t,h0,.3,2.2))*(i%2?.92:1.1)} c={['#ff4c84','#ff8cc4','#ff5c5c'][i%3]}/>};
   return <Full><CalWall id={id+'w'} t={t} T={T} at={at} docs={t-c4+.12}><g transform={`translate(640,${f1(CTOP+jolt)})`}>

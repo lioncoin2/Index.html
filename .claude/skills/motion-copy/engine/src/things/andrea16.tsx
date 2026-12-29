@@ -180,16 +180,16 @@ const statue=({l,t,id}:any)=>{const q=l.cues||[],[c0,c1,c2,c3,c4]=[q[0]??.35,q[1
  // moments between the spoken ones hang on them
  const two=c0+(c1-c0)*.46,w1=c0+(c1-c0)*.6,w2=c0+(c1-c0)*.68,dive=c1-1.28,inn=c1-.62,sp=c2-.32,off=c2+.42,full=c3-1.62,on=c3-.95,D=c4-c3,age=c3+D*.13,wide=c3+D*.35,op=Math.min(c3+D*.51,c4-3.75),feet=c4-2.68,gang=c4-1.98;
  const T=beat(t,[0,two,w1,w2,c1,c2,on,c3,op,gang,c4],.6,.5)*.9+t*.4;
- if(t<inn){const at=trip(t,[700,440,.8],[[0,[700,470,.92],two],[two,[676,556,1.24],1,.8],[dive-.25,[370,566,2],.5],[dive+.12,[370,566,9.5],.62]]) as V,dim=ez(t,w1-.3,.5),L=ov(t,w1,.3,2.4),H=ov(t,w2,.3,2.4),sg=1-ez(t,two-.1,.5);
+ if(t<inn){const at=trip(t,[700,440,.8],[[0,[700,470,.92],two],[two,[676,556,1.24],1,.8],[dive-.5,[370,566,2],.6],[dive-.2,[370,566,9.5],1]]) as V,dim=ez(t,w1-.3,.5),L=ov(t,w1,.3,2.4),H=ov(t,w2,.3,2.4),sg=1-ez(t,two-.1,.5);
   return <Full><HillTown id={id+'h'} t={T} at={at} lit={1-.86*dim} left={t<w1?.1:L} hall={t<w2?.1:H} over={<>{[[370,564,w1],[985,480,w2]].map(([x,y,m],i)=>{const u=cl((t-m)/.7);return u>0&&u<1&&<g key={i} opacity={f1(1-u)}><circle cx={x} cy={y} r={f1(50+u*110)} fill="none" stroke="#ffe48c" strokeWidth={f1(12*(1-u)+2)}/></g>})}</>}/>
    {sg>0&&<g transform={mv(330,720+(1-sg)*320,1,-2+1*S(T*1.4))}><path d={box(-150,-70,24,120,6)+box(126,-70,24,120,6)} fill="#e0509c"/><path d={box(-236,-196,484,150,18)} fill="#8c2c9c"/><path d={box(-242,-206,484,150,18)} fill="#fff0cc"/><path d={box(-230,-194,460,126,12)} fill="none" stroke="#ff7c5c" strokeWidth={6}/><Say x={0} y={-146} s={44} c="#5a20a8">CASTELVETRANO</Say><Say x={0} y={-88} s={56} c="#f0487c">1962</Say></g>}</Full>}
- if(t<full+.55){const pop=ov(t,c1-.14,.34,2),hat=ov(t,c1+.1,.5,1.6),k=ov(t,sp,.42,.9),fu=ez(t,full,.5),at=trip(t,[600,420,.72],[[inn-.1,[640,440,1.06],.6],[sp-.05,[930,430,1.02],.45]]) as V,light=t<off?1:(1-ez(t,off,.12)),ed=lp(lp(1420,690,k),-120,fu),at2=[lp(330,640,fu),lp(300,300,fu),1.1],flick=t>off-.24&&t<off-.12?.4:1;
+ if(t<full+.55){const pop=ov(t,c1-.14,.34,2),hat=ov(t,c1+.1,.5,1.6),k=ov(t,sp,.42,.9),fu=ez(t,full,.5),at=trip(t,[600,420,.72],[[inn-.1,[640,440,1.06],.6],[sp-.05,[930,430,1.02],.45]]) as V,light=1-ez(t,off,.3),ed=lp(lp(1420,690,k),-120,fu),at2=[lp(330,640,fu),lp(300,300,fu),1.1],flick=1-.55*S(cl((t-off+.34)/.26)*PI);
   const pl=`M${f1(ed)},-20H1500V740H${f1(ed-90)}Z`;
   return <Full><Nursery id={id+'n'} t={T} at={at} born={pop} hat={hat}/>
    {pop>0&&t<c1+.8&&N(8).map(i=>{const u=cl((t-c1)/.7),a=i/8*2*PI+.2,X=640+(574-at[0])*at[2],Y=360+(512-at[1])*at[2];return u>0&&<path key={i} d={STAR} transform={mv(X+C(a)*(110+90*u),Y+S(a)*(90+80*u),2*(1-u)+.2)} fill={i%2?'#ffe48c':'#ffffff'}/>})}
    {k>0&&<><clipPath id={id+'pp'}><path d={pl}/></clipPath><g clipPath={sl(id+'pp')}><TownHall id={id+'t'} t={T} at={at2} light={light*flick} boy={1}/></g><path d={`M${f1(ed)},-20L${f1(ed-90)},740`} stroke="#fff" strokeWidth={12}/></>}</Full>}
  if(t<feet){
-  if(t<age){const L=ov(t,on,.24,2),at=trip(t,[640,300,1.1],[[on-.1,[640,290,1.28],.6,1],[c3-.05,[640,275,1.42],1.2]]) as V,gl=cl((t-c3+.1)/.7);
+  if(t<age){const L=ez(t,on,.34),at=trip(t,[640,300,1.1],[[on-.1,[640,290,1.28],.6,1],[c3-.05,[640,275,1.42],1.2]]) as V,gl=cl((t-c3+.1)/.7);
    return <Full><TownHall id={id+'t'} t={T} at={at} light={t<on?0:L} glint={gl} over={<>{N(3).map(i=>{const u=cl((t-c3-i*.14)/.9);return u>0&&u<1&&<circle key={i} cx={640} cy={270} r={f1(150+u*230)} fill="none" stroke={i%2?'#ffb43c':'#fff4b0'} strokeWidth={f1(11*(1-u)+1)} opacity={f1(1-u)}/>})}{gl>=.9&&t<c3+1.3&&<path d={STAR} transform={mv(682,112,2.3*S(cl((t-c3-.5)/.6)*PI),40*t)} fill="#fff"/>}</>}/></Full>}
   if(t<wide){const u=(t-age)/(wide-age),k=ez(u,.04,.84),at=[lp(660,652,k),lp(610,236,k),lp(2.15,1.9,k)];return <Full><TownHall id={id+'t'} t={T} at={at} light={1} old={cl((u-.02)/.56)*5.2}/></Full>}
   if(t<feet){const W=ov(t,op,.36,1.4),lad=ov(t,op+.48,.2,2.2),at=trip(t,[600,372,.88],[[wide,[640,360,.94],op-wide],[op-.12,[930,320,1.16],.5,.8]]) as V;
@@ -260,7 +260,7 @@ const Bub=({x,y,s=1,f=1,children}:any)=>s<=.12?null:<g transform={mv(x,y,s)}><pa
 const father=({l,t,id}:any)=>{const q=l.cues||[],[c0,c1,c2,c3,c4]=[q[0]??.35,q[1]??4.44,q[2]??8.17,q[3]??11.14,q[4]??17.84],dur=l.dur??20.35;
  const T=beat(t,[0,c0+1.6,c1,c2,c3,c4],.8,.6)*.9+t*.4,s1=c1-.45,s2=c2-.45,s3=c3+.42,D=c4-c3,s4=c3+D*.56,s5=c4-1.12,s6=c4+.32;
  if(t<s1){// the barrow runs behind a tree and does not come out: the tree is a man
-  const turn=s1-1.55,go=cl((t-.0)/(turn-.25)),X=lp(-260,770,go),k=ov(t,turn,.4,1.5),at=trip(t,[560,400,.98],[[0,[660,380,1.06],turn],[turn-.1,[742,330,1.34],.6,.7]]) as V,le=(x:number)=>3.4*Math.exp(-Math.pow((X-x)/90,2));
+  const turn=s1-1.55,go=cl((t-.0)/(turn-.25)),X=lp(-260,770,go),k=ov(t,turn,.75,.9),at=trip(t,[560,400,.98],[[0,[660,380,1.06],turn],[turn-.2,[742,330,1.34],1]]) as V,le=(x:number)=>3.4*Math.exp(-Math.pow((X-x)/90,2));
   return <Full><Evening id={id+'e'} t={T} at={at}><path d="M-600,640C0,596 700,610 1900,650V712C900,676 200,680 -600,724Z" fill="#ffc46c"/><path d="M-600,690C200,660 900,660 1900,694V712C900,676 200,680 -600,724Z" fill="#e88c5c"/>
    {[[60,632,1.5],[300,626,1.72],[1120,632,1.7],[1340,640,1.5]].map(([x,y,s],i)=>i<2?<Cypress key={i} x={x} y={y} s={s} a={le(x)} c={['#4c9450','#2c7454','#5c2c70']}/>:null)}
    {go<1&&<g><BlanketGang id={id+'g'} t={t} x={X} y={672} s={.27} f={-1} u={-X/(GANG_ROUND*.27)*-1} look={[-.8,0]}/><Barrow x={X-160} y={672} s={.27} f={-1} roll={X*4} t={t}/></g>}
@@ -300,12 +300,12 @@ const father=({l,t,id}:any)=>{const q=l.cues||[],[c0,c1,c2,c3,c4]=[q[0]??.35,q[1
   const at=trip(t,[640,360,1],[[s5,[640,372,1.1],s6-s5]]) as V,tk=cl((t-c4+.04)/.62),jolt=t>c4?Math.exp(-(t-c4)*8)*S((t-c4)*40)*7:0;
   return <Full><Evening id={id+'e'} t={T} at={[640,330,1.25]} town={1} near={0}/><Cam at={[at[0],at[1]+jolt,at[2]]}><FatherShade id={id+'f'} t={T} x={680} y={1530} s={2.36} brim={.25*S(cl((t-c4+.2)/.5)*PI)} tk={tk}/>
    {/* first of the line looks up at him, cropped */}<CapMan i={0} id={id+'mm'} t={t} x={150} y={1000} s={2.5} look={[.8,-.9]} mood={-1}/><g transform={mv(1112,318+2*S(t*3),1.2)}>{/* cricket on a stalk: even he is quiet */}<Ln d="M10,300C20,180 -10,90 0,14" c="#a8bc30" w={9}/><path d="M-34,6C-20,-14 20,-16 36,0C30,14 -20,18 -34,6Z" fill="#c8e04c"/><Ln d="M-8,10L-26,-18L-40,14M36,-4Q50,-24 66,-22M36,-2Q54,-10 66,-6" c="#8cac2c" w={5}/><circle cx={26} cy={-4} r={6} fill="#fff"/><circle cx={24} cy={-4} r={3.4} fill="#3c1280"/></g></Cam></Full>}
- const ask=ov(t,s4+.3,.3,2)*(1-ez(t,s4+1.35,.2)),emp=ov(t,s4+1.3,.4,1.8)*(1-ez(t,s5-.38,.26)),at=trip(t,[600,400,.96],[[s4,[640,385,1.02],s5-s4],[s6-.01,[600,390,1.0],.01],[s6,[560,400,.96],dur-s6]]) as V,wv=t-s6+.12;
+ const ask=ov(t,s4+.15,.3,2)*(1-ez(t,s4+.9,.2)),emp=ov(t,s4+.86,.3,1.8)*(1-ez(t,s5-.24,.2)),at=trip(t,[600,400,.96],[[s4,[640,385,1.02],s5-s4],[s6-.01,[600,390,1.0],.01],[s6,[560,400,.96],dur-s6]]) as V,wv=t-s6+.12;
  return <Full><Evening id={id+'e'} t={T} at={at} town={1} sun={[500,390]} near={0}><path d="M-600,650C0,606 700,610 1900,660V900H-600Z" fill="#a4bc3c"/><path d="M-600,760C200,730 900,730 1900,770V1000H-600Z" fill="#7c9c34"/>
   <path d={`M860,712C700,724 420,760 200,850H900C960,790 1100,740 1180,716Z`} fill="#5c7430" opacity={.7}/><FatherShade id={id+'f'} t={T} x={1020} y={716} s={.98} f={-1}/>
   {walkers()}
   {wv>0&&N(5).map(i=>{const r=wv*1150-i*84;return r>20&&r<1300&&<path key={i} d={`M${f1(1010-r*C(.62))},${f1(280-r*S(.62))}A${f1(r)},${f1(r)} 0 0 0 ${f1(1010-r*C(.62))},${f1(280+r*S(.62))}`} {...RD} stroke={i%2?'#fff4b0':'#ffc83c'} strokeWidth={14-i*2} opacity={f1(cl(1.25-r/1100))}/>})}
-  <Bub x={776} y={424} s={ask} f={1}><Say x={0} y={26} s={78} c="#e03c70">?</Say></Bub><Bub x={858} y={236} s={emp} f={-1}><path d={cs([[-34,0,8],[0,0,8],[34,0,8]])} fill="#c8b0ec" opacity={f1(cl((t-s4-1.45)*3))}/></Bub></Evening></Full>};
+  <Bub x={776} y={424} s={ask} f={1}><Say x={0} y={26} s={78} c="#e03c70">?</Say></Bub><Bub x={858} y={236} s={emp} f={-1}><path d={cs([[-34,0,8],[0,0,8],[34,0,8]])} fill="#c8b0ec" opacity={f1(cl((t-s4-1)*4))}/></Bub></Evening></Full>};
 export const andrea16:any={
  an_statue:({l,t,id}:any)=>statue({l,t,id}),
  an_father:({l,t,id}:any)=>father({l,t,id}),

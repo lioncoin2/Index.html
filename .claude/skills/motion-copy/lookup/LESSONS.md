@@ -89,6 +89,8 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - Scattered things become one body in 3 s along a slow curve (.94 .67 .39 .22 .09 0), black shapes behind fill the gaps; without the black ones it stays a heap of single things. White rim from above only after it has become one. `ball 9`
 - One layer that darkens everything far from the light (`Sink`) and a seed per tree answer "mid-bright everywhere" and "copies of one shape". `beasts 4`
 - Line of light: right angles, thick at the start and thin at the tip, square sparks at the corners, all corners sway 3 px. `board 4`
+- A light that switches in one frame flashes over the whole picture: a ramp of .1-.2 s, and only the thing itself becomes bright. `borrowed-name 4`
+- A group that turns `data-flat` in mid-scene went see-through until the finish forgot its old light (mended in `softdom.ts`). `borrowed-name 9`
 - Dark blurred shapes in the corners give a first plane, but the same four corners in every scene are seen as a pattern: other corners, sizes and softness for every scene. `common 2`
 - Copies are the same body at .9 of the brightness and in another hue; darker copies turn to mud. `crowd 8`
 - A turn to red of a whole picture: matrix on everything, but the crowd of points keeps a little of its own hue (.36 of red from green), else the picture falls from 250 tones to 180. `crowd 10`
@@ -220,6 +222,7 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - Body, neck and near legs are one path of parts that turn the same way (`cap`, `tube`, `shp`), lit once with `BeastLit`; `RimLit` would cut holes where parts overlap. `beasts 2`
 - Look at five moments inside one step, not at one still: a tail or a leg can be right at one moment and wrong at the next. `beasts 3`
 - Inside of a head = one body cut in two halves that run to the edges in .4 s, the words stand between them. Violet woven light above and below, black band in the middle: the viewer knows "this is only thought" without a sound. `board 1`
+- Something loose that hangs behind a head (a hat in a wall portrait) reads as part of the person: take it away or move it. `borrowed-name 7`
 - A hand that holds a flat thing: four fingers come round the far edge, the palm lies behind, only the thumb is in front. `common 3`
 - Smoke belongs in the corners (size .8-1.2). Big smoke in the middle looks like hills and hides the hands: hands go after the front smoke in the list. `dark-visitor 1`
 - A movement is a list of poses in time (`poseAt`): wind up slow, hit within .2 s, follow through, settle. Same list, other build and head = another person. `doers 1`
@@ -311,6 +314,11 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - The same place twice: name plate and store come back after 40 s, the second time with a shorter box, no name, and thousands of points instead of sixty bodies. The place is known, so 7 s are enough instead of 18. `board 5`
 - One, four, fifteen: one box is explained slowly (3.6 s), four stand in a row (3 s), then the bodies fade, the boxes fly into a grid and every one grows a tree of lines. The same thing gets smaller and more each time. `board 6`
 - A list being worked off: ticks come .7-1.2 s apart, in mixed order, the line of text slides out to the right as the circle turns green. It is never finished: three stay open. `board 8`
+- Camera moves that look fine in stills rush in the film: a travel over a crowded picture needs .7-1 s or more and should start before the word, not on it; 30 of 68 scenes had one that was too fast in the first draft. `borrowed-name 1`
+- A picture that is on the word but under .7 s long is not seen: names, pages, signs and doors in a row get .6 s each at least, or fewer of them. `borrowed-name 2`
+- A thing must not appear in one frame: let it fall in, walk out from behind something or grow; safe, police and desk had popped up. `borrowed-name 3`
+- When one picture stays longer than 3 s, show the second half of the sentence in it ("come by later": the hands of a small clock run from sun to moon beside the cheese). `borrowed-name 5`
+- Pages that turn or nights that pass quickly strobe: two soft ones say the same as eight. `borrowed-name 6`
 - A key goes INTO the lock: cut it off at the keyhole and turn it, never lay it over the plate. `common 1`
 - A thought is read, not seen: the picture holds still for 12 s, only letters come (13-14 a second). The woven ground lies at half strength and moves a third as fast as in busy scenes, else it steals the reading. `crowd 1`
 - Growing upwards = camera and lines rise together; platforms with small ones and labyrinths are carried by the lines, each arrives .4-.6 s after the line that holds it. `crowd 2`
@@ -404,6 +412,7 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - Behind a ride the world must run: sea and clouds pass 200-300 px a second, also when the boat is gone. `agents 2`
 - Test pictures must have the full size of the film. Ours were made at half size and lost points for a softness that the film does not have. `ai-begins 20`
 - The same shelf of small things in four scenes was named by every judge. One motif per scene, and never the same twice. `ai-begins 21`
+- A cue word that also stands inside another word (out in about, two in ninety-two) fires too early: `film.py check` names it; write a longer phrase. `borrowed-name 8`
 - Pixels that announce danger are big (13-26 px of 1280), stand on both sides of the actor and never in front of him; small ones read as dust. `crowd 5`
 - A sea from above is not made of little waves: long joined swirls that bend round the hole, foam only at one side. `depths 8`
 - A new piece needs a name that no other file has; `parts.py add` now refuses doubles. `depths 9`

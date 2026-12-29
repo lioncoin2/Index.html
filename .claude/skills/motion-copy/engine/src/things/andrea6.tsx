@@ -187,10 +187,10 @@ const dolls=({l,t,id}:any)=>{const q0=l.cues||[.35,3.3,8.26,11.2],[T0,T1,TG,TP,T
  y=far?536:610,K=far?.66:1,from=[640,y-150*K],
  fount=cl((t-T3)/.3),seam=nestAt(5,since),mouth=[640,y+(-180+seam)*.92*K],
  chim=chimney(since,{lean}),tk=go(t,.02,.62),knot=sp(t-.66,18,.45),tight=go(t,T1-.3,.22)*(1-go(t,T1+.1,.4)),A=[-120,lp(330,380,S(b))],E=[lp(-120,chim[0],tk),lp(330,chim[1],tk)-46*S(tk*Math.PI)],sag=lp(90,6,tight),
- num=Math.round(2e8*(1-(1-cl((t-T3)/.95))**2.6)),roll=sp(t-T3+.02,15,.7),
+ roll=sp(t-T3+.02,15,.7),
  thread=(w:number,k:string,dy=0)=><path d={`M${P(A)}C${f1(lp(A[0],E[0],.33))},${f1(lp(A[1],E[1],.33)+sag+(22*(1-knot)+3)*S(t*(knot>.5?2:9))+dy)} ${f1(lp(A[0],E[0],.7))},${f1(lp(A[1],E[1],.7)+sag*.7-26*S(t*9+1)*(1-knot)+dy)} ${f1(E[0])},${f1(E[1]+dy)}`} {...RD} stroke={k} strokeWidth={w}/>;
  if(far){const u0=t-T2,step=cl((T3-T2-1.3)/9,.12,.3),lit=(i:number)=>u0-.95-i*step,on=Math.floor((u0-.95)/step+.4);return <Full><DollStage id={id} t={t} b={b} at={at} sink={1} open={.16} rim={160} drop={sp(t-T2+.1,11,.5)} pit={0} shake={1.6*S(t*5)*Math.exp(-Math.max(0,u0)*2.4)} glow={[640,mouth[1]-30,270*sp(t-T3,10,.6)*(1+.04*S(t*6))]}
-  sign={<>{roll<.99&&<g transform={`translate(0,${f1(-120*roll)})`}><Big x={640} y={98} s={80}>9 COUNTRIES</Big></g>}{roll>.01&&<g transform={`translate(0,${f1(120*(1-roll))})`}><Big x={640} y={95} s={72} c="#ffe25c">{'€'+num.toLocaleString('en-US')+(num>=2e8?'+':'')}</Big></g>}</>}>
+  sign={<>{roll<.99&&<g transform={`translate(0,${f1(-120*roll)})`}><Big x={640} y={98} s={80}>9 COUNTRIES</Big></g>}{roll>.01&&<g transform={`translate(0,${f1(120*(1-roll))})`}><Big x={640} y={95} s={72} c="#ffe25c">{'€200,000,000+'}</Big></g>}</>}>
   <NineLands part="web" t={t} since={u0} c={[640,480]} r="wide" from={from}/>
   {/* the light that searches */}{on>=0&&on<9&&<circle cx={WIDE[on][0]} cy={WIDE[on][1]-40} r={f1(172*cl(lit(on)/.05+.7))} fill="#fff4a0" opacity={.62}/>}
   {/* coins stay behind every face and plate */}{fount>0&&<g>{N(38).map(j=>{const u=t-T3-.02-j*.034;if(u<0)return null;const v=u%1.3,q=(s:string)=>R('fo'+s+j),m=j%2?1:-1;return v>1.12?null:<Coin key={j} x={640+m*(20+(70+150*q('x'))*v)} y={mouth[1]-(330+150*q('y'))*v+470*v*v} r={13+8*q('r')} a={t*(5+4*q('a'))+j} c={40*(q('c')-.5)}/>})}</g>}

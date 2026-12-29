@@ -28,6 +28,7 @@ def timeline():
         t+=sc.get('after',0); sc['_to']=t
         if sc.get('sec') and t-sc['_from']<sc['sec']: t=sc['_to']=sc['_from']+sc['sec']
     return T,t
+INSIDE=set()
 def moment(v,sc,T,where):
     if not isinstance(v,str): return v
     m=re.fullmatch(r'([\w-]+?)(\.end)?(?::([^+]+?))?\s*([+-]\s*[\d.]+)?',v.strip())
@@ -36,6 +37,7 @@ def moment(v,sc,T,where):
     if m[3]:
         w=MEAS.get(m[1],{}).get('words'); tx=LINES[m[1]]['text']; q=tx.find(m[3])
         if q<0: raise SystemExit(f'{where}: "{m[3]}" is not in line {m[1]}')
+        if (q and tx[q-1].isalnum()) or (tx[q+len(m[3]):][:1].isalnum() and re.search(r'(?<!\w)'+re.escape(m[3])+r'(?!\w)',tx)): INSIDE.add(f'{where}: cue "{m[3]}" of {m[1]} is found inside another word ("{tx[max(0,q-6):q+len(m[3])+6]}"), so it comes too early; write a longer phrase')
         k=len((tx[:q]+'x').split())-1; t=a+(w[k] if w and k<len(w) else (b-a)*q/len(tx))
     return round(t+float((m[4] or '0').replace(' ',''))-sc['_from'],3)
 TK={'t','sickAt','sharpAt','labelAt','at','from','to','partAt','hotAt','lossAt','raysAt','safeAt','healAt','netAt','lightAt','jamAt','openAt','capAt','endAt','goldAt','litAt','headsOut','hereAt','signAt','hotEnd','badAt','goodAt','flagAt','holeAt','beamsAt','wakeAt','dryAt','swipeAt','paperOut','drawAt','slideAt','cleanAt','dotAt','popAt','mummyAt'}
@@ -162,6 +164,7 @@ KINDS={'image','rig','label','text','count','icons','bar','chart','line','ring',
 MOVES={'fade','pop','rise','drop','up','left','right','swing','zoom','grow','wide','cut'}; JOINS={'cut','fade','whip-down','whip-up','whip-left','whip-right','through','iris','slant','wipe','portal','bolt'}
 def check(quiet=False):
     E,W=[],[]; T,sc,end=resolve(); K=tracks(); seen=[i for s in P['scenes'] for i in s['lines']]
+    W+=sorted(INSIDE)
     if seen!=ORDER: E.append('scenes must use every line once, in order; differs near '+str(next((a,b) for a,b in zip(seen+[None],ORDER+[None]) if a!=b)))
     for l in P['lines']:
         r=nw(l['text'])/dur(l); 
@@ -172,7 +175,7 @@ def check(quiet=False):
         if (l.get('fact') or {}).get('source') and not l['fact']['source'].startswith('http'): E.append(f"{l['id']}: fact.source must be the address of the page that was read")
     if '/motion-copy/example/' not in os.path.abspath(D)+'/' and not P.get('before_parts'):   # no scene from an empty page: STYLE.md
         import parts; E+=parts.gate(D)
-    last=[]
+    last=[]; PULSE=json.load(open(D+'/pulse.json')) if os.path.exists(D+'/pulse.json') else {}
     for s,src in zip(sc,P['scenes']):
         n='scene '+s['id']; L=s['to']-s['from']
         for q in src.get('sound',[]):
@@ -213,6 +216,8 @@ def check(quiet=False):
                 if x-hw*z<8 or x+hw*z>SW-8 or y-h<8 or y+h>SH-8: E.append(f"{n}: {l['type']} \"{l.get('text',l.get('id',''))}\" is cut off by the camera from {t:.1f} s (at {x:.0f},{y:.0f}); move it, move the camera, or take it out before"); break
                 t+=.2
         ev=events(s)+[L]; g=max((b-a,a) for a,b in zip(ev,ev[1:])) if len(ev)>1 else (L,0)
+        z=PULSE.get(s['id'])   # measured on the draft by draft.py pulse: a whole picture has its beats inside
+        if z and abs(z['len']-L)<.12*L and z.get('kind')==s['layers'][0].get('kind'): g=(z['same'],z['same_at'])
         if g[0]>3.2 and not P.get('exam'): E.append(f'{n}: nothing new happens for {g[0]:.1f} s from {g[1]:.1f} s (limit 3.2)')
         if L>14: W.append(f'{n}: {L:.0f} s long (reference film: about 8 s)')
         sig=(s.get('camera') and 'cam',(s.get('join') or {}).get('type'),tuple(sorted({l['type'] for l in s['layers'] if l['type'] not in('shade','specks','glow','clouds')})));

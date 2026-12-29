@@ -158,7 +158,7 @@ const Sleeper=({id,t,x,y,s=.92,k=0}:any)=>{const a=-60+1.2*S(t*1.9),fx=x,fy=y;re
 const Carry=({id,t,x,y,s,walk}:any)=>{const u=S(walk*PI*4);return <g><path d={ell(x+20,y+2,190*s,17*s)} fill="#3c1c9c" opacity={.6}/><Gent id={id+'g'} t={t} v={0} x={x-150*s} y={y-(168+5*u)*s} s={1.08*s} tip={90+2.5*S(walk*PI*4-.7)} arm={[16,-176]} look={[-.2,-.8]} stick={0} glad={1}/><CoinMan id={id+'c'} t={t} x={x} y={y} s={s} walk={walk} look={[.7,.1]}/></g>};
 
 const an_rent=({l,t,id}:any)=>{const c=l.cues||[.35,5.3,11.1,13.4,18],m=(i:number,k:number)=>lp(c[i],c[i+1],k),b=beat(t,[c[0],m(0,.55),c[1],m(1,.5),c[2],m(2,.35),c[3],m(3,.45),c[4]],.9,.4);
- const s3=m(1,.5),s4=lp(c[2],c[3],.42),s5=m(3,.42),s6=c[4]-.35;
+ const s3=m(1,.5),s4=lp(c[2],c[3],.42),s5=m(3,.3),s6=c[4]-.35;
  if(t<s4){ // the shop
   const go0=m(0,.52),go1=c[1]-.25,wk=ez(t,go0,go1-go0),x=t>=s3?258:lp(150,300,wk),wi=t-c[0],
   k0=t<c[1]+.35,cam=t>=s3?trip(t,[455,366,1.4],[[s3,[440,374,1.46],s4-s3]]):t>=c[1]+.55?trip(t,[575,372,1.5],[[c[1]+.55,[800,372,1.56],s3-c[1]-.6]]):trip(t,[130,450,1.5],[[go0,[520,352,.97],go1-go0+.5]]);
@@ -173,7 +173,7 @@ const an_rent=({l,t,id}:any)=>{const c=l.cues||[.35,5.3,11.1,13.4,18],m=(i:numbe
     {near?<g><CoinMan id={id+'n'} t={t} x={lp(480,700,ez(t,c[1]+.55,s3-c[1]-.6))} y={870} s={1} look={[S(t*1.2)*.5,-1]} lid={0} tag={0}/></g>:null}
    </NameShop></Full>}
  if(t<s5){const x=1330+(t-s4)*150,wa=(x-1330)/(.84*STRIDE.coin)+1;return <Full><NameShop id={id} t={t} b={b} at={[x+190+30*ez(t,c[3],.5),lp(378,374,ez(t,c[3]-.3,.5)),lp(1.03,1.0,ez(t,c[3]-.35,.55))]} lit={1} gents={[0,1,1,1]} poster={ov(t,c[3]-.1,.5,1.1)}><Carry id={id+'k'} t={t} x={x} y={712} s={.84} walk={wa}/></NameShop></Full>}
- if(t<s6){const k=(t-s5)/(s6-s5),z=ez(t,s5,.7);return <Full><OfficeRow id={id} t={t} b={b} at={[lp(300,1190,k*.9+.1*k*k),lp(330,392,z),lp(1.06,1.36,z)]} pen={(n:number)=>t*1.15+n*.21} cord={S(t*7.2)}/></Full>}
+ if(t<s6){const k=(t-s5)/(s6-s5),z=ez(t,s5,.7);return <Full><OfficeRow id={id} t={t} b={b} at={[lp(300,880,k*.9+.1*k*k),lp(330,392,z),lp(1.06,1.36,z)]} pen={(n:number)=>t*1.15+n*.21} cord={S(t*7.2)}/></Full>}
  const u=t-s6,tg=.5+.5*S(t*4.4),q=ov(t,c[4],.5);return <Full><OfficeBack id={id} t={t} b={b} at={trip(t,[470,400,1.5],[[c[4]-.12,[640,366,1.02],.6],[c[4]+.8,[660,362,1.07],3]])} tug={tg} meter={0} tip={f(-1.4*tg+3*jig(t,c[4]+.3,14,3))} who={0} cord={[1168,466+10*(1-tg)]}>
   <Meter x={948} y={140} s={1} k={.12+u*.16} t={t}/><Sleeper id={id+'z'} t={t} x={1160} y={500} k={tg}/></OfficeBack></Full>};
 

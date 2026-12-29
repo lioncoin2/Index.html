@@ -84,7 +84,7 @@ export const OpPhoto=({id,mark=0}:any)=><g><path d={bx(-184,-154,380,330,18)} fi
 
 const photo=({l,t,id}:any)=>{const [c0=.35,c1=2.844,c2=6.429,c3=9.709,c4=13.599]=l?.cues||[];
  // 1 the card is pinned, the wall wakes up and looks at it; 2 the search: goat, bench, cat; 3 the photo of the table; 4 the walk; 5 the sum ("not in bed" .. "walk")
- const s0=c1+.72,st=(c2-.22-s0)/3,H=[s0,s0+st,s0+2*st],hit=c0+.42,cut=c3-.6,sum=c4-1.75,eqT=c4-.72,inD=t>=cut,A=cam(t,[[0,[850,150,1.72]],[c1-.62,[850,470,.775],.85],[H[0],[850,440,1.42],.34],[H[1],[1210,440,1.42],.3],[H[2],[1500,440,1.42],.3],[c2-.2,[240,440,1.36],.36],[lp(c2,cut,.56),[330,440,2.06],.7]]);
+ const s0=c1+.72,st=(c2-.22-s0)/3,H=[s0,s0+st,s0+2*st],hit=c0+.42,cut=c3-.6,sum=c4-1.75,eqT=c4-.72,inD=t>=cut,A=cam(t,[[0,[850,150,1.72]],[c1-.62,[850,470,.775],.85],[H[0]-.2,[850,440,1.42],.6],[H[1]-.14,[1210,440,1.42],.52],[H[2]-.14,[1500,440,1.42],.52],[c2-.42,[240,440,1.36],.72],[lp(c2,cut,.56),[330,440,2.06],.7]]);
  // the walk
  const arr=c4-.1,sec=arr-cut+.55,x1=1065,vv=1193/(STRIDE.andrea*1.05)/(sec-.4),W=walkTo(t,arr,x1,1.05,sec,vv),sA=1.05,sD=.78,done=t>arr,hop=(d:number,h:number)=>done?Math.abs(S((t-arr)*TAU*.95-d))*h*ez(t,arr+.02+d*.1,.15):0,hp=hop(0,26),hq=hop(.7,20),ax=W.x,dx=W.x+150,Y=790,hand=placeOf('andrea','lead',{x:ax,y:Y-hp,s:sA,walk:W.walk,go:W.go}),here=town(ax+30),on=[1,2,3].reduce((b,i)=>Math.abs(here-SCR[i][0])<Math.abs(here-SCR[b][0])?i:b,1);
  let at=A;if(inD){const k=ez(t,sum-.12,.5);at=[lp(cl(here+30,640,1130),776,k)+3*S(t*.7),lp(470,436,k)+2*S(t*.9),lp(1.3,1.02,k)*(1+.012*cl(t-cut,0,6))]}
@@ -150,14 +150,14 @@ const Sweat=({x,y,t,s=1}:any)=><>{[[-96,-70,0],[104,-84,.4],[-116,-20,.7]].map((
 const HatSmall=()=><g transform="translate(6,2) scale(.62)"><path d="M-140,2C-120,26 -50,34 6,34C64,34 122,24 142,-2C100,-22 -96,-22 -140,2Z" fill="#0c84a4"/><path d="M-74,2C-80,-60 -40,-104 4,-104C52,-104 80,-60 76,0C40,14 -40,14 -74,2Z" fill="#1cc8c4"/><path d="M22,-102C62,-92 80,-50 76,0C62,6 46,9 30,10C46,-24 46,-70 22,-102Z" fill="#0c84a4"/><path d="M-77,-30C-40,-16 40,-16 78,-32V-6C40,10 -40,10 -76,-4Z" fill="#fff27c"/><circle cy={-108} r={18} fill="#ff5cac"/></g>;
 const Num=({s=200,c='#fff6b8',children}:any)=><><Say x={7} y={9} s={s} c="#8c2cc0" direction="ltr">{children}</Say><Say x={0} y={0} s={s} c={c} direction="ltr">{children}</Say></>;
 
-const hundred=({l,t,id}:any)=>{const [c0=.35,c1=1.631,c2=3.168,c3=9.56,c4=10.941]=l?.cues||[],dur=l?.dur??16.49,mid=c2+(c3-c2)*.38,hatT=c2+(c3-c2)*.7,c5=c4+Math.min(1.95,(dur-c4)*.36),c6=c5+(dur-c5)*.56,w=t*.92,vs=1.1,vx=(q:number)=>q*.92*STRIDE.coin*vs,big=id+'b';
+const hundred=({l,t,id}:any)=>{const [c0=.35,c1=1.631,c2=3.168,c3=9.56,c4=10.941]=l?.cues||[],dur=l?.dur??16.49,mid=c2+(c3-c2)*.45,hatT=c2+(c3-c2)*.7,c5=c4+Math.min(1.95,(dur-c4)*.36),c6=c5+(dur-c5)*.56,w=t*.6,vs=1.1,vx=(q:number)=>q*.6*STRIDE.coin*vs,big=id+'b';
  // 0 the bird meets the coins, 1 all of them and 99 %, 2 face by face and the hat, 3 a hundred and the dive, 4 one, the cake, 99 : 1, 5 the ninety-nine with other names, 6 into the evening
- const shot=t<c2-.04?0:t<mid?1:t<c3-.05?2:t<c4-.04?3:t<c5?4:t<c6?5:6,P6=290*6,nx=(q:number,cx:number,gap=290)=>(i:number)=>[((i*gap+vx(t)-vx(q)+cx+gap*48+300)%(gap*6))-300,850,vs],far=(y=880,s=.54)=>(i:number)=>[((i*330+vx(t)*.5)%1980)-140,y,s];
+ const shot=t<c2-.04?0:t<mid?1:t<c3-.05?2:t<c4-.04?3:t<c5?4:t<c6?5:6,P6=290*6,nx=(q:number,cx:number,gap=290)=>(i:number)=>[((i*gap+vx(t)-vx(q)+cx+gap*48+300)%(gap*6))-300,850,vs],far=(y=880,s=.54)=>(i:number)=>[((i*330+vx(t)/vs*s)%1980)-140,y,s];
  let at:V,six:any,front:any=null,back:any,dusk=0,nr=1;void P6;void c0;
  const B=(q:any)=><NoticeBird id={id+'bi'} t={t} kind="silver" nose={1} {...q}/>,Six=(q:any)=><CoinSix id={big} t={t} walk={w} {...q}/>;
  if(shot===0){nr=0;at=cam(t,[[0,[830,560,1.12]],[c1-.1,[900,510,1.34],.4]]);const g=lp(330,905,ov(t,.1,.95,1)),yy=430+18*S(t*3)-40*S(cl((t-.1)/.95)*3.14),lit=t>c1-.05;six=Six({x:nx(c1,560),look:(i:number)=>[lit?.6:.1,lit?-.1:-.7]});
   front=<>{B({x:g,y:yy,beat:t*3.4,sniff:lit?0:1,look:lit?[0,.1]:[.7,.7],a:lit?-5+5*S(t*6):10*(1-ez(t,.6,.4)),lid:lit?.4:.05,brow:lit?-1:0})}<Sweat x={g} y={yy} t={t}/></>}
- else if(shot===1){const u=(t-c2)/(mid-c2),bxx=lp(60,1330,u),yy=440+46*S(t*3.4),pc=ov(t,c2+(mid-c2)*.46,.5,1.5);at=cam(t,[[c2-.04,[800,455,.86]],[c2,[880,480,.79],mid-c2]]);six=Six({x:far(),look:()=>[.2,-.8]});
+ else if(shot===1){const u=(t-c2)/(mid-c2),bxx=lp(60,1330,u),yy=440+46*S(t*3.4),pc=ov(t,c2+(c3-c2)*.175,.5,1.5);at=cam(t,[[c2-.04,[800,455,.86]],[c2,[880,480,.79],mid-c2]]);six=Six({x:far(),look:()=>[.2,-.8]});
   back=<g transform={T(690,lp(580,262,pc),1)}><Num>99 %</Num></g>;
   front=<>{B({x:bxx,y:yy,s:.86,beat:t*3.6,look:[.4,.9],a:8+5*S(t*3.4+1),sniff:1})}<Sweat x={bxx} y={yy} t={t} s={.8}/></>}
  else if(shot===2){nr=0;const X0=nx(hatT,850),cx=X0(0)[0];at=cam(t,[[mid,[850,600,1.2]],[hatT-.68,[850,474,.96],.5]]);

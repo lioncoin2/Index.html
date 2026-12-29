@@ -40087,6 +40087,7 @@
 "SayBubble",
 "Sheep@andrea7",
 "HayBale",
+"LaterDial",
 "Ricotta",
 "Note@andrea7"
 ]
@@ -44802,7 +44803,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "id,t=0,b=t,at=[640,360,1],wind=0,straw=0,nocorner=0,desk,children,over",
+"props": "id,t=0,b=t,at=[640,360,1],wind=0,straw=0,nocorner=0,bare=0,desk,children,over",
 "from": [
 [
 "r2",
@@ -49359,6 +49360,24 @@
 [
 "r1",
 9
+]
+]
+},
+"LaterDial": {
+"file": "andrea7.tsx",
+"what": "\"come by later\": round clock, r 58, 0,0 = middle; day 0..1 = the hands run on and its sky goes from sun to moon",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x=0,y=0,s=1,a=0,day=0",
+"from": [
+[
+"r7",
+22
+],
+[
+"r2",
+34
 ]
 ]
 }
