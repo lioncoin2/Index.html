@@ -27,7 +27,8 @@ One film: `tools/study.py VIDEO study LANG`, then every shot with `tools/shots.p
 **Learned = rebuilt.** Reading a film is not enough: the first result after three films was "too simple" to the user, and `tools/match.py` showed why (detail 38%, movement 16% of the reference). So for every new film:
 1. Choose the 2-3 scenes with the most in them that we cannot make yet.
 2. One `takhayyuli` per scene (own file in `engine/src/things/`, own test film) rebuilds it: same construction, density, light, layout, movement; own drawings.
-3. Gate: `match.py REF R0 R1 OURS O0 O1 side.jpg`: every row ok, or the reason is written down; then a fresh `film-judge` compares the pictures by eye.
+3. Gate: `match.py REF R0 R1 OURS O0 O1 side.jpg` (its nine numbers: `tools/measure.py`): every row ok, or the reason is written down; then a fresh `film-judge` compares the pictures by eye.
+   Then `tools/beats.py PRACTICE_FILM VIDEO` measures when something new happens in each new kind (`library/kind_events.json`), so that `film.py check` knows it.
 4. Only then the kinds enter `OBJECTS.md`, with their weak points; the recipes enter `library/recipes.json`; what the comparison taught goes into the piece's `NOTES.md` under "What the comparison taught", then `tools/lessons.py write` brings it into `LESSONS.md`, which every agent reads.
 At most three agents at once, each with one file; the director changes the engine and the documents.
 

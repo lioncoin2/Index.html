@@ -1,4 +1,5 @@
 """track_eye_pair.py FRAMES_DIR OUT.json : position, size and tilt of a face from its two bright pupils in dark sockets"""
+if __name__=='__main__' and len(__import__('sys').argv)<2: raise SystemExit(print(__doc__))
 import sys,cv2,numpy as np,json,glob,math
 fs=sorted(glob.glob(sys.argv[1]+'/f_*.jpg'),key=lambda p:(len(p),p)); prev=None; out=[]
 for i,p in enumerate(fs):

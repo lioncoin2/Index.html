@@ -1,4 +1,5 @@
 """track the villain's eye in OUR render and compare with the reference track (854x480 px)"""
+if __name__=='__main__' and len(__import__('sys').argv)<2: raise SystemExit(print(__doc__))
 import cv2,json,sys,numpy as np
 M=json.load(open(sys.argv[2])); raw={int(e[0]):e for e in json.load(open(sys.argv[3]))}
 v=cv2.VideoCapture(sys.argv[1]); d=[];i=0;miss=0

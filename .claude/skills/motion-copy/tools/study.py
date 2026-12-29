@@ -1,5 +1,6 @@
 """study.py VIDEO OUT_DIR [LANG]  first look at a reference film, one run (run setup.sh first):
 frames/ (every frame, 854 wide, 30 fps), shots.json, sheet_*.jpg (one still every 1.5 s), words.json, script.txt, numbers.json (pace of words, shots, movement)"""
+if __name__=='__main__' and len(__import__('sys').argv)<2: raise SystemExit(print(__doc__))
 import sys,os,subprocess as sp,json,glob,cv2,numpy as np
 from concurrent.futures import ThreadPoolExecutor as X
 from PIL import Image,ImageDraw

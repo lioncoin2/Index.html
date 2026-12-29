@@ -2,6 +2,7 @@
 Puts one tracker result in the library: 1280x720 stage, unsure frames bridged (gap up to 0.4 s, else refused), light smoothing.
 --tilt = degrees the part leans (clockwise +) inside the FIRST box given to the tracker; 0 only if it stands upright there.
 IN = output of track_flow / track_points (with :part) or track_eye_pair (scale = pupil distance / --unit)."""
+if __name__=='__main__' and len(__import__('sys').argv)<2: raise SystemExit(print(__doc__))
 import sys,json,os,numpy as np
 from scipy.signal import savgol_filter
 a=[x for x in sys.argv[1:] if x[:2]!='--']; o=dict(x[2:].split('=') for x in sys.argv[1:] if x[:2]=='--'); L,N,I,t0,t1=a[0],a[1],a[2],float(a[3]),float(a[4]); f,_,p=I.partition(':'); K=1280/float(o.get('width',854)); u=float(o.get('unit',106)); need=float(o.get('sure',.5)); tilt=float(o.get('tilt',0))

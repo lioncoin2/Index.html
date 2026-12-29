@@ -6,6 +6,7 @@ Output {name: [[frame, x, y, scale, rotation, sure 0..1, fit error px], ...]}; x
 Needs setup.sh once. Keep T1-T0 under about 6 s per call (memory and time); join parts later in motion.json.
 Code and weights: Google DeepMind, Apache 2.0 (commercial use allowed). A fit error above ~4 px means the part bends:
 split it into smaller boxes (palm, each finger)."""
+if __name__=='__main__' and len(__import__('sys').argv)<2: raise SystemExit(print(__doc__))
 import sys,os,json,math,time,cv2,numpy as np,torch
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); from chain import join
 a=[x for x in sys.argv[1:] if '--' not in x[:2]]; opt=dict(x[2:].split('=') for x in sys.argv[1:] if x.startswith('--'))

@@ -7,6 +7,7 @@ The plan is "short" in film.json, times are seconds of the film or "l6:drugs-0.2
  cam   {scene: [[time, middle x, width], ..]}  stage units (1280 wide); the first is there at once, to the others it moves in .6 s; 405 = the whole tall picture
  split [[from, to, [x,y,w], [x,y,w]], ..]      two places of the wide picture above each other
  head  [[from, to, [[text, px, plate or null, colour], ..]], ..]      say {"spoken words": "how they are written"}      bare [scenes]      quiet [lines whose words already stand on top]"""
+if __name__=='__main__' and len(__import__('sys').argv)<2: raise SystemExit(print(__doc__))
 import sys,os,json,re,glob,subprocess as sp
 from multiprocessing import Pool
 import cv2,numpy as np

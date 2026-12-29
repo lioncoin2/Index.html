@@ -6,6 +6,7 @@ shots.py find WORD [WORD..]                    shots of all films whose note has
 shots.py numbers [TAG..]                       camera, length and joins over all films, or of the shots with these tags
 Per shot: t, d (seconds), join (how it begins: hard, fast, slow), cam {zoom: size at the end / start, x y: px on the 1280 stage, turn: degrees, sure: share of the frame pairs where a camera could be read,
 path: [t zoom x y turn] each .5 s}, beat: movement each .1 s as a digit (0 nothing, 1 .3, 2 .7, 3 1.4, 4 2.6, 5 4.5, 6 7, 7 11, 8 18, 9 30 mean change of a pixel a frame), hits: seconds of sudden peaks, light [start end], colors."""
+if __name__=='__main__' and len(__import__('sys').argv)<2: raise SystemExit(print(__doc__))
 import sys,os,json,glob,math,re,subprocess as sp
 L=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),'library')
 a=[x for x in sys.argv[1:] if x[:2]!='--']; o=dict(x[2:].split('=',1) for x in sys.argv[1:] if x[:2]=='--')

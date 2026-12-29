@@ -4,6 +4,7 @@ exam.py each OUT SEED [--at=.4] --ref A.mp4 .. --ours FILM_FOLDER [OTHER.jpg ..]
 exam.py plan FILM_FOLDER   every scene names its light, its view and who acts (HAND.md); exit 1 if not
 exam.py score OUT_DIR 'F01=1,F02=2,...'   how many the judge put on the right side; 50 % = cannot tell, 100 % = sees it at once
 Our pictures are made without captions and writing (MUTE=1), the lowest 140 of 720 lines are cut on both sides. Seconds are random, one per equal piece of the film: never choose them. Another seed for every exam. A nearly empty picture (a black gap, writing taken away) is drawn again in the same piece, on both sides. Shop and sponsor parts: --skip=r5hd:300-372,r7:0-9"""
+if __name__=='__main__' and len(__import__('sys').argv)<2: raise SystemExit(print(__doc__))
 import sys,os,json,random,subprocess as sp
 from concurrent.futures import ThreadPoolExecutor as X
 S=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); a=sys.argv

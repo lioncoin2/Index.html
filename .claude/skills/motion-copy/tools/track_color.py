@@ -3,6 +3,7 @@ track_color.py FRAMES T0 T1 X0,Y0,X1,Y1 name=R,G,B[,TOL][@x0,y0,x1,y1] ... [--ev
 Box and numbers in px of the frame. Read the colours first with --pick=T:x,y;x,y (prints R G B there).
 Prints per part: middle x,y / lean in degrees / area / height; @box keeps left and right brow apart.
 Good for flat drawings, where one part has one colour. Look at one frame per second with grid.py beside it: another thing of the same colour in the box spoils it."""
+if __name__=='__main__' and len(__import__('sys').argv)<2: raise SystemExit(print(__doc__))
 import sys,json,glob,os,re
 import cv2,numpy as np
 a=[x for x in sys.argv[1:] if x[:2]!='--']; o=dict((x[2:]+'=1').split('=')[:2] for x in sys.argv[1:] if x[:2]=='--')

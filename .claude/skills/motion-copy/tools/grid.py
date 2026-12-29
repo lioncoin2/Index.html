@@ -1,4 +1,5 @@
 """grid.py FRAMES_DIR T0 T1 STEP_FRAMES OUT.jpg : labelled frames with a 100 px grid, to read positions and directions by eye"""
+if __name__=='__main__' and len(__import__('sys').argv)<2: raise SystemExit(print(__doc__))
 import sys
 from PIL import Image,ImageDraw
 D,a,b,s,out=sys.argv[1],round(float(sys.argv[2])*30),round(float(sys.argv[3])*30),int(sys.argv[4]),sys.argv[5]

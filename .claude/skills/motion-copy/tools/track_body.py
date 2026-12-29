@@ -10,6 +10,7 @@ Read the poses on enlarged frames with a grid, one about every 0.3-0.4 s and at 
 The tool then moves a jointed figure until it covers the body in every frame. It prints the overlap: under .80 is not a measurement.
 Library row per frame: hip x, hip y (stage 1280x720), then degrees: torso head upL loL upR loR thL shL thR shR.
 The 13th number is the size of the body in percent (nearer, further). 0 = hanging straight down (head: straight up on the torso, torso: upright); each angle counts from its parent; clockwise +."""
+if __name__=='__main__' and len(__import__('sys').argv)<2: raise SystemExit(print(__doc__))
 import sys,json,math,os,cv2,numpy as np,torch
 torch.set_flush_denormal(True); torch.set_num_threads(2)     # far fields give numbers so small that they cost ten times the time
 a=[x for x in sys.argv[1:] if x[:2]!='--']; o=dict((x[2:]+'=1').split('=')[:2] for x in sys.argv[1:] if x[:2]=='--')

@@ -1,4 +1,5 @@
 """show_track.py FRAMES_DIR IN.json PART OUT.jpg : the tracked cross drawn on 12 frames. It must sit on the same spot of the part, with the same tilt, everywhere."""
+if __name__=='__main__' and len(__import__('sys').argv)<2: raise SystemExit(print(__doc__))
 import sys,json,math
 from PIL import Image,ImageDraw
 D,I,N,O=sys.argv[1:5]; R=json.load(open(I))[N]; A=None

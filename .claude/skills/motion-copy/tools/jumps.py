@@ -2,6 +2,7 @@
 """jumps.py FILM_FOLDER RENDER.mp4   biggest change between two frames inside every scene, and the share of dead frames.
 A high ratio is a jump: look at those two frames. A light, a cut or a blow is a cause; anything else is a fault.
 It finds jumps and dead scenes only. Sliding feet, wrong joints and late effects are found by looking at frames in a row."""
+if __name__=='__main__' and len(__import__('sys').argv)<2: raise SystemExit(print(__doc__))
 import cv2,sys,json,numpy as np
 d=json.load(open(sys.argv[1]+'/film.json')); c=cv2.VideoCapture(sys.argv[2]); fps=c.get(5); D=[]; p=None
 while True:

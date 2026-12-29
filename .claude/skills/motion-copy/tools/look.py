@@ -2,6 +2,7 @@
 look.py VIDEO OUT.json [--worlds=8] [--sheet=OUT.jpg]
 Per second: 5 colours with share (k-means in Lab), light L 0-100, saturation 0-100, edge = light of the border / light of the middle.
 Worlds: seconds that share colours. For each: share of the film, stretches in seconds, 6 colours, light, edge."""
+if __name__=='__main__' and len(__import__('sys').argv)<2: raise SystemExit(print(__doc__))
 import sys,json,subprocess as sp,numpy as np,cv2
 a=[x for x in sys.argv[1:] if x[:2]!='--']; o=dict(x[2:].split('=',1) for x in sys.argv[1:] if x[:2]=='--')
 W,H=128,72

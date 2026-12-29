@@ -4,6 +4,7 @@ Box = the part on a clear frame T (seconds), frame pixels. Several boxes may sha
 changed shape): each frame takes the most certain one. For a bending hand give palm and fingers their own names.
 Each frame: predict from the frame before (optical flow), then match again with the ORIGINAL box, so it does not drift.
 Output {name: [[frame, x, y, scale, rotation, sure 0..1], ...]}; x,y = where the box centre is. Under .5 = check by eye."""
+if __name__=='__main__' and len(__import__('sys').argv)<2: raise SystemExit(print(__doc__))
 import sys,os,json,math,cv2,numpy as np
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); from chain import join
 D,t0,t1,out=sys.argv[1],float(sys.argv[2]),float(sys.argv[3]),sys.argv[4]; F0,F1=round(t0*30),round(t1*30)

@@ -1,6 +1,7 @@
 """Measures the sound under a studied film: music level, ducking under the voice, hits, and how they sit on the cuts.
 sound.py STUDY_DIR OUT.json     (STUDY_DIR from study.py: a.wav, words.json, shots.json)
 hit = sudden rise of loudness below 200 Hz or above 4 kHz, where a voice has little. "on cuts" is compared with chance: what random moments would give."""
+if __name__=='__main__' and len(__import__('sys').argv)<2: raise SystemExit(print(__doc__))
 import sys,json,wave,numpy as np
 D,OUT=sys.argv[1:3]; w=wave.open(D+'/a.wav'); sr=w.getframerate(); x=np.frombuffer(w.readframes(w.getnframes()),np.int16).reshape(-1,w.getnchannels()).mean(1)/32768; H=sr//50; N=2048; n=(len(x)-N)//H
 win=np.hanning(N); f=np.fft.rfftfreq(N,1/sr); lo=(f>30)&(f<200); hi=(f>4000)&(f<min(sr/2,10000)); E=np.zeros((n,3))

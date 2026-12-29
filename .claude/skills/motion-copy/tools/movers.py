@@ -9,6 +9,7 @@ Per shot: parts [{t0 d n box k: [[t,x,y,s,r]..] err}] = pieces that move as one 
   the part marked back:1 carries most of the picture (camera and ground);
 field [[t, speed, share, spread, turn, order, fresh]..] each .2 s = what bends, flows, swarms or shimmers and is no part: px a second, share of the picture 0-1, growing(+)/shrinking(-) a second, turning a second, order 1 = all one way 0 = all ways, fresh = change that no movement explains (light, colour, something new) in grey steps;
 events [[t,d,x,y,w,h,light,grow]..] = something pops up, vanishes, lights up or changes colour: begin, seconds, box, lighter(+)/darker(-), grow 1 = spreads while it lasts."""
+if __name__=='__main__' and len(__import__('sys').argv)<2: raise SystemExit(print(__doc__))
 import sys,os,json,subprocess as sp
 import cv2,numpy as np
 L=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),'library'); W,H,K,SW,SH,GW,GH=854,480,1280/854,320,180,32,18

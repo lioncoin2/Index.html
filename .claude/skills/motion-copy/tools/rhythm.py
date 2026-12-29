@@ -1,6 +1,7 @@
 """Does a finished film breathe, and does it fill the screen? One row for a video; run it on ours and on studied films of the same form.
 rhythm.py VIDEO [FROM SECONDS]     cuts a minute | burst over middle movement | still = share of time in which nearly nothing changes | on how few of 84 fields half of the movement lies | rival points at a squint | light range | rows with drawing
 Studied tall films: still 16-34 %. The numbers are for comparing, no law alone: guide/CRAFT.md says what they mean."""
+if __name__=='__main__' and len(__import__('sys').argv)<2: raise SystemExit(print(__doc__))
 import sys,subprocess as sp,numpy as np,cv2
 cv2.setNumThreads(1)
 f=sys.argv[1]; a,n=[float(x) for x in sys.argv[2:4]] if len(sys.argv)>3 else (0,1e4)

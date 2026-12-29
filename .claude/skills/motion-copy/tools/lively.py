@@ -2,6 +2,7 @@
 lively.py learn                      library/motion/*.json + the notes of library/shots -> library/lively.json
 lively.py check FILM_FOLDER VIDEO [--jobs=3]   each scene against all studied seconds, then the whole film; exit 1 when the film lies under every one of the studied films in two rows or more
 Rows, per second: own = things that go their own way at once (pieces lying in each other count once) / field = speed of what is no piece (smoke, liquid, crowds, far layers), px a second x its share of the picture / events = things a second that pop up, vanish, light up or change colour / still = share of the seconds in which nothing goes its own way and nothing happens"""
+if __name__=='__main__' and len(__import__('sys').argv)<2: raise SystemExit(print(__doc__))
 import sys,os,json,numpy as np
 import movers as M
 O=M.L+'/lively.json'

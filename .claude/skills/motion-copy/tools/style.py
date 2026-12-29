@@ -5,6 +5,7 @@ Numbers are those of measure.py on pieces of 3 s; range = middle 80% of all piec
 Why the gate is the whole film: tested on a chapter it had not learned, the scene ranges called 7 of 50 real pieces "out" and let 14 of 14 pieces of our two first, too simple films pass.
 The middle of a whole film separates them: both early weak films have two or more rows below every studied chapter, the rebuilt scenes none.
 Passing means "as rich, as dark and as lively as the studied film", NOT "well drawn": that is for the eyes, see STYLE.md."""
+if __name__=='__main__' and len(__import__('sys').argv)<2: raise SystemExit(print(__doc__))
 import sys,os,json,re,numpy as np,cv2
 from concurrent.futures import ProcessPoolExecutor as X
 from measure import load,num

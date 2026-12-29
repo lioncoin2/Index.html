@@ -5,6 +5,7 @@ pics.py split SHEET.png OUT_DIR [N | name,name,...]   a parts sheet (head, body,
               N = expected count; names (reading order, row by row) are used as file names. ALWAYS look at the jpg: the order may differ
 pics.py joint PART.png OUT_DIR name=x,y;x,y;... [name=...]   cut joints: each polygon becomes a moving piece, the rest is saved as rest.png (hidden overlap kept)
 pics.py info  FILE...                   size, coverage, leftover background colour"""
+if __name__=='__main__' and len(__import__('sys').argv)<2: raise SystemExit(print(__doc__))
 import sys,os,numpy as np
 from PIL import Image,ImageFilter,ImageDraw
 from scipy import ndimage as nd

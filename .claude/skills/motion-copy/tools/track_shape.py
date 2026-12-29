@@ -4,6 +4,7 @@ MODE  bright:N  lighter than N (0-255) | dark:N  darker than N | diff:N  differs
 Everything in shares of the picture height, so any size of video gives the same numbers. --one=1 keeps the largest piece only. --slow=K the film was slowed K times.
 Per frame: t, area, w, h, x, y (middle), top, far (right edge), lean (degrees), round (4 pi area / edge^2, 1 = disc). Printed every .1 of the way, then: rise to 50/90 %, peak, fall, and the beat
 (period, how sure 0-1) of area, w, h, lean and y. --look draws the outline on six frames: LOOK at it, a wrong threshold gives clean but false numbers."""
+if __name__=='__main__' and len(__import__('sys').argv)<2: raise SystemExit(print(__doc__))
 import sys,json,subprocess as sp
 import cv2,numpy as np
 def read(v,t0,t1,H=360):

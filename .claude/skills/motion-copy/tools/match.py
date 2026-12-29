@@ -4,6 +4,7 @@ detail   share of pixels on an edge            tones   number of different colou
 fine     energy of small shapes (2-6 px)       empty   share of 40x40 fields with nothing in them
 light sat edge as in look.py                   motion  mean change between frames .1 s apart     moving  share of fields that change
 Goal for a rebuilt scene: every row between .8 and 1.25 of the reference; empty and light within .1 / 8 points."""
+if __name__=='__main__' and len(__import__('sys').argv)<2: raise SystemExit(print(__doc__))
 import sys,numpy as np,cv2
 from measure import load,num
 R,r0,r1,O,o0,o1,OUT=sys.argv[1:8]; N=int(sys.argv[8]) if len(sys.argv)>8 else 6

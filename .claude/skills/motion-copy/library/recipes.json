@@ -19,7 +19,16 @@
   "joke": "let the viewer breathe",
   "meaning": "no new fact, only what it all means",
   "door": "open the next part",
-  "end": "close the film"
+  "end": "close the film",
+  "question": "leave something open",
+  "reveal": "show what was hidden behind it",
+  "doubt": "what was believed begins to shake",
+  "bridge": "carry the viewer from one place to the next",
+  "wonder": "let the viewer stand still and look",
+  "discovery": "somebody finds it",
+  "change": "the same thing before and after",
+  "growth": "it gets bigger on its own",
+  "people": "many different people at once"
  },
  "recipes": [
   {
@@ -4528,6 +4537,1574 @@
    "beats": "place empty; things come one by one on the words; question; hold",
    "swap": "things",
    "colours": "hall violet | things coral, orange, pink, yellow | light turquoise pool"
+  },
+  {
+   "id": "look-headcinema",
+   "job": [
+    "meaning",
+    "mechanism"
+   ],
+   "world": [
+    "swarm-dark"
+   ],
+   "sec": [
+    1.7,
+    3.1
+   ],
+   "scene": "second-look/s01",
+   "seen": "r5 6.2-8.5",
+   "shows": "who watches is seen from behind, what is watched is a head opened",
+   "swap": "film, news, own memory watched by ourselves",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-cardgrow",
+   "job": [
+    "number",
+    "spread"
+   ],
+   "world": [
+    "account-blue"
+   ],
+   "sec": [
+    6.3,
+    11.7
+   ],
+   "scene": "second-look/s02",
+   "seen": "r5 13.07-22.1",
+   "shows": "one story becomes two, then four",
+   "swap": "stories, customers, copies, choices",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-deskside",
+   "job": [
+    "person",
+    "hook"
+   ],
+   "world": [
+    "night"
+   ],
+   "sec": [
+    2.3,
+    4.3
+   ],
+   "scene": "second-look/s03",
+   "seen": "r5 57.8-61.1",
+   "shows": "work begins: person from the side in one lamp",
+   "swap": "study, invention, letter, bill",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-deskface",
+   "job": [
+    "person",
+    "turn"
+   ],
+   "world": [
+    "night"
+   ],
+   "sec": [
+    2.0,
+    3.8
+   ],
+   "scene": "second-look/s04",
+   "seen": "r5 61.1-64.0",
+   "shows": "the same work from the front: patience goes",
+   "swap": "exam, code, repair",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-papersmall",
+   "job": [
+    "loss",
+    "person"
+   ],
+   "world": [
+    "night"
+   ],
+   "sec": [
+    2.0,
+    3.6
+   ],
+   "scene": "second-look/s05",
+   "seen": "r5 64.03-66.8",
+   "shows": "camera back: small among flying sheets",
+   "swap": "letters, bills, failed tries",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-deskhot",
+   "job": [
+    "turn",
+    "person"
+   ],
+   "world": [
+    "ember"
+   ],
+   "sec": [
+    1.3,
+    2.3
+   ],
+   "scene": "second-look/s06",
+   "seen": "r5 66.83-68.6",
+   "shows": "anger very near",
+   "swap": "anger, pain, shame",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-papercone",
+   "job": [
+    "loss",
+    "end"
+   ],
+   "world": [
+    "void"
+   ],
+   "sec": [
+    2.7,
+    4.9
+   ],
+   "scene": "second-look/s07",
+   "seen": "r5 68.63-72.4",
+   "shows": "tiny in a cone of light, failed sheets everywhere",
+   "swap": "last try, loneliness, debt",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-badpaint",
+   "job": [
+    "joke",
+    "turn"
+   ],
+   "world": [
+    "studio"
+   ],
+   "sec": [
+    3.6,
+    6.8
+   ],
+   "scene": "second-look/s08",
+   "seen": "r5 103.5-108.7",
+   "shows": "a painting that goes wrong with every dab",
+   "swap": "a plan, a meal, a machine that gets worse",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-yearrun",
+   "job": [
+    "history"
+   ],
+   "world": [
+    "any"
+   ],
+   "sec": [
+    3.8,
+    7.0
+   ],
+   "scene": "second-look/s09",
+   "seen": "r5 199.2-213.8",
+   "shows": "history run: plate stays, year and picture change",
+   "swap": "inventions, wars, medicines, sport",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-braidface",
+   "job": [
+    "meaning",
+    "end"
+   ],
+   "world": [
+    "gold"
+   ],
+   "sec": [
+    3.3,
+    6.1
+   ],
+   "scene": "second-look/s10",
+   "seen": "r5 217.83-222.5",
+   "shows": "two that need each other climb as a braid",
+   "swap": "human and machine, two peoples, body and mind",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-cardhall",
+   "job": [
+    "mechanism",
+    "turn"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    10.4,
+    19.2
+   ],
+   "scene": "second-look/s11",
+   "seen": "r6 831.53-846.3",
+   "shows": "a newcomer passes a trap that tries it and is shaken off",
+   "swap": "test, border, filter, vaccine",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-eyewindow",
+   "job": [
+    "person",
+    "reveal"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    4.1,
+    7.7
+   ],
+   "scene": "second-look/s12",
+   "seen": "r6 864.53-870.3",
+   "shows": "camera goes into a frame to who waits behind",
+   "swap": "who writes, who waits, who watches",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-ballrows",
+   "job": [
+    "number",
+    "compare"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    16.8,
+    31.2
+   ],
+   "scene": "second-look/s13",
+   "seen": "r6 870.27-906.5",
+   "shows": "one crowd is sorted: how many are different",
+   "swap": "voters, cells, seeds, coins",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-redwire",
+   "job": [
+    "spread",
+    "cause"
+   ],
+   "world": [
+    "data-red"
+   ],
+   "sec": [
+    7.6,
+    14.0
+   ],
+   "scene": "second-look/s14",
+   "seen": "r6 906.53-917.4",
+   "shows": "damage runs from station to station",
+   "swap": "poison, rumour, power cut, debt",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-ballpaid",
+   "job": [
+    "joke",
+    "cause"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    10.4,
+    19.2
+   ],
+   "scene": "second-look/s15",
+   "seen": "r6 935.0-949.8",
+   "shows": "the judge pays the crowd for the wrong thing",
+   "swap": "reward for the wrong thing: school, market, training",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-wallout",
+   "job": [
+    "loss",
+    "number"
+   ],
+   "world": [
+    "dread"
+   ],
+   "sec": [
+    10.4,
+    19.2
+   ],
+   "scene": "second-look/s16",
+   "seen": "r6 949.83-964.7",
+   "shows": "loss of nearly all in seconds, one is left to call",
+   "swap": "species, towns, shops, cells",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-beamlap",
+   "job": [
+    "access",
+    "door"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    5.0,
+    9.2
+   ],
+   "scene": "second-look/s17",
+   "seen": "r6 972.67-979.8",
+   "shows": "the way in: one screen",
+   "swap": "password, secret, first contact",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-gateloss",
+   "job": [
+    "loss",
+    "turn"
+   ],
+   "world": [
+    "data-red"
+   ],
+   "sec": [
+    9.9,
+    18.5
+   ],
+   "scene": "second-look/s18",
+   "seen": "r6 985.1-999.3",
+   "shows": "gate opens, then all behind it is taken",
+   "swap": "bank, border, immune wall",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-sinkopen",
+   "job": [
+    "hook"
+   ],
+   "world": [
+    "dream-violet"
+   ],
+   "sec": [
+    2.0,
+    3.8
+   ],
+   "scene": "second-look-tall/s01",
+   "seen": "r8 0.0-2.9",
+   "shows": "upright: title opening: large face, thing on the table",
+   "swap": "any question with a thing on the table",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-splitopen",
+   "job": [
+    "hook"
+   ],
+   "world": [
+    "void"
+   ],
+   "sec": [
+    2.1,
+    3.9
+   ],
+   "scene": "second-look-tall/s02",
+   "seen": "r10 0.0-3.0",
+   "shows": "upright: title opening out of the dark with split colours",
+   "swap": "fear, dream, shock",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-starwake",
+   "job": [
+    "mechanism",
+    "spread"
+   ],
+   "world": [
+    "swarm-dark"
+   ],
+   "sec": [
+    2.1,
+    3.9
+   ],
+   "scene": "second-look-tall/s03",
+   "seen": "r8 13.5-16.5",
+   "shows": "upright: a thought runs through cells that wake",
+   "swap": "idea, epidemic, alarm",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-dreamdrop",
+   "job": [
+    "turn",
+    "loss"
+   ],
+   "world": [
+    "isles-blue"
+   ],
+   "sec": [
+    7.2,
+    13.4
+   ],
+   "scene": "second-look-tall/s04",
+   "seen": "r8 23.3-33.5",
+   "shows": "upright: from bliss into the fall, then its name",
+   "swap": "sleep, fame, market fall",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-trunkcut",
+   "job": [
+    "compare"
+   ],
+   "world": [
+    "section-cyan"
+   ],
+   "sec": [
+    2.8,
+    5.2
+   ],
+   "scene": "second-look-tall/s05",
+   "seen": "r10 32.5-36.5",
+   "shows": "upright: healthy and ill, one cut, border wipes over",
+   "swap": "organ, pipe, tooth, road",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-halfbear",
+   "job": [
+    "compare",
+    "joke"
+   ],
+   "world": [
+    "indigo"
+   ],
+   "sec": [
+    2.1,
+    3.9
+   ],
+   "scene": "second-look-tall/s06",
+   "seen": "r10 53.33-55.1",
+   "shows": "upright: two share one head: the comparison",
+   "swap": "two animals, child and old, now and then",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-mapslide",
+   "job": [
+    "places"
+   ],
+   "world": [
+    "night"
+   ],
+   "sec": [
+    4.4,
+    8.2
+   ],
+   "scene": "second-look-tall/s07",
+   "seen": "r11 25.03-31.3",
+   "shows": "upright: where: map slides, places pop",
+   "swap": "cities, finds, storms, factories",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-mapneedles",
+   "job": [
+    "number",
+    "places"
+   ],
+   "world": [
+    "night"
+   ],
+   "sec": [
+    4.3,
+    8.1
+   ],
+   "scene": "second-look-tall/s08",
+   "seen": "r11 64.3-70.5",
+   "shows": "upright: growth per region while the year changes",
+   "swap": "growth per region (numbers from a source)",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-hiveride",
+   "job": [
+    "mechanism",
+    "places"
+   ],
+   "world": [
+    "day-violet"
+   ],
+   "sec": [
+    5.9,
+    11.1
+   ],
+   "scene": "second-look-tall/s09",
+   "seen": "r9 14.67-17.4",
+   "shows": "upright: camera rides with a drop, falls back, lens",
+   "swap": "oven, factory, heart, tree",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-wellmaze",
+   "job": [
+    "cause",
+    "places"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    9.6,
+    17.8
+   ],
+   "scene": "second-look/s19",
+   "seen": "r6 999.27-1013.0",
+   "shows": "one source, and all who hang on it",
+   "swap": "power, water, one supplier",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-newsrun",
+   "job": [
+    "spread",
+    "number"
+   ],
+   "world": [
+    "data-red"
+   ],
+   "sec": [
+    5.3,
+    9.9
+   ],
+   "scene": "second-look/s20",
+   "seen": "r6 1014.4-1020.6",
+   "shows": "the news runs over itself, a new state every .85 s",
+   "swap": "price, epidemic, war, scandal",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-tileburn",
+   "job": [
+    "loss"
+   ],
+   "world": [
+    "ember"
+   ],
+   "sec": [
+    3.9,
+    7.3
+   ],
+   "scene": "second-look/s21",
+   "seen": "r6 1020.6-1042.1",
+   "shows": "one page of many burns",
+   "swap": "book, contract, archive",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-pageinfect",
+   "job": [
+    "spread",
+    "mechanism"
+   ],
+   "world": [
+    "data-red"
+   ],
+   "sec": [
+    8.4,
+    15.6
+   ],
+   "scene": "second-look/s22",
+   "seen": "r6 1026.23-1038.2",
+   "shows": "one page seen near: turns red and passes it on",
+   "swap": "page, field, cell sheet",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-tilespread",
+   "job": [
+    "spread",
+    "places"
+   ],
+   "world": [
+    "data-red"
+   ],
+   "sec": [
+    3.9,
+    7.3
+   ],
+   "scene": "second-look/s23",
+   "seen": "r6 1075.63-1081.2",
+   "shows": "it is not one place",
+   "swap": "towns, computers, fields",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-smallwatch",
+   "job": [
+    "person",
+    "victory"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    23.4,
+    43.6
+   ],
+   "scene": "second-look/s24",
+   "seen": "r6 1042.1-1075.6",
+   "shows": "one small watcher, a list, an alarm, a germ that dries up",
+   "swap": "guard, white blood cell, one honest person",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-hallrun",
+   "job": [
+    "person",
+    "role"
+   ],
+   "world": [
+    "deep"
+   ],
+   "sec": [
+    6.8,
+    12.6
+   ],
+   "scene": "second-look/s25",
+   "seen": "r6 1081.23-1091.0",
+   "shows": "from the crowd in the dark to the one on the stage",
+   "swap": "speech, trial, concert",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-doorsdark",
+   "job": [
+    "door",
+    "loss"
+   ],
+   "world": [
+    "void"
+   ],
+   "sec": [
+    5.5,
+    10.3
+   ],
+   "scene": "second-look/s26",
+   "seen": "r6 1097.97-1105.4",
+   "shows": "doors shut, one red point stays",
+   "swap": "prison, bank, lost chance",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-coneloss",
+   "job": [
+    "loss",
+    "turn"
+   ],
+   "world": [
+    "void"
+   ],
+   "sec": [
+    5.9,
+    11.1
+   ],
+   "scene": "second-look/s27",
+   "seen": "r5 76.77-85.3",
+   "shows": "all is lost: the same place loses its colour",
+   "swap": "joy that goes, stage after the show",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-floatgold",
+   "job": [
+    "hope",
+    "discovery"
+   ],
+   "world": [
+    "gold"
+   ],
+   "sec": [
+    8.2,
+    15.2
+   ],
+   "scene": "second-look/s28",
+   "seen": "r5 161.77-173.5",
+   "shows": "idea arrives: light in the head, then all is gold",
+   "swap": "idea, healing, love",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-darkbite",
+   "job": [
+    "joke",
+    "turn"
+   ],
+   "world": [
+    "swarm-dark"
+   ],
+   "sec": [
+    7.1,
+    13.3
+   ],
+   "scene": "second-look/s29",
+   "seen": "r5 222.53-241.5",
+   "shows": "temptation: the one light in the dark is eaten",
+   "swap": "sweet, bet, forbidden thing",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-dustwork",
+   "job": [
+    "joke",
+    "turn"
+   ],
+   "world": [
+    "studio"
+   ],
+   "sec": [
+    9.0,
+    16.6
+   ],
+   "scene": "second-look/s30",
+   "seen": "r5 243.4-256.2",
+   "shows": "failed work, cloud of blows, finished work",
+   "swap": "repair, cooking, building",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-noisebreak",
+   "job": [
+    "victory",
+    "hope"
+   ],
+   "world": [
+    "any"
+   ],
+   "sec": [
+    4.3,
+    8.1
+   ],
+   "scene": "second-look/s31",
+   "seen": "r5 271.77-277.9",
+   "shows": "noise breaks and three worlds get their colour",
+   "swap": "cure, peace, first picture of a telescope",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-threewindows",
+   "job": [
+    "history",
+    "victory"
+   ],
+   "world": [
+    "any"
+   ],
+   "sec": [
+    5.1,
+    9.5
+   ],
+   "scene": "second-look/s32",
+   "seen": "r5 277.93-285.2",
+   "shows": "three tries in a row, the last succeeds",
+   "swap": "three inventors, three cures",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-treewhip",
+   "job": [
+    "joke",
+    "bridge"
+   ],
+   "world": [
+    "day-violet"
+   ],
+   "sec": [
+    2.2,
+    4.2
+   ],
+   "scene": "second-look/s33",
+   "seen": "r5 288.4-291.0",
+   "shows": "thrown up: camera follows out of the picture",
+   "swap": "leaving any place upwards",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-glassbolt",
+   "job": [
+    "hook",
+    "cause"
+   ],
+   "world": [
+    "storm-violet"
+   ],
+   "sec": [
+    2.1,
+    3.9
+   ],
+   "scene": "second-look/s34",
+   "seen": "r7 183.1-185.1",
+   "shows": "danger seen in the glass before the eyes",
+   "swap": "danger mirrored in glasses, window, eye",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-creepbolt",
+   "job": [
+    "mechanism",
+    "wonder"
+   ],
+   "world": [
+    "storm-violet"
+   ],
+   "sec": [
+    7.2,
+    13.4
+   ],
+   "scene": "second-look/s35",
+   "seen": "r7 185.07-195.4",
+   "shows": "one bolt in slow time",
+   "swap": "anything too fast to see",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-fallbolt",
+   "job": [
+    "cause",
+    "number"
+   ],
+   "world": [
+    "storm-violet"
+   ],
+   "sec": [
+    7.6,
+    14.2
+   ],
+   "scene": "second-look/s36",
+   "seen": "r7 195.37-206.3",
+   "shows": "camera falls with the bolt until it hits",
+   "swap": "meteor, price, stone",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-ringhalves",
+   "job": [
+    "compare"
+   ],
+   "world": [
+    "storm-violet"
+   ],
+   "sec": [
+    4.8,
+    8.8
+   ],
+   "scene": "second-look/s37",
+   "seen": "r7 224.87-231.7",
+   "shows": "the same sound here and there: two halves",
+   "swap": "two places, two times, one sound",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-listenhorn",
+   "job": [
+    "role",
+    "places"
+   ],
+   "world": [
+    "storm-violet"
+   ],
+   "sec": [
+    7.6,
+    14.2
+   ],
+   "scene": "second-look/s38",
+   "seen": "r7 231.7-242.6",
+   "shows": "the listener, then the camera leaves for a forest of bolts",
+   "swap": "telescope, doctor, detective",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-wavebolt",
+   "job": [
+    "number",
+    "wonder"
+   ],
+   "world": [
+    "storm-navy"
+   ],
+   "sec": [
+    7.0,
+    13.0
+   ],
+   "scene": "second-look/s39",
+   "seen": "r7 242.6-260.8",
+   "shows": "a sound that does not end",
+   "swap": "long sound, long wait, quake",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-longfall",
+   "job": [
+    "bridge",
+    "number"
+   ],
+   "world": [
+    "fire-haze"
+   ],
+   "sec": [
+    7.0,
+    13.0
+   ],
+   "scene": "second-look/s40",
+   "seen": "r7 381.0-409.2",
+   "shows": "one camera falls through five colour worlds",
+   "swap": "depth of sea, history, body",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-firedrops",
+   "job": [
+    "wonder",
+    "places"
+   ],
+   "world": [
+    "ember"
+   ],
+   "sec": [
+    6.9,
+    12.9
+   ],
+   "scene": "second-look/s41",
+   "seen": "r7 409.17-419.1",
+   "shows": "the deep glows: two fall among drops",
+   "swap": "inside of a star, oven, vein",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-scanfan",
+   "job": [
+    "mechanism",
+    "question"
+   ],
+   "world": [
+    "gold"
+   ],
+   "sec": [
+    5.3,
+    9.9
+   ],
+   "scene": "second-look/s42",
+   "seen": "r7 444.67-452.3",
+   "shows": "a machine looks into the deep",
+   "swap": "sonar, x-ray, search",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-splitballs",
+   "job": [
+    "mechanism"
+   ],
+   "world": [
+    "cut-pink"
+   ],
+   "sec": [
+    4.4,
+    8.2
+   ],
+   "scene": "second-look/s43",
+   "seen": "r7 452.3-458.5",
+   "shows": "what sticks together comes apart",
+   "swap": "molecule, marriage, alliance",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-firedrop",
+   "job": [
+    "number",
+    "turn"
+   ],
+   "world": [
+    "fire-haze"
+   ],
+   "sec": [
+    5.5,
+    10.1
+   ],
+   "scene": "second-look/s44",
+   "seen": "r7 469.03-476.9",
+   "shows": "hotter and hotter until white",
+   "swap": "heat, pressure, stress",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-lightface",
+   "job": [
+    "reveal",
+    "person"
+   ],
+   "world": [
+    "white-ice"
+   ],
+   "sec": [
+    3.8,
+    7.2
+   ],
+   "scene": "second-look/s45",
+   "seen": "r7 476.87-482.4",
+   "shows": "blinded, then the eyes open",
+   "swap": "truth, birth, morning",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-pastelstrips",
+   "job": [
+    "reveal",
+    "places"
+   ],
+   "world": [
+    "white-ice"
+   ],
+   "sec": [
+    3.4,
+    6.2
+   ],
+   "scene": "second-look/s46",
+   "seen": "r7 482.37-487.1",
+   "shows": "a white world nobody expected",
+   "swap": "unexpected place, afterlife, dream",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-ringnames",
+   "job": [
+    "mechanism",
+    "number"
+   ],
+   "world": [
+    "space"
+   ],
+   "sec": [
+    5.4,
+    10.0
+   ],
+   "scene": "second-look/s47",
+   "seen": "r7 489.07-496.7",
+   "shows": "cut ball, ring by ring with its name",
+   "swap": "earth, onion, tooth, tree, city",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-groundburst",
+   "job": [
+    "turn",
+    "discovery"
+   ],
+   "world": [
+    "white-ice"
+   ],
+   "sec": [
+    4.8,
+    9.0
+   ],
+   "scene": "second-look/s48",
+   "seen": "r7 496.73-503.6",
+   "shows": "ground breaks, crystals stand",
+   "swap": "treasure, spring, quake",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-meltmap",
+   "job": [
+    "doubt",
+    "question"
+   ],
+   "world": [
+    "space"
+   ],
+   "sec": [
+    5.0,
+    9.2
+   ],
+   "scene": "second-look/s49",
+   "seen": "r7 589.9-597.0",
+   "shows": "what we thought to know melts to a question",
+   "swap": "old theory, map, diagnosis",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-twocards",
+   "job": [
+    "bridge",
+    "question"
+   ],
+   "world": [
+    "console"
+   ],
+   "sec": [
+    6.6,
+    12.3
+   ],
+   "scene": "second-look/s50",
+   "seen": "r7 597.03-606.5",
+   "shows": "one done, the next opens",
+   "swap": "chapters, tasks, tests",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-tiltjump",
+   "job": [
+    "bridge",
+    "door"
+   ],
+   "world": [
+    "lime-page"
+   ],
+   "sec": [
+    2.1,
+    3.9
+   ],
+   "scene": "second-look/s51",
+   "seen": "r7 47.7-53.6",
+   "shows": "out of the room: the floor tilts, both jump",
+   "swap": "ship, plane, decision",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-globewhirl",
+   "job": [
+    "hook",
+    "places"
+   ],
+   "world": [
+    "console"
+   ],
+   "sec": [
+    3.0,
+    5.6
+   ],
+   "scene": "second-look/s52",
+   "seen": "r7 53.6-57.9",
+   "shows": "seen through the glass: where they fall to",
+   "swap": "storm, planet, stomach",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-pairdive",
+   "job": [
+    "person",
+    "bridge"
+   ],
+   "world": [
+    "isles-blue"
+   ],
+   "sec": [
+    3.4,
+    6.4
+   ],
+   "scene": "second-look/s53",
+   "seen": "r7 66.8-71.7",
+   "shows": "two dive side by side",
+   "swap": "swimmers, birds, two explorers",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-windhalf",
+   "job": [
+    "person",
+    "turn"
+   ],
+   "world": [
+    "isles-blue"
+   ],
+   "sec": [
+    5.1,
+    9.5
+   ],
+   "scene": "second-look/s54",
+   "seen": "r7 71.73-79.0",
+   "shows": "one in the wind, near",
+   "swap": "storm, speed, courage",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-hazefall",
+   "job": [
+    "number",
+    "wonder"
+   ],
+   "world": [
+    "isles-blue"
+   ],
+   "sec": [
+    7.0,
+    13.0
+   ],
+   "scene": "second-look/s55",
+   "seen": "r7 79.03-96.1",
+   "shows": "tiny before huge soft bands",
+   "swap": "small before big: sky, time, sea",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-firetails",
+   "job": [
+    "number",
+    "cause"
+   ],
+   "world": [
+    "deep"
+   ],
+   "sec": [
+    2.4,
+    4.5
+   ],
+   "scene": "second-look/s56",
+   "seen": "r7 96.07-99.6",
+   "shows": "speed becomes fire",
+   "swap": "speed, race, meteor",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-frostview",
+   "job": [
+    "turn",
+    "number"
+   ],
+   "world": [
+    "console"
+   ],
+   "sec": [
+    4.3,
+    8.1
+   ],
+   "scene": "second-look/s57",
+   "seen": "r7 104.47-110.7",
+   "shows": "cold grows in from the edge of the glass",
+   "swap": "cold, loneliness, sleep",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-cloudwindow",
+   "job": [
+    "places",
+    "wonder"
+   ],
+   "world": [
+    "storm-violet"
+   ],
+   "sec": [
+    8.8,
+    16.4
+   ],
+   "scene": "second-look/s58",
+   "seen": "r7 110.7-123.4",
+   "shows": "cloud towers with one window of light",
+   "swap": "hope far away, way out",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-sweptaway",
+   "job": [
+    "loss",
+    "cause"
+   ],
+   "world": [
+    "night"
+   ],
+   "sec": [
+    3.5,
+    6.5
+   ],
+   "scene": "second-look/s59",
+   "seen": "r7 133.8-138.8",
+   "shows": "what stood there is gone in .6 s",
+   "swap": "flood, bomb, market, time",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-layerdive",
+   "job": [
+    "bridge",
+    "number"
+   ],
+   "world": [
+    "storm-violet"
+   ],
+   "sec": [
+    5.9,
+    11.1
+   ],
+   "scene": "second-look/s60",
+   "seen": "r7 138.83-147.3",
+   "shows": "falling back until only a spark is left",
+   "swap": "depth of sea, memory, archive",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-coldshield",
+   "job": [
+    "victory",
+    "turn"
+   ],
+   "world": [
+    "storm-navy"
+   ],
+   "sec": [
+    7.7,
+    14.3
+   ],
+   "scene": "second-look/s61",
+   "seen": "r7 147.33-161.6",
+   "shows": "hands freeze, then the shield shuts",
+   "swap": "medicine, coat, vaccine, help",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-colourway",
+   "job": [
+    "bridge",
+    "end"
+   ],
+   "world": [
+    "any"
+   ],
+   "sec": [
+    4.7,
+    8.7
+   ],
+   "scene": "second-look/s62",
+   "seen": "r7 733.63-740.3",
+   "shows": "the whole way back in 6 s",
+   "swap": "the whole film once more in 6 s",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-seareturn",
+   "job": [
+    "end",
+    "places"
+   ],
+   "world": [
+    "teal-surface"
+   ],
+   "sec": [
+    2.1,
+    3.9
+   ],
+   "scene": "second-look/s63",
+   "seen": "r7 740.33-743.4",
+   "shows": "home again: sea and ship",
+   "swap": "home, harbour, start of the film",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-crescentend",
+   "job": [
+    "end"
+   ],
+   "world": [
+    "space"
+   ],
+   "sec": [
+    5.2,
+    9.6
+   ],
+   "scene": "second-look/s64",
+   "seen": "r7 747.57-755.0",
+   "shows": "last look: a crescent in black",
+   "swap": "last look at any place",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-towerrise",
+   "job": [
+    "reveal",
+    "places"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    6.3,
+    11.7
+   ],
+   "scene": "second-look/s65",
+   "seen": "r6 1112.9-1121.4",
+   "shows": "rise faster and faster to where the watcher sits",
+   "swap": "company, court, forest, bank",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-watchchain",
+   "job": [
+    "question",
+    "role"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    6.7,
+    12.5
+   ],
+   "scene": "second-look/s66",
+   "seen": "r6 1121.4-1130.9",
+   "shows": "who watches the watcher: bigger behind bigger",
+   "swap": "who controls the police, the doctor, the machine",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-gatelens",
+   "job": [
+    "mechanism",
+    "question"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    3.4,
+    6.2
+   ],
+   "scene": "second-look/s67",
+   "seen": "r6 1130.87-1135.7",
+   "shows": "two beams search the folders",
+   "swap": "search, customs, research",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-friendmask",
+   "job": [
+    "reveal",
+    "doubt"
+   ],
+   "world": [
+    "maze-night"
+   ],
+   "sec": [
+    9.8,
+    18.2
+   ],
+   "scene": "second-look/s68",
+   "seen": "r6 1141.4-1155.4",
+   "shows": "the kind face is a mask, the maze grows behind it",
+   "swap": "advert, swindler, friendly poison",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-crownflash",
+   "job": [
+    "turn",
+    "joke"
+   ],
+   "world": [
+    "data-red"
+   ],
+   "sec": [
+    3.0,
+    5.6
+   ],
+   "scene": "second-look/s69",
+   "seen": "r6 1155.4-1159.7",
+   "shows": "it changes its rank in a flash and leaves",
+   "swap": "promotion, mutation, new king",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-sevenred",
+   "job": [
+    "spread",
+    "number"
+   ],
+   "world": [
+    "data-red"
+   ],
+   "sec": [
+    6.0,
+    11.2
+   ],
+   "scene": "second-look/s70",
+   "seen": "r6 1163.17-1171.7",
+   "shows": "one after the other falls, last the seventh",
+   "swap": "seven things that need power, water, money",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-framegiant",
+   "job": [
+    "reveal",
+    "joke"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    9.4,
+    17.4
+   ],
+   "scene": "second-look/s71",
+   "seen": "r6 1171.73-1184.7",
+   "shows": "the giant was only pixels",
+   "swap": "fear, rumour, a big company",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-worryglobe",
+   "job": [
+    "end",
+    "meaning"
+   ],
+   "world": [
+    "dread"
+   ],
+   "sec": [
+    3.8,
+    7.2
+   ],
+   "scene": "second-look/s72",
+   "seen": "r6 1192.87-1198.3",
+   "shows": "all worry about one globe",
+   "swap": "climate, war, epidemic",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-torchfloor",
+   "job": [
+    "discovery",
+    "person"
+   ],
+   "world": [
+    "data-green"
+   ],
+   "sec": [
+    4.3,
+    8.1
+   ],
+   "scene": "second-look/s73",
+   "seen": "r6 1198.3-1204.5",
+   "shows": "somebody looks and finds the one that is ill",
+   "swap": "research, repair, first case",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
+  },
+  {
+   "id": "look-wallfall",
+   "job": [
+    "loss",
+    "turn"
+   ],
+   "world": [
+    "data-red"
+   ],
+   "sec": [
+    6.4,
+    12.0
+   ],
+   "scene": "second-look/s74",
+   "seen": "r6 1210.1-1219.3",
+   "shows": "lamps die one by one, the wall breaks",
+   "swap": "immune wall, dam, border, law",
+   "beats": "measured times lie in the drawing itself; shift events with cues"
   }
  ]
 }
