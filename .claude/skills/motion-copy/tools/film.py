@@ -351,6 +351,10 @@ def sound(T,sc,end,out):
         for nm,x in (('fx',fxd),('voice',vo),('music',mu*duck)): w=wave.open(f'{b}/{nm}.wav','wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(r); w.writeframes((np.clip(x,-1,1)*32000).astype(np.int16).tobytes()); w.close()
         json.dump(dict(end=end,scenes=[[s['id'],s['from'],s['to']] for s in sc],cues=sorted(CUES,key=lambda q:q['t'])),open(b+'/cues.json','w'))
     return env
+BIG=int(os.environ.get('SIZE') or 0)                 # SIZE=2560 render FILM OUT.mp4 --draft: the wide picture that tools/short.py cuts a tall film from
+if BIG:
+    for q in P['scenes']:
+        if q['id'] in P.get('short',{}).get('bare',[]): q['layers'][0]['bare']=True
 LOCK=[]
 def alone(W):
     """one still or render of a film folder at a time, until this program ends: rules.py check builds without writing, and once took the writing out of a render that was running"""
@@ -363,7 +367,7 @@ def build(draft=False):
     T,sc,end=resolve(); W=D+'/.work'; os.makedirs(W+'/src',exist_ok=True); alone(W); shutil.rmtree(W+'/public',ignore_errors=True); os.makedirs(W+'/public/film'); shutil.rmtree(W+'/src/things',ignore_errors=True); shutil.copytree(S+'/engine/src',W+'/src',dirs_exist_ok=True); shutil.copy(S+'/engine/package.json',W)
     if not os.path.lexists(W+'/node_modules'): os.symlink(C+'/node_modules',W+'/node_modules')
     shutil.copytree(D+'/pictures',W+'/public/film',dirs_exist_ok=True) if os.path.isdir(D+'/pictures') else None
-    env=sound(T,sc,end,W+'/public/mix.wav'); K=tracks(); use={t['id'] for t in used(sc,'track')}; z=((540,960) if TALL else (960,540)) if draft else (P.get('w',1920),P.get('h',1080))
+    env=sound(T,sc,end,W+'/public/mix.wav'); K=tracks(); use={t['id'] for t in used(sc,'track')}; z=((540,960) if TALL else (960,540)) if draft and not BIG else (BIG,BIG*9//16) if BIG else (P.get('w',1920),P.get('h',1080))
     json.dump(dict(mute=bool(os.environ.get('MUTE')),soft=json.loads(os.environ['SOFT']) if os.environ.get('SOFT') else P.get('soft',False),title=P['title'],w=z[0],h=z[1],fps=FPS,length=end,digits=P.get('digits','ar'),mix=None,scenes=sc,pictures=pics(),rigs=P.get('rigs',{}),tracks={k:K[k] for k in use},bodies={k:v for k,v in bodies().items() if k in {b['id'] for b in used(sc,'body')}},voiceEnv=env),open(W+'/src/film.json','w'),ensure_ascii=False)
     sp.run(['npx','remotion','bundle','src/index.tsx','--out-dir',W+'/bundle','--log=error',*(['--bundle-cache=false'] if os.environ.get('NOCACHE') else [])],cwd=W,check=True); return W,end
 def still():
@@ -382,7 +386,7 @@ def render():
         k=sp.run([sys.executable,S+'/tools/sfx.py','check',D],capture_output=True,text=True); q+=[x.replace('ERROR   ','T2 ') for x in k.stdout.split('\n') if x.startswith('ERROR')]+([k.stderr.strip()[-200:]] if k.returncode and 'ERROR' not in k.stdout else [])
         if q: raise SystemExit('no last render, RULES.md is not kept:\n  '+'\n  '.join(q)+'\nwatch it meanwhile with --draft')
     q=[x for x in R if x!='--draft'] or [D+('/draft.mp4' if '--draft' in R else '/film.mp4')]; W,end=build(d); a,b=(round(float(q[1])*FPS),round(float(q[2])*FPS)) if len(q)>2 else (0,round(end*FPS)); b=min(b,round(end*FPS)); n=max(1,min(4,os.cpu_count() or 2,(b-a)//40)); k=n if (b-a)<1500 else max(n,min(16,(b-a)//300)); cu=[a+(b-a)*i//k for i in range(k+1)] # long films in many short pieces: one heavy scene must not keep three workers waiting
-    def one(i): f=f'{W}/part{i}.mp4'; sp.run(['npx','remotion','render',W+'/bundle','film',f,f'--frames={cu[i]}-{cu[i+1]-1}','--concurrency=1','--crf='+('24' if d else '17'),'--muted','--log=error'],cwd=W,check=True); return f
+    def one(i): f=f'{W}/part{i}.mp4'; sp.run(['npx','remotion','render',W+'/bundle','film',f,f'--frames={cu[i]}-{cu[i+1]-1}','--concurrency=1','--crf='+('24' if d and not BIG else '17'),'--muted','--log=error'],cwd=W,check=True); return f
     with X(n) as e: fs=list(e.map(one,range(k)))
     open(W+'/l.txt','w').write(''.join(f"file '{f}'\n" for f in fs)); sp.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',W+'/l.txt','-ss',str(a/FPS),'-i',W+'/public/mix.wav','-map','0:v','-map','1:a','-c:v','copy','-af',master(W+'/public/mix.wav'),'-ar','48000','-c:a','aac','-b:a','192k','-t',str((b-a)/FPS),q[0]],check=True); print(q[0],f'{(b-a)/FPS:.1f} s')
 def master(f):
@@ -482,5 +486,6 @@ def cast():
     for e in E: print('ERROR  ',e)
     for w in W: print('look at',w)
     print('PASS' if not E else f'{len(E)} errors'); sys.exit(1 if E else 0)
-if cmd=='check': sys.exit(1 if check() else 0)
-dict(assets=assets,voice=voice,build=build,still=still,render=render,status=status,motion=motion,cast=cast,times=times,cues=cues,sound=just_sound)[cmd]()
+if __name__=='__main__':
+  if cmd=='check': sys.exit(1 if check() else 0)
+  dict(assets=assets,voice=voice,build=build,still=still,render=render,status=status,motion=motion,cast=cast,times=times,cues=cues,sound=just_sound)[cmd]()

@@ -400,12 +400,7 @@
    ],
    "tells": "A baby sleeps in a cradle and a long line of years runs from her to ninety.",
    "joinSound": "",
-   "soft": {
-    "at": [
-     60,
-     120
-    ]
-   }
+   "soft": false
   },
   {
    "id": "s05",
@@ -603,12 +598,7 @@
     "way": "a lens grows out of the body until we are inside",
     "name": "PROTEIN on its word, MEDICINE on the capsule"
    },
-   "soft": {
-    "at": [
-     180,
-     330
-    ]
-   }
+   "soft": false
   },
   {
    "id": "s07",
@@ -684,10 +674,10 @@
     }
    ],
    "hand": {
-    "light": "the pink picture of the screen",
+    "light": "warm lamp on the doctor, cyan from the helper",
     "view": "three-quarter, camera closes in on the screen",
     "acting": "the doctor points at what the helper found, then rubs an eye and misses one",
-    "stage": "dark examination room"
+    "stage": "patient left, screen in the middle, doctor right"
    },
    "from": [
     {
@@ -710,12 +700,7 @@
    "law": {
     "C2": "the user asked for four or five colours together in this film"
    },
-   "soft": {
-    "at": [
-     430,
-     250
-    ]
-   }
+   "soft": false
   },
   {
    "id": "s08",
@@ -1023,7 +1008,7 @@
     "light": "sunrise through the gates",
     "view": "angle",
     "acting": "two gates swing open, birds rise, the third stays shut",
-    "stage": "the same dark hall"
+    "stage": "dark wall on a hill"
    },
    "from": [
     {
@@ -1036,13 +1021,7 @@
     "C2": "the user asked for four or five colours together in this film"
    },
    "joinSound": "",
-   "soft": {
-    "at": [
-     260,
-     380
-    ],
-    "glow": 0.7
-   }
+   "soft": false
   },
   {
    "id": "s12",
@@ -1297,5 +1276,434 @@
     ]
    }
   }
- ]
+ ],
+ "short": {
+  "cam": {
+   "s01": [
+    [
+     0,
+     700,
+     740
+    ],
+    [
+     "l1:would",
+     690,
+     620
+    ]
+   ],
+   "s02": [
+    [
+     0,
+     640,
+     760
+    ]
+   ],
+   "s03": [
+    [
+     0,
+     690,
+     820
+    ]
+   ],
+   "s04": [
+    [
+     0,
+     560,
+     720
+    ],
+    [
+     "l4:follow-0.5",
+     830,
+     760
+    ],
+    [
+     "l4:follow+0.6",
+     790,
+     700
+    ]
+   ],
+   "s05": [
+    [
+     0,
+     480,
+     760
+    ],
+    [
+     "l5:machines",
+     560,
+     760
+    ],
+    [
+     "l5:hunting-0.3",
+     700,
+     740
+    ],
+    [
+     "l5:medicine-0.7",
+     860,
+     800
+    ]
+   ],
+   "s06": [
+    [
+     0,
+     400,
+     560
+    ],
+    [
+     "l6:out",
+     660,
+     880
+    ],
+    [
+     "l6:shape",
+     660,
+     760
+    ],
+    [
+     "l6:drugs-0.3",
+     800,
+     820
+    ],
+    [
+     "l6:used",
+     440,
+     860
+    ],
+    [
+     "l6:AI-0.1",
+     800,
+     940
+    ],
+    [
+     "l6:two",
+     680,
+     760
+    ]
+   ],
+   "s07": [
+    [
+     0,
+     340,
+     660
+    ],
+    [
+     "l7:once",
+     880,
+     780
+    ],
+    [
+     "l7:spot-0.1",
+     680,
+     960
+    ]
+   ],
+   "s08": [
+    [
+     0,
+     680,
+     720
+    ],
+    [
+     "l8:lose-0.2",
+     740,
+     800
+    ]
+   ],
+   "s09": [
+    [
+     0,
+     630,
+     700
+    ],
+    [
+     "l9:fifteen-0.2",
+     830,
+     740
+    ],
+    [
+     "l10-0.2",
+     720,
+     900
+    ]
+   ],
+   "s10": [
+    [
+     0,
+     430,
+     840
+    ],
+    [
+     "l11:survey",
+     900,
+     740
+    ],
+    [
+     "l11:third-0.2",
+     430,
+     860
+    ],
+    [
+     "l11:ending-0.7",
+     890,
+     760
+    ]
+   ],
+   "s11": [
+    [
+     0,
+     410,
+     820
+    ],
+    [
+     "l12:good-0.2",
+     560,
+     1040
+    ]
+   ],
+   "s12": [
+    [
+     0,
+     860,
+     800
+    ],
+    [
+     "l13:she's-0.4",
+     500,
+     900
+    ],
+    [
+     "l13:cook-0.2",
+     225,
+     445
+    ],
+    [
+     "l13:build-0.25",
+     640,
+     430
+    ],
+    [
+     "l13:heal-0.25",
+     1060,
+     430
+    ]
+   ],
+   "s13": [
+    [
+     0,
+     560,
+     760
+    ],
+    [
+     "l14:six",
+     480,
+     800
+    ],
+    [
+     "l14:paint-0.4",
+     700,
+     880
+    ]
+   ],
+   "s14": [
+    [
+     0,
+     640,
+     640
+    ],
+    [
+     "l16:everything-0.2",
+     460,
+     800
+    ],
+    [
+     "l16:nobody-0.2",
+     850,
+     800
+    ],
+    [
+     "l17-0.4",
+     640,
+     1180
+    ]
+   ]
+  },
+  "split": [
+   [
+    "l7:less-0.2",
+    "l8-0.55",
+    [
+     0,
+     100,
+     640
+    ],
+    [
+     785,
+     110,
+     490
+    ]
+   ]
+  ],
+  "head": [
+   [
+    0.15,
+    "l1:left+0.8",
+    [
+     [
+      "WHAT WOULD BE",
+      92,
+      "#6a30dc",
+      "#ffffff"
+     ],
+     [
+      "LEFT FOR US?",
+      92,
+      "#6a30dc",
+      "#ffffff"
+     ]
+    ]
+   ],
+   [
+    "l2:hundreds-0.4",
+    "l2:taken+0.3",
+    [
+     [
+      "AI researchers' guesses",
+      66,
+      "#6a30dc",
+      "#ffffff"
+     ]
+    ]
+   ],
+   [
+    "l3",
+    "l4-0.35",
+    [
+     [
+      "50 / 50 by 2116",
+      104,
+      null,
+      "#ffffff"
+     ]
+    ]
+   ],
+   [
+    "l9:1930-0.1",
+    "l10-0.3",
+    [
+     [
+      "1930: an economist",
+      72,
+      "#e0382c",
+      "#ffffff"
+     ]
+    ]
+   ],
+   [
+    "l9:fifteen-0.1",
+    "l10-0.3",
+    [
+     [
+      "",
+      72,
+      null,
+      "#ffffff"
+     ],
+     [
+      "15 hours a week",
+      92,
+      "#fff0c4",
+      "#c0202c"
+     ]
+    ]
+   ],
+   [
+    "l11:third-0.1",
+    "l12-0.6",
+    [
+     [
+      "over 1 in 3 AI researchers say:",
+      54,
+      "#8c1048",
+      "#ffffff"
+     ]
+    ]
+   ],
+   [
+    "l11:ten-0.1",
+    "l12-0.6",
+    [
+     [
+      "",
+      54,
+      null,
+      "#ffffff"
+     ],
+     [
+      "at least 1 in 10",
+      108,
+      null,
+      "#ffd22c"
+     ],
+     [
+      "risk of human extinction",
+      60,
+      "#e0284c",
+      "#ffffff"
+     ]
+    ]
+   ],
+   [
+    "l12:two-0.1",
+    "l13-0.4",
+    [
+     [
+      "2 in 3 say:",
+      110,
+      "#6a30dc",
+      "#ffffff"
+     ],
+     [
+      "more good than bad",
+      66,
+      "#6a30dc",
+      "#ffe04c"
+     ]
+    ]
+   ],
+   [
+    "l17",
+    999,
+    [
+     [
+      "WHAT WOULD",
+      116,
+      "#6a30dc",
+      "#ffffff"
+     ],
+     [
+      "THAT BE?",
+      116,
+      "#f03c6c",
+      "#ffffff"
+     ]
+    ]
+   ]
+  ],
+  "say": {
+   "twenty one sixteen.": "2116."
+  },
+  "quiet": [
+   "l17"
+  ],
+  "bare": [
+   "s01",
+   "s02",
+   "s03",
+   "s09",
+   "s10",
+   "s11",
+   "s14"
+  ]
+ }
 }

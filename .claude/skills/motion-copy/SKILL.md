@@ -37,6 +37,7 @@ First use on a machine: `tools/setup.sh` (then always `~/.cache/motion-copy/venv
 film/film.json  NOTES.md RESEARCH.md SCRIPT.md ORDER.md  pictures/ voice/ sfx/ music/
 film.py check film | motion film [video] | cast film [ch2 ...] | render film draft.mp4 --draft | assets film | voice film | still film s.jpg 1 2 3 | render film out.mp4 [from to]
 ```
+Tall film for Shorts and Reels: finish the wide plan, write `"short"` into film.json, `SIZE=2560 film.py render F wide.mp4 --draft`, `tools/short.py F wide.mp4 tall.mp4` (its head explains it).
 Missing pictures show as named boxes and missing voice as planned timing, so the user watches and corrects the whole film before making one picture.
 
 **At the end of every piece of work:** `guide/BRAIN.md`, "Nothing learned is lost", then `tools/know.py check`.

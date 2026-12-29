@@ -2999,7 +2999,7 @@
 "words": "mist gas dust sparkle bacteria pond",
 "mark": "good",
 "fault": "",
-"props": "id,t,c=['#4a9a14','#66c81c','#8cf02c','#b8f01c'],dust=['#14e07c','#7cff3c','#ffe03c','#20f0d0'],n=220",
+"props": "id,L,c,o=1",
 "from": [
 [
 "r7",
@@ -11558,7 +11558,7 @@
 "words": "pill capsule medicine drug",
 "mark": "new",
 "fault": "edges over the limit; redrawn by H12, not judged alone",
-"props": "a=0,k=1,d=0"
+"props": "id,a=0,k=1"
 },
 "Vessel": {
 "file": "bright4.tsx",
@@ -11598,7 +11598,7 @@
 "words": "researcher scientist man old torch",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "t,q,p,awe=0,on=1,ai=0"
+"props": "id,t,q,P,awe=0,k1=0,k2=0,T1=0,on=0,sr=0,wd=[0,0]"
 },
 "Snail": {
 "file": "bright4.tsx",
@@ -11614,7 +11614,7 @@
 "words": "girl child kid",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "t,m='l',u=0,w=0"
+"props": "id,t,x=0,u=0"
 },
 "DocFace": {
 "file": "bright5.tsx",
@@ -11832,7 +11832,7 @@
 "words": "duck toy child",
 "mark": "new",
 "fault": "edges over the limit; redrawn by H12, not judged alone",
-"props": "asleep"
+"props": "id,asleep"
 },
 "BabyAsleep": {
 "file": "bright3.tsx",
@@ -11840,7 +11840,7 @@
 "words": "baby child sleep born",
 "mark": "new",
 "fault": "edges over the limit; redrawn by H12, not judged alone",
-"props": "b=0"
+"props": "id,b=0"
 },
 "Molecule": {
 "file": "bright3.tsx",
@@ -12028,7 +12028,7 @@
 "words": "protein cell body shape folded",
 "mark": "new",
 "fault": "edges over the limit; redrawn by H12, not judged alone",
-"props": "id,L=HERO,P=TRUE,l=[.75,-.65],cast=20,hole='#1c0630'"
+"props": "x,y,r=0,s=1,c='#ffe00a'"
 },
 "seekerPose": {
 "file": "bright4.tsx",
@@ -12060,7 +12060,7 @@
 "words": "bowel body inside tunnel",
 "mark": "new",
 "fault": "edges over the limit; redrawn by H12, not judged alone",
-"props": "id,t,z0,PO,dim=0"
+"props": "id,t,z0,PO,aim"
 },
 "OldClock": {
 "file": "bright6.tsx",
@@ -12196,7 +12196,7 @@
 "words": "growth polyp tumour bowel disease",
 "mark": "new",
 "fault": "round redraw by H13, blind judges have not seen it alone",
-"props": "id,x,y,s,q,rf,z,dark=0,sw=0"
+"props": "id,x,y,s,q,rf,z,dark=0,sw=0,seed=0"
 },
 "Sleeper": {
 "file": "bright5.tsx",
@@ -12204,7 +12204,7 @@
 "words": "patient sleep bed head",
 "mark": "new",
 "fault": "round redraw by H13, blind judges have not seen it alone",
-"props": "id,c,cap,ink,b=0"
+"props": "id"
 },
 "GoodSign": {
 "file": "bright7.tsx",
