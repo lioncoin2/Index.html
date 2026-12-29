@@ -16,11 +16,11 @@
 "body-drawer":["RULES.md#H,B","guide/ORIGINALS.md","guide/HAND.md#1,2","library/bodymoves/README.md"],
 "takhayyuli":["RULES.md#C,H,U","guide/ORIGINALS.md","guide/HAND.md#1,3,4,5","names:things","lookup/MOVES.md#Things that are not"],
 "animator":["RULES.md#H,M","guide/ENGINE.md","guide/ORIGINALS.md","names:moves"],
-"sound-designer":["RULES.md#M","guide/SOUND.md","guide/ENGINE.md"],
+"sound-designer":["RULES.md#M","guide/SOUND.md","guide/CRAFT.md","guide/ENGINE.md"],
 "eye-keeper":["RULES.md#H,E"],
 "body-keeper":["RULES.md#B"],
 "stranger":[],
-"motion-director":["RULES.md#M","lookup/LESSONS.md#scenes,movement","names:moves"],
+"motion-director":["RULES.md#M","guide/CRAFT.md","lookup/LESSONS.md#scenes,movement","names:moves"],
 "hand-judge":[],
-"film-judge":["RULES.md#U,M,J","guide/STYLE.md#Four","guide/HAND.md#5","lookup/LESSONS.md#scenes"]
+"film-judge":["RULES.md#U,M,J","guide/CRAFT.md","guide/STYLE.md#Four","guide/HAND.md#5","lookup/LESSONS.md#scenes"]
 }
