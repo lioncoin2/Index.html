@@ -7,25 +7,25 @@ import {soft} from './parts';
 import {step,life,blinks} from './act';
 import {INK,Soft,Shine,Close} from './bright';
 type V=number[];
-const S=Math.sin,C=Math.cos,D2=Math.PI/180,N=(n:number)=>Array.from({length:Math.max(0,n)},(_,i)=>i),cl=(v:number,a=0,b=1)=>Math.max(a,Math.min(b,v)),lp=(a:number,b:number,k:number)=>a+(b-a)*k,sl=(v:string)=>`url(#${v})`,f1=(v:number)=>v.toFixed(1),RD={fill:'none',strokeLinecap:'round' as const,strokeLinejoin:'round' as const};
-const line=(P:V[])=>'M'+P.map(p=>f1(p[0])+','+f1(p[1])).join('L'),poly=(P:V[])=>line(P)+'Z',ell=(x:number,y:number,rx:number,ry:number)=>`M${f1(x-rx)},${f1(y)}a${f1(rx)},${f1(ry)} 0 1 0 ${f1(2*rx)},0a${f1(rx)},${f1(ry)} 0 1 0 ${f1(-2*rx)},0Z`,sf=(P:V[],shut=false)=>soft(P.map(p=>[p[0],p[1]]),shut);
-const rr=(x:number,y:number,w:number,h:number,r:number)=>`M${x+r},${y}h${w-2*r}q${r},0 ${r},${r}v${h-2*r}q0,${r} ${-r},${r}h${2*r-w}q${-r},0 ${-r},${-r}v${2*r-h}q0,${-r} ${r},${-r}Z`;
+export const S=Math.sin,C=Math.cos,D2=Math.PI/180,N=(n:number)=>Array.from({length:Math.max(0,n)},(_,i)=>i),cl=(v:number,a=0,b=1)=>Math.max(a,Math.min(b,v)),lp=(a:number,b:number,k:number)=>a+(b-a)*k,sl=(v:string)=>`url(#${v})`,f1=(v:number)=>v.toFixed(1),RD={fill:'none',strokeLinecap:'round' as const,strokeLinejoin:'round' as const};
+export const line=(P:V[])=>'M'+P.map(p=>f1(p[0])+','+f1(p[1])).join('L'),poly=(P:V[])=>line(P)+'Z',ell=(x:number,y:number,rx:number,ry:number)=>`M${f1(x-rx)},${f1(y)}a${f1(rx)},${f1(ry)} 0 1 0 ${f1(2*rx)},0a${f1(rx)},${f1(ry)} 0 1 0 ${f1(-2*rx)},0Z`,sf=(P:V[],shut=false)=>soft(P.map(p=>[p[0],p[1]]),shut);
+export const rr=(x:number,y:number,w:number,h:number,r:number)=>`M${x+r},${y}h${w-2*r}q${r},0 ${r},${r}v${h-2*r}q0,${r} ${-r},${r}h${2*r-w}q${-r},0 ${-r},${-r}v${2*r-h}q0,${-r} ${r},${-r}Z`;
 /** corners cut round */
-const rp=(P:V[],r=16)=>P.map((p,i)=>{const n=P.length,a=P[(i+n-1)%n],b=P[(i+1)%n],la=Math.hypot(a[0]-p[0],a[1]-p[1])||1,lb=Math.hypot(b[0]-p[0],b[1]-p[1])||1,m=Math.min(r,la*.48,lb*.48);return `${i?'L':'M'}${f1(p[0]+(a[0]-p[0])/la*m)},${f1(p[1]+(a[1]-p[1])/la*m)}Q${f1(p[0])},${f1(p[1])} ${f1(p[0]+(b[0]-p[0])/lb*m)},${f1(p[1]+(b[1]-p[1])/lb*m)}`}).join('')+'Z';
+export const rp=(P:V[],r=16)=>P.map((p,i)=>{const n=P.length,a=P[(i+n-1)%n],b=P[(i+1)%n],la=Math.hypot(a[0]-p[0],a[1]-p[1])||1,lb=Math.hypot(b[0]-p[0],b[1]-p[1])||1,m=Math.min(r,la*.48,lb*.48);return `${i?'L':'M'}${f1(p[0]+(a[0]-p[0])/la*m)},${f1(p[1]+(a[1]-p[1])/la*m)}Q${f1(p[0])},${f1(p[1])} ${f1(p[0]+(b[0]-p[0])/lb*m)},${f1(p[1]+(b[1]-p[1])/lb*m)}`}).join('')+'Z';
 /** eye at height cy, f = length of the lens, ox oy = where it looks; gives x, y, px for one metre */
-const lens=(cy:number,f:number,ox:number,oy:number)=>(x:number,y:number,z:number)=>{const q=Math.max(.25,z);return [ox+f*x/q,oy-f*(y-cy)/q,f/q]};
+export const lens=(cy:number,f:number,ox:number,oy:number)=>(x:number,y:number,z:number)=>{const q=Math.max(.25,z);return [ox+f*x/q,oy-f*(y-cy)/q,f/q]};
 /** a small flat world (100 units = 1 m, x right, y down) laid on a plane: f(x,y) = place on the screen of x metres right, y metres up */
-const on2=(f:(x:number,y:number)=>V,x:number,y:number)=>{const o=f(x,y),a=f(x+.2,y),b=f(x,y+.2);return `matrix(${[(a[0]-o[0])/20,(a[1]-o[1])/20,(o[0]-b[0])/20,(o[1]-b[1])/20,o[0],o[1]].map(v=>v.toFixed(4)).join(',')})`};
+export const on2=(f:(x:number,y:number)=>V,x:number,y:number)=>{const o=f(x,y),a=f(x+.2,y),b=f(x,y+.2);return `matrix(${[(a[0]-o[0])/20,(a[1]-o[1])/20,(o[0]-b[0])/20,(o[1]-b[1])/20,o[0],o[1]].map(v=>v.toFixed(4)).join(',')})`};
 /** way through several colours, k 0..1 */
-const hue=(c:string[],k:number)=>{const u=cl(k)*(c.length-1),i=Math.min(c.length-2,Math.floor(u));return mix(c[i],c[i+1],u-i)};
+export const hue=(c:string[],k:number)=>{const u=cl(k)*(c.length-1),i=Math.min(c.length-2,Math.floor(u));return mix(c[i],c[i+1],u-i)};
 /** straight run of colour between two places of the picture; stops = [colour, where, strength] */
-const Run=({id,a,b,c}:any)=><linearGradient id={id} gradientUnits="userSpaceOnUse" x1={f1(a[0])} y1={f1(a[1])} x2={f1(b[0])} y2={f1(b[1])}>{c.map((q:any,i:number)=><stop key={i} offset={q[1]} stopColor={q[0]} stopOpacity={q[2]??1}/>)}</linearGradient>;
+export const Run=({id,a,b,c}:any)=><linearGradient id={id} gradientUnits="userSpaceOnUse" x1={f1(a[0])} y1={f1(a[1])} x2={f1(b[0])} y2={f1(b[1])}>{c.map((q:any,i:number)=><stop key={i} offset={q[1]} stopColor={q[0]} stopOpacity={q[2]??1}/>)}</linearGradient>;
 /** round run of colour, laid over what is there */
-const Pool=({id,x,y,r,ry=r,c,o=1}:any)=><g opacity={o}><radialGradient id={id}>{c.map((q:any,i:number)=><stop key={i} offset={q[1]} stopColor={q[0]} stopOpacity={q[2]??1}/>)}</radialGradient><ellipse cx={f1(x)} cy={f1(y)} rx={f1(r)} ry={f1(ry)} fill={sl(id)}/></g>;
+export const Pool=({id,x,y,r,ry=r,c,o=1}:any)=><g opacity={o}><radialGradient id={id}>{c.map((q:any,i:number)=><stop key={i} offset={q[1]} stopColor={q[0]} stopOpacity={q[2]??1}/>)}</radialGradient><ellipse cx={f1(x)} cy={f1(y)} rx={f1(r)} ry={f1(ry)} fill={sl(id)}/></g>;
 
 /* ---------------------------------------------------------------- h_doors */
-const GR={w:'#ccffa4',l:'#7cffa8',b:'#1ce08c',s:'#0c948c',d:'#0c5490',k:'#0a0436',k2:'#180a5c'};
-const DOOR:[string,string,string][]=[['#6cb0ff','#3c70f4','#3c34c8'],['#ff9cdc','#f05cc0','#a42cc0'],['#c094ff','#8c50f0','#5424c0'],['#74c8ff','#3490f4','#2c4cd0'],['#ffa4d0','#f464b8','#a834c4'],['#9890ff','#5c54f0','#3c20b4'],['#d08cff','#a04cf0','#6820c0'],['#6cb0ff','#3874f4','#3430c0'],['#ff94d4','#e454c4','#8c28bc']];
+export const GR={w:'#ccffa4',l:'#7cffa8',b:'#1ce08c',s:'#0c948c',d:'#0c5490',k:'#0a0436',k2:'#180a5c'};
+export const DOOR:[string,string,string][]=[['#6cb0ff','#3c70f4','#3c34c8'],['#ff9cdc','#f05cc0','#a42cc0'],['#c094ff','#8c50f0','#5424c0'],['#74c8ff','#3490f4','#2c4cd0'],['#ffa4d0','#f464b8','#a834c4'],['#9890ff','#5c54f0','#3c20b4'],['#d08cff','#a04cf0','#6820c0'],['#6cb0ff','#3874f4','#3430c0'],['#ff94d4','#e454c4','#8c28bc']];
 /** head and shoulders in an oval frame; looks to the right when something knocks there */
 export const FaceMedal=({i,see,wide,c}:any)=>{const h=i%4;return <g><ellipse rx={36} ry={42} fill={c[2]}/><ellipse rx={29} ry={35} fill={c[0]}/><path d="M-22,24C-20,6 20,6 22,24C14,36 -14,36 -22,24Z" fill={c[2]}/><path d="M-15,-4C-16,-22 16,-22 15,-4C15,10 8,14 0,14C-8,14 -15,10 -15,-4Z" fill={c[1]}/><path d={['M-17,-4C-20,-28 20,-28 17,-6C8,-14 -4,-12 -17,-4Z','M-16,-8C-14,-24 14,-24 16,-8L10,-12H-10ZM-8,-24a8,8 0 1 0 16,0a8,8 0 1 0 -16,0Z','M-19,10C-24,-26 24,-26 19,10L13,-8C4,-12 -4,-12 -13,-8Z','M-14,-14L-18,-30L-6,-22L0,-34L6,-22L18,-30L14,-14Z'][h]} fill={c[2]}/><g transform={`translate(${f1(5*see)},0)`} fill={GR.k}><ellipse cx={-5} cy={-2} rx={2.4} ry={2.6+1.6*wide}/><ellipse cx={6} cy={-2} rx={2.4} ry={2.6+1.6*wide}/></g>{wide>.3?<ellipse cx={2+4*see} cy={8} rx={2.4} ry={3*wide} fill={GR.k}/>:<path d={`M${-3+4*see},7h7`} {...RD} stroke={GR.k} strokeWidth={2}/>}</g>};
 const doors=({l,t,id}:any)=>{const [q0=.6,q3=2.4,ten=4.8,end=7.4]=l?.cues||[],
