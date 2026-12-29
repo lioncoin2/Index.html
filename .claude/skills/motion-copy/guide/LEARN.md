@@ -13,6 +13,8 @@ For the director and the five learners.
    | `track_body.py` | a whole person, ten joints, on a one-coloured body or a person in several flat colours (`parts`, `--soft` for limbs without joints); you give a pose every .3-.4 s | about 15 s for 1 s of film |
    | `track_color.py` | parts that change their shape: brow, lid, mouth, bolt, flame, in flat drawings; found by colour in each frame, where trackers fail | 1 s for 1 s of film |
    | `track_shape.py` | the outline of things that grow, burst, pulse or beat (blast, geyser, flame, jellyfish, wing); rise, peak and beat; also for open footage of real things | 1 s for 1 s of film |
+   | `chain.py` | no tool of its own: `track_flow.py` and `track_points.py` use it to hand one part from box to box without a jump | - |
+   | `frames.sh VIDEO OUT [START] [SECONDS]` | every frame as a picture, for looking and for `track_color.py` | instant |
    | `track_eye_pair.py` | a face with two bright pupils | instant |
    | `grid.py` | reading by eye where all fail | - |
    Low certainty or a fit error above 4 px is a wrong track, not a track.
@@ -28,6 +30,8 @@ One film: `tools/study.py VIDEO study LANG`, then every shot with `tools/shots.p
 3. Gate: `match.py REF R0 R1 OURS O0 O1 side.jpg`: every row ok, or the reason is written down; then a fresh `film-judge` compares the pictures by eye.
 4. Only then the kinds enter `OBJECTS.md`, with their weak points; the recipes enter `library/recipes.json`; what the comparison taught goes into the piece's `NOTES.md` under "What the comparison taught", then `tools/lessons.py write` brings it into `LESSONS.md`, which every agent reads.
 At most three agents at once, each with one file; the director changes the engine and the documents.
+
+What is still not rebuilt: `tools/copied.py status`, `next rN` (state: `library/copied.json`); after a rebuild `copied.py add`. Many studied shots repeat or live only from a figure of their own: those are left, and said so. Things nobody can draw yet: `tools/parts.py missing` (`library/needs.json`).
 
 Do not store the film, its frames, its full words or its drawings in the skill.
 

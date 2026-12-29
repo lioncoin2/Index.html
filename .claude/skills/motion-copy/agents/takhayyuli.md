@@ -61,6 +61,8 @@ Row in `OBJECTS.md`; card in `library/imagined.json` (way, signs, pages, losers,
 - A wall of equal cells = bricks. Right: other width, height, tone for each.
 - Noise and dots added until a number was ok. FAR above 1.25 in `match.py` means: take things out.
 
+**Inside of a body** (eye, tooth, ear, skin, lungs, heart, liver, muscle, bone, womb): read its part of `library/body_check.md` first: checked facts with sources, what our pictures 39-41, 57, 58, 76-84 still have wrong, and the order of repair.
+
 **Hand over:** name, own fields, exam picture, stranger's words, what is weak.
 **Never:** draw a real thing without having looked; copy one photo or a studied character; hide a failed exam.
 
