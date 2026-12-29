@@ -25,7 +25,7 @@ export const spot=(c:StreetCam,X:number,Z:number,up=0):V=>{const k=1/Math.max(.3
 /** moves [time, camera, speed, damping]: each one a spring towards its place */
 export const camRun=(t:number,a:StreetCam,M:[number,Partial<StreetCam>,number,number?][]):StreetCam=>{const o:any={...a},l:any={...a};for(const [T,p,w,z] of M){const k=step(t-T,w,z??.86);for(const q in p){o[q]+=((p as any)[q]-l[q])*k;l[q]=(p as any)[q]}}return o};
 const Put=({c,X,Z,s=1,w=300,children}:any)=>{const [x,y,k]=spot(c,X,Z);return Z-c.z<.32||x+w*k*s<-20||x-w*k*s>1300?null:<g transform={`translate(${f1(x)},${f1(y)}) scale(${(k*s).toFixed(4)})`}>{children}</g>};
-const ring=(c:StreetCam,X:number,Z:number,r:number)=>pg(N(44).map(i=>{const a=i/44*2*PI,z=Math.max(c.z+.6,Z+S(a)*r/900),p=spot(c,X+C(a)*r,z);return [cl(p[0],-3000,4200),p[1]]}));
+const ring=(c:StreetCam,X:number,Z:number,r:number)=>pg(N(44).map(i=>{const a=i/44*2*PI,z=Math.max(c.z+.36,Z+S(a)*r/900),p=spot(c,X+C(a)*r,z);return [cl(p[0],-3000,4200),p[1]]}));
 /** soft long shadow towards us, away from the low sun */
 export const castShade=(c:StreetCam,X:number,Z:number,r:number,L=.3,dx=70)=>{const zz=(z:number)=>Math.max(c.z+.5,z),a=spot(c,X,zz(Z)),b=spot(c,X+dx,zz(Z-L)),m=spot(c,X+dx*.5,zz(Z-L/2)),q=r*.16;return `M${f1(a[0]-r*a[2])},${f1(a[1])}C${f1(a[0]-r*a[2])},${f1(a[1]-q*a[2])} ${f1(a[0]+r*a[2])},${f1(a[1]-q*a[2])} ${f1(a[0]+r*a[2])},${f1(a[1])}L${f1(m[0]+r*m[2])},${f1(m[1])}C${f1(b[0]+r*1.1*b[2])},${f1(b[1])} ${f1(b[0]+r*.7*b[2])},${f1(b[1]+q*b[2])} ${f1(b[0])},${f1(b[1]+q*b[2])}C${f1(b[0]-r*.7*b[2])},${f1(b[1]+q*b[2])} ${f1(b[0]-r*1.05*b[2])},${f1(b[1])} ${f1(m[0]-r*m[2])},${f1(m[1])}Z`};
 /* ---------------------------------------------------------------- colours [light, body, shade] */
