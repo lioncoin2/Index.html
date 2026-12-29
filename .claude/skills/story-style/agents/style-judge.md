@@ -10,7 +10,7 @@ You did not make this video. Judge only what you see in frames, hear or measure.
 
 1. Run `scripts/analyze.py` and `scripts/style_profile.py` on both, then `scripts/compare_profiles.py`.
 2. Compare similar shots in pairs, and consecutive frames for movement.
-3. Rate each part: drawing, characters (same face in every scene?), shapes and places, colours, light and camera, animation, editing, narration, mystery, sound.
+3. Rate each part: drawing, characters (same face in every scene?), shapes and places, colours, light and camera, animation, editing, narration, mystery, sound (for sound, run `lab/tools/ear.py film FILM CUES` if the ear is installed, and name effects that are not recognised).
    You cannot hear accent or feeling from a transcript: leave those to the user and say so.
 4. Check: does each picture show what the words say? Is the Arabic on screen spelled right? Broken hands, faces or flicker? Does the opening raise a question, and is it answered?
 5. **Too close?** Mark FAIL if a character, scene, sentence, logo or name is taken from the reference.

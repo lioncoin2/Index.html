@@ -2,7 +2,7 @@
 
   find_sound.py search "cough" [--source fsd|openverse|commons|all] [--max 8] [--long 12] [--by]
         asks, writes the list, downloads the candidates to CACHE/<question>/ and measures each one (length, loudest moment, number of hits, brightness, noise floor)
-  find_sound.py keep NAME CACHE_FILE [--from S] [--to S] [--hit first|loudest]
+  find_sound.py keep NAME CACHE_FILE [--from S] [--to S] [--hit first|loudest] [--says "a man coughing"]
         cuts it, makes it mono, equally loud, and files it as sounds/NAME.ogg with source, author and licence in sounds/CREDITS.json
   find_sound.py list | check        what is filed; check = every file has a licence and can be read
 
@@ -124,7 +124,7 @@ def keep(o):
     m = look(x); n = min(int(.004 * SR), len(x) // 4); z = min(int(.05 * SR), len(x) // 4); x[:n] *= np.linspace(0, 1, n); x[-z:] *= np.linspace(1, 0, z); x /= np.abs(x).max() + 1e-9
     os.makedirs(LIB, exist_ok=True); p = os.path.join(LIB, o.name + '.ogg'); subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-c:a', 'libvorbis', '-q:a', '5', p], input=(x * .9).astype('<f4').tobytes(), check=True)
     C = json.load(open(CREDITS)) if os.path.exists(CREDITS) else {}
-    C[o.name] = {k: r[k] for k in ('title', 'author', 'licence', 'licence_url', 'page', 'via')} | dict(cut=[o.a, o.b], hit=m['hits'][0] if o.hit == 'first' and m['hits'] else m['loudest'], seconds=m['seconds'], must_name_author=not allowed(r['licence'], False))
+    C[o.name] = {k: r[k] for k in ('title', 'author', 'licence', 'licence_url', 'page', 'via')} | dict(cut=[o.a, o.b], hit=m['hits'][0] if o.hit == 'first' and m['hits'] else m['loudest'], seconds=m['seconds'], says=o.says, must_name_author=not allowed(r['licence'], False))
     json.dump(C, open(CREDITS, 'w'), indent=1, ensure_ascii=False, sort_keys=True); print(p, C[o.name])
 
 
@@ -141,7 +141,7 @@ def shelf(o):
 if __name__ == '__main__':
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); s = a.add_subparsers(required=True)
     q = s.add_parser('search'); q.add_argument('q'); q.add_argument('--source', default='fsd', choices=['fsd', 'openverse', 'commons', 'all']); q.add_argument('--max', type=int, default=8); q.add_argument('--long', type=float, default=12); q.add_argument('--by', action='store_true'); q.set_defaults(f=search)
-    q = s.add_parser('keep'); q.add_argument('name'); q.add_argument('file'); q.add_argument('--from', dest='a', type=float, default=0); q.add_argument('--to', dest='b', type=float); q.add_argument('--hit', default='first', choices=['first', 'loudest']); q.set_defaults(f=keep)
+    q = s.add_parser('keep'); q.add_argument('name'); q.add_argument('file'); q.add_argument('--from', dest='a', type=float, default=0); q.add_argument('--to', dest='b', type=float); q.add_argument('--hit', default='first', choices=['first', 'loudest']); q.add_argument('--says', help='what it is, in English words: tools/ear.py shelf listens whether that is true'); q.set_defaults(f=keep)
     s.add_parser('labels').set_defaults(f=labels)
     for n in ('list', 'check'): s.add_parser(n).set_defaults(f=shelf)
     o = a.parse_args(); o.f(o)

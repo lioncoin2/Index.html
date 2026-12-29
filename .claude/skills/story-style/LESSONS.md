@@ -1009,4 +1009,6 @@ Rule: the good side may never show the bad thing, not even nearly. Rule: to comp
 | the second cough began inside the first | a long take came first | short take first when the next cough follows within .6 s |
 | "too busy" was kept as an answer | an error stored like a result | errors are never stored |
 
-Not proven: that it sounds better. Numbers show place, loudness and structure; nobody has listened to it here.
+| 4 of 27 recordings were not clearly recognised by the listening model | chosen by title and numbers | `tools/ear.py` (Earshot) listens before a sound is filed; three replaced, the thud is only "plausible" |
+
+The ear did not recognise our old synthetic cough as a cough in the mix (z 0.1); the recording it does (5.1). Rule: every effect is listened to inside the mix, not only alone. Whether it is beautiful only the user can say.

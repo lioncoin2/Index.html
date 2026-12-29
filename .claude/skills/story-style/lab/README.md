@@ -16,6 +16,7 @@ tools/make.sh ID OUT film                                # all pictures, sound, 
 node --check src/ID.js                                   # copy to .mjs first if node complains about import
 tools/shots.sh ID sheet.png 0.5,2.2,4,7,10,14,18,23      # quick look, PW=300 tile width, WORKERS=3
 tools/film.sh ID OUT                                     # all frames and OUT/ID.mp4 (SKIP=1 continues, SEC=24)
+tools/get_ear.sh; python3 tools/ear.py film A.mp4 cues/ID.json B.mp4   # listens: is every effect recognised inside the mix?
 python3 tools/find_sound.py search "cough"               # real recordings with an open licence: search, keep, list, check (../SOUND.md)
 python3 tools/sound.py OUT/ID.mp4 cues/ID.json OUT/ID_sound.mp4
 ```

@@ -108,7 +108,7 @@ def ear(x):  # A-weighting: how loud the ear takes it; without it a wet click ma
 def cast(name, k, o, plan):
     """"cast": true in the cues: the built-in effect is played by a real recording from sounds/CAST.json, as loud as ours was, its hit on the second of the cue (loudest: a passing sound, its loudest moment where ours had it). The takes change from cue to cue, so none repeats next to itself.
     under: how much of our own sound stays below it (for the low body that small recordings lack)"""
-    top = lambda x: np.sqrt(np.convolve(ear(x) ** 2, np.ones(4410) / 4410, 'same')); own = FX[name](**o) if name in HARD else soft(FX[name](**o), SOFT.get(name, .02)); e = top(own); p = plan[name]; m = .01 if name in HARD else e.argmax() / SR if p.get('loudest') else .05
+    top = lambda x: (lambda c: np.sqrt(np.maximum(c[4410:] - c[:-4410], 0) / 4410)[:len(x)])(np.cumsum(np.pad(ear(x) ** 2, (2206, 2205)))); own = FX[name](**o) if name in HARD else soft(FX[name](**o), SOFT.get(name, .02)); e = top(own); p = plan[name]; m = .01 if name in HARD else e.argmax() / SR if p.get('loudest') else .05
     x, h = real(p['use'][k % len(p['use'])], d=o.get('d') or (None if p.get('at') == 'start' else len(own) / SR + .35), at=p.get('at', 'hit'), rate=1 + .03 * ((k * 2) % 5 - 2), lo=p.get('lo', 0), hi=min(o.get('hi', 9000) * 2, p.get('hi', 18000)))
     pos = 0. if p.get('at') == 'start' else m - h; a = np.zeros(int((max(len(x) / SR + max(pos, 0), len(own) / SR + max(-pos, 0)) + .01) * SR)); u = p.get('under', 0.); off = max(-pos, 0)
     add(a, x * e.max() / (top(x).max() + 1e-9) * (1 - u * .5), max(pos, 0)); u and add(a, own * u, off); return a, off
