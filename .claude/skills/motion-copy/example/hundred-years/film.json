@@ -183,7 +183,13 @@
      "shot": 22
     }
    ],
-   "tells": "Robots do all the work in a workshop and one human seat stays empty."
+   "tells": "Robots do all the work in a workshop and one human seat stays empty.",
+   "soft": {
+    "at": [
+     820,
+     40
+    ]
+   }
   },
   {
    "id": "s02",
@@ -256,7 +262,13 @@
      "shot": 55
     }
    ],
-   "tells": "Many papers with guesses are counted and turn into one year, 2116."
+   "tells": "Many papers with guesses are counted and turn into one year, 2116.",
+   "soft": {
+    "at": [
+     840,
+     90
+    ]
+   }
   },
   {
    "id": "s03",
@@ -290,13 +302,18 @@
      "kind": "coin/flip",
      "at": 0.08,
      "o": 1.2
+    },
+    {
+     "kind": "coin/flip",
+     "at": "l3:promise-0.12",
+     "o": 1
     }
    ],
    "hand": {
     "light": "the coin itself",
     "view": "from below",
-    "acting": "nobody: the coin climbs and turns",
-    "stage": "night hills under stars"
+    "acting": "the coin is tossed, turns once more at the word promise and stays on its edge; the listeners hold up sun and moon",
+    "stage": "dark lecture hall"
    },
    "from": [
     {
@@ -305,7 +322,13 @@
     }
    ],
    "tells": "A coin is tossed: it can fall either way.",
-   "joinSound": ""
+   "joinSound": "",
+   "soft": {
+    "at": [
+     690,
+     238
+    ]
+   }
   },
   {
    "id": "s04",
@@ -376,7 +399,13 @@
     }
    ],
    "tells": "A baby sleeps in a cradle and a long line of years runs from her to ninety.",
-   "joinSound": ""
+   "joinSound": "",
+   "soft": {
+    "at": [
+     60,
+     120
+    ]
+   }
   },
   {
    "id": "s05",
@@ -413,34 +442,29 @@
     },
     {
      "kind": "error/knock",
-     "at": "l5:walk+0.4",
-     "o": 0.9
+     "at": "l5:walk+0.04",
+     "o": 2.06
     },
     {
      "kind": "step/floorboard",
-     "at": "l5:walk+1.1",
+     "at": "l5:walk+0.8",
      "o": 1
     },
     {
      "kind": "error/knock",
-     "at": "l5:hunting-0.36",
-     "o": 1.71
+     "at": "l5:hunting-0.74",
+     "o": 2.28
     },
     {
      "kind": "right",
      "at": "l5:hunting+0.04",
      "o": 1
-    },
-    {
-     "kind": "lock/latch",
-     "at": "l5:hunting+0.62",
-     "o": 1
     }
    ],
    "hand": {
-    "light": "warm room above, cold lamps below",
+    "light": "warm window above, the eye of the machine below, at the end the glass itself",
     "view": "close to the floor",
-    "acting": "small feet walk above; below a machine tries glass after glass, the third one lights up",
+    "acting": "small feet walk above; below one round machine tries three glasses, the third lights up",
     "stage": "section: room above, laboratory below"
    },
    "from": [
@@ -461,6 +485,12 @@
    },
    "law": {
     "C2": "the user asked for four or five colours together in this film"
+   },
+   "soft": {
+    "at": [
+     832,
+     482
+    ]
    }
   },
   {
@@ -572,6 +602,12 @@
     "known": "the body of the child",
     "way": "a lens grows out of the body until we are inside",
     "name": "PROTEIN on its word, MEDICINE on the capsule"
+   },
+   "soft": {
+    "at": [
+     180,
+     330
+    ]
    }
   },
   {
@@ -648,10 +684,10 @@
     }
    ],
    "hand": {
-    "light": "warm lamp on the doctor, cyan from the helper",
+    "light": "the pink picture of the screen",
     "view": "three-quarter, camera closes in on the screen",
     "acting": "the doctor points at what the helper found, then rubs an eye and misses one",
-    "stage": "patient left, screen in the middle, doctor right"
+    "stage": "dark examination room"
    },
    "from": [
     {
@@ -673,6 +709,12 @@
    "face": "sorrow",
    "law": {
     "C2": "the user asked for four or five colours together in this film"
+   },
+   "soft": {
+    "at": [
+     430,
+     250
+    ]
    }
   },
   {
@@ -742,7 +784,13 @@
    "law": {
     "C8": "spokes of the wheels and threads of the web are thin and light: the counter takes them for rims, they are the things themselves"
    },
-   "joinSound": ""
+   "joinSound": "",
+   "soft": {
+    "at": [
+     850,
+     40
+    ]
+   }
   },
   {
    "id": "s09",
@@ -814,7 +862,7 @@
     }
    ],
    "hand": {
-    "light": "desk lamp and window, then cold screens",
+    "light": "desk lamp on the clock, then only screens",
     "view": "three-quarter from above",
     "acting": "the clock rings and the deck chair unfolds, tonight the paper piles up",
     "stage": "desk of 1930, then the same desk tonight"
@@ -832,6 +880,13 @@
    "tells": "A man dreams of fifteen hours of work a week, and the desk of today is still full at night.",
    "law": {
     "C2": "the user asked for four or five colours together in this film"
+   },
+   "soft": {
+    "at": [
+     880,
+     60
+    ],
+    "glow": 0.7
    }
   },
   {
@@ -872,13 +927,23 @@
      "d": 8.6
     },
     {
+     "kind": "boom/door",
+     "at": "l11:survey",
+     "o": 1.12
+    },
+    {
      "kind": "ice/crack",
      "at": "l11:third",
      "o": 1.1
     },
     {
+     "kind": "ice/crack",
+     "at": "l11:ten",
+     "o": 1.1
+    },
+    {
      "kind": "door/creak",
-     "at": "l11:ending-0.2",
+     "at": "l11:ending-0.1",
      "o": 1.2
     },
     {
@@ -889,10 +954,10 @@
     }
    ],
    "hand": {
-    "light": "dim gold from nine doors, cold red from the tenth",
+    "light": "the rim of the tenth door, then the red sky behind it",
     "view": "angle",
-    "acting": "something strikes the tenth door until it opens",
-    "stage": "curved hall with ten doors"
+    "acting": "blows crack the tenth door until it opens; three researchers raise a hand",
+    "stage": "dark round hall with ten doors"
    },
    "from": [
     {
@@ -901,7 +966,13 @@
     }
    ],
    "tells": "One of ten doors opens on something terrible.",
-   "joinSound": "whoosh-deep"
+   "joinSound": "whoosh-deep",
+   "soft": {
+    "at": [
+     1010,
+     300
+    ]
+   }
   },
   {
    "id": "s11",
@@ -952,7 +1023,7 @@
     "light": "sunrise through the gates",
     "view": "angle",
     "acting": "two gates swing open, birds rise, the third stays shut",
-    "stage": "dark wall on a hill"
+    "stage": "the same dark hall"
    },
    "from": [
     {
@@ -964,7 +1035,14 @@
    "law": {
     "C2": "the user asked for four or five colours together in this film"
    },
-   "joinSound": ""
+   "joinSound": "",
+   "soft": {
+    "at": [
+     260,
+     380
+    ],
+    "glow": 0.7
+   }
   },
   {
    "id": "s12",
@@ -1020,9 +1098,9 @@
     }
    ],
    "hand": {
-    "light": "low sun over the water",
+    "light": "the first sun over the water",
     "view": "angle",
-    "acting": "she waves from the balcony, arms toss, set and heal",
+    "acting": "the sun runs over the town, she waves from the balcony, arms cook, build and heal",
     "stage": "garden towers, then three slanted pictures"
    },
    "from": [
@@ -1040,7 +1118,14 @@
     "C8": "bars of sunlight on the water and stones of the arch are counted as rims, they are not light edges",
     "C2": "the user asked for four or five colours together in this film"
    },
-   "joinSound": ""
+   "joinSound": "",
+   "soft": {
+    "at": [
+     1130,
+     330
+    ],
+    "glow": 0.45
+   }
   },
   {
    "id": "s13",
@@ -1103,10 +1188,10 @@
     }
    ],
    "hand": {
-    "light": "sunrise through the window",
+    "light": "the beam of dawn through the window",
     "view": "three-quarter close",
     "acting": "she paints with her tongue out, the cat looks away",
-    "stage": "painting room at dawn"
+    "stage": "dark painting room"
    },
    "from": [
     {
@@ -1122,6 +1207,12 @@
    "face": "bliss",
    "law": {
     "C2": "the user asked for four or five colours together in this film"
+   },
+   "soft": {
+    "at": [
+     20,
+     300
+    ]
    }
   },
   {
@@ -1157,17 +1248,17 @@
    "sound": [
     {
      "kind": "knock/hollow",
-     "at": "l16:everything",
+     "at": "l16:everything+0.5",
      "o": 1.38
     },
     {
      "kind": "ball/bounce",
-     "at": "l16:everything+0.45",
+     "at": "l16:everything+0.72",
      "o": 2.5
     },
     {
      "kind": "bell/bike",
-     "at": "l16:everything+1.1",
+     "at": "l16:everything+1.45",
      "o": 0.7
     },
     {
@@ -1183,10 +1274,10 @@
     }
    ],
    "hand": {
-    "light": "the same cone of light, wider",
+    "light": "the same lamp from above, wider",
     "view": "angle",
-    "acting": "nobody: the loved things land round the stool",
-    "stage": "the workshop again, dim"
+    "acting": "nobody: the loved things land one after the other round the stool, an arm sets the knight right",
+    "stage": "the workshop again, dark"
    },
    "from": [
     {
@@ -1198,7 +1289,13 @@
    "law": {
     "C8": "spokes, strings and legs of the hobby things are counted as rims, they are not light edges"
    },
-   "joinSound": ""
+   "joinSound": "",
+   "soft": {
+    "at": [
+     640,
+     60
+    ]
+   }
   }
  ]
 }
