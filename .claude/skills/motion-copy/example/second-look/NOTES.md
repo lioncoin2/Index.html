@@ -65,3 +65,8 @@ Left out on purpose: shots that repeat a rebuilt one, and shots that live only f
 60. A screen goes off: squeezed to a line in .1 s, line for .3 s, point for .6 s, then .6 s of dark with one blink. Face and room lose their colour within .12 s.
 61. To show how many: the camera falls to .27 in 3.8 s and slides while the villain grows from .6 to 1; the gap between the two tells the number.
 62. Hand-drawn unrest: shift all edges by 13 px with a new seed 8 times a second.
+63. Movement of a drawing is measured with one fixed id. Every id has its own seed, so two pictures of the same second differ by up to 7.7 and a calm drawing looks restless.
+64. A turn from violet to yellow goes grey halfway. The middle 65 % is pulled towards orange; skin and the white of the eyes turn within the same .62 s.
+65. A clump that is swallowed first stretches to 2.15 times its length in .36 s; then the pieces go in over .9 s, the thin end last.
+66. A light that falls through clouds is drawn three times between the layers, so that the banks hide it. Hidden for more than 1 s it counts as gone.
+67. The false end: the scene goes dark in .24 s, the eye .3 s later; after 1.2 s of black it opens as a slit in .22 s.

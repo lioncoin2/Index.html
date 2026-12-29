@@ -5,7 +5,7 @@ description: Make animated explainer films from a topic, and learn from films th
 
 # Motion copy
 **`RULES.md` first: the laws. `tools/rules.py` checks them, `film.py render` refuses a film that breaks them.**
-**Never read a whole folder.** Ask: `tools/know.py pack director` (what the main session needs), `know.py pack ROLE` (what an agent needs), `know.py find WORD ..` (single rows out of everything).
+**Never read a whole folder.** Ask: `tools/know.py pack director` (what the main session needs), `know.py pack ROLE` (what an agent needs), `know.py find WORD ..` (single rows out of everything, scenes to copy and pieces to draw with; first step for every subject).
 
 | the user... | do |
 |---|---|

@@ -4576,6 +4576,500 @@
    ],
    "after": 0,
    "sound": []
+  },
+  {
+   "id": "s169",
+   "lines": [],
+   "sec": 9.9,
+   "why": "light creeps over a ringed planet while the camera comes nearer",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 0
+    },
+    {
+     "film": "r7",
+     "shot": 54
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "lightcreep",
+     "id": "lightcreep",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s170",
+   "lines": [],
+   "sec": 1.4,
+   "why": "helper holds a wind wheel into a storm, the screen says that it listens",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 19
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "windwatch",
+     "id": "windwatch",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s171",
+   "lines": [],
+   "sec": 5.9,
+   "why": "a small light falls through layers of cloud, hidden and seen again",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 32
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "starthrough",
+     "id": "starthrough",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s172",
+   "lines": [],
+   "sec": 3.0,
+   "why": "out of the front window at night, the passenger asks whether it is over",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 34
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "isitover",
+     "id": "isitover",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s173",
+   "lines": [],
+   "sec": 1.5,
+   "why": "noise bites into the ears of one with closed eyes",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 43
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "foxnoise",
+     "id": "foxnoise",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s174",
+   "lines": [],
+   "sec": 2.3,
+   "why": "two in a glowing drop shoot down",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 49
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "hotbubble",
+     "id": "hotbubble",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s175",
+   "lines": [],
+   "sec": 0.83,
+   "why": "somebody breaks through a bright ceiling into the deep",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 58
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "icebreak",
+     "id": "icebreak",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s176",
+   "lines": [],
+   "sec": 2.1,
+   "why": "two pulled round in a whirl",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 60
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "sockwash",
+     "id": "sockwash",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s177",
+   "lines": [],
+   "sec": 2.85,
+   "why": "face from the side at the window, violet speed turns to yellow day",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 62
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "tunnelend",
+     "id": "tunnelend",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s178",
+   "lines": [],
+   "sec": 4.5,
+   "why": "two talk with their hands, one points back, one opens the hand",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 68
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "handtalk",
+     "id": "handtalk",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s179",
+   "lines": [],
+   "sec": 6.0,
+   "why": "two tiny ones glide over a golden sea, hidden by a bank for a moment",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 69
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "goldsea",
+     "id": "goldsea",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s180",
+   "lines": [],
+   "sec": 1.9,
+   "why": "two giant words over torn paper, a bar shoots out beside the first",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 75
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "giantword",
+     "id": "giantword",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s181",
+   "lines": [],
+   "sec": 5.4,
+   "why": "somebody friendly gets a name plate and a fright, a chain of cards grows out",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 151
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "lockfright",
+     "id": "lockfright",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s182",
+   "lines": [],
+   "sec": 3.7,
+   "why": "somebody friendly swallows a whole clump of little things",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 157
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "cheekful",
+     "id": "cheekful",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s183",
+   "lines": [],
+   "sec": 4.1,
+   "why": "one without a face holds a paper, the sentence writes itself beside",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 195
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "quotealone",
+     "id": "quotealone",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s184",
+   "lines": [],
+   "sec": 3.1,
+   "why": "camera follows a bolt from the crowd up to the thing all depends on, two watch behind it",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 214
+    },
+    {
+     "film": "r6",
+     "shot": 216
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "boltclimb",
+     "id": "boltclimb",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s185",
+   "lines": [],
+   "sec": 2.9,
+   "why": "two shadows at night drink to it",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 225
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "honeycheers",
+     "id": "honeycheers",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s186",
+   "lines": [],
+   "sec": 5.6,
+   "why": "an eye in broken stone, dark, then it opens as a slit",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 227
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "stoneeye",
+     "id": "stoneeye",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
   }
  ]
 }

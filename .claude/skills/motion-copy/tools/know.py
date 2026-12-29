@@ -6,7 +6,7 @@ know.py find WORD .. [in moves|things|lessons|look|hand|laws|script|exams]   sin
 know.py names things|moves     only the names, to see what there is
 know.py size                   what every pack costs in tokens
 know.py note lesson FILM "..." | note exam "| row |"   put something learned in its place
-know.py check                  THE GATE of order: every page in its folder, no dead link, every pack under the budget, every drawn kind registered"""
+know.py check                  THE GATE of order: every page in its folder, no dead link, every pack under the budget, every drawn kind registered, and links(): recipe, scene, world, drawing, copied shot and piece all have their other end"""
 import glob,os,re,sys,json,subprocess
 S=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); BUDGET=11000; TOK=3.8
 C=dict(moves=['lookup/MOVES.md'],things=['lookup/OBJECTS.md'],lessons=['lookup/LESSONS.md'],look=['lookup/LOOK.md','guide/ORIGINALS.md'],hand=['guide/HAND.md'],laws=['RULES.md'],script=['guide/SCRIPT.md'],exams=['history/EXAMS.md'])
@@ -62,6 +62,28 @@ def kinds():
         for m in re.finditer(r'(?m)^ {0,2}([a-zA-Z_]\w*):\s*\(\{[^)]*\)\s*=>',open(f).read()): K[m[1]]=os.path.basename(f)
         for m in re.finditer(r'(?m)^export const \w+Colors:any=\{([^}]*)\}',open(f).read()): K.update({x:os.path.basename(f) for x in re.findall(r'(\w+):',m[1])})
     return K
+def links():
+    """recipe -> scene, world; scene -> drawing; copied shot -> scene; piece -> file: every end must be there"""
+    J=lambda p:json.load(open(S+'/'+p)); E=[]; W=J('library/worlds.json'); W=set(W.get('worlds',W))|{'any'}; R=J('library/recipes.json')['recipes']; ids=[r['id'] for r in R]
+    E+=[f'recipe {i} stands twice, one hides the other: rename' for i in sorted({i for i in ids if ids.count(i)>1})]
+    O=open(S+'/engine/src/objects.tsx').read(); src=O+''.join(open(p).read() for p in glob.glob(S+'/engine/src/things/*.tsx')); have=set(re.findall(r'(\w+)["\']?\s*[:=]',src))
+    X={}
+    for p in glob.glob(S+'/example/*/film.json'):
+        f=p.split('/')[-2]; d=json.load(open(p)); X[f]={s['id'] for s in d['scenes']}
+        def walk(o):
+            if isinstance(o,dict):
+                if o.get('type')=='object' and isinstance(o.get('kind'),str) and o['kind'] not in have: E.append(f'{f}: no drawing {o["kind"]}')
+                for v in o.values(): walk(v)
+            elif isinstance(o,list): [walk(v) for v in o]
+        walk(d['scenes'])
+        E.extend(f'{f}/{s["id"]}: no recipe {s["recipe"]}' for s in d['scenes'] if s.get('recipe') and s['recipe'] not in ids); E.extend(f'{f}/{s["id"]}: no world {s["world"]}' for s in d['scenes'] if s.get('world') and s['world'] not in W)
+    there=lambda q:q.split('/')[0] in X and q.split('/')[1] in X[q.split('/')[0]]
+    for r in R:
+        E+=[f'recipe {r["id"]}: no world {w}' for w in r['world'] if w not in W]
+        if 'scene' in r and not there(r['scene']): E.append(f'recipe {r["id"]}: no scene {r["scene"]}')
+    for f,L in J('library/copied.json')['films'].items(): E+=[f'copied {f} {e["shots"]}: no scene {e["scene"]}' for e in L if e.get('scene') and '/' in e['scene'] and not there(e['scene'])]
+    E+=[f'piece {k}: no file {v["file"]}' for k,v in J('library/parts.json')['parts'].items() if not glob.glob(S+'/engine/src/**/'+v['file'],recursive=True)]
+    return E
 def check():
     E=[]; md=[os.path.relpath(p,S) for d in ('','agents/','guide/','lookup/','history/') for p in glob.glob(S+'/'+d+'*.md') if not os.path.islink(p)]
     E+=[f'{p} lies loose: guide/ (read), lookup/ (asked) or history/' for p in md if '/' not in p and p not in ('SKILL.md','RULES.md')]
@@ -82,8 +104,9 @@ def check():
         for k in set(re.findall(r"(\w+):'#",' '.join(re.findall(r'(?m)^export const \w+Colors:any=\{([^}]*)\}',open(p).read())))): 
             if len(re.findall(rf'\b{k}\b\s*[:=]',open(p).read()))>1: T.setdefault(k,[]).append(os.path.basename(p))
     E+=[f'kind {k} is drawn in two files: {", ".join(v)}; rename one' for k,v in T.items() if len(v)>1]
+    E+=links()
     if subprocess.run([sys.executable,S+'/tools/lessons.py','check'],capture_output=True).returncode: E.append('lookup/LESSONS.md is old: tools/lessons.py write')
-    print('\n'.join(E) or 'PASS: every page in its place, no dead link, every pack under the budget, every kind registered'); return bool(E)
+    print('\n'.join(E) or 'PASS: every page in its place, no dead link, every pack under the budget, every kind registered, every recipe, scene, world and drawing linked'); return bool(E)
 if __name__=='__main__':
     a=sys.argv[1:]; c=a[0] if a else ''
     if c in('pack','pages') and len(a)==2: print(pack(a[1],c=='pack'))

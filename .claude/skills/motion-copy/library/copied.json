@@ -788,6 +788,22 @@
    },
    {
     "shots": [
+     151,
+     151
+    ],
+    "scene": "second-look/s181",
+    "weak": "brighter"
+   },
+   {
+    "shots": [
+     152,
+     152
+    ],
+    "scene": "board/s01",
+    "weak": "the film repeats its own picture here (r6 93)"
+   },
+   {
+    "shots": [
      153,
      153
     ],
@@ -817,6 +833,14 @@
     ],
     "scene": "second-look/s14",
     "weak": "pump hardly reacts"
+   },
+   {
+    "shots": [
+     157,
+     157
+    ],
+    "scene": "second-look/s182",
+    "weak": "brighter, crumbs rounder"
    },
    {
     "shots": [
@@ -857,6 +881,14 @@
     ],
     "scene": "second-look/s17",
     "weak": "key sign plain"
+   },
+   {
+    "shots": [
+     167,
+     167
+    ],
+    "scene": "agents/s10",
+    "weak": "the film repeats its own picture here (r6 28)"
    },
    {
     "shots": [
@@ -948,6 +980,14 @@
    },
    {
     "shots": [
+     190,
+     190
+    ],
+    "scene": "village/s05",
+    "weak": "the film repeats its own picture here (r6 72)"
+   },
+   {
+    "shots": [
      191,
      191
     ],
@@ -968,6 +1008,14 @@
      194
     ],
     "scene": "systems/s02",
+    "weak": ""
+   },
+   {
+    "shots": [
+     195,
+     195
+    ],
+    "scene": "second-look/s183",
     "weak": ""
    },
    {
@@ -1060,11 +1108,27 @@
    },
    {
     "shots": [
+     214,
+     214
+    ],
+    "scene": "second-look/s184",
+    "weak": "town plainer"
+   },
+   {
+    "shots": [
      215,
      215
     ],
     "scene": "systems/s04",
     "weak": ""
+   },
+   {
+    "shots": [
+     216,
+     216
+    ],
+    "scene": "second-look/s184",
+    "weak": "town plainer"
    },
    {
     "shots": [
@@ -1100,14 +1164,54 @@
    },
    {
     "shots": [
+     223,
+     223
+    ],
+    "scene": "escape/s04",
+    "weak": "the film repeats its own picture here (r6 10)"
+   },
+   {
+    "shots": [
+     224,
+     224
+    ],
+    "scene": "escape/s05",
+    "weak": "the film repeats its own picture here (r6 11)"
+   },
+   {
+    "shots": [
+     225,
+     225
+    ],
+    "scene": "second-look/s185",
+    "weak": "brighter"
+   },
+   {
+    "shots": [
      226,
      226
     ],
     "scene": "systems/s06",
     "weak": ""
+   },
+   {
+    "shots": [
+     227,
+     228
+    ],
+    "scene": "second-look/s186",
+    "weak": "reads as lightning, calmer"
    }
   ],
   "r7": [
+   {
+    "shots": [
+     0,
+     0
+    ],
+    "scene": "second-look/s169",
+    "weak": "ball larger, light from the left"
+   },
    {
     "shots": [
      1,
@@ -1230,6 +1334,14 @@
    },
    {
     "shots": [
+     19,
+     19
+    ],
+    "scene": "second-look/s170",
+    "weak": "cloud simpler"
+   },
+   {
+    "shots": [
      20,
      20
     ],
@@ -1270,11 +1382,27 @@
    },
    {
     "shots": [
+     32,
+     32
+    ],
+    "scene": "second-look/s171",
+    "weak": "calmer than the film"
+   },
+   {
+    "shots": [
      33,
      33
     ],
     "scene": "places/s04",
     "weak": "side face left out"
+   },
+   {
+    "shots": [
+     34,
+     34
+    ],
+    "scene": "second-look/s172",
+    "weak": "calmer"
    },
    {
     "shots": [
@@ -1334,6 +1462,14 @@
    },
    {
     "shots": [
+     43,
+     43
+    ],
+    "scene": "second-look/s173",
+    "weak": "more restless than the film"
+   },
+   {
+    "shots": [
      44,
      45
     ],
@@ -1382,6 +1518,14 @@
    },
    {
     "shots": [
+     49,
+     49
+    ],
+    "scene": "second-look/s174",
+    "weak": "ribbons simpler"
+   },
+   {
+    "shots": [
      50,
      50
     ],
@@ -1414,6 +1558,14 @@
    },
    {
     "shots": [
+     54,
+     54
+    ],
+    "scene": "second-look/s169",
+    "weak": "ball larger, light from the left"
+   },
+   {
+    "shots": [
      55,
      55
     ],
@@ -1438,6 +1590,14 @@
    },
    {
     "shots": [
+     58,
+     58
+    ],
+    "scene": "second-look/s175",
+    "weak": ""
+   },
+   {
+    "shots": [
      59,
      59
     ],
@@ -1446,11 +1606,27 @@
    },
    {
     "shots": [
+     60,
+     60
+    ],
+    "scene": "second-look/s176",
+    "weak": "calmer"
+   },
+   {
+    "shots": [
      61,
      61
     ],
     "scene": "everyday/s09",
     "weak": ""
+   },
+   {
+    "shots": [
+     62,
+     63
+    ],
+    "scene": "second-look/s177",
+    "weak": "label pale for .15 s"
    },
    {
     "shots": [
@@ -1467,6 +1643,22 @@
     ],
     "scene": "second-look/s43",
     "weak": "background plain"
+   },
+   {
+    "shots": [
+     68,
+     68
+    ],
+    "scene": "second-look/s178",
+    "weak": "fog plain"
+   },
+   {
+    "shots": [
+     69,
+     69
+    ],
+    "scene": "second-look/s179",
+    "weak": "land has little detail"
    },
    {
     "shots": [
@@ -1491,6 +1683,14 @@
     ],
     "scene": "second-look/s46",
     "weak": "fewer strips"
+   },
+   {
+    "shots": [
+     75,
+     75
+    ],
+    "scene": "second-look/s180",
+    "weak": ""
    },
    {
     "shots": [

@@ -1554,7 +1554,7 @@
    "swap": "the giant"
   },
   {
-   "id": "it-was-on-a-screen",
+   "id": "only-on-a-laptop",
    "job": [
     "joke",
     "turn"
@@ -3824,7 +3824,7 @@
     "wonder"
    ],
    "world": [
-    "net-red",
+    "dread",
     "flesh"
    ],
    "sec": [
@@ -3942,7 +3942,7 @@
     "turn"
    ],
    "world": [
-    "night-gate"
+    "dread"
    ],
    "sec": [
     9,
@@ -3981,7 +3981,6 @@
     "turn"
    ],
    "world": [
-    "net-red",
     "dread"
    ],
    "sec": [
@@ -4001,7 +4000,7 @@
     "loss"
    ],
    "world": [
-    "night-gate"
+    "dread"
    ],
    "sec": [
     2,
@@ -8188,6 +8187,347 @@
    "shows": "out of the screen to the one who sits before it, then the screen goes off",
    "beats": "measured times lie in the drawing itself; shift events with cues",
    "swap": "end of a story in a machine"
+  },
+  {
+   "id": "look-lightcreep",
+   "job": [
+    "hook",
+    "wonder"
+   ],
+   "world": [
+    "space"
+   ],
+   "sec": [
+    6.9,
+    12.9
+   ],
+   "scene": "second-look/s169",
+   "seen": "r7 13.0-381.0",
+   "shows": "light creeps over a ringed planet while the camera comes nearer",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "planet, moon, any round thing seen for the first time"
+  },
+  {
+   "id": "look-windwatch",
+   "job": [
+    "mechanism",
+    "places"
+   ],
+   "world": [
+    "storm-violet"
+   ],
+   "sec": [
+    1.0,
+    1.8
+   ],
+   "scene": "second-look/s170",
+   "seen": "r7 123.37-124.7",
+   "shows": "helper holds a wind wheel into a storm, the screen says that it listens",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "sensor, detector, someone who measures"
+  },
+  {
+   "id": "look-starthrough",
+   "job": [
+    "places",
+    "bridge"
+   ],
+   "world": [
+    "storm-violet"
+   ],
+   "sec": [
+    4.1,
+    7.7
+   ],
+   "scene": "second-look/s171",
+   "seen": "r7 161.6-167.6",
+   "shows": "a small light falls through layers of cloud, hidden and seen again",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "probe, stone, seed, message"
+  },
+  {
+   "id": "look-isitover",
+   "job": [
+    "question",
+    "joke"
+   ],
+   "world": [
+    "night"
+   ],
+   "sec": [
+    2.1,
+    3.9
+   ],
+   "scene": "second-look/s172",
+   "seen": "r7 176.0-179.1",
+   "shows": "out of the front window at night, the passenger asks whether it is over",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "ride, crisis, waiting"
+  },
+  {
+   "id": "look-foxnoise",
+   "job": [
+    "cause",
+    "person"
+   ],
+   "world": [
+    "storm-violet"
+   ],
+   "sec": [
+    1.0,
+    2.0
+   ],
+   "scene": "second-look/s173",
+   "seen": "r7 223.33-224.9",
+   "shows": "noise bites into the ears of one with closed eyes",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "noise, headache, alarm"
+  },
+  {
+   "id": "look-hotbubble",
+   "job": [
+    "places"
+   ],
+   "world": [
+    "storm-violet"
+   ],
+   "sec": [
+    1.6,
+    3.0
+   ],
+   "scene": "second-look/s174",
+   "seen": "r7 260.8-263.1",
+   "shows": "two in a glowing drop shoot down",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "heat shield, fall, haste"
+  },
+  {
+   "id": "look-icebreak",
+   "job": [
+    "places",
+    "turn"
+   ],
+   "world": [
+    "deep"
+   ],
+   "sec": [
+    0.6,
+    1.1
+   ],
+   "scene": "second-look/s175",
+   "seen": "r7 429.1-429.9",
+   "shows": "somebody breaks through a bright ceiling into the deep",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "dive, first step into something"
+  },
+  {
+   "id": "look-sockwash",
+   "job": [
+    "joke",
+    "places"
+   ],
+   "world": [
+    "plasma"
+   ],
+   "sec": [
+    1.5,
+    2.7
+   ],
+   "scene": "second-look/s176",
+   "seen": "r7 436.57-438.7",
+   "shows": "two pulled round in a whirl",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "washing drum, whirlpool, trouble together"
+  },
+  {
+   "id": "look-tunnelend",
+   "job": [
+    "turn",
+    "discovery"
+   ],
+   "world": [
+    "egg-yellow"
+   ],
+   "sec": [
+    2.0,
+    3.7
+   ],
+   "scene": "second-look/s177",
+   "seen": "r7 441.8-444.7",
+   "shows": "face from the side at the window, violet speed turns to yellow day",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "end of a tunnel, arrival, first sight"
+  },
+  {
+   "id": "look-handtalk",
+   "job": [
+    "person",
+    "joke"
+   ],
+   "world": [
+    "egg-yellow"
+   ],
+   "sec": [
+    3.1,
+    5.9
+   ],
+   "scene": "second-look/s178",
+   "seen": "r7 458.5-463.0",
+   "shows": "two talk with their hands, one points back, one opens the hand",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "two who disagree about the way"
+  },
+  {
+   "id": "look-goldsea",
+   "job": [
+    "places",
+    "wonder"
+   ],
+   "world": [
+    "egg-yellow"
+   ],
+   "sec": [
+    4.2,
+    7.8
+   ],
+   "scene": "second-look/s179",
+   "seen": "r7 463.0-469.0",
+   "shows": "two tiny ones glide over a golden sea, hidden by a bank for a moment",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "desert, clouds, sea at sunset"
+  },
+  {
+   "id": "look-giantword",
+   "job": [
+    "question",
+    "door"
+   ],
+   "world": [
+    "white-ice"
+   ],
+   "sec": [
+    1.3,
+    2.5
+   ],
+   "scene": "second-look/s180",
+   "seen": "r7 487.13-489.1",
+   "shows": "two giant words over torn paper, a bar shoots out beside the first",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "any word that names the next part"
+  },
+  {
+   "id": "look-lockfright",
+   "job": [
+    "spread",
+    "loss"
+   ],
+   "world": [
+    "dread"
+   ],
+   "sec": [
+    3.8,
+    7.0
+   ],
+   "scene": "second-look/s181",
+   "seen": "r6 846.3-851.7",
+   "shows": "somebody friendly gets a name plate and a fright, a chain of cards grows out",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "firm, bank, one whose data is taken"
+  },
+  {
+   "id": "look-cheekful",
+   "job": [
+    "joke",
+    "cause"
+   ],
+   "world": [
+    "night"
+   ],
+   "sec": [
+    2.6,
+    4.8
+   ],
+   "scene": "second-look/s182",
+   "seen": "r6 917.37-921.1",
+   "shows": "somebody friendly swallows a whole clump of little things",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "bad file, sugar, rumour, plastic"
+  },
+  {
+   "id": "look-quotealone",
+   "job": [
+    "person",
+    "doubt"
+   ],
+   "world": [
+    "night"
+   ],
+   "sec": [
+    2.9,
+    5.3
+   ],
+   "scene": "second-look/s183",
+   "seen": "r6 1108.83-1112.9",
+   "shows": "one without a face holds a paper, the sentence writes itself beside",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "quotation with its real source"
+  },
+  {
+   "id": "look-boltclimb",
+   "job": [
+    "spread",
+    "number"
+   ],
+   "world": [
+    "dread"
+   ],
+   "sec": [
+    2.2,
+    4.0
+   ],
+   "scene": "second-look/s184",
+   "seen": "r6 1189.93-1192.9",
+   "shows": "camera follows a bolt from the crowd up to the thing all depends on, two watch behind it",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "fear, news, power"
+  },
+  {
+   "id": "look-honeycheers",
+   "job": [
+    "victory",
+    "joke"
+   ],
+   "world": [
+    "ember"
+   ],
+   "sec": [
+    2.0,
+    3.8
+   ],
+   "scene": "second-look/s185",
+   "seen": "r6 1229.4-1232.3",
+   "shows": "two shadows at night drink to it",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "those who gain from it, two plotters"
+  },
+  {
+   "id": "look-stoneeye",
+   "job": [
+    "end",
+    "hook"
+   ],
+   "world": [
+    "plasma"
+   ],
+   "sec": [
+    3.9,
+    7.3
+   ],
+   "scene": "second-look/s186",
+   "seen": "r6 1236.37-1242.0",
+   "shows": "an eye in broken stone, dark, then it opens as a slit",
+   "beats": "measured times lie in the drawing itself; shift events with cues",
+   "swap": "it is not over, something wakes"
   }
  ]
 }

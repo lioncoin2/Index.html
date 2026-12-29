@@ -184,6 +184,7 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - Red turns into green without a cut: one long ladder of 16 colours, and the window slides .35 of it in 10 s. `second-look 54`
 - The edge of a world without a line: a mask blurred 15 px and a rim in the colour of the air, blurred 36 px. `second-look 56`
 - A flight through leaves is one camera value and planes at depths 1.6 to 9. The dark near planes are gone at 60 % of the time; the hero grows about four times. `second-look 58`
+- Movement of a drawing is measured with one fixed id. Every id has its own seed, so two pictures of the same second differ by up to 7.7 and a calm drawing looks restless. `second-look 63`
 - A silhouette below a line is the cheapest strong picture: the same person twice, cut at the line, once in colours, once flat. `short 3`
 - Punish and pay are the same picture twice: same mazes, same judge, other colour. Only then the viewer sees that the way, not the work, is paid. `shortcut 1`
 - Edges of a picture carry a second colour (blue round the green floor light). One glow alone made the scene grey and empty. `shortcut 8`
@@ -382,6 +383,10 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - Title before a face: the face goes from sharp to 11 px blur in .6 s while the first word rises; the second comes .85 s later and lifts the first by 62 px; then only 4 % growth. A slanted white line crosses in .95 s. `second-look 57`
 - A screen goes off: squeezed to a line in .1 s, line for .3 s, point for .6 s, then .6 s of dark with one blink. Face and room lose their colour within .12 s. `second-look 60`
 - To show how many: the camera falls to .27 in 3.8 s and slides while the villain grows from .6 to 1; the gap between the two tells the number. `second-look 61`
+- A turn from violet to yellow goes grey halfway. The middle 65 % is pulled towards orange; skin and the white of the eyes turn within the same .62 s. `second-look 64`
+- A clump that is swallowed first stretches to 2.15 times its length in .36 s; then the pieces go in over .9 s, the thin end last. `second-look 65`
+- A light that falls through clouds is drawn three times between the layers, so that the banks hide it. Hidden for more than 1 s it counts as gone. `second-look 66`
+- The false end: the scene goes dark in .24 s, the eye .3 s later; after 1.2 s of black it opens as a slit in .22 s. `second-look 67`
 - The turn from good to bad needs no new place: the same picture under a dark sheet (.86) in .55 s, and nobody misses the change. `short 2`
 - Points on a thread must run 150 px a second; at 50 the net looked asleep (a third of the movement). `short 5`
 - Failure needs time (10 s of lines that turn back), cheating needs one (dot, bow, flag white). The difference in length is the message. `shortcut 2`

@@ -67,6 +67,10 @@
 [
 "r6",
 10
+],
+[
+"r6",
+223
 ]
 ],
 "uses": [
@@ -85,6 +89,10 @@
 [
 "r6",
 11
+],
+[
+"r6",
+224
 ]
 ],
 "uses": [
@@ -366,6 +374,10 @@
 [
 "r6",
 118
+],
+[
+"r6",
+167
 ]
 ],
 "uses": [
@@ -1193,6 +1205,10 @@
 [
 "r6",
 141
+],
+[
+"r6",
+152
 ]
 ],
 "uses": [
@@ -1214,6 +1230,10 @@
 [
 "r6",
 93
+],
+[
+"r6",
+152
 ]
 ],
 "uses": [
@@ -2243,7 +2263,15 @@
 ],
 [
 "r6",
+223
+],
+[
+"r6",
 11
+],
+[
+"r6",
+224
 ]
 ]
 },
@@ -2272,6 +2300,10 @@
 [
 "r6",
 11
+],
+[
+"r6",
+224
 ]
 ]
 },
@@ -2717,6 +2749,10 @@
 ],
 [
 "r6",
+152
+],
+[
+"r6",
 131
 ]
 ]
@@ -3050,6 +3086,10 @@
 [
 "r6",
 141
+],
+[
+"r6",
+152
 ],
 [
 "r6",
@@ -4758,6 +4798,10 @@
 [
 "r6",
 11
+],
+[
+"r6",
+224
 ]
 ]
 },
@@ -13563,7 +13607,7 @@
 "from": []
 },
 "Folk": {
-"file": "night7",
+"file": "night7.tsx",
 "what": "small researcher 175 high, eight builds, may raise a hand, same form gives the hard shadow",
 "words": "person people small vote crowd researcher",
 "mark": "new",
@@ -13952,87 +13996,163 @@
 ]
 },
 "ToyBike": {
-"file": "bright1",
+"file": "bright1.tsx",
 "what": "bicycle with basket and bell, stands or rolls",
 "words": "bike bicycle ride wheel",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,x,y,k=1,roll=0,stand=1,bell=0"
+"props": "id,x,y,k=1,roll=0,stand=1,bell=0",
+"from": [
+[
+"r5",
+20
+]
+]
 },
 "ToyGuitar": {
-"file": "bright1",
+"file": "bright1.tsx",
 "what": "guitar, hums",
 "words": "guitar music",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,hum=0"
+"props": "id,hum=0",
+"from": [
+[
+"r5",
+20
+]
+]
 },
 "SeatStool": {
-"file": "bright1",
+"file": "bright1.tsx",
 "what": "stool with cushion and apron: an empty seat of a person",
 "words": "stool chair seat empty",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,x,y,k=1,turn=24,lit=1,apron=0,sway=0,glow"
+"props": "id,x,y,k=1,turn=24,lit=1,apron=0,sway=0,glow",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
 },
 "Slips": {
-"file": "bright1",
+"file": "bright1.tsx",
 "what": "pair of slippers",
 "words": "slippers shoes",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,x,y,k=1,lit=1,hop=[0,0]"
+"props": "id,x,y,k=1,lit=1,hop=[0,0]",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
 },
 "SproutBed": {
-"file": "bright1",
+"file": "bright1.tsx",
 "what": "heap of earth with spade and growing sprout",
 "words": "plant sprout garden spade grow",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,t=0,sprout=0,leaf=0,sway=0,quiver=0"
+"props": "id,t=0,sprout=0,leaf=0,sway=0,quiver=0",
+"from": [
+[
+"r5",
+20
+]
+]
 },
 "ToyKnight": {
-"file": "bright1",
+"file": "bright1.tsx",
 "what": "chess knight",
 "words": "chess horse game",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id"
+"props": "id",
+"from": [
+[
+"r5",
+20
+]
+]
 },
 "ToyBall": {
-"file": "bright1",
+"file": "bright1.tsx",
 "what": "football",
 "words": "ball football play",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,r=38,a=0"
+"props": "id,r=38,a=0",
+"from": [
+[
+"r5",
+20
+]
+]
 },
 "ToyArm": {
-"file": "bright1",
+"file": "bright1.tsx",
 "what": "robot arm, two joints, claw goes to a point and holds a thing",
 "words": "robot arm machine claw factory",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,t=0,x,y,tx,ty,ta=90,k=1,s=1,l=[190,170],c=VIO,j=COR,d='#241070',to=[-.5,-.85],glow,grip=.3,foot=1,lamp=1,held,shine=1"
+"props": "id,t=0,x,y,tx,ty,ta=90,k=1,s=1,l=[190,170],c=VIO,j=COR,d='#241070',to=[-.5,-.85],glow,grip=.3,foot=1,lamp=1,held,shine=1",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
 },
 "ToyBrush": {
-"file": "bright1",
+"file": "bright1.tsx",
 "what": "paint brush",
 "words": "brush paint",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "load='#ffcc28'"
+"props": "load='#ffcc28'",
+"from": [
+[
+"r5",
+20
+]
+]
 },
 "ToolWall": {
-"file": "bright1",
+"file": "bright1.tsx",
 "what": "wall of tools, shelves, lamps, window in tones of the ground",
 "words": "workshop tools shelf background",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "t,id,open=0,warm=0,dk=0"
+"props": "t,id,open=0,warm=0,dk=0",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
 },
 "ToyBrick": {
-"file": "bright1",
+"file": "bright1.tsx",
 "what": "brick",
 "words": "brick build",
 "mark": "new",
@@ -14040,231 +14160,503 @@
 "props": "c=INK.orange"
 },
 "WorkHall": {
-"file": "bright1",
+"file": "bright1.tsx",
 "what": "hall of a workshop",
 "words": "workshop factory room",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "t,id,every=-9,dk=0"
+"props": "t,id,every=-9,dk=0",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
 },
 "RollDrum": {
-"file": "bright2",
+"file": "bright2.tsx",
 "what": "counter drum with rolling digits",
 "words": "number year counter digits date",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,x,y,w,r,p,v=0,rim,first,last,lit=1"
+"props": "id,x,y,w,r,p,v=0,rim,first,last,lit=1",
+"from": [
+[
+"r5",
+55
+]
+]
 },
 "EyeDial": {
-"file": "bright2",
+"file": "bright2.tsx",
 "what": "one eye in a dial that looks and doubts",
 "words": "eye look machine face",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,x,y,r=80,look=[0,0],lid=.2,low=0,brow=0,lean=0,big=1"
+"props": "id,x,y,r=80,look=[0,0],lid=.2,low=0,brow=0,lean=0,big=1",
+"from": [
+[
+"r5",
+55
+]
+]
 },
 "PaperHeap": {
-"file": "bright2",
+"file": "bright2.tsx",
 "what": "heap of papers in quiet tones",
 "words": "paper heap ground",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,x,y,w,h,n=16,c"
+"props": "id,x,y,w,h,n=16,c",
+"from": [
+[
+"r5",
+55
+]
+]
 },
 "ToyCog": {
-"file": "bright2",
+"file": "bright2.tsx",
 "what": "soft gear",
 "words": "gear cog machine",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,x,y,r=100,n=10,a=0,c=['#4c34c4','#2c1c94'],hole='#241c84',web=5"
+"props": "id,x,y,r=100,n=10,a=0,c=['#4c34c4','#2c1c94'],hole='#241c84',web=5",
+"from": [
+[
+"r5",
+55
+]
+]
 },
 "ToyCoin": {
-"file": "bright2",
+"file": "bright2.tsx",
 "what": "thick coin that turns, sun and moon side",
 "words": "coin money chance luck toss",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,x,y,r=100,a=0,tilt=0,h=.17,cy='#2ce4ff',pk='#ff4cc0',o=1"
+"props": "id,x,y,r=100,a=0,tilt=0,h=.17,cy='#2ce4ff',pk='#ff4cc0',o=1",
+"from": [
+[
+"r5",
+55
+],
+[
+"r5",
+42
+]
+]
 },
 "GlossBalls": {
-"file": "bright4",
+"file": "bright4.tsx",
 "what": "cluster of glossy balls (protein, molecule)",
 "words": "protein molecule atom cluster balls",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,L,P=PINK,sh=['#ffffff',.72]"
+"props": "id,L,P=PINK,sh=['#ffffff',.72]",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
 },
 "ToyPill": {
-"file": "bright4",
+"file": "bright4.tsx",
 "what": "capsule",
 "words": "medicine pill drug capsule",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,a=0,k=1"
+"props": "id,a=0,k=1",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
 },
 "Vessel": {
-"file": "bright4",
+"file": "bright4.tsx",
 "what": "blood vessel with cells running",
 "words": "blood vessel vein body",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "P,t,c=['#5414a8','#c030cc'],s=0,v=.05,n=30,o=.34"
+"props": "P,t,c=['#5414a8','#c030cc'],s=0,v=.05,n=30,o=.34",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
 },
 "Villi": {
-"file": "bright4",
+"file": "bright4.tsx",
 "what": "fringe of bowel wall",
 "words": "bowel tissue wall body",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,t,y,h=90,w=62,c,f=1,x0=-60,x1=1340,sw=1"
+"props": "id,t,y,h=90,w=62,c,f=1,x0=-60,x1=1340,sw=1",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
 },
 "CellPal": {
-"file": "bright4",
+"file": "bright4.tsx",
 "what": "small cell with a face",
 "words": "cell bacteria small friend",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,t,x,y,k=1,look=[0,0],w=0,c=['#8cfce0','#2cccc0','#1468c0']"
+"props": "id,t,x,y,k=1,look=[0,0],w=0,c=['#8cfce0','#2cccc0','#1468c0']",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
 },
 "ScanLamp": {
-"file": "bright4",
+"file": "bright4.tsx",
 "what": "lamp of the AI that lights a thing",
 "words": "scan lamp light AI",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,on,t"
+"props": "id,on,t",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
 },
 "SeekerMan": {
-"file": "bright4",
+"file": "bright4.tsx",
 "what": "old researcher with torch, colour by feeling",
 "words": "researcher scientist man old torch",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,t,q,P,awe=0,k1=0,k2=0,T1=0,on=0,sr=0,wd=[0,0]"
+"props": "id,t,q,P,awe=0,k1=0,k2=0,T1=0,on=0,sr=0,wd=[0,0]",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
 },
 "Snail": {
-"file": "bright4",
+"file": "bright4.tsx",
 "what": "snail (waiting)",
 "words": "snail slow wait",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,t,x,y"
+"props": "id,t,x,y",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
 },
 "ToyGirl": {
-"file": "bright4",
+"file": "bright4.tsx",
 "what": "child, orange hair with tuft",
 "words": "girl child kid",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,t,x=0,u=0"
+"props": "id,t,x=0,u=0",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
 },
 "DocFace": {
-"file": "bright5",
+"file": "bright5.tsx",
 "what": "large face of a bearded doctor, FaceBig, colour by feeling",
 "words": "doctor face man beard",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,sk,hr,far,wow=0,sad=0,shock=0,shut=0,look=[0,0],turn=0,nod=0,tilt=0,lag=0,sq=1,brow=0"
+"props": "id,sk,hr,far,wow=0,sad=0,shock=0,shut=0,look=[0,0],turn=0,nod=0,tilt=0,lag=0,sq=1,brow=0",
+"from": [
+[
+"r1",
+20
+],
+[
+"r9",
+3
+]
+]
 },
 "LampEye": {
-"file": "bright5",
+"file": "bright5.tsx",
 "what": "small eye helper on a screen, awake or asleep",
 "words": "AI helper eye camera",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,on,lid,look"
+"props": "id,on,lid,look",
+"from": [
+[
+"r1",
+20
+],
+[
+"r9",
+3
+]
+]
 },
 "AtticJunk": {
-"file": "bright6",
+"file": "bright6.tsx",
 "what": "boxes, trophies, toys in the dark",
 "words": "attic junk box background",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "k,x,y,s=1,a=0,c"
+"props": "k,x,y,s=1,a=0,c",
+"from": [
+[
+"r5",
+22
+]
+]
 },
 "Ivy": {
-"file": "bright6",
+"file": "bright6.tsx",
 "what": "ivy that grows along a line",
 "words": "ivy plant leaves time",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,t,P,n=12,s=1,grown=1,seed='',w=5,mass=0,dim,clump"
+"props": "id,t,P,n=12,s=1,grown=1,seed='',w=5,mass=0,dim,clump",
+"from": [
+[
+"r5",
+22
+]
+]
 },
 "WallPhoto": {
-"file": "bright6",
+"file": "bright6.tsx",
 "what": "framed photo of a child on a bicycle",
 "words": "photo frame memory",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,t"
+"props": "id,t",
+"from": [
+[
+"r5",
+22
+]
+]
 },
 "ClockMan": {
-"file": "bright6",
+"file": "bright6.tsx",
 "what": "alarm clock with face, arms, legs, acts",
 "words": "clock time alarm work hours",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,t,x,y,r,h,m,ring=0,F,q,held,sweat=0"
+"props": "id,t,x,y,r,h,m,ring=0,F,q,held,sweat=0",
+"from": [
+[
+"r5",
+45
+],
+[
+"r5",
+44
+]
+]
 },
 "ToyCup": {
-"file": "bright6",
+"file": "bright6.tsx",
 "what": "cup, steams",
 "words": "cup coffee tea",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,x,y,k=1,r=0,c,steam,t=0"
+"props": "id,x,y,k=1,r=0,c,steam,t=0",
+"from": [
+[
+"r5",
+45
+],
+[
+"r5",
+44
+]
+]
 },
 "FlyPaper": {
-"file": "bright6",
+"file": "bright6.tsx",
 "what": "sheet of paper with lines",
 "words": "paper sheet work",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "x,y,k=1,r=0,f=.62,g,e,ink,n=4"
+"props": "x,y,k=1,r=0,f=.62,g,e,ink,n=4",
+"from": [
+[
+"r5",
+45
+],
+[
+"r5",
+44
+]
+]
 },
 "DeskScreen": {
-"file": "bright6",
+"file": "bright6.tsx",
 "what": "screen with chart or chat",
 "words": "screen computer monitor chart",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,t,x,y,w,h,r=0,c,kind=0"
+"props": "id,t,x,y,w,h,r=0,c,kind=0",
+"from": [
+[
+"r5",
+45
+],
+[
+"r5",
+44
+]
+]
 },
 "WheelRoll": {
-"file": "bright6",
+"file": "bright6.tsx",
 "what": "wheel that comes off and rolls away",
 "words": "wheel roll break",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "t,x,y,a,go"
+"props": "t,x,y,a,go",
+"from": [
+[
+"r5",
+22
+]
+]
 },
 "FaceMedal": {
-"file": "bright7",
+"file": "bright7.tsx",
 "what": "portrait medallion",
 "words": "portrait people wall",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "i,see,wide,c"
+"props": "i,see,wide,c",
+"from": [
+[
+"r6",
+11
+]
+]
 },
 "NightPlant": {
-"file": "bright7",
+"file": "bright7.tsx",
 "what": "flowers that wake in light",
 "words": "flower plant grass light",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "k,w,b=0,c"
+"props": "k,w,b=0,c",
+"from": [
+[
+"r7",
+4
+]
+]
 },
 "ToyBird": {
-"file": "bright7",
+"file": "bright7.tsx",
 "what": "flying bird",
 "words": "bird fly",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "x,y,k,ph,c,a=0,t"
+"props": "x,y,k,ph,c,a=0,t",
+"from": [
+[
+"r7",
+4
+]
+]
 },
 "h_stool": {
-"file": "bright1",
+"file": "bright1.tsx",
 "what": "robot arms cook and build in a hall, then light on an empty stool",
 "words": "robot machine work empty stool workshop",
 "mark": "new",
@@ -14297,7 +14689,7 @@
 ]
 },
 "h_left": {
-"file": "bright1",
+"file": "bright1.tsx",
 "what": "things people do for love gather round the empty stool",
 "words": "bicycle guitar hobby free time meaning",
 "mark": "new",
@@ -14328,7 +14720,7 @@
 ]
 },
 "h_year": {
-"file": "bright2",
+"file": "bright2.tsx",
 "what": "machine with an eye swallows guesses and rolls out a year",
 "words": "year forecast date guess machine number",
 "mark": "new",
@@ -14358,7 +14750,7 @@
 ]
 },
 "h_coin": {
-"file": "bright2",
+"file": "bright2.tsx",
 "what": "thick coin tossed over a village",
 "words": "coin chance luck 50 percent night village",
 "mark": "new",
@@ -14381,7 +14773,7 @@
 ]
 },
 "h_lock": {
-"file": "bright4",
+"file": "bright4.tsx",
 "what": "from a child into the body: a protein whose shape nobody knows, found by the AI, pill fits",
 "words": "protein molecule medicine drug research body",
 "mark": "new",
@@ -14420,7 +14812,7 @@
 ]
 },
 "h_exam": {
-"file": "bright5",
+"file": "bright5.tsx",
 "what": "doctor and AI helper at a bowel examination; helper off, he misses the growth",
 "words": "doctor hospital examination screen camera bowel skill loss",
 "mark": "new",
@@ -14454,7 +14846,7 @@
 ]
 },
 "h_rust": {
-"file": "bright6",
+"file": "bright6.tsx",
 "what": "attic: her bicycle rusts and falls apart, string snaps",
 "words": "rust forget skill lost attic time bicycle",
 "mark": "new",
@@ -14485,7 +14877,7 @@
 ]
 },
 "h_week": {
-"file": "bright6",
+"file": "bright6.tsx",
 "what": "clock promises a 15 hour week, then drowns in paper at night",
 "words": "work hours week clock office promise 1930",
 "mark": "new",
@@ -14520,7 +14912,7 @@
 ]
 },
 "h_doors": {
-"file": "bright7",
+"file": "bright7.tsx",
 "what": "ring of ten doors, one black one breaks open onto an empty street",
 "words": "risk danger chance one in ten doors extinction",
 "mark": "new",
@@ -14545,7 +14937,7 @@
 ]
 },
 "h_turn": {
-"file": "bright7",
+"file": "bright7.tsx",
 "what": "two of three gates open to morning, one stays shut",
 "words": "hope future good gate door morning majority",
 "mark": "new",
@@ -14571,63 +14963,133 @@
 ]
 },
 "DocMitt": {
-"file": "bright5",
+"file": "bright5.tsx",
 "what": "large hand of the doctor",
 "words": "hand palm large",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,x,y,a,k=1,f=1,p,c,l=[-.7,-.7],glow,nail=0"
+"props": "id,x,y,a,k=1,f=1,p,c,l=[-.7,-.7],glow,nail=0",
+"from": [
+[
+"r1",
+20
+],
+[
+"r9",
+3
+]
+]
 },
 "HolidayChair": {
-"file": "bright6",
+"file": "bright6.tsx",
 "what": "deck chair that opens",
 "words": "deck chair holiday rest",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "p,x,z,e,cl0,w"
+"props": "p,x,z,e,cl0,w",
+"from": [
+[
+"r5",
+45
+],
+[
+"r5",
+44
+]
+]
 },
 "ToyDuck": {
-"file": "bright3",
+"file": "bright3.tsx",
 "what": "toy duck, awake or asleep",
 "words": "duck toy child bird",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,asleep"
+"props": "id,asleep",
+"from": [
+[
+"r10",
+2
+],
+[
+"r3",
+16
+],
+[
+"r3",
+8
+]
+]
 },
 "BabyAsleep": {
-"file": "bright3",
+"file": "bright3.tsx",
 "what": "head of a sleeping baby, bliss colours",
 "words": "baby sleep child face",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,b=0"
+"props": "id,b=0",
+"from": [
+[
+"r10",
+2
+]
+]
 },
 "Molecule": {
-"file": "bright3",
+"file": "bright3.tsx",
 "what": "small molecule",
 "words": "molecule atom chemistry",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "v,c,hi=.75"
+"props": "v,c,hi=.75",
+"from": [
+[
+"r3",
+16
+],
+[
+"r3",
+8
+]
+]
 },
 "LabGlass": {
-"file": "bright3",
+"file": "bright3.tsx",
 "what": "lab glass with coloured bubbling liquid",
 "words": "flask test tube lab chemistry medicine",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,kind='round',r=70,h=170,lv=.6,t=0,c,on=.5,bub=[],children"
+"props": "id,kind='round',r=70,h=170,lv=.6,t=0,c,on=.5,bub=[],children",
+"from": [
+[
+"r3",
+16
+],
+[
+"r3",
+8
+]
+]
 },
 "LabBot": {
-"file": "bright3",
+"file": "bright3.tsx",
 "what": "flying lab robot with lamp eye and two claws",
 "words": "robot lab AI drone",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,on=1,grab=0,t=0,shut=0"
+"props": "id,on=1,grab=0,t=0,shut=0",
+"from": [
+[
+"r3",
+16
+],
+[
+"r3",
+8
+]
+]
 },
 "h_crib": {
-"file": "bright3",
+"file": "bright3.tsx",
 "what": "sleeping baby in a cradle; a line of light counts age 8, 30, 67 up to 90",
 "words": "baby child sleep birth age years life night",
 "mark": "new",
@@ -14657,7 +15119,7 @@
 ]
 },
 "h_hunt": {
-"file": "bright3",
+"file": "bright3.tsx",
 "what": "above a child learns to walk, below AI robots test liquids until one pill is right",
 "words": "medicine drug search lab AI robot child walk",
 "mark": "new",
@@ -14691,15 +15153,25 @@
 ]
 },
 "OldHead8": {
-"file": "bright8",
+"file": "bright8.tsx",
 "what": "large head of an old woman, bliss colours, FaceBig",
 "words": "old woman grandmother face joy",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,t,A,sk=JOY,hr=['#ffffff','#ffe0ec','#c490f4']"
+"props": "id,t,A,sk=JOY,hr=['#ffffff','#ffe0ec','#c490f4']",
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+]
+]
 },
 "Gran": {
-"file": "bright8",
+"file": "bright8.tsx",
 "what": "small old woman, bun and pink glasses",
 "words": "old woman grandmother",
 "mark": "new",
@@ -14707,47 +15179,105 @@
 "props": "id,t=0,k=1,look=[.5,0],lid=.1,blink=0,brow=[0,0],sm=.6,op=0,glow,l=[.5,-.8],bun=0,hc=WH,skin=INK.peach"
 },
 "SleeveOne": {
-"file": "bright8",
+"file": "bright8.tsx",
 "what": "sleeve and arm as one tube",
 "words": "arm sleeve",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,a,e,b,w,c,l=[-.4,-.9],g=16,s=.7"
+"props": "id,a,e,b,w,c,l=[-.4,-.9],g=16,s=.7",
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+]
+]
 },
 "BrushFist": {
-"file": "bright8",
+"file": "bright8.tsx",
 "what": "fist that holds a brush",
 "words": "hand fist brush paint",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,x,y,h,size,f=1,part,c=JOY"
+"props": "id,x,y,h,size,f=1,part,c=JOY",
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+]
+]
 },
 "BotArm": {
-"file": "bright8",
+"file": "bright8.tsx",
 "what": "robot arm of tubes through points",
 "words": "robot arm machine",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,P,w=26,l=[-.6,-.8],c=INK.violet"
+"props": "id,P,w=26,l=[-.6,-.8],c=INK.violet",
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+],
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+]
 },
 "PaintCat": {
-"file": "bright8",
+"file": "bright8.tsx",
 "what": "cat that watches, turns the head",
 "words": "cat pet animal",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,t,x,y,k=1,turn=0,lid=0,up=0,glow='#ffb43c',l=[-.9,-.35],c=INK.violet"
+"props": "id,t,x,y,k=1,turn=0,lid=0,up=0,glow='#ffb43c',l=[-.9,-.35],c=INK.violet",
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+]
+]
 },
 "Plant8": {
-"file": "bright8",
+"file": "bright8.tsx",
 "what": "plants in three kinds",
 "words": "plant tree garden",
 "mark": "new",
 "fault": "not yet judged by a blind eye",
-"props": "id,x,y,r,k=0,c:c0,fl='#ff6cbc',sway=0"
+"props": "id,x,y,r,k=0,c:c0,fl='#ff6cbc',sway=0",
+"from": [
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+]
 },
 "Tower8": {
-"file": "bright8",
+"file": "bright8.tsx",
 "what": "round toy tower with windows",
 "words": "building house city tower",
 "mark": "new",
@@ -14755,7 +15285,7 @@
 "props": "id,x,y,w,h,f=0,c,g,wi,wd,on=.2,t=0,far=0"
 },
 "h_town": {
-"file": "bright8",
+"file": "bright8.tsx",
 "what": "robots cook, build and heal in a bright town, old woman waves from the balcony",
 "words": "city town future robots cook build heal balcony old",
 "mark": "new",
@@ -14790,7 +15320,7 @@
 ]
 },
 "h_paint": {
-"file": "bright8",
+"file": "bright8.tsx",
 "what": "at dawn an old woman paints badly and happily, the cat judges",
 "words": "paint art joy hobby old woman morning window cat",
 "mark": "new",
@@ -14825,7 +15355,7 @@
 ]
 },
 "ScrewStool": {
-"file": "night1",
+"file": "night1.tsx",
 "what": "three-legged-looking screw stool, worn cushion, in space, lit half and dark half",
 "words": "stool chair seat empty",
 "mark": "new",
@@ -14833,7 +15363,7 @@
 "props": "id,p,K,turn=0,apron=0,sway=0,up=0,high=0,far:back,near:front"
 },
 "BigArm": {
-"file": "night1",
+"file": "night1.tsx",
 "what": "huge machine arm as dark mass, only its end in the light",
 "words": "robot arm machine factory",
 "mark": "new",
@@ -14841,7 +15371,7 @@
 "props": "id,b,w,ta,k=1,s=1,l=[330,300],grip=.4,K,eye=1,ec=1,held,look=0"
 },
 "FeltSlips": {
-"file": "night1",
+"file": "night1.tsx",
 "what": "felt slippers with a star on the floor",
 "words": "slippers shoes home",
 "mark": "new",
@@ -14849,7 +15379,7 @@
 "props": "id,p,K,x,z,a=-100,hop=[0,0]"
 },
 "TossCoin": {
-"file": "night2",
+"file": "night2.tsx",
 "what": "thick worn coin built in space, seen from below, sun and moon side, flat tones",
 "words": "coin toss chance money luck",
 "mark": "weak",
@@ -14857,7 +15387,7 @@
 "props": "id,x,y,r=170,a=0,tilt=0,tip=28,h=.2"
 },
 "Gazer": {
-"file": "night2",
+"file": "night2.tsx",
 "what": "somebody who looks up at a light, lit by it or dark, may hold a sign",
 "words": "person crowd look up audience people",
 "mark": "new",
@@ -14865,7 +15395,7 @@
 "props": "i,x,y,s,f=1,look=0,lit=1,joy=0,team=0,sign=0,sway=0,rot=0,plain=0,big=0,hair"
 },
 "Listener": {
-"file": "night2",
+"file": "night2.tsx",
 "what": "small face of a dark audience, rises toward the light",
 "words": "audience crowd hall people",
 "mark": "good",
@@ -14873,7 +15403,7 @@
 "props": "far,i,x,y,s,f,c,up=0,joy=0,sway=0"
 },
 "LabArm": {
-"file": "night3",
+"file": "night3.tsx",
 "what": "arm of capsules with three fat round fingers",
 "words": "robot arm claw",
 "mark": "new",
@@ -14931,7 +15461,7 @@
 ]
 },
 "OldClock": {
-"file": "night6",
+"file": "night6.tsx",
 "what": "dented iron alarm clock as a character: wheels, lever arms, face of dial and shutters",
 "words": "clock time alarm work hours tired",
 "mark": "new",
@@ -14939,7 +15469,7 @@
 "props": "id,at,to,q,la,up=1,h,m,t,ring=0,G,n15=0"
 },
 "DeckChair": {
-"file": "night6",
+"file": "night6.tsx",
 "what": "deck chair in the room that unfolds",
 "words": "chair holiday rest leisure",
 "mark": "new",
@@ -14947,7 +15477,7 @@
 "props": "id,p,x,z,e,cl0=['#fff0cc','#1c9c9c','#0c6470'],w=['#e8842c','#a43c1c','#5c1420']"
 },
 "WorkGlove": {
-"file": "night6",
+"file": "night6.tsx",
 "what": "worn work glove of a stiff arm",
 "words": "hand glove machine",
 "mark": "new",
@@ -14963,7 +15493,7 @@
 "props": "x,y,k,e,a=0,f=1,c"
 },
 "Shaggy": {
-"file": "night8",
+"file": "night8.tsx",
 "what": "shaggy dog of round lobes on the table, sad with a hurt paw, then glad, tongue and wagging tail",
 "words": "dog animal pet heal",
 "mark": "new",
@@ -14971,7 +15501,7 @@
 "props": "id,t,ok=0,paw,hurt=1"
 },
 "LoveBike": {
-"file": "night1",
+"file": "night1.tsx",
 "what": "bicycle from the side, 400 long, thick tubes, basket with flowers, bell",
 "words": "bicycle bike wheel hobby",
 "mark": "new",
@@ -14979,7 +15509,7 @@
 "props": "K,roll=0,bell=0"
 },
 "LoveGuitar": {
-"file": "night1",
+"file": "night1.tsx",
 "what": "round guitar on a small stand, 285 high",
 "words": "guitar music instrument hobby",
 "mark": "new",
@@ -14987,7 +15517,7 @@
 "props": "K,hum=0"
 },
 "LoveBall": {
-"file": "night1",
+"file": "night1.tsx",
 "what": "football, spun by a",
 "words": "ball football play sport",
 "mark": "new",
@@ -14995,7 +15525,7 @@
 "props": "K,id,a=0"
 },
 "LoveSprout": {
-"file": "night1",
+"file": "night1.tsx",
 "what": "heap of earth with a spade and a sprout that opens a leaf",
 "words": "plant garden sprout spade grow",
 "mark": "new",
@@ -15003,7 +15533,7 @@
 "props": "K,grow=0,leaf=0,sway=0,quiver=0"
 },
 "LoveKnight": {
-"file": "night1",
+"file": "night1.tsx",
 "what": "round chess knight, looks left, 128 high",
 "words": "chess knight horse game",
 "mark": "new",
@@ -15011,7 +15541,7 @@
 "props": "K"
 },
 "LoveBrush": {
-"file": "night1",
+"file": "night1.tsx",
 "what": "fat paint brush lying in paint",
 "words": "brush paint art",
 "mark": "new",
@@ -15019,7 +15549,7 @@
 "props": "K"
 },
 "LoveSlips": {
-"file": "night1",
+"file": "night1.tsx",
 "what": "pair of felt slippers, toes to us, they can hop",
 "words": "slippers shoes home",
 "mark": "new",
@@ -15027,7 +15557,7 @@
 "props": "K,hop=[0,0],out=0"
 },
 "LoveStool": {
-"file": "night1",
+"file": "night1.tsx",
 "what": "the round stool from above with the thick pink pillow, screws up and turns",
 "words": "stool chair seat pillow",
 "mark": "new",
@@ -15035,7 +15565,7 @@
 "props": "K,turn=0,up=0,puff=0,sway=0"
 },
 "LampArm": {
-"file": "night1",
+"file": "night1.tsx",
 "what": "machine arm of round pieces with an eye and a claw that holds a thing between its fingers",
 "words": "robot arm claw machine",
 "mark": "new",
@@ -15043,7 +15573,7 @@
 "props": "a,w,ta,s=1,l=[300,270],grip=.4,eye=1,look=0,part,KL,k=1"
 },
 "Better": {
-"file": "night2",
+"file": "night2.tsx",
 "what": "round listener who looks up at a point and holds a sign, lit or dark by L, four people",
 "words": "person listener crowd audience bet sign",
 "mark": "new",
@@ -15051,7 +15581,7 @@
 "props": "id,n,x,y,s=1,f=1,L=1,team=0,eye,t=0"
 },
 "RollDuck": {
-"file": "night3",
+"file": "night3.tsx",
 "what": "wooden duck on wheels, all balls, on a string",
 "words": "duck toy child wheels",
 "mark": "new",
@@ -15075,7 +15605,7 @@
 "props": "id"
 },
 "GoodSign": {
-"file": "night7",
+"file": "night7.tsx",
 "what": "nine small signs of a good future: house, sun, sprout, heart, tree, smile, star, balloon, flower",
 "words": "sign heart tree sun house star flower balloon",
 "mark": "new",
@@ -15083,7 +15613,7 @@
 "props": "i,t"
 },
 "Seer": {
-"file": "night7",
+"file": "night7.tsx",
 "what": "researcher half from behind, looks up to the right, raises a hand; three people or a flat silhouette",
 "words": "person researcher scientist back hand raise vote crowd",
 "mark": "new",
@@ -15091,7 +15621,7 @@
 "props": "who,up=0,o=0,t=0,flat='',nod=0,shut=0"
 },
 "Ruin": {
-"file": "night7",
+"file": "night7.tsx",
 "what": "empty ruined town of round masses under a red sky and a low sun",
 "words": "ruin town empty extinction end sky danger",
 "mark": "new",
@@ -15099,7 +15629,7 @@
 "props": "id,t,k"
 },
 "RoundArm": {
-"file": "night8",
+"file": "night8.tsx",
 "what": "machine arm of thick tubes with ball joints through given points",
 "words": "robot arm machine",
 "mark": "new",
@@ -15107,7 +15637,7 @@
 "props": "P,w=30,l=[.6,-.7],c=BOT,j=JNT"
 },
 "Hand8": {
-"file": "night8",
+"file": "night8.tsx",
 "what": "round machine hand, ball with an eye and three capsule fingers, front and back part",
 "words": "robot hand claw fingers hold",
 "mark": "new",
@@ -15115,7 +15645,7 @@
 "props": "x,y,a=0,k=1,open=0,part,c=BOT,eye='#ffd45c'"
 },
 "On": {
-"file": "night8",
+"file": "night8.tsx",
 "what": "one form in one colour with round pieces cut along its outline: the way to shade a form",
 "words": "shade form clip helper",
 "mark": "new",
@@ -15123,7 +15653,7 @@
 "props": "p,o,u,v,w,h,children"
 },
 "Bush9": {
-"file": "night8",
+"file": "night8.tsx",
 "what": "round bush of three lobes with a sunny lobe",
 "words": "bush tree plant garden",
 "mark": "new",
@@ -15131,7 +15661,7 @@
 "props": "x,y,r,c,s=0"
 },
 "Cake": {
-"file": "night8",
+"file": "night8.tsx",
 "what": "fat round pancake that turns over in the air",
 "words": "pancake food cook pan",
 "mark": "new",
@@ -15139,7 +15669,7 @@
 "props": "id,x,y,a=0,r=92"
 },
 "Nana": {
-"file": "night8",
+"file": "night8.tsx",
 "what": "round laughing head of the old woman: white bun with a pin, pink round glasses, yellow collar",
 "words": "old woman granny face head laugh",
 "mark": "new",
@@ -15147,7 +15677,7 @@
 "props": "id,t=0,shut=1,op=1,bun=0,skin=['#ffc49c','#ff9c7c','#e0588c'],hair=['#fff4e4','#f0d8f4','#a884e0']"
 },
 "n_year": {
-"file": "night2",
+"file": "night2.tsx",
 "what": "machine that counts years, look `night` (one light, dark ground)",
 "words": "night dark year forecast date guess machine number",
 "mark": "new",
@@ -15163,7 +15693,7 @@
 ]
 },
 "n_coin": {
-"file": "night2",
+"file": "night2.tsx",
 "what": "coin over the village, look `night` (one light, dark ground)",
 "words": "night dark coin chance luck 50 percent night village",
 "mark": "new",
@@ -15178,7 +15708,7 @@
 ]
 },
 "n_rust": {
-"file": "night6",
+"file": "night6.tsx",
 "what": "attic bicycle falls apart, look `night` (one light, dark ground)",
 "words": "night dark rust forget skill lost attic time bicycle",
 "mark": "new",
@@ -15196,7 +15726,7 @@
 ]
 },
 "n_week": {
-"file": "night6",
+"file": "night6.tsx",
 "what": "clock and the 15 hour week, look `night` (one light, dark ground)",
 "words": "night dark work hours week clock office promise 1930",
 "mark": "new",
@@ -15212,7 +15742,7 @@
 ]
 },
 "n_hunt": {
-"file": "night3",
+"file": "night3.tsx",
 "what": "robots hunt for a medicine under the child, look `night` (one light, dark ground)",
 "words": "night dark medicine drug search lab AI robot child walk",
 "mark": "new",
@@ -15232,7 +15762,7 @@
 ]
 },
 "n_town": {
-"file": "night8",
+"file": "night8.tsx",
 "what": "robots cook, build, heal; town in the morning, look `night` (one light, dark ground)",
 "words": "night dark city town future robots cook build heal balcony old",
 "mark": "new",
@@ -15253,7 +15783,7 @@
 ]
 },
 "n_paint": {
-"file": "night8",
+"file": "night8.tsx",
 "what": "old woman paints her cat, look `night` (one light, dark ground)",
 "words": "night dark paint art joy hobby old woman morning window cat",
 "mark": "new",
@@ -15274,7 +15804,7 @@
 ]
 },
 "n_doors": {
-"file": "night7",
+"file": "night7.tsx",
 "what": "ten doors, one breaks open, look `night` (one light, dark ground)",
 "words": "night dark risk danger chance one in ten doors extinction",
 "mark": "new",
@@ -15289,7 +15819,7 @@
 ]
 },
 "n_stool": {
-"file": "night1",
+"file": "night1.tsx",
 "what": "robots work, empty stool, look `night` (one light, dark ground)",
 "words": "night dark robot machine work empty stool workshop",
 "mark": "new",
@@ -15306,7 +15836,7 @@
 ]
 },
 "n_left": {
-"file": "night1",
+"file": "night1.tsx",
 "what": "loved things round the stool, look `night` (one light, dark ground)",
 "words": "night dark bicycle guitar hobby free time meaning",
 "mark": "new",
@@ -15328,7 +15858,7 @@
 ]
 },
 "Night8": {
-"file": "night8",
+"file": "night8.tsx",
 "what": "night sky of the town, look `night`",
 "words": "night sky",
 "mark": "new",
@@ -15336,7 +15866,7 @@
 "props": "id,h=[.36,.12,.5],a=.1,b=.4,o=.0"
 },
 "Tower2116": {
-"file": "night8",
+"file": "night8.tsx",
 "what": "one tower of the town of 2116, look `night`",
 "words": "tower town future",
 "mark": "new",
@@ -15344,7 +15874,7 @@
 "props": "id,x,y,w,h,f=0,c,t=0,far=0"
 },
 "Town2116": {
-"file": "night8",
+"file": "night8.tsx",
 "what": "row of towers of 2116 with lights, look `night`",
 "words": "town city future",
 "mark": "new",
@@ -15352,7 +15882,7 @@
 "props": "id,t,n=0,sun=0"
 },
 "TwoCoin": {
-"file": "badge",
+"file": "badge.tsx",
 "what": "coin with two halves: sun awake, moon asleep, one smiling face; sign for a channel picture, title or end card",
 "words": "logo badge channel sign coin sun moon day night two sides",
 "mark": "new",
@@ -15360,7 +15890,7 @@
 "props": "id,r=250,tilt=-10,mood=0"
 },
 "AskCoin": {
-"file": "badge",
+"file": "badge.tsx",
 "what": "golden question mark whose point is the two-sided coin (hope and worry): one question, two answers; channel picture, title, end card",
 "words": "question mark ask logo badge channel sign doubt",
 "mark": "new",
@@ -19844,6 +20374,10 @@
 [
 "r6",
 11
+],
+[
+"r6",
+224
 ]
 ]
 },
@@ -25861,6 +26395,10 @@
 "from": [
 [
 "r7",
+43
+],
+[
+"r7",
 36
 ],
 [
@@ -25885,6 +26423,10 @@
 "fault": "",
 "props": "t,at=0,L,c='#7cf4e0',b='#3c9cf0'",
 "from": [
+[
+"r7",
+69
+],
 [
 "r7",
 38
@@ -25925,6 +26467,10 @@
 "fault": "",
 "props": "id,face={",
 "from": [
+[
+"r7",
+68
+],
 [
 "r7",
 36
@@ -26432,6 +26978,10 @@
 [
 "r6",
 72
+],
+[
+"r6",
+190
 ]
 ],
 "uses": [
@@ -30921,6 +31471,10 @@
 [
 "r6",
 11
+],
+[
+"r6",
+224
 ]
 ]
 },
@@ -34129,6 +34683,716 @@
 "TallWord",
 "Rad",
 "Kraken"
+]
+},
+"lockfright": {
+"file": "learn14.tsx",
+"what": "somebody friendly gets a name plate and a fright, a chain of cards grows out",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+151
+]
+],
+"uses": [
+"Full",
+"All",
+"Halo",
+"KeyCard",
+"Say",
+"LockFace"
+]
+},
+"cheekful": {
+"file": "learn14.tsx",
+"what": "somebody friendly swallows a whole clump of little things",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+157
+]
+],
+"uses": [
+"Full",
+"All",
+"Halo",
+"Hamster",
+"HamPaw"
+]
+},
+"quotealone": {
+"file": "learn14.tsx",
+"what": "one without a face holds a paper, the sentence writes itself beside",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+195
+]
+],
+"uses": [
+"Full",
+"Rad",
+"All",
+"Halo",
+"QuietOne",
+"Say"
+]
+},
+"boltclimb": {
+"file": "learn14.tsx",
+"what": "camera follows a bolt from the crowd up to the thing all depends on, two watch behind it",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+214
+],
+[
+"r6",
+216
+]
+],
+"uses": [
+"Full",
+"All",
+"Halo",
+"Zap",
+"DarkOwl",
+"SkyBulb"
+]
+},
+"honeycheers": {
+"file": "learn14.tsx",
+"what": "two shadows at night drink to it",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+225
+]
+],
+"uses": [
+"Soft",
+"Full",
+"Rad",
+"All",
+"NightBear",
+"HoneyJar",
+"Halo"
+]
+},
+"stoneeye": {
+"file": "learn14.tsx",
+"what": "an eye in broken stone, dark, then it opens as a slit",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+227
+]
+],
+"uses": [
+"Zap",
+"Full",
+"All",
+"Halo",
+"Soft"
+]
+},
+"lightcreep": {
+"file": "learn14.tsx",
+"what": "light creeps over a ringed planet while the camera comes nearer",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+0
+],
+[
+"r7",
+54
+]
+],
+"uses": [
+"Full",
+"Rad",
+"All",
+"Halo",
+"CreepBall"
+]
+},
+"windwatch": {
+"file": "learn14.tsx",
+"what": "helper holds a wind wheel into a storm, the screen says that it listens",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+19
+]
+],
+"uses": [
+"Full",
+"All",
+"Halo",
+"Race",
+"Diver",
+"Tube@learn14",
+"Soft",
+"Telly",
+"Say"
+]
+},
+"starthrough": {
+"file": "learn14.tsx",
+"what": "a small light falls through layers of cloud, hidden and seen again",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+32
+]
+],
+"uses": [
+"Halo",
+"Full",
+"All"
+]
+},
+"isitover": {
+"file": "learn14.tsx",
+"what": "out of the front window at night, the passenger asks whether it is over",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+34
+]
+],
+"uses": [
+"Full",
+"All",
+"Rad",
+"Halo",
+"Soft",
+"KnuckleFist",
+"BobDog",
+"TailBox"
+]
+},
+"foxnoise": {
+"file": "learn14.tsx",
+"what": "noise bites into the ears of one with closed eyes",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+43
+]
+],
+"uses": [
+"Full",
+"All",
+"Halo",
+"EarFox",
+"Zap"
+]
+},
+"hotbubble": {
+"file": "learn14.tsx",
+"what": "two in a glowing drop shoot down",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+49
+]
+],
+"uses": [
+"Full",
+"All",
+"Race",
+"Telly",
+"Diver"
+]
+},
+"icebreak": {
+"file": "learn14.tsx",
+"what": "somebody breaks through a bright ceiling into the deep",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+58
+]
+],
+"uses": [
+"Full",
+"All",
+"Rad",
+"Halo",
+"DivePenguin"
+]
+},
+"sockwash": {
+"file": "learn14.tsx",
+"what": "two pulled round in a whirl",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+60
+]
+],
+"uses": [
+"Full",
+"All",
+"WashSock"
+]
+},
+"tunnelend": {
+"file": "learn14.tsx",
+"what": "face from the side at the window, violet speed turns to yellow day",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+62
+]
+],
+"uses": [
+"Full",
+"Rad",
+"All",
+"Halo",
+"Say",
+"SideChild"
+]
+},
+"handtalk": {
+"file": "learn14.tsx",
+"what": "two talk with their hands, one points back, one opens the hand",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+68
+]
+],
+"uses": [
+"Full",
+"All",
+"Tube@learn14",
+"Telly",
+"Rad",
+"Soft",
+"BigHelmet",
+"TalkHand"
+]
+},
+"goldsea": {
+"file": "learn14.tsx",
+"what": "two tiny ones glide over a golden sea, hidden by a bank for a moment",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+69
+]
+],
+"uses": [
+"Full",
+"All",
+"Diver",
+"Telly",
+"CornerFacts"
+]
+},
+"giantword": {
+"file": "learn14.tsx",
+"what": "two giant words over torn paper, a bar shoots out beside the first",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+75
+]
+],
+"uses": [
+"Full",
+"All",
+"CutWord"
+]
+},
+"Tube@learn14": {
+"file": "learn14.tsx",
+"what": "soft tube or arm along points P, width w, three tones c",
+"words": "tube arm pipe worm",
+"mark": "new",
+"fault": "",
+"props": "P,w,c,cap='round',shine=0",
+"from": [
+[
+"r7",
+19
+],
+[
+"r7",
+68
+]
+]
+},
+"TailBox": {
+"file": "learn14.tsx",
+"what": "speech in a box with a long pointed tail that starts at the mouth `to`; letters typed, box pops",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,at=0,x,y,w,h=62,to,s=34,c='#1c0c5c',b='#ff9c4c',tc='#fff4dc',r=h*.42,cps=16,children",
+"from": [
+[
+"r7",
+34
+]
+]
+},
+"Race": {
+"file": "learn14.tsx",
+"what": "straight strips that race along one direction; near ones wide and fast. a = angle, v = px a second, c = tones",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,n=30,a=0,v=900,c,w=[4,22],L=[90,420],o=.8,blur=0,box=[1700,1200]",
+"from": [
+[
+"r7",
+19
+],
+[
+"r7",
+49
+]
+]
+},
+"CreepBall": {
+"file": "learn14.tsx",
+"what": "striped ball in the dark, r = radius. day 0 = only the lit edge .. 1 = full, light from the upper left; the dark is a soft round shape that slides off, never a straight line. pal = bands from top to b",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,r,day=1,tilt=-24,pal=['#ffe8b4','#ffc46c','#ff9444','#ffd48c','#ff6c4c','#e43c74','#ff8c5c','#b82c94','#ff5c6c','#8c1c94','#d43484','#5c1484']",
+"from": [
+[
+"r7",
+0
+],
+[
+"r7",
+54
+]
+]
+},
+"KnuckleFist": {
+"file": "learn14.tsx",
+"what": "closed fist on a wheel or a handle, seen from above the knuckles, 0,0 = middle, about 120 wide",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,a=0,k=1,f=1,c=INK.coral,l=[-.4,-.8]",
+"from": [
+[
+"r7",
+34
+]
+]
+},
+"BobDog": {
+"file": "learn14.tsx",
+"what": "nodding dog for the dash: head on a spring; 0,0 = its foot, 210 high",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,k=1,nod=0",
+"from": [
+[
+"r7",
+34
+]
+]
+},
+"EarFox": {
+"file": "learn14.tsx",
+"what": "desert fox, large, from the front, 0,0 = between the eyes, ears 330 high. shut 0..1 = eyes pressed shut, frown 0..1, flat 0..1 = ears lean outward and down",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,shut=1,frown=.6,flat=0,look=[0,0]",
+"from": [
+[
+"r7",
+43
+]
+]
+},
+"DivePenguin": {
+"file": "learn14.tsx",
+"what": "small penguin, dives; 0,0 = middle, 100 long, looks to +x",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t=0,x,y,a=0,k=1",
+"from": [
+[
+"r7",
+58
+]
+]
+},
+"WashSock": {
+"file": "learn14.tsx",
+"what": "one sock with eyes: 0,0 = heel side, leg up, foot to the right, 300 high. bend moves the cuff sideways, look -1..1",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,a=0,k=1,f=1,bend=0,look=[0,0],c=INK.coral,c2='#fff4dc',dots=0,fear=1",
+"from": [
+[
+"r7",
+60
+]
+]
+},
+"SideChild": {
+"file": "learn14.tsx",
+"what": "face of a child from the side, very near, cropped by the left edge, looks right; warm 0..1 = the light of outside turns from cold violet to yellow and takes skin, white and gleam with it. wide 0..1 = ",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,warm=0,wide=.6,gape=.5,blink=0",
+"from": [
+[
+"r7",
+62
+]
+]
+},
+"TalkHand": {
+"file": "learn14.tsx",
+"what": "talking hand in a glove, wrist at 0,0, fingers to +x. spread 0..1, curl 0..1, thumb 0..1 = up",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,a=0,k=1,f=1,spread=.5,curl=0,thumb=.6,c=CORAL",
+"from": [
+[
+"r7",
+68
+]
+]
+},
+"CutWord": {
+"file": "learn14.tsx",
+"what": "giant word in cut-out letters fitted into W x h (letters in CUTL)",
+"words": "word title letters big",
+"mark": "new",
+"fault": "",
+"props": "w,x,y,W,h,c='#08040c',gap=16,each",
+"from": [
+[
+"r7",
+75
+]
+]
+},
+"LockFace": {
+"file": "learn14.tsx",
+"what": "padlock with a face, 0,0 = middle of the body, 300 wide; fear 0 pleased .. 1 frightened (its keyhole is the mouth), arms go up with it",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,a=0,k=1,fear=0,look=[0,0]",
+"from": [
+[
+"r6",
+151
+]
+]
+},
+"KeyCard": {
+"file": "learn14.tsx",
+"what": "card with a key on it, w wide; key hangs loose and swings after the card has popped",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,w=200,c=INK.cyan,kc='#fff4d0',u=1,sw=0,n=0",
+"from": [
+[
+"r6",
+151
+]
+]
+},
+"Hamster": {
+"file": "learn14.tsx",
+"what": "hamster, huge, from the front, 0,0 = nose, about 800 wide. joy 1 = shut happy eyes; o = open round mouth 0..1; full 0..1 = cheeks",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,joy=1,o=0,full=0,look=[0,0],blink=0",
+"from": [
+[
+"r6",
+157
+]
+]
+},
+"HamPaw": {
+"file": "learn14.tsx",
+"what": "open paw of the hamster: round pad with four short fingers, 0,0 = palm",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,a=0,f=1,k=1",
+"from": [
+[
+"r6",
+157
+]
+]
+},
+"QuietOne": {
+"file": "learn14.tsx",
+"what": "one alone, waist up, all in tones of one hue, no eyes; talk 0..1 opens the mouth, low 0..1 lowers what she holds",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,k=1,talk=0,low=0,c=['#ecc4ff','#a47cf4','#5c34b4','#34147c','#7c4cd8']",
+"from": [
+[
+"r6",
+195
+]
+]
+},
+"DarkOwl": {
+"file": "learn14.tsx",
+"what": "owl from the front as a dark mass with eyes that burn: 0,0 = between the eyes, 460 high. o = how far it has come out of the dark",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,k=1,o=1,look=[0,0],c=['#a41c54','#6c0c44','#34042c']",
+"from": [
+[
+"r6",
+214
+],
+[
+"r6",
+216
+]
+]
+},
+"SkyBulb": {
+"file": "learn14.tsx",
+"what": "big glass bulb, 0,0 = middle of the glass r 170, foot up. on 0..1",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,on=1",
+"from": [
+[
+"r6",
+214
+],
+[
+"r6",
+216
+]
+]
+},
+"NightBear": {
+"file": "learn14.tsx",
+"what": "bear in the dark, half from the side, looks right; lit only by what he holds: rim c on the side of the light. 0,0 = eye line, head 300 wide. glass = round spectacles that shine, joy = shut eyes",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,f=1,k=1,a=0,glass=0,rim='#ffc43c',c=['#5c1c4c','#34104c','#1c0838'],joy=1,sip=0",
+"from": [
+[
+"r6",
+225
+]
+]
+},
+"HoneyJar": {
+"file": "learn14.tsx",
+"what": "open jar of shining honey with a wooden dipper, 0,0 = middle, 230 high. slosh = lean of the level",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,slosh=0,t=0",
+"from": [
+[
+"r6",
+225
+]
 ]
 }
 }
