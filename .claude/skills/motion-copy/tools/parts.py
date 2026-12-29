@@ -43,20 +43,42 @@ def copied():
             d,i=e['scene'].split('/'); c.setdefault(d,{s['id']:s for s in scenes(H+'/example/'+d)})
             for k in objects(c[d][i]['layers']): o.setdefault(k,[]).append([f,e['shots'][0]])
     return o
+def named():
+    """kind -> studied shots its scene names in "from", over all example films"""
+    o={}
+    for p in glob.glob(H+'/example/*/film.json'):
+        for c in scenes(os.path.dirname(p)):
+            fr=c.get('from') or []; fr=[fr] if isinstance(fr,dict) else fr
+            for k in objects(c.get('layers',[])): o.setdefault(k,[]).extend([x['film'],x['shot']] for x in fr if 'shot' in x and [x['film'],x['shot']] not in o.get(k,[]))
+    return o
 def gather():
-    K,N=bodies(); C=copied(); new=0
-    for k,v in C.items():
+    """copied shots first; else the shots the scene names; exported pieces come in even without a shot, so that find shows them"""
+    K,N=bodies(); C=copied(); M=named(); new=0; REG=open(T+'../objects.tsx').read()
+    out={x[1] for p in glob.glob(T+'*.tsx') for x in re.finditer(r'^export const ([A-Z]\w+)',open(p).read(),re.M)}
+    for k in dict.fromkeys(list(C)+list(M)+list(K)):
+        if k not in C and k not in M and os.path.splitext(K[k][0])[0] not in REG: continue   # not registered yet
         if k not in Q: new+=1; Q[k]=dict(file=K.get(k,('?',))[0],what='',words='',mark='new',fault='',kind=True)
-        Q[k]['from']=v
+        v=C.get(k) or M.get(k)
+        if v: Q[k]['from']=v
     for n,(f,_,doc,prop) in N.items():
         src=[]
+        if os.path.splitext(f)[0] not in REG and n not in Q: continue
         for k,(g,t) in K.items():
-            if g==f and re.search(rf'<{n}[ />]',t): src+=[x for x in C.get(k,[]) if x not in src]
-        if not src and n not in Q: continue
+            if re.search(rf'<{n}[ />]',t) and (g==f or not src): src+=[x for x in (C.get(k) or M.get(k) or []) if x not in src]
+        if not src and n not in Q and n not in out: continue
         if n not in Q: new+=1; Q[n]=dict(file=f,what=doc[:200],words='',mark='new',fault='')
+        if doc and not Q[n]['what']: Q[n]['what']=doc[:200]
         Q[n]['props']=prop[:160]
         if src and Q[n]['file']==f: Q[n]['from']=src[:12]
-    save(); print(len(Q),'pieces,',new,'new')
+    say={}   # words for pieces that have none: their row in the catalogue, else what their scene tells
+    for p in glob.glob(H+'/example/*/film.json'):
+        for c in scenes(os.path.dirname(p)):
+            for k in objects(c.get('layers',[])): say.setdefault(k,str(c.get('tells') or c.get('why') or ''))
+    for x in re.finditer(r'^\| (.+?) \| (.+?) \|',open(H+'/lookup/OBJECTS.md').read(),re.M):
+        for k in re.findall(r'\w+',x[1]): say[k]=x[2]
+    for n,q in Q.items():
+        if not q['what'] and say.get(n): q['what']=say[n].strip()[:160]
+    save(); print(len(Q),'pieces,',new,'new,',sum(not(q['what'] or q['words']) for q in Q.values()),'without a word on them')
 def save(): json.dump(S,open(F,'w'),ensure_ascii=False,indent=0)
 def line(n,q): return f"{n:12} {q['mark']:5} {q['file']:14} {q['what'] or (shots(q['from'][0][0])[q['from'][0][1]].get('see','') if q.get('from') else '')}"[:230]
 def find(W):

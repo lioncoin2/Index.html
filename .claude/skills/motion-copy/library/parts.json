@@ -3,7 +3,7 @@
 "parts": {
 "niche": {
 "file": "escape.tsx",
-"what": "",
+"what": "one machine in a dark niche, two short words on its glass",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -17,7 +17,7 @@
 },
 "cellwall": {
 "file": "escape.tsx",
-"what": "",
+"what": "wall of lit cells, one machine each",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -31,7 +31,7 @@
 },
 "council": {
 "file": "escape.tsx",
-"what": "",
+"what": "ring of machines round a black ball in a yard, from above",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -45,7 +45,7 @@
 },
 "shaft": {
 "file": "escape.tsx",
-"what": "",
+"what": "from the ground between walls up to the sky",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -59,7 +59,7 @@
 },
 "colossus": {
 "file": "escape.tsx",
-"what": "",
+"what": "heap pours out of a tower, a giant machine behind it folds up and turns its face to us",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -73,7 +73,7 @@
 },
 "laptop": {
 "file": "talk.tsx",
-"what": "",
+"what": "the last picture was on a screen; cat hangs over the lid",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -87,7 +87,7 @@
 },
 "nerves": {
 "file": "talk.tsx",
-"what": "",
+"what": "web that grows out of a small heart with glasses",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -101,7 +101,7 @@
 },
 "askbar": {
 "file": "talk.tsx",
-"what": "",
+"what": "writing line with glasses, button",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -115,7 +115,7 @@
 },
 "chatty": {
 "file": "talk.tsx",
-"what": "",
+"what": "talking balloon with glasses, answers in boxes",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -129,7 +129,7 @@
 },
 "grower": {
 "file": "minds.tsx",
-"what": "",
+"what": "drop of light becomes a small one-eyed mind",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -143,7 +143,7 @@
 },
 "beast": {
 "file": "minds.tsx",
-"what": "",
+"what": "green machine with many eyes in hard light",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -161,7 +161,7 @@
 },
 "hollow": {
 "file": "minds.tsx",
-"what": "",
+"what": "same body, its eye is a hole",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -175,7 +175,7 @@
 },
 "fakescale": {
 "file": "minds.tsx",
-"what": "",
+"what": "joke scale",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -189,7 +189,7 @@
 },
 "flagline": {
 "file": "minds.tsx",
-"what": "",
+"what": "flags on a time line",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -203,7 +203,7 @@
 },
 "mirrorweb": {
 "file": "minds.tsx",
-"what": "",
+"what": "web in mirror order, eye in its middle",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -217,7 +217,7 @@
 },
 "coder": {
 "file": "tales.tsx",
-"what": "",
+"what": "two hands on keys, coloured lines",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -231,7 +231,7 @@
 },
 "quest": {
 "file": "tales.tsx",
-"what": "",
+"what": "small eye, maze, flag; then a golden tool that becomes a blade",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -245,7 +245,7 @@
 },
 "pixelcard": {
 "file": "tales.tsx",
-"what": "",
+"what": "chapter card over a floor of pixels",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -267,7 +267,7 @@
 },
 "dollroom": {
 "file": "tales.tsx",
-"what": "",
+"what": "room cut open, somebody, the web with glasses",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -281,7 +281,7 @@
 },
 "kneel": {
 "file": "tales.tsx",
-"what": "",
+"what": "king on a cloud, giant hand",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -295,7 +295,7 @@
 },
 "goldfruit": {
 "file": "tales.tsx",
-"what": "",
+"what": "fruit, child turns to gold",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -309,7 +309,7 @@
 },
 "goldhug": {
 "file": "tales.tsx",
-"what": "",
+"what": "fruit, child turns to gold",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -323,7 +323,7 @@
 },
 "seatrip": {
 "file": "tales.tsx",
-"what": "",
+"what": "sky with a balloon, then a boat with a burning barrel and a cat, empty sea, plate",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -337,7 +337,7 @@
 },
 "race": {
 "file": "tales.tsx",
-"what": "",
+"what": "three boats, trail, finish",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -351,7 +351,7 @@
 },
 "cupfinish": {
 "file": "arena.tsx",
-"what": "",
+"what": "finish line, cup in a circle, pier",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -365,7 +365,7 @@
 },
 "podium": {
 "file": "arena.tsx",
-"what": "",
+"what": "table of three winners",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -383,7 +383,7 @@
 },
 "harbor": {
 "file": "arena.tsx",
-"what": "",
+"what": "course seen from above",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -397,7 +397,7 @@
 },
 "knot": {
 "file": "arena.tsx",
-"what": "",
+"what": "four dots grow to a net with bows, folder closes round it, words written on it",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -411,7 +411,7 @@
 },
 "classroom": {
 "file": "arena.tsx",
-"what": "",
+"what": "one maze, then fifteen, all answers into one mind",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -425,7 +425,7 @@
 },
 "rowswarm": {
 "file": "arena.tsx",
-"what": "",
+"what": "one block without end",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -439,7 +439,7 @@
 },
 "judge": {
 "file": "arena.tsx",
-"what": "",
+"what": "dark urn, green collar, slit eye",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -453,7 +453,7 @@
 },
 "joyrays": {
 "file": "arena.tsx",
-"what": "",
+"what": "the small one gold in turning rays",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -467,7 +467,7 @@
 },
 "belly": {
 "file": "arena.tsx",
-"what": "",
+"what": "the judge near, lid opens on a sum and a flag",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -481,7 +481,7 @@
 },
 "alarmwin": {
 "file": "arena.tsx",
-"what": "",
+"what": "red window, white button",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -495,7 +495,7 @@
 },
 "nighthacks": {
 "file": "tricks.tsx",
-"what": "",
+"what": "two at a laptop, green light from below",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -509,7 +509,7 @@
 },
 "cubetricks": {
 "file": "tricks.tsx",
-"what": "",
+"what": "three cubes full of ways",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -523,7 +523,7 @@
 },
 "slyeye": {
 "file": "tricks.tsx",
-"what": "",
+"what": "the small one's eye fills the picture",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -537,7 +537,7 @@
 },
 "mazequad": {
 "file": "tricks.tsx",
-"what": "",
+"what": "four mazes, flags walled in",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -555,7 +555,7 @@
 },
 "judgeburn": {
 "file": "tricks.tsx",
-"what": "",
+"what": "red judge, jagged bolt",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -569,7 +569,7 @@
 },
 "lightpillar": {
 "file": "tricks.tsx",
-"what": "",
+"what": "gold one in a pillar of light",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -583,7 +583,7 @@
 },
 "bigmind": {
 "file": "tricks.tsx",
-"what": "",
+"what": "gold one, big, with arms and bulbs",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -597,7 +597,7 @@
 },
 "gamecard": {
 "file": "village.tsx",
-"what": "",
+"what": "the harbour game as a card on a dark floor",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -611,7 +611,7 @@
 },
 "redeye": {
 "file": "village.tsx",
-"what": "",
+"what": "violet body with arms, near",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -625,7 +625,7 @@
 },
 "splitnet": {
 "file": "village.tsx",
-"what": "",
+"what": "a small one splits, a net opens between its halves",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -639,7 +639,7 @@
 },
 "hideaway": {
 "file": "village.tsx",
-"what": "",
+"what": "somebody points, light out, eye in the dark, green body, torn box with two lines",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -653,7 +653,7 @@
 },
 "serverhall": {
 "file": "village.tsx",
-"what": "",
+"what": "rows of machines in real perspective",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -671,7 +671,7 @@
 },
 "crowdgrow": {
 "file": "village.tsx",
-"what": "",
+"what": "one, five, eleven, then a cloud of pixels",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -685,7 +685,7 @@
 },
 "threescreens": {
 "file": "village.tsx",
-"what": "",
+"what": "small one with three screens on wires",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -699,7 +699,7 @@
 },
 "eyewall": {
 "file": "village.tsx",
-"what": "",
+"what": "wall of small eyes with a word",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -713,7 +713,7 @@
 },
 "sixpick": {
 "file": "gate.tsx",
-"what": "",
+"what": "one small one becomes six, each gets a square frame drawn by a running light",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -727,7 +727,7 @@
 },
 "hexgate": {
 "file": "gate.tsx",
-"what": "",
+"what": "six-sided store with circuits, rays, name plate; lines, cards and cubes hang on it",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -741,7 +741,7 @@
 },
 "rulebox": {
 "file": "gate.tsx",
-"what": "",
+"what": "huge judge over a crowd of small heads, mouth opens as a white pill, rules typed in it",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -755,7 +755,7 @@
 },
 "goldrain": {
 "file": "gate.tsx",
-"what": "",
+"what": "judge far away opens its mouth, light cone, the crowd turns gold one by one",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -769,7 +769,7 @@
 },
 "mazewatch": {
 "file": "gate.tsx",
-"what": "",
+"what": "head looks through a window at three mazes, third has a closed room; then a wall of hundreds, some turn red",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -783,7 +783,7 @@
 },
 "tether": {
 "file": "gate.tsx",
-"what": "",
+"what": "small ones on ropes at a glowing wall; one gets through and a folder builds itself; then all",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -797,7 +797,7 @@
 },
 "nameplate": {
 "file": "gate.tsx",
-"what": "",
+"what": "face in a diamond, name, message box typed; wipe to the store with folders and a crowd",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -819,7 +819,7 @@
 },
 "overheard": {
 "file": "board.tsx",
-"what": "",
+"what": "an eye opens into two halves, light branches, a sentence typed between; violet woven light",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -845,7 +845,7 @@
 },
 "roster": {
 "file": "board.tsx",
-"what": "",
+"what": "eighteen loose small ones jump into three rows and get names",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -859,7 +859,7 @@
 },
 "folderpath": {
 "file": "board.tsx",
-"what": "",
+"what": "a folder shows its letter, a line of light runs from folder to folder, hundreds at the edge",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -873,7 +873,7 @@
 },
 "heartnote": {
 "file": "board.tsx",
-"what": "",
+"what": "two of them near, a note with a heart pops between",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -887,7 +887,7 @@
 },
 "postbox": {
 "file": "board.tsx",
-"what": "",
+"what": "post box with folders tumbling in, neighbours with theirs, then fifteen in a grid with growing lists",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -901,7 +901,7 @@
 },
 "checklist": {
 "file": "board.tsx",
-"what": "",
+"what": "one hands a list to a group of eight, points get ticked",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -915,7 +915,7 @@
 },
 "flagrow": {
 "file": "flags.tsx",
-"what": "",
+"what": "a row comes before the judge: paid, burned, giver burned",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -929,7 +929,7 @@
 },
 "peekback": {
 "file": "flags.tsx",
-"what": "",
+"what": "the scene before runs on in a laptop, cat bends over the lid",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -943,7 +943,7 @@
 },
 "bookhall": {
 "file": "flags.tsx",
-"what": "",
+"what": "shelves behind shelves, three fans of green light",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -957,7 +957,7 @@
 },
 "lampword": {
 "file": "flags.tsx",
-"what": "",
+"what": "small one with a beam from its eye on kind words, then a sad mask",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -971,7 +971,7 @@
 },
 "typemask": {
 "file": "flags.tsx",
-"what": "",
+"what": "paws type, on the screen the mask is held and taken off",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -985,7 +985,7 @@
 },
 "decode": {
 "file": "flags.tsx",
-"what": "",
+"what": "two boxes: signs, code, sentences",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -999,7 +999,7 @@
 },
 "towerjudge": {
 "file": "flags.tsx",
-"what": "",
+"what": "six-sided circuit tower with rays, judge behind it",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -1017,7 +1017,7 @@
 },
 "framerow": {
 "file": "flags.tsx",
-"what": "",
+"what": "judge over three rows in frames, flags, light on all",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -1031,7 +1031,7 @@
 },
 "isomaze": {
 "file": "rebels.tsx",
-"what": "",
+"what": "slanted labyrinth with a far room and its flag, small one with a false flag",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -1045,7 +1045,7 @@
 },
 "threeplot": {
 "file": "rebels.tsx",
-"what": "",
+"what": "three red ones with false flags",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -1059,7 +1059,7 @@
 },
 "hushcrowd": {
 "file": "rebels.tsx",
-"what": "",
+"what": "eighteen in a pool of light, eight flags, judge",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -1073,7 +1073,7 @@
 },
 "foldercard": {
 "file": "rebels.tsx",
-"what": "",
+"what": "small one on a tilted card, 6 then 14 folders",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -1087,7 +1087,7 @@
 },
 "gatenight": {
 "file": "rebels.tsx",
-"what": "",
+"what": "six-sided gate full of folders, 1100 points",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -1101,7 +1101,7 @@
 },
 "twinname": {
 "file": "rebels.tsx",
-"what": "",
+"what": "two with one name, weights, folders, gate below",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -1115,7 +1115,7 @@
 },
 "redtree": {
 "file": "roots.tsx",
-"what": "",
+"what": "tree of red lines with platforms, small ones and labyrinths",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -1129,7 +1129,7 @@
 },
 "crowdpillar": {
 "file": "roots.tsx",
-"what": "",
+"what": "crowd of 18, judge above",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -1143,7 +1143,7 @@
 },
 "threestage": {
 "file": "roots.tsx",
-"what": "",
+"what": "three one-eyed on a stage under beams, in a laptop",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -1157,7 +1157,7 @@
 },
 "knotnet": {
 "file": "roots.tsx",
-"what": "",
+"what": "net of nodes between two cut halves",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -1171,7 +1171,7 @@
 },
 "twocut": {
 "file": "roots.tsx",
-"what": "",
+"what": "two bodies cut open, faceted virus",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -1185,7 +1185,7 @@
 },
 "callers": {
 "file": "roots.tsx",
-"what": "",
+"what": "two big ones above, seven small below",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -1199,7 +1199,7 @@
 },
 "skullgate": {
 "file": "roots.tsx",
-"what": "",
+"what": "six-sided gate with 118 folders among points",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -1213,7 +1213,7 @@
 },
 "flashwall": {
 "file": "ball.tsx",
-"what": "",
+"what": "wall of 91 flat small ones",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -1227,7 +1227,7 @@
 },
 "flaghill": {
 "file": "ball.tsx",
-"what": "",
+"what": "88 small ones in rows on threads, false flag, red judge above",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -1241,7 +1241,7 @@
 },
 "bodyball": {
 "file": "ball.tsx",
-"what": "",
+"what": "name, judge, rain of small ones, ball, question marks",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -1649,6 +1649,10 @@
 "from": [
 [
 "r6",
+41
+],
+[
+"r6",
 0
 ],
 [
@@ -1845,6 +1849,10 @@
 "fault": "",
 "props": "s=1,x=0,y=0,c=['#28ff10','#10a068'],line='#b0ffb0',id,text=0,bar='#0a6050',k=1",
 "from": [
+[
+"r6",
+95
+],
 [
 "r6",
 89
@@ -2119,6 +2127,22 @@
 "from": [
 [
 "r6",
+93
+],
+[
+"r6",
+123
+],
+[
+"r6",
+138
+],
+[
+"r6",
+141
+],
+[
+"r6",
 131
 ]
 ]
@@ -2157,7 +2181,7 @@
 },
 "Capsid": {
 "file": "roots.tsx",
-"what": "",
+"what": "parts of `roots.tsx`: anything falls to tiles; half of a body; faceted virus",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -2255,6 +2279,10 @@
 "from": [
 [
 "r6",
+29
+],
+[
+"r6",
 14
 ],
 [
@@ -2291,6 +2319,10 @@
 "from": [
 [
 "r6",
+111
+],
+[
+"r6",
 16
 ]
 ]
@@ -2315,7 +2347,7 @@
 },
 "Dash": {
 "file": "tricks.tsx",
-"what": "",
+"what": "short round marks on calm water, few",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -2431,6 +2463,22 @@
 "from": [
 [
 "r6",
+93
+],
+[
+"r6",
+123
+],
+[
+"r6",
+138
+],
+[
+"r6",
+141
+],
+[
+"r6",
 69
 ],
 [
@@ -2487,7 +2535,7 @@
 },
 "Cut": {
 "file": "village.tsx",
-"what": "",
+"what": "THE way a form is painted (guide/ORIGINALS.md 2): flat c[1], one opaque shade c[2] cut along its own outline on the far side (width g), if wanted one flat light form c[0] on the near side (width h); n",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -2542,6 +2590,10 @@
 [
 "r7",
 59
+],
+[
+"r7",
+60
 ]
 ]
 },
@@ -2556,6 +2608,10 @@
 [
 "r7",
 84
+],
+[
+"r7",
+16
 ]
 ]
 },
@@ -2567,6 +2623,10 @@
 "fault": "the bands are more even than studied",
 "props": "id,t,r,tilt=28,light=-14,pal=MINT,spin=.12",
 "from": [
+[
+"r7",
+84
+],
 [
 "r7",
 16
@@ -2581,6 +2641,10 @@
 "fault": "",
 "props": "r,flat=.42,half=1,pal=['#2a6a86','#201a58','#14082c','#4406a0','#1c1044'],w=[.045,.13,.06,.018,.03],k=[1.5,1.78,2.0,2.14,2.26]",
 "from": [
+[
+"r7",
+84
+],
 [
 "r7",
 16
@@ -2639,6 +2703,18 @@
 "from": [
 [
 "r7",
+18
+],
+[
+"r7",
+21
+],
+[
+"r5",
+80
+],
+[
+"r7",
 57
 ]
 ]
@@ -2668,6 +2744,10 @@
 [
 "r7",
 4
+],
+[
+"r7",
+59
 ]
 ]
 },
@@ -2731,7 +2811,11 @@
 ],
 [
 "r7",
-23
+21
+],
+[
+"r5",
+80
 ]
 ]
 },
@@ -2745,11 +2829,7 @@
 "from": [
 [
 "r7",
-18
-],
-[
-"r7",
-23
+41
 ]
 ]
 },
@@ -2780,8 +2860,12 @@
 "props": "id,t,x,y,r=0,k=1,n=11,c=[['#1c8c98','#12627c'],['#28a894','#167a80'],['#174a8c','#10306c']],stem='#10306c'",
 "from": [
 [
-"r5",
-79
+"r7",
+18
+],
+[
+"r7",
+21
 ],
 [
 "r5",
@@ -2799,7 +2883,15 @@
 "from": [
 [
 "r7",
+18
+],
+[
+"r7",
 21
+],
+[
+"r5",
+80
 ]
 ]
 },
@@ -2813,7 +2905,11 @@
 "from": [
 [
 "r7",
-39
+84
+],
+[
+"r7",
+16
 ]
 ]
 },
@@ -3489,7 +3585,7 @@
 },
 "hatchroom": {
 "file": "parts.tsx",
-"what": "",
+"what": "door of light in a dark room",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -3503,7 +3599,7 @@
 },
 "holesea": {
 "file": "matter.tsx",
-"what": "",
+"what": "a hole in a bright sea",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -3517,7 +3613,7 @@
 },
 "ringball": {
 "file": "parts.tsx",
-"what": "",
+"what": "a ball with rings, light from one side",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -3531,7 +3627,7 @@
 },
 "windstreet": {
 "file": "matter.tsx",
-"what": "",
+"what": "wind that takes everything",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -3545,7 +3641,7 @@
 },
 "streetbolt": {
 "file": "matter.tsx",
-"what": "",
+"what": "one bolt as thick as a street",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -3559,7 +3655,7 @@
 },
 "forkwall": {
 "file": "matter.tsx",
-"what": "",
+"what": "branches of light between dark walls",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -3573,7 +3669,7 @@
 },
 "citywave": {
 "file": "matter.tsx",
-"what": "",
+"what": "a sound over a city",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -3587,7 +3683,7 @@
 },
 "firesea": {
 "file": "parts.tsx",
-"what": "",
+"what": "heat without end",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -3601,7 +3697,7 @@
 },
 "whirlfall": {
 "file": "parts.tsx",
-"what": "",
+"what": "fall into a whirl of light",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -3615,7 +3711,7 @@
 },
 "crystalland": {
 "file": "matter.tsx",
-"what": "",
+"what": "hard light country",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -3629,7 +3725,7 @@
 },
 "fieldball": {
 "file": "parts.tsx",
-"what": "",
+"what": "field lines are wild",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -3643,7 +3739,7 @@
 },
 "speckmist": {
 "file": "matter.tsx",
-"what": "",
+"what": "treasure in the mist",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -3657,7 +3753,7 @@
 },
 "layercut": {
 "file": "matter.tsx",
-"what": "",
+"what": "layers down to the core",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -3671,7 +3767,7 @@
 },
 "guardarms": {
 "file": "life.tsx",
-"what": "",
+"what": "guards with long arms come",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -3685,7 +3781,7 @@
 },
 "ruffwatch": {
 "file": "life.tsx",
-"what": "",
+"what": "one of many is chosen",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -3699,7 +3795,7 @@
 },
 "legcrowd": {
 "file": "life.tsx",
-"what": "",
+"what": "one is ill among healthy ones",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -3713,7 +3809,7 @@
 },
 "germcoast": {
 "file": "life.tsx",
-"what": "",
+"what": "germs land on a giant coast",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -3727,7 +3823,7 @@
 },
 "swellwall": {
 "file": "life.tsx",
-"what": "",
+"what": "one cell grows wild in the wall",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -3741,7 +3837,7 @@
 },
 "beastrow": {
 "file": "life.tsx",
-"what": "",
+"what": "who carried it",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -3755,7 +3851,7 @@
 },
 "greategg": {
 "file": "life.tsx",
-"what": "",
+"what": "the race to the egg",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -3769,7 +3865,7 @@
 },
 "eyejungle": {
 "file": "life.tsx",
-"what": "",
+"what": "something looks out of the leaves",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -3783,7 +3879,7 @@
 },
 "brainmap": {
 "file": "life.tsx",
-"what": "",
+"what": "places of the brain get names",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -3797,7 +3893,7 @@
 },
 "nervedirt": {
 "file": "life.tsx",
-"what": "",
+"what": "dirt sticks to the nerves",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -3811,7 +3907,7 @@
 },
 "nervecross": {
 "file": "life.tsx",
-"what": "",
+"what": "points cross the gap",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -3825,7 +3921,7 @@
 },
 "antduel": {
 "file": "life.tsx",
-"what": "",
+"what": "two warriors",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -3839,7 +3935,7 @@
 },
 "reefsun": {
 "file": "life.tsx",
-"what": "",
+"what": "life in the light of the sea",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -3853,7 +3949,7 @@
 },
 "flyerland": {
 "file": "life.tsx",
-"what": "",
+"what": "a world long before us",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -3867,7 +3963,7 @@
 },
 "pipeground": {
 "file": "life.tsx",
-"what": "",
+"what": "water is taken out of the ground",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -4434,6 +4530,10 @@
 "props": "id,t,x,y,r=200,hot=0,lon=20,turn=7,tilt=12,c=['#1ce82c','#9cfc1c','#dcfcf8','#0c74b4']",
 "from": [
 [
+"r11",
+0
+],
+[
 "r6",
 215
 ]
@@ -4863,6 +4963,10 @@
 "fault": "",
 "props": "id,y=330,c=['#6c1c1c','#f0901c','#d8701c','#a8481c']",
 "from": [
+[
+"r11",
+7
+],
 [
 "r11",
 9
@@ -6326,8 +6430,16 @@
 "props": "id,d,c,dx=9,dy=9,g,sh=2.6,children,...q",
 "from": [
 [
+"r8",
+15
+],
+[
 "r5",
 8
+],
+[
+"r5",
+49
 ],
 [
 "r2",
@@ -6364,14 +6476,6 @@
 [
 "r9",
 19
-],
-[
-"r8",
-15
-],
-[
-"r5",
-79
 ]
 ]
 },
@@ -6385,11 +6489,19 @@
 "from": [
 [
 "r5",
+80
+],
+[
+"r5",
 8
 ],
 [
 "r5",
 12
+],
+[
+"r5",
+49
 ],
 [
 "r2",
@@ -6420,16 +6532,8 @@
 10
 ],
 [
-"r11",
-2
-],
-[
-"r11",
-15
-],
-[
-"r4",
-3
+"r10",
+21
 ]
 ]
 },
@@ -6687,6 +6791,14 @@
 [
 "r8",
 15
+],
+[
+"r8",
+18
+],
+[
+"r8",
+7
 ]
 ]
 },
@@ -6711,7 +6823,12 @@
 "mark": "weak",
 "fault": "not judged yet",
 "props": "x,y,r=34,a=0",
-"from": []
+"from": [
+[
+"r8",
+15
+]
+]
 },
 "CurlWave": {
 "file": "forces.tsx",
@@ -6863,7 +6980,11 @@
 "from": [
 [
 "r7",
-22
+57
+],
+[
+"r7",
+81
 ]
 ]
 },
@@ -6904,8 +7025,8 @@
 "props": "t,x,y,h=300,r=0,c='#24063c',on='#ffe48c',lit=1",
 "from": [
 [
-"r7",
-22
+"r11",
+10
 ]
 ]
 },
@@ -6920,6 +7041,10 @@
 [
 "r7",
 22
+],
+[
+"r11",
+10
 ]
 ]
 },
@@ -7030,8 +7155,8 @@
 "props": "x,y,r=9,a=0,c=['#ff9c94','#f02c44','#a40c3c']",
 "from": [
 [
-"r10",
-6
+"r3",
+35
 ]
 ]
 },
@@ -7416,8 +7541,20 @@
 "props": "t,x,y,k=1,c='#ffffff',i=0",
 "from": [
 [
+"r5",
+59
+],
+[
+"r5",
+78
+],
+[
 "r6",
 35
+],
+[
+"r5",
+51
 ]
 ]
 },
@@ -7859,6 +7996,10 @@
 "props": "id,t,x,y,k=1,f=1,beat=3.6,pitch=30,yaw=18,c=['#fff4b8','#a83c5c','#3c1444','#e85c4c','#fcb45c','#fcd45c']",
 "from": [
 [
+"r11",
+1
+],
+[
 "r6",
 35
 ]
@@ -7873,8 +8014,32 @@
 "props": "id,s",
 "from": [
 [
+"r5",
+19
+],
+[
+"r5",
+63
+],
+[
+"r8",
+20
+],
+[
+"r9",
+18
+],
+[
+"r5",
+33
+],
+[
 "r7",
-73
+71
+],
+[
+"r7",
+43
 ]
 ]
 },
@@ -7922,7 +8087,7 @@
 },
 "towerleap": {
 "file": "systems.tsx",
-"what": "",
+"what": "it leaps to the next machine",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -7936,7 +8101,7 @@
 },
 "cardchain": {
 "file": "systems.tsx",
-"what": "",
+"what": "from one to the other up to the lock",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -7950,7 +8115,7 @@
 },
 "ballstems": {
 "file": "systems.tsx",
-"what": "",
+"what": "a forest of knots",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -7964,7 +8129,7 @@
 },
 "readinglight": {
 "file": "works.tsx",
-"what": "",
+"what": "what they read frightens",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -7978,7 +8143,7 @@
 },
 "newspile": {
 "file": "places.tsx",
-"what": "",
+"what": "everybody writes about it",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -7992,7 +8157,7 @@
 },
 "stagelight": {
 "file": "works.tsx",
-"what": "",
+"what": "one speaks to all",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8006,7 +8171,7 @@
 },
 "threewitness": {
 "file": "systems.tsx",
-"what": "",
+"what": "three who know",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8020,7 +8185,7 @@
 },
 "papertowers": {
 "file": "works.tsx",
-"what": "",
+"what": "a mountain of paper",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8034,7 +8199,7 @@
 },
 "mazewalk": {
 "file": "systems.tsx",
-"what": "",
+"what": "a way through",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8048,7 +8213,7 @@
 },
 "signplates": {
 "file": "works.tsx",
-"what": "",
+"what": "one after the other falls",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8062,7 +8227,7 @@
 },
 "eyecrowd": {
 "file": "systems.tsx",
-"what": "",
+"what": "all look at one thing",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8076,7 +8241,7 @@
 },
 "globecrack": {
 "file": "systems.tsx",
-"what": "",
+"what": "it reaches the whole world",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8090,7 +8255,7 @@
 },
 "circuitmat": {
 "file": "systems.tsx",
-"what": "",
+"what": "it spreads through the lines",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8104,7 +8269,7 @@
 },
 "laptopdesk": {
 "file": "systems.tsx",
-"what": "",
+"what": "it loads on one desk",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8118,7 +8283,7 @@
 },
 "stonesea": {
 "file": "found.tsx",
-"what": "",
+"what": "the ring is made of stones",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8132,7 +8297,7 @@
 },
 "flightdeck": {
 "file": "works.tsx",
-"what": "",
+"what": "the sea comes nearer",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8146,7 +8311,7 @@
 },
 "stormland": {
 "file": "places.tsx",
-"what": "",
+"what": "a storm as large as a land",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8160,7 +8325,7 @@
 },
 "stormeye": {
 "file": "found.tsx",
-"what": "",
+"what": "how small the ship is",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8174,7 +8339,7 @@
 },
 "gaugelist": {
 "file": "systems.tsx",
-"what": "",
+"what": "what waits there",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8188,7 +8353,7 @@
 },
 "visorrings": {
 "file": "places.tsx",
-"what": "",
+"what": "something calls from below",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8202,7 +8367,7 @@
 },
 "suithead": {
 "file": "places.tsx",
-"what": "",
+"what": "what was that",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8216,7 +8381,7 @@
 },
 "rayhills": {
 "file": "found.tsx",
-"what": "",
+"what": "the sound runs over the hills",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8230,7 +8395,7 @@
 },
 "planetcut": {
 "file": "everyday.tsx",
-"what": "",
+"what": "what lies under the skin",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8244,7 +8409,7 @@
 },
 "twoboards": {
 "file": "systems.tsx",
-"what": "",
+"what": "one is open, one is locked",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8258,7 +8423,7 @@
 },
 "eyenear": {
 "file": "everyday.tsx",
-"what": "",
+"what": "the fall seen in one eye",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8272,7 +8437,7 @@
 },
 "icepress": {
 "file": "systems.tsx",
-"what": "",
+"what": "pressed from all sides",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8286,7 +8451,7 @@
 },
 "balllattice": {
 "file": "places.tsx",
-"what": "",
+"what": "everything finds its place",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8300,7 +8465,7 @@
 },
 "gemhand": {
 "file": "works.tsx",
-"what": "",
+"what": "the find in the hand",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8314,7 +8479,7 @@
 },
 "ballshells": {
 "file": "found.tsx",
-"what": "",
+"what": "what lies in what",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8328,7 +8493,7 @@
 },
 "blockshaft": {
 "file": "places.tsx",
-"what": "",
+"what": "through the hard wall",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8342,7 +8507,7 @@
 },
 "bore": {
 "file": "systems.tsx",
-"what": "",
+"what": "a line goes down",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8356,7 +8521,7 @@
 },
 "airscale": {
 "file": "systems.tsx",
-"what": "",
+"what": "how deep we are",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8370,7 +8535,7 @@
 },
 "colourwhirl": {
 "file": "systems.tsx",
-"what": "",
+"what": "all runs together",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8384,7 +8549,7 @@
 },
 "choiceboard": {
 "file": "systems.tsx",
-"what": "",
+"what": "where to next",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8398,7 +8563,7 @@
 },
 "netbody": {
 "file": "systems.tsx",
-"what": "",
+"what": "the net runs through the whole body",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8412,7 +8577,7 @@
 },
 "growthwall": {
 "file": "found.tsx",
-"what": "",
+"what": "it takes the room of others",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8426,7 +8591,7 @@
 },
 "firemount": {
 "file": "everyday.tsx",
-"what": "",
+"what": "it breaks out",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8440,7 +8605,7 @@
 },
 "skycar": {
 "file": "places.tsx",
-"what": "",
+"what": "a town above the clouds",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8454,7 +8619,7 @@
 },
 "roomcell": {
 "file": "systems.tsx",
-"what": "",
+"what": "a room with thick walls",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8468,7 +8633,7 @@
 },
 "runghelix": {
 "file": "places.tsx",
-"what": "",
+"what": "a part that does not belong",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8482,7 +8647,7 @@
 },
 "stringroad": {
 "file": "found.tsx",
-"what": "",
+"what": "three stops on one string",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8496,7 +8661,7 @@
 },
 "crowdone": {
 "file": "places.tsx",
-"what": "",
+"what": "one among all",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8510,7 +8675,7 @@
 },
 "pondnight": {
 "file": "found.tsx",
-"what": "",
+"what": "it has seen us",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8524,7 +8689,7 @@
 },
 "famthree": {
 "file": "found.tsx",
-"what": "",
+"what": "three belong together",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8538,7 +8703,7 @@
 },
 "sickward": {
 "file": "everyday.tsx",
-"what": "",
+"what": "something is wrong and they know it",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8552,7 +8717,7 @@
 },
 "foodcounter": {
 "file": "everyday.tsx",
-"what": "",
+"what": "a full cup",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8566,7 +8731,7 @@
 },
 "openhead": {
 "file": "systems.tsx",
-"what": "",
+"what": "inside the head",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8580,7 +8745,7 @@
 },
 "dolphinhead": {
 "file": "everyday.tsx",
-"what": "",
+"what": "one half sleeps",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8594,7 +8759,7 @@
 },
 "burgershop": {
 "file": "found.tsx",
-"what": "",
+"what": "something to eat",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8608,7 +8773,7 @@
 },
 "fillorgan": {
 "file": "systems.tsx",
-"what": "",
+"what": "it fills and empties",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8622,7 +8787,7 @@
 },
 "shearcut": {
 "file": "places.tsx",
-"what": "",
+"what": "one cut and it falls",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8636,7 +8801,7 @@
 },
 "sidewalk": {
 "file": "found.tsx",
-"what": "",
+"what": "off we go",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8650,7 +8815,7 @@
 },
 "sinkbody": {
 "file": "places.tsx",
-"what": "",
+"what": "down and out of sight",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8664,7 +8829,7 @@
 },
 "cloudburst": {
 "file": "found.tsx",
-"what": "",
+"what": "it hits the middle",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8678,7 +8843,7 @@
 },
 "galaxies": {
 "file": "found.tsx",
-"what": "",
+"what": "every wheel is a crowd",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8692,7 +8857,7 @@
 },
 "hottown": {
 "file": "found.tsx",
-"what": "",
+"what": "many live on one hill",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8706,7 +8871,7 @@
 },
 "snowday": {
 "file": "everyday.tsx",
-"what": "",
+"what": "a cold friendly day",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8720,7 +8885,7 @@
 },
 "swampisle": {
 "file": "places.tsx",
-"what": "",
+"what": "the house goes under",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8734,7 +8899,7 @@
 },
 "pencilhand": {
 "file": "works.tsx",
-"what": "",
+"what": "a title is written",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8748,7 +8913,7 @@
 },
 "loopgraph": {
 "file": "systems.tsx",
-"what": "",
+"what": "two go apart and meet again",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8762,7 +8927,7 @@
 },
 "musicroom": {
 "file": "works.tsx",
-"what": "",
+"what": "music from hands",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8776,7 +8941,7 @@
 },
 "paintroom": {
 "file": "works.tsx",
-"what": "",
+"what": "where a picture starts",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8790,7 +8955,7 @@
 },
 "typetable": {
 "file": "places.tsx",
-"what": "",
+"what": "the page is still empty",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8804,7 +8969,7 @@
 },
 "twistlight": {
 "file": "systems.tsx",
-"what": "",
+"what": "two that carry each other",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8818,7 +8983,7 @@
 },
 "coinhand": {
 "file": "works.tsx",
-"what": "",
+"what": "a gift of light",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8832,7 +8997,7 @@
 },
 "workshop": {
 "file": "everyday.tsx",
-"what": "",
+"what": "where ideas are made",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8846,7 +9011,7 @@
 },
 "pullpush": {
 "file": "systems.tsx",
-"what": "",
+"what": "pull and push in balance",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8860,7 +9025,7 @@
 },
 "raybench": {
 "file": "works.tsx",
-"what": "",
+"what": "plants pass under a ray",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8874,7 +9039,7 @@
 },
 "carplant": {
 "file": "works.tsx",
-"what": "",
+"what": "machines build a car",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8888,7 +9053,7 @@
 },
 "firstfire": {
 "file": "works.tsx",
-"what": "",
+"what": "the first fire",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8902,7 +9067,7 @@
 },
 "eatplace": {
 "file": "found.tsx",
-"what": "",
+"what": "lunch as always",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8916,7 +9081,7 @@
 },
 "reactorcut": {
 "file": "works.tsx",
-"what": "",
+"what": "two hearts of heat",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8930,7 +9095,7 @@
 },
 "starjet": {
 "file": "places.tsx",
-"what": "",
+"what": "a light that eats stones",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8944,7 +9109,7 @@
 },
 "cloudship": {
 "file": "works.tsx",
-"what": "",
+"what": "a city that hangs in the clouds",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8958,7 +9123,7 @@
 },
 "worldbreak": {
 "file": "works.tsx",
-"what": "",
+"what": "a ray breaks a world",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8972,7 +9137,7 @@
 },
 "typeclose": {
 "file": "works.tsx",
-"what": "",
+"what": "letters become a picture",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -8986,7 +9151,7 @@
 },
 "talkpane": {
 "file": "systems.tsx",
-"what": "",
+"what": "a question and its answer",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9000,7 +9165,7 @@
 },
 "boughbirds": {
 "file": "found.tsx",
-"what": "",
+"what": "three on a bough",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9014,7 +9179,7 @@
 },
 "tapglobe": {
 "file": "places.tsx",
-"what": "",
+"what": "it runs out",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9028,7 +9193,7 @@
 },
 "sunlake": {
 "file": "places.tsx",
-"what": "",
+"what": "the lake gets smaller",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9042,7 +9207,7 @@
 },
 "rainmeadow": {
 "file": "found.tsx",
-"what": "",
+"what": "they push the sun away",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9056,7 +9221,7 @@
 },
 "pipeworlds": {
 "file": "everyday.tsx",
-"what": "",
+"what": "where all of it goes",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9070,7 +9235,7 @@
 },
 "raintank": {
 "file": "everyday.tsx",
-"what": "",
+"what": "it fills slowly",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9084,7 +9249,7 @@
 },
 "earthwater": {
 "file": "places.tsx",
-"what": "",
+"what": "the store below us",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9098,7 +9263,7 @@
 },
 "drytap": {
 "file": "places.tsx",
-"what": "",
+"what": "the tap is dry",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9112,7 +9277,7 @@
 },
 "dryroad": {
 "file": "systems.tsx",
-"what": "",
+"what": "all want to leave",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9126,7 +9291,7 @@
 },
 "twobanks": {
 "file": "everyday.tsx",
-"what": "",
+"what": "one river and two sides",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9140,7 +9305,7 @@
 },
 "cloudblast": {
 "file": "everyday.tsx",
-"what": "",
+"what": "then it blows up",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9154,7 +9319,7 @@
 },
 "waterring": {
 "file": "found.tsx",
-"what": "",
+"what": "no drop is lost",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9168,7 +9333,7 @@
 },
 "coinbox": {
 "file": "places.tsx",
-"what": "",
+"what": "a small help",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9182,7 +9347,7 @@
 },
 "notepile": {
 "file": "systems.tsx",
-"what": "",
+"what": "what comes back",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9196,7 +9361,7 @@
 },
 "drysea": {
 "file": "everyday.tsx",
-"what": "",
+"what": "here was a sea",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9210,7 +9375,7 @@
 },
 "dishtray": {
 "file": "found.tsx",
-"what": "",
+"what": "twelve tries at once",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9224,7 +9389,7 @@
 },
 "needleday": {
 "file": "everyday.tsx",
-"what": "",
+"what": "the danger and the answer",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9238,7 +9403,7 @@
 },
 "hookcell": {
 "file": "systems.tsx",
-"what": "",
+"what": "hooks for every guest",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9252,7 +9417,7 @@
 },
 "pillrow": {
 "file": "everyday.tsx",
-"what": "",
+"what": "three ways to help",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9266,7 +9431,7 @@
 },
 "bonepair": {
 "file": "everyday.tsx",
-"what": "",
+"what": "two ways of the same length",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9280,7 +9445,7 @@
 },
 "jartable": {
 "file": "everyday.tsx",
-"what": "",
+"what": "what stands on the table has a price",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9294,7 +9459,7 @@
 },
 "hotmap": {
 "file": "everyday.tsx",
-"what": "",
+"what": "where it burns",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9308,7 +9473,7 @@
 },
 "timestems": {
 "file": "places.tsx",
-"what": "",
+"what": "step after step",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9322,7 +9487,7 @@
 },
 "parceldrop": {
 "file": "everyday.tsx",
-"what": "",
+"what": "help falls from above",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9336,7 +9501,7 @@
 },
 "redbeds": {
 "file": "everyday.tsx",
-"what": "",
+"what": "three beds and no help",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9350,7 +9515,7 @@
 },
 "graveline": {
 "file": "places.tsx",
-"what": "",
+"what": "so many before us",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9364,7 +9529,7 @@
 },
 "microlab": {
 "file": "everyday.tsx",
-"what": "",
+"what": "somebody looks closer",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9378,7 +9543,7 @@
 },
 "wombwhole": {
 "file": "found.tsx",
-"what": "",
+"what": "the organ and its lining",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9392,7 +9557,7 @@
 },
 "wombnear": {
 "file": "found.tsx",
-"what": "",
+"what": "the wall grows",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9406,7 +9571,7 @@
 },
 "eggfield": {
 "file": "found.tsx",
-"what": "",
+"what": "only one stays awake",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9420,7 +9585,7 @@
 },
 "couchnight": {
 "file": "everyday.tsx",
-"what": "",
+"what": "a bad evening",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9434,7 +9599,7 @@
 },
 "nervecup": {
 "file": "places.tsx",
-"what": "",
+"what": "a message lands",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9448,7 +9613,7 @@
 },
 "stormheap": {
 "file": "found.tsx",
-"what": "",
+"what": "lit from inside",
 "words": "",
 "mark": "new",
 "fault": "",
@@ -9485,8 +9650,16 @@
 13
 ],
 [
+"r10",
+21
+],
+[
 "r11",
 15
+],
+[
+"r3",
+35
 ],
 [
 "r5",
@@ -9865,7 +10038,12 @@
 "mark": "good",
 "fault": "approved by the user in its whole scene; drawn for that view and size only",
 "props": "id,t,x,y,k=1,c=['#5c74fc','#28209c','#140c5c','#ece4ff','#a48cfc','#ffc02c','#fc6c3c']",
-"from": []
+"from": [
+[
+"r5",
+13
+]
+]
 },
 "RaptorFront": {
 "file": "beasts.tsx",
@@ -9874,7 +10052,12 @@
 "mark": "good",
 "fault": "approved by the user in its whole scene; drawn for that view and size only",
 "props": "id,t,w,x,y,k=1,bite=0,c=['#6ca4ff','#3454f4','#2024a4','#140c5c','#ff6c2c','#8ce4fc']",
-"from": []
+"from": [
+[
+"r5",
+10
+]
+]
 },
 "Prey": {
 "file": "beasts.tsx",
@@ -9883,7 +10066,12 @@
 "mark": "good",
 "fault": "approved by the user in its whole scene; drawn for that view and size only",
 "props": "x,y,k=1,way=0,s=0,c=['#ffb03c','#f0641c','#7c1c3c']",
-"from": []
+"from": [
+[
+"r5",
+10
+]
+]
 },
 "Gazelle": {
 "file": "beasts.tsx",
@@ -9892,7 +10080,16 @@
 "mark": "good",
 "fault": "approved by the user in its whole scene; drawn for that view and size only",
 "props": "x,y,k=1,f=1,t,hop=0,c='#c8341c'",
-"from": []
+"from": [
+[
+"r5",
+10
+],
+[
+"r5",
+80
+]
+]
 },
 "RunFox": {
 "file": "forces.tsx",
@@ -9901,7 +10098,12 @@
 "mark": "good",
 "fault": "approved by the user in its whole scene; drawn for that view and size only",
 "props": "id,t,x,y,k=1,c=['#5c6cc8','#2c2c7c','#140c44'],hot='#ff9c2c'",
-"from": []
+"from": [
+[
+"r7",
+57
+]
+]
 },
 "RamNear": {
 "file": "forces.tsx",
@@ -9919,7 +10121,12 @@
 "mark": "good",
 "fault": "approved by the user in its whole scene; drawn for that view and size only",
 "props": "id,t,x,y,k=1,q=[0,.4],c=['#ffc45c','#f0702c','#8c1c4c']",
-"from": []
+"from": [
+[
+"r11",
+10
+]
+]
 },
 "FallParrot": {
 "file": "forces.tsx",
@@ -9928,7 +10135,12 @@
 "mark": "good",
 "fault": "approved by the user in its whole scene; drawn for that view and size only",
 "props": "id,t,x,y,k=1,r=0",
-"from": []
+"from": [
+[
+"r2",
+22
+]
+]
 },
 "SkiFlee": {
 "file": "forces.tsx",
@@ -9964,7 +10176,12 @@
 "mark": "good",
 "fault": "rebuilt on Folk after the user refused the old bodies; not yet seen by the user",
 "props": "id,t,x,y,k=1,c,ph=0,bag=0,sh='#a41c54',lx=1",
-"from": []
+"from": [
+[
+"r7",
+21
+]
+]
 },
 "MarketWalker": {
 "file": "wheels.tsx",
@@ -9973,7 +10190,12 @@
 "mark": "good",
 "fault": "rebuilt on Folk after the user refused the old bodies; not yet seen by the user",
 "props": "id,t,x,y,k=1,kind='cap',ph=0,f=1,sh='#ec8c30',c",
-"from": []
+"from": [
+[
+"r5",
+53
+]
+]
 },
 "RunnerTop": {
 "file": "common.tsx",
@@ -10009,7 +10231,12 @@
 "mark": "good",
 "fault": "approved by the user in its whole scene; drawn for that view and size only",
 "props": "id,t,x,y,k=1,a=0",
-"from": []
+"from": [
+[
+"r7",
+7
+]
+]
 },
 "trainbridge": {
 "file": "wheels.tsx",
@@ -11083,7 +11310,12 @@
 "mark": "good",
 "fault": "",
 "props": "id,a,e,b,w,s,c,l=[-.6,-.8],g,rim=0",
-"from": []
+"from": [
+[
+"r7",
+7
+]
+]
 },
 "Shoe": {
 "file": "bodies.tsx",
@@ -11119,7 +11351,12 @@
 "mark": "good",
 "fault": "only walks, only seen half from the side; not yet seen by the user",
 "props": "id,t,k=1,f=1,speed=.95,phase=.1,yaw=-62,c,hold,head,neck,mark,lean=-6,grip,dip=0",
-"from": []
+"from": [
+[
+"r7",
+21
+]
+]
 },
 "PointHand": {
 "file": "bodies.tsx",
@@ -11128,7 +11365,12 @@
 "mark": "good",
 "fault": "only the pointing pose; not yet seen by the user",
 "props": "x,y,a=0,m=1,k=1,c",
-"from": []
+"from": [
+[
+"r4",
+0
+]
+]
 },
 "RestHand": {
 "file": "bodies.tsx",
@@ -11137,7 +11379,12 @@
 "mark": "good",
 "fault": "not for near views; not yet seen by the user",
 "props": "x,y,a=90,m=1,k=1,c",
-"from": []
+"from": [
+[
+"r7",
+7
+]
+]
 },
 "Boot": {
 "file": "bodies.tsx",
@@ -11145,7 +11392,12 @@
 "words": "boot shoe foot",
 "mark": "good",
 "fault": "not yet seen by the user",
-"from": [],
+"from": [
+[
+"r5",
+12
+]
+],
 "props": "id,kn,an,a=0,f=1,k=1,c,up=44"
 },
 "RootLimb": {
@@ -11154,7 +11406,12 @@
 "words": "leg arm limb root hip shoulder",
 "mark": "good",
 "fault": "not yet seen by the user",
-"from": [],
+"from": [
+[
+"r7",
+7
+]
+],
 "props": "id,a,e,b,w,s,c,l=[-.6,-.8],g,rim=0,in:q=[0,40]"
 },
 "LimbOne": {
@@ -11163,7 +11420,12 @@
 "words": "limb arm leg smooth",
 "mark": "good",
 "fault": "not yet seen by the user",
-"from": [],
+"from": [
+[
+"r7",
+57
+]
+],
 "props": "id,a,e,b,w,s,c,l=[-.6,-.8],g,rim=0"
 },
 "SleeveArm": {
@@ -11172,7 +11434,12 @@
 "words": "arm sleeve hand cuff open",
 "mark": "good",
 "fault": "not yet seen by the user",
-"from": [],
+"from": [
+[
+"r5",
+12
+]
+],
 "props": "id,t,s,w,l1,l2,bend=1,hw,c,skin,cuff,turn=0,f=1,size=56,pose='open',o=1,lag=0,l=[-1,-.15],g=6,rim=0"
 },
 "Outside": {
@@ -11181,7 +11448,12 @@
 "words": "mask behind outside arm trunk",
 "mark": "good",
 "fault": "not yet seen by the user",
-"from": [],
+"from": [
+[
+"r7",
+57
+]
+],
 "props": "id,d,children"
 },
 "LoneStool": {
@@ -11727,7 +11999,17 @@
 "mark": "new",
 "fault": "edges harder than studied (.13-.21, limit .143)",
 "kind": true,
-"colours": "hall violet-indigo | house orange-coral | arms violet, cyan joints | light mint"
+"colours": "hall violet-indigo | house orange-coral | arms violet, cyan joints | light mint",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
 },
 "h_left": {
 "file": "bright1",
@@ -11736,7 +12018,13 @@
 "mark": "new",
 "fault": "edges harder than studied (.13-.21, limit .143)",
 "kind": true,
-"colours": "hall violet | things coral, orange, pink, yellow | light turquoise pool"
+"colours": "hall violet | things coral, orange, pink, yellow | light turquoise pool",
+"from": [
+[
+"r5",
+20
+]
+]
 },
 "h_year": {
 "file": "bright2",
@@ -11745,7 +12033,13 @@
 "mark": "new",
 "fault": "edges harder than studied (.13-.21, limit .143)",
 "kind": true,
-"colours": "ground teal-indigo | body coral to yellow | slips lime | funnel pink"
+"colours": "ground teal-indigo | body coral to yellow | slips lime | funnel pink",
+"from": [
+[
+"r5",
+55
+]
+]
 },
 "h_coin": {
 "file": "bright2",
@@ -11754,7 +12048,13 @@
 "mark": "new",
 "fault": "edges harder than studied (.13-.21, limit .143)",
 "kind": true,
-"colours": "sky violet-magenta | coin gold with coral rim | clouds blue and pink | plate cyan"
+"colours": "sky violet-magenta | coin gold with coral rim | clouds blue and pink | plate cyan",
+"from": [
+[
+"r5",
+42
+]
+]
 },
 "h_lock": {
 "file": "bright4",
@@ -11763,7 +12063,21 @@
 "mark": "new",
 "fault": "edges harder than studied (.13-.21, limit .143)",
 "kind": true,
-"colours": "ground violet-magenta | balls navy, then coral-pink | man orange, blue, green by feeling | light cyan"
+"colours": "ground violet-magenta | balls navy, then coral-pink | man orange, blue, green by feeling | light cyan",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
 },
 "h_exam": {
 "file": "bright5",
@@ -11772,7 +12086,17 @@
 "mark": "new",
 "fault": "edges harder than studied (.13-.21, limit .143)",
 "kind": true,
-"colours": "room blue, green, blue by feeling | bowel magenta | growth orange | helper cyan"
+"colours": "room blue, green, blue by feeling | bowel magenta | growth orange | helper cyan",
+"from": [
+[
+"r1",
+20
+],
+[
+"r9",
+3
+]
+]
 },
 "h_rust": {
 "file": "bright6",
@@ -11781,7 +12105,13 @@
 "mark": "new",
 "fault": "edges harder than studied (.13-.21, limit .143)",
 "kind": true,
-"colours": "attic indigo-blue | bicycle coral | guitar orange | light turquoise | ivy lime"
+"colours": "attic indigo-blue | bicycle coral | guitar orange | light turquoise | ivy lime",
+"from": [
+[
+"r5",
+22
+]
+]
 },
 "h_week": {
 "file": "bright6",
@@ -11790,7 +12120,17 @@
 "mark": "new",
 "fault": "edges harder than studied (.13-.21, limit .143)",
 "kind": true,
-"colours": "day yellow-orange, night violet | clock coral | table blue | lamp and bells turquoise"
+"colours": "day yellow-orange, night violet | clock coral | table blue | lamp and bells turquoise",
+"from": [
+[
+"r5",
+45
+],
+[
+"r5",
+44
+]
+]
 },
 "h_doors": {
 "file": "bright7",
@@ -11799,7 +12139,13 @@
 "mark": "new",
 "fault": "edges harder than studied (.13-.21, limit .143)",
 "kind": true,
-"colours": "hall magenta-violet | doors blue, pink, violet | danger green on black | lamps yellow"
+"colours": "hall magenta-violet | doors blue, pink, violet | danger green on black | lamps yellow",
+"from": [
+[
+"r6",
+11
+]
+]
 },
 "h_turn": {
 "file": "bright7",
@@ -11808,7 +12154,13 @@
 "mark": "new",
 "fault": "edges harder than studied (.13-.21, limit .143)",
 "kind": true,
-"colours": "night violet-blue, then meadow lime | gates sky blue | stone orange | sun yellow"
+"colours": "night violet-blue, then meadow lime | gates sky blue | stone orange | sun yellow",
+"from": [
+[
+"r7",
+4
+]
+]
 },
 "DocMitt": {
 "file": "bright5",
@@ -11873,7 +12225,13 @@
 "mark": "new",
 "fault": "edges .19 (limit .143)",
 "kind": true,
-"colours": "room violet-indigo / cradle coral-orange, blanket lime / lamp yellow / moonlight turquoise"
+"colours": "room violet-indigo / cradle coral-orange, blanket lime / lamp yellow / moonlight turquoise",
+"from": [
+[
+"r10",
+2
+]
+]
 },
 "h_hunt": {
 "file": "bright3",
@@ -11882,7 +12240,17 @@
 "mark": "new",
 "fault": "edges .19 (limit .143)",
 "kind": true,
-"colours": "above orange-pink, below blue-teal / clothes lime, socks mint / liquids lime, pink, orange"
+"colours": "above orange-pink, below blue-teal / clothes lime, socks mint / liquids lime, pink, orange",
+"from": [
+[
+"r3",
+16
+],
+[
+"r3",
+8
+]
+]
 },
 "OldHead8": {
 "file": "bright8",
@@ -11955,7 +12323,17 @@
 "mark": "new",
 "fault": "edges harder than studied",
 "kind": true,
-"colours": "sky blue-cyan / towers in five hues / robots violet / clothes magenta, lime"
+"colours": "sky blue-cyan / towers in five hues / robots violet / clothes magenta, lime",
+"from": [
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+]
 },
 "h_paint": {
 "file": "bright8",
@@ -11964,7 +12342,17 @@
 "mark": "new",
 "fault": "edges harder than studied",
 "kind": true,
-"colours": "room pink-gold (bliss) / cardigan violet-magenta / picture blue-green / plants green"
+"colours": "room pink-gold (bliss) / cardigan violet-magenta / picture blue-green / plants green",
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+]
+]
 },
 "ScrewStool": {
 "file": "night1",
@@ -12060,7 +12448,17 @@
 "words": "bowel body inside tunnel",
 "mark": "new",
 "fault": "edges over the limit; redrawn by H12, not judged alone",
-"props": "id,t,z0,PO,aim"
+"props": "id,t,z0,PO,aim",
+"from": [
+[
+"r1",
+20
+],
+[
+"r9",
+3
+]
+]
 },
 "OldClock": {
 "file": "night6",
@@ -12397,6 +12795,5084 @@
 "mark": "new",
 "fault": "",
 "props": "id,r=118"
+},
+"skyglow": {
+"file": "globe.tsx",
+"what": "whole background: haze at the horizon, smoke, stars",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"murk": {
+"file": "globe.tsx",
+"what": "smoke body behind a villain",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"bacterium": {
+"file": "cells.tsx",
+"what": "capsule, hairs, angry eyes",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"globe": {
+"file": "globe.tsx",
+"what": "real ball in perspective, seas in 4 tones, block cities, clouds with shadows, halo",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"swarm": {
+"file": "cells.tsx",
+"what": "many small drifting ones",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"helix": {
+"file": "story.tsx",
+"what": "two strings of balls with rungs along any path, or one string with half rungs",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"wedge": {
+"file": "story.tsx",
+"what": "body and two fingers",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"enzyme": {
+"file": "story.tsx",
+"what": "nine lumps in three colours, bright heart",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"tissue": {
+"file": "cells.tsx",
+"what": "row of long cells as wall above and below, dark mouth",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"tablehook": {
+"file": "drift.tsx",
+"what": "huge face behind a table, title in lines, two things on it, stars",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"starnet": {
+"file": "learn8.tsx",
+"what": "net of cells with eyes",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"driftoff": {
+"file": "drift.tsx",
+"what": "whole person before dusk clouds, then in a bright world",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"dropwhirl": {
+"file": "drift.tsx",
+"what": "the same world dark, three signs of fear, whirl, two words in square letters",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"tripdive": {
+"file": "drift.tsx",
+"what": "person walks, trips, falls, sinks",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"ballmix": {
+"file": "drift.tsx",
+"what": "balls of three colours with plates",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"bonedance": {
+"file": "everyday.tsx",
+"what": "what is under us",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r4",
+21
+]
+]
+},
+"glowhook": {
+"file": "organ.tsx",
+"what": "person with a ball of light in the hands, title in rims",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"organdive": {
+"file": "organ.tsx",
+"what": "one pink organ in six sizes, signs 1/3 2/3, lens at both ends",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"eggchoice": {
+"file": "organ.tsx",
+"what": "seven eggs with an eye, one opens",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"wallgrow": {
+"file": "organ.tsx",
+"what": "wall as a slope",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"emptybars": {
+"file": "organ.tsx",
+"what": "two bars, question and cross signs, golden sign",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"patternsit": {
+"file": "organ.tsx",
+"what": "full pattern that becomes a sitting person, room, table",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"bulbhits": {
+"file": "organ.tsx",
+"what": "end of a nerve, bars, balls, triangles",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"cloudrise": {
+"file": "organ.tsx",
+"what": "person with aching head, storm, small person on a raining cloud",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"medfall": {
+"file": "organ.tsx",
+"what": "things of help in a dark circle, then light",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"crowdlens": {
+"file": "organ.tsx",
+"what": "endless rows of people, round picture of the first person",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"smokehills": {
+"file": "haunts.tsx",
+"what": "whole picture: soft smoke round the frame",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"yard": {
+"file": "haunts.tsx",
+"what": "graves in planes to the horizon",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"smoketail": {
+"file": "haunts.tsx",
+"what": "thick S of smoke, one colour into another",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"scythe": {
+"file": "haunts.tsx",
+"what": "hand at its centre",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"folk": {
+"file": "people.tsx",
+"what": "small figures w 50-180: elder in a wheelchair, family, kid, one seen from behind",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"sickroom": {
+"file": "rooms.tsx",
+"what": "whole picture, the reference's own look: three beds, two lamps in dark frames, nothing else",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"dominoes": {
+"file": "haunts.tsx",
+"what": "row of people that falls",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"virus": {
+"file": "cells.tsx",
+"what": "ball, 11-15 stalks with knobs, face in the middle",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"paper": {
+"file": "press.tsx",
+"what": "newspaper, holding thumb, phone with the singer",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"singer": {
+"file": "people.tsx",
+"what": "stage figure; bust:1 = head for a newspaper",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"mobile": {
+"file": "press.tsx",
+"what": "newspaper, holding thumb, phone with the singer",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"thumb": {
+"file": "press.tsx",
+"what": "newspaper, holding thumb, phone with the singer",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"scrap": {
+"file": "press.tsx",
+"what": "torn paper with words",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"boy": {
+"file": "people.tsx",
+"what": "whole picture: profile with a carton",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"deathcurve": {
+"file": "press.tsx",
+"what": "line graph on black that grows, then its time axis slides back",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"threads": {
+"file": "haunts.tsx",
+"what": "puppet on two strings",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"girl": {
+"file": "people.tsx",
+"what": "whole picture: sick child in bed, close",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"coughcloud": {
+"file": "haunts.tsx",
+"what": "three old plagues, w 200-350",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"pox": {
+"file": "haunts.tsx",
+"what": "three old plagues, w 200-350",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"gnat": {
+"file": "haunts.tsx",
+"what": "three old plagues, w 200-350",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"oldtimes": {
+"file": "haunts.tsx",
+"what": "pyramid, coffin, graves, time strip; fits left of `street`",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"street": {
+"file": "rooms.tsx",
+"what": "whole picture: old clinic, stones, big modern hospital, blue time strip",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"lab": {
+"file": "people.tsx",
+"what": "whole picture: scientist, microscope, round window with cells and germs",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"desk": {
+"file": "people.tsx",
+"what": "the same scientist far away, w 200",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"cracktitle": {
+"file": "press.tsx",
+"what": "last word over cracked ground",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"firsttalk": {
+"file": "staged.tsx",
+"what": "small hero beside a chat, then a page of steps",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"sametask": {
+"file": "staged.tsx",
+"what": "picture split: machine and human at the same board",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"moviemonster": {
+"file": "origins.tsx",
+"what": "the machine monster, a cinema",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"typepage": {
+"file": "staged.tsx",
+"what": "typewriter and page",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"twomonths": {
+"file": "staged.tsx",
+"what": "four people at a desk, board, calendar",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"cardlesson": {
+"file": "staged.tsx",
+"what": "machine as big as a room, one with cards",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"trainer": {
+"file": "staged.tsx",
+"what": "net of balls with numbers on its links, picture left, two answers right",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"nextword": {
+"file": "learn.tsx",
+"what": "line of words, three offers with bars, small mind",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"digitwall": {
+"file": "staged.tsx",
+"what": "wall of digits, number, counter with a clock",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"feeders": {
+"file": "staged.tsx",
+"what": "crowd from behind, small mind over them in the sun",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"mirroreye": {
+"file": "learn.tsx",
+"what": "the big eye, a crowd in its pupil",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"fire": {
+"file": "globe.tsx",
+"what": "wall of flame balls, wind arcs in front",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"dome": {
+"file": "globe.tsx",
+"what": "half ball of light, ground rings, beams",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"dendritic": {
+"file": "cells.tsx",
+"what": "ball, eye-like nucleus, 25 branching arms in two tones, germs riding on them",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"helper": {
+"file": "cells.tsx",
+"what": "bumpy or spiked rim, bright heart, arms left and right",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"vessel": {
+"file": "cells.tsx",
+"what": "two rows of wall cells round a light",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"bcell": {
+"file": "cells.tsx",
+"what": "purple bean, forked receptors",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"body": {
+"file": "basic.tsx",
+"what": "side-view head with brain, teeth, neck bones; ribs, lungs, heart, bowel; green net with nodes",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"askdesk": {
+"file": "later.tsx",
+"what": "YOU at the desk types a line into the big bar, presses, the picture can fly into the machine's eye",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"guessers": {
+"file": "future.tsx",
+"what": "hall of 27 people with answer cards under a round board",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"cointoss": {
+"file": "future.tsx",
+"what": "coin that lands on its edge",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"flagjump": {
+"file": "future.tsx",
+"what": "flag torn from a far year to a near one",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"yearroad": {
+"file": "future.tsx",
+"what": "road with dated gates",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"windowtown": {
+"file": "future.tsx",
+"what": "92 windows out, 170 on",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"hundred": {
+"file": "future.tsx",
+"what": "100 people, 59 with a book, 11 of them lose it, one looks at us",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"lungsearch": {
+"file": "later.tsx",
+"what": "one of hundreds of molecules for scarred lungs",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"trial": {
+"file": "later.tsx",
+"what": "two people blow balloons, dashed line = start; then many open ones",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"doubling": {
+"file": "later.tsx",
+"what": "rule with a stop watch, then a strip that doubles, then three steps with their own year and number (never units on the bars)",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"clearroom": {
+"file": "later.tsx",
+"what": "\"clean my room\" to the letter",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"laundry": {
+"file": "later.tsx",
+"what": "mountain of clothes",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"eyeend": {
+"file": "later.tsx",
+"what": "inside its eye: YOU and others mirrored, the order below, the answer",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"lungheart": {
+"file": "systems.tsx",
+"what": "breath and beat",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r10",
+6
+]
+]
+},
+"harvest": {
+"file": "systems.tsx",
+"what": "what the ground gave",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r11",
+9
+]
+]
+},
+"critter": {
+"file": "machines.tsx",
+"what": "our own small figure: one simple body, dark band with two eyes, feet, squares over the head",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"bitcloud": {
+"file": "machines.tsx",
+"what": "squares, full and empty",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"net": {
+"file": "machines.tsx",
+"what": "branches in four mirrored corners",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"maze": {
+"file": "machines.tsx",
+"what": "walls from a seed, plate, disc of light",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"horde": {
+"file": "machines.tsx",
+"what": "critters in rows",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"bitfield": {
+"file": "machines.tsx",
+"what": "squares, full and empty",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"thought": {
+"file": "machines.tsx",
+"what": "two halves of a figure, light branches, words",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"store": {
+"file": "machines.tsx",
+"what": "six-cornered window, pieces, beams, crowd of dots",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"islands": {
+"file": "machines.tsx",
+"what": "lying plates on two floors, strings",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"braid": {
+"file": "drama.tsx",
+"what": "two glowing lines from one point, field between them, figures at their ends, star where they meet",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"nightclouds": {
+"file": "drama.tsx",
+"what": "flat violet clouds in rings, dots, small planets",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"swamp": {
+"file": "drama.tsx",
+"what": "flat sky bands, wide flat mud plates, green arms with rolled tips, bubbles",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"islet": {
+"file": "drama.tsx",
+"what": "hospital, trees, treehouse, mast, water tower with a cross",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"fog": {
+"file": "drama.tsx",
+"what": "three sheets of colour, square pixels",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"lightfloor": {
+"file": "drama.tsx",
+"what": "heaps of sheets left and right, shaft of light, round pool, sheets and paper balls on the floor",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"flash": {
+"file": "drama.tsx",
+"what": "four-pointed star, warm glow, rose beams up left, green beams down",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"bottle": {
+"file": "story.tsx",
+"what": "glass, label, neck, lid",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"cloudgate": {
+"file": "voyage.tsx",
+"what": "rings of cloud round a hole, wind streaks, curls",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"pod": {
+"file": "voyage.tsx",
+"what": "our own explorer: round pod, window, face of light, side engines",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"storm": {
+"file": "voyage.tsx",
+"what": "pillars of light, bolts, torn clouds, cloud walls",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"soundwave": {
+"file": "voyage.tsx",
+"what": "button, line, wave",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"strata": {
+"file": "voyage.tsx",
+"what": "quarter of a ball, very near",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"cutball": {
+"file": "voyage.tsx",
+"what": "ball with an open side, rings, moons",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"board": {
+"file": "voyage.tsx",
+"what": "cards on a wall of circuits",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"flow": {
+"file": "voyage.tsx",
+"what": "noise pushed by noise, read as lines through a ring of colours",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"bokeh": {
+"file": "voyage.tsx",
+"what": "soft discs",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"crystals": {
+"file": "voyage.tsx",
+"what": "prisms over cut stones, pale haze",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"visor": {
+"file": "voyage.tsx",
+"what": "helmet from inside, lines on glass",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"t_stool": {
+"file": "tall1.tsx",
+"what": "Robots do all the work in a workshop and one human seat stays empty.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
+},
+"t_year": {
+"file": "tall2.tsx",
+"what": "Many papers with guesses are counted and turn into one year, 2116.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+55
+]
+]
+},
+"t_coin": {
+"file": "tall2.tsx",
+"what": "A coin is tossed: it can fall either way.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+42
+]
+]
+},
+"t_crib": {
+"file": "tall3.tsx",
+"what": "A baby sleeps in a cradle and a long line of years runs from her to ninety.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r10",
+2
+]
+]
+},
+"t_hunt": {
+"file": "tall3.tsx",
+"what": "A small child learns to walk while machines in a laboratory try one stuff after another and find her medicine.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r3",
+16
+],
+[
+"r3",
+8
+]
+]
+},
+"t_lock": {
+"file": "tall4.tsx",
+"what": "Medicine cannot find its way into a protein until a machine shows the shape; then millions of shapes are known.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"t_exam": {
+"file": "tall5.tsx",
+"what": "A doctor finds growths on the screen with a helper and misses one when the helper is off.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r1",
+20
+],
+[
+"r9",
+3
+]
+]
+},
+"t_rust": {
+"file": "tall6.tsx",
+"what": "A bicycle nobody rides falls apart.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+22
+]
+]
+},
+"t_week": {
+"file": "tall6.tsx",
+"what": "A man dreams of fifteen hours of work a week, and the desk of today is still full at night.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+45
+],
+[
+"r5",
+44
+]
+]
+},
+"t_doors": {
+"file": "tall7.tsx",
+"what": "One of ten doors opens on something terrible.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+11
+]
+]
+},
+"t_turn": {
+"file": "tall7.tsx",
+"what": "The light comes back and falls on more doors than stay dark.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+4
+]
+]
+},
+"t_town": {
+"file": "tall8.tsx",
+"what": "An old woman greets the morning in a green city where machines work.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+]
+},
+"t_paint": {
+"file": "tall8.tsx",
+"what": "An old woman paints happily and badly while nobody needs it.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+]
+]
+},
+"t_left": {
+"file": "tall1.tsx",
+"what": "Everybody sits together doing what they like, and one seat is free for you.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+20
+]
+]
+},
+"ballkick": {
+"file": "doers.tsx",
+"what": "one kick",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r8",
+15
+]
+]
+},
+"swimsea": {
+"file": "doers.tsx",
+"what": "on and on",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r8",
+18
+]
+]
+},
+"boxring": {
+"file": "doers.tsx",
+"what": "that one hit",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r8",
+15
+]
+]
+},
+"hammersite": {
+"file": "doers.tsx",
+"what": "nail by nail",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r8",
+15
+]
+]
+},
+"oldbench": {
+"file": "doers.tsx",
+"what": "every day the same way",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r8",
+15
+]
+]
+},
+"dancefloor": {
+"file": "doers.tsx",
+"what": "all of them",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r8",
+7
+]
+]
+},
+"xraycables": {
+"file": "water.tsx",
+"what": "head and chest in section, button, nine cables",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"brainnight": {
+"file": "water.tsx",
+"what": "brain from the side, day-night switch",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"netflood": {
+"file": "water.tsx",
+"what": "star cells on black, lumps",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"halfturns": {
+"file": "water.tsx",
+"what": "big face, open forehead, two halves",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"bodycave": {
+"file": "imagined.tsx",
+"what": "whole pictures, places for an organ, a sea animal, something that flies",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"kidney": {
+"file": "imagined.tsx",
+"what": "bean cut open: striped pyramids, pale middle, tube, two vessels, cap",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"skyrush": {
+"file": "imagined.tsx",
+"what": "whole pictures, places for an organ, a sea animal, something that flies",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"jetengine": {
+"file": "imagined.tsx",
+"what": "shell cut open, fan, wheels, fire, tail, pylon",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"seabed": {
+"file": "imagined.tsx",
+"what": "whole pictures, places for an organ, a sea animal, something that flies",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"octopus": {
+"file": "imagined.tsx",
+"what": "bag, raised eyes, eight arms with suckers, funnel",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"priceweight": {
+"file": "staged.tsx",
+"what": "scale, same loaf, notes from a wallet, window with day and night",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"fearshadow": {
+"file": "imagined.tsx",
+"what": "cat, lamp, giant shadow, child in bed",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"globetap": {
+"file": "water.tsx",
+"what": "globe with a tap, title",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"lakerain": {
+"file": "water.tsx",
+"what": "sun, lake, switch, cross clouds",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"pipestank": {
+"file": "water.tsx",
+"what": "three round windows on pipes, glass tank",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"aquifersink": {
+"file": "water.tsx",
+"what": "cut ground with water between stones",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"blastsky": {
+"file": "water.tsx",
+"what": "blast of round clouds by a river, sad sky",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"meterday": {
+"file": "water.tsx",
+"what": "pump with a meter, frog, cut ground",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"ringplaces": {
+"file": "water.tsx",
+"what": "five small places on a ring",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"globefill": {
+"file": "water.tsx",
+"what": "dry globe that fills",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"blast": {
+"file": "nature.tsx",
+"what": "charges, thin dark jets of unequal height, stones, pale dust at the foot",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"lavafount": {
+"file": "nature.tsx",
+"what": "crater, four layers red to yellow, 380 drops, three streams",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"geyser": {
+"file": "nature.tsx",
+"what": "dusk valley from pieces: Plume (one lobed line, four tones), fountain in four tones with falling tongues, pool with five colour rings, WideTree, Bank, Strips, L",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+18
+],
+[
+"r7",
+21
+],
+[
+"r5",
+80
+]
+]
+},
+"liftoff": {
+"file": "nature.tsx",
+"what": "rocket, tower, four-layer flame, clouds to both sides",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"meadow": {
+"file": "nature.tsx",
+"what": "sky, heaped clouds, hills, near bushes; `planes` for front and back",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"flier": {
+"file": "nature.tsx",
+"what": "bird from the side, eight feathers in a fan, wing passes the viewer",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"school": {
+"file": "nature.tsx",
+"what": "110-150 small fish in depth, light runs through",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"jelly": {
+"file": "nature.tsx",
+"what": "bell with ribs, red inside, eleven threads, five arms",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"sunstorm": {
+"file": "nature.tsx",
+"what": "rim of a sun, loops of threads with running drops, bright feet",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"twinholes": {
+"file": "nature.tsx",
+"what": "two Whirls of fat crescents with black cores and gold inside, in one violet blot, wide crescents of the shared stream",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+59
+],
+[
+"r7",
+60
+]
+]
+},
+"pulsar": {
+"file": "nature.tsx",
+"what": "BandBall, Threads with funnels of strands, faint Rings, two RayBeams on indigo night",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+84
+],
+[
+"r7",
+16
+]
+]
+},
+"cupflame": {
+"file": "nature.tsx",
+"what": "bowl of nested crescents with capsules in a round lab (Hatch), two arms with a rim in the colour of the flame, soft shadow, blurred cable near",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+4
+],
+[
+"r7",
+59
+]
+]
+},
+"heapblast": {
+"file": "parts.tsx",
+"what": "one blow, many clouds",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r11",
+11
+]
+]
+},
+"suction": {
+"file": "story.tsx",
+"what": "cone of smoke from the villain to the mouth",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"shield": {
+"file": "story.tsx",
+"what": "bands of light over the globe",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"parcel": {
+"file": "story.tsx",
+"what": "box in perspective, sign, parachute",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"bubble": {
+"file": "story.tsx",
+"what": "glass dome, shine, sparks",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"worldmap": {
+"file": "story.tsx",
+"what": "flat land with light edge",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"skull": {
+"file": "basic.tsx",
+"what": "head, sockets, teeth",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"timeline": {
+"file": "story.tsx",
+"what": "one axis with arrow, stems, years",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"faceeffort": {
+"file": "faces.tsx",
+"what": "one tiny screw takes the whole man",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+19
+]
+]
+},
+"facefear": {
+"file": "faces.tsx",
+"what": "the danger is seen in her eyes before it is seen itself",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+63
+]
+]
+},
+"facedoubt": {
+"file": "faces.tsx",
+"what": "she does not trust what she is offered",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r8",
+20
+]
+]
+},
+"facesorrow": {
+"file": "faces.tsx",
+"what": "he looks at what he could not keep alive",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r9",
+18
+]
+]
+},
+"facewonder": {
+"file": "faces.tsx",
+"what": "something small is alive in his hands",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+33
+]
+]
+},
+"faceanger": {
+"file": "faces.tsx",
+"what": "one mosquito is enough",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+71
+]
+]
+},
+"facebliss": {
+"file": "faces.tsx",
+"what": "a warm cup and nothing else to do",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r8",
+20
+]
+]
+},
+"facepain": {
+"file": "faces.tsx",
+"what": "the hammer hit the wrong nail",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+43
+]
+]
+},
+"golddish": {
+"file": "found.tsx",
+"what": "somebody listens",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+49
+]
+]
+},
+"spacehouse": {
+"file": "found.tsx",
+"what": "a house without ground",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+49
+]
+]
+},
+"breadnear": {
+"file": "found.tsx",
+"what": "look what is in it",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r10",
+21
+]
+]
+},
+"rodwater": {
+"file": "found.tsx",
+"what": "they push themselves on",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r3",
+35
+]
+]
+},
+"sidestep": {
+"file": "found.tsx",
+"what": "faster",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r8",
+15
+]
+]
+},
+"grave": {
+"file": "basic.tsx",
+"what": "4 stone forms with thickness, crack, moss, vine, grass",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"city": {
+"file": "basic.tsx",
+"what": "hospital, three kinds of towers, far skyline, lamps, bushes",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"ward": {
+"file": "anatomy.tsx",
+"what": "whole picture: beds, drips, lamps, curtains",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"hills": {
+"file": "anatomy.tsx",
+"what": "whole picture: sky, far graves, bushes, ground, near leaves",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"cell": {
+"file": "cells.tsx",
+"what": "ring of bumps in two tones, inner discs, bright nucleus",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"dna": {
+"file": "basic.tsx",
+"what": "pairs of balls with rungs",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"leaves": {
+"file": "basic.tsx",
+"what": "22 large leaves and ferns round the picture",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"pill": {
+"file": "basic.tsx",
+"what": "two colours, shine",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"killer": {
+"file": "cells.tsx",
+"what": "bumpy or spiked rim, bright heart, arms left and right",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"cavity": {
+"file": "cells.tsx",
+"what": "ragged hollow, light at the end",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"c_stool": {
+"file": "century1.tsx",
+"what": "first build of the film of the hundred years (`century1-6.tsx`): stool, calendar, coin, cradle, search in the bowel, lens, folding, protein as lock, doctor, rob",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"c_year": {
+"file": "century1.tsx",
+"what": "first build of the film of the hundred years (`century1-6.tsx`): stool, calendar, coin, cradle, search in the bowel, lens, folding, protein as lock, doctor, rob",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"c_coin": {
+"file": "century1.tsx",
+"what": "first build of the film of the hundred years (`century1-6.tsx`): stool, calendar, coin, cradle, search in the bowel, lens, folding, protein as lock, doctor, rob",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"c_crib": {
+"file": "century1.tsx",
+"what": "first build of the film of the hundred years (`century1-6.tsx`): stool, calendar, coin, cradle, search in the bowel, lens, folding, protein as lock, doctor, rob",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"c_hunt": {
+"file": "century2.tsx",
+"what": "first build of the film of the hundred years (`century1-6.tsx`): stool, calendar, coin, cradle, search in the bowel, lens, folding, protein as lock, doctor, rob",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"c_fold": {
+"file": "century2.tsx",
+"what": "first build of the film of the hundred years (`century1-6.tsx`): stool, calendar, coin, cradle, search in the bowel, lens, folding, protein as lock, doctor, rob",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"c_scope": {
+"file": "century2.tsx",
+"what": "first build of the film of the hundred years (`century1-6.tsx`): stool, calendar, coin, cradle, search in the bowel, lens, folding, protein as lock, doctor, rob",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"c_rust": {
+"file": "century3.tsx",
+"what": "first build of the film of the hundred years (`century1-6.tsx`): stool, calendar, coin, cradle, search in the bowel, lens, folding, protein as lock, doctor, rob",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"c_week": {
+"file": "century3.tsx",
+"what": "first build of the film of the hundred years (`century1-6.tsx`): stool, calendar, coin, cradle, search in the bowel, lens, folding, protein as lock, doctor, rob",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"c_doors": {
+"file": "century3.tsx",
+"what": "first build of the film of the hundred years (`century1-6.tsx`): stool, calendar, coin, cradle, search in the bowel, lens, folding, protein as lock, doctor, rob",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"c_turn": {
+"file": "century3.tsx",
+"what": "first build of the film of the hundred years (`century1-6.tsx`): stool, calendar, coin, cradle, search in the bowel, lens, folding, protein as lock, doctor, rob",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"c_paint": {
+"file": "century4.tsx",
+"what": "first build of the film of the hundred years (`century1-6.tsx`): stool, calendar, coin, cradle, search in the bowel, lens, folding, protein as lock, doctor, rob",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"c_town": {
+"file": "century4.tsx",
+"what": "first build of the film of the hundred years (`century1-6.tsx`): stool, calendar, coin, cradle, search in the bowel, lens, folding, protein as lock, doctor, rob",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"c_left": {
+"file": "century4.tsx",
+"what": "first build of the film of the hundred years (`century1-6.tsx`): stool, calendar, coin, cradle, search in the bowel, lens, folding, protein as lock, doctor, rob",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"c_lock": {
+"file": "century5.tsx",
+"what": "first build of the film of the hundred years (`century1-6.tsx`): stool, calendar, coin, cradle, search in the bowel, lens, folding, protein as lock, doctor, rob",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"c_exam": {
+"file": "century6.tsx",
+"what": "first build of the film of the hundred years (`century1-6.tsx`): stool, calendar, coin, cradle, search in the bowel, lens, folding, protein as lock, doctor, rob",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"figcrowd": {
+"file": "figure.tsx",
+"what": "the figure kit in nine places (`figure.tsx`); judges: 48, hard shade over the face, thin necks",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"figsofa": {
+"file": "figure.tsx",
+"what": "the figure kit in nine places (`figure.tsx`); judges: 48, hard shade over the face, thin necks",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"figjar": {
+"file": "figure.tsx",
+"what": "the figure kit in nine places (`figure.tsx`); judges: 48, hard shade over the face, thin necks",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"figdust": {
+"file": "figure.tsx",
+"what": "the figure kit in nine places (`figure.tsx`); judges: 48, hard shade over the face, thin necks",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"figcar": {
+"file": "figure.tsx",
+"what": "the figure kit in nine places (`figure.tsx`); judges: 48, hard shade over the face, thin necks",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"figglow": {
+"file": "figure.tsx",
+"what": "the figure kit in nine places (`figure.tsx`); judges: 48, hard shade over the face, thin necks",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"figtaste": {
+"file": "figure.tsx",
+"what": "the figure kit in nine places (`figure.tsx`); judges: 48, hard shade over the face, thin necks",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"figmap": {
+"file": "figure.tsx",
+"what": "the figure kit in nine places (`figure.tsx`); judges: 48, hard shade over the face, thin necks",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"figcliff": {
+"file": "figure.tsx",
+"what": "the figure kit in nine places (`figure.tsx`); judges: 48, hard shade over the face, thin necks",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"duo": {
+"file": "future.tsx",
+"what": "the viewer figure (YOU) and the small mind before anything",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"askline": {
+"file": "future.tsx",
+"what": "empty writing line that waits",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"gaits": {
+"file": "gait.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"actors": {
+"file": "hand.tsx",
+"what": "sheets: every pose and face of `Actor`, one hand large, all hands, the simple heads",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"mvwalk": {
+"file": "moved.tsx",
+"what": "recorded movements worn by a plain figure (`moved.tsx`)",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"mvrun": {
+"file": "moved.tsx",
+"what": "recorded movements worn by a plain figure (`moved.tsx`)",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"mvstairs": {
+"file": "moved.tsx",
+"what": "recorded movements worn by a plain figure (`moved.tsx`)",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"mvladder": {
+"file": "moved.tsx",
+"what": "recorded movements worn by a plain figure (`moved.tsx`)",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"mvlift": {
+"file": "moved.tsx",
+"what": "recorded movements worn by a plain figure (`moved.tsx`)",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"mvpush": {
+"file": "moved.tsx",
+"what": "recorded movements worn by a plain figure (`moved.tsx`)",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"mvthink": {
+"file": "moved.tsx",
+"what": "recorded movements worn by a plain figure (`moved.tsx`)",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"mvscare": {
+"file": "moved.tsx",
+"what": "recorded movements worn by a plain figure (`moved.tsx`)",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"shape": {
+"file": "night1.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"elder": {
+"file": "people.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"family": {
+"file": "people.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"kid": {
+"file": "people.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"back": {
+"file": "people.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"calendar": {
+"file": "story.tsx",
+"what": "sheet with rings",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"capsid": {
+"file": "story.tsx",
+"what": "cross-section: shell with knobs, cone, two strands, parts",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true
+},
+"Head": {
+"file": "anatomy.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "c,t",
+"from": [
+[
+"r6",
+11
+]
+]
+},
+"Win": {
+"file": "anatomy.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,w=11,h=16,on,cc,rx=2.6",
+"from": [
+[
+"r6",
+14
+]
+]
+},
+"Full": {
+"file": "anatomy.tsx",
+"what": "---- full pictures: 1280x720 around 0,0 when w is 1280 ----",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "children",
+"from": [
+[
+"r6",
+139
+]
+]
+},
+"Fill": {
+"file": "beasts.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,c",
+"from": [
+[
+"r7",
+7
+],
+[
+"r7",
+15
+],
+[
+"r7",
+57
+],
+[
+"r2",
+5
+],
+[
+"r9",
+22
+],
+[
+"r5",
+69
+],
+[
+"r5",
+10
+],
+[
+"r5",
+80
+],
+[
+"r7",
+21
+],
+[
+"r11",
+1
+],
+[
+"r5",
+45
+],
+[
+"r6",
+35
+]
+]
+},
+"Near": {
+"file": "beasts.tsx",
+"what": "near thing without sharpness, for the corners",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "d,c,b=7,o=1",
+"from": [
+[
+"r5",
+80
+],
+[
+"r11",
+1
+],
+[
+"r5",
+13
+]
+]
+},
+"Form": {
+"file": "beasts.tsx",
+"what": "one body, cut hard: flat colour, inside it whatever is drawn is held by the outline",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,d,c,children,...q",
+"from": [
+[
+"r2",
+5
+],
+[
+"r9",
+22
+],
+[
+"r11",
+1
+]
+]
+},
+"Marks": {
+"file": "beasts.tsx",
+"what": "short round marks that belong to a skin (folds, scars, hairs, seams): each [x, y, length, degrees, bend]",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "P,c,w=4,o=1,keep=3",
+"from": [
+[
+"r7",
+15
+],
+[
+"r7",
+57
+],
+[
+"r2",
+5
+],
+[
+"r5",
+69
+],
+[
+"r11",
+1
+],
+[
+"r5",
+45
+]
+]
+},
+"Look": {
+"file": "beasts.tsx",
+"what": "an eye that sees: white or iris ground, pupil, two glints, upper lid with its lash line, brow. x to the nose. mood -1 anger .. 1 care; gx gy = where it looks; open .5-1.3",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,r,t,a=0,f=1,s=0,lid,brow,line='#1c0828',iris='#ffc83c',white='#fff6e0',open=1,gx=.35,gy=.1,mood=0,every=3.1",
+"from": [
+[
+"r2",
+5
+]
+]
+},
+"CamelFront": {
+"file": "beasts.tsx",
+"what": "camel seen three-quarter from the front, comes to the right and to us; eats. ground y=0 under its breast; w = clock of its steps, fat 0-1 how full the hump is, reach 0-1 head to the twig, ch = chewing",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,k=1,w=0,adv=0,fat=0,reach=0,ch=0,twig=0,c=['#ffcc54','#fc9424','#d84c1c','#7c1434','#fff08c']",
+"from": [
+[
+"r5",
+10
+]
+]
+},
+"Hut": {
+"file": "beasts.tsx",
+"what": "round house of clay under thatch with a warm doorway. origin: middle of its foot",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,k=1,c=['#f4508c','#a81c84','#5c0c74','#fc8c3c'],hot='#ffc84c'",
+"from": [
+[
+"r11",
+1
+]
+]
+},
+"Galloper": {
+"file": "beasts.tsx",
+"what": "horse at the gallop, side, looks right; ground y=0. w = clock in strides, all feet in the air at .77-1, longest at .36; joints are keyed by hand: stifle, hock, fetlock. c=[light, body, shade, deep, ma",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,w,t,x,y,k=1,c=['#ff9440','#e43434','#a81844','#54105c','#38064c','#781450']"
+},
+"Mouse": {
+"file": "beasts.tsx",
+"what": "desert mouse sits up and listens, looks left; ground y=0. fear 0-1. c=[light, fur, shade, inside of the ear]",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,k=1,f=1,fear=0,c=['#ffd88c','#f08c3c','#a8344c','#fc7c84'],dark='#38082c'",
+"from": [
+[
+"r7",
+57
+]
+]
+},
+"Lantern": {
+"file": "beasts.tsx",
+"what": "oil lamp on a hook; origin = the hook, swings by a degrees",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,k=1,a=0,c=['#fc8c24','#a81c3c','#4c0838']",
+"from": [
+[
+"r2",
+5
+]
+]
+},
+"Soft": {
+"file": "bright.tsx",
+"what": "a closed form: run of colour from c[0] (towards the light l) to c[1], one shade c[2] cut along its own outline on the far side; g = width of the shade; glow = colour of a source beyond, a soft wash on",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,d,c=INK.violet,l=[-.6,-.8],g=14,glow,run=1,box=[-200,-200,400,400],children",
+"from": [
+[
+"r5",
+55
+]
+]
+},
+"Shine": {
+"file": "bright.tsx",
+"what": "a thing that shines: white heart, its colour, long tail. Put it BEHIND the shining thing, and tint what stands near with `glow` of Soft. rays>0 = coloured fans",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t=0,x,y,r=180,c='#5cfcc8',o=.9,heart=.12,rays=0,a=0",
+"from": [
+[
+"r5",
+55
+]
+]
+},
+"Ray": {
+"file": "bright.tsx",
+"what": "coloured beam: from the slit a-b to the patch e-f, strong at the source, gone at the end, a paler strip along one side. Colour of the light, not cream",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,a,b,e,f,c='#1ce4b4',o=.75",
+"from": [
+[
+"r10",
+2
+]
+]
+},
+"Ground": {
+"file": "bright.tsx",
+"what": "ground of TWO hues: c[0] where the light stands (x,y), c[1] around, c[2] at the edge; the edge is another hue, not black",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x=640,y=300,r=900,c=['#8c2cd4','#4c1cac','#0c2c8c']",
+"from": [
+[
+"r5",
+55
+]
+]
+},
+"Sunk": {
+"file": "bright.tsx",
+"what": "clutter that belongs to the ground: any small drawings, 12-40 of them, each with its own place, size, lean and one of the near tones. draw=(i,tone)=>shape round 0,0; at=(i)=>[x,y,size,lean]",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,n=24,at,draw,c",
+"from": [
+[
+"r5",
+55
+]
+]
+},
+"Close": {
+"file": "bright.tsx",
+"what": "out-of-focus thing near the camera at the picture's edge: a real form (leaf, flask, chair back, shoulder), dark tone of the ground",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "d,c='#1c0c64',b=7,o=1",
+"from": [
+[
+"r5",
+55
+]
+]
+},
+"MOUTH": {
+"file": "bright.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": ""
+},
+"Toon": {
+"file": "bright.tsx",
+"what": "head of the simple round people: one closed form, hair one mass, eyes white with a navy pupil, brows blunt capsules, a hint of a nose, blush. 200 high round 0,0, looks right. feel = [height of the inn",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t=0,x=0,y=0,k=1,f=1,a=0,skin=INK.peach,hair='short',hc=INK.navy,beard,glasses,look=[.5,0],lid=.12,blink=0,brow=[[0,0],[0,0]],mouth='flat',age=0,blush='#ff5c7",
+"from": [
+[
+"r1",
+20
+],
+[
+"r9",
+3
+]
+]
+},
+"Push": {
+"file": "bright1.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "s=1,x=640,y=360,children",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
+},
+"Under": {
+"file": "bright1.tsx",
+"what": "soft pool of shade under a thing, in the hue of the floor",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,a,b,o=.7,c='#1c0c84'",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
+},
+"FarOne": {
+"file": "bright1.tsx",
+"what": "one far machine as a single quiet form, only its lamp is lit",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,k,tx,ty,s,c,d,lamp"
+},
+"Beam": {
+"file": "bright1.tsx",
+"what": "the mint beam: pool on the floor and the way down to it. warm 0-1 = narrow to wide",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,id,o=1,warm=0",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
+},
+"Specks": {
+"file": "bright1.tsx",
+"what": "specks in the beam, two colours",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,id,o=1,warm=0,n=16",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
+},
+"Plate": {
+"file": "bright1.tsx",
+"what": "thick plate with a word, hangs on two cords; middle of the plate at 0,0",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,w,h=112,s,children,c=['#5a44ec','#4428cc','#3018b0'],cords=1",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
+},
+"Spoon": {
+"file": "bright1.tsx",
+"what": "cooking spoon round its middle",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id",
+"from": [
+[
+"r5",
+20
+]
+]
+},
+"Run": {
+"file": "bright2.tsx",
+"what": "straight run of colour in stage pixels: from a to b, c = [[colour, place, strength]]",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,a,b,c",
+"from": [
+[
+"r5",
+55
+],
+[
+"r5",
+42
+]
+]
+},
+"Wash": {
+"file": "bright2.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,r,c,o=1,sy=1",
+"from": [
+[
+"r5",
+55
+],
+[
+"r5",
+42
+]
+]
+},
+"STAR": {
+"file": "bright3.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": ""
+},
+"Rod": {
+"file": "bright3.tsx",
+"what": "round bar with a soft run across its width",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,a,b,w,c,m,o=1",
+"from": [
+[
+"r10",
+2
+],
+[
+"r3",
+16
+],
+[
+"r3",
+8
+]
+]
+},
+"Calm": {
+"file": "bright3.tsx",
+"what": "calm form: one soft run from light to shade, no second hard field",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "",
+"from": [
+[
+"r10",
+2
+],
+[
+"r3",
+16
+],
+[
+"r3",
+8
+]
+]
+},
+"Leg": {
+"file": "bright3.tsx",
+"what": "her leg from the trousers to the toes, one view: half to the left, towards us. H K A E T = hip knee ankle heel toe [x,y,size of a unit]; near = the leg in the light. One round sock with ball of the he",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,H,K,A,E,T,near",
+"from": [
+[
+"r3",
+16
+],
+[
+"r3",
+8
+]
+]
+},
+"Mark": {
+"file": "bright3.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,ok,k",
+"from": [
+[
+"r3",
+16
+],
+[
+"r3",
+8
+]
+]
+},
+"Slot": {
+"file": "bright4.tsx",
+"what": "opening in the form of the capsule: a fat soft lip, a deep violet hollow; glow 0-1 = warm light in it",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,glow=0,children",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"Drift": {
+"file": "bright4.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,n=26,t,v=14,k=1",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"Leaf": {
+"file": "bright4.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "i,id",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"Nook": {
+"file": "bright4.tsx",
+"what": "the room of the child behind her, sunk into the ground: measure for her height, shelf with jars, bear, window, lamp, blocks, wagon",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"Other": {
+"file": "bright4.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,v",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"Tiny": {
+"file": "bright4.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "v",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"Sleeve": {
+"file": "bright5.tsx",
+"what": "sleeve: one sausage from inside the shoulder to the wrist, with a turned cuff",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,p,e,q,w,c,l,glow,b=.95,fore=0,up=1",
+"from": [
+[
+"r1",
+20
+],
+[
+"r9",
+3
+]
+]
+},
+"Pool": {
+"file": "bright6.tsx",
+"what": "soft pool of colour on a floor or a wall",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,rx,ry,c,o=.8",
+"from": [
+[
+"r5",
+22
+],
+[
+"r5",
+45
+],
+[
+"r5",
+44
+]
+]
+},
+"Guitar": {
+"file": "bright6.tsx",
+"what": "guitar that leans, 0,0 = its foot; snap = seconds since one string broke",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,snap",
+"from": [
+[
+"r5",
+22
+]
+]
+},
+"Crust": {
+"file": "bright6.tsx",
+"what": "turquoise crust along a tube: many round spots grown together, some alone, one run that drips",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "s,n",
+"from": [
+[
+"r5",
+22
+]
+]
+},
+"Arm": {
+"file": "bright6.tsx",
+"what": "two sausages and a mitten; s = side of the elbow; a = where the fingers point; grip = fist",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "A,W,s=1,L=98,w=27,c,hc,a=0,grip=0,thumb=1,held",
+"from": [
+[
+"r6",
+109
+]
+]
+},
+"Waves": {
+"file": "bright6.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,r,u,c",
+"from": [
+[
+"r5",
+45
+],
+[
+"r5",
+44
+]
+]
+},
+"Table": {
+"file": "bright6.tsx",
+"what": "desk of one thick plate with round corners",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,c",
+"from": [
+[
+"r5",
+45
+],
+[
+"r5",
+44
+]
+]
+},
+"LG": {
+"file": "bright8.tsx",
+"what": "straight run of colour in the picture's own units: p = [x1,y1,x2,y2], c = [[colour,place,opacity]]",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,p,c",
+"from": [
+[
+"r6",
+42
+],
+[
+"r6",
+44
+],
+[
+"r5",
+29
+],
+[
+"r5",
+30
+],
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+]
+},
+"Brush8": {
+"file": "bright8.tsx",
+"what": "brush: tip at 0,0, handle along +x",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "load,L=300",
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+]
+]
+},
+"Lamp8": {
+"file": "bright8.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,r=15,t=0",
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+],
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+]
+},
+"BadCat8": {
+"file": "bright8.tsx",
+"what": "her cat as she sees it, u 0-100, v 0-125 on the canvas, q puts it there. tail 0..1 = the last proud stroke",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "q,clip,tail=0,dabs=[],leg3=false",
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+]
+]
+},
+"Flop": {
+"file": "bright8.tsx",
+"what": "one of her earlier works, drawn in tones of the wall: 0 fish with legs, 1 a face, 2 house, 3 sun with a hat, 4 a horse, she says",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "i,c",
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+]
+]
+},
+"Dawn": {
+"file": "bright8.tsx",
+"what": "round tower of the far town, quiet, two tones",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,w,h,k,c",
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+],
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+]
+},
+"Ship": {
+"file": "bright8.tsx",
+"what": "gas ship: coral, with a yellow belt and washing on a line; n 0 day .. 1 night",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,k=1,f=1,n=0,c=INK.coral,belt='#ffcc28'",
+"from": [
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+]
+},
+"Cloud8": {
+"file": "bright8.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,k=1,c",
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+]
+]
+},
+"Town8": {
+"file": "bright8.tsx",
+"what": "the town in one suit; n 0 day, 1 night; sun 0..1",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,n=0,sun=0",
+"from": [
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+]
+},
+"Balcony8": {
+"file": "bright8.tsx",
+"what": "she on her balcony, up to the waist: recorded walk, then the recorded greeting. The arm that waves leaves the trunk BEHIND it and in its colour: no round end can show on the shoulder. The other hand c",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,u,wk=.8,x,y,k,from",
+"from": [
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+]
+},
+"Dog8": {
+"file": "bright8.tsx",
+"what": "the dog that is mended: orange, ears magenta. ok 0..1 = sad .. glad",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,ok=0,paw",
+"from": [
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+]
+},
+"Glow": {
+"file": "cells.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,c,r,x=0,y=0,o=1,core=.0",
+"from": [
+[
+"r4",
+8
+]
+]
+},
+"LittleFist": {
+"file": "century1.tsx",
+"what": "a tiny shut hand of a child, thumb across, wrist goes down into the cloth",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,k=1,a=0,c=['#ffe8c4','#ffb08c','#e0687c']"
+},
+"SkyCloud": {
+"file": "century1.tsx",
+"what": "SKYCLOUD: heap of cloud with round ends and a hollow belly; rim only where the light l comes from, one softer step inside, nothing dark along its edge",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,w,h,l,c",
+"from": [
+[
+"r5",
+42
+]
+]
+},
+"Pill": {
+"file": "century2.tsx",
+"what": "the drug: one capsule of two halves, lies along x",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,a=0,k=1,glow=0",
+"from": [
+[
+"r6",
+30
+]
+]
+},
+"Mole": {
+"file": "century2.tsx",
+"what": "c = tones of the atoms [4] plus bond, light, shade",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "v,c,hi=1"
+},
+"Down": {
+"file": "century3.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,c",
+"from": [
+[
+"r8",
+15
+]
+]
+},
+"Bar": {
+"file": "century3.tsx",
+"what": "round bar between two places of a room: dark body, lit strip on the side (lx,ly)",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "a,b,w,c,d,l,lx=0,ly=-1"
+},
+"Mug": {
+"file": "century3.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,k=1,r=0,c"
+},
+"Hand5": {
+"file": "common.tsx",
+"what": "hand from its back, wrist at 0,0, fingers to the right, 100 long; four fingers of unlike length and a thumb (up; flip = below). g 0 = open, 1 = closed round something; c = lit, body, shade",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x=0,y=0,k=1,r=0,flip=1,g=0,c=['#ffc48c','#f4804c','#a4305c']"
+},
+"Stand": {
+"file": "common.tsx",
+"what": "person who stands, side view to the right (m -1 = left), 360 high, feet at 0,0. coat, leg, s = lit, body, shade; fa ba = near and far arm [elbow, hand, turn of the hand, grip, 0-1 = open palm with spr",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t=0,x=0,y=0,k=1,m=1,lean=0,coat=['#fcb84c','#ec6c34','#8c1c5c'],leg=['#3c3cbc','#1c1470'],s,head={"
+},
+"Flash": {
+"file": "drama.tsx",
+"what": "four-pointed star with warm glow, rose beams up left and green beams down",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,k=1,t,id,beam=1",
+"from": [
+[
+"r6",
+127
+]
+]
+},
+"S10": {
+"file": "drift.tsx",
+"what": "upright picture: 540 x 960",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "children"
+},
+"En": {
+"file": "drift.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "children,...q",
+"from": [
+[
+"r6",
+109
+]
+]
+},
+"Cap": {
+"file": "drift.tsx",
+"what": "words of the voice, two or three at a time, at 73% of the height",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,words,y=702,s=27"
+},
+"Star": {
+"file": "drift.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,r=0,c='#fff',o=1",
+"from": [
+[
+"r6",
+29
+]
+]
+},
+"Drifter": {
+"file": "drift.tsx",
+"what": "limbs are one thick line that bends (never two sticks); far limb darker, near arm over the body",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "j,s=1,t=0,id,flat,face={"
+},
+"Dream": {
+"file": "drift.tsx",
+"what": "t = time, o = how much of it is there, d 0..1 = dark",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,id,o=1"
+},
+"Tap": {
+"file": "faces.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "P,c,...q",
+"from": [
+[
+"r5",
+19
+],
+[
+"r5",
+63
+],
+[
+"r9",
+18
+],
+[
+"r5",
+33
+],
+[
+"r7",
+71
+],
+[
+"r8",
+20
+],
+[
+"r7",
+43
+]
+]
+},
+"NoseBig": {
+"file": "faces.tsx",
+"what": "nose: main form and its shade run out of the skin at the top (y0 to y1)",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,d,sh,c,cs,y0,y1,dot,cd,hole",
+"from": [
+[
+"r5",
+19
+],
+[
+"r8",
+20
+],
+[
+"r9",
+18
+],
+[
+"r7",
+71
+]
+]
+},
+"UG": {
+"file": "faces.tsx",
+"what": "gradient from point to point: stops [colour, place, opacity]",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,p,c",
+"from": [
+[
+"r5",
+19
+],
+[
+"r5",
+63
+],
+[
+"r8",
+20
+],
+[
+"r9",
+18
+],
+[
+"r7",
+71
+],
+[
+"r7",
+43
+]
+]
+},
+"RG": {
+"file": "faces.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,p,c",
+"from": [
+[
+"r5",
+19
+],
+[
+"r8",
+20
+],
+[
+"r5",
+33
+],
+[
+"r7",
+71
+],
+[
+"r7",
+43
+]
+]
+},
+"All": {
+"file": "faces.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "fill,o=1",
+"from": [
+[
+"r5",
+19
+],
+[
+"r5",
+63
+],
+[
+"r8",
+20
+],
+[
+"r9",
+18
+],
+[
+"r5",
+33
+],
+[
+"r7",
+71
+],
+[
+"r7",
+43
+]
+]
+},
+"EarBig": {
+"file": "faces.tsx",
+"what": "big soft ear: k size, m -1 left / 1 right side of the head, inn 1 one hook, 2 two folds, 3 a hollow",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,k=1,m=-1,a=0,c,inn=2,sx=1,o=1"
+},
+"Flood": {
+"file": "faces.tsx",
+"what": "light of a thing in the picture that floods everything near it: over head, hair and hands",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,r,c,o=.4",
+"from": [
+[
+"r5",
+19
+],
+[
+"r5",
+63
+],
+[
+"r9",
+18
+],
+[
+"r5",
+33
+]
+]
+},
+"Lit": {
+"file": "faces.tsx",
+"what": "a form with its own light, all of it inside its edge: colour c runs in from p[0,1] to p[2,3]",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,d,p,c,o=1",
+"from": [
+[
+"r5",
+19
+],
+[
+"r5",
+63
+],
+[
+"r8",
+20
+],
+[
+"r5",
+33
+]
+]
+},
+"Skin": {
+"file": "figure.tsx",
+"what": "one limb or sleeve: outline, what lies on it, then shade and light, all inside the outline",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,d,c,k,L,children",
+"from": [
+[
+"r7",
+58
+]
+]
+},
+"Hand": {
+"file": "figure.tsx",
+"what": "layer: 'back' = palm and thumb, 'front' = the fingers that come over the thing, none = both with item between",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,n,c,L,big,item,layer",
+"from": [
+[
+"r6",
+26
+]
+]
+},
+"Figure": {
+"file": "figure.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "",
+"from": [
+[
+"r2",
+2
+]
+]
+},
+"Bust": {
+"file": "figure.tsx",
+"what": "the same person from the shoulders up, for 60-80 % of the picture height: 0,0 = base of the neck, k = size (2.4 fills 430 px)",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "k=2.4,...p"
+},
+"ScarfWrap": {
+"file": "forces.tsx",
+"what": "the turns of a scarf round the neck of a standing Figure (view q), for its over",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "k=1,c=['#fff4c8','#f4c45c','#c8803c']",
+"from": [
+[
+"r2",
+2
+]
+]
+},
+"Facets": {
+"file": "forces.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,d,F,c",
+"from": [
+[
+"r5",
+9
+],
+[
+"r7",
+22
+]
+]
+},
+"Bits": {
+"file": "forces.tsx",
+"what": "marks that belong to a form and have a reason (fold, seam, crease, ripple): full at the root, thin at the end, bent; [x,y,length,turn,bend]. Two or three at a joint or fold, clearly different lengths,",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "P,c,w=.15,o=1",
+"from": [
+[
+"r6",
+53
+],
+[
+"r7",
+22
+],
+[
+"r2",
+2
+],
+[
+"r7",
+81
+],
+[
+"r7",
+57
+],
+[
+"r2",
+22
+],
+[
+"r11",
+10
+],
+[
+"r7",
+78
+],
+[
+"r3",
+24
+],
+[
+"r9",
+2
+]
+]
+},
+"Gull": {
+"file": "forces.tsx",
+"what": "gull far away, wings beat",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,x,y,k=1,i=0,c='#ffffff',e='#8c8cf0'",
+"from": [
+[
+"r7",
+81
+]
+]
+},
+"SealPup": {
+"file": "forces.tsx",
+"what": "young seal on its floe, neck and chest one curve, head turned to three quarters, flipper planted; e = 0..1 fright. 0,0 = belly on the ice, light from the left",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,k=1,e=0,q=[.7,-.5],c=['#a8b8ff','#4c5cd8','#24289c']",
+"from": [
+[
+"r7",
+81
+]
+]
+},
+"Floe": {
+"file": "forces.tsx",
+"what": "floe with a lit top and a dark side, bobs; P = its top in the picture, d = thickness",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,P,d=26,c=['#fffbe8','#8cd4dc','#1c84a4'],i=0,children",
+"from": [
+[
+"r7",
+81
+]
+]
+},
+"StreetWindow": {
+"file": "forces.tsx",
+"what": "window of a street house: frame, bars, sill; lit = 0 dark, 1 lamp inside; k = slant of the wall in degrees, who = a person who looks out and waves",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,w,h,k=0,lit=1,c=['#5c34c8','#1c0660'],on=['#fff0a0','#ffb42c','#ff6c3c'],who=0,flower=0",
+"from": [
+[
+"r11",
+10
+]
+]
+},
+"Ripples": {
+"file": "forces.tsx",
+"what": "light of a window or lamp on moving water: broken bars that get wider and thinner downwards",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,w,h,n=9,c='#ffb42c',c2,o=1",
+"from": [
+[
+"r6",
+35
+]
+]
+},
+"CharTree": {
+"file": "forces.tsx",
+"what": "tree that has burnt bare: trunk and stubs, embers in its cracks; v = which of three shapes",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,k=1,r=0,v=0,c=['#ff7c2c','#6c0c34','#34042c']",
+"from": [
+[
+"r7",
+57
+]
+]
+},
+"OopsKid": {
+"file": "forces.tsx",
+"what": "child who has done it: front view, hands fly to the head, mouth open, a small jump back; at = second of the blow; 0,0 = feet, 300 high",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,k=1,at=.3,c=['#ffd04c','#ff8c1c','#c83c5c'],sk=['#ffb48c','#e8745c','#9c2c6c']"
+},
+"RowCamel": {
+"file": "forces.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,k=1,i=0,c=['#ff9c3c','#a82c34','#5c0c3c'],cloth='#1c9cb4'",
+"from": [
+[
+"r2",
+2
+]
+]
+},
+"Bolt": {
+"file": "forces.tsx",
+"what": "bolt: thick at the cloud, thin at the ground, with side branches of their own; o = strength; P, B = trunk and branches",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,P,B=[],w=13,c='#ffffff',g='#9ce8ff',o=1",
+"from": [
+[
+"r7",
+22
+],
+[
+"r7",
+45
+]
+]
+},
+"Dust": {
+"file": "forces.tsx",
+"what": "cloud of dust that rolls out of a foot line: lobes of three sizes melt together, four tones, each sits higher and nearer to the light, the foot stays dark; c = light to dark, g = 0..1 grown, to = side",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,w=200,h=130,g=1,c,to=1",
+"from": [
+[
+"r7",
+22
+]
+]
+},
+"WatchBoat": {
+"file": "forces.tsx",
+"what": "rubber boat of two watchers, one points back at the ice, one holds on; 0,0 = water line, light from the left; e = 0..1 fright",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,k=1,r=0,e=0",
+"from": [
+[
+"r7",
+81
+]
+]
+},
+"Wake": {
+"file": "forces.tsx",
+"what": "wake or foam of still water: flat lens with torn holes, no hooks",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,w=160,h=22,c='#ffffff',c2",
+"from": [
+[
+"r6",
+35
+],
+[
+"r7",
+81
+]
+]
+},
+"Soar": {
+"file": "forces.tsx",
+"what": "sea birds that glide, seen small from behind: long narrow wings with a bend, no beat",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,x,y,k=1,i=0,c='#0c4c9c'",
+"from": [
+[
+"r6",
+35
+]
+]
+},
+"OldHouse": {
+"file": "forces.tsx",
+"what": "old town house that shakes: wall in three tones, own windows, roof of tiles or flat with a tank; things hung on it come as children (0,0 = middle of its foot); br = 0..1 its upper half breaks off alon",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,w=280,h=440,c,win=[],br=0,flat=0,children",
+"from": [
+[
+"r7",
+22
+]
+]
+},
+"SeamBall": {
+"file": "forces.tsx",
+"what": "ball in one piece with a seam, for a throw through a window; r = radius, a = turn",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,r=60,a=0,c=['#ffe8c0','#ff4c3c','#c0184c','#7c1048']",
+"from": [
+[
+"r7",
+78
+]
+]
+},
+"HolePane": {
+"file": "forces.tsx",
+"what": "pane with a hole: cracks start at the hit, run in crooked lines to the frame and fork; hole opens at br, its splinters fly to us; W = x y w h, 0..1 from at = the hit",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,W,x,y,r=96,at=.3,br=.42,c='#c8fff0',ed='#2c9cac'",
+"from": [
+[
+"r7",
+78
+]
+]
+},
+"Splinters": {
+"file": "forces.tsx",
+"what": "splinters thrown out of a hole towards us: two faces each, three sizes, few big ones; slow in the air, then they fall: fall = [how much, power of time]",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,n=13,v=1,from=0,to=360,fall=[34,2]",
+"from": [
+[
+"r7",
+78
+]
+]
+},
+"MudTree": {
+"file": "forces.tsx",
+"what": "one tree carried by mud: leans, its root plate out of the mud; 0,0 = where the mud holds it",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,k=1,r=0,c=['#d8dc3c','#3c8c2c','#0c4c3c']",
+"from": [
+[
+"r7",
+22
+]
+]
+},
+"MudRiver": {
+"file": "forces.tsx",
+"what": "slope that lets go: below a fresh scar a river of mud whose front rolls down the hill K; e = 0..1 how far",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,e,K",
+"from": [
+[
+"r7",
+22
+]
+]
+},
+"LeapRam": {
+"file": "forces.tsx",
+"what": "ram that leaps aside, three quarters to us, looks back over its shoulder at what comes; wool in one heap, neck, four real legs; 0,0 = ground under the belly",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,k=1,r=0,j=0",
+"from": [
+[
+"r7",
+22
+]
+]
+},
+"GaitShape": {
+"file": "gait.tsx",
+"what": "the plain shape in one colour: far = colour of the legs and wing on the other side",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "animal,gait,t,c='#111',far,...o"
+},
+"GaitSticks": {
+"file": "gait.tsx",
+"what": "bones for checking: near red (hind) and orange (fore), far blue and green; a ring on every planted foot",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "animal,gait,t,body=true,...o"
+},
+"Grade": {
+"file": "hand.tsx",
+"what": "last layer of a scene: everything takes the colour of the light near it and sinks into the shade colour far from it",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x=640,y=300,r=820,c='#ffd27a',sh='#2a1a80',k=.8,l=.35"
+},
+"Box3": {
+"file": "hand.tsx",
+"what": "box standing at x,y,z (middle of its foot). l = direction to the light; the faces take light or shade from it. front/side/top = drawing on that face in the size of the face",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "p,x=0,y=0,z=0,w=100,h=100,d=100,ry=0,c='#5a36d0',sh='#1a0a5c',lc='#fff0c0',l=[-.5,.7,.5],r=5,front,side,top,o=1"
+},
+"Drop": {
+"file": "hand.tsx",
+"what": "shadow on the floor under something, thrown away from the light",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "p,x,z,y=0,w=60,d=40,dx=0,dz=0,c='#10053c',o=.45"
+},
+"Taper": {
+"file": "hand.tsx",
+"what": "limb that swells and tapers through a joint, from u0 to u1 of its way",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "a,j,b,w,c,u0=0,u1=1,cap=1"
+},
+"Face": {
+"file": "hand.tsx",
+"what": "skull round long square pear heart small; eyes dot oval lid side; nose bump long round tiny; feel 0-2 = how far the feeling squeezes. head near 0,0, 74 wide. turn -1..1 (1 = to the right), eye open 0-",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "sk='#e8a274',hc='#3a1c14',hair='short',turn=.6,look=[.4,0],eye=1,brow=0,mouth='flat',beard=0,glasses=0,age=0,t=0,id='f',lash=0,white,skull='round',eyes,nose='bu",
+"from": [
+[
+"r6",
+30
+]
+]
+},
+"Actor": {
+"file": "hand.tsx",
+"what": "a whole person. toL / toR = [x,y] in the person's own drawing where that hand must be (feet 0,0). pose = Pose or [[t,name],...]; build [width,belly,height]; world [colour,share] pulls every colour to ",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x=0,y=0,s=1,flip=1,pose='stand',build=[1,1,1],sk='#e8a274',top='#e07a1c',pants='#2a2a6a',shoe='#1c0a34',coat=0,tie,toL,toR,sleeve=.52,world,lit,holdL,holdR,cut="
+},
+"Clutter": {
+"file": "hand.tsx",
+"what": "row of different small things on a shelf, never twice the same: sizes, gaps and leans vary; two near tones, some take the light",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x=0,y=0,w=600,h=80,id,c='#4a2ca8',lc='#ffb86a',lx=.5,o=1"
+},
+"Fronds": {
+"file": "hand.tsx",
+"what": "big leaves that frame a picture from a corner: sharp, two halves, sizes from large to small, moving a little. x,y = root, a = middle direction in degrees, c = [dark, light]",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,a=-60,n=6,s=1,c=['#0c4a6a','#18808c'],t=0,id"
+},
+"Motif": {
+"file": "hand.tsx",
+"what": "background as ONE motif in two or three near tones, large to small. kind: papers (pinned sheets with drawings) arches (openings one behind the other) tiles (big stones) reels (discs)",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "kind='papers',id,w=600,h=360,c='#4a2ca8',n=9,t=0"
+},
+"Slab": {
+"file": "haunts.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,s=1,c,t,i,v=0"
+},
+"Puff": {
+"file": "haunts.tsx",
+"what": "one puff cloud: union of circles, flat, lighter towards the top edge",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,c,c2,o=1,id,blur=6,t,i",
+"from": [
+[
+"r6",
+30
+]
+]
+},
+"Ball": {
+"file": "kit.tsx",
+"what": "round thing with 4 tones: body, shade crescent, light, small shine",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "r,c,id,shine=true,x=0,y=0"
+},
+"Tall": {
+"file": "kit.tsx",
+"what": "whole TALL picture (720 wide, 1280 high, 0,0 = top left): use with x:360,y:640,w:720 in a film with w 1080, h 1920",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "children",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
+},
+"Say": {
+"file": "kit.tsx",
+"what": "word inside a drawing: right to left with Arabic letters, else left to right (a=\"start\" keeps its right edge either way)",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x=0,y=0,s=30,c='#fff',children,a='middle',w=700,...q",
+"from": [
+[
+"r6",
+41
+]
+]
+},
+"Mind": {
+"file": "learn.tsx",
+"what": "our small mind: violet body, dark window, white pupil. gold 0-1 = warm light on it",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x=0,y=0,s=1,id,t=0,look=[0,0],open=1,gold=0,bits=1,halo=1",
+"from": [
+[
+"r6",
+18
+]
+]
+},
+"Reel": {
+"file": "learn.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,r,a,c='#0f6d7c'"
+},
+"Yes": {
+"file": "learn.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,k=1,ok"
+},
+"Cat": {
+"file": "learn.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "c='#f08a24',t=0,id",
+"from": [
+[
+"r6",
+107
+]
+]
+},
+"Dog": {
+"file": "learn.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "c='#b0703c',t=0"
+},
+"Photo": {
+"file": "learn.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,r=0,s=1,kind,c,bg,t,id,o=1"
+},
+"Man": {
+"file": "learn.tsx",
+"what": "head and chest of somebody at a desk; i 0-3 = hair and tie; old 0-1 turns grey and grows a beard",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s,c,h,sk,i,fx=1,t=0,old=0,run=false"
+},
+"Sign": {
+"file": "night1.tsx",
+"what": "sign of sheet metal on two cords",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "w,h=100,s,c='#6a30dc',b='#4618a4',children,cords=1,skew=0"
+},
+"DG": {
+"file": "organ.tsx",
+"what": "straight gradient between two points, in shares of the shape",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,c,p=[0,0,.4,1]"
+},
+"Sub": {
+"file": "organ.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": ""
+},
+"Fist": {
+"file": "organ.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,r=0,s=1,c",
+"from": [
+[
+"r5",
+10
+]
+]
+},
+"Light": {
+"file": "organ.tsx",
+"what": "ball of light: core, haze, rays",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,t,id,ray='#d8fff0',rays=1"
+},
+"Egg": {
+"file": "organ.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,r=0,ripe=1,t,i=0"
+},
+"Pattern": {
+"file": "organ.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t"
+},
+"Cloud": {
+"file": "organ.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,c='#142c70',t=0,i=0"
+},
+"Med": {
+"file": "organ.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "f,t"
+},
+"Singer": {
+"file": "people.tsx",
+"what": "our own singer: big curls, gold jacket, microphone; bust = head only",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,id,bust"
+},
+"Scope": {
+"file": "people.tsx",
+"what": "microscope, 300 high",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t"
+},
+"Shrub": {
+"file": "rooms.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,g,t"
+},
+"Clinic": {
+"file": "rooms.tsx",
+"what": "old hospital: long low wing and a high middle house",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,s=1,t,sick,id"
+},
+"View": {
+"file": "tall1.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "z,j=0,children",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
+},
+"TallHall": {
+"file": "tall1.tsx",
+"what": "TALLHALL: the workshop two storeys high. b = clock of all idle life (stands still in a rest), every = second when the lamps wake, dk 0-1 = it sinks. Goes from x -130 to 850 and y -260 to 1500, so the ",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,b,id,every=-9,dk=0",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
+},
+"NearBelt": {
+"file": "tall1.tsx",
+"what": "what stands nearest to us below the spoken words: a belt with big goods and two dark machines over it. dk 0-1 = it sinks, out 0-1 = the machines draw back",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "b,id,dk=0,out=0",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
+},
+"Cone": {
+"file": "tall1.tsx",
+"what": "cone of mint light from the very top down on the seat; warm 0-1 = narrow to wide",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,o=1,warm=0",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
+},
+"Motes": {
+"file": "tall1.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "b,id,o=1,warm=0,n=9",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
+},
+"TallCook": {
+"file": "tall1.tsx",
+"what": "the cook upstairs: arm from the left, stove on a lift. at = moments when it starts a toss (wind-up .14, flight .24 to .80)",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,b,id,at=[],burn=t"
+},
+"TallBuilder": {
+"file": "tall1.tsx",
+"what": "the builder: a house on a cart whose chimney will not stop growing. at = moments when a brick is set",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,b,id,at=[]"
+},
+"Curtain": {
+"file": "tall1.tsx",
+"what": "the two that make way like a curtain. open 0-1, more = still further out",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,b,id,open=0,more=0,dk=0,toss,bricks,burn",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
+},
+"TGround": {
+"file": "tall4.tsx",
+"what": "`Ground` for a tall stage: the light is a tall oval",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x=360,y=520,r=820,...q",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"SunkBit": {
+"file": "tall4.tsx",
+"what": "one thing out of a finished room: box [x,y,w,h] in the room, to = place of the middle of its foot, k = size",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,box:[x,y,w,h],to,k=1,children"
+},
+"TNook": {
+"file": "tall4.tsx",
+"what": "the child's room, stood up for a tall picture",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"Folds": {
+"file": "tall4.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"ScanCone": {
+"file": "tall4.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,a=62,q=.52,f,o=1",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"Balloons": {
+"file": "tall4.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,L=MANY,bk,o=1,wave",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"TallDesk": {
+"file": "tall6.tsx",
+"what": "desk of a tall picture: plate seen from above y 800-1080, its edge, the front with one drawer below",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,c",
+"from": [
+[
+"r5",
+45
+],
+[
+"r5",
+44
+]
+]
+},
+"HumPhone": {
+"file": "tall6.tsx",
+"what": "phone that hums on a heap of paper: 0,0 = its middle; hum 0-1",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,k=1,r=0,hum=0",
+"from": [
+[
+"r5",
+45
+],
+[
+"r5",
+44
+]
+]
+},
+"Pen": {
+"file": "tall6.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "",
+"from": [
+[
+"r5",
+45
+],
+[
+"r5",
+44
+]
+]
+},
+"TownT": {
+"file": "tall8.tsx",
+"what": "the town in one suit, made for height; n 0 day, 1 night; sun 0..1 risen; b idle clock; q size of the sun",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,b,n=0,sun=1,q=1",
+"from": [
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+]
+},
+"FoldSleeve": {
+"file": "tall8.tsx",
+"what": "sleeve that folds cleanly: one tube whose inner bend is always closed by a round fillet that touches both halves, with a small dark crease that comes with the fold. No jag in any pose between folded a",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,a,e,b,w,c,g=14,rf=15,s=.6",
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+]
+]
+},
+"Flow": {
+"file": "voyage.tsx",
+"what": "living marble: a noise pushed by two others, read as height lines through a ring of colours. size = width of one fold in units of the drawing, gain = how many times the ring of colours is run through,",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,w,h,ramp,size=150,speed=1,warp=1,gain=1.1,res=1"
+},
+"SideBrain": {
+"file": "water.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,s=1,o=1,part=0,partC='#ff8ae0'"
+},
+"HalfBrain": {
+"file": "water.tsx",
+"what": "half seen from the front, m = 1 right, -1 left",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "m,c,t"
+},
+"Sun": {
+"file": "water.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,t,look=[0,0],lid=0,sad=0"
+},
+"Mood": {
+"file": "water.tsx",
+"what": "cloud with a face: mood 1 cross, -1 worried",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,c='#a49af0',t,mood=1,flip=1,shut=0,blush=0"
+},
+"Earth": {
+"file": "water.tsx",
+"what": "globe: lvl 1 full seas .. 0 dry",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,lvl=1,t,id"
+},
+"Bones": {
+"file": "wheels.tsx",
+"what": "arm or leg of two bones with a real corner: a -> elbow e -> b, half widths w at a, e, b",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "a,e,b,w=[44,34,24],c,d",
+"from": [
+[
+"r5",
+10
+],
+[
+"r6",
+223
+],
+[
+"r5",
+51
+],
+[
+"r5",
+58
+]
+]
+},
+"Holds": {
+"file": "wheels.tsx",
+"what": "holds an edge. over: only the fingers, they come from behind over the edge at 0,0 and hang down; under: back of the hand and thumb before the edge, fingers go under it. a = slope of the edge",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,a=0,k=1,f=1,c,way='over'",
+"from": [
+[
+"r5",
+51
+]
+]
+},
+"Cuff": {
+"file": "wheels.tsx",
+"what": "end of a sleeve, across the wrist",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,a=0,w=30,h=18,c",
+"from": [
+[
+"r5",
+10
+],
+[
+"r6",
+223
+],
+[
+"r5",
+51
+],
+[
+"r5",
+58
+],
+[
+"r5",
+12
+]
+]
+},
+"Open5": {
+"file": "wheels.tsx",
+"what": "open hand, wrist at 0,0, fingers up; spread 0-1; c = light, skin, shade",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x=0,y=0,a=0,k=1,f=1,s=1,c",
+"from": [
+[
+"r5",
+12
+]
+]
+},
+"Eye3": {
+"file": "wheels.tsx",
+"what": "eye with white, upper lid, iris, two glints and brow; o = open 0-1.2",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,rx=18,ry=22,o=1,look=[0,0],c,iris='#3c0860',brow=0,bw=1,sh='round',m=1,pr=.6,lw=7",
+"from": [
+[
+"r5",
+53
+],
+[
+"r7",
+21
+]
+]
+},
+"Face34": {
+"file": "wheels.tsx",
+"what": "head three quarters, looks left (f=-1 right), about 200 wide; mood -1..1, teeth 0/1, lid 0-1, brow -1 sad .. 1 cross; hair is drawn by the caller. c = light, skin, shade, brow",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,k=1,f=1,c,look=[-4,0],mood=.6,lid=1,brow=0,teeth=0,iris,cut=1,eye={",
+"from": [
+[
+"r7",
+45
+]
+]
+},
+"Panes": {
+"file": "wheels.tsx",
+"what": "windows sunk into a wall in depth: reveal, pane, sill; lit(i,j) 0-1",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "P,n=[4,4],c,lit,w=.5,h=.56,s=1,box=[.06,.06,.94,.94],skip",
+"from": [
+[
+"r5",
+51
+],
+[
+"r5",
+53
+],
+[
+"r7",
+21
+]
+]
+},
+"SteamSoft": {
+"file": "wheels.tsx",
+"what": "steam: soft see-through wisps with round heads that open upward and fade",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,w=260,h=300,n=3,c='#ffd8a8',o=.5,lean=0",
+"from": [
+[
+"r5",
+53
+]
+]
+},
+"HatHead": {
+"file": "wheels.tsx",
+"what": "head with a work helmet, looks right (f=-1 left); hat = body, shade, seam; strap colour s",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,k=1,f=1,c,hat=['#fcd42c','#f49c1c','#f0a01c'],s='#5c1464',shine='#fffce0',...q",
+"from": [
+[
+"r5",
+12
+],
+[
+"r5",
+51
+]
+]
+},
+"HeadS": {
+"file": "wheels.tsx",
+"what": "head three quarters, looks left (f=-1 right), about 105 x 135, middle 0,0: open eyes with coloured iris, straight brow bars, small nose, mouth off the middle; hair or hat by the caller. c = skin, shad",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,k=1,f=1,c,look=[-3,0],mood=.6,open=0,brow=[3,-4],h=1,ear=1,bc,lit,iris='#1c7ca4',nose=1",
+"from": [
+[
+"r7",
+58
+],
+[
+"r7",
+7
+],
+[
+"r5",
+10
+],
+[
+"r5",
+12
+],
+[
+"r7",
+21
+]
+]
+},
+"HeadB": {
+"file": "wheels.tsx",
+"what": "head from behind and the side, looks right (f=-1 left): mass of hair, a slice of face with one eye. c = skin, shade, ink, hair, hair light",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,k=1,f=1,c,mood=.8,open=0,iris='#1c7ca4'",
+"from": [
+[
+"r5",
+58
+]
+]
+},
+"MittO": {
+"file": "wheels.tsx",
+"what": "open mitten hand, wrist at 0,0, fingers up. c = skin, shade",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x=0,y=0,a=0,k=1,f=1,c",
+"from": [
+[
+"r7",
+7
+]
+]
+},
+"Tone": {
+"file": "wheels.tsx",
+"what": "form with a shade that follows its contour: c = shade, base, light; x,y = way toward the light",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,d,c,x=12,y=-12,m=2.3,children",
+"from": [
+[
+"r5",
+10
+],
+[
+"r5",
+58
+],
+[
+"r5",
+12
+],
+[
+"r7",
+21
+]
+]
 }
 }
 }
