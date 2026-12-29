@@ -2327,7 +2327,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "t,id,B,note,noteAt=11.7",
+"props": "children,bg='#ff9c6c',fl='#3c7cf0'",
 "from": [
 [
 "r6",
@@ -3051,7 +3051,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "a,b,w,c,m",
+"props": "a,e,b,w,c,end",
 "from": [
 [
 "r6",
@@ -11954,7 +11954,7 @@
 "Full",
 "Push",
 "Down",
-"Panes",
+"Panes@wheels",
 "WingBird",
 "Bones",
 "Cuff",
@@ -12105,7 +12105,7 @@
 "Full",
 "Push",
 "Down",
-"Panes",
+"Panes@wheels",
 "MarketWalker",
 "Cut@wheels",
 "Limb"
@@ -12172,7 +12172,7 @@
 ]
 ],
 "uses": [
-"Panes",
+"Panes@wheels",
 "AwayMini",
 "Full",
 "Push",
@@ -13595,7 +13595,12 @@
 "mark": "good",
 "fault": "turned steeply on the push-off it looks pointed",
 "props": "h,t,an,k=1,c,sole",
-"from": []
+"from": [
+[
+"r5",
+55
+]
+]
 },
 "Mitten": {
 "file": "bodies.tsx",
@@ -14871,7 +14876,7 @@
 "WallPhoto",
 "Soft",
 "Guitar",
-"Tube",
+"Tube@bright6",
 "Crust",
 "WheelRoll"
 ]
@@ -15148,7 +15153,7 @@
 "LabBot",
 "Plate@bright3",
 "Say",
-"Leg",
+"Leg@bright3",
 "Close"
 ]
 },
@@ -15360,7 +15365,17 @@
 "words": "stool chair seat empty",
 "mark": "new",
 "fault": "edges over the limit; redrawn by H12, not judged alone",
-"props": "id,p,K,turn=0,apron=0,sway=0,up=0,high=0,far:back,near:front"
+"props": "id,p,K,turn=0,apron=0,sway=0,up=0,high=0,far:back,near:front",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
 },
 "BigArm": {
 "file": "night1.tsx",
@@ -15368,7 +15383,17 @@
 "words": "robot arm machine factory",
 "mark": "new",
 "fault": "edges over the limit; redrawn by H12, not judged alone",
-"props": "id,b,w,ta,k=1,s=1,l=[330,300],grip=.4,K,eye=1,ec=1,held,look=0"
+"props": "id,b,w,ta,k=1,s=1,l=[330,300],grip=.4,K,eye=1,ec=1,held,look=0",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
 },
 "FeltSlips": {
 "file": "night1.tsx",
@@ -15376,7 +15401,17 @@
 "words": "slippers shoes home",
 "mark": "new",
 "fault": "edges over the limit; redrawn by H12, not judged alone",
-"props": "id,p,K,x,z,a=-100,hop=[0,0]"
+"props": "id,p,K,x,z,a=-100,hop=[0,0]",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
 },
 "TossCoin": {
 "file": "night2.tsx",
@@ -15400,7 +15435,13 @@
 "words": "audience crowd hall people",
 "mark": "good",
 "fault": "edges over the limit; redrawn by H12, not judged alone",
-"props": "far,i,x,y,s,f,c,up=0,joy=0,sway=0"
+"props": "far,i,x,y,s,f,c,up=0,joy=0,sway=0",
+"from": [
+[
+"r5",
+55
+]
+]
 },
 "LabArm": {
 "file": "night3.tsx",
@@ -15408,7 +15449,17 @@
 "words": "robot arm claw",
 "mark": "new",
 "fault": "round redraw by H13, blind judges have not seen it alone",
-"props": "a,b,bend=1,g=0,grab=.4,c='#6c3ce4',j='#ff6c50',f='#ff8c64',len=190,r=15"
+"props": "a,b,bend=1,g=0,grab=.4,c='#6c3ce4',j='#ff6c50',f='#ff8c64',len=190,r=15",
+"from": [
+[
+"r3",
+16
+],
+[
+"r3",
+8
+]
+]
 },
 "Lump": {
 "file": "bright4.tsx",
@@ -15466,7 +15517,17 @@
 "words": "clock time alarm work hours tired",
 "mark": "new",
 "fault": "edges over the limit; redrawn by H12, not judged alone",
-"props": "id,at,to,q,la,up=1,h,m,t,ring=0,G,n15=0"
+"props": "id,at,to,q,la,up=1,h,m,t,ring=0,G,n15=0",
+"from": [
+[
+"r5",
+45
+],
+[
+"r5",
+44
+]
+]
 },
 "DeckChair": {
 "file": "night6.tsx",
@@ -15498,7 +15559,17 @@
 "words": "dog animal pet heal",
 "mark": "new",
 "fault": "round redraw by H13, blind judges have not seen it alone",
-"props": "id,t,ok=0,paw,hurt=1"
+"props": "id,t,ok=0,paw,hurt=1",
+"from": [
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+]
 },
 "LoveBike": {
 "file": "night1.tsx",
@@ -15506,7 +15577,13 @@
 "words": "bicycle bike wheel hobby",
 "mark": "new",
 "fault": "round redraw by H13, blind judges have not seen it alone",
-"props": "K,roll=0,bell=0"
+"props": "K,roll=0,bell=0",
+"from": [
+[
+"r5",
+20
+]
+]
 },
 "LoveGuitar": {
 "file": "night1.tsx",
@@ -15514,7 +15591,13 @@
 "words": "guitar music instrument hobby",
 "mark": "new",
 "fault": "round redraw by H13, blind judges have not seen it alone",
-"props": "K,hum=0"
+"props": "K,hum=0",
+"from": [
+[
+"r5",
+20
+]
+]
 },
 "LoveBall": {
 "file": "night1.tsx",
@@ -15522,7 +15605,13 @@
 "words": "ball football play sport",
 "mark": "new",
 "fault": "round redraw by H13, blind judges have not seen it alone",
-"props": "K,id,a=0"
+"props": "K,id,a=0",
+"from": [
+[
+"r5",
+20
+]
+]
 },
 "LoveSprout": {
 "file": "night1.tsx",
@@ -15530,7 +15619,13 @@
 "words": "plant garden sprout spade grow",
 "mark": "new",
 "fault": "round redraw by H13, blind judges have not seen it alone",
-"props": "K,grow=0,leaf=0,sway=0,quiver=0"
+"props": "K,grow=0,leaf=0,sway=0,quiver=0",
+"from": [
+[
+"r5",
+20
+]
+]
 },
 "LoveKnight": {
 "file": "night1.tsx",
@@ -15538,7 +15633,13 @@
 "words": "chess knight horse game",
 "mark": "new",
 "fault": "round redraw by H13, blind judges have not seen it alone",
-"props": "K"
+"props": "K",
+"from": [
+[
+"r5",
+20
+]
+]
 },
 "LoveBrush": {
 "file": "night1.tsx",
@@ -15546,7 +15647,13 @@
 "words": "brush paint art",
 "mark": "new",
 "fault": "round redraw by H13, blind judges have not seen it alone",
-"props": "K"
+"props": "K",
+"from": [
+[
+"r5",
+20
+]
+]
 },
 "LoveSlips": {
 "file": "night1.tsx",
@@ -15554,7 +15661,13 @@
 "words": "slippers shoes home",
 "mark": "new",
 "fault": "round redraw by H13, blind judges have not seen it alone",
-"props": "K,hop=[0,0],out=0"
+"props": "K,hop=[0,0],out=0",
+"from": [
+[
+"r5",
+20
+]
+]
 },
 "LoveStool": {
 "file": "night1.tsx",
@@ -15562,7 +15675,13 @@
 "words": "stool chair seat pillow",
 "mark": "new",
 "fault": "round redraw by H13, blind judges have not seen it alone",
-"props": "K,turn=0,up=0,puff=0,sway=0"
+"props": "K,turn=0,up=0,puff=0,sway=0",
+"from": [
+[
+"r5",
+20
+]
+]
 },
 "LampArm": {
 "file": "night1.tsx",
@@ -15570,7 +15689,13 @@
 "words": "robot arm claw machine",
 "mark": "new",
 "fault": "round redraw by H13, blind judges have not seen it alone",
-"props": "a,w,ta,s=1,l=[300,270],grip=.4,eye=1,look=0,part,KL,k=1"
+"props": "a,w,ta,s=1,l=[300,270],grip=.4,eye=1,look=0,part,KL,k=1",
+"from": [
+[
+"r5",
+20
+]
+]
 },
 "Better": {
 "file": "night2.tsx",
@@ -15578,7 +15703,13 @@
 "words": "person listener crowd audience bet sign",
 "mark": "new",
 "fault": "round redraw by H13, blind judges have not seen it alone",
-"props": "id,n,x,y,s=1,f=1,L=1,team=0,eye,t=0"
+"props": "id,n,x,y,s=1,f=1,L=1,team=0,eye,t=0",
+"from": [
+[
+"r5",
+42
+]
+]
 },
 "RollDuck": {
 "file": "night3.tsx",
@@ -15586,7 +15717,17 @@
 "words": "duck toy child wheels",
 "mark": "new",
 "fault": "round redraw by H13, blind judges have not seen it alone",
-"props": "roll=0"
+"props": "roll=0",
+"from": [
+[
+"r3",
+16
+],
+[
+"r3",
+8
+]
+]
 },
 "Bump": {
 "file": "bright5.tsx",
@@ -15602,7 +15743,7 @@
 "words": "patient sleep bed head",
 "mark": "new",
 "fault": "round redraw by H13, blind judges have not seen it alone",
-"props": "id"
+"props": "x,y,s,m=1,c,b,i=0"
 },
 "GoodSign": {
 "file": "night7.tsx",
@@ -15610,7 +15751,13 @@
 "words": "sign heart tree sun house star flower balloon",
 "mark": "new",
 "fault": "round redraw by H13, blind judges have not seen it alone",
-"props": "i,t"
+"props": "i,t",
+"from": [
+[
+"r6",
+11
+]
+]
 },
 "Seer": {
 "file": "night7.tsx",
@@ -15618,7 +15765,13 @@
 "words": "person researcher scientist back hand raise vote crowd",
 "mark": "new",
 "fault": "round redraw by H13, blind judges have not seen it alone",
-"props": "who,up=0,o=0,t=0,flat='',nod=0,shut=0"
+"props": "who,up=0,o=0,t=0,flat='',nod=0,shut=0",
+"from": [
+[
+"r6",
+11
+]
+]
 },
 "Ruin": {
 "file": "night7.tsx",
@@ -15626,7 +15779,13 @@
 "words": "ruin town empty extinction end sky danger",
 "mark": "new",
 "fault": "round redraw by H13, blind judges have not seen it alone",
-"props": "id,t,k"
+"props": "id,t,k",
+"from": [
+[
+"r6",
+11
+]
+]
 },
 "RoundArm": {
 "file": "night8.tsx",
@@ -15634,7 +15793,17 @@
 "words": "robot arm machine",
 "mark": "new",
 "fault": "round redraw by H13, blind judges have not seen it alone",
-"props": "P,w=30,l=[.6,-.7],c=BOT,j=JNT"
+"props": "P,w=30,l=[.6,-.7],c=BOT,j=JNT",
+"from": [
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+]
 },
 "Hand8": {
 "file": "night8.tsx",
@@ -15642,7 +15811,17 @@
 "words": "robot hand claw fingers hold",
 "mark": "new",
 "fault": "round redraw by H13, blind judges have not seen it alone",
-"props": "x,y,a=0,k=1,open=0,part,c=BOT,eye='#ffd45c'"
+"props": "x,y,a=0,k=1,open=0,part,c=BOT,eye='#ffd45c'",
+"from": [
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+]
 },
 "On": {
 "file": "night8.tsx",
@@ -15658,7 +15837,17 @@
 "words": "bush tree plant garden",
 "mark": "new",
 "fault": "round redraw by H13, blind judges have not seen it alone",
-"props": "x,y,r,c,s=0"
+"props": "x,y,r,c,s=0",
+"from": [
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+]
 },
 "Cake": {
 "file": "night8.tsx",
@@ -15689,7 +15878,8 @@
 "Full",
 "Run",
 "ToyCoin",
-"On"
+"On",
+"FlatEye"
 ]
 },
 "n_coin": {
@@ -15715,8 +15905,11 @@
 "fault": "the user prefers the bright drawing h_rust",
 "kind": true,
 "uses": [
+"Peel",
 "Cut",
 "Full",
+"Dusk",
+"Dim",
 "Push",
 "AtticJunk",
 "WallPhoto",
@@ -15735,8 +15928,10 @@
 "uses": [
 "Pool",
 "OldClock",
+"Sheet",
 "Full",
 "Push",
+"Office",
 "DeckChair@night6",
 "Say"
 ]
@@ -15797,6 +15992,7 @@
 "BadCat8",
 "PaintCat",
 "BotArm",
+"Claw8",
 "SleeveOne",
 "OldHead8",
 "BrushFist",
@@ -15827,6 +16023,8 @@
 "kind": true,
 "uses": [
 "Full",
+"NightHall",
+"TwoTone",
 "ScrewStool",
 "FeltSlips",
 "BigArm",
@@ -15879,7 +16077,17 @@
 "words": "town city future",
 "mark": "new",
 "fault": "",
-"props": "id,t,n=0,sun=0"
+"props": "id,t,n=0,sun=0",
+"from": [
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+]
 },
 "TwoCoin": {
 "file": "badge.tsx",
@@ -16229,6 +16437,7 @@
 "kind": true,
 "uses": [
 "S10",
+"Dusk",
 "Dream",
 "Drifter",
 "Cap"
@@ -18321,7 +18530,7 @@
 "TNook",
 "Folds",
 "Drift",
-"Balloons"
+"Balloons@tall4"
 ]
 },
 "t_exam": {
@@ -18491,7 +18700,7 @@
 "Plant8",
 "Lamp8",
 "Tall",
-"TownT",
+"TownT@tall8",
 "Ship",
 "WingBird",
 "Balcony8",
@@ -18533,7 +18742,7 @@
 "Lamp8",
 "BrushFist",
 "Brush8",
-"FoldSleeve"
+"FoldSleeve@tall8"
 ]
 },
 "t_left": {
@@ -19841,7 +20050,8 @@
 "Cut",
 "Mug",
 "GlowPool",
-"Say"
+"Say",
+"Sheet"
 ]
 },
 "c_doors": {
@@ -20283,18 +20493,18 @@
 "uses": [
 "Say",
 "Full",
-"ScrewStool",
-"FeltSlips",
-"BigArm",
+"NightHall@rich1",
+"TwoTone@rich1",
+"ScrewStool@rich1",
+"FeltSlips@rich1",
+"BigArm@rich1",
 "Shine",
-"Lamp",
+"Lamp@rich1",
 "Sign",
-"Under",
-"LoveBike",
-"LoveSprout",
-"LoveGuitar",
-"LoveStool",
-"LoveSlips"
+"Under@rich1",
+"LoveBike@rich1",
+"LoveSprout@rich1",
+"LoveGuitar@rich1"
 ]
 },
 "elder": {
@@ -20939,7 +21149,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "id,H,K,A,E,T,near",
+"props": "F,hip,w,c,shoe,sole,z=1",
 "from": [
 [
 "r3",
@@ -21175,7 +21385,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "A,W,s=1,L=98,w=27,c,hc,a=0,grip=0,thumb=1,held",
+"props": "A,q,c,skin,cuff,held,hand=1,only",
 "from": [
 [
 "r5",
@@ -23137,7 +23347,7 @@
 "words": "many proteins like balloons in the air",
 "mark": "new",
 "fault": "",
-"props": "id,L=MANY,bk,o=1,wave",
+"props": "id,L=MANY,bk,o=1,wave,children",
 "from": [
 [
 "r9",
@@ -23213,7 +23423,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "id,t,b,n=0,sun=1,q=1",
+"props": "id,b,n=0,sun=1,q=1",
 "from": [
 [
 "r5",
@@ -23489,7 +23699,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "P,n=[4,4],c,lit,w=.5,h=.56,s=1,box=[.06,.06,.94,.94],skip",
+"props": "id,sq=0,night",
 "from": [
 [
 "r5",
@@ -33698,7 +33908,7 @@
 "Full",
 "Rad",
 "All",
-"Glove"
+"Glove@learn15"
 ]
 },
 "marblerise": {
@@ -34220,7 +34430,7 @@
 "words": "eye lid pupil look face",
 "mark": "new",
 "fault": "",
-"props": "id,x,y,rx,ry,lid,low,slope,look,pu,dk,iris,big,o,ins,pin",
+"props": "x,y,r=12,h=1.25,look=[0,0],o=1,p=.56,sk,iris='#2a1070'",
 "from": [
 [
 "r5",
@@ -34582,7 +34792,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "id,x=0,y=0,k=1,a=0,f=1,curl=0,c=['#ff6c7c','#c42c74','#64145c'],rim=['#fff42c','#8c7c1c'],cuff=['#8c98f4','#3c40e4','#1c1474'],watch=0,t=0",
+"props": "x,y,a,m=1,k=1,shape='rest',c,part",
 "from": [
 [
 "r7",
@@ -35392,6 +35602,3563 @@
 [
 "r6",
 225
+]
+]
+},
+"r_stool": {
+"file": "rich1.tsx",
+"what": "Robots do all the work in a workshop and one human seat stays empty.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+],
+"uses": [
+"Full",
+"NightHall@rich1",
+"TwoTone@rich1",
+"ScrewStool@rich1",
+"FeltSlips@rich1",
+"BigArm@rich1",
+"Shine",
+"Lamp@rich1",
+"Sign"
+]
+},
+"r_year": {
+"file": "rich2.tsx",
+"what": "Many papers with guesses are counted and turn into one year, 2116.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+55
+]
+],
+"uses": [
+"Listener@rich2",
+"Shoe@rich2",
+"Full",
+"Run@rich2",
+"ToyCoin@rich2",
+"On",
+"FlatEye@rich2"
+]
+},
+"r_coin": {
+"file": "rich2.tsx",
+"what": "A coin is tossed: it can fall either way.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+42
+]
+],
+"uses": [
+"Full",
+"Run@rich2",
+"Wash@rich2",
+"Shine",
+"Better@rich2",
+"ToyCoin@rich2"
+]
+},
+"r_crib": {
+"file": "rich9.tsx",
+"what": "A baby sleeps in a cradle and a long line of years runs from her to ninety.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r10",
+2
+]
+],
+"uses": [
+"Calm@rich9",
+"Soft",
+"On",
+"Full",
+"Rod@rich9",
+"LG",
+"Shine",
+"Teddy",
+"Ray",
+"Books@rich9",
+"BabyAsleep@rich9",
+"ToyDuck@rich9",
+"Sheet@rich9",
+"Say"
+]
+},
+"r_hunt": {
+"file": "rich3.tsx",
+"what": "A small child learns to walk while machines in a laboratory try one stuff after another and find her medicine.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r3",
+16
+],
+[
+"r3",
+8
+]
+],
+"uses": [
+"Full",
+"LabArm@rich3",
+"LabGlass@rich3",
+"Molecule@rich3",
+"Mark@rich3",
+"LabBot@rich3",
+"Say",
+"RollDuck@rich3",
+"Leg@rich3"
+]
+},
+"r_lock": {
+"file": "rich4.tsx",
+"what": "Medicine cannot find its way into a protein until a machine shows the shape; then millions of shapes are known.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+],
+"uses": [
+"GlossBalls@rich4",
+"Slot@rich4",
+"ToyPill@rich4",
+"Ledge",
+"BodyDeep",
+"Shine",
+"CellPal@rich4",
+"Leaf@rich4",
+"Mist@rich4",
+"Say",
+"Full",
+"Ground",
+"Nook@rich4",
+"ToyGirl@rich4"
+]
+},
+"r_exam": {
+"file": "rich5.tsx",
+"what": "A doctor finds growths on the screen with a helper and misses one when the helper is off.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r1",
+20
+],
+[
+"r9",
+3
+]
+],
+"uses": [
+"Soft",
+"Full",
+"Ground",
+"Ward@rich5",
+"Shine",
+"Toon",
+"Sleeve@rich5",
+"DocMitt@rich5",
+"Tunnel@rich5",
+"LampEye@rich5",
+"DocFace@rich5",
+"NearLeaves",
+"Plate@rich5",
+"Say"
+]
+},
+"r_rust": {
+"file": "rich6.tsx",
+"what": "A bicycle nobody rides falls apart.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+22
+]
+],
+"uses": [
+"Peel@rich6",
+"Cut",
+"Full",
+"Dusk@rich6",
+"Dim@rich6",
+"Push@rich6",
+"AtticJunk@rich6",
+"WallPhoto@rich6",
+"Guitar@rich6",
+"WheelRoll@rich6",
+"Ivy@rich6"
+]
+},
+"r_week": {
+"file": "rich6.tsx",
+"what": "A man dreams of fifteen hours of work a week, and the desk of today is still full at night.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+45
+],
+[
+"r5",
+44
+]
+],
+"uses": [
+"Pool@rich6",
+"OldClock@rich6",
+"Sheet@rich6",
+"Full",
+"Push@rich6",
+"Office@rich6",
+"DeckChair@rich6",
+"Say"
+]
+},
+"r_doors": {
+"file": "rich7.tsx",
+"what": "One of ten doors opens on something terrible.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+11
+]
+],
+"uses": [
+"Full",
+"FaceMedal@rich7",
+"GoodSign@rich7",
+"Ruin@rich7",
+"Seer@rich7",
+"Say"
+]
+},
+"r_turn": {
+"file": "rich10.tsx",
+"what": "The light comes back and falls on more doors than stay dark.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+4
+]
+],
+"uses": [
+"Run@rich10",
+"Full",
+"LG",
+"Heap@rich10",
+"Pool@rich10",
+"Shine",
+"Beast",
+"NightPlant@rich10",
+"ToyBird@rich10",
+"Say"
+]
+},
+"r_town": {
+"file": "rich8.tsx",
+"what": "An old woman greets the morning in a green city where machines work.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+],
+"uses": [
+"Bush9@rich8",
+"Full",
+"Town2116@rich8",
+"Ship@rich8",
+"WingBird",
+"Balcony8@rich8",
+"Cake@rich8",
+"On@rich8",
+"Hand8@rich8",
+"RoundArm@rich8",
+"Shaggy@rich8"
+]
+},
+"r_paint": {
+"file": "rich8.tsx",
+"what": "An old woman paints happily and badly while nobody needs it.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+]
+],
+"uses": [
+"Full",
+"Shade8",
+"LG@rich8",
+"Flop@rich8",
+"Two@rich8",
+"BadCat8@rich8",
+"PaintCat@rich8",
+"BotArm@rich8",
+"Claw8@rich8",
+"SleeveOne@rich8",
+"OldHead8@rich8",
+"BrushFist@rich8",
+"Brush8@rich8"
+]
+},
+"r_left": {
+"file": "rich1.tsx",
+"what": "Everybody sits together doing what they like, and one seat is free for you.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+20
+]
+],
+"uses": [
+"Under@rich1",
+"Full",
+"LoveBike@rich1",
+"LoveSprout@rich1",
+"LoveGuitar@rich1",
+"LoveStool@rich1",
+"LoveSlips@rich1",
+"LoveBrush@rich1",
+"LoveBall@rich1",
+"LampArm@rich1",
+"LoveKnight@rich1",
+"Say"
+]
+},
+"rt_stool": {
+"file": "richtall1.tsx",
+"what": "Robots do all the work in a workshop and one human seat stays empty.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+],
+"uses": [
+"Tall",
+"NightHall",
+"HallUp",
+"TwoTone",
+"StoveLift",
+"Shine",
+"BigArm",
+"ScrewStool",
+"FeltSlips",
+"Lamp",
+"NearGoods"
+]
+},
+"rt_year": {
+"file": "richtall2.tsx",
+"what": "Many papers with guesses are counted and turn into one year, 2116.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+55
+]
+],
+"uses": [
+"Listener",
+"Shoe",
+"Tall",
+"Run",
+"ToyCoin",
+"On",
+"FlatEye"
+]
+},
+"rt_coin": {
+"file": "richtall2.tsx",
+"what": "A coin is tossed: it can fall either way.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+42
+]
+],
+"uses": [
+"Tall",
+"Run",
+"SkyCloud@richtall2",
+"Wash",
+"Shine",
+"ToyCoin",
+"Better"
+]
+},
+"rt_crib": {
+"file": "richtall3.tsx",
+"what": "A baby sleeps in a cradle and a long line of years runs from her to ninety.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r10",
+2
+]
+],
+"uses": [
+"Calm",
+"Soft",
+"Tall",
+"Rod",
+"On",
+"Sheet",
+"LG",
+"Shine",
+"Teddy",
+"Ray",
+"Books",
+"BabyAsleep",
+"ToyDuck",
+"Say"
+]
+},
+"rt_hunt": {
+"file": "richtall3.tsx",
+"what": "A small child learns to walk while machines in a laboratory try one stuff after another and find her medicine.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r3",
+16
+],
+[
+"r3",
+8
+]
+],
+"uses": [
+"Tall",
+"LabGlass",
+"Molecule",
+"Mark",
+"LabArm",
+"LabBot",
+"Say",
+"RollDuck",
+"Leg"
+]
+},
+"rt_lock": {
+"file": "richtall4.tsx",
+"what": "Medicine cannot find its way into a protein until a machine shows the shape; then millions of shapes are known.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+],
+"uses": [
+"GlossBalls",
+"Slot",
+"ToyPill",
+"TLedge",
+"ToyGirl",
+"Shine",
+"Mist",
+"Say",
+"Tall",
+"TGround",
+"TNook",
+"Folds",
+"TField",
+"Balloons"
+]
+},
+"rt_exam": {
+"file": "richtall5.tsx",
+"what": "A doctor finds growths on the screen with a helper and misses one when the helper is off.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r1",
+20
+],
+[
+"r9",
+3
+]
+],
+"uses": [
+"Shine",
+"Soft",
+"LampEye",
+"Tall",
+"Ground",
+"Tunnel",
+"Toon",
+"Sleeve",
+"DocMitt",
+"DocFace",
+"NearLeaves",
+"Plate",
+"Say"
+]
+},
+"rt_rust": {
+"file": "richtall6.tsx",
+"what": "A bicycle nobody rides falls apart.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+22
+]
+],
+"uses": [
+"Peel",
+"Cut",
+"Tall",
+"Dusk",
+"Dim",
+"AtticJunk",
+"WallPhoto",
+"Guitar",
+"WheelRoll",
+"Ivy"
+]
+},
+"rt_week": {
+"file": "richtall6.tsx",
+"what": "A man dreams of fifteen hours of work a week, and the desk of today is still full at night.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+45
+],
+[
+"r5",
+44
+]
+],
+"uses": [
+"Tall"
+]
+},
+"rt_doors": {
+"file": "richtall7.tsx",
+"what": "One of ten doors opens on something terrible.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+11
+]
+],
+"uses": [
+"GoodSign",
+"FaceMedal",
+"Tall",
+"Run",
+"Ruin",
+"Seer",
+"Back"
+]
+},
+"rt_turn": {
+"file": "richtall7.tsx",
+"what": "The light comes back and falls on more doors than stay dark.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r7",
+4
+]
+],
+"uses": [
+"Run",
+"Tall",
+"LG",
+"Heap",
+"Shine",
+"Beast",
+"NightPlant",
+"ToyBird",
+"SitBird@richtall7"
+]
+},
+"rt_town": {
+"file": "richtall8.tsx",
+"what": "An old woman greets the morning in a green city where machines work.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+],
+"uses": [
+"Bush9",
+"Tall",
+"TownT",
+"Ship",
+"WingBird",
+"Balcony8",
+"Cake",
+"On",
+"RoundArm",
+"Hand8",
+"Shaggy"
+]
+},
+"rt_paint": {
+"file": "richtall8.tsx",
+"what": "An old woman paints happily and badly while nobody needs it.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+]
+],
+"uses": [
+"Tall",
+"Shade8",
+"LG",
+"Flop",
+"Two",
+"BadCat8",
+"BotArm",
+"PaintCat",
+"Claw8",
+"BrushFist",
+"Brush8",
+"FoldSleeve",
+"OldHead8",
+"SleeveOne"
+]
+},
+"rt_left": {
+"file": "richtall1.tsx",
+"what": "Everybody sits together doing what they like, and one seat is free for you.",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+20
+]
+],
+"uses": [
+"Under",
+"Tall",
+"WallRow",
+"Sleeper",
+"Litter",
+"LoveBike",
+"LoveGuitar",
+"LoveSprout",
+"LoveStool",
+"LoveSlips",
+"LoveBall",
+"LoveSpoon",
+"LoveBrush",
+"LampArm"
+]
+},
+"an_clinic": {
+"file": "andrea1.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Tall"
+]
+},
+"an_coin": {
+"file": "andrea1.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Tall"
+]
+},
+"an_missing": {
+"file": "andrea2.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Tall"
+]
+},
+"an_wear": {
+"file": "andrea2.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Tall"
+]
+},
+"an_card": {
+"file": "andrea3.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Tall"
+]
+},
+"an_two": {
+"file": "andrea3.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Tall"
+]
+},
+"an_whisper": {
+"file": "andrea4.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Tall"
+]
+},
+"an_know": {
+"file": "andrea4.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Tall"
+]
+},
+"an_secret": {
+"file": "andrea5.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Tall"
+]
+},
+"an_bank": {
+"file": "andrea5.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Tall"
+]
+},
+"an_dolls": {
+"file": "andrea6.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Tall"
+]
+},
+"an_court": {
+"file": "andrea6.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Tall"
+]
+},
+"doors": {
+"file": "rich10.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Run@rich10",
+"Shine",
+"Full",
+"Pool@rich10",
+"LG",
+"FaceMedal@rich10",
+"Close",
+"Say"
+]
+},
+"hunt": {
+"file": "rich9.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Calm@rich9",
+"ToyDuck@rich9",
+"Shine",
+"Rod@rich9",
+"LabGlass@rich9",
+"Molecule@rich9",
+"Mark@rich9",
+"LabBot@rich9",
+"Plate@rich9",
+"Say",
+"Leg@rich9",
+"Close"
+]
+},
+"evening": {
+"file": "richtall6.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Pool",
+"OldClock",
+"Sheet",
+"Panes",
+"DeckChair"
+]
+},
+"Leg@bright3": {
+"file": "bright3.tsx",
+"what": "her leg from the trousers to the toes, one view: half to the left, towards us. H K A E T = hip knee ankle heel toe [x,y,size of a unit]; near = the leg in the light. One round sock with ball of the he",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,H,K,A,E,T,near",
+"from": [
+[
+"r3",
+16
+],
+[
+"r3",
+8
+]
+]
+},
+"Tube@bright6": {
+"file": "bright6.tsx",
+"what": "round bar: shade, body moved to the light, a run of light. a b = [x,y,px of a metre]",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "a,b,w,c,m",
+"from": [
+[
+"r5",
+22
+]
+]
+},
+"Sheet": {
+"file": "century3.tsx",
+"what": "sheet of paper that lies or flies: 0,0 = its middle",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,k=1,r=0,f=.62,c,e,ink,n=4,s=0",
+"from": [
+[
+"r5",
+45
+],
+[
+"r5",
+44
+]
+]
+},
+"Dusk": {
+"file": "drift.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,o=1",
+"from": [
+[
+"r5",
+22
+]
+]
+},
+"Glove@learn15": {
+"file": "learn15.tsx",
+"what": "thick glove seen from its wearer, wrist at 0,0, fingers towards +x and the thumb below. curl 0..1 closes the fingers, spread -1..1; m=-1 for the other hand (flip outside). The rim of light lies behind",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x=0,y=0,k=1,a=0,f=1,curl=0,c=['#ff6c7c','#c42c74','#64145c'],rim=['#fff42c','#8c7c1c'],cuff=['#8c98f4','#3c40e4','#1c1474'],watch=0,t=0",
+"from": [
+[
+"r7",
+98
+]
+]
+},
+"TwoTone": {
+"file": "night1.tsx",
+"what": "draws a thing twice: dark everywhere, then in full colour inside the light. draw(paint, name)",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,clip,on=1,k=.8,draw",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
+},
+"NightHall": {
+"file": "night1.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,id,p,every,left",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
+},
+"FlatEye": {
+"file": "night2.tsx",
+"what": "flat eye of the machine: a gauge whose needle is a pupil. Two opaque shades, no run",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,r=64,look=[0,0],lid=.2,low=0,brow=0,lean=0,big=1,K",
+"from": [
+[
+"r5",
+55
+]
+]
+},
+"Peel": {
+"file": "night6.tsx",
+"what": "where the paint has come off: dark rust with a hot heart, one flake of paint still curls at its edge",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s,n=0",
+"from": [
+[
+"r5",
+22
+]
+]
+},
+"Dim": {
+"file": "night6.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id",
+"from": [
+[
+"r5",
+22
+]
+]
+},
+"DialFace": {
+"file": "night6.tsx",
+"what": "eyes under iron shutters, each of its own size, brows of bent sheet, a mouth that never sits in the middle. 100 = radius of the dial's body. lid 0 open 1 shut, look -1..1, brow [inner, outer] left and",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,q,F,t"
+},
+"Office": {
+"file": "night6.tsx",
+"what": "the room behind the desk: wall, shelf, cabinet, stove pipe, swivel chair, three close dark tones",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "c",
+"from": [
+[
+"r5",
+45
+],
+[
+"r5",
+44
+]
+]
+},
+"Claw8": {
+"file": "night8.tsx",
+"what": "gripper: housing at 0,0, two fingers with a knuckle and a rubber pad, reaches 100 downwards; s = half the gap at the tips, lamp = colour of the lamp in its housing",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,a=0,s=20,k=1,c=INK.violet,j=INK.coral,lamp",
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+]
+]
+},
+"Under@rich1": {
+"file": "rich1.tsx",
+"what": "soft pool of shade under a thing, in the hue of the floor",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,a,b,o=.7,c='#1c0c84',c2=c",
+"from": [
+[
+"r5",
+20
+]
+]
+},
+"TwoTone@rich1": {
+"file": "rich1.tsx",
+"what": "draws a thing twice: dark everywhere, then in full colour inside the light. draw(paint, name)",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,clip,on=1,k=.8,draw",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
+},
+"BigArm@rich1": {
+"file": "rich1.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,b,w,ta,k=1,s=1,l=[330,300],grip=.4,K,eye=1,ec=1,held,look=0",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
+},
+"ScrewStool@rich1": {
+"file": "rich1.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,p,K,turn=0,apron=0,sway=0,up=0,high=0,far:back,near:front",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
+},
+"FeltSlips@rich1": {
+"file": "rich1.tsx",
+"what": "slippers of felt, on the floor at x,z, toes along a",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,p,K,x,z,a=-100,hop=[0,0]",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
+},
+"NightHall@rich1": {
+"file": "rich1.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,id,p,every,left",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
+},
+"Lamp@rich1": {
+"file": "rich1.tsx",
+"what": "the lamp: enamel shade, cage, cord; ring = its mouth on the picture",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "c,r,tilt,on,cord,under=1",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
+},
+"LoveBike@rich1": {
+"file": "rich1.tsx",
+"what": "bicycle from the side, looks right, 400 long and 262 high",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "K,roll=0,bell=0",
+"from": [
+[
+"r5",
+20
+]
+]
+},
+"LoveGuitar@rich1": {
+"file": "rich1.tsx",
+"what": "guitar on its small stand, 285 high",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "K,hum=0",
+"from": [
+[
+"r5",
+20
+]
+]
+},
+"LoveBall@rich1": {
+"file": "rich1.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "K,id,a=0",
+"from": [
+[
+"r5",
+20
+]
+]
+},
+"LoveSprout@rich1": {
+"file": "rich1.tsx",
+"what": "spade in a round heap of earth, 268 high, and the sprout",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "K,grow=0,leaf=0,sway=0,quiver=0",
+"from": [
+[
+"r5",
+20
+]
+]
+},
+"LoveKnight@rich1": {
+"file": "rich1.tsx",
+"what": "chess knight, looks left, 128 high",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "K",
+"from": [
+[
+"r5",
+20
+]
+]
+},
+"LoveBrush@rich1": {
+"file": "rich1.tsx",
+"what": "brush lying on the floor, tip left",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "K",
+"from": [
+[
+"r5",
+20
+]
+]
+},
+"LoveSlips@rich1": {
+"file": "rich1.tsx",
+"what": "the felt slippers of r_stool, toes to us; hop = height of each, out = how far they step aside",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "K,hop=[0,0],out=0",
+"from": [
+[
+"r5",
+20
+]
+]
+},
+"LoveStool@rich1": {
+"file": "rich1.tsx",
+"what": "THE stool of r_stool from above: orange legs with rungs, violet screw, round seat, thick pink pillow with a hollow, yellow ribbons. 0,0 = floor under the seat; turn in degrees, up = the screw, puff = ",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "K,turn=0,up=0,puff=0,sway=0",
+"from": [
+[
+"r5",
+20
+]
+]
+},
+"LampArm@rich1": {
+"file": "rich1.tsx",
+"what": "machine arm of round pieces: a = shoulder off the picture, w = wrist, ta = way of the claw, part 'back' = the finger behind the thing it holds; L = [upper arm, forearm, claw] light",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "a,w,ta,s=1,l=[300,270],grip=.4,eye=1,look=0,part,KL,k=1",
+"from": [
+[
+"r5",
+20
+]
+]
+},
+"Run@rich10": {
+"file": "rich10.tsx",
+"what": "straight run of colour between two places of the picture; stops = [colour, where, strength]",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,a,b,c",
+"from": [
+[
+"r7",
+4
+]
+]
+},
+"Pool@rich10": {
+"file": "rich10.tsx",
+"what": "round run of colour, laid over what is there",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,r,ry=r,c,o=1",
+"from": [
+[
+"r7",
+4
+]
+]
+},
+"FaceMedal@rich10": {
+"file": "rich10.tsx",
+"what": "head and shoulders in an oval frame; looks to the right when something knocks there",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "i,see,wide,c"
+},
+"NightPlant@rich10": {
+"file": "rich10.tsx",
+"what": "nine plants of a meadow, foot at 0,0, about 60 high; w 0..1 = the light has reached it, b = bend by the wind",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "k,w,b=0,c",
+"from": [
+[
+"r7",
+4
+]
+]
+},
+"ToyBird@rich10": {
+"file": "rich10.tsx",
+"what": "round toy bird that flies to the right; ph = beat of the wings",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,k,ph,c,a=0,t",
+"from": [
+[
+"r7",
+4
+]
+]
+},
+"Beast": {
+"file": "rich10.tsx",
+"what": "small animals of the meadow, foot at 0,0, about 60 high; w 0..1 = light has reached them",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "k,w,t,id",
+"from": [
+[
+"r7",
+4
+]
+]
+},
+"Heap@rich10": {
+"file": "rich10.tsx",
+"what": "heap cloud in three cut tones, 220 wide",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "c",
+"from": [
+[
+"r7",
+4
+]
+]
+},
+"Run@rich2": {
+"file": "rich2.tsx",
+"what": "straight run of colour in stage pixels: from a to b, c = [[colour, place, strength]]",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,a,b,c",
+"from": [
+[
+"r5",
+55
+],
+[
+"r5",
+42
+]
+]
+},
+"Wash@rich2": {
+"file": "rich2.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,r,c,o=1,sy=1",
+"from": [
+[
+"r5",
+42
+]
+]
+},
+"ToyCoin@rich2": {
+"file": "rich2.tsx",
+"what": "TOYCOIN: fat golden coin. a = turn round its own axis, tilt = lean of that axis in degrees; one side a sun that is awake, the other a moon that sleeps. Cyan light from the left, pink from the right, b",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,r=100,a=0,tilt=0,h=.17,cy='#2ce4ff',pk='#ff4cc0',o=1,flat=false",
+"from": [
+[
+"r5",
+55
+],
+[
+"r5",
+42
+]
+]
+},
+"Listener@rich2": {
+"file": "rich2.tsx",
+"what": "a listener in the rows: front view, everything in tones of the hall; up = arm that throws 0-1, joy = both arms 0-1",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "far,i,x,y,s,f,c,up=0,joy=0,sway=0",
+"from": [
+[
+"r5",
+55
+]
+]
+},
+"FlatEye@rich2": {
+"file": "rich2.tsx",
+"what": "flat eye of the machine: a gauge whose needle is a pupil. Two opaque shades, no run",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,r=64,look=[0,0],lid=.2,low=0,brow=0,lean=0,big=1,K",
+"from": [
+[
+"r5",
+55
+]
+]
+},
+"Shoe@rich2": {
+"file": "rich2.tsx",
+"what": "four odd shoes, each its own drawing, toe to the right, sole on y=0: rubber boot, roller skate, slipper with a tuft, sneaker with an open lace",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "n,x,y,k=1,a=0,K,roll=0",
+"from": [
+[
+"r5",
+55
+]
+]
+},
+"TossCoin@rich2": {
+"file": "rich2.tsx",
+"what": "TOSSCOIN: the same coin as ToyCoin (sun awake, moon asleep), built in space and seen from below: a = turn, tilt = lean, tip = how far under it we stand. Thick worn edge, sunk field, raised signs, flat",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,r=170,a=0,tilt=0,tip=28,h=.2"
+},
+"Gazer@rich2": {
+"file": "rich2.tsx",
+"what": "GAZER: somebody who looks up at a light. Faces right (f=1); look = head turned up in degrees, lit 0-1, joy 0-1, team 0 sun 1 moon, sign = holds a paddle",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "i,x,y,s,f=1,look=0,lit=1,joy=0,team=0,sign=0,sway=0,rot=0,plain=0,big=0,hair"
+},
+"Better@rich2": {
+"file": "rich2.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,n,x,y,s=1,f=1,L=1,team=0,eye,t=0",
+"from": [
+[
+"r5",
+42
+]
+]
+},
+"Plate@rich3": {
+"file": "rich3.tsx",
+"what": "plate with writing; to = the thing it names",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "w,h,to,c='#ffcc28',s='#e8642c',back"
+},
+"Leg@rich3": {
+"file": "rich3.tsx",
+"what": "one plump leg. x,y = where the heel stands, u = unit, hE hT = heel and toe off the floor, hip = [x,y]; near = in the light. Sock: one ball of a heel, one bigger ball of toes, cuff; trousers like a bal",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,u,hE,hT,hip,near",
+"from": [
+[
+"r3",
+16
+],
+[
+"r3",
+8
+]
+]
+},
+"RollDuck@rich3": {
+"file": "rich3.tsx",
+"what": "her wooden duck on wheels, all balls; looks left, stands on 0,0. roll = turn of the wheels",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "roll=0",
+"from": [
+[
+"r3",
+16
+],
+[
+"r3",
+8
+]
+]
+},
+"Molecule@rich3": {
+"file": "rich3.tsx",
+"what": "c = tones of the atoms [2], bond",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "v,c",
+"from": [
+[
+"r3",
+16
+],
+[
+"r3",
+8
+]
+]
+},
+"LabGlass@rich3": {
+"file": "rich3.tsx",
+"what": "a big thick flask, foot at 0,0. kind round | cone, r, h, n = half width of the neck, lv 0-1 how full, c = liquid [light, middle, both once more asleep], q 0-1 how much it glows; children = what floats",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,kind='round',r=70,h=170,n=25,lv=.6,t=0,c,q=0,bub=[],children",
+"from": [
+[
+"r3",
+16
+],
+[
+"r3",
+8
+]
+]
+},
+"LabBot@rich3": {
+"file": "rich3.tsx",
+"what": "the searching machine: a fat ball with one big round eye, looks right, round 0,0, 100 = its radius. on = eye light, warm = light that falls back on it, shut = blink, wide = astonished, joy = the lower",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,on=1,warm=0,shut=0,wide=0,joy=0,look=0,t=0",
+"from": [
+[
+"r3",
+16
+],
+[
+"r3",
+8
+]
+]
+},
+"LabArm@rich3": {
+"file": "rich3.tsx",
+"what": "its arm: shoulder a, wrist b, all of capsules; bend = side of the elbow, g = way of the hand, grab 0 open .. 1 shut; three fat round fingers",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "a,b,bend=1,g=0,grab=.4,c='#6c3ce4',j='#ff6c50',f='#ff8c64',len=190,r=15",
+"from": [
+[
+"r3",
+16
+],
+[
+"r3",
+8
+]
+]
+},
+"Mark@rich3": {
+"file": "rich3.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,ok,k",
+"from": [
+[
+"r3",
+16
+],
+[
+"r3",
+8
+]
+]
+},
+"GlossBalls@rich4": {
+"file": "rich4.tsx",
+"what": "heap of toy balls grown together: each ball runs softly from light to a shade of the next hue, a soft shade lies where one ball meets the next, a blunt shine on the lit side. L = [x,y,r,tone], P = thr",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,L,P=PINK,sh=['#ffffff',.72]",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"ToyPill@rich4": {
+"file": "rich4.tsx",
+"what": "the drug: one capsule of two halves along x, soft round, a blunt shine",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,a=0,k=1",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"Slot@rich4": {
+"file": "rich4.tsx",
+"what": "opening in the form of the capsule: a fat soft lip, a deep violet hollow; glow 0-1 = warm light in it",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,glow=0,children",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"CellPal@rich4": {
+"file": "rich4.tsx",
+"what": "a cell with a face that looks on (small joke): look [x,y], w 0-1 worried, c three tones",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,k=1,look=[0,0],w=0,c=['#8cfce0','#2cccc0','#1468c0']",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"Mist@rich4": {
+"file": "rich4.tsx",
+"what": "bank of mist: a row of soft clouds that fade downwards",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,L,c,o=1",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"Vein": {
+"file": "rich4.tsx",
+"what": "vessel with a wall: rings of muscle across it, branches cut short, and single blood cells of its own colour that run in it",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "P,t,s=0,c=['#5414a8','#c030cc'],b=['#ff6c84','#c42c84'],n=30,v=.05,m=8,ring=3"
+},
+"Cell": {
+"file": "rich4.tsx",
+"what": "one cell round 0,0, about 80 wide. m = kind: 0 red blood cell, 1 white blood cell with a folded nucleus, 2 platelet, 3 round cell with a big nucleus, 4 rod with threads, 5 bubble, 6 antibody, 7 virus-",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "m,c,t=0,s=0"
+},
+"Cells": {
+"file": "rich4.tsx",
+"what": "cells of all kinds that drift from right to left; far ones small and near the ground, near ones large and strong; they keep out of the middle where the hero is (they pass behind him)",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,n=30,t,v=13,far=.5,k=1,calm"
+},
+"Tissue": {
+"file": "rich4.tsx",
+"what": "tissue far behind: a wall of cells side by side, each with a nucleus, in tones next to the ground so that the light of the ground runs through",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t"
+},
+"Fingers": {
+"file": "rich4.tsx",
+"what": "fingers of tissue, each with its own light side, a core of thin vessels and a row of round cells at its foot",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,y,h=90,w=62,c,f=1,core"
+},
+"Nerve": {
+"file": "rich4.tsx",
+"what": "nerve cell with its long arm: a star of soft branches, wrapped arm of beads, sparks run along it",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,x,y,k=1,c=['#ffd078','#f49c54','#d45488']"
+},
+"BodyDeep": {
+"file": "rich4.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"Ledge": {
+"file": "rich4.tsx",
+"what": "the ledge: ground of layered cells with small feelers, mushrooms of tissue and pebbles; c = its three tones, they change with the light of the man",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,c",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"NearVessel": {
+"file": "rich4.tsx",
+"what": "cropped near vessel in the lower right corner, with three small red cells that sit on it and watch",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"Field@rich4": {
+"file": "rich4.tsx",
+"what": "floor of round cells in rows that come nearer with the camera (z = row + D, as the proteins), hills of tissue at the horizon, vessels as arches at both sides, tissue hanging at the upper corners; the ",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,D,H,hor,hx,up=0",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"FieldPals": {
+"file": "rich4.tsx",
+"what": "small cells with faces between the proteins: they look at the number of others (small joke)",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,D,H,hor,hx,o=1",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"Plate@rich4": {
+"file": "rich4.tsx",
+"what": "name plate, thick like a toy, opens from its middle; to = end of the line at the thing",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,w,to,c,ink='#28086c',on,off=0,sub,su=1,children",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"Leaf@rich4": {
+"file": "rich4.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "i,id",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"ScanLamp@rich4": {
+"file": "rich4.tsx",
+"what": "robot arm with the lamp of the AI: violet, coral joint, one round cyan eye; the eye at 0,0 looks to the lower left",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,on,t",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"ToyGirl@rich4": {
+"file": "rich4.tsx",
+"what": "the child half from the side, looks right. u 0-1 = the arms fly up in surprise: recorded move `cheer` (CMU 13_27), .72-.97 s of it, out of `talk`; x = 1 see-through: indigo body with glowing blood way",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x=0,u=0",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"Books": {
+"file": "rich4.tsx",
+"what": "row of books on a board: x from, y = foot, n books; each has its own width, height, colour and one band; one leans",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,n,h=70,k=.24,lean=-1,pal=BOOK",
+"from": [
+[
+"r10",
+2
+]
+]
+},
+"Nook@rich4": {
+"file": "rich4.tsx",
+"what": "a height measure that is a giraffe, a bookcase, wallpaper, drawings, a window with the town at night, two boards with toys, a train under the lens, a wagon; the light comes from her side, shadows fall",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"SeekerMan@rich4": {
+"file": "rich4.tsx",
+"what": "q 0-1 = the years: dark hair goes white, the small beard grows to the belly, the back bends. P = place the torch points at; wd = [sorrow, wonder] how far his light has changed",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,q,P,awe=0,k1=0,k2=0,T1=0,on=0,sr=0,wd=[0,0]",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"Snail@rich4": {
+"file": "rich4.tsx",
+"what": "snail on the ledge: how long the search takes (small joke)",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"Other@rich4": {
+"file": "rich4.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,v",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"Tiny@rich4": {
+"file": "rich4.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "v",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"Tunnel@rich5": {
+"file": "rich5.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,z0,PO,aim",
+"from": [
+[
+"r1",
+20
+],
+[
+"r9",
+3
+]
+]
+},
+"DocMitt@rich5": {
+"file": "rich5.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,a,k=1,f=1,p,c,l=[-.7,-.7],glow,nail=0",
+"from": [
+[
+"r1",
+20
+],
+[
+"r9",
+3
+]
+]
+},
+"Sleeve@rich5": {
+"file": "rich5.tsx",
+"what": "sleeve: one sausage from inside the shoulder to the wrist, with a turned cuff",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,p,e,q,w,c,l,glow,b=.95,fore=0,up=1",
+"from": [
+[
+"r1",
+20
+],
+[
+"r9",
+3
+]
+]
+},
+"DocFace@rich5": {
+"file": "rich5.tsx",
+"what": "DocFace: broad jaw, short beard without curls, hair combed up at the front. Drawn 1280 x 720 large, looks to the right, neck about 610,640 (mirror it with scale(-k,k)). sk = four tones of the world, h",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,sk,hr,far,wow=0,sad=0,shock=0,shut=0,look=[0,0],turn=0,nod=0,tilt=0,lag=0,sq=1,brow=0",
+"from": [
+[
+"r1",
+20
+],
+[
+"r9",
+3
+]
+]
+},
+"LampEye@rich5": {
+"file": "rich5.tsx",
+"what": "LampEye: head of the AI lamp, 86 wide round 0,0. on 0-1 = its light, lid 0-1 = how far the lid is down, look",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,on,lid,look",
+"from": [
+[
+"r1",
+20
+],
+[
+"r9",
+3
+]
+]
+},
+"Plate@rich5": {
+"file": "rich5.tsx",
+"what": "plate with writing, x,y = upper left corner, on = 0-1 how far it is open",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,w,h,on,c=INK.indigo,children",
+"from": [
+[
+"r1",
+20
+],
+[
+"r9",
+3
+]
+]
+},
+"Ward@rich5": {
+"file": "rich5.tsx",
+"what": "the room itself in its own places (moves a little slower than the bed). rm = light of the event on a colour, w1 w2 = how far it has turned, gT = the three tones of the ground",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,rm,w1,w2,gT",
+"from": [
+[
+"r1",
+20
+],
+[
+"r9",
+3
+]
+]
+},
+"NearLeaves": {
+"file": "rich5.tsx",
+"what": "leaves close to the camera at the lower left edge, whole and sharp",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,rm:r0",
+"from": [
+[
+"r1",
+20
+],
+[
+"r9",
+3
+]
+]
+},
+"Push@rich6": {
+"file": "rich6.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,x=640,y=360,k=.05,d=4,children",
+"from": [
+[
+"r5",
+22
+],
+[
+"r5",
+45
+],
+[
+"r5",
+44
+]
+]
+},
+"Pool@rich6": {
+"file": "rich6.tsx",
+"what": "soft pool of colour on a floor or a wall",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,rx,ry,c,o=.8",
+"from": [
+[
+"r5",
+45
+],
+[
+"r5",
+44
+]
+]
+},
+"Tube@rich6": {
+"file": "rich6.tsx",
+"what": "round bar: shade, body moved to the light, a run of light. a b = [x,y,px of a metre]",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "a,b,w,c,m"
+},
+"AtticJunk@rich6": {
+"file": "rich6.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "k,x,y,s=1,a=0,c",
+"from": [
+[
+"r5",
+22
+]
+]
+},
+"Ivy@rich6": {
+"file": "rich6.tsx",
+"what": "ivy: a stem through places, leaves on both sides; grown 0-1",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,P,n=12,s=1,grown=1,seed='',w=5,mass=0,dim,clump",
+"from": [
+[
+"r5",
+22
+]
+]
+},
+"WallPhoto@rich6": {
+"file": "rich6.tsx",
+"what": "the photograph: she, as a child, on this very bicycle. 0,0 = middle, 344 x 226",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t",
+"from": [
+[
+"r5",
+22
+]
+]
+},
+"Guitar@rich6": {
+"file": "rich6.tsx",
+"what": "guitar that leans, 0,0 = its foot; snap = seconds since one string broke",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,snap",
+"from": [
+[
+"r5",
+22
+]
+]
+},
+"WheelRoll@rich6": {
+"file": "rich6.tsx",
+"what": "small calm spider, looks left, body at 0,0",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "t,x,y,a,go",
+"from": [
+[
+"r5",
+22
+]
+]
+},
+"Peel@rich6": {
+"file": "rich6.tsx",
+"what": "where the paint has come off: dark rust with a hot heart, one flake of paint still curls at its edge",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s,n=0",
+"from": [
+[
+"r5",
+22
+]
+]
+},
+"Dusk@rich6": {
+"file": "rich6.tsx",
+"what": "the same drawing out of the light: three close tones of the ground hue, a breath of its own colour",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id",
+"from": [
+[
+"r5",
+22
+]
+]
+},
+"Dim@rich6": {
+"file": "rich6.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id",
+"from": [
+[
+"r5",
+22
+]
+]
+},
+"WorkGlove@rich6": {
+"file": "rich6.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,a,k,f=1,shape='open',q,up=1"
+},
+"OldClock@rich6": {
+"file": "rich6.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,at,to,q,la,up=1,h,m,t,ring=0,G,n15=0",
+"from": [
+[
+"r5",
+45
+],
+[
+"r5",
+44
+]
+]
+},
+"DialFace@rich6": {
+"file": "rich6.tsx",
+"what": "eyes under iron shutters, each of its own size, brows of bent sheet, a mouth that never sits in the middle. 100 = radius of the dial's body. lid 0 open 1 shut, look -1..1, brow [inner, outer] left and",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,q,F,t"
+},
+"DeckChair@rich6": {
+"file": "rich6.tsx",
+"what": "deck chair in the room: O its middle on the ground, yaw as the clock, e 0 shut 1 open. back = all, front = only what lies before a sitter",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "O,yaw,e,to,c,wood,part",
+"from": [
+[
+"r5",
+45
+],
+[
+"r5",
+44
+]
+]
+},
+"Sheet@rich6": {
+"file": "rich6.tsx",
+"what": "sheet of paper in the room that bends: o middle, ax ay its two half sides as vectors, bow = lift of its middle",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "to,o,ax,ay,bow=.12,c,ink,n=0",
+"from": [
+[
+"r5",
+45
+],
+[
+"r5",
+44
+]
+]
+},
+"Office@rich6": {
+"file": "rich6.tsx",
+"what": "the room behind the desk: wall, shelf, cabinet, stove pipe, swivel chair, three close dark tones",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "c",
+"from": [
+[
+"r5",
+45
+],
+[
+"r5",
+44
+]
+]
+},
+"Folk@rich7": {
+"file": "rich7.tsx",
+"what": "one of them on the picture. at = [x,y,px of a metre]; f = -1 looks left; c = colours by name, lap and cheek = where the light hits",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,who,up=0,lean=0,t=0,at,f=1,rot=0,c"
+},
+"FaceMedal@rich7": {
+"file": "rich7.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "i,see,wide,c",
+"from": [
+[
+"r6",
+11
+]
+]
+},
+"GoodSign@rich7": {
+"file": "rich7.tsx",
+"what": "a small sign of a good future, about 34 across round 0,0",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "i,t",
+"from": [
+[
+"r6",
+11
+]
+]
+},
+"Seer@rich7": {
+"file": "rich7.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "who,up=0,o=0,t=0,flat='',nod=0,shut=0",
+"from": [
+[
+"r6",
+11
+]
+]
+},
+"Ruin@rich7": {
+"file": "rich7.tsx",
+"what": "behind the tenth: an empty town, round masses with bites taken out, no lit window, a low sun in a red sky; same measures as the gate (foot 0,0)",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,k",
+"from": [
+[
+"r6",
+11
+]
+]
+},
+"LG@rich8": {
+"file": "rich8.tsx",
+"what": "straight run of colour in the picture's own units: p = [x1,y1,x2,y2], c = [[colour,place,opacity]]",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,p,c",
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+]
+]
+},
+"Shade8": {
+"file": "rich8.tsx",
+"what": "the shade suit: every colour turns into its own violet or blue shade (skin to rose violet, white to lilac, mint to blue), nothing gets black; what is dark stays dark",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,k=1",
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+]
+]
+},
+"Two@rich8": {
+"file": "rich8.tsx",
+"what": "draws D(id) twice: whole in the shade suit, then in full colour inside the light's border `clip`",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,dk,clip,D",
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+]
+]
+},
+"OldHead8@rich8": {
+"file": "rich8.tsx",
+"what": "she, large: her head drawn 1280 x 720 large on `FaceBig`, chin about 640,652, in the light of dawn (row bliss): white bun, pink round glasses, crow's feet, soft big nose; A = what `feel` gives",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,A,sk=JOY,hr=['#ffffff','#ffdce8','#c48cf4']",
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+]
+]
+},
+"SleeveOne@rich8": {
+"file": "rich8.tsx",
+"what": "arm before the chest: flat body colour, ONE shade that lies along the far side (thin at the root, wide at the elbow), one light form on the forearm, folds that rise out of it. a shoulder, e elbow, b w",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,a,e,b,w,c,l=[-.4,-.9],s=.7,lit=1,folds=3,side=0,fs=1",
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+]
+]
+},
+"BrushFist@rich8": {
+"file": "rich8.tsx",
+"what": "hand that holds a brush like a pencil: palm and wrist one form with the forearm, index stretched on the shaft, thumb from below against it, the other three fingers one mass with two cuts. wrist x,y, h",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,h,size,f=1,part,c=JOY",
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+]
+]
+},
+"Brush8@rich8": {
+"file": "rich8.tsx",
+"what": "brush: tip at 0,0, handle along +x, thick before the ferrule and thin at the end, old paint on it",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "load,L=300",
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+]
+]
+},
+"BotArm@rich8": {
+"file": "rich8.tsx",
+"what": "arm of a machine: bones that narrow from joint to joint, a slot, a piston beside the first bone, a slack cable, joints like bolted housings. P = root .. wrist, w half width at the root",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,P,w=26,l=[-.6,-.8],c=INK.violet,j=INK.coral",
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+]
+]
+},
+"Claw8@rich8": {
+"file": "rich8.tsx",
+"what": "gripper: housing at 0,0, two fingers with a knuckle and a rubber pad, reaches 100 downwards; s = half the gap at the tips, lamp = colour of the lamp in its housing",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,a=0,s=20,k=1,c=INK.violet,j=INK.coral,lamp",
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+]
+]
+},
+"BadCat8@rich8": {
+"file": "rich8.tsx",
+"what": "her cat as she sees it, u 0-100, v 0-125 on the canvas, q puts it there. tail 0..1 = the last proud stroke",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "q,clip,tail=0,dabs=[]",
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+]
+]
+},
+"PaintCat@rich8": {
+"file": "rich8.tsx",
+"what": "the real cat, sitting, seen a little from the side: heavy haunch, torn ear, cheek tufts, chest bib. turn 0 = at us .. 1 = to the right; lid = how offended; up = looks up. part 'eyes' = only the eyes (",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,k=1,turn=0,lid=0,up=0,part,c=INK.violet,ear='#ff6cbc'",
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+]
+]
+},
+"Flop@rich8": {
+"file": "rich8.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "i,c=FLOP[i%6]",
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+]
+]
+},
+"On@rich8": {
+"file": "rich8.tsx",
+"what": "a form d in one colour and, cut along its outline, the round pieces that lie on it: [path, colour]",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,d,c,top",
+"from": [
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+]
+},
+"RoundArm@rich8": {
+"file": "rich8.tsx",
+"what": "arm of a machine: thick violet tubes, coral ball joints. P = root .. wrist, w half width, l = way to the light",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "P,w=30,l=[.6,-.7],c=BOT,j=JNT",
+"from": [
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+]
+},
+"Hand8@rich8": {
+"file": "rich8.tsx",
+"what": "the machine's hand: ball with a yellow eye, one capsule finger behind, two before; open = how far they stand apart. Fingers point down at a = 0; part 'back' | 'front' for a thing between them",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,a=0,k=1,open=0,part,c=BOT,eye='#ffd45c'",
+"from": [
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+]
+},
+"Bush9@rich8": {
+"file": "rich8.tsx",
+"what": "round bush: x,y = foot, r; c = [body, sunny lobe]",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,r,c,s=0",
+"from": [
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+]
+},
+"Tower2116@rich8": {
+"file": "rich8.tsx",
+"what": "round tower, sun from the right; f 0 pillar with a dome and two hanging gardens, 1 three drums, 2 stem with two saucer gardens, 3 pillar with a ball. c = [shade side, sun side, plate, window, bush, su",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,w,h,f=0,c,t=0,far=0"
+},
+"Ship@rich8": {
+"file": "rich8.tsx",
+"what": "airship, sun from the right. c = [body, belly shade, belt, cabin, window]",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,k=1,c",
+"from": [
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+]
+},
+"Town2116@rich8": {
+"file": "rich8.tsx",
+"what": "the town of 2116 by the water. n 1 before the sun: violet and blue with lit windows, 0 day: blue sky, turquoise water, pink, violet and mint towers; sun 0..1",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,n=0,sun=0",
+"from": [
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+]
+},
+"Nana@rich8": {
+"file": "rich8.tsx",
+"what": "her round head, the woman of r_paint: white hair with a bun and its pin, pink round glasses, yellow collar. 0,0 = middle of the ball (r 90), she looks to the right into the sun. shut 0..1 eyes laughin",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t=0,shut=1,op=1,bun=0,skin=['#ffc49c','#ff9c7c','#e0588c'],hair=['#ffffff','#e8dcff','#a890f8']"
+},
+"Balcony8@rich8": {
+"file": "rich8.tsx",
+"what": "she on her balcony, up to the waist: recorded walk, then the recorded greeting; the arm that waves leaves the trunk behind it. gives the hand on the rail to `rest`",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,u,wk=.8,shut,op",
+"from": [
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+]
+},
+"Cake@rich8": {
+"file": "rich8.tsx",
+"what": "a fat round pancake that turns over in the air, a = degrees",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,a=0,r=92",
+"from": [
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+]
+},
+"Shaggy@rich8": {
+"file": "rich8.tsx",
+"what": "the shaggy dog, all lobes, on the table: ok 0 sad .. 1 glad, paw = where the raised paw lies",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,ok=0,paw,hurt=1",
+"from": [
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+]
+},
+"STAR@rich9": {
+"file": "rich9.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": ""
+},
+"Rod@rich9": {
+"file": "rich9.tsx",
+"what": "round bar with a soft run across its width",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,a,b,w,c,m,o=1",
+"from": [
+[
+"r10",
+2
+]
+]
+},
+"Calm@rich9": {
+"file": "rich9.tsx",
+"what": "calm form: one soft run from light to shade, no second hard field",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "",
+"from": [
+[
+"r10",
+2
+]
+]
+},
+"ToyDuck@rich9": {
+"file": "rich9.tsx",
+"what": "her toy: the yellow duck, looks to the left, stands on 0,0; asleep = eye shut",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,asleep",
+"from": [
+[
+"r10",
+2
+]
+]
+},
+"Plate@rich9": {
+"file": "rich9.tsx",
+"what": "plate with writing; to = the thing it names",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "w,h,to,c='#ffcc28',s=c==='#ffcc28'?'#ff8c2c':'#0c9cb4'",
+"from": [
+[
+"r10",
+2
+]
+]
+},
+"BabyAsleep@rich9": {
+"file": "rich9.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,b=0",
+"from": [
+[
+"r10",
+2
+]
+]
+},
+"Q1": {
+"file": "rich9.tsx",
+"what": "colour of a thing that stands back: one step towards the violet of the room",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": ""
+},
+"Sheet@rich9": {
+"file": "rich9.tsx",
+"what": "ten finished sheets on the wall of a life, 96 x 116 round 0,0",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "k,id",
+"from": [
+[
+"r10",
+2
+]
+]
+},
+"Books@rich9": {
+"file": "rich9.tsx",
+"what": "spines on a board, foot at x,y; every book its own size",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "n,x,y,h,s='b'",
+"from": [
+[
+"r10",
+2
+]
+]
+},
+"Teddy": {
+"file": "rich9.tsx",
+"what": "bear that sits, 100 high, foot at 0,0",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "c=['#5c9cf4','#3c6ce4','#3444c4'],nap=0",
+"from": [
+[
+"r10",
+2
+]
+]
+},
+"Leg@rich9": {
+"file": "rich9.tsx",
+"what": "her leg from the trousers to the toes, one view: half to the left, towards us. H K A E T = hip knee ankle heel toe [x,y,size of a unit]; near = the leg in the light. One round sock with ball of the he",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,H,K,A,E,T,near"
+},
+"Molecule@rich9": {
+"file": "rich9.tsx",
+"what": "c = tones of the atoms [3], bond",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "v,c,hi=.75"
+},
+"LabGlass@rich9": {
+"file": "rich9.tsx",
+"what": "glass with a liquid that shines. Stands on 0,0; kind round | cone | tube, r, h, lv 0-1 how full, c = ladder of the liquid, on 0-1 how strong it shines; one soft light stroke",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,kind='round',r=70,h=170,lv=.6,t=0,c,on=.5,bub=[],children"
+},
+"LabBot@rich9": {
+"file": "rich9.tsx",
+"what": "small searching robot, looks right: violet egg, one round cyan eye, arms with coral joints. on = its light, grab 0 open .. 1 shut",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,on=1,grab=0,t=0,shut=0"
+},
+"Mark@rich9": {
+"file": "rich9.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,ok,k"
+},
+"WallRow": {
+"file": "richtall1.tsx",
+"what": "WALLROW: one storey of the end wall of the hall (tiles, shelf with toys the machines made, tall windows with the evening over the roofs). P(x,y) in metres -> picture; far 0-1 = sinks into the wall",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "P,n=12,x0=-5,far=0,tiles=1,shelf=1",
+"from": [
+[
+"r5",
+20
+]
+]
+},
+"HallUp": {
+"file": "richtall1.tsx",
+"what": "HALLUP: what stands over the hall of r_stool when the picture is twice as high: wall, a second storey, the frames go on, roof beams, two hooks",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "p,t,id",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
+},
+"NearGoods": {
+"file": "richtall1.tsx",
+"what": "the belt that runs in front of us below the spoken words, houses and balls on it, two plum machines beside it; dk 0-1 = less light, out 0-1 = the machines draw back",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "b,id,dk=0,out=0",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
+},
+"StoveLift": {
+"file": "richtall1.tsx",
+"what": "STOVELIFT: the stove upstairs, on crossed legs; 0,0 = its foot plate",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "K,burn",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
+},
+"LoveSpoon": {
+"file": "richtall1.tsx",
+"what": "wooden spoon lying on the floor, bowl right, 0,0 = its middle",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "K",
+"from": [
+[
+"r5",
+20
+]
+]
+},
+"Litter": {
+"file": "richtall1.tsx",
+"what": "what the machines made and left lying in the hall (r_left): n = kind 0-7",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,k,n",
+"from": [
+[
+"r5",
+20
+]
+]
+},
+"SkyCloud@richtall2": {
+"file": "richtall2.tsx",
+"what": "SKYCLOUD: fat cloud of round heads, flat run of colour and a darker belly; c = [body, belly, light of the head]",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,k=1,c,t=0,i=0",
+"from": [
+[
+"r5",
+42
+]
+]
+},
+"Bit": {
+"file": "richtall4.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "K,ix,from=[0,0],to=[0,0],k=1"
+},
+"TLedge": {
+"file": "richtall4.tsx",
+"what": "the ledge in front, over the whole width: shelf for the man, then it runs down; layers of cells, feelers, pebbles as in the wide `Ledge`",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,c",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"TField": {
+"file": "richtall4.tsx",
+"what": "the field of the wide picture: hills of tissue at the horizon and the floor of round cells, 1.45 times as large; above it the air of the body with hanging tissue and two vessels at the corners",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,bk",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"SitBird@richtall7": {
+"file": "richtall7.tsx",
+"what": "the toy bird of h_turn when it comes down and sits: 0,0 = between the feet, which stand on a ground of slope a; sit 0..1 = body from level to 40 degrees up, wing 0 folded .. 1 raised, leg 0..1 stretch",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,k,a=0,sit=1,wing=0,fl=0,leg=1,dip=0,h=1,f=1,c",
+"from": [
+[
+"r7",
+4
+]
+]
+},
+"ScanCone@tall4": {
+"file": "tall4.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,a=62,q=.52,f,o=1",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"Balloons@tall4": {
+"file": "tall4.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,L=MANY,bk,o=1,wave",
+"from": [
+[
+"r9",
+2
+],
+[
+"r9",
+3
+],
+[
+"r3",
+24
+]
+]
+},
+"TownT@tall8": {
+"file": "tall8.tsx",
+"what": "the town in one suit, made for height; n 0 day, 1 night; sun 0..1 risen; b idle clock; q size of the sun",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,b,n=0,sun=1,q=1",
+"from": [
+[
+"r5",
+59
+],
+[
+"r5",
+78
+]
+]
+},
+"FoldSleeve@tall8": {
+"file": "tall8.tsx",
+"what": "sleeve that folds cleanly: one tube whose inner bend is always closed by a round fillet that touches both halves, with a small dark crease that comes with the fold. No jag in any pose between folded a",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,a,e,b,w,c,g=14,rf=15,s=.6",
+"from": [
+[
+"r5",
+29
+],
+[
+"r5",
+30
+]
+]
+},
+"Panes@wheels": {
+"file": "wheels.tsx",
+"what": "windows sunk into a wall in depth: reveal, pane, sill; lit(i,j) 0-1",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "P,n=[4,4],c,lit,w=.5,h=.56,s=1,box=[.06,.06,.94,.94],skip",
+"from": [
+[
+"r5",
+51
+],
+[
+"r5",
+53
+],
+[
+"r7",
+21
 ]
 ]
 }

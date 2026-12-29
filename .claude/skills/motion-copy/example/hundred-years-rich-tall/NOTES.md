@@ -1,0 +1,6 @@
+# "100 years" in the look `rich` for the phone (720 x 1280): the pattern for a Short in this look
+Arrangement, camera, moments and words of `example/hundred-years-tall`; drawing and colours of `example/hundred-years-rich`; kinds `rt_*` in `engine/src/things/richtall1-8.tsx`. Rules of the room (heads, captions, buttons): `guide/DRAW-TASK.md`, "Tall film".
+1. Way: copy the tall kinds under a new name, import the pieces of the `rich` files in place of the old ones, draw new only what fills the taller room above and below. Seven drawers, 10 to 20 minutes each, nothing sent back.
+2. The point of the light (`"soft":{"at":[x,y]}`) counts in 720 x 1280 and is another one than in the wide film.
+3. Fault found only in the rendered film: the soft finish cut every lit scene off below y 720, because its box knew only the wide stage; the previews were right, they have a box of their own. Repaired in `soft.tsx`. So: after the first finished part make a contact sheet of the RENDERED film before rendering the rest.
+4. Weak: `coin` ends a little before the edge stands upright; in `left` the bicycle is cut at the side; in `turn` a gate leaf reaches into the captions at the left edge; in `year` bright windows lie behind the heading.

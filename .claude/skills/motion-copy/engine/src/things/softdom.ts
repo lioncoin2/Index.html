@@ -31,8 +31,8 @@ const cone=(e:any)=>{let n=0;try{n=e.getTotalLength()}catch{return null}if(!n)re
  return best.q<.55?[mx+best.u*best.A,my+best.v*best.A,mx+best.u*best.B,my+best.v*best.B]:null};
 const HEX=/^#[0-9a-f]{6}$/i,WAS=new WeakMap<Element,[string,string]>(),NS='http://www.w3.org/2000/svg';
 const fillOf=(e:Element|null,top:Element):string=>{for(;e&&e!==top;e=e.parentElement){const f=e.getAttribute('fill');if(f)return f}return ''};
-/** B = element that holds the picture (1280 x 720), D = an empty <defs> inside it, q = {at,k,r,glow,beam} */
-export const soften=(B:Element,D:Element,id:string,q:any)=>{const k=q.k??1,rr=q.r??1,bm=q.beam??1,[ax,ay]=q.at||[420,-160];const r0=B.getBoundingClientRect(),z=r0.width/1280||1;D.innerHTML='';const L:any[]=[];
+/** B = element that holds the picture (1280 x 720, tall 720 x 1280), D = an empty <defs> inside it, q = {at,k,r,glow,beam} */
+export const soften=(B:Element,D:Element,id:string,q:any)=>{const k=q.k??1,rr=q.r??1,bm=q.beam??1,[ax,ay]=q.at||[420,-160];const r0=B.getBoundingClientRect(),z=r0.width/(+((B as HTMLElement).dataset?.w||0)||(r0.height>r0.width?720:1280))||1;D.innerHTML='';const L:any[]=[];
   B.querySelectorAll('path,rect,ellipse,circle,polygon').forEach((e:any)=>{if(e.closest('clipPath,mask,defs,pattern,[data-flat]'))return;const f=fillOf(e,B);if(!HEX.test(f)){if(e.style.fill.startsWith('url'))e.style.fill='';return}
    if(e.tagName==='path'&&rr){const cur=e.getAttribute('d')||'',w=WAS.get(e),src=w&&w[1]===cur?w[0]:cur;const m=e.getCTM(),sc=m?Math.sqrt(Math.abs(m.a*m.d-m.b*m.c))||1:1;let b;try{b=e.getBBox()}catch{b=null}if(b){const small=Math.min(b.width,b.height)*sc;if(small>14){const out=round(src,Math.min(13*rr,small*Math.min(.3,.11*rr))/sc);if(out!==cur)e.setAttribute('d',out);WAS.set(e,[src,out])}}}
    const r=e.getBoundingClientRect(),w=r.width/z,h=r.height/z;if(Math.min(w,h)<16||w*h<900){if(e.style.fill)e.style.fill='';return}L.push([e,f])});

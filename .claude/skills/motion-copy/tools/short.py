@@ -123,5 +123,5 @@ if __name__=='__main__':
             S.save(O,quality=88); raise SystemExit(O)
         a,b=(round(float(A[3])*FPS),round(float(A[4])*FPS)) if len(A)>4 else (0,round(END*FPS)); n=12 if b-a>600 else 4; cu=[a+(b-a)*i//n for i in range(n+1)]; w=O+'.parts'; os.makedirs(w,exist_ok=True); J=[(cu[i],cu[i+1],f'{w}/{i}.mp4') for i in range(n)]; k=P.map(part,J,1)
     if sum(k)!=b-a: raise SystemExit(f'{sum(k)} frames instead of {b-a}: is WIDE the whole film?')
-    open(w+'/l','w').write(''.join(f"file '{os.path.abspath(j[2])}'\n" for j in J)); sp.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',w+'/l','-ss',str(a/FPS),'-i',V,'-map','0:v','-map','1:a','-c','copy','-t',str((b-a)/FPS),'-movflags','+faststart',O],check=True)
+    open(w+'/l','w').write(''.join(f"file '{os.path.abspath(j[2])}'\n" for j in J)); sp.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',w+'/l','-ss',str(a/FPS),'-i',V,'-map','0:v','-map','1:a?','-c','copy','-t',str((b-a)/FPS),'-movflags','+faststart',O],check=True)
     [os.remove(j[2]) for j in J]; os.remove(w+'/l'); os.rmdir(w); print(O,f'{(b-a)/FPS:.1f} s')

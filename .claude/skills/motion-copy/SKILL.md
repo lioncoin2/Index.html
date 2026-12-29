@@ -29,7 +29,7 @@ First use on a machine: `tools/setup.sh` (then always `~/.cache/motion-copy/venv
 | `library/` | data: `parts.json` store of pieces, `copied.json` which studied shots are rebuilt, `needs.json` what cannot be drawn yet, `library/body_check.md` checked facts about organs, `recipes.json` scenes to copy, `worlds.json`, `face_worlds.json`, `look_lock.json`, `cards/ shots/ motion/ tracks/ bodymoves/ scripts/ sfx/` measurements | only through tools: `parts.py`, `copied.py`, `recipe.py`, `shots.py`, `cards.py`, `movers.py`, `keep.py` |
 | `engine/` | the drawing engine, `src/things/` one file per family | `parts.py show NAME` gives the file |
 | `tools/` | one job each; without arguments a tool explains itself | |
-| `example/` | films and rebuilt scenes to copy from; standard for look and richness: `hundred-years-rich`; older: `scenes`, `last-chapter`, `hundred-years`, tall: `hundred-years-tall`; `second-look`, `second-look-tall` = many short studied shots, one drawing each; `src/` + `build_motion.py` = one shot copied exactly by hand, for where the engine is not exact enough | `recipe.py take` |
+| `example/` | films and rebuilt scenes to copy from; standard for look and richness: `hundred-years-rich`, for the phone `hundred-years-rich-tall`; older: `scenes`, `last-chapter`, `hundred-years`, tall: `hundred-years-tall`; `second-look`, `second-look-tall` = many short studied shots, one drawing each; `src/` + `build_motion.py` = one shot copied exactly by hand, for where the engine is not exact enough | `recipe.py take` |
 | `history/` | results of the blind exams | director only |
 
 ## Make a film
@@ -37,7 +37,7 @@ First use on a machine: `tools/setup.sh` (then always `~/.cache/motion-copy/venv
 film/film.json  NOTES.md RESEARCH.md SCRIPT.md ORDER.md  pictures/ voice/ sfx/ music/
 film.py check film | motion film [video] | cast film [ch2 ...] | render film draft.mp4 --draft | assets film | voice film | still film s.jpg 1 2 3 | render film out.mp4 [from to]
 ```
-Tall film for Shorts and Reels: draw it tall (`guide/DRAW-TASK.md`, "Tall film"; example `hundred-years-tall`), `SIZE=1920 film.py render F raw.mp4 --draft`, then `tools/short.py F raw.mp4 out.mp4` lays heads and captions on. Only a wide film there and no time: `SIZE=2560 film.py render F wide.mp4 --draft` and `short.py` cuts it, the drawing then fills half the height.
+Tall film for Shorts and Reels: draw it tall (`guide/DRAW-TASK.md`, "Tall film"; example `hundred-years-rich-tall`), `SIZE=1920 film.py render F raw.mp4 --draft`, then `tools/short.py F raw.mp4 out.mp4` lays heads and captions on. Only a wide film there and no time: `SIZE=2560 film.py render F wide.mp4 --draft` and `short.py` cuts it, the drawing then fills half the height.
 Channel picture and banner in the same look: `example/channel/make.sh` (measures in `art.tsx`).
 Look of every film: `rich` (details of the dark look in many strong colours; the user's choice). `bright` («ألوان أكثر») and `night` («ألوان أغمق») only when named: `guide/ORIGINALS.md`.
 Missing pictures show as named boxes and missing voice as planned timing, so the user watches and corrects the whole film before making one picture.
