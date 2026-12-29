@@ -12388,7 +12388,15 @@
 "words": "logo badge channel sign coin sun moon day night two sides",
 "mark": "new",
 "fault": "",
-"props": "id,r=250,tilt=-10"
+"props": "id,r=250,tilt=-10,mood=0"
+},
+"AskCoin": {
+"file": "badge",
+"what": "golden question mark whose point is the two-sided coin (hope and worry): one question, two answers; channel picture, title, end card",
+"words": "question mark ask logo badge channel sign doubt",
+"mark": "new",
+"fault": "",
+"props": "id,r=118"
 }
 }
 }
