@@ -2,13 +2,24 @@
 Read before drawing anything; it stands above `HAND.md`, `LOOK.md` and the older pieces of the store where they disagree (those pieces still carry cream rims, wine shade and cut facets: take their build and movement, not their paint). Seen in 34 full-size frames of three wide films, numbers from seven (`library/hues.json`). Pieces: `engine/src/things/bright.tsx` (`Soft Shine Ray Ground Sunk Close Toon`, colour ladders `INK`). Construction is learned, never a person, an animal, a logo or a picture of theirs.
 The look the user has already approved in other pictures (`library/look_lock.json`) is not repainted because of this page.
 
-## Two looks: ask which, `bright` if nothing is said
+## Three looks: `rich` always, the others only when asked for by name
 | name | the user calls it | what it is | models |
 |---|---|---|---|
-| **`bright`**, the standard | «ألوان أكثر» | strong colours everywhere, four or five families, rich rooms, round toy-like forms with a soft run of colour, ground coloured, not black; no `"soft"` | kinds `h_..`, `bright1-8.tsx` |
+| **`rich`**, the standard | «تفاصيل الغامق بألوان كثير الألوان» | every detail of `night` (crowds, planks, shelves, breaking parts, cast shadows, large turned hero), in the colours of `bright` (four to six strong families, no black, no brown); `"soft"` finish | kinds `r_..`, `rich1-10.tsx` |
+| `bright`, only by name | «ألوان أكثر» | strong colours everywhere, four or five families, rich rooms, round toy-like forms with a soft run of colour, ground coloured, not black; no `"soft"` | kinds `h_..`, `bright1-8.tsx` |
 | `night`, only when asked for by name | «ألوان أغمق» | one light, the rest sinks into nearly black (H12), few large forms, `"soft"` finish | kinds `n_..`, `night1-3, 6-8.tsx` |
 
-The user saw a whole film in both and chose `bright`: nicer details and colours. The marks for `night` below do not decide. Never mix both in one film. Sections 1, 2, 4, 5 hold for both (in `bright` a run of colour inside a large form is welcome); section 3 is written for `night`, of it `bright` keeps: one source named before drawing, one hero, the camera moves its place.
+The user, after whole films in `bright` and `night`: the colours of `bright` please, but it has too few details; the details of `night` please, but not its colours. After a trial of three scenes: take only the details of the dark one and give them the many colours. The marks for `night` below do not decide. One film, one look.
+
+### How `rich` is painted
+1. **Draw as for `night`, paint as for `bright`:** same room, same things, same light and shadow shapes, nothing left out, nothing blurred away. An empty or blurred wall is a fault.
+2. **Colours by group, never by a filter over the picture** (tried: pupils and writing vanish, everything gets one hue): ground, room, people, helpers, hero. Ground and room are two different families that both differ from the hero's.
+3. The hero keeps his colours, also his dark parts (numbers, mouth, pupils, writing). Only what stands round him gets lighter.
+4. Ground = a run of three to five strong colours or one strong colour in three tones. No black, no brown, no grey; the darkest large area is a clear indigo, violet or teal (lightness 25 or more). Cast shadows deep violet or blue. Near cropped things at the edge: plum or violet, not black.
+5. Things in the room have colours of their own (books pink, violet, mint; drawers yellow), one step quieter than the hero.
+6. **Crowd = single people:** coat, hair, skin from lists of six; the first row takes 16 % of the ground colour, each row farther away more, up to 72 %, so that a full hall stays behind the hero. Heads seen from behind never yellow or skin-coloured: they look bald.
+7. The light stays: one source, a lit field with sharp borders, cast shadows. Lamp off = the hue turns (orange, then violet and blue), never black.
+8. Small dark flying things (papers, stones, birds) in front of the picture: middle blue or violet with a light side, never navy blocks over the whole frame. Sections 1, 2, 4, 5 hold for all three (in `bright` a run of colour inside a large form is welcome); section 3 is written for `night`, of it `bright` keeps: one source named before drawing, one hero, the camera moves its place.
 
 ## 1. People
 **Large faces: the eight approved ones are the model** (`things/faces.tsx`: `FaceBig`; kinds `faceeffort facefear facedoubt facesorrow facewonder faceanger facebliss facepain`; pictures locked in `look_lock.json`). The user chose them and their colours; no judge and no number overrides that. First the event, then its feeling, then its row in `library/face_worlds.json`: ONE light colours skin, hair, clothes and room together, a second large area stands against it, one small thing clashes. The same person changes colour when the feeling changes, and keeps skull, hair form and clothes, so that they are recognised. Folds, a shaped nose and fingers as in the eight are right there.

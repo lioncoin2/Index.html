@@ -39,7 +39,7 @@ film.py check film | motion film [video] | cast film [ch2 ...] | render film dra
 ```
 Tall film for Shorts and Reels: draw it tall (`guide/DRAW-TASK.md`, "Tall film"; example `hundred-years-tall`), `SIZE=1920 film.py render F raw.mp4 --draft`, then `tools/short.py F raw.mp4 out.mp4` lays heads and captions on. Only a wide film there and no time: `SIZE=2560 film.py render F wide.mp4 --draft` and `short.py` cuts it, the drawing then fills half the height.
 Channel picture and banner in the same look: `example/channel/make.sh` (measures in `art.tsx`).
-Two looks, `bright` («ألوان أكثر», the standard) and `night` («ألوان أغمق», only when named): `guide/ORIGINALS.md`.
+Look of every film: `rich` (details of the dark look in many strong colours; the user's choice). `bright` («ألوان أكثر») and `night` («ألوان أغمق») only when named: `guide/ORIGINALS.md`.
 Missing pictures show as named boxes and missing voice as planned timing, so the user watches and corrects the whole film before making one picture.
 
 **At the end of every piece of work:** `guide/BRAIN.md`, "Nothing learned is lost", then `tools/know.py check`.
