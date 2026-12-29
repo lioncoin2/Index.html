@@ -812,6 +812,14 @@
    },
    {
     "shots": [
+     183,
+     183
+    ],
+    "scene": "germ-secret/e",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
      187,
      187
     ],
@@ -950,6 +958,14 @@
    },
    {
     "shots": [
+     18,
+     18
+    ],
+    "scene": "sun-journey/e",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
      20,
      20
     ],
@@ -998,6 +1014,14 @@
    },
    {
     "shots": [
+     42,
+     42
+    ],
+    "scene": "sun-journey/c",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
      45,
      45
     ],
@@ -1014,6 +1038,14 @@
    },
    {
     "shots": [
+     48,
+     48
+    ],
+    "scene": "sun-journey/f",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
      50,
      50
     ],
@@ -1022,11 +1054,27 @@
    },
    {
     "shots": [
+     51,
+     51
+    ],
+    "scene": "sun-journey/a",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
      52,
      52
     ],
     "scene": "systems/s14",
     "weak": "helper left out"
+   },
+   {
+    "shots": [
+     53,
+     53
+    ],
+    "scene": "sun-journey/d",
+    "weak": "first round: matched by its seconds, not shot by shot"
    },
    {
     "shots": [
@@ -1118,6 +1166,22 @@
    },
    {
     "shots": [
+     93,
+     93
+    ],
+    "scene": "sun-journey/d",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     99,
+     99
+    ],
+    "scene": "sun-journey/h",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
      100,
      100
     ],
@@ -1131,6 +1195,22 @@
     ],
     "scene": "systems/s16",
     "weak": "words missing"
+   },
+   {
+    "shots": [
+     103,
+     103
+    ],
+    "scene": "sun-journey/b",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     104,
+     104
+    ],
+    "scene": "sun-journey/b",
+    "weak": "first round: matched by its seconds, not shot by shot"
    },
    {
     "shots": [
@@ -1168,11 +1248,67 @@
    },
    {
     "shots": [
+     10,
+     10
+    ],
+    "scene": "scenes/ba",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
      12,
      12
     ],
     "scene": "living/s03",
     "weak": ""
+   },
+   {
+    "shots": [
+     13,
+     13
+    ],
+    "scene": "scenes/ca",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     14,
+     14
+    ],
+    "scene": "scenes/ca",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     16,
+     16
+    ],
+    "scene": "scenes/cc",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     17,
+     17
+    ],
+    "scene": "scenes/cc",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     18,
+     18
+    ],
+    "scene": "scenes/cc",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     19,
+     19
+    ],
+    "scene": "scenes/cc",
+    "weak": "first round: matched by its seconds, not shot by shot"
    },
    {
     "shots": [
@@ -1213,6 +1349,22 @@
     ],
     "scene": "found/s22",
     "weak": "left half; right half is s23"
+   },
+   {
+    "shots": [
+     41,
+     41
+    ],
+    "scene": "scenes/ga",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     42,
+     42
+    ],
+    "scene": "scenes/gc",
+    "weak": "first round: matched by its seconds, not shot by shot"
    }
   ],
   "r2": [
@@ -1340,11 +1492,43 @@
    },
    {
     "shots": [
+     8,
+     8
+    ],
+    "scene": "awake/s02",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
      9,
      9
     ],
     "scene": "living/s07",
     "weak": "upright picture made wide"
+   },
+   {
+    "shots": [
+     10,
+     10
+    ],
+    "scene": "awake/s03",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     11,
+     11
+    ],
+    "scene": "awake/s03",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     13,
+     13
+    ],
+    "scene": "awake/s04",
+    "weak": "first round: matched by its seconds, not shot by shot"
    },
    {
     "shots": [
@@ -1480,11 +1664,35 @@
    },
    {
     "shots": [
+     18,
+     18
+    ],
+    "scene": "two-powers/d",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     22,
+     22
+    ],
+    "scene": "two-powers/d",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
      24,
      24
     ],
     "scene": "systems/s18",
     "weak": ""
+   },
+   {
+    "shots": [
+     25,
+     25
+    ],
+    "scene": "two-powers/d",
+    "weak": "first round: matched by its seconds, not shot by shot"
    },
    {
     "shots": [
@@ -1509,6 +1717,22 @@
     ],
     "scene": "places/s05",
     "weak": "own figure left out"
+   },
+   {
+    "shots": [
+     35,
+     35
+    ],
+    "scene": "two-powers/d",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     36,
+     36
+    ],
+    "scene": "two-powers/d",
+    "weak": "first round: matched by its seconds, not shot by shot"
    },
    {
     "shots": [
@@ -1616,11 +1840,27 @@
    },
    {
     "shots": [
+     62,
+     62
+    ],
+    "scene": "two-powers/a",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
      64,
      64
     ],
     "scene": "systems/s21",
     "weak": "words as dashes"
+   },
+   {
+    "shots": [
+     75,
+     75
+    ],
+    "scene": "two-powers/c",
+    "weak": "first round: matched by its seconds, not shot by shot"
    },
    {
     "shots": [
@@ -1674,6 +1914,14 @@
    },
    {
     "shots": [
+     5,
+     5
+    ],
+    "scene": "dry-tap/s03",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
      6,
      6
     ],
@@ -1714,6 +1962,22 @@
    },
    {
     "shots": [
+     12,
+     12
+    ],
+    "scene": "dry-tap/s05",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     13,
+     13
+    ],
+    "scene": "dry-tap/s05",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
      14,
      14
     ],
@@ -1727,6 +1991,14 @@
     ],
     "scene": "found/s20",
     "weak": ""
+   },
+   {
+    "shots": [
+     16,
+     16
+    ],
+    "scene": "dry-tap/s08",
+    "weak": "first round: matched by its seconds, not shot by shot"
    },
    {
     "shots": [
@@ -1780,6 +2052,14 @@
    },
    {
     "shots": [
+     13,
+     13
+    ],
+    "scene": "last-chapter/da",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
      20,
      20
     ],
@@ -1820,6 +2100,22 @@
    },
    {
     "shots": [
+     31,
+     31
+    ],
+    "scene": "last-chapter/db",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     32,
+     32
+    ],
+    "scene": "last-chapter/db",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
      33,
      33
     ],
@@ -1830,11 +2126,35 @@
   "r1": [
    {
     "shots": [
+     3,
+     3
+    ],
+    "scene": "scenes/ga",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
      5,
      5
     ],
     "scene": "everyday/s14",
     "weak": "faces weak"
+   },
+   {
+    "shots": [
+     14,
+     14
+    ],
+    "scene": "scenes/bc",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     15,
+     15
+    ],
+    "scene": "scenes/bc",
+    "weak": "first round: matched by its seconds, not shot by shot"
    },
    {
     "shots": [
@@ -1846,14 +2166,70 @@
    },
    {
     "shots": [
+     17,
+     17
+    ],
+    "scene": "scenes/bc",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
      20,
      20
     ],
     "scene": "everyday/s05",
     "weak": ""
+   },
+   {
+    "shots": [
+     23,
+     23
+    ],
+    "scene": "scenes/bb",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     24,
+     24
+    ],
+    "scene": "scenes/bb",
+    "weak": "first round: matched by its seconds, not shot by shot"
    }
   ],
   "r9": [
+   {
+    "shots": [
+     0,
+     0
+    ],
+    "scene": "month/s01",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     1,
+     1
+    ],
+    "scene": "month/s01",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     2,
+     2
+    ],
+    "scene": "month/s02",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     3,
+     3
+    ],
+    "scene": "month/s02",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
    {
     "shots": [
      4,
@@ -1861,6 +2237,22 @@
     ],
     "scene": "found/s14",
     "weak": "no lens"
+   },
+   {
+    "shots": [
+     5,
+     5
+    ],
+    "scene": "month/s02",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     6,
+     6
+    ],
+    "scene": "month/s02",
+    "weak": "first round: matched by its seconds, not shot by shot"
    },
    {
     "shots": [
@@ -1872,11 +2264,67 @@
    },
    {
     "shots": [
+     8,
+     8
+    ],
+    "scene": "month/s02",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     9,
+     9
+    ],
+    "scene": "month/s02",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
      10,
      10
     ],
     "scene": "found/s15",
     "weak": ""
+   },
+   {
+    "shots": [
+     11,
+     11
+    ],
+    "scene": "month/s03",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     12,
+     12
+    ],
+    "scene": "month/s03",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     13,
+     13
+    ],
+    "scene": "month/s04",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     14,
+     14
+    ],
+    "scene": "month/s05",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     15,
+     15
+    ],
+    "scene": "month/s06",
+    "weak": "first round: matched by its seconds, not shot by shot"
    },
    {
     "shots": [
@@ -1896,11 +2344,59 @@
    },
    {
     "shots": [
+     18,
+     18
+    ],
+    "scene": "month/s08",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
      19,
      19
     ],
     "scene": "found/s24",
     "weak": "no person on the cloud"
+   },
+   {
+    "shots": [
+     20,
+     20
+    ],
+    "scene": "month/s08",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     21,
+     21
+    ],
+    "scene": "month/s09",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     22,
+     22
+    ],
+    "scene": "month/s09",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     23,
+     23
+    ],
+    "scene": "month/s10",
+    "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     24,
+     24
+    ],
+    "scene": "month/s10",
+    "weak": "first round: matched by its seconds, not shot by shot"
    }
   ]
  }
