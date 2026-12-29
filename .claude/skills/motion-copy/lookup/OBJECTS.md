@@ -419,3 +419,76 @@ People kit: `things/figure.tsx` (`Figure`, `Bust`, ten feelings, `SKINS`, any bu
 Animal movement, layer one: `library/gaits.json` + `things/gait.tsx`, 15 animals (horse lion dog cat cow elephant camel deer ostrich hen penguin bird ant snake fish) with true outline, joints and footfall; planted feet do not slide. What is measured, read by eye, guessed or borrowed from another animal, and the source of each, stands in the file. Every new animal starts from here.
 
 Approved whole pictures: `parts.py find WORD` lists them as "whole picture". Take the whole picture when the sentence is about its thing, and look at it before a new one is drawn.
+
+## The borrowed name (long true story, wide, look `rich`; `things/andrea1-35.tsx`, cast in `andreacast.tsx`)
+A name is something you can wear: every scene shows that one idea with another thing. People, dog, coin, name card: read the head of `andreacast.tsx` and import, never draw a second one. Places take `at=[x,y,zoom]` and children: `parts.py find WORD` names them. Whole plan with words and light: `example/borrowed-name/film.json`.
+| kind | file | shows |
+|---|---|---|
+| an_clinic | andrea1 | Palermo, Sicily, on a Monday in January, twenty twenty-three. |
+| an_waiting | andrea14 | clinic day room, chemo chairs like armchairs of a train, patients of our own kind (grandmother who knits, boy-faced man with cards |
+| an_two | andrea3 | And there's one day that gave him away. |
+| an_missing | andrea2 | So who is this? He's Matteo Messina Denaro, a Mafia boss who has been missing for almost thirty years. |
+| an_wear2 | andrea15 | theatre wardrobe seen from far: an endless rail of whole people as coats, the BOSS walks along it, takes the lime one, slips in; |
+| an_names | andrea15 | a night market of names: stalls with thousands of name tags on strings like lanterns; |
+| an_statue | andrea16 | small white hill town at night; |
+| an_father | andrea16 | the father as a tall dark cypress-like figure in a cape, face only shadow; |
+| an_porsche | andrea17 | a very loud own-design sports car (no real brand shape or badge) races round a baroque fountain, birds fall over, shoes and watche |
+| an_lights | andrea18 | NO explosion, no victims: the bright picture stops; |
+| an_tape | andrea19 | court room: an empty chair with a hat-shaped dent in the light; |
+| an_beach | andrea8 | In June, nineteen ninety-three, he becomes a wanted man. |
+| an_aging | andrea8 | So how do you hunt a man whom nobody has seen? All the police have is a few old photos, so a computer has to make him older. |
+| an_sightings | andrea20 | a toy globe that turns under a lamp; |
+| an_hague | andrea20 | cosy Dutch restaurant on a canal, tulips, steaming plates; |
+| an_puzzle | andrea21 | a door opens, light falls into an evening flat; |
+| an_graves | andrea21 | an evening cemetery with cypresses, lanterns and round-topped stones (friendly, no names, no cross in the front); |
+| an_svetonio | andrea22 | night desk with one lamp, ochre gloves; |
+| an_note | andrea7 | Each letter is folded up tiny and taped shut. |
+| an_farm | andrea7 | And how do you find out that a letter is waiting? Somebody calls you and talks about sheep. |
+| an_hens | andrea23 | the same farm at dawn, then in autumn: eleven caps on eleven fence posts are lifted off by white gloves; |
+| an_wear | andrea2 | Five years go by. |
+| an_ask | andrea24 | a small surveyor's workshop with folding rules, a tripod with one eye, rolled maps; |
+| an_phone | andrea25 | the coat pocket as a cave with stone walls where the BOSS hides from telephones; |
+| an_card | andrea3 | This man is the real Andrea. |
+| an_faith | andrea24 | the big tag BONAFEDE splits like a biscuit into BUONA and FEDE with a small halo that is held up by a stick; |
+| an_slips | andrea26 | a letterbox in the wall of a doctor's office spits slips, they pile up like snow, number roller to 147; |
+| an_road | andrea28 | a coast road in the evening like a long ribbon, the BOSS in a small white car, hat out of the sunroof; |
+| an_shop | andrea9 | And what does Francesco do all day? He goes shopping, like any good neighbour. |
+| an_flat | andrea9 | And what does the hiding place of a Mafia boss look like? An ordinary flat in an ordinary street, with a sofa, a lot of books and  |
+| an_forest | andrea27 | a village square on market day; |
+| an_patrol | andrea28 | a country road between olive trees at noon; |
+| an_jam | andrea28 | a wide Palermo avenue, everybody has got out and stands still, white sheets on the balconies, children with paper boats/flowers; |
+| an_whisper | andrea4 | So who finds him in the end? It isn't a witness, and it isn't a spy. |
+| an_chair | andrea29 | a tidy kitchen at noon, curtains drawn; |
+| an_back | andrea29 | the note unrolls into a long landscape like a paper road with small signs: calendar leaf, hospital bed, drop; |
+| an_sieve | andrea10 | Italy keeps a record of its patients, but the first search in the computer finds nothing at all. |
+| an_photo | andrea30 | the listening room of the police with a wall of round screens like portholes; |
+| an_know | andrea4 | One name, and two bodies. |
+| an_sunset | andrea18 | very quiet and beautiful, no person: a child's exercise book on a window sill, crayon drawing of a hill and a sun; |
+| an_dawn | andrea10 | It's still dark in Palermo. |
+| an_lost | andrea13 | clinic hall: the BOSS at the desk, behind him in the queue an officer in a dressing gown with a badge on the slipper; |
+| an_know2 | andrea13 | Then, in a side street, beside his car, there he is. |
+| an_clap | andrea14 | the street in morning gold: a long black car door closes softly, the tag ANDREA lies on the wet pavement; |
+| an_prison | andrea19 | a bare violet room with one table and one round lamp; |
+| an_secret | andrea5 | Eight months later he's dead, and his secrets go with him. |
+| an_price | andrea26 | the small ANDREA before a very high door, takes off the lime pullover of kindness? no: he holds his own tag, now heavy as an ancho |
+| an_gift | andrea22 | ochre glove empties a coat: dozens of tags fall like leaves onto the floor; |
+| an_hinge | andrea17 | two theatre curtains close over the empty coat and hat; |
+| an_bank | andrea5 | Go back to August, twenty twenty-three, when the boss is still alive in his cell. |
+| an_thread | andrea35 | the gold thread from the bank runs as a line through the picture from left to right: over snow mountains on the shoulders of a mar |
+| an_wash | andrea11 | To understand what they find, you have to know how to wash money. |
+| an_rent | andrea31 | a friendly shop at night like a costume hire, window full of gentlemen made of cardboard with tie and empty speech bubble, each wi |
+| an_dolls | andrea6 | And behind that one account, investigators say, stand companies inside companies, in Gibraltar, in Panama, in the Cayman Islands. |
+| an_paper | andrea31 | a villa on legs follows a sheet of paper like a dog follows a sausage: whoever holds the paper, the house runs after: a gull, a ch |
+| an_gold | andrea32 | a small elegant old-fashioned lady of our own invention seen from behind (no likeness) with a very heavy wheeled shopping bag that |
+| an_headline | andrea32 | newspaper street: papers fly off a roaring printing press, each with a big picture of the orange hat on a treasure chest (words on |
+| an_court | andrea6 | Investigators say that it's drug money, and that it belongs to a convicted trafficker: the husband who was supposed to be dead. |
+| an_wind | andrea33 | a hill with dozens of white wind wheels with friendly faces; |
+| an_same | andrea25 | two gentlemen in the same suit, same smile, same briefcase side by side, greeting in step; |
+| an_trail | andrea11 | But long before all this, in Palermo, in nineteen eighty, a judge had an idea. |
+| an_boxes | andrea34 | the lamp room of an_trail: boxes come through door, window, chimney and pile up to a town of paper; |
+| an_silver | andrea12 | Today, the trail of paper goes all the way round the world. |
+| an_cows | andrea12 | The very first one goes out for Italy, to find the fortune of a senior Mafia man whose name is kept secret. |
+| an_hundred | andrea30 | a long evening promenade: a hundred coins in hats, wigs and moustaches stroll arm in arm; |
+| an_square | andrea27 | the village square of an_forest from high above; |
+| an_mirror | andrea33 | tag ANDREA hangs alone in the dark on its string and turns; |
+| an_coin | andrea1 | Palermo, on another Monday morning. |
