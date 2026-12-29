@@ -29,7 +29,7 @@ First use on a machine: `tools/setup.sh` (then always `~/.cache/motion-copy/venv
 | `library/` | data: `parts.json` store of pieces, `copied.json` which studied shots are rebuilt, `needs.json` what cannot be drawn yet, `library/body_check.md` checked facts about organs, `recipes.json` scenes to copy, `worlds.json`, `face_worlds.json`, `look_lock.json`, `cards/ shots/ motion/ tracks/ bodymoves/ scripts/ sfx/` measurements | only through tools: `parts.py`, `copied.py`, `recipe.py`, `shots.py`, `cards.py`, `movers.py`, `keep.py` |
 | `engine/` | the drawing engine, `src/things/` one file per family | `parts.py show NAME` gives the file |
 | `tools/` | one job each; without arguments a tool explains itself | |
-| `example/` | films and rebuilt scenes to copy from; standard for richness: `scenes`, `last-chapter`, `hundred-years`, tall: `hundred-years-tall`; `second-look`, `second-look-tall` = many short studied shots, one drawing each; `src/` + `build_motion.py` = one shot copied exactly by hand, for where the engine is not exact enough | `recipe.py take` |
+| `example/` | films and rebuilt scenes to copy from; standard for look and richness: `hundred-years-rich`; older: `scenes`, `last-chapter`, `hundred-years`, tall: `hundred-years-tall`; `second-look`, `second-look-tall` = many short studied shots, one drawing each; `src/` + `build_motion.py` = one shot copied exactly by hand, for where the engine is not exact enough | `recipe.py take` |
 | `history/` | results of the blind exams | director only |
 
 ## Make a film
