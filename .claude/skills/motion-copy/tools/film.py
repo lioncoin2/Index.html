@@ -387,7 +387,7 @@ def render():
     open(W+'/l.txt','w').write(''.join(f"file '{f}'\n" for f in fs)); sp.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',W+'/l.txt','-ss',str(a/FPS),'-i',W+'/public/mix.wav','-map','0:v','-map','1:a','-c:v','copy','-af',master(W+'/public/mix.wav'),'-ar','48000','-c:a','aac','-b:a','192k','-t',str((b-a)/FPS),q[0]],check=True); print(q[0],f'{(b-a)/FPS:.1f} s')
 def master(f):
     """-15 LUFS, true peak under -1: measured, one steady gain, then a limiter that only touches the hits (loudnorm in one pass pumped and let aac peaks over 0)"""
-    m=re.findall(r'I:\s+(-?[\d.]+) LUFS',sp.run(['ffmpeg','-hide_banner','-i',f,'-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr); return f'volume={-14.6-float(m[-1]):.2f}dB,alimiter=limit=0.72:level=0:attack=3:release=80'
+    m=re.findall(r'I:\s+(-?[\d.]+) LUFS',sp.run(['ffmpeg','-hide_banner','-i',f,'-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr); return f'volume={-13.6-float(m[-1]):.2f}dB,alimiter=limit=0.64:level=0:attack=3:release=80'
 def just_sound():
     E=check(quiet=True)
     if E: raise SystemExit('fix the plan first:\n'+'\n'.join(E))
