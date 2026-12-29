@@ -3,9 +3,9 @@
  * arms  one name, or ['down','card',k] with k 0..1 = on the way. held = a thing in the acting hand, drawn round 0,0 = hand point, lies between fingers and thumb and moves with the hand.
  * hands handOf('boss','card') = [x,y,angle] in the figure's own numbers (second hand: handOf('boss','up','near')); placeOf('boss','card',{x,y,s,f}) = the same in the picture. Add {walk,go} if it walks.
  * sizes boss 600 (hat 280 wide), andrea 400, officers 600 | 500 | 310, coin 470, dog 125 high 345 long, clerk 350 above the desk edge (0,0 = middle of the edge).
- * <Boss id="b" t={t} x={300} y={900} walk={0} look={[.4,0]} lid={.2} arms="card" held={<NameTag id="n" w={130}/>}/>      arms down card reach up | lift 0..1 = far glove raises the brim
+ * <Boss id="b" t={t} x={300} y={900} walk={0} look={[.4,0]} lid={.2} arms="card" held={<NameTag w={120} loop={0} x={14} y={-46}/>}/>      arms down card reach up | lift 0..1 = far glove raises the brim
  * <BossHead id="h" t={t} x={360} y={560} s={1} look={[0,0]} lid={0} lift={1}/>      close: 0,0 = between the eyes, hat 850 wide, collar down to +420
- * <Andrea id="a" t={t} x={200} y={900} walk={u} mood="guilty" arms="give" held={<NameTag id="n"/>}/>      kind guilty happy | down lead give wave
+ * <Andrea id="a" t={t} x={200} y={900} walk={u} mood="guilty" arms="give" held={<NameTag w={100} loop={0} x={14} y={-38}/>}/>      kind guilty happy | down lead give wave
  * <AndreaHead id="p" t={t} (without t he never blinks: photo) s={2} front bust shut={0}/>      0,0 = middle of the head, 150 high at s=1; front = passport view, bust = with neck and shoulders, shut=1 = asleep
  * <Pico id="d" t={t} x y walk={u}/>      <Lead id="l" a={placeOf('andrea','lead',..)} b={picoCollar({x,y,s,f})} sag={30}/>
  * <Officer id="o" t={t} who={1} arms="stop"/>      down point stop phones | peek=0..1: 0,0 = middle of an edge, only head and fingers come up behind it
