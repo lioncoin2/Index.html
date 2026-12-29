@@ -354,7 +354,7 @@ def sound(T,sc,end,out):
         for nm,x in (('fx',fxd),('voice',vo),('music',mu*duck)): w=wave.open(f'{b}/{nm}.wav','wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(r); w.writeframes((np.clip(x,-1,1)*32000).astype(np.int16).tobytes()); w.close()
         json.dump(dict(end=end,scenes=[[s['id'],s['from'],s['to']] for s in sc],cues=sorted(CUES,key=lambda q:q['t'])),open(b+'/cues.json','w'))
     return env
-BIG=int(os.environ.get('SIZE') or 0)                 # SIZE=2560 render FILM OUT.mp4 --draft: the wide picture that tools/short.py cuts a tall film from
+BIG=int(os.environ.get('SIZE') or 0)                 # SIZE=2560 render FILM OUT.mp4 --draft: the wide picture that tools/short.py cuts a tall film from; a tall film: SIZE=1920
 if BIG:
     for q in P['scenes']:
         if q['id'] in P.get('short',{}).get('bare',[]): q['layers'][0]['bare']=True
@@ -370,7 +370,7 @@ def build(draft=False):
     T,sc,end=resolve(); W=D+'/.work'; os.makedirs(W+'/src',exist_ok=True); alone(W); shutil.rmtree(W+'/public',ignore_errors=True); os.makedirs(W+'/public/film'); shutil.rmtree(W+'/src/things',ignore_errors=True); shutil.copytree(S+'/engine/src',W+'/src',dirs_exist_ok=True); shutil.copy(S+'/engine/package.json',W)
     if not os.path.lexists(W+'/node_modules'): os.symlink(C+'/node_modules',W+'/node_modules')
     shutil.copytree(D+'/pictures',W+'/public/film',dirs_exist_ok=True) if os.path.isdir(D+'/pictures') else None
-    env=sound(T,sc,end,W+'/public/mix.wav'); K=tracks(); use={t['id'] for t in used(sc,'track')}; z=((540,960) if TALL else (960,540)) if draft and not BIG else (BIG,BIG*9//16) if BIG else (P.get('w',1920),P.get('h',1080))
+    env=sound(T,sc,end,W+'/public/mix.wav'); K=tracks(); use={t['id'] for t in used(sc,'track')}; z=((540,960) if TALL else (960,540)) if draft and not BIG else ((BIG*9//16,BIG) if TALL else (BIG,BIG*9//16)) if BIG else (P.get('w',1920),P.get('h',1080))
     json.dump(dict(mute=bool(os.environ.get('MUTE')),soft=json.loads(os.environ['SOFT']) if os.environ.get('SOFT') else P.get('soft',False),title=P['title'],w=z[0],h=z[1],fps=FPS,length=end,digits=P.get('digits','ar'),mix=None,scenes=sc,pictures=pics(),rigs=P.get('rigs',{}),tracks={k:K[k] for k in use},bodies={k:v for k,v in bodies().items() if k in {b['id'] for b in used(sc,'body')}},voiceEnv=env),open(W+'/src/film.json','w'),ensure_ascii=False)
     sp.run(['npx','remotion','bundle','src/index.tsx','--out-dir',W+'/bundle','--log=error',*(['--bundle-cache=false'] if os.environ.get('NOCACHE') else [])],cwd=W,check=True); return W,end
 def still():
