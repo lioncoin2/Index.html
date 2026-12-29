@@ -228,8 +228,13 @@
      "d": 1.9
     },
     {
+     "kind": "lock/latch",
+     "at": "l2:even",
+     "o": 0.9
+    },
+    {
      "kind": "coin/cup",
-     "at": "l2:even+0.3",
+     "at": "l2:twenty+1.0",
      "o": 1
     },
     {

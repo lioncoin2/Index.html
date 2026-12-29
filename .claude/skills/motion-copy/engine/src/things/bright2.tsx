@@ -9,13 +9,13 @@ const S=Math.sin,C=Math.cos,TAU=Math.PI*2,D2=Math.PI/180,N=(n:number)=>Array.fro
 const ell=(x:number,y:number,a:number,b:number)=>`M${f1(x-a)},${f1(y)}a${f1(a)},${f1(b)} 0 1 1 ${f1(2*a)},0a${f1(a)},${f1(b)} 0 1 1 ${f1(-2*a)},0Z`,box=(x:number,y:number,w:number,h:number,r:number)=>`M${f1(x+r)},${f1(y)}h${f1(w-2*r)}q${r},0 ${r},${r}v${f1(h-2*r)}q0,${r} ${-r},${r}h${f1(2*r-w)}q${-r},0 ${-r},${-r}v${f1(2*r-h)}q0,${-r} ${r},${-r}Z`,line=(P:V[])=>'M'+P.map(p=>p.map(f1).join(',')).join('L');
 const FONT="'IBM Plex Sans Arabic','DejaVu Sans',sans-serif";
 /** writing: the film's sans with a sans behind it */
-const T=(q:any)=><Say fontFamily={FONT} {...q}/>;
+export const T=(q:any)=><Say fontFamily={FONT} {...q}/>;
 /** straight run of colour in stage pixels: from a to b, c = [[colour, place, strength]] */
-const Run=({id,a,b,c}:any)=><linearGradient id={id} gradientUnits="userSpaceOnUse" x1={f1(a[0])} y1={f1(a[1])} x2={f1(b[0])} y2={f1(b[1])}>{c.map((q:any,i:number)=><stop key={i} offset={q[1]} stopColor={q[0]} stopOpacity={q[2]??1}/>)}</linearGradient>;
-const Wash=({id,x,y,r,c,o=1,sy=1}:any)=><g transform={`translate(${f1(x)},${f1(y)}) scale(1,${sy})`}><radialGradient id={id}><stop stopColor={c} stopOpacity={o}/><stop offset=".45" stopColor={c} stopOpacity={o*.45}/><stop offset="1" stopColor={c} stopOpacity={0}/></radialGradient><circle r={r} fill={sl(id)}/></g>;
+export const Run=({id,a,b,c}:any)=><linearGradient id={id} gradientUnits="userSpaceOnUse" x1={f1(a[0])} y1={f1(a[1])} x2={f1(b[0])} y2={f1(b[1])}>{c.map((q:any,i:number)=><stop key={i} offset={q[1]} stopColor={q[0]} stopOpacity={q[2]??1}/>)}</linearGradient>;
+export const Wash=({id,x,y,r,c,o=1,sy=1}:any)=><g transform={`translate(${f1(x)},${f1(y)}) scale(1,${sy})`}><radialGradient id={id}><stop stopColor={c} stopOpacity={o}/><stop offset=".45" stopColor={c} stopOpacity={o*.45}/><stop offset="1" stopColor={c} stopOpacity={0}/></radialGradient><circle r={r} fill={sl(id)}/></g>;
 /** TOYCOG: gear with fat round teeth, two tones and a soft run; hole = colour behind it */
 export const ToyCog=({id,x,y,r=100,n=10,a=0,c=['#4c34c4','#2c1c94'],hole='#241c84',web=5}:any)=><g transform={`translate(${f1(x)},${f1(y)}) rotate(${f1(a)})`}><Run id={id+'g'} a={[-r*(C(a*D2)*.6+S(a*D2)*.8),-r*(C(a*D2)*.8-S(a*D2)*.6)]} b={[r*(C(a*D2)*.6+S(a*D2)*.8),r*(C(a*D2)*.8-S(a*D2)*.6)]} c={[[c[0],0],[c[1],1]]}/><path d={N(n).map(i=>{const v=i/n*TAU;return line([[C(v)*r*.8,S(v)*r*.8],[C(v)*r*1.09,S(v)*r*1.09]])}).join('')} {...RD} stroke={sl(id+'g')} strokeWidth={r*2.5/n}/><circle r={r*.92} fill={sl(id+'g')}/>{web>0&&<><circle r={r*.66} fill={hole}/><path d={N(web).map(i=>{const v=i/web*TAU;return line([[0,0],[C(v)*r*.7,S(v)*r*.7]])}).join('')} {...RD} stroke={c[1]} strokeWidth={r*.17}/><circle r={r*.26} fill={c[1]}/></>}<circle r={r*.12} fill={hole}/></g>;
-const STAR='M0,-1Q.1,-.1 1,0Q.1,.1 0,1Q-.1,.1 -1,0Q-.1,-.1 0,-1Z';
+export const STAR='M0,-1Q.1,-.1 1,0Q.1,.1 0,1Q-.1,.1 -1,0Q-.1,-.1 0,-1Z';
 /** TOYCOIN: fat golden coin. a = turn round its own axis, tilt = lean of that axis in degrees; one side a sun that is awake, the other a moon that sleeps. Cyan light from the left, pink from the right, both stay where they are while it turns */
 export const ToyCoin=({id,x,y,r=100,a=0,tilt=0,h=.17,cy='#2ce4ff',pk='#ff4cc0',o=1}:any)=>{const k=C(a),q=Math.max(.03,Math.abs(k)),d=S(a)*r*h*(k>=0?1:-1),A=Math.abs(d),v=tilt*D2,L=(X:number,Y:number):V=>[X*C(v)+Y*S(v),Y*C(v)-X*S(v)],up=L(-.45,-.9),le=L(-1,.1),ri=L(1,.15),dn=L(0,1),sun=k>=0,E=ell(d,0,r*q,r)+ell(-d,0,r*q,r)+`M${f1(-A)},${f1(-r)}H${f1(A)}V${f1(r)}H${f1(-A)}Z`,yl=INK.sun,m=r*.05,sh='#ff7034',
   up2=(D:string,f=yl[0])=><><path d={D} transform={`translate(${f1(dn[0]*m)},${f1(dn[1]*m)})`} fill={sh}/><path d={D} fill={f}/></>;
@@ -30,7 +30,7 @@ export const ToyCoin=({id,x,y,r=100,a=0,tilt=0,h=.17,cy='#2ce4ff',pk='#ff4cc0',o
     <path d={line(N(9).map(i=>{const g=Math.atan2(up[1],up[0])+(-26+i*6.5)*D2;return [C(g)*r*.9,S(g)*r*.9]}))} {...RD} stroke="#ffffff" strokeWidth={r*.07}/><path d={line(N(2).map(i=>{const g=Math.atan2(up[1],up[0])+(42+i*4)*D2;return [C(g)*r*.9,S(g)*r*.9]}))} {...RD} stroke="#ffffff" strokeWidth={r*.07}/></g></g></g>};
 /* ---------------------------------------------------------------- the counting machine */
 /** figures of a counter that shows y: every place rolls on only while the one below goes from 9 to 0 */
-const places=(y:number)=>[1000,100,10,1].map(m=>{if(m===1)return md(y,10);const b=Math.floor(y/m),u=(y-b*m)-(m-1);return b+cl(u)});
+export const places=(y:number)=>[1000,100,10,1].map(m=>{if(m===1)return md(y,10);const b=Math.floor(y/m),u=(y-b*m)-(m-1);return b+cl(u)});
 /** ROLLDRUM: one number drum, pale blue-white, its shade a violet run; v = speed in figures per second (smears) */
 export const RollDrum=({id,x,y,w,r,p,v=0,rim,first,last,lit=1}:any)=>{const rx=r*.2,P=(u:number,g:number):V=>[x+u*w+rx*C(g),y-r*S(g)],H=Math.PI/2,st=TAU/10,d=line([...N(13).map(i=>P(0,-H+i/12*Math.PI)),...N(13).map(i=>P(1,H-i/12*Math.PI))])+'Z',base=Math.floor(p),fast=cl((Math.abs(v)-9)/16);
  return <g><clipPath id={id+'c'}><path d={d}/></clipPath><Run id={id+'s'} a={[0,y-r]} b={[0,y+r]} c={[['#5c34d4',0,1],['#7474f4',.16,.8],['#a4c0ff',.27,.45],['#ffffff',.36,0],['#ffffff',.64,0],['#94b0ff',.75,.45],['#6450e4',.88,.85],['#4420b4',1,1]]}/><Run id={id+'w'} a={[x,0]} b={[x+w+rx,0]} c={[['#8cb4ff',0,.55],['#ffffff',.2,0],['#ffffff',.8,0],['#ffe484',1,.5*lit]]}/>
@@ -44,7 +44,7 @@ export const EyeDial=({id,x,y,r=80,look=[0,0],lid=.2,low=0,brow=0,lean=0,big=1}:
    <path d={`M${-r},${-r*1.2}H${r}V${f1(top-9*lean)}Q0,${f1(top+q*.34*(1-lid))} ${-r},${f1(top+9*lean)}Z`} fill="#ff6c74"/><path d={`M${r},${f1(top-9*lean)}Q0,${f1(top+q*.34*(1-lid))} ${-r},${f1(top+9*lean)}`} {...RD} stroke="#c42c9c" strokeWidth={9}/>{low>.01&&<path d={`M${-r},${r}H${r}V${f1(q-low*q*1.1)}Q0,${f1(q-low*q*1.7)} ${-r},${f1(q-low*q*1.1)}Z`} fill="#f04488"/>}</g>
   <path d={`M${f1(-r*.5)},${f1(-r*1.13-brow*12+lean*8)}Q${f1(r*.06)},${f1(-r*1.4-brow*17)} ${f1(r*.62)},${f1(-r*1.1-brow*12-lean*8)}`} {...RD} stroke="#5418c0" strokeWidth={17}/></g>};
 /** quiet things of the workshop, drawn in one tone c with a second step k */
-const odd=(i:number,c:string)=>{const k=mix(c,'#2c1484',.34);return [
+export const odd=(i:number,c:string)=>{const k=mix(c,'#2c1484',.34);return [
  <g><path d={box(-30,-38,60,76,8)} fill={c}/><path d="M-17,18L-6,-2L5,8L18,-18M-17,-24H4" {...RD} stroke={k} strokeWidth={5}/></g>,
  <g><path d={box(-24,-30,48,60,16)} fill={c}/><path d={box(-19,-42,38,14,7)} fill={k}/><path d={box(-24,2,48,28,14)} fill={k}/></g>,
  <g><circle r={34} fill={k}/><circle r={25} fill={c}/><path d="M0,0L12,-12M-14,8h.1M14,8h.1M0,-17h.1" {...RD} stroke={k} strokeWidth={6}/></g>,
@@ -52,7 +52,7 @@ const odd=(i:number,c:string)=>{const k=mix(c,'#2c1484',.34);return [
  <g><path d="M-40,-20Q-4,-40 40,-24L34,22Q0,6 -36,24Z" fill={c}/><path d="M-22,-6Q0,-14 22,-8" {...RD} stroke={k} strokeWidth={5}/></g>][i%5]};
 /** heap of paper: soft leaves in near tones */
 export const PaperHeap=({id,x,y,w,h,n=16,c}:any)=><g>{N(n).map(i=>{const u=(i+.5)/n,X=x+(R(id+'x'+i)-.5)*w*(1-.55*u),Y=y-h*u*(.6+.4*R(id+'y'+i)),z=.9+.5*R(id+'z'+i);return <path key={i} transform={`translate(${f1(X)},${f1(Y)}) rotate(${f1(-38+76*R(id+'a'+i))}) scale(${f1(z)})`} d="M-48,-16Q-8,-32 46,-20L52,16Q4,4 -44,24Z" fill={c[Math.floor(R(id+'c'+i)*c.length)]}/>})}</g>;
-const PAPER:[string,string][]=[['#d8fc64','#74d84c'],['#a4fce0','#34ccb8'],['#2c80c0','#2874b8'],['#2494b0','#2084ac'],['#5450cc','#4c44c0'],['#54e0d0','#24a4b4'],['#306cc4','#2c60bc'],['#5c50d0','#5044c4'],['#b8f060','#54c05c']];
+export const PAPER:[string,string][]=[['#d8fc64','#74d84c'],['#a4fce0','#34ccb8'],['#2c80c0','#2874b8'],['#2494b0','#2084ac'],['#5450cc','#4c44c0'],['#54e0d0','#24a4b4'],['#306cc4','#2c60bc'],['#5c50d0','#5044c4'],['#b8f060','#54c05c']];
 export const bright2:any={
  h_year:({l,t,id}:any)=>{const [y23=.45,hun=1.56,tog=4.58,odds=5.52,num=6.52]=l?.cues||[],D=l?.dur||8.66,F=[566,66],
    KN=[[.5,.5],[.98,.8],[1.36,.62],[1.8,1.15],[2.24,.9],[2.6,1.7]].map(([d,q])=>[hun+d*(tog-hun)/3.02,q]),
