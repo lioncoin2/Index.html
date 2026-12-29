@@ -6,3 +6,5 @@ The user, after both looks: in `bright` the colours please, but it has too few d
 4. A dark crowd becomes a crowd of single people: coat, hair and skin from lists of six; each row farther away takes 14 % more of the ground colour, so that they stay behind the hero.
 5. Heads seen from behind never in yellow or skin tones: they look bald.
 `gen.py OUTDIR` writes the three drawings again.
+6. A lamp that goes out does not make the picture black: evening is violet and blue, the lit part turquoise. The change of light is told by the hue (orange, then violet), not by darkness.
+7. A full hall takes the eye from the hero: even the front row takes 16 % of the ground colour, the last row 72 %.
