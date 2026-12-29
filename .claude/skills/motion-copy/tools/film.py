@@ -384,12 +384,15 @@ def render():
     q=[x for x in R if x!='--draft'] or [D+('/draft.mp4' if '--draft' in R else '/film.mp4')]; W,end=build(d); a,b=(round(float(q[1])*FPS),round(float(q[2])*FPS)) if len(q)>2 else (0,round(end*FPS)); b=min(b,round(end*FPS)); n=max(1,min(4,os.cpu_count() or 2,(b-a)//40)); k=n if (b-a)<1500 else max(n,min(16,(b-a)//300)); cu=[a+(b-a)*i//k for i in range(k+1)] # long films in many short pieces: one heavy scene must not keep three workers waiting
     def one(i): f=f'{W}/part{i}.mp4'; sp.run(['npx','remotion','render',W+'/bundle','film',f,f'--frames={cu[i]}-{cu[i+1]-1}','--concurrency=1','--crf='+('24' if d else '17'),'--muted','--log=error'],cwd=W,check=True); return f
     with X(n) as e: fs=list(e.map(one,range(k)))
-    open(W+'/l.txt','w').write(''.join(f"file '{f}'\n" for f in fs)); sp.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',W+'/l.txt','-ss',str(a/FPS),'-i',W+'/public/mix.wav','-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-14:TP=-1.5','-ar','48000','-c:a','aac','-b:a','192k','-t',str((b-a)/FPS),q[0]],check=True); print(q[0],f'{(b-a)/FPS:.1f} s')
+    open(W+'/l.txt','w').write(''.join(f"file '{f}'\n" for f in fs)); sp.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',W+'/l.txt','-ss',str(a/FPS),'-i',W+'/public/mix.wav','-map','0:v','-map','1:a','-c:v','copy','-af',master(W+'/public/mix.wav'),'-ar','48000','-c:a','aac','-b:a','192k','-t',str((b-a)/FPS),q[0]],check=True); print(q[0],f'{(b-a)/FPS:.1f} s')
+def master(f):
+    """-15 LUFS, true peak under -1: measured, one steady gain, then a limiter that only touches the hits (loudnorm in one pass pumped and let aac peaks over 0)"""
+    m=re.findall(r'I:\s+(-?[\d.]+) LUFS',sp.run(['ffmpeg','-hide_banner','-i',f,'-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr); return f'volume={-14.6-float(m[-1]):.2f}dB,alimiter=limit=0.72:level=0:attack=3:release=80'
 def just_sound():
     E=check(quiet=True)
     if E: raise SystemExit('fix the plan first:\n'+'\n'.join(E))
     T,sc,end=resolve(); b=D+'/.work/sound'; os.makedirs(b,exist_ok=True); sound(T,sc,end,b+'/mix.wav'); print(b+'/mix.wav')
-    if len(R)>1: sp.run(['ffmpeg','-v','error','-y','-i',R[0],'-i',b+'/mix.wav','-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-14:TP=-1.5','-ar','48000','-c:a','aac','-b:a','192k',R[1]],check=True); print(R[1])
+    if len(R)>1: sp.run(['ffmpeg','-v','error','-y','-i',R[0],'-i',b+'/mix.wav','-map','0:v','-map','1:a','-c:v','copy','-af',master(b+'/mix.wav'),'-ar','48000','-c:a','aac','-b:a','192k',R[1]],check=True); print(R[1])
 def status():
     q=pics(); m=[n for n,p in q.items() if not p['ready']]; print('plan:','passes' if not check(True) else 'has errors'); print(f'pictures: {len(q)-len(m)} of {len(q)}'+(' | missing: '+', '.join(m) if m else '')); print('voice:','placed' if MEAS else 'missing (planned timing)'); print('music:','own file' if glob.glob(D+'/music/*') else 'temporary drone'); 
     if os.path.exists(D+'/NOTES.md'): print(open(D+'/NOTES.md').read())
