@@ -998,3 +998,15 @@ Rule: something that happens three times must go further each time. Rule: pain =
 | the arm shot up straight | lifted far over the blanket | lifted half as far |
 
 Rule: the good side may never show the bad thing, not even nearly. Rule: to compare two versions give both to the same judge under neutral names; marks of different judges cannot be compared.
+
+### Real sounds (film `side`, ninth mix, picture unchanged)
+
+| what was seen | real cause | what was done |
+|---|---|---|
+| our coughs are one even block of noise in the spectrum | made from noise and sine waves | real recordings, chosen by numbers, played automatically (`SOUND.md`) |
+| wet sounds came .3 s after the movement | aligned to the loudest moment of the old, swelling sound | the hit lies on the second of the cue; only passing sounds use the loudest moment |
+| wet sounds 15 dB too sharp | matched by energy; the old sound was a low one | matched as the ear hears it (A-weighting), highs above 3.2 kHz cut |
+| the second cough began inside the first | a long take came first | short take first when the next cough follows within .6 s |
+| "too busy" was kept as an answer | an error stored like a result | errors are never stored |
+
+Not proven: that it sounds better. Numbers show place, loudness and structure; nobody has listened to it here.

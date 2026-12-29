@@ -1,5 +1,7 @@
 """sound.py FILM.mp4 CUES.json OUT.mp4 : our own music bed + effects, mixed to -14.1 LUFS, put under the film.
-Everything is synthesised here from sine waves and noise: no samples, no licence.
+The bed and the built-in effects are synthesised here from sine waves and noise. Real recordings come from sounds/ (tools/find_sound.py files them with their licence):
+["real:NAME", second, gain, {"d": seconds to keep after the hit, "rate": 1.1 = higher and shorter, "lo": 100, "hi": 6000, "at": "start"}]. The HIT of the recording lands on the second, not its beginning.
+"cast": true lets real recordings play the built-in effects (sounds/CAST.json says which), so an old cue list sounds real without being rewritten.
 CUES: {"dur": 24, "dip": [21, 22], "cues": [["snip", 1.18, 0.8], ["water", 0, 0.5, {"d": 24}], ...]}  [name, second, gain, options]
 Needs only numpy and ffmpeg."""
 import json, subprocess, sys, tempfile, os
@@ -89,6 +91,28 @@ def slosh(d=.9, **o): return norm(band(noise(d), 260, 1500) * np.sin(np.pi * tt(
 def yawn(**o): t = tt(1.3); f = np.interp(t, [0, .35, 1.3], [170, 235, 105]); p = np.cumsum(f) / SR; return norm(band(sum(np.sin(2 * np.pi * p * k) / k for k in range(1, 9)) + .3 * noise(1.3), 150, 1100) * env(1.3, .2, .8))
 def crickets(d=6., **o): t = tt(d); return norm(np.sin(2 * np.pi * 4300 * t) * np.clip(np.sin(2 * np.pi * 26 * t), 0, 1) * (np.sin(2 * np.pi * 1.4 * t) > .35) * env(d, .5, .8, 1))
 FX = {k: v for k, v in globals().items() if callable(v) and k in 'snip pluck glide pop plop whoosh thud boom riser squish breath scrape crackle germs cells sizzle water drip chime shimmer heart beat buzz motor flutter tick cash fail smack yawn crickets cough gasp slosh'.split()}
+
+LIB = os.environ.get('SOUND_LIB') or os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'sounds')
+def real(name, d=None, rate=1., lo=0, hi=0, at='hit', **o):
+    """a filed recording -> (sound with a peak of 1, seconds from its beginning to its hit)"""
+    C = json.load(open(os.path.join(LIB, 'CREDITS.json')))
+    if name not in C: raise SystemExit(f'real:{name} is not in sounds/CREDITS.json: tools/find_sound.py search, then keep')
+    x = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', os.path.join(LIB, name + '.ogg'), '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout, '<f4').astype(float); h = C[name]['hit'] / rate
+    if rate != 1: x = np.interp(np.arange(0, len(x) - 1, rate), np.arange(len(x)), x)
+    if lo or hi: x = band(x, lo or 20, hi or 18000, .15)
+    if d: x = x[:int((h + d) * SR)].copy(); n = min(len(x), int(min(.12, d * .4) * SR)); x[-n:] *= np.linspace(1, 0, n) ** 1.5
+    return norm(x), (0. if at == 'start' else h)
+
+def ear(x):  # A-weighting: how loud the ear takes it; without it a wet click matched to a dull thump came out 15 dB too sharp
+    f = np.fft.rfftfreq(len(x), 1 / SR) ** 2; return np.fft.irfft(np.fft.rfft(x) * 1.2589 * 12194 ** 2 * f ** 2 / ((f + 20.6 ** 2) * np.sqrt((f + 107.7 ** 2) * (f + 737.9 ** 2)) * (f + 12194 ** 2)), len(x))
+def cast(name, k, o, plan):
+    """"cast": true in the cues: the built-in effect is played by a real recording from sounds/CAST.json, as loud as ours was, its hit on the second of the cue (loudest: a passing sound, its loudest moment where ours had it). The takes change from cue to cue, so none repeats next to itself.
+    under: how much of our own sound stays below it (for the low body that small recordings lack)"""
+    top = lambda x: np.sqrt(np.convolve(ear(x) ** 2, np.ones(4410) / 4410, 'same')); own = FX[name](**o) if name in HARD else soft(FX[name](**o), SOFT.get(name, .02)); e = top(own); p = plan[name]; m = .01 if name in HARD else e.argmax() / SR if p.get('loudest') else .05
+    x, h = real(p['use'][k % len(p['use'])], d=o.get('d') or (None if p.get('at') == 'start' else len(own) / SR + .35), at=p.get('at', 'hit'), rate=1 + .03 * ((k * 2) % 5 - 2), lo=p.get('lo', 0), hi=min(o.get('hi', 9000) * 2, p.get('hi', 18000)))
+    pos = 0. if p.get('at') == 'start' else m - h; a = np.zeros(int((max(len(x) / SR + max(pos, 0), len(own) / SR + max(-pos, 0)) + .01) * SR)); u = p.get('under', 0.); off = max(-pos, 0)
+    add(a, x * e.max() / (top(x).max() + 1e-9) * (1 - u * .5), max(pos, 0)); u and add(a, own * u, off); return a, off
+
 
 HARD = {'beat', 'thud', 'cough'}  # only these may strike; everything else swells in, as in the references (a cough is a strike by nature)
 SOFT = {'boom': .28, 'heart': .05, 'snip': .03, 'smack': .03, 'cash': .03, 'plop': .12, 'pop': .06, 'drip': .05}  # seconds of swelling; .02 for the rest
@@ -181,8 +205,13 @@ def build(c):
     B = c.get('beats')  # [first, last, gain]: a drum every 0.8 s from exactly `first`, growing towards the last; one more opens the film
     k = int(round((B[1] - B[0]) / .8)) if B else -1
     hits = ([['beat', .025, c.get('open', .5)]] if c.get('open', .5) else []) + [['beat', round(B[0] + .005 + i * .8, 3), B[2] * (.75 + .25 * i / max(k, 1))] for i in range(k + 1)]
+    plan = json.load(open(os.path.join(LIB, 'CAST.json'))) if c.get('cast') else {}; turn = {}
+    if isinstance(c.get('cast'), dict): plan = {**plan, **c['cast']}  # {"cough": {"use": [...]}} changes one part for this film, {"pop": null} gives it back to our own sound
     for q in c['cues'] + hits:
-        name, at, vol, o = q[0], q[1], q[2], (q[3] if len(q) > 3 else {}); add(fx, (band(FX[name](**o), 30, 200 if c['dark'] is True else c['dark'], .1) if name == 'beat' and c.get('dark') else FX[name](**o) if name in HARD else soft(FX[name](**o), max(SOFT.get(name, .02), c.get('swell', 0)))) * vol * {'cells': .55, 'heart': .75}.get(name, 1), at)
+        name, at, vol, o = q[0], q[1], q[2], (q[3] if len(q) > 3 else {})
+        if name.startswith('real:'): x, h = real(name[5:], **o); add(fx, x * vol, at - h if at >= h else at - h + dur); continue  # what begins before second 0 is heard at the end of the loop
+        if plan.get(name): k = turn[name] = turn.get(name, -1) + 1; x, h = cast(name, k, o, plan); add(fx, x * vol, at - h if at >= h else at - h + dur); continue
+        add(fx, (band(FX[name](**o), 30, 200 if c['dark'] is True else c['dark'], .1) if name == 'beat' and c.get('dark') else FX[name](**o) if name in HARD else soft(FX[name](**o), max(SOFT.get(name, .02), c.get('swell', 0)))) * vol * {'cells': .55, 'heart': .75}.get(name, 1), at)
     fx[:n] += fx[n:2 * n]; fx = band(fx[:n], 55, 16000, .15) * (.45 + .55 * (g - g.min()) / (1 - g.min() + 1e-9))  # tails wrap to the start: the loop has no seam
     e = np.sqrt(np.convolve(fx ** 2, np.ones(4410) / 4410, 'same')); duck = 1 - c.get('duck', .4) * np.clip(e / .2, 0, 1)
     lv = c.get('level', []); q = 10 ** (np.interp(t, [p[0] for p in lv], [p[1] for p in lv]) / 20) if lv else 1.; fx = fx * q; g = g * q  # level: [[second, dB], ...] from tone of the reference

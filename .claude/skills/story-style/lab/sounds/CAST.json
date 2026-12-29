@@ -1,0 +1,15 @@
+{
+ "cough": {"use": ["cough_short", "cough_sick", "cough_close", "cough_two"]},
+ "gasp": {"use": ["gasp_b", "gasp_a"], "at": "start"},
+ "breath": {"use": ["breath_a", "breath_b"], "at": "start"},
+ "squish": {"use": ["squelch", "gurgle"], "under": 0.7, "hi": 3200},
+ "slosh": {"use": ["slosh_a", "slosh_b", "slosh_c"], "under": 0.3},
+ "water": {"use": ["gargle", "slosh_b"], "under": 0.5, "at": "start"},
+ "drip": {"use": ["drop_a", "drop_b", "drop_c"], "hi": 4000},
+ "pop": {"use": ["bubble_a", "bubble_b", "bubble_c"], "under": 0.4, "hi": 4000},
+ "plop": {"use": ["gulp_a", "gulp_b"], "under": 0.3},
+ "sizzle": {"use": ["sizzle"], "under": 0.4, "at": "start"},
+ "whoosh": {"use": ["whoosh_a", "whoosh_b"], "under": 0.4, "loudest": true},
+ "thud": {"use": ["thud_a"], "under": 0.6},
+ "snip": {"use": ["snip_a"]}
+}

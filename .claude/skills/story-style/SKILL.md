@@ -7,17 +7,18 @@ description: Learns the visual and storytelling style of reference videos (drawi
 Reference video -> measured style recipe -> rebuild side by side -> original video from a topic name -> independent judge -> lessons.
 Reply in the user's language. Everything technical is done by Claude, not handed to the user.
 
-**Start:** read `styles/README.md`, `IDEAS.md`, `SCENARIO.md`, `STORY.md`, `BRAIN.md` and `LESSONS.md`. If no style has status `approved`, do job 1 and then job 2 before any full video.
+**Start:** read `styles/README.md`, `IDEAS.md`, `SCENARIO.md`, `STORY.md`, `BRAIN.md`, `SOUND.md` and `LESSONS.md`. If no style has status `approved`, do job 1 and then job 2 before any full video.
 
 | the user says | do |
 |---|---|
 | a topic name, "make one about ..." | `SCENARIO.md` section 1: scenario file, check, rough film, stranger, film |
 | "how is it made?", "write me the script" | `SCENARIO.md` sections 2 to 4, then show the table of `scenario.py show ID` |
 | "give me ideas", "invent" | `IDEAS.md`, three ideas with sources, wait for the pick |
+| "the sound is weak", a sound is missing | `SOUND.md`: search, keep, cast, mix |
 | sends a video | job 1, then rebuild its hardest seconds (job 2) |
 | "it is not the same", a correction | fix, then write the lesson in `LESSONS.md` and their words in the style file |
 
-**What is where:** `IDEAS.md` what the films are about, how to invent one, the caption. `SCENARIO.md` the whole way step by step with commands, the seven references as scripts, six patterns, and the scenario file that plays by itself as a film. `STORY.md` camera, and the gates every film passes before details are drawn. `BRAIN.md` how to invent, design, draw, move and check. `LESSONS.md` faults and cures. `lab/` the 3D engine, its parts and finished scenes (`lab/README.md`). `styles/` one file per style. `scripts/` measuring. `agents/` the judge.
+**What is where:** `IDEAS.md` what the films are about, how to invent one, the caption. `SCENARIO.md` the whole way step by step with commands, the seven references as scripts, six patterns, and the scenario file that plays by itself as a film. `STORY.md` camera, and the gates every film passes before details are drawn. `BRAIN.md` how to invent, design, draw, move and check. `SOUND.md` real recorded sounds: find, file, cast, place. `LESSONS.md` faults and cures. `lab/` the 3D engine, its parts and finished scenes (`lab/README.md`). `styles/` one file per style. `scripts/` measuring. `agents/` the judge.
 
 ## Rules
 - **Do not guess.** Tag each fact in a style file `[measured]` (a script), `[read]` (seen in frames, heard, or transcribed) or `[unknown]`. A production rule enters a style file only from the reference or from a test the user accepted.
@@ -56,7 +57,7 @@ Look at every sheet. Stills do not show how things move: extract consecutive fra
 2. **Script** on the style's own structure (sections 8 to 10 of the style file); for a silent style this is the action of each panel, second by second. Show it before spending.
 3. **Shot list**: time | words | picture | movement | sound. Every line gets a picture that shows it.
 4. **Cost estimate -> yes.**
-5. Voice, if any -> transcribe for word times -> stills -> animation -> edit -> music and effects.
+5. Voice, if any -> transcribe for word times -> stills -> animation -> edit -> music and effects (`SOUND.md`: real recordings for every sound the viewer knows from life).
 6. **Checks:** `scripts/blink_check.py`, `scripts/loop_check.py` if the style loops, one sheet of all scenes, spelling of on-screen Arabic, words against pictures, same face in every scene.
 7. **Judge**, fix, deliver the MP4 with what is unverified or still weak. Nothing is published by Claude, and publishing is not a goal unless the user says so.
 8. **Learn** (`BRAIN.md` section 9): new faults to `LESSONS.md`, new shapes to the parts list, the user's verdict to the style file. A film is not finished before this step.

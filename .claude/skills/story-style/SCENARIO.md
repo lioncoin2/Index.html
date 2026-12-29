@@ -188,7 +188,7 @@ In `src/scenario/ID.json`, part `stage`: `inside` and `outside`, each with `both
 `check` counts the pile and compares it with the last sign. Another thing: one function in `THING` of `src/v3.js`.
 
 Bold values may have keys. Colours by name: germ pus water clear blood wax oil flake new dirt sugar plaster gel steel, or `#rrggbb`. `inside.focus` [x, y] is where the camera goes at the turn.
-Sounds come from the acts by themselves (`scenario.py cues`: needle pops, germs tick, drops drip, drum after the turn). Add or change one with `"sound": [["squish", 4.8, 0.4]]`; names in `tools/sound.py`.
+Sounds come from the acts by themselves and are played by real recordings (`SOUND.md`) (`scenario.py cues`: needle pops, germs tick, drops drip, drum after the turn). Add or change one with `"sound": [["squish", 4.8, 0.4]]`; names in `tools/sound.py`.
 **Missing act?** Add it to `IN` or `OUTS` in `src/play.js` (five to ten lines, a pure function of the second) and to this table. Each film leaves the box richer.
 
 ## 6 From rough to finished
