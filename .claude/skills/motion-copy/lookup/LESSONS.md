@@ -27,6 +27,7 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - While a sentence explains ("the longer it can be wrong before you notice"), the picture does exactly that: she looks away, the clock runs, things vanish one by one, she turns on "notice". `ai-future 24`
 - A sentence of three parts can stand on the wall in reading order: left who, middle the number, right of what. `ai-future 25`
 - Questions as a picture: lines grow .95 s on both sides of the head, question marks pop .07 s apart, light runs on the lines while the face stays still. `ball 10`
+- After the voice arrives the times change: pulse of the plan no longer counts; calm the travelling scenes (s05 s09 s19 s24 s37 s51 s52 s63 s65) and give s66 a beat at 7.4 s only then, on real times. `borrowed-name 13`
 - Two bodies cut open side by side is the shortest comparison there is: 2.6 s, nothing said. The third shot shows the difference as an act (one copies itself), not as a label. `crowd 7`
 - A blind judge gave these places 62, the old copies 47. First fault again: lobes of one size. `uneven` now cuts an edge into big, small and tiny lobes, and `Bank` and `CloudWall` carry hooks of light inside. `depths 10`
 - Words said "like her", the mother was green and the children red. The seven questions of `STYLE.md` found it, no number did. `germs 2`

@@ -14,3 +14,4 @@ Plan with words, facts, light and cue words: `film.json`. Scenes: `engine/src/th
 - All 68 scenes were drawn before one was measured beside the studied films: light 66 instead of 19-49, 4 % dark instead of 29-78. The user saw it at once. Measure five scenes, then draw (`tools/light.py`, law H14).
 - Darkening a finished picture works shape by shape, not as a veil: large far shapes one deep hue, people and pages untouched. A page or person that was not marked `data-fg` sinks into the wall.
 - Yellow and orange walls pulled down in light turn to olive mud: large ones take the ruling hue, small ones go to amber (`deep.ts`). Sand keeps its yellow only when the scene stays light (`k` .15).
+- After the voice arrives the times change: pulse of the plan no longer counts; calm the travelling scenes (s05 s09 s19 s24 s37 s51 s52 s63 s65) and give s66 a beat at 7.4 s only then, on real times.
