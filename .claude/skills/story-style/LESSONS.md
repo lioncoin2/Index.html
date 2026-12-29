@@ -986,3 +986,15 @@ Rule: before the full film, put the last picture before each cut beside the firs
 
 Rule: something that happens three times must go further each time. Rule: pain = squeezed shut, never half shut.
 
+
+### `side`, eighth version (one judge saw versions 5 and 7 side by side without knowing which was newer: 7 and 7.5; face 5.5 to 7)
+
+| what was seen | real cause | what was done |
+|---|---|---|
+| on the good side the acid reached the gullet | the wave was made bigger for the look, against the message | the level has a lid below the opening; the liquid rocks from side to side instead |
+| a wave out of nothing in three frames | jump upwards without a run-up | it first goes away from the opening, then comes back |
+| folds across the nose look like glasses | both lids pressed over the bridge | the press fades out towards the middle of the face |
+| holes before there was any burn | the sore spots began at zero | they begin only after a third of the damage |
+| the arm shot up straight | lifted far over the blanket | lifted half as far |
+
+Rule: the good side may never show the bad thing, not even nearly. Rule: to compare two versions give both to the same judge under neutral names; marks of different judges cannot be compared.
