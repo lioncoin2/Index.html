@@ -2,6 +2,14 @@
 Read before drawing anything; it stands above `HAND.md`, `LOOK.md` and the older pieces of the store where they disagree (those pieces still carry cream rims, wine shade and cut facets: take their build and movement, not their paint). Seen in 34 full-size frames of three wide films, numbers from seven (`library/hues.json`). Pieces: `engine/src/things/bright.tsx` (`Soft Shine Ray Ground Sunk Close Toon`, colour ladders `INK`). Construction is learned, never a person, an animal, a logo or a picture of theirs.
 The look the user has already approved in other pictures (`library/look_lock.json`) is not repainted because of this page.
 
+## Two looks: ask which, `bright` if nothing is said
+| name | the user calls it | what it is | models |
+|---|---|---|---|
+| **`bright`**, the standard | «ألوان أكثر» | strong colours everywhere, four or five families, rich rooms, round toy-like forms with a soft run of colour, ground coloured, not black; no `"soft"` | kinds `h_..`, `bright1-8.tsx` |
+| `night`, only when asked for by name | «ألوان أغمق» | one light, the rest sinks into nearly black (H12), few large forms, `"soft"` finish | kinds `n_..`, `night1-3, 6-8.tsx` |
+
+The user saw a whole film in both and chose `bright`: nicer details and colours. The marks for `night` below do not decide. Never mix both in one film. Sections 1, 2, 4, 5 hold for both (in `bright` a run of colour inside a large form is welcome); section 3 is written for `night`, of it `bright` keeps: one source named before drawing, one hero, the camera moves its place.
+
 ## 1. People
 **Large faces: the eight approved ones are the model** (`things/faces.tsx`: `FaceBig`; kinds `faceeffort facefear facedoubt facesorrow facewonder faceanger facebliss facepain`; pictures locked in `look_lock.json`). The user chose them and their colours; no judge and no number overrides that. First the event, then its feeling, then its row in `library/face_worlds.json`: ONE light colours skin, hair, clothes and room together, a second large area stands against it, one small thing clashes. The same person changes colour when the feeling changes, and keeps skull, hair form and clothes, so that they are recognised. Folds, a shaped nose and fingers as in the eight are right there.
 **Small people** (table) are simpler and take the same colours; `Toon` in `bright.tsx` is only for them.

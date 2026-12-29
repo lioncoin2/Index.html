@@ -284,7 +284,7 @@ Whole pictures unless a width is given. Helpers to use again in new things, at t
 | **pulsar** | BandBall, Threads with funnels of strands, faint Rings, two RayBeams on indigo night | beam swings 10 degrees in .3 s | beat lean r |
 | **cupflame** | bowl of nested crescents with capsules in a round lab (Hatch), two arms with a rim in the colour of the flame, soft shadow, blurred cable near | dies: rose goes, shrinks, two crescents, one, dark | outAt outD |
 
-## The hundred years (`things/bright1-8.tsx`, whole pictures; first ones drawn by the H-laws; colour plan = ground / hero / others / light)
+## The hundred years (`things/bright1-8.tsx`, whole pictures; first ones drawn by the H-laws; colour plan = ground / hero / others / light). The approved look `bright`; the same scenes in the look `night`: **n_stool n_left n_year n_coin n_hunt n_rust n_week n_doors n_town n_paint** (`things/night1-3, 6-8.tsx`)
 | thing | what happens | colour plan |
 |---|---|---|
 | **h_stool** | robot arms cook and build in a hall, then light on an empty stool | hall violet-indigo / house orange-coral / arms violet, cyan joints / light mint |

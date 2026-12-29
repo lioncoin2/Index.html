@@ -183,13 +183,7 @@
      "shot": 22
     }
    ],
-   "tells": "Robots do all the work in a workshop and one human seat stays empty.",
-   "soft": {
-    "at": [
-     820,
-     40
-    ]
-   }
+   "tells": "Robots do all the work in a workshop and one human seat stays empty."
   },
   {
    "id": "s02",
@@ -262,13 +256,7 @@
      "shot": 55
     }
    ],
-   "tells": "Many papers with guesses are counted and turn into one year, 2116.",
-   "soft": {
-    "at": [
-     840,
-     90
-    ]
-   }
+   "tells": "Many papers with guesses are counted and turn into one year, 2116."
   },
   {
    "id": "s03",
@@ -302,18 +290,13 @@
      "kind": "coin/flip",
      "at": 0.08,
      "o": 1.2
-    },
-    {
-     "kind": "coin/flip",
-     "at": "l3:promise-0.12",
-     "o": 1
     }
    ],
    "hand": {
     "light": "the coin itself",
     "view": "from below",
-    "acting": "the coin is tossed, turns once more at the word promise and stays on its edge; the listeners hold up sun and moon",
-    "stage": "dark lecture hall"
+    "acting": "nobody: the coin climbs and turns",
+    "stage": "night hills under stars"
    },
    "from": [
     {
@@ -322,13 +305,7 @@
     }
    ],
    "tells": "A coin is tossed: it can fall either way.",
-   "joinSound": "",
-   "soft": {
-    "at": [
-     690,
-     238
-    ]
-   }
+   "joinSound": ""
   },
   {
    "id": "s04",
@@ -399,8 +376,7 @@
     }
    ],
    "tells": "A baby sleeps in a cradle and a long line of years runs from her to ninety.",
-   "joinSound": "",
-   "soft": false
+   "joinSound": ""
   },
   {
    "id": "s05",
@@ -437,29 +413,34 @@
     },
     {
      "kind": "error/knock",
-     "at": "l5:walk+0.04",
-     "o": 2.06
+     "at": "l5:walk+0.4",
+     "o": 0.9
     },
     {
      "kind": "step/floorboard",
-     "at": "l5:walk+0.8",
+     "at": "l5:walk+1.1",
      "o": 1
     },
     {
      "kind": "error/knock",
-     "at": "l5:hunting-0.74",
-     "o": 2.28
+     "at": "l5:hunting-0.36",
+     "o": 1.71
     },
     {
      "kind": "right",
      "at": "l5:hunting+0.04",
      "o": 1
+    },
+    {
+     "kind": "lock/latch",
+     "at": "l5:hunting+0.62",
+     "o": 1
     }
    ],
    "hand": {
-    "light": "warm window above, the eye of the machine below, at the end the glass itself",
+    "light": "warm room above, cold lamps below",
     "view": "close to the floor",
-    "acting": "small feet walk above; below one round machine tries three glasses, the third lights up",
+    "acting": "small feet walk above; below a machine tries glass after glass, the third one lights up",
     "stage": "section: room above, laboratory below"
    },
    "from": [
@@ -480,12 +461,6 @@
    },
    "law": {
     "C2": "the user asked for four or five colours together in this film"
-   },
-   "soft": {
-    "at": [
-     832,
-     482
-    ]
    }
   },
   {
@@ -597,8 +572,7 @@
     "known": "the body of the child",
     "way": "a lens grows out of the body until we are inside",
     "name": "PROTEIN on its word, MEDICINE on the capsule"
-   },
-   "soft": false
+   }
   },
   {
    "id": "s07",
@@ -699,8 +673,7 @@
    "face": "sorrow",
    "law": {
     "C2": "the user asked for four or five colours together in this film"
-   },
-   "soft": false
+   }
   },
   {
    "id": "s08",
@@ -769,13 +742,7 @@
    "law": {
     "C8": "spokes of the wheels and threads of the web are thin and light: the counter takes them for rims, they are the things themselves"
    },
-   "joinSound": "",
-   "soft": {
-    "at": [
-     850,
-     40
-    ]
-   }
+   "joinSound": ""
   },
   {
    "id": "s09",
@@ -847,7 +814,7 @@
     }
    ],
    "hand": {
-    "light": "desk lamp on the clock, then only screens",
+    "light": "desk lamp and window, then cold screens",
     "view": "three-quarter from above",
     "acting": "the clock rings and the deck chair unfolds, tonight the paper piles up",
     "stage": "desk of 1930, then the same desk tonight"
@@ -865,13 +832,6 @@
    "tells": "A man dreams of fifteen hours of work a week, and the desk of today is still full at night.",
    "law": {
     "C2": "the user asked for four or five colours together in this film"
-   },
-   "soft": {
-    "at": [
-     880,
-     60
-    ],
-    "glow": 0.7
    }
   },
   {
@@ -912,23 +872,13 @@
      "d": 8.6
     },
     {
-     "kind": "boom/door",
-     "at": "l11:survey",
-     "o": 1.12
-    },
-    {
      "kind": "ice/crack",
      "at": "l11:third",
      "o": 1.1
     },
     {
-     "kind": "ice/crack",
-     "at": "l11:ten",
-     "o": 1.1
-    },
-    {
      "kind": "door/creak",
-     "at": "l11:ending-0.1",
+     "at": "l11:ending-0.2",
      "o": 1.2
     },
     {
@@ -939,10 +889,10 @@
     }
    ],
    "hand": {
-    "light": "the rim of the tenth door, then the red sky behind it",
+    "light": "dim gold from nine doors, cold red from the tenth",
     "view": "angle",
-    "acting": "blows crack the tenth door until it opens; three researchers raise a hand",
-    "stage": "dark round hall with ten doors"
+    "acting": "something strikes the tenth door until it opens",
+    "stage": "curved hall with ten doors"
    },
    "from": [
     {
@@ -951,13 +901,7 @@
     }
    ],
    "tells": "One of ten doors opens on something terrible.",
-   "joinSound": "whoosh-deep",
-   "soft": {
-    "at": [
-     1010,
-     300
-    ]
-   }
+   "joinSound": "whoosh-deep"
   },
   {
    "id": "s11",
@@ -1020,8 +964,7 @@
    "law": {
     "C2": "the user asked for four or five colours together in this film"
    },
-   "joinSound": "",
-   "soft": false
+   "joinSound": ""
   },
   {
    "id": "s12",
@@ -1077,9 +1020,9 @@
     }
    ],
    "hand": {
-    "light": "the first sun over the water",
+    "light": "low sun over the water",
     "view": "angle",
-    "acting": "the sun runs over the town, she waves from the balcony, arms cook, build and heal",
+    "acting": "she waves from the balcony, arms toss, set and heal",
     "stage": "garden towers, then three slanted pictures"
    },
    "from": [
@@ -1097,14 +1040,7 @@
     "C8": "bars of sunlight on the water and stones of the arch are counted as rims, they are not light edges",
     "C2": "the user asked for four or five colours together in this film"
    },
-   "joinSound": "",
-   "soft": {
-    "at": [
-     1130,
-     330
-    ],
-    "glow": 0.45
-   }
+   "joinSound": ""
   },
   {
    "id": "s13",
@@ -1167,10 +1103,10 @@
     }
    ],
    "hand": {
-    "light": "the beam of dawn through the window",
+    "light": "sunrise through the window",
     "view": "three-quarter close",
     "acting": "she paints with her tongue out, the cat looks away",
-    "stage": "dark painting room"
+    "stage": "painting room at dawn"
    },
    "from": [
     {
@@ -1186,12 +1122,6 @@
    "face": "bliss",
    "law": {
     "C2": "the user asked for four or five colours together in this film"
-   },
-   "soft": {
-    "at": [
-     20,
-     300
-    ]
    }
   },
   {
@@ -1227,17 +1157,17 @@
    "sound": [
     {
      "kind": "knock/hollow",
-     "at": "l16:everything+0.5",
+     "at": "l16:everything",
      "o": 1.38
     },
     {
      "kind": "ball/bounce",
-     "at": "l16:everything+0.72",
+     "at": "l16:everything+0.45",
      "o": 2.5
     },
     {
      "kind": "bell/bike",
-     "at": "l16:everything+1.45",
+     "at": "l16:everything+1.1",
      "o": 0.7
     },
     {
@@ -1253,10 +1183,10 @@
     }
    ],
    "hand": {
-    "light": "the same lamp from above, wider",
+    "light": "the same cone of light, wider",
     "view": "angle",
-    "acting": "nobody: the loved things land one after the other round the stool, an arm sets the knight right",
-    "stage": "the workshop again, dark"
+    "acting": "nobody: the loved things land round the stool",
+    "stage": "the workshop again, dim"
    },
    "from": [
     {
@@ -1268,13 +1198,7 @@
    "law": {
     "C8": "spokes, strings and legs of the hobby things are counted as rims, they are not light edges"
    },
-   "joinSound": "",
-   "soft": {
-    "at": [
-     640,
-     60
-    ]
-   }
+   "joinSound": ""
   }
  ],
  "short": {
@@ -1282,27 +1206,32 @@
    "s01": [
     [
      0,
-     700,
-     740
+     715,
+     800
     ],
     [
      "l1:would",
      690,
-     620
+     640
     ]
    ],
    "s02": [
     [
      0,
-     622,
-     790
+     625,
+     980
+    ],
+    [
+     "l2:odds",
+     680,
+     980
     ]
    ],
    "s03": [
     [
      0,
-     690,
-     820
+     705,
+     720
     ]
    ],
    "s04": [
@@ -1331,22 +1260,17 @@
     [
      0,
      480,
-     760
+     800
     ],
     [
      "l5:machines",
      560,
-     760
+     820
     ],
     [
      "l5:hunting-0.3",
-     700,
-     740
-    ],
-    [
-     "l5:medicine-0.7",
-     860,
-     800
+     820,
+     900
     ]
    ],
    "s06": [
@@ -1406,50 +1330,50 @@
    "s08": [
     [
      0,
-     680,
-     720
+     735,
+     740
     ],
     [
      "l8:lose-0.2",
-     740,
+     690,
      800
     ]
    ],
    "s09": [
     [
      0,
-     630,
-     700
+     700,
+     800
     ],
     [
      "l9:fifteen-0.2",
-     830,
-     740
+     850,
+     820
     ],
     [
      "l10-0.2",
-     720,
-     900
+     780,
+     960
     ]
    ],
    "s10": [
     [
      0,
-     430,
-     840
-    ],
-    [
-     "l11:survey",
-     900,
-     740
-    ],
-    [
-     "l11:third-0.2",
-     430,
+     600,
      860
     ],
     [
-     "l11:ending-0.7",
+     "l11:survey-0.3",
+     880,
+     780
+    ],
+    [
+     "l11:third-0.2",
+     560,
+     900
+    ],
+    [
+     "l11:ten-0.5",
      890,
      760
     ]
@@ -1474,7 +1398,7 @@
     ],
     [
      "l13:she's-0.4",
-     500,
+     480,
      900
     ],
     [
@@ -1496,40 +1420,40 @@
    "s13": [
     [
      0,
-     560,
-     760
+     640,
+     680
     ],
     [
      "l14:six",
-     480,
+     510,
      800
     ],
     [
      "l14:paint-0.4",
-     700,
-     880
+     690,
+     900
     ]
    ],
    "s14": [
     [
      0,
-     640,
+     700,
      640
     ],
     [
      "l16:everything-0.2",
-     460,
-     800
+     470,
+     840
     ],
     [
      "l16:nobody-0.2",
      850,
-     800
+     840
     ],
     [
      "l17-0.4",
-     640,
-     1180
+     650,
+     1200
     ]
    ]
   },
@@ -1557,13 +1481,13 @@
      [
       "WHAT WOULD BE",
       92,
-      "#6a30dc",
+      "#4c38d8",
       "#ffffff"
      ],
      [
       "LEFT FOR US?",
       92,
-      "#6a30dc",
+      "#4c38d8",
       "#ffffff"
      ]
     ]
@@ -1575,7 +1499,7 @@
      [
       "AI researchers' guesses",
       66,
-      "#6a30dc",
+      "#8440e8",
       "#ffffff"
      ]
     ]
@@ -1599,7 +1523,7 @@
      [
       "1930: an economist",
       72,
-      "#e0382c",
+      "#ec2c84",
       "#ffffff"
      ]
     ]
@@ -1617,8 +1541,8 @@
      [
       "15 hours a week",
       92,
-      "#fff0c4",
-      "#c0202c"
+      "#6c34ec",
+      "#fff07c"
      ]
     ]
    ],
@@ -1629,7 +1553,7 @@
      [
       "over 1 in 3 AI researchers say:",
       54,
-      "#8c1048",
+      "#4c1cb4",
       "#ffffff"
      ]
     ]
@@ -1647,13 +1571,13 @@
      [
       "at least 1 in 10",
       108,
-      null,
-      "#ffd22c"
+      "#1c0c74",
+      "#7cffa8"
      ],
      [
       "risk of human extinction",
       60,
-      "#e0284c",
+      "#4c1cb4",
       "#ffffff"
      ]
     ]
@@ -1665,13 +1589,13 @@
      [
       "2 in 3 say:",
       110,
-      "#6a30dc",
+      "#7428cc",
       "#ffffff"
      ],
      [
       "more good than bad",
       66,
-      "#6a30dc",
+      "#7428cc",
       "#ffe04c"
      ]
     ]
@@ -1683,13 +1607,13 @@
      [
       "WHAT WOULD",
       116,
-      "#6a30dc",
+      "#4c38d8",
       "#ffffff"
      ],
      [
       "THAT BE?",
       116,
-      "#f03c6c",
+      "#ff5c5c",
       "#ffffff"
      ]
     ]
