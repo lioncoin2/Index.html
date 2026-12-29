@@ -6,6 +6,7 @@ S="$(cd "$(dirname "$0")/.." && pwd)"; C="$HOME/.cache/motion-copy"; T="$C/types
 exec 9>"$T/lock"; flock -w 560 9 || { echo "FAIL the machine is busy with other checks, call it again"; exit 2; }
 W="$(mktemp -d "$T/run.XXXX")"; cp -r "$S/engine/src" "$W/src"; echo "{}" > "$W/src/film.json"; ln -s "$C/node_modules" "$W/node_modules"
 I='"src/**/*"'; [ -n "$1" ] && [ -n "$(ls "$W"/src/*/"$1"*.tsx "$W"/src/"$1"*.tsx 2>/dev/null)" ] && I="\"src/$1*.tsx\",\"src/*/$1*.tsx\""
+[ -n "$1" ] && [ -n "$(ls "$W"/src/*/"$1".tsx "$W"/src/"$1".tsx 2>/dev/null)" ] && I="\"src/$1.tsx\",\"src/*/$1.tsx\"" && set -- "/?$1[.]tsx"
 echo '{"compilerOptions":{"jsx":"react-jsx","module":"esnext","moduleResolution":"bundler","target":"es2022","lib":["es2022","dom","dom.iterable"],"strict":true,"noImplicitAny":false,"skipLibCheck":true,"noEmit":true,"resolveJsonModule":true,"allowSyntheticDefaultImports":true,"preserveSymlinks":true,"types":["react"]},"include":['"$I"']}' > "$W/tsconfig.json"
 O="$(cd "$W" && "$T/node_modules/.bin/tsc" -p "$W/tsconfig.json" 2>&1)"; R=$?; rm -r "$W"; flock -u 9
 echo "$O" | grep -E "${1:-.}" | head -40; N=$(echo "$O" | grep -cE "error TS.*|error" ); M=$(echo "$O" | grep -E "${1:-.}" | grep -c "error TS")
