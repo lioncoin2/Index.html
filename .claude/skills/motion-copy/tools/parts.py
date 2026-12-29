@@ -31,8 +31,15 @@ def bodies():
             for k,a in re.findall(r'(\w+):(?:\([^)]*\)=>)?([a-z]\w*)(?=[(,}]|$)',x[1]):   # const all:any={..}; counts the same
                 h=re.search(rf'^const {a}\s*(?::any)?=.*?(?=^(?:export )?const |^export default|\Z)',s,re.M|re.S)
                 if h and k not in K: K[k]=(b,h[0])
+        m=list(re.finditer(r'^(?:K\.|const )?([a-z]\w*)(?::any)?\s*[:=]\s*\(\{l[,}]',s,re.M))   # K.name=({l,t,id})=>  const name=({l,..})=>  name:({l,..})=>
+        for x in m:
+            if re.search(rf'\b(?!{x[1]}\b)\w+:(?:\([^)]*\)=>)?{x[1]}\b',s) or re.search(rf'=><?{x[1]}\b',s): continue   # only the inside of a kind with another name
+            h=re.compile(r'^(?:K\.|/\*|(?:export )?const |[a-z]\w*:\(\{)',re.M).search(s,x.end()); K.setdefault(x[1],(b,s[x.start():h.start() if h else len(s)]))
         c=list(re.finditer(r'^(?:/\*\*(.*?)\*/\n)?(?:export )?const ([A-Z]\w+)\s*(?::any)?=\s*\(([^\n]*)',s,re.M))
-        for x,y in zip(c,c[1:]+[None]): N.setdefault(x[2],(b,s[x.start():y.start() if y else len(s)],(x[1] or '').strip(),(re.match(r'\{([^}]*)\}',x[3]) or [0,''])[1]))
+        for x,y in zip(c,c[1:]+[None]):
+            v=(b,s[x.start():y.start() if y else len(s)],(x[1] or '').strip(),(re.match(r'\{([^}]*)\}',x[3]) or [0,''])[1])
+            n=x[2] if x[2] not in N else f'{x[2]}@{b[:-4]}'   # the same name in a second file: Plate@learn9, imported from that file
+            if n==x[2] or re.match(r'(?:/\*\*.*?\*/\n)?export ',x[0],re.S): N.setdefault(n,v)
     return K,N
 def scenes(d):
     p=d+'/film.json'; return json.load(open(p))['scenes'] if os.path.exists(p) else []
@@ -58,14 +65,15 @@ def gather():
     for k in dict.fromkeys(list(C)+list(M)+list(K)):
         if k not in C and k not in M and os.path.splitext(K[k][0])[0] not in REG: continue   # not registered yet
         if k not in Q: new+=1; Q[k]=dict(file=K.get(k,('?',))[0],what='',words='',mark='new',fault='',kind=True)
+        if Q[k]['file']=='?' and k in K: Q[k]['file']=K[k][0]
         v=C.get(k) or M.get(k)
         if v: Q[k]['from']=v
     for n,(f,_,doc,prop) in N.items():
         src=[]
         if os.path.splitext(f)[0] not in REG and n not in Q: continue
         for k,(g,t) in K.items():
-            if re.search(rf'<{n}[ />]',t) and (g==f or not src): src+=[x for x in (C.get(k) or M.get(k) or []) if x not in src]
-        if not src and n not in Q and n not in out: continue
+            if re.search(rf'<{n.split("@")[0]}[ />]',t) and (g==f or not src and '@' not in n): src+=[x for x in (C.get(k) or M.get(k) or []) if x not in src]
+        if not src and n not in Q and n.split('@')[0] not in out: continue
         if n not in Q: new+=1; Q[n]=dict(file=f,what=doc[:200],words='',mark='new',fault='')
         if doc and not Q[n]['what']: Q[n]['what']=doc[:200]
         Q[n]['props']=prop[:160]

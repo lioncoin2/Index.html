@@ -251,6 +251,392 @@
    ],
    "after": 0,
    "sound": []
+  },
+  {
+   "id": "s10",
+   "lines": [],
+   "sec": 3.9,
+   "why": "a plug fits the cup, nothing goes through any more",
+   "from": [
+    {
+     "film": "r8",
+     "shot": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "cupplug",
+     "id": "cupplug",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s11",
+   "lines": [],
+   "sec": 4.4,
+   "why": "head from the side goes dark, the brain lights",
+   "from": [
+    {
+     "film": "r8",
+     "shot": 2
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "headlit",
+     "id": "headlit",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s12",
+   "lines": [],
+   "sec": 5.7,
+   "why": "sense of place: the map is lost",
+   "from": [
+    {
+     "film": "r8",
+     "shot": 6
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "mapgone",
+     "id": "mapgone",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s13",
+   "lines": [],
+   "sec": 4.4,
+   "why": "somebody floats into clouds",
+   "from": [
+    {
+     "film": "r8",
+     "shot": 7
+    },
+    {
+     "film": "r8",
+     "shot": 22
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "liftfloat",
+     "id": "liftfloat",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s14",
+   "lines": [],
+   "sec": 5.1,
+   "why": "the same again counts less each time",
+   "from": [
+    {
+     "film": "r8",
+     "shot": 11
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "zigrest",
+     "id": "zigrest",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s15",
+   "lines": [],
+   "sec": 2.5,
+   "why": "the string is cut, the weight is gone",
+   "from": [
+    {
+     "film": "r8",
+     "shot": 14
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "cutgone",
+     "id": "cutgone",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s16",
+   "lines": [],
+   "sec": 6.4,
+   "why": "dives from day into dark as a red shape",
+   "from": [
+    {
+     "film": "r8",
+     "shot": 16
+    },
+    {
+     "film": "r8",
+     "shot": 18
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "airsink",
+     "id": "airsink",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s17",
+   "lines": [],
+   "sec": 5.0,
+   "why": "three dotted arms make one storm",
+   "from": [
+    {
+     "film": "r8",
+     "shot": 19
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "stormballs",
+     "id": "stormballs",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s18",
+   "lines": [],
+   "sec": 4.6,
+   "why": "close tired face, then the whole room",
+   "from": [
+    {
+     "film": "r8",
+     "shot": 20
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "bedtruth",
+     "id": "bedtruth",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s19",
+   "lines": [],
+   "sec": 8.1,
+   "why": "from the armchair to bed, the brain over it from waking to sleep",
+   "from": [
+    {
+     "film": "r10",
+     "shot": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "couchbrain",
+     "id": "couchbrain",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s20",
+   "lines": [],
+   "sec": 2.5,
+   "why": "thought cloud with a sentence that has a gap",
+   "from": [
+    {
+     "film": "r10",
+     "shot": 4
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "gapcloud",
+     "id": "gapcloud",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s21",
+   "lines": [],
+   "sec": 2.5,
+   "why": "a strange thought grows out of the head",
+   "from": [
+    {
+     "film": "r10",
+     "shot": 14
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "oddthought",
+     "id": "oddthought",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s22",
+   "lines": [],
+   "sec": 7.6,
+   "why": "head open, it eats, the meters stay full",
+   "from": [
+    {
+     "film": "r10",
+     "shot": 16
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "brainfeed",
+     "id": "brainfeed",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
+  },
+  {
+   "id": "s23",
+   "lines": [],
+   "sec": 4.8,
+   "why": "somebody in a suit of hoses thinks",
+   "from": [
+    {
+     "film": "r10",
+     "shot": 20
+    }
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "hosesuit",
+     "id": "hosesuit",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "after": 0,
+   "sound": []
   }
  ]
 }

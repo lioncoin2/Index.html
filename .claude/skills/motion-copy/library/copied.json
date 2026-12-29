@@ -1680,6 +1680,46 @@
   "r3": [
    {
     "shots": [
+     1,
+     1
+    ],
+    "scene": "second-look/s75",
+    "weak": "bees clump while arriving"
+   },
+   {
+    "shots": [
+     2,
+     2
+    ],
+    "scene": "second-look/s76",
+    "weak": ""
+   },
+   {
+    "shots": [
+     3,
+     6
+    ],
+    "scene": "second-look/s77",
+    "weak": ""
+   },
+   {
+    "shots": [
+     7,
+     7
+    ],
+    "scene": "second-look/s78",
+    "weak": ""
+   },
+   {
+    "shots": [
+     8,
+     8
+    ],
+    "scene": "second-look/s80",
+    "weak": ""
+   },
+   {
+    "shots": [
      9,
      9
     ],
@@ -1693,6 +1733,14 @@
     ],
     "scene": "scenes/ba",
     "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     11,
+     11
+    ],
+    "scene": "second-look/s79",
+    "weak": ""
    },
    {
     "shots": [
@@ -1717,6 +1765,14 @@
     ],
     "scene": "scenes/ca",
     "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     15,
+     15
+    ],
+    "scene": "second-look/s81",
+    "weak": ""
    },
    {
     "shots": [
@@ -1752,6 +1808,22 @@
    },
    {
     "shots": [
+     20,
+     21
+    ],
+    "scene": "second-look/s82",
+    "weak": ""
+   },
+   {
+    "shots": [
+     22,
+     22
+    ],
+    "scene": "second-look/s83",
+    "weak": "torn edge too even"
+   },
+   {
+    "shots": [
      23,
      23
     ],
@@ -1768,11 +1840,67 @@
    },
    {
     "shots": [
+     25,
+     26
+    ],
+    "scene": "second-look/s85",
+    "weak": ""
+   },
+   {
+    "shots": [
+     27,
+     27
+    ],
+    "scene": "second-look/s84",
+    "weak": "torn edge too even"
+   },
+   {
+    "shots": [
+     28,
+     28
+    ],
+    "scene": "second-look/s86",
+    "weak": "anatomy simpler"
+   },
+   {
+    "shots": [
+     29,
+     29
+    ],
+    "scene": "second-look/s88",
+    "weak": "anatomy simpler"
+   },
+   {
+    "shots": [
+     30,
+     30
+    ],
+    "scene": "second-look/s89",
+    "weak": "heads overlap at the crossing"
+   },
+   {
+    "shots": [
+     31,
+     31
+    ],
+    "scene": "second-look/s87",
+    "weak": "anatomy simpler"
+   },
+   {
+    "shots": [
      32,
      32
     ],
     "scene": "living/s05",
     "weak": "grab of the guest stiff"
+   },
+   {
+    "shots": [
+     33,
+     33
+    ],
+    "scene": "second-look/s89",
+    "weak": "heads overlap at the crossing"
    },
    {
     "shots": [
@@ -1792,6 +1920,38 @@
    },
    {
     "shots": [
+     36,
+     37
+    ],
+    "scene": "second-look/s90",
+    "weak": "fog harder"
+   },
+   {
+    "shots": [
+     38,
+     38
+    ],
+    "scene": "second-look/s87",
+    "weak": "anatomy simpler"
+   },
+   {
+    "shots": [
+     39,
+     39
+    ],
+    "scene": "second-look/s91",
+    "weak": "hands stiffer"
+   },
+   {
+    "shots": [
+     40,
+     40
+    ],
+    "scene": "second-look/s92",
+    "weak": ""
+   },
+   {
+    "shots": [
      41,
      41
     ],
@@ -1805,6 +1965,14 @@
     ],
     "scene": "scenes/gc",
     "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     43,
+     43
+    ],
+    "scene": "second-look/s93",
+    "weak": ""
    }
   ],
   "r2": [
@@ -1866,10 +2034,42 @@
    },
    {
     "shots": [
+     14,
+     14
+    ],
+    "scene": "second-look/s106",
+    "weak": "knees stiff"
+   },
+   {
+    "shots": [
+     16,
+     16
+    ],
+    "scene": "second-look/s105",
+    "weak": ""
+   },
+   {
+    "shots": [
      17,
      17
     ],
     "scene": "places/s14",
+    "weak": ""
+   },
+   {
+    "shots": [
+     18,
+     19
+    ],
+    "scene": "second-look/s107",
+    "weak": ""
+   },
+   {
+    "shots": [
+     20,
+     20
+    ],
+    "scene": "second-look/s108",
     "weak": ""
    },
    {
@@ -1898,11 +2098,75 @@
    },
    {
     "shots": [
+     24,
+     27
+    ],
+    "scene": "second-look/s109",
+    "weak": ""
+   },
+   {
+    "shots": [
+     28,
+     28
+    ],
+    "scene": "second-look/s110",
+    "weak": ""
+   },
+   {
+    "shots": [
+     29,
+     29
+    ],
+    "scene": "second-look/s111",
+    "weak": "flash missing"
+   },
+   {
+    "shots": [
+     31,
+     32
+    ],
+    "scene": "second-look/s112",
+    "weak": ""
+   },
+   {
+    "shots": [
      34,
      34
     ],
     "scene": "everyday/s01",
     "weak": "words left out"
+   },
+   {
+    "shots": [
+     35,
+     35
+    ],
+    "scene": "second-look/s113",
+    "weak": ""
+   },
+   {
+    "shots": [
+     36,
+     37
+    ],
+    "scene": "second-look/s114",
+    "weak": ""
+   },
+   {
+    "shots": [
+     38,
+     38
+    ],
+    "scene": "second-look/s115",
+    "weak": ""
+   },
+   {
+    "shots": [
+     39,
+     39
+    ],
+    "scene": "second-look/s116",
+    "weak": "arms barely throw"
    }
   ],
   "r10": [
@@ -1913,6 +2177,22 @@
     ],
     "scene": "second-look-tall/s02",
     "weak": "angular moustache"
+   },
+   {
+    "shots": [
+     1,
+     3
+    ],
+    "scene": "second-look-tall/s19",
+    "weak": ""
+   },
+   {
+    "shots": [
+     4,
+     4
+    ],
+    "scene": "second-look-tall/s20",
+    "weak": ""
    },
    {
     "shots": [
@@ -1988,6 +2268,22 @@
    },
    {
     "shots": [
+     14,
+     15
+    ],
+    "scene": "second-look-tall/s21",
+    "weak": "ground bare"
+   },
+   {
+    "shots": [
+     16,
+     16
+    ],
+    "scene": "second-look-tall/s22",
+    "weak": ""
+   },
+   {
+    "shots": [
      18,
      18
     ],
@@ -2001,6 +2297,14 @@
     ],
     "scene": "everyday/s19",
     "weak": "upright picture made wide"
+   },
+   {
+    "shots": [
+     20,
+     20
+    ],
+    "scene": "second-look-tall/s23",
+    "weak": ""
    },
    {
     "shots": [
@@ -2022,6 +2326,22 @@
    },
    {
     "shots": [
+     1,
+     1
+    ],
+    "scene": "second-look-tall/s10",
+    "weak": ""
+   },
+   {
+    "shots": [
+     2,
+     3
+    ],
+    "scene": "second-look-tall/s11",
+    "weak": ""
+   },
+   {
+    "shots": [
      4,
      4
     ],
@@ -2038,11 +2358,35 @@
    },
    {
     "shots": [
+     6,
+     6
+    ],
+    "scene": "second-look-tall/s12",
+    "weak": "ground bare"
+   },
+   {
+    "shots": [
+     7,
+     7
+    ],
+    "scene": "second-look-tall/s13",
+    "weak": ""
+   },
+   {
+    "shots": [
      8,
      10
     ],
     "scene": "second-look-tall/s04",
     "weak": "blobs simpler"
+   },
+   {
+    "shots": [
+     11,
+     11
+    ],
+    "scene": "second-look-tall/s14",
+    "weak": ""
    },
    {
     "shots": [
@@ -2062,6 +2406,14 @@
    },
    {
     "shots": [
+     14,
+     14
+    ],
+    "scene": "second-look-tall/s15",
+    "weak": ""
+   },
+   {
+    "shots": [
      15,
      15
     ],
@@ -2070,11 +2422,51 @@
    },
    {
     "shots": [
+     16,
+     16
+    ],
+    "scene": "second-look-tall/s16",
+    "weak": ""
+   },
+   {
+    "shots": [
      17,
      17
     ],
     "scene": "places/s22",
     "weak": "upright picture made wide"
+   },
+   {
+    "shots": [
+     18,
+     18
+    ],
+    "scene": "second-look-tall/s16",
+    "weak": ""
+   },
+   {
+    "shots": [
+     19,
+     19
+    ],
+    "scene": "second-look-tall/s17",
+    "weak": ""
+   },
+   {
+    "shots": [
+     20,
+     21
+    ],
+    "scene": "second-look-tall/s18",
+    "weak": ""
+   },
+   {
+    "shots": [
+     22,
+     22
+    ],
+    "scene": "second-look-tall/s13",
+    "weak": ""
    }
   ],
   "r5": [
@@ -2085,6 +2477,14 @@
     ],
     "scene": "second-look/s01",
     "weak": "child's legs plainer"
+   },
+   {
+    "shots": [
+     2,
+     2
+    ],
+    "scene": "second-look/s133",
+    "weak": ""
    },
    {
     "shots": [
@@ -2117,6 +2517,14 @@
     ],
     "scene": "second-look/s02",
     "weak": "pictures inside the cards stand still"
+   },
+   {
+    "shots": [
+     7,
+     7
+    ],
+    "scene": "second-look/s134",
+    "weak": ""
    },
    {
     "shots": [
@@ -2288,6 +2696,22 @@
    },
    {
     "shots": [
+     32,
+     32
+    ],
+    "scene": "second-look/s135",
+    "weak": ""
+   },
+   {
+    "shots": [
+     34,
+     34
+    ],
+    "scene": "second-look/s136",
+    "weak": "skin less gold"
+   },
+   {
+    "shots": [
      35,
      35
     ],
@@ -2312,6 +2736,14 @@
    },
    {
     "shots": [
+     39,
+     39
+    ],
+    "scene": "second-look/s137",
+    "weak": "few pixels"
+   },
+   {
+    "shots": [
      40,
      41
     ],
@@ -2328,11 +2760,35 @@
    },
    {
     "shots": [
+     43,
+     43
+    ],
+    "scene": "second-look/s137",
+    "weak": "few pixels"
+   },
+   {
+    "shots": [
+     44,
+     44
+    ],
+    "scene": "second-look/s138",
+    "weak": ""
+   },
+   {
+    "shots": [
      45,
      45
     ],
     "scene": "everyday/s15",
     "weak": "bird left out"
+   },
+   {
+    "shots": [
+     46,
+     46
+    ],
+    "scene": "second-look/s139",
+    "weak": ""
    },
    {
     "shots": [
@@ -2445,6 +2901,14 @@
     ],
     "scene": "systems/s21",
     "weak": "words as dashes"
+   },
+   {
+    "shots": [
+     65,
+     65
+    ],
+    "scene": "second-look/s140",
+    "weak": ""
    },
    {
     "shots": [
@@ -2676,11 +3140,43 @@
   "r4": [
    {
     "shots": [
+     0,
+     1
+    ],
+    "scene": "second-look/s117",
+    "weak": "title touches the claw"
+   },
+   {
+    "shots": [
+     2,
+     2
+    ],
+    "scene": "second-look/s118",
+    "weak": "arms stiff"
+   },
+   {
+    "shots": [
      3,
      3
     ],
     "scene": "found/s21",
     "weak": "only the dishes"
+   },
+   {
+    "shots": [
+     4,
+     6
+    ],
+    "scene": "second-look/s119",
+    "weak": "sleeve like a tube"
+   },
+   {
+    "shots": [
+     7,
+     7
+    ],
+    "scene": "second-look/s120",
+    "weak": "haze flatter"
    },
    {
     "shots": [
@@ -2692,6 +3188,14 @@
    },
    {
     "shots": [
+     9,
+     9
+    ],
+    "scene": "second-look/s121",
+    "weak": "inset cuts the label"
+   },
+   {
+    "shots": [
      10,
      10
     ],
@@ -2700,11 +3204,59 @@
    },
    {
     "shots": [
+     11,
+     11
+    ],
+    "scene": "second-look/s122",
+    "weak": "word hidden"
+   },
+   {
+    "shots": [
+     12,
+     12
+    ],
+    "scene": "second-look/s123",
+    "weak": "clocks small"
+   },
+   {
+    "shots": [
      13,
      13
     ],
     "scene": "last-chapter/da",
     "weak": "first round: matched by its seconds, not shot by shot"
+   },
+   {
+    "shots": [
+     14,
+     15
+    ],
+    "scene": "second-look/s124",
+    "weak": "snap weak"
+   },
+   {
+    "shots": [
+     16,
+     17
+    ],
+    "scene": "second-look/s125",
+    "weak": "crumbs pale"
+   },
+   {
+    "shots": [
+     18,
+     18
+    ],
+    "scene": "second-look/s126",
+    "weak": "mill covers a label"
+   },
+   {
+    "shots": [
+     19,
+     19
+    ],
+    "scene": "second-look/s127",
+    "weak": "empty at the end"
    },
    {
     "shots": [
@@ -2724,6 +3276,22 @@
    },
    {
     "shots": [
+     22,
+     22
+    ],
+    "scene": "second-look/s128",
+    "weak": "bulge lumpy"
+   },
+   {
+    "shots": [
+     23,
+     23
+    ],
+    "scene": "second-look/s129",
+    "weak": "wiping arm plain"
+   },
+   {
+    "shots": [
      24,
      24
     ],
@@ -2732,11 +3300,35 @@
    },
    {
     "shots": [
+     25,
+     26
+    ],
+    "scene": "second-look/s130",
+    "weak": "yellow heads stay behind"
+   },
+   {
+    "shots": [
      27,
      27
     ],
     "scene": "everyday/s06",
     "weak": ""
+   },
+   {
+    "shots": [
+     28,
+     28
+    ],
+    "scene": "second-look/s131",
+    "weak": "people stiff"
+   },
+   {
+    "shots": [
+     29,
+     29
+    ],
+    "scene": "second-look/s132",
+    "weak": "towns small"
    },
    {
     "shots": [
@@ -2774,6 +3366,14 @@
   "r1": [
    {
     "shots": [
+     0,
+     2
+    ],
+    "scene": "second-look/s94",
+    "weak": ""
+   },
+   {
+    "shots": [
      3,
      3
     ],
@@ -2782,11 +3382,75 @@
    },
    {
     "shots": [
+     4,
+     4
+    ],
+    "scene": "second-look/s95",
+    "weak": ""
+   },
+   {
+    "shots": [
      5,
      5
     ],
     "scene": "everyday/s14",
     "weak": "faces weak"
+   },
+   {
+    "shots": [
+     6,
+     6
+    ],
+    "scene": "second-look/s96",
+    "weak": ""
+   },
+   {
+    "shots": [
+     7,
+     7
+    ],
+    "scene": "second-look/s97",
+    "weak": ""
+   },
+   {
+    "shots": [
+     8,
+     8
+    ],
+    "scene": "second-look/s98",
+    "weak": ""
+   },
+   {
+    "shots": [
+     9,
+     10
+    ],
+    "scene": "second-look/s99",
+    "weak": ""
+   },
+   {
+    "shots": [
+     11,
+     11
+    ],
+    "scene": "second-look/s100",
+    "weak": ""
+   },
+   {
+    "shots": [
+     12,
+     12
+    ],
+    "scene": "second-look/s101",
+    "weak": ""
+   },
+   {
+    "shots": [
+     13,
+     13
+    ],
+    "scene": "second-look/s102",
+    "weak": "eyes dull"
    },
    {
     "shots": [
@@ -2822,10 +3486,26 @@
    },
    {
     "shots": [
+     18,
+     19
+    ],
+    "scene": "second-look/s103",
+    "weak": ""
+   },
+   {
+    "shots": [
      20,
      20
     ],
     "scene": "everyday/s05",
+    "weak": ""
+   },
+   {
+    "shots": [
+     21,
+     22
+    ],
+    "scene": "second-look/s104",
     "weak": ""
    },
    {

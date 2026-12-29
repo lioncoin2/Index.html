@@ -65,6 +65,9 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - Copies are seen at once: one tree in four sizes, one plate in rows, one stamp as a cloud. Four kinds of trees cost ten lines. `nature 12`
 - A page or a video window never carries a real sign: a dot and a bar say the same. `places 4`
 - The title of a phone film stands complete in frame 0, four to five lines in two sizes with a double rim; nothing writes itself in the first second. `second-look-tall 1`
+- In an old video game the bodies step 8 times a second while the letters run smoothly. `second-look 38`
+- A title leaves with 1000 px a second while its own scene shrinks to .42: what was the whole picture is only a corner. `second-look 44`
+- Plates pop from scale .3 with both sides together, never as slivers. `second-look 50`
 - Big words on an upright picture are narrow and high: at most half of the width for three letters, or they cover the hole they name. `short 6`
 - From one case to the number: pull back from three to a wall of hundreds in .6 s, then red ones appear one by one for 2.5 s. No number on screen. `store 7`
 - A quote gets a stage: diamond with the face, name typed, both slide left, box opens to the right, text at 8 letters a second. 18 s without a cut hold because something is typed or moves all the time. `store 9`
@@ -172,6 +175,11 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - A body in a beam throws a wedge of shadow away from the source, 3.4 times wider after 1500 px. `second-look 24`
 - A cone of light looks real when what it hits gets a 15 px bright edge, cut off at the cone. `second-look 31`
 - Infection jumps: hop .72 s, flat red .14 s, then the stain; the room itself reddens only with the last one. `second-look 33`
+- Hide a change of size inside a red flash of .3 s. `second-look 40`
+- Each generation keeps half the glow of the one before. `second-look 41`
+- Few in a dark crowd light up singly, .5 s apart, then 1 s of rest for the number. `second-look 43`
+- A light dies in three steps, .8 s apart, never evenly. `second-look 46`
+- The number rises .8 s before its red glow. `second-look 47`
 - A silhouette below a line is the cheapest strong picture: the same person twice, cut at the line, once in colours, once flat. `short 3`
 - Punish and pay are the same picture twice: same mazes, same judge, other colour. Only then the viewer sees that the way, not the work, is paid. `shortcut 1`
 - Edges of a picture carry a second colour (blue round the green floor light). One glow alone made the scene grey and empty. `shortcut 8`
@@ -243,6 +251,8 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - Two with one name: the second gets a dashed line for a name while it is still built from sixteen strips, 3.5 s; name only after the body is whole and carries the same weight. `rebels 10`
 - Two faces that share one head: the border is in after .3 s, rests .8 s, moves on; both blink at the same moment. `second-look-tall 6`
 - A kind face that lies: the mask comes in .2 s and holds 3.6 s; then a turn of 14 degrees, a warm edge from behind and the mask goes dark. `second-look 32`
+- A giant comes by its arms: they are there first, the head follows 1.2-1.7 s later. `second-look 39`
+- Beams over a face: full strength behind it, .26 before it. `second-look 48`
 - A person drawn by the engine looks alive when three things meet: the whole body follows one measurement, limbs are one bending line and not two sticks, near and far limb have two tones. `short 1`
 - Falling is told by the ground that leaves the picture, not by the body: after .8 s the body nearly stands still. `short 4`
 - A trick must be seen with the hand that does it: cube is pressed flat, rubbed out, jumped over; one after the other, all three stay on the screen, then the name. `shortcut 3`
@@ -354,6 +364,13 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - Rise to the top: 3.4 s for the first 9 % of the way, 1.6 s for the other 91 %, the view tips from 3 to 55 degrees and the day turns black on the way. `second-look 29`
 - Bigger behind bigger: scale 1, .5, .19; each move 1.1 s and braking, then 2.3 s of rest. `second-look 30`
 - The giant: 4 s of the small one alone, camera to .45 in 3.5 s; white in .15 s, held 1.7 s, gone as pixels in .42 s. `second-look 34`
+- A hunting ring misses twice before it hits: 90 px too far, then 142 px, and the picture gets sharp in .22 s only when it sits. `second-look 35`
+- Figures in a row wake together and fall one after the other: 48 in 4.2 s, row by row. `second-look 36`
+- A curve that has to make room shrinks to 43 % of its width in 1.6 s; the new part draws itself in the gap. `second-look 37`
+- One becomes hundreds: camera from 1 to .07 in 5 s; when the things are only dots, the dots make a face (from 3.9 s). `second-look 42`
+- A plate opens from a bar 10 px high in .3 s; a picture on a page becomes the scene in .72 s. `second-look 45`
+- A picture gets sharp in steps: 8, 12, 16, 32, 64 squares within 1.4 s. `second-look 51`
+- Three who jump need three clocks: .5, .62 and .76 s. `second-look 52`
 - The turn from good to bad needs no new place: the same picture under a dark sheet (.86) in .55 s, and nobody misses the change. `short 2`
 - Points on a thread must run 150 px a second; at 50 the net looked asleep (a third of the movement). `short 5`
 - Failure needs time (10 s of lines that turn back), cheating needs one (dot, bow, flag white). The difference in length is the message. `shortcut 2`
@@ -396,3 +413,4 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - A crowd of plain figures needs a gap as wide as a neck between two shoulders, else it reads as scales. `places 3`
 - A painting inside the drawing: flat shapes with edges torn by noise (9-34 px); wet paint keeps clean edges and so reads as new. `second-look 5`
 - A running pile of news has planes of 40, 53, 64 and 94 px a second from back to front. `second-look 16`
+- A lit key sits exactly under the finger tip; 80 px beside it looks broken. `second-look 49`

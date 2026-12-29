@@ -37,3 +37,21 @@ Left out on purpose: shots that repeat a rebuilt one, and shots that live only f
 32. A kind face that lies: the mask comes in .2 s and holds 3.6 s; then a turn of 14 degrees, a warm edge from behind and the mask goes dark.
 33. Infection jumps: hop .72 s, flat red .14 s, then the stain; the room itself reddens only with the last one.
 34. The giant: 4 s of the small one alone, camera to .45 in 3.5 s; white in .15 s, held 1.7 s, gone as pixels in .42 s.
+35. A hunting ring misses twice before it hits: 90 px too far, then 142 px, and the picture gets sharp in .22 s only when it sits.
+36. Figures in a row wake together and fall one after the other: 48 in 4.2 s, row by row.
+37. A curve that has to make room shrinks to 43 % of its width in 1.6 s; the new part draws itself in the gap.
+38. In an old video game the bodies step 8 times a second while the letters run smoothly.
+39. A giant comes by its arms: they are there first, the head follows 1.2-1.7 s later.
+40. Hide a change of size inside a red flash of .3 s.
+41. Each generation keeps half the glow of the one before.
+42. One becomes hundreds: camera from 1 to .07 in 5 s; when the things are only dots, the dots make a face (from 3.9 s).
+43. Few in a dark crowd light up singly, .5 s apart, then 1 s of rest for the number.
+44. A title leaves with 1000 px a second while its own scene shrinks to .42: what was the whole picture is only a corner.
+45. A plate opens from a bar 10 px high in .3 s; a picture on a page becomes the scene in .72 s.
+46. A light dies in three steps, .8 s apart, never evenly.
+47. The number rises .8 s before its red glow.
+48. Beams over a face: full strength behind it, .26 before it.
+49. A lit key sits exactly under the finger tip; 80 px beside it looks broken.
+50. Plates pop from scale .3 with both sides together, never as slivers.
+51. A picture gets sharp in steps: 8, 12, 16, 32, 64 squares within 1.4 s.
+52. Three who jump need three clocks: .5, .62 and .76 s.
