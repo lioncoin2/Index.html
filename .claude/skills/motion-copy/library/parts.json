@@ -30531,12 +30531,8 @@
 "props": "id,P,w=[44,7],c=KR.arm,cup=KR.cup,lit=1,side=1,cups=1,rim,from=0",
 "from": [
 [
-"r3",
-0
-],
-[
 "r2",
-40
+0
 ],
 [
 "r1",
@@ -30577,6 +30573,10 @@
 [
 "r2",
 29
+],
+[
+"r2",
+31
 ]
 ]
 },
@@ -30589,12 +30589,8 @@
 "props": "id,t=0,x=0,y=0,k=1,a=0,lit=1,eye=1,lid=.2,brow=16,look=[0,0],lean=0,glow,bag=1,skirt=1,mouth=0",
 "from": [
 [
-"r3",
-0
-],
-[
 "r2",
-40
+0
 ],
 [
 "r1",
@@ -30635,6 +30631,10 @@
 [
 "r2",
 29
+],
+[
+"r2",
+36
 ]
 ]
 },
@@ -33683,6 +33683,10 @@
 "props": "id,x,y,s,c,w=.72,side=[7,8],children,o=1",
 "from": [
 [
+"r2",
+0
+],
+[
 "r3",
 0
 ],
@@ -34102,6 +34106,29 @@
 "r7",
 91
 ]
+]
+},
+"crackname": {
+"file": "learn13.tsx",
+"what": "film title in a crack of light, beams turn behind, then the face behind it",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r2",
+0
+]
+],
+"uses": [
+"Full",
+"All",
+"Halo",
+"Tent",
+"TallWord",
+"Rad",
+"Kraken"
 ]
 }
 }

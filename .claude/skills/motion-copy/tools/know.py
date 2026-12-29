@@ -80,7 +80,7 @@ def check():
     T={}   # the same kind name in two files: the later one hides the other without a word
     for p in glob.glob(S+'/engine/src/things/*.tsx'):
         for k in set(re.findall(r"(\w+):'#",' '.join(re.findall(r'(?m)^export const \w+Colors:any=\{([^}]*)\}',open(p).read())))): 
-            if len(re.findall(rf'\b{k}\b\s*:',open(p).read()))>1: T.setdefault(k,[]).append(os.path.basename(p))
+            if len(re.findall(rf'\b{k}\b\s*[:=]',open(p).read()))>1: T.setdefault(k,[]).append(os.path.basename(p))
     E+=[f'kind {k} is drawn in two files: {", ".join(v)}; rename one' for k,v in T.items() if len(v)>1]
     if subprocess.run([sys.executable,S+'/tools/lessons.py','check'],capture_output=True).returncode: E.append('lookup/LESSONS.md is old: tools/lessons.py write')
     print('\n'.join(E) or 'PASS: every page in its place, no dead link, every pack under the budget, every kind registered'); return bool(E)

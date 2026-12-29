@@ -4155,8 +4155,8 @@
    "layers": [
     {
      "type": "object",
-     "kind": "cracktitle",
-     "id": "cracktitle",
+     "kind": "crackname",
+     "id": "crackname",
      "x": 640,
      "y": 360,
      "w": 1280,
