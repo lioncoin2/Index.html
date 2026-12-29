@@ -2,6 +2,7 @@
  check   rules a plan must pass (exit 1 on errors)      assets  ORDER.md: every picture prompt + the voice text the user must make
  voice   read voice/*, find every line in it, cut and place it      build   plan -> engine data + sound
  still   FOLDER OUT.jpg T T ...   stills beside each other          render  FOLDER OUT.mp4 [FROM TO] [--draft]
+ sound   FOLDER [VIDEO OUT.mp4]   the sound alone in seconds: .work/sound/ mix.wav, fx.wav (effects only), cues.json; with a video: the same picture with the new sound
  status  what is done and what is missing
  motion  FOLDER [VIDEO]   cause before effect, time to read, and with a video: still stretches and jumps
  cast    FOLDER [CHAPTER2 ...] [--write]   does every character, thing and name look the same everywhere? keeps cast.json
@@ -14,7 +15,9 @@ MF=D+'/voice/lines.json'; MEAS=json.load(open(MF)) if os.path.exists(MF) else {}
 nw=lambda t:len(re.findall(r'\w+',re.sub('[\u064b-\u0652]','',t)))
 RATE=P.get('wordsPerSecond',2.2)
 TALL=P.get('h',1080)>P.get('w',1920); SW,SH=(720,1280) if TALL else (1280,720); CX,CY=SW//2,SH//2      # stage: 9:16 when h > w
+sys.path.insert(0,S+'/tools'); import sfx
 SFX=json.load(open(S+'/library/sfx/sfx.json')) if os.path.exists(S+'/library/sfx/sfx.json') else {}
+if os.path.exists(D+'/sfx/sfx.json'): SFX.update({k:[{**q,'f':D+'/sfx/'+q['f']} for q in v] for k,v in json.load(open(D+'/sfx/sfx.json')).items()})   # sounds of this film alone
 def dur(l): return MEAS[l['id']]['len'] if l['id'] in MEAS else l.get('sec') or max(1.0,nw(l['text'])/RATE)
 def timeline():
     t=P.get('start',.8); T={}
@@ -168,7 +171,7 @@ def check(quiet=False):
     for s,src in zip(sc,P['scenes']):
         n='scene '+s['id']; L=s['to']-s['from']
         for q in src.get('sound',[]):
-            if q.get('kind') not in SFX and q.get('kind') not in ('whoosh','boom','pop','tick','riser') and not glob.glob(f"{D}/sfx/{q.get('kind')}.*"): E.append(f"{n}: no sound called {q.get('kind')}, there are: {' '.join(sorted(SFX))}")
+            if q.get('kind') not in SFX and q.get('kind') not in sfx.DES and q.get('kind') not in ('whoosh','boom','pop','tick','riser') and not glob.glob(f"{D}/sfx/{q.get('kind')}.*"): E.append(f"{n}: no sound called {q.get('kind')}, there are: {' '.join(sorted(SFX))}")
         if not src.get('why'): E.append(n+': no "why" (what the viewer must understand or feel here)')
         if s.get('world') and s['world'] not in worlds(): E.append(f"{n}: no colour world {s['world']}, there are: {' '.join(worlds())}")
         if (s.get('join') or {}).get('type','cut') not in JOINS: E.append(f"{n}: unknown join {s['join']['type']}")
@@ -285,7 +288,7 @@ def voice():
     json.dump(out,open(MF,'w'),ensure_ascii=False,indent=0); print('voice placed:',', '.join(f"{k} {v['len']:.1f}s" for k,v in out.items()))
 def sound(T,sc,end,out):
     import numpy as np
-    r=48000; n=int(end*r); g=np.random.default_rng(5); fx=np.zeros(n); vo=np.zeros(n); mu=np.zeros(n); tt=lambda d:np.arange(int(d*r))/r
+    r=48000; CUES=[]; n=int(end*r); g=np.random.default_rng(5); fx=np.zeros(n); vo=np.zeros(n); mu=np.zeros(n); tt=lambda d:np.arange(int(d*r))/r
     def add(b,t,x):
         i=int(t*r)
         if i<0: x=x[-i:]; i=0
@@ -295,10 +298,12 @@ def sound(T,sc,end,out):
         return had[p]
     def read(p): q=sp.run(['ffmpeg','-v','error','-i',p,'-ac','1','-ar',str(r),'-f','f32le','-'],capture_output=True).stdout; return np.frombuffer(q,np.float32).astype(float)
     own={os.path.splitext(os.path.basename(f))[0]:f for f in glob.glob(D+'/sfx/*')}; old=dict(whoosh=.45,riser=1.6)
-    turn={}; had={}
+    turn={}; had={}; LOG=[]
+    with X(3) as e: list(e.map(lambda q:sfx.earshot(*q),{(q['kind'],q.get('n') or j) for s in sc for q in [*s.get('sound',[]),{'kind':s.get('joinSound')}] for j in (1,2,3)[:min(3,[y['kind'] for z in sc for y in z.get('sound',[])].count(q['kind'])) or 1] if q['kind'] in sfx.DES}))      # new Earshot sounds: three at a time
     def make(k,v=None):                               # -> sound, seconds before its hit. The film's own sfx/ first, then library/sfx (its variants in turn), then a made-up one
         if k in own: return load(own[k]),old.get(k,0)
-        if k in SFX: j=(v-1 if v else turn.get(k,-1)+1)%len(SFX[k]); turn[k]=j; q=SFX[k][j]; return load(S+'/library/sfx/'+q['f']),q['lead']
+        if k in SFX: j=(v-1 if v else turn.get(k,-1)+1)%len(SFX[k]); turn[k]=j; q=SFX[k][j]; LOG.append(q['f']); return load(os.path.join(S+'/library/sfx',q['f'])),q['lead']
+        if k in sfx.DES: j=(v or turn.get(k,0)%3+1); turn[k]=j; f,l,_=sfx.earshot(k,j); LOG.append(f'{k}#{j}'); return load(f),l       # an Earshot sound by its name, three takes in turn
         return synth(k),old.get(k,0)
     def synth(k):
         if k=='whoosh': x=tt(.8); return .30*np.convolve(g.standard_normal(len(x)),np.ones(14)/14,'same')*np.exp(-((x-.45)/.15)**2)*2
@@ -310,10 +315,12 @@ def sound(T,sc,end,out):
     for s in sc:
         f=s['from']
         def hit(k,t,v=None,o=1,d=None):
-            x,b=make(k,v)
+            LOG.clear(); x,b=make(k,v); m=x*o; CUES.append(dict(t=round(f+t,3),kind=k,scene=s['id'],file=LOG[0] if LOG else (own.get(k) or 'made up'),lead=b,sec=round(d or len(x)/r,2),o=o,peak=round(20*math.log10(max(1e-5,float(np.abs(m).max()) if len(m) else 0)),1)))
+            if d and b>.15 and k in sfx.DES: x=x[int((b-.08)*r):]; b=.08           # cut to d seconds: begin just before the hit, or the hit itself is cut away
             if d: x=np.resize(x,int(d*r)); z=min(2400,len(x)//2); x[-z:]*=np.linspace(1,0,z)
+            if k in sfx.DES and sfx.DES[k][1]: x=x.copy(); z=min(int(.5*r),len(x)//2); x[:z]*=np.linspace(0,1,z); x[-z:]*=np.linspace(1,0,z)      # a bed (rain, crowd, workshop) comes and goes softly
             add(fx,f+t-b,x*o)
-        if s['lead']: hit('whoosh',0)
+        if s['lead'] and s.get('joinSound')!='': hit(s.get('joinSound') or 'whoosh',0)      # "joinSound":"" = this join is silent
         for q in s.get('sound',[]): hit(q['kind'],q['at'],q.get('n'),q.get('o',1),q.get('d'))
         for h in s.get('shakes',[]): hit('boom',h['at'])
         for l in s['layers']:
@@ -338,8 +345,12 @@ def sound(T,sc,end,out):
     else:
         t=np.arange(n)/r
         for h,v in ((55,.03),(82.4,.018),(110,.014),(164.8,.007)): mu+=v*np.sin(2*np.pi*h*t)*(1+.35*np.sin(2*np.pi*t/7+h))
-    k=int(.12*r); v=np.sqrt(np.convolve(np.pad(vo**2,(k,k)),np.ones(k)/k,'same')[k:-k])[:n] if MEAS else np.zeros(n); duck=1-.6*np.clip(v/.05,0,1); mix=vo+mu*duck+fx*.8*(1-.35*np.clip(v/.05,0,1)); fd=int(.6*r); mix[-fd:]*=np.linspace(1,0,fd); mix=np.tanh(mix*1.05)
-    w=wave.open(out,'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(r); w.writeframes((mix*32000).astype(np.int16).tobytes()); return env
+    k=int(.12*r); v=np.sqrt(np.convolve(np.pad(vo**2,(k,k)),np.ones(k)/k,'same')[k:-k])[:n] if MEAS else np.zeros(n); duck=1-.6*np.clip(v/.05,0,1); fxd=fx*.8*(1-.35*np.clip(v/.05,0,1)); mix=vo+mu*duck+fxd; fd=int(.6*r); mix[-fd:]*=np.linspace(1,0,fd); mix=np.tanh(mix*1.05)
+    w=wave.open(out,'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(r); w.writeframes((mix*32000).astype(np.int16).tobytes()); w.close(); b=os.path.dirname(out)
+    if os.path.basename(b)=='sound':                  # for sfx.py check: the parts of the mix
+        for nm,x in (('fx',fxd),('voice',vo),('music',mu*duck)): w=wave.open(f'{b}/{nm}.wav','wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(r); w.writeframes((np.clip(x,-1,1)*32000).astype(np.int16).tobytes()); w.close()
+        json.dump(dict(end=end,scenes=[[s['id'],s['from'],s['to']] for s in sc],cues=sorted(CUES,key=lambda q:q['t'])),open(b+'/cues.json','w'))
+    return env
 LOCK=[]
 def alone(W):
     """one still or render of a film folder at a time, until this program ends: rules.py check builds without writing, and once took the writing out of a render that was running"""
@@ -368,11 +379,17 @@ def render():
     d='--draft' in R
     if not d:
         import rules; q=rules.gate(D); k=sp.run([sys.executable,S+'/tools/know.py','check'],capture_output=True,text=True); q=list(q or [])+(['L5 '+x for x in k.stdout.strip().split('\n')] if k.returncode else [])
+        k=sp.run([sys.executable,S+'/tools/sfx.py','check',D],capture_output=True,text=True); q+=[x.replace('ERROR   ','T2 ') for x in k.stdout.split('\n') if x.startswith('ERROR')]+([k.stderr.strip()[-200:]] if k.returncode and 'ERROR' not in k.stdout else [])
         if q: raise SystemExit('no last render, RULES.md is not kept:\n  '+'\n  '.join(q)+'\nwatch it meanwhile with --draft')
     q=[x for x in R if x!='--draft'] or [D+('/draft.mp4' if '--draft' in R else '/film.mp4')]; W,end=build(d); a,b=(round(float(q[1])*FPS),round(float(q[2])*FPS)) if len(q)>2 else (0,round(end*FPS)); b=min(b,round(end*FPS)); n=max(1,min(4,os.cpu_count() or 2,(b-a)//40)); k=n if (b-a)<1500 else max(n,min(16,(b-a)//300)); cu=[a+(b-a)*i//k for i in range(k+1)] # long films in many short pieces: one heavy scene must not keep three workers waiting
     def one(i): f=f'{W}/part{i}.mp4'; sp.run(['npx','remotion','render',W+'/bundle','film',f,f'--frames={cu[i]}-{cu[i+1]-1}','--concurrency=1','--crf='+('24' if d else '17'),'--muted','--log=error'],cwd=W,check=True); return f
     with X(n) as e: fs=list(e.map(one,range(k)))
-    open(W+'/l.txt','w').write(''.join(f"file '{f}'\n" for f in fs)); sp.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',W+'/l.txt','-ss',str(a/FPS),'-i',W+'/public/mix.wav','-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-15:TP=-1.5','-ar','48000','-c:a','aac','-b:a','192k','-t',str((b-a)/FPS),q[0]],check=True); print(q[0],f'{(b-a)/FPS:.1f} s')
+    open(W+'/l.txt','w').write(''.join(f"file '{f}'\n" for f in fs)); sp.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',W+'/l.txt','-ss',str(a/FPS),'-i',W+'/public/mix.wav','-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-14:TP=-1.5','-ar','48000','-c:a','aac','-b:a','192k','-t',str((b-a)/FPS),q[0]],check=True); print(q[0],f'{(b-a)/FPS:.1f} s')
+def just_sound():
+    E=check(quiet=True)
+    if E: raise SystemExit('fix the plan first:\n'+'\n'.join(E))
+    T,sc,end=resolve(); b=D+'/.work/sound'; os.makedirs(b,exist_ok=True); sound(T,sc,end,b+'/mix.wav'); print(b+'/mix.wav')
+    if len(R)>1: sp.run(['ffmpeg','-v','error','-y','-i',R[0],'-i',b+'/mix.wav','-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-14:TP=-1.5','-ar','48000','-c:a','aac','-b:a','192k',R[1]],check=True); print(R[1])
 def status():
     q=pics(); m=[n for n,p in q.items() if not p['ready']]; print('plan:','passes' if not check(True) else 'has errors'); print(f'pictures: {len(q)-len(m)} of {len(q)}'+(' | missing: '+', '.join(m) if m else '')); print('voice:','placed' if MEAS else 'missing (planned timing)'); print('music:','own file' if glob.glob(D+'/music/*') else 'temporary drone'); 
     if os.path.exists(D+'/NOTES.md'): print(open(D+'/NOTES.md').read())
@@ -463,4 +480,4 @@ def cast():
     for w in W: print('look at',w)
     print('PASS' if not E else f'{len(E)} errors'); sys.exit(1 if E else 0)
 if cmd=='check': sys.exit(1 if check() else 0)
-dict(assets=assets,voice=voice,build=build,still=still,render=render,status=status,motion=motion,cast=cast,times=times,cues=cues)[cmd]()
+dict(assets=assets,voice=voice,build=build,still=still,render=render,status=status,motion=motion,cast=cast,times=times,cues=cues,sound=just_sound)[cmd]()

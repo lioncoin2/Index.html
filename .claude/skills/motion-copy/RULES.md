@@ -105,6 +105,7 @@ Test of the keeper: `agents/stranger.md`, "Your record". It refused one of the t
 | S1 script meets the numbers of its form | `script.py check` |
 | S2 first 5 seconds: danger, contradiction or a strange picture, no greeting | script-critic |
 | T1 the music never stops; every effect belongs to an event | sound-designer |
+| T2 a thing sounds like itself (a coin like a coin, `sfx.py find`), one kind does not fill the film, and every sound can be heard over voice and music | `sfx.py check`, the last render refuses |
 
 ## J Judge and user
 J1 No last render before a blind judge has sorted it (`exam.py mix`, fresh `hand-judge`).

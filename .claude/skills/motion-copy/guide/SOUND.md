@@ -6,6 +6,16 @@
 - Not measurable from a finished mix: which instruments, which effects were used for what. Describe only what is clearly heard; do not copy a melody.
 In the engine: automatic sounds follow entrances, waves and joins; `sound:[{kind,at}]` on a scene adds one; `quiet` takes one away; the user's own music goes in `music/`.
 
+## The right sound for the thing: `tools/sfx.py` (once per machine `tools/setup.sh sound`)
+**The sound is the thing that is seen.** First plan of our 100-years film: a coin, a bicycle and a robot all got `metal`, 11 of 74 sounds were the same whoosh, 26 could not be heard under the voice. Now:
+1. `sfx.py find coin flip`: our store and the 922 sounds of Earshot (doors, animals, tools, vehicles, kitchen, weather, people, machines). An Earshot name is a kind: `{"kind":"coin/flip","at":"l3:coin"}`. It is rendered on this machine, free for any use, three takes in turn.
+2. Nobody has it: `sfx.py find WORDS --web` asks Openverse (10 searches a day, so ask well); `sfx.py add KIND openverse:ID --from= --to=` cuts, levels and writes the source down; only cc0 and public domain go into the store. Or `sfx.py build KIND "an old counter whirring" "typewriter keys, very fast, for 1.8 s" "a ratchet, soft"`: from recorded parts, a listening model must recognise it.
+3. Beds, new: `factory/workshop`, `wind/window`, `forest/morning`, `underwater/deep`, `clock/ticktock` with `d` seconds under a scene: a place is heard, fades by itself. One at a time, never under the whole film.
+4. A join is a whoosh by itself. `"joinSound":"whoosh-deep"` on a scene takes another, `""` none: leave the whoosh to the three or four joins that change the place by a wipe.
+5. `sfx.py fit FILM` makes louder what voice and music cover. `sfx.py check FILM draft.mp4`: hits a minute, inaudible sounds, strong moments of the picture without a sound, sounds without a movement, and Real SFX's scores (sync, coverage, variety). `film.py sound FILM draft.mp4 new.mp4` puts new sound under an old picture in seconds, no render.
+
+Limits: all three measure, none has ears; the user listens. A tone (guitar, music box, chime) may clash with the music: use the noise of the thing (`knock/hollow` for a guitar set down). Names that sound right can be wrong: `sfx.py hear NAME "words"`.
+
 ## Effects library (`library/sfx/`, 78 recorded sounds, 29 kinds)
 `"sound":[{"kind":"rip","at":2.7}]`: the HIT of the sound falls on `at`, whatever comes before it (a riser starts by itself 1.6-2.1 s earlier). Also `n` (this variant; without it they take turns, so the same pop never comes twice running), `o` loudness (1 = as levelled), `d` seconds, repeated or cut to fit (clock, typing, shimmer). A file with the same name in the film's own `sfx/` wins. Automatic pop, whoosh, boom and tick now come from here too.
 
@@ -25,7 +35,7 @@ In the engine: automatic sounds follow entrances, waves and joins; `sound:[{kind
 | time runs / quick countdown | `clock` / `ticktock` |
 | text is typed | `typing` |
 
-Not in the library: music, breath, voices, wind, water, heart, fire, creature sounds. Order them from the user when a scene needs them; do not replace them with a kind that means something else. Levels were set by measuring, nobody has listened to them yet.
+Not in this store but in Earshot: breath, wind, water, heart, fire, animals. Never replace a sound with a kind that means something else. Levels were set by measuring, nobody has listened to them yet.
 
 ## More measurements
 - Second film (R5): again no silence over .3 s in the story. The music lies lower (12 dB under the voice) and the hits are denser (33 a minute, 41% of the cuts against 27% by chance): a quick essay with jokes carries more effects than an explanation.

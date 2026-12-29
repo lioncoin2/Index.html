@@ -14,7 +14,7 @@ description: Make animated explainer films from a topic, and learn from films th
 | sends pictures or voice | `guide/BRAIN.md` step 8 |
 | comes back later | `film.py status FOLDER`, then `NOTES.md` |
 
-First use on a machine: `tools/setup.sh` (then always `~/.cache/motion-copy/venv/bin/python tools/...`). For parts that bend: `tools/setup.sh deep`.
+First use on a machine: `tools/setup.sh` (then always `~/.cache/motion-copy/venv/bin/python tools/...`). For parts that bend: `tools/setup.sh deep`. For sounds: `tools/setup.sh sound`, then only `tools/sfx.py`.
 
 **Limit:** movement, timing, layout, rhythm, story construction, colour worlds and way of drawing are learned and copied closely. Characters, drawings, logos, music and sentences of a reference are not: the film gets its own. Say it once, briefly.
 **Never guess.** Movement is measured on every frame, facts come from opened pages, results are looked at. Tell the user what was measured, what was read by eye, what is weak.

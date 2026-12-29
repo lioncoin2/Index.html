@@ -72,3 +72,5 @@ Cut, levelled and renamed from a free pack of 68 effects that the user gave. The
 | paper flip 2.wav | gynation | https://freesound.org/people/gynation/sounds/82378 |
 | Ripping Paper | aldenroth2 | https://freesound.org/people/aldenroth2/sounds/272028 |
 | Papers Flapping; Intense.wav | RossBell | https://freesound.org/people/RossBell/sounds/389440 |
+
+`earshot.json`: names, lengths and descriptions of the 922 sounds of Earshot (https://github.com/Leonxlnx/earshot, MIT). The sounds are not here: `tools/sfx.py` renders them on the machine; by its licence page they are free for any use without credit.
