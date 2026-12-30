@@ -7,7 +7,7 @@ import {Thing as Thing0} from './objects'; import {Calm} from './things/calm';
 /** "calm":true on a layer: its place is drawn quiet (things/calm.tsx) */
 const Thing=(p:any)=>p.l.calm?<Calm.Provider value={p.l.calm}><Thing0 {...p}/></Calm.Provider>:<Thing0 {...p}/>;
 import {Lit,Grade} from './things/hand'; import {Soft} from './things/soft';
-(globalThis as any).__bodies=(FILM as any).bodies;(globalThis as any).__mute=!!(FILM as any).mute;
+(globalThis as any).__bodies=(FILM as any).bodies;(globalThis as any).__mute=!!(FILM as any).mute;(globalThis as any).__bossface=(FILM as any).bossface;
 const F:any=FILM, TALL=F.h>F.w, W=TALL?720:1280,H=TALL?1280:720,FONT='IBM Plex Sans Arabic', C={extrapolateLeft:'clamp' as const,extrapolateRight:'clamp' as const};
 // way, stop, away: middle curves of all seven films (173 ways from rest to rest, 254 arrivals, 287 departures; tools/movers.py)
 const EZ:any={way:Easing.bezier(.33,0,.5,1),stop:Easing.out(Easing.exp),away:Easing.in(Easing.quad),io:Easing.inOut(Easing.cubic),out:Easing.out(Easing.cubic),in:Easing.in(Easing.cubic),lin:(x:number)=>x,back:Easing.out(Easing.back(1.6)),soft:Easing.inOut(Easing.sin)};

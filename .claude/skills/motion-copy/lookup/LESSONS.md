@@ -229,6 +229,7 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - Look at five moments inside one step, not at one still: a tail or a leg can be right at one moment and wrong at the next. `beasts 3`
 - Inside of a head = one body cut in two halves that run to the edges in .4 s, the words stand between them. Violet woven light above and below, black band in the middle: the viewer knows "this is only thought" without a sound. `board 1`
 - Something loose that hangs behind a head (a hat in a wall portrait) reads as part of the person: take it away or move it. `borrowed-name 7`
+- The user: "most faces are black". Counted by eye on the middle still of 68 scenes: the boss as a black shadow in about 17. Trial `"bossface":"lit"` (orchid) or `"warm"` in film.json, drawn in `andreacast.tsx` (`BossLit`); without it the old shadow. The choice is the user's. Scene code that walks the tree of a figure (`BareBoss`) breaks when a piece is wrapped in a new component: call it as a function. `borrowed-name 17`
 - A hand that holds a flat thing: four fingers come round the far edge, the palm lies behind, only the thumb is in front. `common 3`
 - Smoke belongs in the corners (size .8-1.2). Big smoke in the middle looks like hills and hides the hands: hands go after the front smoke in the list. `dark-visitor 1`
 - A movement is a list of poses in time (`poseAt`): wind up slow, hit within .2 s, follow through, settle. Same list, other build and head = another person. `doers 1`
