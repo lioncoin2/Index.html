@@ -13,31 +13,38 @@
   },
   {
    "id": "l2",
-   "text": "But police have surrounded the building. Because this man is not Andrea."
+   "text": "But police have surrounded the building. Because this man is not Andrea.",
+   "gap": 0.9
   },
   {
    "id": "l5a",
-   "text": "His real name is Matteo Messina Denaro. He's a Mafia boss, sentenced to life in prison for bombs that killed ten people."
+   "text": "His real name is Matteo Messina Denaro. He's a Mafia boss, sentenced to life in prison for bombs that killed ten people.",
+   "gap": 0.45
   },
   {
    "id": "l5b",
-   "text": "But he hasn't served a single day of it. For almost thirty years, he's been on the run from the police."
+   "text": "But he hasn't served a single day of it. For almost thirty years, he's been on the run from the police.",
+   "gap": 1.5
   },
   {
    "id": "l3",
-   "text": "In here, nobody knows that. For almost two years he's been the friendly one. On Mondays he sits with the other patients and chats. He even poses for a photo with somebody from the staff."
+   "text": "In here, nobody knows that. For almost two years he's been the friendly one. On Mondays he sits with the other patients and chats. He even poses for a photo with somebody from the staff.",
+   "gap": 0.9
   },
   {
    "id": "l4",
-   "text": "But one day gave him away. While Andrea was having surgery here, the real Andrea was filmed in another town, out for a walk."
+   "text": "But one day gave him away. While Andrea was having surgery here, the real Andrea was filmed in another town, out for a walk.",
+   "gap": 0.8
   },
   {
    "id": "l6",
-   "text": "This is the story of a man who hid from the law inside another man's name, and wore it like a coat. And of money that learned the very same trick."
+   "text": "This is the story of a man who hid from the law inside another man's name, and wore it like a coat. And of money that learned the very same trick.",
+   "gap": 0.9
   },
   {
    "id": "l7",
-   "text": "Because a name is a strange thing. You can't touch it. But you can lend it, you can steal it, and there are people who will even rent you theirs."
+   "text": "Because a name is a strange thing. You can't touch it. But you can lend it, you can steal it, and there are people who will even rent you theirs.",
+   "gap": 0.5
   },
   {
    "id": "l8",
@@ -75,7 +82,7 @@
     }
    ],
    "why": "chapter 0",
-   "tells": "an_clinic",
+   "tells": "a man in a hat with the name tag ANDREA reaches the door of a clinic; police wait behind everything; the name falls off him",
    "facts": "B48 B49c",
    "soft": {
     "at": [
@@ -88,6 +95,109 @@
     {
      "film": "r5",
      "shot": 42
+    }
+   ],
+   "sound": [
+    {
+     "kind": "forest/morning",
+     "at": 0.1,
+     "o": 0.22,
+     "d": 10
+    },
+    {
+     "kind": "step/gravel",
+     "at": 0.55,
+     "o": 1.2
+    },
+    {
+     "kind": "step/leaves",
+     "at": 1.33,
+     "o": 0.35
+    },
+    {
+     "kind": "step/gravel",
+     "at": 2.11,
+     "o": 0.5
+    },
+    {
+     "kind": "step/leaves",
+     "at": 2.89,
+     "o": 0.35
+    },
+    {
+     "kind": "step/gravel",
+     "at": 4.45,
+     "o": 0.67
+    },
+    {
+     "kind": "step/leaves",
+     "at": 5.23,
+     "o": 0.35
+    },
+    {
+     "kind": "step/gravel",
+     "at": 6.01,
+     "o": 0.5
+    },
+    {
+     "kind": "step/leaves",
+     "at": 6.79,
+     "o": 0.35
+    },
+    {
+     "kind": "step/gravel",
+     "at": 7.57,
+     "o": 0.5
+    },
+    {
+     "kind": "cloth/rustle",
+     "at": 7.2,
+     "o": 0.89
+    },
+    {
+     "kind": "close/door",
+     "at": 9.7,
+     "o": 2.5
+    },
+    {
+     "kind": "step/leaves",
+     "at": 11.71,
+     "o": 1.01
+    },
+    {
+     "kind": "cloth/rustle",
+     "at": 12.33,
+     "o": 0.8
+    },
+    {
+     "kind": "switch/light",
+     "at": 12.95,
+     "o": 0.8
+    },
+    {
+     "kind": "step/leaves",
+     "at": 13.57,
+     "o": 0.8
+    },
+    {
+     "kind": "sub",
+     "at": 11.8,
+     "o": 0.6
+    },
+    {
+     "kind": "swoosh/out",
+     "at": 15.44,
+     "o": 0.7
+    },
+    {
+     "kind": "knock/desk",
+     "at": 15.92,
+     "o": 1.2
+    },
+    {
+     "kind": "boom",
+     "at": 15.92,
+     "o": 0.7
     }
    ]
   },
@@ -145,7 +255,153 @@
      "film": "r1",
      "shot": 1
     }
-   ]
+   ],
+   "sound": [
+    {
+     "kind": "sub",
+     "at": 0.9,
+     "o": 1.37
+    },
+    {
+     "kind": "title/bag",
+     "at": 1.4,
+     "o": 0.7
+    },
+    {
+     "kind": "title/bag",
+     "at": 1.62,
+     "o": 0.6
+    },
+    {
+     "kind": "slide",
+     "at": 1.6,
+     "o": 0.8
+    },
+    {
+     "kind": "switch/light",
+     "at": 4.6,
+     "o": 0.9
+    },
+    {
+     "kind": "switch/light",
+     "at": 4.82,
+     "o": 0.9
+    },
+    {
+     "kind": "switch/light",
+     "at": 5.04,
+     "o": 0.9
+    },
+    {
+     "kind": "switch/light",
+     "at": 5.26,
+     "o": 0.9
+    },
+    {
+     "kind": "slide",
+     "at": 5.95,
+     "o": 0.7
+    },
+    {
+     "kind": "title/bag",
+     "at": 6.62,
+     "o": 2.5
+    },
+    {
+     "kind": "explosion/distant",
+     "at": 7.14,
+     "o": 2.5
+    },
+    {
+     "kind": "explosion/distant",
+     "at": 7.47,
+     "o": 1.98
+    },
+    {
+     "kind": "explosion/distant",
+     "at": 7.79,
+     "o": 1.1
+    },
+    {
+     "kind": "match/strike",
+     "at": 8.05,
+     "o": 0.45
+    },
+    {
+     "kind": "wind/window",
+     "at": 9.45,
+     "o": 0.5,
+     "d": 3
+    },
+    {
+     "kind": "switch/industrial",
+     "at": 9.5,
+     "o": 1.77
+    },
+    {
+     "kind": "cloth/rustle",
+     "at": 11.05,
+     "o": 0.8
+    },
+    {
+     "kind": "step/stone",
+     "at": 12.95,
+     "o": 0.77
+    },
+    {
+     "kind": "step/stone",
+     "at": 13.3,
+     "o": 1.33
+    },
+    {
+     "kind": "step/stone",
+     "at": 13.65,
+     "o": 2.5
+    },
+    {
+     "kind": "step/stone",
+     "at": 14.0,
+     "o": 0.77
+    },
+    {
+     "kind": "step/stone",
+     "at": 14.9,
+     "o": 2.5
+    },
+    {
+     "kind": "step/stone",
+     "at": 15.25,
+     "o": 0.77
+    },
+    {
+     "kind": "step/stone",
+     "at": 15.6,
+     "o": 0.77
+    },
+    {
+     "kind": "step/stone",
+     "at": 15.95,
+     "o": 0.77
+    },
+    {
+     "kind": "siren/pass",
+     "at": 13.4,
+     "o": 0.45,
+     "d": 3.6
+    },
+    {
+     "kind": "ticktock",
+     "at": 13,
+     "o": 0.5,
+     "d": 3.2
+    },
+    {
+     "kind": "swoosh/out",
+     "at": 16.35,
+     "o": 0.9
+    }
+   ],
+   "joinSound": "whoosh"
   },
   {
    "world": "storm-violet",
@@ -193,7 +449,71 @@
    "join": {
     "type": "wipe",
     "d": 0.7
-   }
+   },
+   "sound": [
+    {
+     "kind": "step/floorboard",
+     "at": 0.4,
+     "o": 2.5
+    },
+    {
+     "kind": "plate/set",
+     "at": 1.8,
+     "o": 0.83
+    },
+    {
+     "kind": "paper/crumple",
+     "at": 4.3,
+     "o": 1.06
+    },
+    {
+     "kind": "flip",
+     "at": 7.05,
+     "o": 1
+    },
+    {
+     "kind": "flip",
+     "at": 7.7,
+     "o": 1.23
+    },
+    {
+     "kind": "like/pop",
+     "at": 8.0,
+     "o": 2.5
+    },
+    {
+     "kind": "like/pop",
+     "at": 9.3,
+     "o": 1.2
+    },
+    {
+     "kind": "laugh/crowd",
+     "at": 9.7,
+     "o": 0.44,
+     "d": 1.4
+    },
+    {
+     "kind": "slide",
+     "at": 10.95,
+     "o": 1.83
+    },
+    {
+     "kind": "camera/shutter",
+     "at": 12.26,
+     "o": 1.6
+    },
+    {
+     "kind": "like/pop",
+     "at": 12.5,
+     "o": 1.88
+    },
+    {
+     "kind": "like/pop",
+     "at": 12.8,
+     "o": 0.6
+    }
+   ],
+   "joinSound": "whoosh"
   },
   {
    "world": "storm-violet",
@@ -222,7 +542,7 @@
     }
    ],
    "why": "chapter 0",
-   "tells": "an_two",
+   "tells": "an officer finds the same name twice on one day: one Andrea lies in surgery, the other walks his dog on camera",
    "facts": "B45",
    "soft": {
     "at": [
@@ -243,7 +563,89 @@
    ],
    "join": {
     "type": "cut"
-   }
+   },
+   "sound": [
+    {
+     "kind": "flip",
+     "at": 0.3,
+     "o": 1
+    },
+    {
+     "kind": "slide",
+     "at": 0.7,
+     "o": 0.6
+    },
+    {
+     "kind": "like/pop",
+     "at": 1.55,
+     "o": 1
+    },
+    {
+     "kind": "like/pop",
+     "at": 2.3,
+     "o": 1.1
+    },
+    {
+     "kind": "switch/heater",
+     "at": 3.6,
+     "o": 1.24
+    },
+    {
+     "kind": "whoosh-deep",
+     "at": 5.05,
+     "o": 0.8
+    },
+    {
+     "kind": "like/pop",
+     "at": 5.8,
+     "o": 2.5
+    },
+    {
+     "kind": "dog/small",
+     "at": 6.5,
+     "o": 0.6
+    },
+    {
+     "kind": "shutter",
+     "at": 7.1,
+     "o": 0.9
+    },
+    {
+     "kind": "tick",
+     "at": 8.0,
+     "o": 0.8
+    },
+    {
+     "kind": "tick",
+     "at": 8.06,
+     "o": 0.8
+    },
+    {
+     "kind": "tick",
+     "at": 8.12,
+     "o": 0.8
+    },
+    {
+     "kind": "tick",
+     "at": 8.18,
+     "o": 0.8
+    },
+    {
+     "kind": "tick",
+     "at": 8.24,
+     "o": 0.8
+    },
+    {
+     "kind": "tick",
+     "at": 8.3,
+     "o": 0.92
+    },
+    {
+     "kind": "right",
+     "at": 8.3,
+     "o": 0.57
+    }
+   ]
   },
   {
    "world": "storm-violet",
@@ -293,7 +695,61 @@
    "join": {
     "type": "iris",
     "d": 0.8
-   }
+   },
+   "sound": [
+    {
+     "kind": "swing/creak",
+     "at": 2.4,
+     "o": 0.42,
+     "d": 2
+    },
+    {
+     "kind": "cloth/rustle",
+     "at": 5.05,
+     "o": 1
+    },
+    {
+     "kind": "whoosh/cloth",
+     "at": 5.75,
+     "o": 1.56
+    },
+    {
+     "kind": "cloth/flag",
+     "at": 6.3,
+     "o": 0.8
+    },
+    {
+     "kind": "pop",
+     "at": 7.0,
+     "o": 0.6
+    },
+    {
+     "kind": "coins/handful",
+     "at": 7.75,
+     "o": 0.8
+    },
+    {
+     "kind": "coin/bright",
+     "at": 8.35,
+     "o": 0.6
+    },
+    {
+     "kind": "coin/drop",
+     "at": 8.6,
+     "o": 0.5
+    },
+    {
+     "kind": "cloth/rustle",
+     "at": 9.4,
+     "o": 0.8
+    },
+    {
+     "kind": "like/pop",
+     "at": 10.1,
+     "o": 0.8
+    }
+   ],
+   "joinSound": "whoosh-deep"
   },
   {
    "world": "storm-violet",
@@ -346,13 +802,93 @@
    "join": {
     "type": "fade",
     "d": 0.8
-   }
+   },
+   "sound": [
+    {
+     "kind": "shimmer",
+     "at": 0.3,
+     "o": 0.67,
+     "d": 2
+    },
+    {
+     "kind": "swoosh/out",
+     "at": 3.3,
+     "o": 0.79
+    },
+    {
+     "kind": "whoosh/cloth",
+     "at": 5.35,
+     "o": 2.22
+    },
+    {
+     "kind": "wings/flap",
+     "at": 6.35,
+     "o": 1.27
+    },
+    {
+     "kind": "wings/flap",
+     "at": 8.05,
+     "o": 0.5
+    },
+    {
+     "kind": "knock/desk",
+     "at": 8.75,
+     "o": 1
+    },
+    {
+     "kind": "coins/handful",
+     "at": 9.2,
+     "o": 0.8
+    },
+    {
+     "kind": "slide",
+     "at": 9.75,
+     "o": 0.8
+    },
+    {
+     "kind": "whoosh/cloth",
+     "at": 11.0,
+     "o": 1
+    },
+    {
+     "kind": "like/pop",
+     "at": 11.6,
+     "o": 0.96
+    },
+    {
+     "kind": "like/pop",
+     "at": 11.76,
+     "o": 1.17
+    },
+    {
+     "kind": "like/pop",
+     "at": 11.92,
+     "o": 0.9
+    },
+    {
+     "kind": "like/pop",
+     "at": 12.08,
+     "o": 0.9
+    },
+    {
+     "kind": "like/pop",
+     "at": 12.24,
+     "o": 0.9
+    },
+    {
+     "kind": "like/pop",
+     "at": 12.4,
+     "o": 0.9
+    }
+   ],
+   "joinSound": ""
   }
  ],
  "duck": {
-  "hold": 1.4,
-  "low": 0.26
+  "hold": 0.45,
+  "low": 0.62
  },
  "exam": true,
- "bossface": "lit"
+ "bossface": "lit",
+ "tail": 3.0
 }

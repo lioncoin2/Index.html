@@ -54,8 +54,8 @@ export const ClinicFront=({id,b=0,warm=1}:any)=>{const D='M-232,-8V-548H232V-8C1
  <path d="M-150,30C-150,6 150,6 150,30V46C80,62 -80,62 -150,46Z" fill={LI[1]}/><path d="M-150,30C-150,6 150,6 150,30C80,46 -80,46 -150,30Z" fill={LI[0]}/></g>};
 const frond=(a:number,L:number,dr:number,w:number)=>{const x=C(a)*L,y=S(a)*L,m=[x*.5,y*.5-L*.16],e=[x,y+dr],n=[-(e[1])/L,e[0]/L];return `M0,0Q${f1(m[0]-n[0]*w*.5)},${f1(m[1]-Math.abs(n[1])*w)} ${f1(e[0])},${f1(e[1])}Q${f1(m[0]+n[0]*w*.3)},${f1(m[1]+Math.abs(n[1])*w*.7+dr*.16)} 0,0Z`};
 /** palm with fat fronds; peep = the tall officer behind the trunk */
-export const PalmTree=({id,b=0,h=720,peep=0,look=[.6,.1],t=0}:any)=>{const D=`M-46,6C-30,-200 -34,${-h*.6} 6,${-h}H52C30,${-h*.6} 34,-200 50,6Z`,Fr:V[]=[[-2.95,250,110,46],[-.2,250,120,46],[-2.6,250,40,44],[-.55,250,46,44],[-2.15,220,0,42],[-1,220,0,42],[-1.57,190,0,38],[2.75,170,120,40],[.4,170,126,40]],an=(i:number)=>Fr[i][0]+.035*S(b*1.6+i*1.3);return <g>
- {peep>.02&&<g transform={`translate(${f1(lp(6,96,peep))},-388) rotate(${f1(10*peep)}) scale(1.05)`}><path d="M-60,40C-60,80 -90,120 -90,300H20C20,180 20,90 24,60Z" fill={CAST.teal[2]}/><OfficerHead id={id+'o'} t={t} who={0} look={look}/></g>}
+export const PalmTree=({id,b=0,h=720,peep=0,look=[.6,.1],t=0,coat}:any)=>{const D=`M-46,6C-30,-200 -34,${-h*.6} 6,${-h}H52C30,${-h*.6} 34,-200 50,6Z`,Fr:V[]=[[-2.95,250,110,46],[-.2,250,120,46],[-2.6,250,40,44],[-.55,250,46,44],[-2.15,220,0,42],[-1,220,0,42],[-1.57,190,0,38],[2.75,170,120,40],[.4,170,126,40]],an=(i:number)=>Fr[i][0]+.035*S(b*1.6+i*1.3);return <g>
+ {peep>.02&&<g transform={`translate(${f1(lp(6,96,peep))},-388) rotate(${f1(10*peep)}) scale(1.05)`}><path d="M-60,40C-60,80 -90,120 -90,300H20C20,180 20,90 24,60Z" fill={coat||CAST.teal[2]}/><OfficerHead id={id+'o'} t={t} who={0} look={look}/></g>}
  <On id={id+'t'} d={D} c="#d860c0"><path d={`M20,${-h-10}C10,${-h*.6} 8,-200 14,10H90V${-h-10}Z`} fill="#8c38c0"/>{N(9).map(i=><path key={i} d={`M-60,${f1(-40-i*h/9.4)}Q0,${f1(-14-i*h/9.4)} 70,${f1(-44-i*h/9.4)}`} {...RD} stroke={i%2?'#a844c0':'#b04cc4'} strokeWidth={9}/>)}</On>
  {peep>.3&&<path d={N(3).map(i=>tubeOf([[lp(46,14+i*2,cl(peep*1.6-.5)),-318+i*17,9],[50,-318+i*17,9]])).join('')} fill="#f2f2ff"/>}
  <path d={lobes([[-54,-66,40],[-10,-84,44],[44,-70,40],[82,-34,32],[-90,-30,34]])+tubeOf([[-90,-18,26],[80,-18,26]])} fill={GR[2]}/><path d={lobes([[-64,-78,18],[-6,-104,20],[52,-84,17],[86,-42,13]])} fill={GR[1]}/><path d={lobes([[-36,-60,10],[24,-66,11],[64,-26,9],[-84,-22,9]])} fill="#ff5ca0"/>
@@ -163,7 +163,7 @@ const clinic=({l,t,id}:any)=>{if(l?.calm)return calmClinic({l,t,id});const [,c1=
  home=[x+tx*k,y+ty*k],lx=lp(home[0],lp(home[0],640,.4),on),ly=lp(home[1],440-tagMid(440),on),
  v=t-c3,tug=v>-.16&&v<0?S((v+.16)/.16*PI/2):0,fl=cl(v/.44),TX=A1[0]+206,TZ=A1[1]-.08,G1=spot(c,TX,TZ),ew=270*G1[2],ey=G1[1]-ew*.33,fy0=home[1]+tagMid(TW*k),hop=v>.44?26*Math.exp(-(v-.44)*7)*Math.abs(S((v-.44)*15)):0,
  lo=(i:number,q:V)=>t>P[i]&&!st?q:[.6,-.05],pe=shot===4?{palm:pk(0),tub:pk(1),bench:pk(2),tree:pk(3),van:pk(4),sheet:pk(5)}:{bench:sn},tl=cl((x-600)/500,-1,1),
- add:any[]=[{Z:Z+.001,el:<path d={castShade(c,X+6,Z,96,.24)} fill="#8c2cb4" opacity={.6}/>},{Z,X,w:320,el:<Boss id={id+'B'} t={tb} walk={walk} go={gg} look={lk} lid={lid} arms={['down','reach',rc]}/>}];
+ add:any[]=[{Z:Z+.001,el:<path d={castShade(c,X+6,Z,96,.24)} fill="#8c2cb4" opacity={.6}/>},{Z,X,w:320,el:<Boss id={id+'B'} t={tb} walk={walk} go={gg} look={lk} lid={lid} cold={l?.calm?1:0} arms={['down','reach',rc]}/>}];
  /* caps along the roofs: they are many */if(shot===4)[[-90,2.69,-928,2],[-470,2.09,-792,0],[760,2.89,-892,1],[1310,2.09,-932,0]].forEach(([RX,RZ,ry,w],i)=>add.push({Z:RZ,X:RX,w:300,el:<g transform={`translate(0,${ry})`}><Officer id={id+'r'+i} t={t} who={w} f={RX>200?-1:1} s={1.25} peek={cl(step(t-c2-.75-i*.22,15,.8))} look={[.5,.7]}/></g>}));
  /* in the glass of the door he sees who stands behind him */if(shot===3&&t>gl)add.push({Z:1.699,X:320,w:260,el:<g><clipPath id={id+'gls'}><path d="M-98,12V-322A98,98 0 0 1 98,-322V12Z"/></clipPath><g clipPath={`url(#${id}gls)`} opacity={.8}><g transform={`translate(18,${f1(lp(150,-196,step(t-gl,9,.8)))}) scale(1.3)`}><path d="M-70,60C-60,40 60,40 74,60V360H-70Z" fill="#14b4b8"/><OfficerHead id={id+'gh'} t={t} who={0} look={[-.6,.1]}/></g></g><path d="M-98,-318H98M0,-420V12" {...RD} stroke={CO[1]} strokeWidth={13}/><path d="M-24,-196V-142M24,-196V-142" {...RD} stroke={VI[1]} strokeWidth={13}/></g>});
  return <Full><BorrowStreet id={id} c={c} b={b} t={t} ear={1} cat={t>c2?S(t*1.7):-1} peep={pe} look={{palm:lo(0,[.8,.1]),tub:lo(1,[.7,-.2]),bench:shot===1?[1,-.1]:lo(2,[.8,-.1]),tree:shot===4?lo(3,[.8,.2]):[-.9+.3*tl,.2],van:lo(4,[.8,.1]),sheet:[.7,.7]}} add={add}/>
@@ -184,7 +184,7 @@ const Mass=({x,y=540,w,h,c,d}:any)=><g transform={`translate(${x},${y})`}><path 
 const DOOR='M-112,0V-270A112,112 0 0 1 112,-270V0Z';
 const CalmHouse=({id,glass}:any)=><g transform={`translate(${DX},610)`}>
  <path d="M-236,-452C-236,-610 -128,-664 0,-664C128,-664 236,-610 236,-452Z" fill="#ff6c6c"/><path d="M80,-650C176,-622 236,-556 236,-452H128C160,-540 142,-612 80,-650Z" fill="#ee5070"/>
- <path d="M-224,-460H224V20H-224Z" fill="#2ccbbd"/><path d="M110,-460H224V20H110Z" fill="#14a8ac"/><path d="M-250,-470Q0,-440 250,-470V-440Q0,-408 -250,-440Z" fill="#fff0e0"/>
+ <path d="M-224,-460H224V20H-224Z" fill="#1cb0a8"/><path d="M110,-460H224V20H110Z" fill="#0c8494"/><path d="M-250,-470Q0,-440 250,-470V-440Q0,-408 -250,-440Z" fill="#fff0e0"/>
  <circle cy={-532} r={56} fill="#fff6ea"/><path d="M-12,-570H12V-544H38V-520H12V-494H-12V-520H-38V-544H-12Z" fill="#ff5c6c"/>
  <path d="M-134,0V-270A134,134 0 0 1 134,-270V0Z" fill="#fff0e0"/><clipPath id={id+'dr'}><path d={DOOR}/></clipPath><path d={DOOR} fill="#ffe27a"/><g clipPath={`url(#${id}dr)`}><path d="M-112,-60H112V0H-112Z" fill="#ffc050"/>{glass}<path d="M-92,-280L-42,-340V-150L-92,-80ZM30,-250L64,-290V-120L30,-70Z" fill="#fffbe0" opacity={.45}/></g>
  <path d="M0,-382V0" stroke="#fff0e0" strokeWidth={12}/><path d="M-24,-168V-112M24,-168V-112" {...RD} stroke="#14a8ac" strokeWidth={14}/><path d="M-170,0H170Q196,0 196,24H-196Q-196,0 -170,0Z" fill="#fff0e0"/></g>;
@@ -194,9 +194,9 @@ const roofHands=(p:number,x:number,y:number,deg:number)=>[-1,1].map(m=>{const v=
 const calmClinic=({l,t,id}:any)=>{const [,c1=4.86,c2=9.82,c3=12.55]=l?.cues||[],cB=c1,cC=c2-.4,
  /* he walks in from the left and stops at the door */
  arr=cB+1.5,st=STRIDE.boss*BS,V=.64,u=(q:number)=>{const a=.6;return q<=0?0:q<arr-a?q:q<arr?arr-a+a/2-(arr-q)**2/(2*a):arr-a/2},n=u(t)*V,tot=u(arr)*V,X=BX1-(tot-n)*st,walk=.3+n,gg=cl((arr-t)/.6),
- rc=ez(cl((t-arr-.1)/.55)),P=N(6).map(i=>c2-.12+i*.42),pk=(i:number)=>cl(step(t-P[i],13,.8)),np=P.filter(p=>t>p+.14).length,
+ rc=ez(cl((t-arr-.1)/.55)),P=N(4).map(i=>c2-.12+i*.62),pk=(i:number)=>cl(step(t-P[i],13,.8)),np=P.filter(p=>t>p+.14).length,
  gl=cB+2.6,st3=t>=c3-.02,tb=st3?c3-.02:t,
- seen=[[-1,.2],[1,.4],[-1,-.4],[1,-.5],[1,-.2],[-1,-.1]],eyes=[[.3,.9],[-1,0],[1,0],[.6,.9],[-1,-.3],[1,-.5]],
+ seen=[[-1,.2],[1,.4],[-1,-.1],[1,-.2]],eyes=[[.3,.9],[-1,0],[1,0],[.6,.9],[-1,-.3],[1,-.5]],
  lk=st3?eyes[Math.floor(cl(t-c3,0,99)/.3)%6]:np?seen[np-1]:t>gl+.45?[1,.2]:t>arr?[.9,.1]:t>2.4&&t<3.5?[.4,-.3]:[.7,0],lid=st3?0:np?.05:t>gl+.45?0:.25,
  k1=ez(cl(t/(cB*.9))),k2=ez(cl((t-cB)/2.6)),k3=ez(cl((t-cC)/2.4)),
  cam=t<cB?[lp(448,548,k1),378,1.1]:t<cC?[lp(770,786,k2),lp(424,418,k2),lp(1.3,1.37,k2)]:[640,360,lp(1.06,1,k3)],
@@ -204,21 +204,19 @@ const calmClinic=({l,t,id}:any)=>{const [,c1=4.86,c2=9.82,c3=12.55]=l?.cues||[],
  pop=1+.34*(step(t-cB-.25,13,.62)-step(t-cB-1.9,11,.85)),TW=128*BS,
  hx=X+(18+bob[0]-b0[0])*BS,hy=GY+(-404+bob[1]-b0[1])*BS,sw=(2.4*S(walk*2*PI-.8)*gg+2*S(t*1.6)*(1-gg))*(1-cl((t-c3+.2)*20)),
  v=t-c3,tug=v>-.16&&v<0?S((v+.16)/.16*PI/2):0,fl=cl(v/.44),TX=BX1+138,TY=GY+40,ew=216,ey=TY-ew*.33,fy0=hy+tagMid(TW),hop=v>.44?22*Math.exp(-(v-.44)*7)*Math.abs(S((v-.44)*15)):0,
- sh=(x:number,y:number,a:number,b:number)=><path d={el(x,y,a,b)} fill="#d8506c" opacity={.45}/>,
+ sh=(x:number,y:number,a:number,b:number)=><path d={el(x,y,a,b)} fill="#6c1450" opacity={.45}/>,
  of=(i:number,q:V)=>st3?[.8,.1]:t>P[i]?q:[.6,0];
  return <Full><g transform={`translate(640,360) scale(${cam[2].toFixed(4)}) translate(${f1(-cam[0])},${f1(-cam[1])})`}>
-  <linearGradient id={id+'sk'} gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="540"><stop offset="0" stopColor="#d8346c"/><stop offset=".5" stopColor="#f8645c"/><stop offset="1" stopColor="#ffa468"/></linearGradient><rect x={-320} y={-220} width={1920} height={1140} fill={`url(#${id}sk)`}/><Disc x={352} y={170} r={104} c="#fff08c" h="#fff6c8" o={.34}/>
-  {/* roofs: an officer behind each ridge */}
-  {roofHead(id+'r0',t,0,pk(2),1.3,120,193,of(2,[.8,.6]))}
-  {roofHead(id+'r1',t,2,pk(3),1.2,510,298,of(3,[.7,.6]))}
-  <Mass x={120} w={300} h={255} c="#ff8c84" d="#f4707c"/><Mass x={1270} w={300} h={300} c="#ff8c84" d="#f4707c"/><Mass x={510} w={230} h={150} c="#ff9e8c" d="#fc8480"/>{roofHands(pk(2),120,193,24.5)}{roofHands(pk(3),510,298,31.5)}
-  <path d="M-320,524C200,500 900,510 1600,528V900H-320Z" fill="#ff9478"/><path d="M-320,612C260,590 940,640 1600,606V900H-320Z" fill="#fc8470"/><path d={`M${DX-150},612H${DX+150}L${DX-60},900H${DX-720}Z`} fill="#ffb490"/>
-  {sh(214,568,190,16)}<g transform="translate(214,566) scale(.68)"><VanAid id={id+'v'} t={t} peep={pk(4)} look={of(4,[.9,.1])}/></g>
-  {sh(DX+10,626,280,18)}<CalmHouse id={id} glass={t>gl?<g transform={`translate(56,${f1(lp(110,-226,step(t-gl,8,.82)))}) scale(1.08)`}><path d="M-70,56C-60,36 60,36 74,56V360H-70Z" fill="#14b4b8"/><OfficerHead id={id+'gh'} t={t} who={0} look={[-.8,.15]}/></g>:null}/>
-  {sh(1196,652,90,14)}<g transform="translate(1188,650) scale(-.82,.82)"><PalmTree id={id+'p'} t={t} b={t*.55} peep={pk(5)} look={of(5,[.8,.2])}/></g>
+  <linearGradient id={id+'sk'} gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="540"><stop offset="0" stopColor="#a01c5c"/><stop offset=".5" stopColor="#dc4458"/><stop offset="1" stopColor="#fc8450"/></linearGradient><rect x={-320} y={-220} width={1920} height={1140} fill={`url(#${id}sk)`}/><Disc x={352} y={170} r={104} c="#fff08c" h="#fff6c8" o={.34}/>
+  {/* the roofs stay empty: five officers are enough (calm) */}
+  <Mass x={120} w={300} h={255} c="#dc5c70" d="#c04468"/><Mass x={1270} w={300} h={300} c="#dc5c70" d="#c04468"/><Mass x={510} w={230} h={150} c="#e46c70" d="#cc5068"/>
+  <path d="M-320,524C200,500 900,510 1600,528V900H-320Z" fill="#cc4c68"/><path d="M-320,612C260,590 940,640 1600,606V900H-320Z" fill="#b03860"/><path d={`M${DX-150},612H${DX+150}L${DX-60},900H${DX-720}Z`} fill="#e0706c"/>
+  {sh(214,568,190,16)}<g transform="translate(214,566) scale(.68)"><VanAid id={id+'v'} t={t} peep={pk(2)} look={of(2,[.9,.1])}/></g>
+  {sh(DX+10,626,280,18)}<CalmHouse id={id} glass={t>gl?<g transform={`translate(56,${f1(lp(110,-226,step(t-gl,8,.82)))}) scale(1.08)`}><path d="M-70,56C-60,36 60,36 74,56V360H-70Z" fill="#4468f0"/><OfficerHead id={id+'gh'} t={t} who={0} look={[-.8,.15]}/></g>:null}/>
+  {sh(1196,652,90,14)}<g transform="translate(1188,650) scale(-.82,.82)"><PalmTree id={id+'p'} t={t} b={t*.55} peep={pk(3)} look={of(3,[.8,.2])} coat="#4468f0"/></g>
   {sh(420,626,160,13)}<g transform="translate(420,624) scale(.82)"><ParkBench id={id+'n'} t={t} peep={pk(0)} look={of(0,[.9,-.1])}/></g>
-  {sh(X+8,GY+2,116,17)}<Boss id={id+'B'} t={tb} x={X} y={GY} s={BS} walk={walk} go={gg} look={lk} lid={lid} arms={['down','reach',rc]}/>
-  {v<0?<NameTag x={f1(hx)} y={f1(hy-tug*8)} w={TW*pop} loop={1} swing={sw+tug*9}/>:<>{v>.12&&<path d={el(TX+6,TY+2,116*fl,13*fl)} fill="#b83c68" opacity={.5}/>}<path d={`M${f1(hx-6)},${f1(hy)}q-16,${f1(20+6*S(v*20)*Math.exp(-v*4))} -6,44M${f1(hx+6)},${f1(hy)}q20,16 13,${f1(36+8*S(v*17)*Math.exp(-v*4))}`} {...RD} stroke="#a43ce4" strokeWidth={4}/>{v<.24&&<path d={N(6).map(i=>{const a=i/5*3.7-.28,r=34+v*190,q=r+26*(1-v/.24);return `M${f1(hx+C(a)*r)},${f1(hy+20+S(a)*r)}L${f1(hx+C(a)*q)},${f1(hy+20+S(a)*q)}`}).join('')} {...RD} stroke="#fff6a0" strokeWidth={9}/>}
+  {sh(X+8,GY+2,116,17)}<Boss id={id+'B'} t={tb} x={X} y={GY} s={BS} walk={walk} go={gg} look={lk} lid={lid} cold={l?.calm?1:0} arms={['down','reach',rc]}/>
+  {v<0?<NameTag x={f1(hx)} y={f1(hy-tug*8)} w={TW*pop} loop={1} swing={sw+tug*9}/>:<>{v>.12&&<path d={el(TX+6,TY+2,116*fl,13*fl)} fill="#6c1450" opacity={.5}/>}<path d={`M${f1(hx-6)},${f1(hy)}q-16,${f1(20+6*S(v*20)*Math.exp(-v*4))} -6,44M${f1(hx+6)},${f1(hy)}q20,16 13,${f1(36+8*S(v*17)*Math.exp(-v*4))}`} {...RD} stroke="#a43ce4" strokeWidth={4}/>{v<.24&&<path d={N(6).map(i=>{const a=i/5*3.7-.28,r=34+v*190,q=r+26*(1-v/.24);return `M${f1(hx+C(a)*r)},${f1(hy+20+S(a)*r)}L${f1(hx+C(a)*q)},${f1(hy+20+S(a)*q)}`}).join('')} {...RD} stroke="#fff6a0" strokeWidth={9}/>}
    <TagTurn x={lp(hx,TX,fl)} y={lp(fy0,ey,fl*fl)-90*S(fl*PI)*(1-fl*.4)-hop} w={lp(TW,ew,ez(fl))} turn={3*ez(cl(v/.42))} rot={lp(0,7,fl)+(v>.44?5*Math.exp(-(v-.44)*6)*S((v-.44)*18):-26*S(fl*PI))} tail={v+.2}/></>}
   {/* the bush, and who sits in it */}{sh(1096,708,160,15)}<g transform="translate(1096,556)"><Officer id={id+'bo'} t={t} who={1} peek={pk(1)} f={-1} s={1.2} look={of(1,[.8,-.1])}/></g><g transform="translate(1096,690) scale(1.16)"><path d={lobes([[-100,-52,50],[-40,-78,54],[34,-72,54],[100,-46,52]])+tubeOf([[-104,-28,40],[104,-28,40]])} fill="#14988c"/><path d={lobes([[-50,-96,24],[30,-90,22],[104,-58,18],[-108,-66,18]])} fill="#30c48c"/></g>
  </g></Full>};

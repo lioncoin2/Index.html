@@ -9,7 +9,7 @@ import React from 'react';
 import {Full,beat,blinkK} from './kit';
 import {INK} from './bright';
 import {tubeOf} from './bodies';
-import {CAST,Boss,BossHead,BossHat,Andrea,AndreaHead,Pico,Lead,picoCollar,NameTag,placeOf,STRIDE} from './andreacast';
+import {CAST,Boss,BossHead,BossHat,OfficerHead,Andrea,AndreaHead,Pico,Lead,picoCollar,NameTag,placeOf,STRIDE} from './andreacast';
 import {Disc,Field,Rise} from './calm';
 import {SurveyRoom,Rule,Tache} from './andrea24';
 type V=number[];
@@ -265,10 +265,26 @@ const two=({l,t,id}:any)=>{if(l?.calm)return calmTwo({l,t,id});const [,c1=4.776,
  {link>0&&<g>{N(17).map(i=>{const k=i/16,p=bz(k);return k<=link?<circle key={i} cx={f1(p[0])} cy={f1(p[1])} r={10} fill="#fff" stroke="#5a24c4" strokeWidth={4}/>:null})}{qm>.05&&<g transform={`translate(${f1(bz(.5)[0])},${f1(bz(.5)[1])}) scale(${qm.toFixed(3)}) rotate(${f1(4*S(t*2.4))})`}><circle cx={5} cy={7} r={52} fill="#3414a4"/><circle r={52} fill="#fff"/><circle r={43} fill="#ff5cac"/><path d="M-17,-10C-18,-34 20,-34 18,-10C16,4 0,2 0,16" {...RD} stroke="#fff" strokeWidth={12}/><circle cy={32} r={7.5} fill="#fff"/></g>}</g>}
  {t>c2+.3&&(()=>{const k=ov(t,c2+.35,.32,1.8);return <g transform={`translate(${f1(lp(e[0][0],e[1][0],(tagy+40)/800))},${tagy}) scale(${cl(k,0,1.3).toFixed(3)})`}><rect x={-112} y={-30} width={232} height={68} rx={34} fill="#3414a4"/><rect x={-116} y={-36} width={232} height={68} rx={34} fill="#ffe45c"/>{(globalThis as any).__mute?null:<text y={13} fontSize={40} fontWeight={700} textAnchor="middle" fontFamily="'IBM Plex Sans Arabic'" fill="#3c1280">same day</text>}</g>})()}</Full>};
 /* an_two, calm: shot 1 three days and the glass, the fourth opens (one name, twice); shot 2 the split, large and long */
-const calmDay=({x,n,c,open=0,children}:any)=><g transform={`translate(${x},390)`}><rect x={-156} y={-194} width={336} height={420} rx={40} fill="#0c7880" opacity={.55}/><rect x={-170} y={-210} width={340} height={420} rx={40} fill={c}/>
- {open>0?<><rect x={-148} y={-118} width={296} height={306} rx={26} fill="#5a34d8"/><path d="M-148,-92Q-148,-118 -122,-118H30L-148,150Z" fill="#7048ec"/>{children}</>:null}
- {open<1.35?<g transform={open>0?`translate(-170,0) skewY(${f1(-14*S(cl(open)*1.57))}) scale(${lp(1,.09,cl(open)).toFixed(3)},1) translate(170,0)`:undefined}>{open>0?<rect x={-148} y={-118} width={296} height={306} rx={26} fill={c}/>:null}{(globalThis as any).__mute||open>.9?null:<text y={118} fontSize={210} fontWeight={700} textAnchor="middle" fontFamily="'IBM Plex Sans Arabic'" fill="#0c6c84">{n}</text>}</g>:null}
- <path d="M-170,-120V-170Q-170,-210 -130,-210H130Q170,-210 170,-170V-120Z" fill="#ff6458"/><path d="M-90,-232V-178M90,-232V-178" {...RD} stroke="#5a24b4" strokeWidth={18}/></g>;
+/** shot A: an officer of our cast holds a plain glass to ONE day and finds two name tags there; k = when the glass arrives, t1,t2 = the tags, sur 0..1 = surprised */
+/** OfficerHead without cap, eyes, brows (and mouth), to give him raised ones */
+const bareHead=(e:any,noMouth:boolean):any=>{if(Array.isArray(e))return e.map(q=>bareHead(q,noMouth));if(!React.isValidElement(e))return e;const p:any=e.props;
+ if(p.r!==undefined&&p.look||(CAST.navy as any).includes(p.fill)||(CAST.navy as any).includes(p.stroke)||p.r===14&&p.cy===-66||p.d==='M42,-73A14,14 0 0 1 22,-55C32,-55 40,-62 42,-73Z'||p.stroke==='#d42c44'||noMouth&&p.stroke==='#a42460')return null;
+ return p.children===undefined?e:React.cloneElement(e as any,undefined,...React.Children.toArray(p.children).map(q=>bareHead(q,noMouth)));};
+const CalmFind=({id,t,k=1,t1=0,t2=0,sur=0}:any)=>{const br=3*S(t*2),lx=430+700*(1-k),ly=494+br,T=CAST.teal,o=blinkK(t,id,3.9),two=cl(t2),hx=lx+196,hy=ly+164;
+ return <><g transform="translate(430,380)"><rect x={-270} y={-286} width={580} height={620} rx={52} fill="#063c58" opacity={.5}/><rect x={-290} y={-308} width={580} height={620} rx={52} fill="#fff4dc"/><path d="M-290,-190V-256Q-290,-308 -238,-308H238Q290,-308 290,-256V-190Z" fill="#ff6458"/><path d="M-160,-334V-258M160,-334V-258" {...RD} stroke="#5a24b4" strokeWidth={28}/>{(globalThis as any).__mute?null:<text y={-66} fontSize={150} fontWeight={700} textAnchor="middle" fontFamily="'IBM Plex Sans Arabic'" fill="#0c6c84">4</text>}</g>
+  <g transform={`translate(${f1(700*(1-k))},${f1(br)})`}>
+   <path d="M858,780C850,560 900,452 1012,446C1150,440 1226,540 1236,780Z" fill={T[1]}/><path d="M1096,462C1188,500 1226,600 1236,780H1130C1146,650 1136,540 1096,462Z" fill={T[2]}/><path d="M948,462Q1000,522 1064,456" {...RD} stroke={T[0]} strokeWidth={26}/><circle cx={1096} cy={590} r={26} fill="#ffcc28"/>
+   <g transform={`translate(${f1(1006-10*sur)},${f1(320-8*sur)}) rotate(${f1(-5+2*S(t*1.4)+4*sur)}) scale(-2.5,2.5)`}>{bareHead(OfficerHead({id:id+'h',t,who:1,look:[1,.4]}),sur>.3)}
+    {[[8,-10],[43,-11]].map(([x,y],i)=><g key={i}><ellipse cx={x} cy={y} rx={f1(11+2.5*sur)} ry={f1(Math.max(2,(13+4*sur)*o))} fill="#fff"/>{o>.3?<circle cx={x+4} cy={f1(y+4-3*sur)} r={f1(6.4-.8*sur)} fill="#2a1070"/>:null}</g>)}
+    <path d={`M-5,${f1(-27-9*sur)}Q8,${f1(-32-13*sur)} 19,${f1(-27-8*sur)}M33,${f1(-28-8*sur)}Q44,${f1(-33-13*sur)} 54,${f1(-27-9*sur)}`} {...RD} stroke="#a41c34" strokeWidth={6}/>
+    <g transform={`translate(0,${f1(-7*sur)})`}><path d="M-60,-34C-66,-78 -34,-102 6,-102C48,-102 70,-78 62,-36C30,-46 -30,-44 -60,-34Z" fill={CAST.navy[1]}/><path d="M22,-101C56,-96 68,-72 62,-36L34,-40C48,-60 46,-82 22,-101Z" fill={CAST.navy[2]}/><path d="M-60,-38C-30,-48 30,-48 62,-40" {...RD} stroke={CAST.navy[0]} strokeWidth={10}/><path d="M12,-42C36,-44 54,-44 62,-44C80,-42 90,-36 88,-30C66,-36 40,-34 14,-32Z" fill={CAST.navy[2]}/><circle cx={30} cy={-72} r={14} fill="#ffcc28"/></g>
+    {sur>.3?<ellipse cx={35} cy={39} rx={f1(7*sur)} ry={f1(9*sur)} fill="#7c1440"/>:null}</g></g>
+  <g transform={`translate(${f1(700*(1-k))},${f1(br)})`}><path d={tubeOf([[930,540,52],[800,696,40]])+tubeOf([[800,696,40],[660,662,30]])} fill={T[1]}/><path d={tubeOf([[678,667,35],[654,660,35]])} fill="#ffcc28"/></g>
+  <path d={tubeOf([[lx+133,ly+117,22],[hx+66,hy+56,27]])} fill="#8c2cb4"/><path d={tubeOf([[lx+133,ly+117,22],[lx+156,ly+137,23]])} fill="#ffcc28"/>
+  <clipPath id={id+'g'}><circle cx={lx} cy={ly} r={186}/></clipPath><circle cx={lx} cy={ly} r={186} fill="#d4f8ff"/><g clipPath={`url(#${id}g)`}>{t1<.02?((globalThis as any).__mute?null:<text x={lx} y={ly+96} fontSize={270} fontWeight={700} textAnchor="middle" fontFamily="'IBM Plex Sans Arabic'" fill="#0c6c84">4</text>):null}
+   {t1>.02?<g transform={`translate(${f1(lx-85*two)},${f1(ly-62)}) scale(${f1(cl(t1,0,1.2))}) rotate(${f1(-3*two+1.5*S(t*2.2))})`}><NameTag w={154}/></g>:null}{t2>.02?<g transform={`translate(${f1(lx+85)},${f1(ly-62)}) scale(${f1(cl(t2,0,1.2))}) rotate(${f1(3+1.5*S(t*2.2+2))})`}><NameTag w={154}/></g>:null}</g>
+  <circle cx={lx} cy={ly} r={186} fill="none" stroke="#ff8c2c" strokeWidth={30}/><path d={`M${f1(lx-152)},${f1(ly-56)}A162,162 0 0 1 ${f1(lx-56)},${f1(ly-152)}`} {...RD} stroke="#fff" strokeWidth={13}/>
+  {/* the fist round the handle */}<g transform={`translate(${f1(hx+24)},${f1(hy+20)}) rotate(40)`}><rect x={-40} y={-44} width={80} height={88} rx={32} fill="#fff"/><path d="M-13,-40V6M14,-40V6" {...RD} stroke="#b8b4ec" strokeWidth={6}/><path d={tubeOf([[-30,30,15],[22,16,13]])} fill="#fff"/><path d="M-26,16Q-4,8 24,3" {...RD} stroke="#b8b4ec" strokeWidth={6}/></g></>};
 /** a surgeon with a lit face: eyes down on the patient, mint mask, cap above the brows; 0,0 = as Surg */
 const CalmSurg=({id,t,x,y,s,c,cap,skin,shade,a=0}:any)=>{const o=blinkK(t,id,3.7);return <g data-fg="1" transform={`translate(${f1(x)},${f1(y)}) scale(${s})`}>
  <path d="M-34,-396C-84,-392 -104,-356 -108,-300C-114,-180 -118,-90 -122,40H122C118,-90 114,-180 108,-300C104,-356 84,-392 34,-396Z" fill={c[1]}/><path d="M34,-396C84,-392 104,-356 108,-300C114,-180 118,-90 122,40H40C66,-90 76,-300 34,-396Z" fill={c[2]}/>
@@ -288,13 +304,10 @@ const CalmPatient=({t,lit=0,sw=0}:any)=>{const b=S(t*1.5)*4;return <>{lit>0&&<g 
  <path d="M-340,2H300Q318,2 318,20V34Q318,48 300,48H-340Q-356,48 -356,34V20Q-356,2 -340,2Z" fill="#8c48f4"/><path d="M-356,28H318V34Q318,48 300,48H-340Q-356,48 -356,34Z" fill="#5a24c4"/><path d="M-140,46C-150,96 -146,112 -152,134Q50,156 246,132C240,110 244,80 240,44Z" fill="#d4c8ff"/><path d="M130,46C150,90 146,120 150,142L246,132C240,110 244,80 240,44Z" fill="#9c90f8"/>
  <g transform={`translate(14,${f1(-150-b)})`}><BossHat s={.66}/></g>
  <g transform="translate(262,-72)"><g transform={`scale(${(1+.16*lit*(1-lit*.35)).toFixed(3)})`}><NameTag w={184} swing={sw}/></g></g></>};
-const calmTwo=({l,t,id}:any)=>{const [c0=.35,c1=3.94,c2=5.206,c3=8.725]=l?.cues||[],dur=l?.dur??9.43,cut=c1-.3,lt=Math.max(c2+1.9,c3-.95);
- if(t<cut){const s1=c0+.6,s2=c0+1.6,s3=c0+2.35,m0=ez(t,.15,.9),m1=ez(t,s1,.8),gx=lp(lp(1500,250,m0),640,m1),gy=lp(330,400,m0),op=ez(t,s2-.12,.45),tw=ov(t,s3,.45,1.7),z=1+.08*ez(t,s2-.2,1.2),
-  look=t<s1?[-.5,.6]:t<s2?[0,1]:[.35*S(t*1.3),.95];
-  return <Full><Field id={id+'f'} c={['#14b0a4','#0c948c']}/><Disc x={1080} y={120} r={120} c="#b8fce0" h="#e0fff0" o={.14}/>
-   <g transform={`translate(640,400) scale(${z.toFixed(3)}) translate(-640,-400)`}>{calmDay({x:232,n:3,c:'#d4fc8c'})}{calmDay({x:1048,n:5,c:'#a8f8d8'})}
-    {calmDay({x:640,n:4,c:'#ff94c4',open:op,children:<g transform={`translate(0,-96) rotate(${f1(2*S(t*2.2)+(t>s2?10*Math.exp(-(t-s2)*2.2)*S((t-s2)*9):0))})`}>{tw>.01&&<g transform={`translate(${f1(46*cl(tw))},${f1(lp(20,132,tw))}) rotate(${f1(10*Math.exp(-(t-s3)*2)*S((t-s3)*10)-4*S(t*2+1))})`}><NameTag w={176}/></g>}<g transform={`translate(${f1(-38*cl(tw))},0)`}><NameTag w={176}/></g></g>})}
-    <Magni id={id+'m'} x={gx} y={gy+76*ez(t,s2-.25,.7)} s={.72} a={0} look={t>s2+.3?[.2*S(t*1.3),1]:look} o={blinkK(t,'mg',3.3)} wide={cl(ov(t,s2,.22,2.4))*(1-ez(t,s3+.5,.5))}>{op>.5?<g transform={`translate(0,-26) scale(${f1(cl(ov(t,s2+.2,.35,1.6),0,1.2))})`}><g transform={`translate(${f1(-78*cl(tw))},${f1(10*cl(tw))}) rotate(${f1(-5*cl(tw)+2*S(t*2.2))})`}><NameTag w={158}/></g>{tw>.01?<g transform={`translate(${f1(86*cl(tw))},${f1(lp(10,34,cl(tw)))}) rotate(${f1(6-4*S(t*2+1))})`}><NameTag w={158}/></g>:null}</g>:null}</Magni></g></Full>}
+const calmTwo=({l,t,id}:any)=>{const [c0=.35,c1=3.94,c2=5.206,c3=8.725]=l?.cues||[],dur=l?.dur??9.43,cut=Math.max(3,c1-.3),lt=Math.max(c2+1.9,c3-.95);
+ if(t<cut){const s2=cut*.42,s3=cut*.62,z=1+.05*ez(t,s2-.2,1.6);
+  return <Full><Field id={id+'f'} c={['#0a5c80','#109ca0']}/><Disc x={1100} y={130} r={110} c="#2cb4b8" h="#5cd8d0" o={.16}/>
+   <g transform={`translate(640,400) scale(${z.toFixed(4)}) translate(-640,-424)`}><CalmFind id={id+'c'} t={t} k={ez(t,.1,Math.max(.8,cut*.3))} t1={ov(t,s2,.35,1.6)} t2={ov(t,s3,.4,1.7)} sur={ov(t,s3+.2,.3,2)}/></g></Full>}
  const a2=ov(t,c2-.55,.55,.9),end=dur,lit=t>lt?ov(t,lt,.32,2.2):0,z=1+.035*ez(t,cut,2.2),e=EDG(),Rr=`M1360,-40H${e[0][0]}L${e[1][0]},760H1360Z`,
  /* the surgery: in the middle first, then makes room */
  ox=lp(640,304,ez(t,c2-.6,.75)),PS=.82,py=556,w=t*.9,
@@ -303,7 +316,7 @@ const calmTwo=({l,t,id}:any)=>{const [c0=.35,c1=3.94,c2=5.206,c3=8.725]=l?.cues|
  hand=placeOf('andrea','down',{x:AX,y:gy2,s:sA,side:'near',walk,go}),kR=c2+.6,ring=t-kR,rk=ov(t,kR,.42,1.6),tagY=gy2-250*sA,
  tL=[ox+262*PS,py-72*PS],tR=[AX+10,tagY],link=ez(t,lt+.12,.36),A=[tL[0]+30,tL[1]-10],Z=[tR[0]-30,tagY-6],M=[660,120],bz=(k:number)=>[(1-k)**2*A[0]+2*k*(1-k)*M[0]+k*k*Z[0],(1-k)**2*A[1]+2*k*(1-k)*M[1]+k*k*Z[1]],qm=ov(t,lt+.36,.3,2.4);
  return <Full><g transform={`translate(640,360) scale(${z.toFixed(4)}) translate(-640,-360)`}>
-  <Field id={id+'o'} c={['#3cd4c0','#20b4ac']}/><path d="M-60,560H1340V780H-60Z" fill="#149498"/>
+  <Field id={id+'o'} c={['#0a5c80','#109ca0']}/><path d="M-60,560H1340V780H-60Z" fill="#0a6884"/>
   <g transform={`translate(${f1(ox)},0)`}><path d="M-110,190L110,190L330,600H-330Z" fill="#d8fff0" opacity={.28} data-flat=""/>
    <g transform={`rotate(${f1(.8*S(w))} 0 -60)`}><path d="M0,-60V90" stroke="#1c7ca8" strokeWidth={26}/><path d="M-176,186C-172,110 -90,78 0,78C90,78 172,110 176,186C120,218 -120,218 -176,186Z" fill="#4c78f8"/><ellipse cy={188} rx={168} ry={26} fill="#fffcd8"/></g>
    <CalmSurg id={id+'s0'} t={t} x={-112} y={f1(602+3*S(t*1.7))} s={.82} a={7+2.5*S(t*1.2)} c={INK.cyan} cap={INK.pink} skin="#ffb48c" shade="#e0705c"/><CalmSurg id={id+'s1'} t={t} x={100} y={f1(606+3*S(t*1.5+2))} s={.8} a={-7+2.5*S(t+2)} c={INK.blue} cap={INK.sun} skin="#e8946c" shade="#c46450"/>
@@ -311,10 +324,10 @@ const calmTwo=({l,t,id}:any)=>{const [c0=.35,c1=3.94,c2=5.206,c3=8.725]=l?.cues|
    <g transform={`translate(0,${py}) scale(${PS})`}><CalmPatient t={t} lit={lit} sw={S(t*2.1)*2+(lit>0?6*Math.exp(-(t-lt)*4)*S((t-lt)*20):0)}/></g>
    {surgHands(t,INK.cyan,[[-174,344,-132,398],[-52,344,-82,386]],0)}{surgHands(t,INK.blue,[[40,350,96,386],[160,350,144,398]],2)}</g>
   {t>c2-.6&&<g transform={`translate(${f1(800*(1-a2))},0)`}><clipPath id={id+'R'}><path d={Rr}/></clipPath><g clipPath={`url(#${id}R)`}>
-    <rect x={560} y={-60} width={800} height={840} fill="#ffdc48"/><Disc x={820} y={150} r={96} c="#fff6b0" h="#fffbe0" o={.34}/>
-    <g transform={`translate(${f1(-drift)},0)`}><Rise x={1420} y={590} w={520} h={330} c="#ffc838"/><Rise x={790} y={596} w={340} h={190} c="#ffbc30"/></g>
-    <path d="M560,590C800,572 1100,580 1360,590V780H560Z" fill="#ffa83c"/>
-    <path d={`M${AX-130},${gy2+6}a150,17 0 1 0 300,0a150,17 0 1 0 -300,0ZM${dogx-110},${gy2+14}a118,13 0 1 0 236,0a118,13 0 1 0 -236,0Z`} fill="#e0742c" opacity={.6}/>
+    <linearGradient id={id+'y'} gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="600"><stop offset="0" stopColor="#d86c18"/><stop offset="1" stopColor="#f49c28"/></linearGradient><rect x={560} y={-60} width={800} height={840} fill={`url(#${id}y)`}/><Disc x={820} y={150} r={96} c="#ffd858" h="#ffe080" o={.3}/>
+    <g transform={`translate(${f1(-drift)},0)`}><Rise x={1420} y={590} w={520} h={330} c="#dc7c1c"/><Rise x={790} y={596} w={340} h={190} c="#d47018"/></g>
+    <path d="M560,590C800,572 1100,580 1360,590V780H560Z" fill="#c05c14"/>
+    <path d={`M${AX-130},${gy2+6}a150,17 0 1 0 300,0a150,17 0 1 0 -300,0ZM${dogx-110},${gy2+14}a118,13 0 1 0 236,0a118,13 0 1 0 -236,0Z`} fill="#7c2c10" opacity={.55}/>
     {lit>0&&<g transform={`translate(${f1(AX+10)},${f1(tagY)})`}><Beam k={lit*1.12} y={92} r={132}/></g>}
     <Andrea id={id+'a'} t={t} x={AX} y={gy2} s={sA} walk={walk} go={go} mood="happy" look={[.5,-.15]}/>
     <g transform={`translate(${f1(AX+10)},${f1(tagY)}) scale(${(1+.16*lit*(1-lit*.35)).toFixed(3)})`}><NameTag w={176} swing={5*S(walk*6.283)}/></g>

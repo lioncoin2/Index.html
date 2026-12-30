@@ -106,9 +106,9 @@ const Bub=({x,y,k=1,s=1,tail=-1,children}:any)=>k<=.01?null:<g data-fg="1" trans
 /** deep skin, lit from the window: the face stays the clearest thing */
 const LIT=['#eca47c','#d27e5c','#a84c6c'];
 /** the quiet day room: one teal family, one big round window. win = [x,y,r] */
-const CalmRoom=({id,win}:any)=>{const [x,y,r]=win;return <g><Field id={id} c={['#0a5c80','#0c7c94','#109ca0']}/>
- <circle cx={x} cy={y} r={r+26} fill="#5ce4d4"/><clipPath id={id+'cw'}><circle cx={x} cy={y} r={r}/></clipPath><g clipPath={`url(#${id}cw)`}><rect x={x-r} y={y-r} width={r*2} height={r*2} fill="#d8fbff"/><Disc x={x+r*.36} y={y-r*.36} r={r*.27} c="#fff6a8" o={.45}/><path d={`M${x-r},${y+r*.5}Q${x-r*.3},${y+r*.12} ${x+r*.2},${y+r*.46}T${x+r},${y+r*.36}V${y+r}H${x-r}Z`} fill="#8ce8c0"/></g>
- <path d={box(x-r-40,y+r+8,2*r+80,26,13)} fill="#34aca8"/><rect x={-40} y={604} width={1360} height={160} fill="#48c0b8"/><path d="M-40,604H1320" {...RD} stroke="#2ca4a4" strokeWidth={14}/></g>};
+const CalmRoom=({id,win}:any)=>{const [x,y,r]=win;return <g><Field id={id} c={['#083c68','#0a5c80','#0c7c8c']}/>
+ <circle cx={x} cy={y} r={r+26} fill="#5ce4d4"/><clipPath id={id+'cw'}><circle cx={x} cy={y} r={r}/></clipPath><g clipPath={`url(#${id}cw)`}><rect x={x-r} y={y-r} width={r*2} height={r*2} fill="#94e4f0"/><Disc x={x+r*.36} y={y-r*.36} r={r*.27} c="#fff6a8" o={.45}/><path d={`M${x-r},${y+r*.5}Q${x-r*.3},${y+r*.12} ${x+r*.2},${y+r*.46}T${x+r},${y+r*.36}V${y+r}H${x-r}Z`} fill="#4cc4a8"/></g>
+ <path d={box(x-r-40,y+r+8,2*r+80,26,13)} fill="#1c98a0"/><rect x={-40} y={604} width={1360} height={160} fill="#1c8890"/><path d="M-40,604H1320" {...RD} stroke="#0c7480" strokeWidth={14}/></g>};
 const Bowl=({n=6}:any)=><g data-fg="1">{[[-42,-20,'#ff5c8c'],[-6,-28,'#ffd02c'],[32,-24,'#8c5cf0'],[-24,-40,'#4cb8fc'],[16,-44,'#ff8a3c'],[46,-12,'#ff5c8c']].slice(0,n).map((q:any,i)=><g key={i} transform={`translate(${q[0]},${q[1]})`}><path d="M-16,0L-28,-10V10ZM16,0L28,-10V10Z" fill={q[2]}/><circle r={18} fill={q[2]}/><path d="M-9,-6Q-3,-12 5,-10" {...RD} stroke="#fff" strokeWidth={5}/></g>)}<path d="M-72,-14H72C68,26 40,44 0,44C-40,44 -68,26 -72,-14Z" fill="#fff6ee"/><path d="M30,-14H72C68,26 40,44 0,44C38,34 44,8 30,-14Z" fill="#e4ccf0"/><path d="M-62,6Q0,22 62,6" {...RD} stroke="#ff6470" strokeWidth={10}/><path d={box(-30,40,60,14,7)} fill="#e4ccf0"/></g>;
 const calmWaiting=({l,t,id}:any)=>{const [,c1=5.98,c2=9.077,c3=10.978]=l?.cues||[],qb=c1-.13,qc=c3-.43;
  const cam=(k:number,a:number,b:number,y=390)=>{const z=lp(a,b,ez(k));return `translate(640,${y}) scale(${z.toFixed(4)}) translate(-640,${-y})`},chair=['#5cd4d0','#30b4bc','#1c8c9c'];
@@ -129,7 +129,7 @@ const calmWaiting=({l,t,id}:any)=>{const [,c1=5.98,c2=9.077,c3=10.978]=l?.cues||
   hv=ez((t-5.05)/.5),
   fingers=(pts:number[][],c:string,sh:string,o:number)=>o>0?<g opacity={o}>{pts.map((q,i)=><g key={i}><path d={`M${q[0]},${q[1]}L${q[2]},${q[3]}`} {...RD} stroke={sh} strokeWidth={14}/><path d={`M${q[0]},${q[1]-1}L${q[2]},${q[3]-1}`} {...RD} stroke={c} strokeWidth={10}/></g>)}</g>:null;
   return <Full><g transform={cam(t/T,1,1.05)}><CalmRoom id={id+'ra'} win={[656,236,196]}/>
-   <path d={ell(gx+10,694,190,18)+ell(bx,696,120,15)} fill="#2ca4a4" opacity={.55}/>
+   <path d={ell(gx+10,694,190,18)+ell(bx,696,120,15)} fill="#084c64" opacity={.55}/>
    <TrainChair x={gx-16} y={gy} c={chair} s={gs}/>
    <g transform={`translate(${f1(bx)},690) scale(${-sb},${sb})`}><Boss id={id+'B'} t={t} walk={walk} go={gg} look={t<T?[.8,.1]:[.75,t<4.6?.35:.15]} lid={t>5.05?.5:.08} arms={arms}/></g>
    <g transform={`translate(${f1(bx-18*sb)},${f1(690-404*sb+3*S(walk*4*PI)*gg)})`}><NameTag w={124} swing={2.4*S(t*2)}/></g>
@@ -150,7 +150,7 @@ const calmWaiting=({l,t,id}:any)=>{const [,c1=5.98,c2=9.077,c3=10.978]=l?.cues||
   cal=cl((t-c1-.1)/.55)+cl((t-c1-.75)/.55);
   return <Full><g transform={cam(u/1.4,1.07,1)}><CalmRoom id={id+'rb'} win={[862,226,190]}/>
    <g transform="translate(434,30) scale(.95)"><Cal t={t} n={cal}/></g>
-   <path d={ell(262,694,176,17)+ell(652,694,160,17)+ell(1032,694,200,17)} fill="#2ca4a4" opacity={.55}/>
+   <path d={ell(262,694,176,17)+ell(652,694,160,17)+ell(1032,694,200,17)} fill="#084c64" opacity={.55}/>
    {[[250,y1,s1],[640,by-6,1.05],[1036,y1,s1]].map((q,i)=><TrainChair key={i} x={q[0]} y={q[1]} c={chair} s={q[2]}/>)}
    <Soul id={id+'c'} t={t} who={1} sit={1} x={262} y={y1} s={s1} lap={MI} look={laugh?[.5,0]:[.95,-.1]} mouth={laugh||(talk1>.5&&S(t*13)>0)?'ha':'smile'} joy={laugh?1:0} bob={hop(0)} lean={laugh?-4-2*S(ha*9):2*g1}
      nr={[lp(-20,-8,g1),lp(118,100,g1),'rest',0,-1,-1]} fr={[lp(66,122,g1),lp(112,30+8*S(t*7),g1),g1>.3?'open':'rest',-30*g1,1,1]}/>
@@ -158,7 +158,7 @@ const calmWaiting=({l,t,id}:any)=>{const [,c1=5.98,c2=9.077,c3=10.978]=l?.cues||
    <Soul id={id+'g'} t={t} who={2} skin={LIT} sit={1} x={1030} y={y1} s={s1} f={-1} lap={SU} look={laugh?[.5,0]:[.95,-.1]} mouth={laugh?'ha':talkB>.5?'o':'smile'} joy={laugh?1:0} bob={hop(1)} lean={laugh?5+2*S(ha*8+1):0} fr={[70,112,'rest',0,1,1]} nr={[-30,120,'rest',0,-1,-1]}/>
    {[[250,y1,s1],[640,by-6,1.05],[1036,y1,s1]].map((q,i)=>i!==1?<TrainChair key={i} x={q[0]} y={q[1]} c={chair} s={q[2]} front={1}/>:null)}
    <Bub x={150} y={100} k={talk1} s={.66} tail={1}><g transform="translate(0,4)"><Heart k={1.9} c={CO}/></g></Bub>
-   <Bub x={856} y={106} k={talkB} s={.72} tail={-1}><g transform={`translate(4,0) rotate(${f1(4*S(t*3))})`}><Fishy k={lp(1.2,2.2,ez((t-c1-2.6)/.5))} c={SK}/></g></Bub>
+   <Bub x={856} y={106} k={talkB} s={.72} tail={-1}>{/* fine weather, the talk of a waiting room */}<g transform={`translate(4,0) rotate(${f1(t*14)}) scale(${f1(lp(.7,1,ez((t-c1-2.6)/.5)))})`}><path d={N(8).map(i=>{const a=i*PI/4;return `M${f1(36*C(a))},${f1(36*S(a))}L${f1(50*C(a))},${f1(50*S(a))}`}).join('')} {...RD} stroke="#ffb02c" strokeWidth={9}/><circle r={25} fill="#ffcc3c"/></g></Bub>
   </g></Full>}
  /* C: the photo with somebody from the staff */
  const u=t-qc,F=c3+1.2,v=t-F,fl=v<0?0:Math.exp(-v*5),sh=v>0?Math.exp(-v*3):0,inN=step(u-.05,10,.75),lean=ez((t-c3)/.6);
