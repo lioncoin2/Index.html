@@ -32,7 +32,7 @@ const Named=({id,t,x,y,s,walk,g,look,lid,grip=0,tilt=0,w=132,drop=0}:any)=>{cons
 
 /* -------------------------------------------------------------- tw_arrive */
 const arrive=({l,t,id}:any)=>{const [,c1=6.33,c2=8.35,c3=11.43]=l?.cues||[],dur=l?.dur||15,q1=c2-.45,q2=c3-.3;
- const Sky=<Field id={id} c={['#b01c3c','#d43c30','#e86434']}/>;
+ const Sky=<Field id={id} c={['#7c0c4c','#b01c40','#d8482c']}/>;
  if(t<q1){const s=.84,st=STRIDE.boss*s,stop=c1-.05,a=.7,X0=590,V=390/(stop-a/2),dist=(q:number)=>q<=0?0:q<stop-a?q*V:q<stop?(stop-a)*V+V*a/2-V*(stop-q)**2/(2*a):(stop-a/2)*V,d=dist(t),x=X0+d,walk=.2+d/st,g=cl((stop-t)/a),
   /* half way he looks back at the car he left */back=go(t,c1*.42,.4)*(1-go(t,c1*.42+1.1,.4)),
   dn=go(t,c1-.05,.35)*(1-go(t,c1+1,.4)),grip=go(t,c1+.08,.4)*(1-go(t,c1+1.05,.35)),set=go(t,c1+.5,.5),k=go(t,.3,c1+.2),pop=1+.6*go(t,c1-.35,.4),cam=[lp(600,925,k),lp(372,366,k),lp(1,1.04,go(t,c1-.4,1.3))];

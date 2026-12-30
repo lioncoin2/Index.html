@@ -142,7 +142,7 @@ const title=({l,t,id}:any)=>{const [c0=.35,c1=7.84]=l?.cues||[],D=l?.dur||14.3,s
   coinDraw=onHead?coinTree:remap(coinTree,(e:any)=>e.type===BossHat?<g key="nohat"/>:undefined),
   prints=N(9).map(i=>X0+20+i*s*STRIDE.boss/2).filter(x=>x<XH),ti=Math.min(c1+1.55,D-2.6);
  return <Full><Field id={id+'f'} c={['#140c5c','#2a1884','#4c2ca4']}/><Zoom at={[640,360,1]}>
-  <Disc x={680} y={356} r={268} c="#ffe8b0" h="#c49cff" o={.13}/><path d={el(590,290,52,44)+el(775,420,70,58)+el(720,215,28,24)} fill="#f8d494"/>
+  <Disc x={680} y={356} r={268} c="#b088fc" h="#c49cff" o={.13}/><path d={el(590,290,52,44)+el(775,420,70,58)+el(720,215,28,24)} fill="#9468e8"/>
   <path d={`M-60,${gy(0)}C300,${gy(0)-45} 980,${gy(0)-45} 1340,${gy(0)}V760H-60Z`} fill="#3a2094"/><path d={`M-60,${gy(0)}C300,${gy(0)-45} 980,${gy(0)-45} 1340,${gy(0)}`} {...RD} stroke="#8c6ce4" strokeWidth={9}/>
   {prints.map((x,i)=>x<bxp-30&&<Print key={i} x={x} k={t>c1&&cx>x-20?1:0}/>)}
   {/* the cords the name and the coat hang on */}<g opacity={1-go(t,c1*.62,.5)}><path d={`M${f1(X1+212*s)},-20V${f1(lp(gy(X1)-520*s,-40,go(t,wEnd+.5,.4)))}`} {...RD} stroke="#a47cf4" strokeWidth={6}/><path d={`M800,-20V${f1(lp(gy(800)-500*s,-40,go(t,c1*.44+.2,.5)))}`} {...RD} stroke="#a47cf4" strokeWidth={6}/></g>
