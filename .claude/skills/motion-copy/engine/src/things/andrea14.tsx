@@ -106,8 +106,8 @@ const Bub=({x,y,k=1,s=1,tail=-1,children}:any)=>k<=.01?null:<g data-fg="1" trans
 /** deep skin, lit from the window: the face stays the clearest thing */
 const LIT=['#eca47c','#d27e5c','#a84c6c'];
 /** the quiet day room: one teal family, one big round window. win = [x,y,r] */
-const CalmRoom=({id,win}:any)=>{const [x,y,r]=win;return <g><Field id={id} c={['#c4f6e6','#a4ecda','#8ce0d2']}/>
- <circle cx={x} cy={y} r={r+26} fill="#3cbcb4"/><clipPath id={id+'cw'}><circle cx={x} cy={y} r={r}/></clipPath><g clipPath={`url(#${id}cw)`}><rect x={x-r} y={y-r} width={r*2} height={r*2} fill="#d8fbff"/><Disc x={x+r*.36} y={y-r*.36} r={r*.27} c="#fff6a8" o={.45}/><path d={`M${x-r},${y+r*.5}Q${x-r*.3},${y+r*.12} ${x+r*.2},${y+r*.46}T${x+r},${y+r*.36}V${y+r}H${x-r}Z`} fill="#8ce8c0"/></g>
+const CalmRoom=({id,win}:any)=>{const [x,y,r]=win;return <g><Field id={id} c={['#0a5c80','#0c7c94','#109ca0']}/>
+ <circle cx={x} cy={y} r={r+26} fill="#5ce4d4"/><clipPath id={id+'cw'}><circle cx={x} cy={y} r={r}/></clipPath><g clipPath={`url(#${id}cw)`}><rect x={x-r} y={y-r} width={r*2} height={r*2} fill="#d8fbff"/><Disc x={x+r*.36} y={y-r*.36} r={r*.27} c="#fff6a8" o={.45}/><path d={`M${x-r},${y+r*.5}Q${x-r*.3},${y+r*.12} ${x+r*.2},${y+r*.46}T${x+r},${y+r*.36}V${y+r}H${x-r}Z`} fill="#8ce8c0"/></g>
  <path d={box(x-r-40,y+r+8,2*r+80,26,13)} fill="#34aca8"/><rect x={-40} y={604} width={1360} height={160} fill="#48c0b8"/><path d="M-40,604H1320" {...RD} stroke="#2ca4a4" strokeWidth={14}/></g>};
 const Bowl=({n=6}:any)=><g data-fg="1">{[[-42,-20,'#ff5c8c'],[-6,-28,'#ffd02c'],[32,-24,'#8c5cf0'],[-24,-40,'#4cb8fc'],[16,-44,'#ff8a3c'],[46,-12,'#ff5c8c']].slice(0,n).map((q:any,i)=><g key={i} transform={`translate(${q[0]},${q[1]})`}><path d="M-16,0L-28,-10V10ZM16,0L28,-10V10Z" fill={q[2]}/><circle r={18} fill={q[2]}/><path d="M-9,-6Q-3,-12 5,-10" {...RD} stroke="#fff" strokeWidth={5}/></g>)}<path d="M-72,-14H72C68,26 40,44 0,44C-40,44 -68,26 -72,-14Z" fill="#fff6ee"/><path d="M30,-14H72C68,26 40,44 0,44C38,34 44,8 30,-14Z" fill="#e4ccf0"/><path d="M-62,6Q0,22 62,6" {...RD} stroke="#ff6470" strokeWidth={10}/><path d={box(-30,40,60,14,7)} fill="#e4ccf0"/></g>;
 const calmWaiting=({l,t,id}:any)=>{const [,c1=5.98,c2=9.077,c3=10.978]=l?.cues||[],qb=c1-.13,qc=c3-.43;
@@ -162,7 +162,7 @@ const calmWaiting=({l,t,id}:any)=>{const [,c1=5.98,c2=9.077,c3=10.978]=l?.cues||
   </g></Full>}
  /* C: the photo with somebody from the staff */
  const u=t-qc,F=c3+1.2,v=t-F,fl=v<0?0:Math.exp(-v*5),sh=v>0?Math.exp(-v*3):0,inN=step(u-.05,10,.75),lean=ez((t-c3)/.6);
- return <Full><g transform={cam(u/1.1,.95,1,360)}><Field id={id+'rc'} c={['#a4ecda','#6cd0c6','#48c0b8']}/>
+ return <Full><g transform={cam(u/1.1,.95,1,360)}><Field id={id+'rc'} c={['#0a4c74','#0c6c8c','#0c8c98']}/>
   <g transform={`translate(640,${f1(356-6*sh)}) rotate(${f1(-2+2*sh)})`}><path d={box(-512,-320,1036,660,70)} fill="#146c84"/><path d={box(-524,-336,1036,660,70)} fill="#30b4bc"/><path d={box(-504,-316,996,620,56)} fill="#145470"/><clipPath id={id+'ph'}><path d={box(-430,-300,848,588,36)}/></clipPath><g clipPath={`url(#${id}ph)`}>
    <g transform="translate(-640,-360)"><CalmRoom id={id+'rq'} win={[640,250,236]}/></g>
    <g transform={`translate(${f1(lp(-196,-166,lean)+2*S(t*1.3))},${f1(20+(v>0?8*ez(v/.2):0))}) rotate(${f1(5*lean+1.2*S(t*1.2))})`}><BossHead id={id+'bh'} t={t} s={.68} look={v>.5?[.9,.1]:[.15,.1]} lid={v>0&&v<.2?1:.05}/></g>

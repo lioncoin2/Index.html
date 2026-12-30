@@ -1,0 +1,358 @@
+{
+ "title": "The borrowed name",
+ "lang": "en",
+ "digits": "en",
+ "w": 1920,
+ "h": 1080,
+ "wordsPerSecond": 2.75,
+ "start": 0.5,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Palermo, Sicily. A Monday in January, twenty twenty-three. A man called Andrea arrives at a private clinic for his cancer treatment."
+  },
+  {
+   "id": "l2",
+   "text": "But police have surrounded the building. Because this man is not Andrea."
+  },
+  {
+   "id": "l5a",
+   "text": "His real name is Matteo Messina Denaro. He's a Mafia boss, sentenced to life in prison for bombs that killed ten people."
+  },
+  {
+   "id": "l5b",
+   "text": "But he hasn't served a single day of it. For almost thirty years, he's been on the run from the police."
+  },
+  {
+   "id": "l3",
+   "text": "In here, nobody knows that. For almost two years he's been the friendly one. On Mondays he sits with the other patients and chats. He even poses for a photo with somebody from the staff."
+  },
+  {
+   "id": "l4",
+   "text": "But one day gave him away. While Andrea was having surgery here, the real Andrea was filmed in another town, out for a walk."
+  },
+  {
+   "id": "l6",
+   "text": "This is the story of a man who hid from the law inside another man's name, and wore it like a coat. And of money that learned the very same trick."
+  },
+  {
+   "id": "l7",
+   "text": "Because a name is a strange thing. You can't touch it. But you can lend it, you can steal it, and there are people who will even rent you theirs."
+  },
+  {
+   "id": "l8",
+   "text": "So let's follow one name, and see who's wearing it."
+  }
+ ],
+ "pictures": {},
+ "rigs": {},
+ "scenes": [
+  {
+   "world": "storm-violet",
+   "id": "s01",
+   "lines": [
+    "l1",
+    "l2"
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "an_clinic",
+     "id": "anclinic",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "cues": [
+      "l1",
+      "l1:Andrea",
+      "l2:surrounded",
+      "l2:not"
+     ],
+     "calm": true
+    }
+   ],
+   "why": "chapter 0",
+   "tells": "an_clinic",
+   "facts": "B48 B49c",
+   "soft": {
+    "at": [
+     626,
+     150
+    ],
+    "glow": 0.7
+   },
+   "from": [
+    {
+     "film": "r5",
+     "shot": 42
+    }
+   ]
+  },
+  {
+   "world": "storm-violet",
+   "id": "s01b",
+   "lines": [
+    "l5a",
+    "l5b"
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "an_fugitive",
+     "id": "anfugitive",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "cues": [
+      "l5a",
+      "l5a:Mafia",
+      "l5a:life",
+      "l5a:bombs",
+      "l5b",
+      "l5b:single",
+      "l5b:thirty",
+      "l5b:police"
+     ],
+     "calm": true
+    }
+   ],
+   "why": "chapter 0",
+   "tells": "what he did and that he runs: boss rises behind the city, three clouds of smoke; the cell with the plate LIFE stays empty; torches of the police sweep, he slips round each corner while the years run 1993 to 2023",
+   "facts": "A31 B48",
+   "soft": {
+    "at": [
+     640,
+     120
+    ],
+    "glow": 0.7
+   },
+   "join": {
+    "type": "fade",
+    "d": 0.8
+   },
+   "from": [
+    {
+     "film": "r4",
+     "shot": 27
+    },
+    {
+     "film": "r1",
+     "shot": 1
+    }
+   ]
+  },
+  {
+   "world": "storm-violet",
+   "id": "s02",
+   "lines": [
+    "l3"
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "an_waiting",
+     "id": "anwaiting",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "cues": [
+      "l3",
+      "l3:Mondays",
+      "l3:chats",
+      "l3:photo"
+     ],
+     "calm": true
+    }
+   ],
+   "why": "chapter 0",
+   "tells": "clinic day room, chemo chairs like armchairs of a train, patients of our own kind (grandmother who knits, boy-faced man with cards); the BOSS between them, tag ANDREA, offers biscuits; telephones ping with small hearts and fish; selfie: all heads squeeze into one phone frame, of him only the hat and two eyes",
+   "facts": "B22 B27",
+   "ground": "mint and peach day room",
+   "soft": {
+    "at": [
+     626,
+     120
+    ],
+    "glow": 0.7
+   },
+   "from": [
+    {
+     "film": "r1",
+     "shot": 11
+    }
+   ],
+   "join": {
+    "type": "wipe",
+    "d": 0.7
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s03",
+   "lines": [
+    "l4"
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "an_two",
+     "id": "antwo",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "cues": [
+      "l4",
+      "l4:surgery",
+      "l4:real",
+      "l4:walk"
+     ],
+     "calm": true
+    }
+   ],
+   "why": "chapter 0",
+   "tells": "an_two",
+   "facts": "B45",
+   "soft": {
+    "at": [
+     640,
+     60
+    ],
+    "glow": 0.7
+   },
+   "from": [
+    {
+     "film": "r1",
+     "shot": 5
+    },
+    {
+     "film": "r11",
+     "shot": 8
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s05",
+   "lines": [
+    "l6"
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "an_wear2",
+     "id": "anwear2",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "cues": [
+      "l6",
+      "l6:hid",
+      "l6:coat",
+      "l6:money"
+     ],
+     "calm": true
+    }
+   ],
+   "why": "chapter 0",
+   "tells": "theatre wardrobe seen from far: an endless rail of whole people as coats, the BOSS walks along it, takes the lime one, slips in; light goes to the end of the rail: a coin on tiptoe reaches for a small coat of its own",
+   "facts": "-",
+   "ground": "deep blue theatre with a warm red rail light",
+   "soft": {
+    "at": [
+     640,
+     -60
+    ],
+    "glow": 0.7
+   },
+   "from": [
+    {
+     "film": "r2",
+     "shot": 34,
+     "near": false,
+     "note": "our own idea, nothing near in the library"
+    }
+   ],
+   "join": {
+    "type": "iris",
+    "d": 0.8
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s06",
+   "lines": [
+    "l7",
+    "l8"
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "an_names",
+     "id": "annames",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "cues": [
+      "l7",
+      "l7:touch",
+      "l7:lend",
+      "l7:steal",
+      "l7:rent",
+      "l8:follow"
+     ],
+     "calm": true
+    }
+   ],
+   "why": "chapter 0",
+   "tells": "a night market of names: stalls with thousands of name tags on strings like lanterns; a hand reaches through one like through air; one is handed over, one is picked from a pocket by a magpie, one hangs in a shop window with a price tag; at the end the tag ANDREA flies off like a kite and we fly after it; title THE BORROWED NAME forms from tags",
+   "facts": "C55",
+   "ground": "indigo night market, hundreds of warm lanterns",
+   "soft": {
+    "at": [
+     640,
+     60
+    ],
+    "glow": 0.7
+   },
+   "from": [
+    {
+     "film": "r6",
+     "shot": 222,
+     "near": false,
+     "note": "our own idea, nothing near in the library"
+    }
+   ],
+   "join": {
+    "type": "fade",
+    "d": 0.8
+   }
+  }
+ ],
+ "duck": {
+  "hold": 1.4,
+  "low": 0.26
+ },
+ "exam": true,
+ "bossface": "lit"
+}

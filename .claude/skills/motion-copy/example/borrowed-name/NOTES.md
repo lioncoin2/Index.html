@@ -1,5 +1,5 @@
 # The borrowed name (true story, 19.6 min, 68 scenes, look `rich`)
-Plan with words, facts, light and cue words: `film.json`. Scenes: `engine/src/things/andrea1-35.tsx`, people in `andreacast.tsx`. One idea carries every scene: a name is a thing you can wear.
+Plan with words, facts, light and cue words: `film.json`. Scenes: `engine/src/things/andrea1-36.tsx`, people in `andreacast.tsx`. One idea carries every scene: a name is a thing you can wear.
 
 ## Learned while making it
 - Camera moves that look fine in stills rush in the film: a travel over a crowded picture needs .7-1 s or more and should start before the word, not on it; 30 of 68 scenes had one that was too fast in the first draft.
@@ -22,3 +22,7 @@ Plan with words, facts, light and cue words: `film.json`. Scenes: `engine/src/th
 - Joins counted with `shots.py measure` on 9 minutes of the draft beside the seven wide studied films: a cut every 2.1 s against 4.1 (middle values), 26 against 11 a minute (one or two of twelve looked at were no real cuts), soft joins 23 against 41 of 100. No scene of ours has a `join` in film.json. So the film feels fast by its cuts as well as by its camera.
 - Narrator of the opening beside six studied ones: same height (110 Hz) and melody; faster than the long report (2.8 words a second against 2.4), fewer long pauses (6 a minute over .6 s against 8-9). Loudness cannot be compared: theirs has music under it. Feeling was not judged by an ear.
 - A blind viewer saw only pictures: wanted for 30 years, borrowed name, police near = understood; that he is a CRIMINAL rests on the word WANTED alone, he reads as a likeable mystery man. Not understood: s14 s15 s23 s45 s61. Missing pictures: what he did, the moment he vanishes, him slipping away as police arrive. The spoken opening says "missing", not that he runs from the police.
+- Opening rebuilt as six calm scenes (plan: `opening.json`, 84 s, `"calm":true` on every layer, `"bossface":"lit"`): 20 shots, middle length 4.3 s (studied 4.1), blue/violet/magenta rule 52 % of pictures (was 96). A blind viewer without sound now says: bad man, sentenced to life, never served it, on the run, caught at the clinic under a borrowed name. Still open: light 54 (limit 50), middle forms 29-44 in rooms with several people (20.5), five joins of nineteen are soft.
+- What made the danger readable in one scene (`an_fugitive`): he rises behind the town with hands on the roofs, the court's paper, far flashes with ten candles instead of victims, the empty cell with DAYS SERVED 0 while he looks in from outside, the police light one step behind him while the years run.
+- People on hangers as "names to wear" look like hanged bodies: only empty clothes on a rail, above all in a story with real victims.
+- A drawer with a brief of one page, the place kit and `CALM=1 tools/preview.sh` made two scenes in about seven minutes; each needed one round of repairs, always hands or faces.

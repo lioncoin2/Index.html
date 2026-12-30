@@ -475,6 +475,7 @@ A name is something you can wear: every scene shows that one idea with another t
 | an_hinge | andrea17 | two theatre curtains close over the empty coat and hat; |
 | an_bank | andrea5 | Go back to August, twenty twenty-three, when the boss is still alive in his cell. |
 | an_thread | andrea35 | the gold thread from the bank runs as a line through the picture from left to right: over snow mountains on the shoulders of a mar |
+| an_fugitive | andrea36 | who he is and that he runs, calm places: he rises behind the town, court paper and far flashes with ten candles, empty cell, police light one step behind him while the years run |
 | an_wash | andrea11 | To understand what they find, you have to know how to wash money. |
 | an_rent | andrea31 | a friendly shop at night like a costume hire, window full of gentlemen made of cardboard with tie and empty speech bubble, each wi |
 | an_dolls | andrea6 | And behind that one account, investigators say, stand companies inside companies, in Gibraltar, in Panama, in the Cayman Islands. |

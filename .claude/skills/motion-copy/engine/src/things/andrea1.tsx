@@ -207,7 +207,7 @@ const calmClinic=({l,t,id}:any)=>{const [,c1=4.86,c2=9.82,c3=12.55]=l?.cues||[],
  sh=(x:number,y:number,a:number,b:number)=><path d={el(x,y,a,b)} fill="#d8506c" opacity={.45}/>,
  of=(i:number,q:V)=>st3?[.8,.1]:t>P[i]?q:[.6,0];
  return <Full><g transform={`translate(640,360) scale(${cam[2].toFixed(4)}) translate(${f1(-cam[0])},${f1(-cam[1])})`}>
-  <linearGradient id={id+'sk'} gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="540"><stop offset="0" stopColor="#ffa08c"/><stop offset=".5" stopColor="#ffbc94"/><stop offset="1" stopColor="#ffdca8"/></linearGradient><rect x={-320} y={-220} width={1920} height={1140} fill={`url(#${id}sk)`}/><Disc x={352} y={170} r={104} c="#fff08c" h="#fff6c8" o={.34}/>
+  <linearGradient id={id+'sk'} gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="540"><stop offset="0" stopColor="#d8346c"/><stop offset=".5" stopColor="#f8645c"/><stop offset="1" stopColor="#ffa468"/></linearGradient><rect x={-320} y={-220} width={1920} height={1140} fill={`url(#${id}sk)`}/><Disc x={352} y={170} r={104} c="#fff08c" h="#fff6c8" o={.34}/>
   {/* roofs: an officer behind each ridge */}
   {roofHead(id+'r0',t,0,pk(2),1.3,120,193,of(2,[.8,.6]))}
   {roofHead(id+'r1',t,2,pk(3),1.2,510,298,of(3,[.7,.6]))}
