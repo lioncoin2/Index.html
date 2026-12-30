@@ -558,6 +558,7 @@ A name is something you can wear: every scene shows that one idea with another t
 | n6_hospital | three2 | man walks through a hospital corridor past doctor and nurse; |
 | n6_station | three2 | man walks through a police station past officers and his own posters, turns to glass; cues smile, glass; |
 | n7_boy | near1 | two grown hands lower a hat over a child's eyes; he looks out changed; cue: change |
+| n7_gaze | near1 | a painted man in a gold frame, near, cracked glass; his eyes come round to us |
 | n7_above | near1 | men in hats round one table from straight above, light runs from each to the middle; cue: light |
 | n7_before | near1 | side of a frightened face, very near, a dark boss with lit eyes comes nearer |
 | n7_decide | near1 | side of a face under a hat, the moon in the eye, the lid falls, dark |
@@ -565,4 +566,4 @@ A name is something you can wear: every scene shows that one idea with another t
 | n7_alone | near1 | one lit house on the round earth, all towns talk past it, their lights go out; cue: out |
 | n7_older | near1 | in the round light a young face grows old, a hat comes down; cue: change |
 | n7_through | near1 | old man walks straight at us between two officers' backs, eyes go left and right |
-| n7_town n7_table n7_riina n7_vanish n7_phone n7_outline n7_station | near1 | the scene of the same name (n5_, n6_) with its near shot cut in; same cues |
+| n7_portrait n7_town n7_table n7_riina n7_vanish n7_phone n7_outline n7_station | near1 | the scene of the same name (n5_, n6_) with its near shot cut in; same cues |
