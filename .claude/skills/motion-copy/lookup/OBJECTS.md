@@ -534,3 +534,26 @@ A name is something you can wear: every scene shows that one idea with another t
 | n4_line | two2 | banknotes on washing lines before the moon, tub with foam; |
 | n4_street | two2 | street at night: company, flats, hotel, each with OWNER ?, hats behind the roofs; |
 | n4_empire | two2 | skyline of coin towers, notes fall, a giant hat rises behind it; |
+| n5_start | three1 | film projector, reels turn, a hand presses a red button, the beam goes on; cues press, beam; |
+| n5_portrait | three1 | portrait in a gold frame under a lamp, brass name plate, glass cracks; cues name, crack; |
+| n5_island | three1 | volcano island at dusk with towns, its smoke becomes a giant hat with eyes; cue hat; |
+| n5_say | three1 | three plates side by side: bowl of koshari, cup of coffee, silver lid with a hat under it; cues second, , third, lid; |
+| n5_kings | three1 | chess board, big king in a hat, small piece gets its own hat; cue hat; |
+| n5_town | three1 | old hill town at sunset, father puts his hat on his boy; cues name, camera, hat; |
+| n5_west | three1 | map of the island in depth, the west turns red under a hat; cues year, hat; |
+| n5_riina | three1 | giant boss in an armchair, eyes in the dark, a man comes and stands close; cues still, name, fist; |
+| n5_table | three1 | rows of men in hats round one glowing table; cues name, front row, light; |
+| n5_right | three1 | man grows out of a giant cuff and points, houses fall and are crossed out; cues man, first cross; |
+| n5_judges | three1 | court with scales, two empty chairs with robe and candle, candles go out; cues year, robes, name, name, dark; |
+| n6_bombs | three2 | fuse runs past Rome, Florence and Milan, each is hit; cues three hits; |
+| n6_court | three2 | hand with gavel strikes, camera runs to an open dock with an empty chair; cues strike, chair; |
+| n6_ops | three2 | operations room: wall screens, crosshair on a man in a hat, rows of heads with headsets; cues man, lock; |
+| n6_raid | three2 | house cut open, four rooms light up, officers with torches find nobody; |
+| n6_vanish | three2 | man before a big moon turns to birds from the feet up, his hat falls; cues year, thought, birds, hat; |
+| n6_near | three2 | two towns on a bent green land with pins and a road, telescope looks away; cues pin, wide, second pin; |
+| n6_phone | three2 | kitchen, man with coffee, near old telephone gets a cobweb, cord is cut, globe crossed; cues web, cut, globe; |
+| n6_name | three2 | bell board with names, one flips to question marks, a card is struck out; cues flip, card; |
+| n6_wanted | three2 | street wall full of wanted posters, one ages; cues near, age, stamp; |
+| n6_outline | three2 | officer lights the wall, the young man of the poster turns to dust, the old one walks off; cues , dust; |
+| n6_hospital | three2 | man walks through a hospital corridor past doctor and nurse; |
+| n6_station | three2 | man walks through a police station past officers and his own posters, turns to glass; cues smile, glass; |
