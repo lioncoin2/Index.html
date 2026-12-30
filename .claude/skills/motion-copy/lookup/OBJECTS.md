@@ -517,3 +517,18 @@ A name is something you can wear: every scene shows that one idea with another t
 | n2_hunt | one2 | officers with torches pass house after house in the rain, years run, a dark man slips off; |
 | n2_chair | one2 | man at a drip, file with another name, the shadow on the wall is the boss; |
 | n2_cell | one2 | cell with barred window: he sits, then only his hat is left, the tape runs without a word; |
+| n3_board | two1 | investigator points at a wall of pictures, red threads run, years 2023-2026, files pile up; |
+| n3_square | two1 | evening square: he strolls past people who greet him, question marks, his giant shadow on the wall; |
+| n3_roots | two1 | small house, gold roots grow under it, towers hang from them; |
+| n3_world | two1 | planet edge: gold towns grow, coins jump between them, three plates; |
+| n3_grave | two1 | grave with a hat, day and night run, a tree of coins grows out of it; |
+| n3_system | two1 | gears and belts of money run, the chair before them holds only a hat; |
+| n3_safes | two1 | endless hall of safes, name plates flip to question marks; |
+| n4_empty | two2 | officer lights up the owner, who shrugs beside an empty safe, a moth flies out; |
+| n4_washers | two2 | three giant washers in a row, dirty money in, clean money out; |
+| n4_posters | two2 | wanted posters of one man, ten years older each, stamp on the last; |
+| n4_mountain | two2 | mountain of money into the clouds, two tiny officers, counter that never stops; |
+| n4_door | two2 | iron door shuts on him, plate THE END cracks, gold runs out under it; |
+| n4_line | two2 | banknotes on washing lines before the moon, tub with foam; |
+| n4_street | two2 | street at night: company, flats, hotel, each with OWNER ?, hats behind the roofs; |
+| n4_empire | two2 | skyline of coin towers, notes fall, a giant hat rises behind it; |

@@ -23,3 +23,17 @@ Result of the first take: 162 words in 68.9 s with its pauses, middle pitch 88 H
 - **Feet:** `walk={x/(92*s)}`, so a planted foot stays on its place; `settle` 0-1 ends a walk.
 - **A giant's hands** belong to a body: shoulders are seen first, then sleeve, cuff, back of the hand, fingers; same dark, same rim. The hands lift behind the roofs and come down before them.
 - **Nobody judges their own drawing.** The first minute was shown after the drawer's own look only, and the user found the faults. Every film with people goes in strips to `body-keeper` BEFORE the user sees it (first round here: 8 of 9 scenes refused, second 2 of 8).
+
+## Second part (`two1.tsx`, `two2.tsx`, 15 scenes, 92 s): an idea without a person needs one picture
+| said | drawn | kind |
+|---|---|---|
+| an empire grew while he hid | gold roots under his small house carry towers | `n3_roots` |
+| the money works after his death | tree of coins out of the grave, days run | `n3_grave` |
+| the system runs without him | gears and belts, a hat on an empty chair | `n3_system` |
+| nobody knows the owner | hall of safes, plates flip to `?` | `n3_safes` |
+| the owner is found, nothing to take | he shrugs, the safe is empty, a moth | `n4_empty` |
+| laundering | dirty into three washers, clean out; notes on a line | `n4_washers` `n4_line` |
+| the end is the beginning | iron door, THE END cracks, gold runs out under it | `n4_door` |
+- Pieces for any money story, exported by `two1.tsx`: `Coin` (q = turned), `Stack`, `Bundle`, `HAT`, `Stars`, `Cam`, `T1`, colours `AU`, `GN`.
+- Faults met: rows of coins in a grid read as wallpaper (every coin needs its own place, tilt, squash, size); straight gold lines read as sticks (use an s-curve and small side roots); round blobs are no continents (coast with bays, light inner land); what grows must be absent before its start, or its base line shows; falling notes cross the eyes of the hero (keep them to the sides); the light cone goes BEHIND paper on a wall.
+- Refused by `body-keeper` and repaired: a raised sleeve ends in a round sausage on the coat (give `pit={0..1}`, the cloth under the arm goes up with it); the far hand looked like another skin (now only a little darker); two people without a gesture are statues (each needs one: point, hand to the cap, greet); a man who only shrinks into a corridor walks on a treadmill (move him sideways, `walk` = way / (92*s)).

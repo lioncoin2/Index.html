@@ -1,0 +1,1240 @@
+{
+ "lang": "en",
+ "digits": "en",
+ "w": 1920,
+ "h": 1080,
+ "start": 0,
+ "pictures": {},
+ "rigs": {},
+ "exam": true,
+ "tail": 0,
+ "title": "The borrowed name, second part",
+ "duck": {
+  "hold": 0.45,
+  "low": 0.62
+ },
+ "lines": [
+  {
+   "id": "01x",
+   "text": "But investigators kept digging. For three more years.",
+   "sec": 5.0,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "02x",
+   "text": "What they found is that for thirty years, Matteo had lived in hiding, and almost nobody knew who he really was.",
+   "sec": 8.4,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "03x",
+   "text": "And yet, in those same thirty years, investigators say, an empire was growing.",
+   "sec": 6.1,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "04x",
+   "text": "Companies, real estate, hundreds of millions, scattered across the world.",
+   "sec": 5.7,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "05x",
+   "text": "And the worst part? Even after he died, investigators say, that money kept working, day after day.",
+   "sec": 8.4,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "06x",
+   "text": "Because Matteo had built a system we still suffer from today.",
+   "sec": 4.0,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "07x",
+   "text": "Billions of dollars spread around the world, and nobody knows who owns them.",
+   "sec": 4.8,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "08x",
+   "text": "And even when we do find the owner, there is nothing we can do.",
+   "sec": 3.6,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "09x",
+   "text": "The money has already passed through giant laundering networks, the kind that turn any dirty money clean.",
+   "sec": 6.7,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "10x",
+   "text": "So this is the story of a Mafia boss. Catching him took thirty years.",
+   "sec": 6.5,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "11x",
+   "text": "And that was still a million times easier than finding out how much he was worth.",
+   "sec": 4.8,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "12x",
+   "text": "Because today, when you catch a criminal, the story doesn't end. It has only just begun.",
+   "sec": 6.4,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "13x",
+   "text": "You'll learn what money laundering really is.",
+   "sec": 3.1,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "14x",
+   "text": "And you may be shocked that in your own country, there are companies, buildings, even luxury hotels whose real owner nobody knows.",
+   "sec": 8.7,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "15x",
+   "text": "So get ready. You're about to hear about billions, and about empires of power and money that are hard to even imagine.",
+   "sec": 10.2,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "world": "storm-violet",
+   "id": "s01",
+   "lines": [
+    "01x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n3_board",
+     "id": "n3_board",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 5.0,
+     "cues": [
+      0,
+      2.6
+     ]
+    }
+   ],
+   "tells": "an investigator at a wall of pictures, threads run between them, the year goes from 2023 to 2026",
+   "why": "second part, order of the source",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 22,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "paper/card",
+     "at": 0.35,
+     "o": 0.6
+    },
+    {
+     "kind": "paper/card",
+     "at": 0.85,
+     "o": 0.6
+    },
+    {
+     "kind": "paper/card",
+     "at": 1.3,
+     "o": 0.6
+    },
+    {
+     "kind": "pop",
+     "at": 1.7,
+     "o": 0.4
+    },
+    {
+     "kind": "paper/card",
+     "at": 2.2,
+     "o": 0.5
+    },
+    {
+     "kind": "book/place",
+     "at": 2.9,
+     "o": 0.5
+    },
+    {
+     "kind": "tick",
+     "at": 3.1,
+     "o": 0.6
+    },
+    {
+     "kind": "tick",
+     "at": 3.7,
+     "o": 0.6
+    },
+    {
+     "kind": "tick",
+     "at": 4.2,
+     "o": 0.6
+    }
+   ]
+  },
+  {
+   "world": "storm-violet",
+   "id": "s02",
+   "lines": [
+    "02x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n3_square",
+     "id": "n3_square",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 8.4,
+     "cues": [
+      0,
+      5.5,
+      4.5
+     ]
+    }
+   ],
+   "tells": "he walks over the evening square, people greet him and do not know him, his shadow is the boss",
+   "why": "second part, order of the source",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 22,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "cafe/busy",
+     "at": 0,
+     "o": 0.3,
+     "d": 8
+    },
+    {
+     "kind": "step/stone",
+     "at": 0.3,
+     "o": 0.45
+    },
+    {
+     "kind": "step/stone",
+     "at": 0.93,
+     "o": 0.45
+    },
+    {
+     "kind": "step/stone",
+     "at": 1.55,
+     "o": 0.45
+    },
+    {
+     "kind": "step/stone",
+     "at": 2.17,
+     "o": 0.45
+    },
+    {
+     "kind": "step/stone",
+     "at": 2.8,
+     "o": 0.45
+    },
+    {
+     "kind": "step/stone",
+     "at": 3.42,
+     "o": 0.45
+    },
+    {
+     "kind": "step/stone",
+     "at": 4.05,
+     "o": 0.45
+    },
+    {
+     "kind": "step/stone",
+     "at": 4.67,
+     "o": 0.45
+    },
+    {
+     "kind": "step/stone",
+     "at": 5.3,
+     "o": 0.45
+    },
+    {
+     "kind": "boom",
+     "at": 5.5,
+     "o": 0.7
+    },
+    {
+     "kind": "pop",
+     "at": 5.7,
+     "o": 0.4
+    },
+    {
+     "kind": "step/stone",
+     "at": 5.92,
+     "o": 0.45
+    },
+    {
+     "kind": "step/stone",
+     "at": 6.55,
+     "o": 0.45
+    },
+    {
+     "kind": "step/stone",
+     "at": 7.17,
+     "o": 0.45
+    }
+   ],
+   "join": {
+    "type": "wipe",
+    "d": 0.5
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s03",
+   "lines": [
+    "03x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n3_roots",
+     "id": "n3_roots",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 6.1,
+     "cues": [
+      0,
+      4.7
+     ]
+    }
+   ],
+   "tells": "small house at night, gold roots grow down from it and carry towers",
+   "why": "second part, order of the source",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 22,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "night/crickets",
+     "at": 0,
+     "o": 0.25,
+     "d": 2.5
+    },
+    {
+     "kind": "rise/tension",
+     "at": 0.6,
+     "o": 0.5
+    },
+    {
+     "kind": "coins/handful",
+     "at": 2.4,
+     "o": 0.5
+    },
+    {
+     "kind": "coins/handful",
+     "at": 3.7,
+     "o": 0.5
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s04",
+   "lines": [
+    "04x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n3_world",
+     "id": "n3_world",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 5.7,
+     "cues": [
+      0,
+      0.6,
+      1.7,
+      2.9
+     ]
+    }
+   ],
+   "tells": "over the edge of the planet gold towns grow, coins jump between them",
+   "why": "second part, order of the source",
+   "from": [
+    {
+     "film": "r1",
+     "shot": 3,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "thump/appear",
+     "at": 0.6,
+     "o": 0.7
+    },
+    {
+     "kind": "thump/appear",
+     "at": 1.7,
+     "o": 0.7
+    },
+    {
+     "kind": "boom",
+     "at": 2.9,
+     "o": 0.6
+    },
+    {
+     "kind": "coins/handful",
+     "at": 3.4,
+     "o": 0.5
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s05",
+   "lines": [
+    "05x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n3_grave",
+     "id": "n3_grave",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 8.4,
+     "cues": [
+      0,
+      4.8
+     ]
+    }
+   ],
+   "tells": "a grave with his hat, days and nights run, a tree of coins grows out of it",
+   "why": "second part, order of the source",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 22,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "wind/open",
+     "at": 0,
+     "o": 0.22,
+     "d": 5
+    },
+    {
+     "kind": "note/church_bell",
+     "at": 0.3,
+     "o": 0.45
+    },
+    {
+     "kind": "coin/drop",
+     "at": 4.9,
+     "o": 0.5
+    },
+    {
+     "kind": "coin/drop",
+     "at": 5.7,
+     "o": 0.5
+    },
+    {
+     "kind": "coins/handful",
+     "at": 6.5,
+     "o": 0.5
+    },
+    {
+     "kind": "coin/drop",
+     "at": 7.3,
+     "o": 0.5
+    }
+   ],
+   "join": {
+    "type": "fade",
+    "d": 0.5
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s06",
+   "lines": [
+    "06x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n3_system",
+     "id": "n3_system",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 4.0,
+     "cues": [
+      0
+     ]
+    }
+   ],
+   "tells": "gears turn and money runs on belts, on the chair before them lies only a hat",
+   "why": "second part, order of the source",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 71,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "factory/workshop",
+     "at": 0,
+     "o": 0.35,
+     "d": 4
+    },
+    {
+     "kind": "clock/mechanical",
+     "at": 0.1,
+     "o": 0.5
+    },
+    {
+     "kind": "boom",
+     "at": 0.15,
+     "o": 0.5
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s07",
+   "lines": [
+    "07x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n3_safes",
+     "id": "n3_safes",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 4.8,
+     "cues": [
+      0,
+      3.1
+     ]
+    }
+   ],
+   "tells": "through an endless hall of safes, all name plates turn to question marks",
+   "why": "second part, order of the source",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 71,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "whoosh/low",
+     "at": 0,
+     "o": 0.5
+    },
+    {
+     "kind": "lock/latch",
+     "at": 3.1,
+     "o": 0.6
+    },
+    {
+     "kind": "boom",
+     "at": 3.2,
+     "o": 0.6
+    },
+    {
+     "kind": "lock/latch",
+     "at": 3.4,
+     "o": 0.5
+    },
+    {
+     "kind": "lock/latch",
+     "at": 3.7,
+     "o": 0.4
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s08",
+   "lines": [
+    "08x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n4_empty",
+     "id": "n4_empty",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 3.6,
+     "cues": [
+      0,
+      2.2
+     ]
+    }
+   ],
+   "tells": "the owner stands in the torchlight and shrugs, his safe is empty",
+   "why": "second part, order of the source",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 71,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "door/creak",
+     "at": 0.15,
+     "o": 0.6
+    },
+    {
+     "kind": "wings/flap",
+     "at": 1.8,
+     "o": 0.4
+    },
+    {
+     "kind": "hit/drop",
+     "at": 2.35,
+     "o": 0.5
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s09",
+   "lines": [
+    "09x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n4_washers",
+     "id": "n4_washers",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 6.7,
+     "cues": [
+      0,
+      5.7
+     ]
+    }
+   ],
+   "tells": "dirty money goes through three giant washers and comes out clean",
+   "why": "second part, order of the source",
+   "from": [
+    {
+     "film": "r4",
+     "shot": 27,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "washing_machine/spin",
+     "at": 0,
+     "o": 0.45,
+     "d": 5.6
+    },
+    {
+     "kind": "bubble/rise",
+     "at": 1.2,
+     "o": 0.4
+    },
+    {
+     "kind": "bubble/rise",
+     "at": 3,
+     "o": 0.4
+    },
+    {
+     "kind": "shine/air",
+     "at": 5.7,
+     "o": 0.8
+    }
+   ],
+   "join": {
+    "type": "wipe",
+    "d": 0.5
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s10",
+   "lines": [
+    "10x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n4_posters",
+     "id": "n4_posters",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 6.5,
+     "cues": [
+      0,
+      4.3
+     ]
+    }
+   ],
+   "tells": "wanted posters of one man, ten years older each, the last one gets the stamp CAUGHT",
+   "why": "second part, order of the source",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 42,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "rain/street",
+     "at": 0,
+     "o": 0.3,
+     "d": 6.4
+    },
+    {
+     "kind": "paper/card",
+     "at": 0.4,
+     "o": 0.8
+    },
+    {
+     "kind": "paper/card",
+     "at": 1.5,
+     "o": 0.8
+    },
+    {
+     "kind": "paper/card",
+     "at": 2.6,
+     "o": 0.8
+    },
+    {
+     "kind": "paper/card",
+     "at": 3.65,
+     "o": 0.8
+    },
+    {
+     "kind": "stamp/press",
+     "at": 4.35,
+     "o": 1.2
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s11",
+   "lines": [
+    "11x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n4_mountain",
+     "id": "n4_mountain",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 4.8,
+     "cues": [
+      0,
+      2.6
+     ]
+    }
+   ],
+   "tells": "two tiny officers before a mountain of money, the counter does not stop",
+   "why": "second part, order of the source",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 33,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "coins/handful",
+     "at": 0.2,
+     "o": 0.7
+    },
+    {
+     "kind": "ticktock",
+     "at": 0.7,
+     "o": 0.4
+    },
+    {
+     "kind": "coins/handful",
+     "at": 1.5,
+     "o": 0.6
+    },
+    {
+     "kind": "coins/handful",
+     "at": 3,
+     "o": 0.6
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s12",
+   "lines": [
+    "12x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n4_door",
+     "id": "n4_door",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 6.4,
+     "cues": [
+      0,
+      3.3,
+      4.7
+     ]
+    }
+   ],
+   "tells": "an iron door shuts on him, THE END cracks, gold runs out under the door",
+   "why": "second part, order of the source",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 71,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "door/creak",
+     "at": 0.6,
+     "o": 0.6
+    },
+    {
+     "kind": "gate/metal",
+     "at": 3.2,
+     "o": 1
+    },
+    {
+     "kind": "boom/heavy",
+     "at": 3.3,
+     "o": 0.9
+    },
+    {
+     "kind": "coins/handful",
+     "at": 5,
+     "o": 0.7
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s13",
+   "lines": [
+    "13x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n4_line",
+     "id": "n4_line",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 3.1,
+     "cues": [
+      0
+     ]
+    }
+   ],
+   "tells": "banknotes hang on washing lines before the moon",
+   "why": "second part, order of the source",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 22,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "wind/open",
+     "at": 0,
+     "o": 0.25,
+     "d": 3.1
+    },
+    {
+     "kind": "bubble/rise",
+     "at": 0.4,
+     "o": 0.5
+    },
+    {
+     "kind": "drip/plink",
+     "at": 1.6,
+     "o": 0.5
+    }
+   ],
+   "join": {
+    "type": "wipe",
+    "d": 0.5
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s14",
+   "lines": [
+    "14x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n4_street",
+     "id": "n4_street",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 8.7,
+     "cues": [
+      0,
+      3.1,
+      4.0,
+      5.3,
+      7.3
+     ]
+    }
+   ],
+   "tells": "a street like yours: company, flats, hotel, nobody knows the owner",
+   "why": "second part, order of the source",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 22,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "city/distant",
+     "at": 0,
+     "o": 0.3,
+     "d": 8.6
+    },
+    {
+     "kind": "step/stone",
+     "at": 0.3,
+     "o": 0.45
+    },
+    {
+     "kind": "step/stone",
+     "at": 0.91,
+     "o": 0.45
+    },
+    {
+     "kind": "step/stone",
+     "at": 1.51,
+     "o": 0.45
+    },
+    {
+     "kind": "step/stone",
+     "at": 2.12,
+     "o": 0.45
+    },
+    {
+     "kind": "step/stone",
+     "at": 2.72,
+     "o": 0.45
+    },
+    {
+     "kind": "pop",
+     "at": 3.25,
+     "o": 0.5
+    },
+    {
+     "kind": "step/stone",
+     "at": 3.33,
+     "o": 0.45
+    },
+    {
+     "kind": "step/stone",
+     "at": 3.94,
+     "o": 0.45
+    },
+    {
+     "kind": "pop",
+     "at": 4.05,
+     "o": 0.5
+    },
+    {
+     "kind": "step/stone",
+     "at": 4.54,
+     "o": 0.45
+    },
+    {
+     "kind": "pop",
+     "at": 5,
+     "o": 0.5
+    },
+    {
+     "kind": "step/stone",
+     "at": 5.15,
+     "o": 0.45
+    },
+    {
+     "kind": "step/stone",
+     "at": 5.75,
+     "o": 0.45
+    },
+    {
+     "kind": "step/stone",
+     "at": 6.36,
+     "o": 0.45
+    },
+    {
+     "kind": "step/stone",
+     "at": 6.97,
+     "o": 0.45
+    },
+    {
+     "kind": "boom",
+     "at": 7.3,
+     "o": 0.6
+    },
+    {
+     "kind": "step/stone",
+     "at": 7.57,
+     "o": 0.45
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s15",
+   "lines": [
+    "15x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n4_empire",
+     "id": "n4_empire",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 10.2,
+     "cues": [
+      0,
+      2.8,
+      4.2
+     ]
+    }
+   ],
+   "tells": "towers of coins, notes fall, behind them the giant hat rises",
+   "why": "second part, order of the source",
+   "from": [
+    {
+     "film": "r1",
+     "shot": 3,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "paper/card",
+     "at": 0.6,
+     "o": 0.4
+    },
+    {
+     "kind": "riser",
+     "at": 2.6,
+     "o": 0.4
+    },
+    {
+     "kind": "boom/heavy",
+     "at": 6,
+     "o": 0.6
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  }
+ ]
+}
