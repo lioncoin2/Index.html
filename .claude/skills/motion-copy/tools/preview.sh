@@ -4,6 +4,7 @@
 # SOFT='{"at":[x,y]}' in front: with the soft finish, light at x,y (SOFT=1 = light from above)
 # TALL=1 in front: tall pictures (720x1280, wrapped in <Tall>), for phone films
 # MUTE=1 in front: without writing, one file per moment (OUT_1.jpg ..), for rules.py picture
+# CALM=1 in front: the layer switch "calm":true (things/calm.tsx); BOSS=lit: the film switch "bossface"
 # MARKUP=file.json in front: also keeps the drawn svg text, for experiments
 # preview.sh ba OUT.jpg OLD.jpg NEW.jpg [OLD NEW ...]            before / after, side by side, for the user
 S="$(cd "$(dirname "$0")/.." && pwd)"; C="$HOME/.cache/motion-copy"; PY="$C/venv/bin/python"
@@ -15,13 +16,13 @@ for i,f in enumerate(L):
 O.save(o,quality=90)
 P
 fi
-[ $# -ge 4 ] || { sed -n 2,7p "$0"; exit 2; }
+[ $# -ge 4 ] || { sed -n 2,8p "$0"; exit 2; }
 O="$(realpath -m "$1")"; N=$2; F=$3; shift 3; W="$(mktemp -d "$C/pv.XXXX")" || exit 1; ln -s "$S/engine/src" "$W/src"; ln -s "$C/node_modules" "$W/node_modules"
 [ -n "$FILM" ] && "$PY" "$S/tools/film.py" cues "$FILM" > "$W/cues.json" || echo '{}' > "$W/cues.json"
 cat > "$W/a.tsx" <<'T'
-import React from 'react';import {renderToStaticMarkup as R} from 'react-dom/server';import {writeFileSync,readFileSync} from 'fs';
+import React from 'react';import {renderToStaticMarkup as R} from 'react-dom/server';import {writeFileSync,readFileSync} from 'fs';import {Calm} from './src/things/calm';if(process.env.BOSS)(globalThis as any).__bossface=process.env.BOSS;
 const C=JSON.parse(readFileSync('cues.json','utf8')),[file,...a]=process.argv.slice(2),M:any=await import('./src/things/'+file),G=M[file]||M.default;(globalThis as any).__mute=!!process.env.MUTE;const TL=!!process.env.TALL,TW=TL?720:1280,TH=TL?1280:720,TV=TL?'-100 -177.7778 200 355.5556':'-100 -56.25 200 112.5';
-const O=JSON.stringify(a.map((q,i)=>{const [k,t]=q.split('@');if(!G[k])throw 'no kind '+k+' in '+file;return R(<svg xmlns="http://www.w3.org/2000/svg" width={TW} height={TH} viewBox={TV}>{G[k]({t:+t,id:'z'+i,l:{...(C[k]||{}),kind:k}})}</svg>)}));writeFileSync('o.json',O);if(process.env.MARKUP)writeFileSync(process.env.MARKUP,O);
+const O=JSON.stringify(a.map((q,i)=>{const [k,t]=q.split('@');if(!G[k])throw 'no kind '+k+' in '+file;const CA=!!process.env.CALM,K=()=>G[k]({t:+t,id:'z'+i,l:{...(C[k]||{}),kind:k,calm:CA}});return R(<svg xmlns="http://www.w3.org/2000/svg" width={TW} height={TH} viewBox={TV}>{CA?<Calm.Provider value={true}><K/></Calm.Provider>:G[k]({t:+t,id:'z'+i,l:{...(C[k]||{}),kind:k}})}</svg>)}));writeFileSync('o.json',O);if(process.env.MARKUP)writeFileSync(process.env.MARKUP,O);
 T
 cat > "$W/b.js" <<'T'
 const {chromium}=require('playwright'),fs=require('fs');(async()=>{const [out,cols]=process.argv.slice(2),L=JSON.parse(fs.readFileSync('o.json')),n=+cols||2,W=process.env.TALL?720:1280,H=process.env.TALL?1280:720,D='node_modules/@fontsource/ibm-plex-sans-arabic/files/';
