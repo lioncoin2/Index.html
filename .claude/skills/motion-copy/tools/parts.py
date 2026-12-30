@@ -20,7 +20,7 @@ def objects(L):
     return o
 def bodies():
     """kind -> (file, text of its drawing), piece -> (file, text)"""
-    K,N={},{}
+    K,N,later={},{},{}
     for p in sorted(glob.glob(T+'*.tsx')):
         s=open(p).read(); b=os.path.basename(p); m=list(re.finditer(r'^ (?:/\*\*.*?\*/\s*)?([a-z]\w*):\(',s,re.M|re.S))
         for x,y in zip(m,m[1:]+[None]): K[x[1]]=(b,s[x.start():y.start() if y else len(s)])
@@ -34,6 +34,10 @@ def bodies():
         for k,a in re.findall(r"(\w+):W\((.*?\]\])\)(?=[,}])",s):   # a kind that plays another one and cuts into near shots: n7_town:W(three1,'n5_town',(l,D,c)=>[[from,to,boy]])
             h=[re.search(rf'^const {n}\s*(?::any)?=.*?(?=^(?:export )?const |\Z)',s,re.M|re.S) for n in dict.fromkeys(re.findall(r',([a-z]\w+)(?=[\],])',a))]
             K[k]=(b,''.join(x[0] for x in h if x))
+        for x in re.finditer(r"^ .*\bbridge\(.*$|^ n\d_\w+:W\(.*$",s,re.M):   # a scene that changes into the next one: n8_kings:bridge(W(three1,'n5_kings',..),in,out), n8_table:bridge(Pt.n7_table,..): read the played scene and the near shots
+            for q in re.finditer(r"(\w+):(?=(?:bridge|W)\()(.*?)(?=,? \w+:(?:bridge|W)\(|$)",x[0]):
+                h=[re.search(rf'^const {n}\s*(?::any)?=.*?(?=^(?:export )?const |\Z)',s,re.M|re.S) for n in dict.fromkeys(re.findall(r',([a-z]\w+)(?=[\],])',q[2]))]
+                later[q[1]]=(b,''.join(z[0] for z in h if z),re.findall(r"\b(n\d_\w+)",q[2]))
         m=list(re.finditer(r'^(?:K\.|const )?([a-z]\w*)(?::any)?\s*[:=]\s*\(\{l[,}]',s,re.M))   # K.name=({l,t,id})=>  const name=({l,..})=>  name:({l,..})=>
         for x in m:
             if re.search(rf'\b(?!{x[1]}\b)\w+:(?:\([^)]*\)=>)?{x[1]}\b',s) or re.search(rf'=><?{x[1]}\b',s): continue   # only the inside of a kind with another name
@@ -49,6 +53,7 @@ def bodies():
                 if '<' in K.get(k,('',''))[1]: continue
                 h=re.search(rf'^(?:export )?const {a}\s*(?::any)?=.*?(?=^(?:export )?const |^export default|\Z)',s,re.M|re.S)
                 if h: K[k]=(b,h[0])
+    for k,(b,x,v) in later.items(): K[k]=(b,x+''.join(K[z][1] for z in v if z in K))
     return K,N
 def scenes(d):
     p=d+'/film.json'; return json.load(open(p))['scenes'] if os.path.exists(p) else []

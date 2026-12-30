@@ -567,3 +567,13 @@ A name is something you can wear: every scene shows that one idea with another t
 | n7_older | near1 | in the round light a young face grows old, a hat comes down; cue: change |
 | n7_through | near1 | old man walks straight at us between two officers' backs, eyes go left and right |
 | n7_portrait n7_town n7_table n7_riina n7_vanish n7_phone n7_outline n7_station | near1 | the scene of the same name (n5_, n6_) with its near shot cut in; same cues |
+| n8_lens | near2 | the lens of a projector from the front, its blades turn open, light flickers on |
+| n8_bowl | near2 | a full bowl of koshari on a striped cloth from straight above, a fork comes and takes |
+| n8_cup | near2 | coffee from straight above, a lump of sugar falls, rings run, the cream turns |
+| n8_flame | near2 | one candle flame very near, goes out, the wick glows, smoke climbs; cue: out |
+| n8_fuse | near2 | a spark eats along a thick fuse, roofs run by behind |
+| n8_listen | near2 | listener with headset in blue screen light, crosshair mirrored in the glasses |
+| n8_slit | near2 | shutters of a quiet southern house open a hand wide, a hat and two eyes look out, they shut |
+| n8_bell | near2 | a finger rings a bell, the name plate beside it (ANDREA) |
+| n8_doctor | near2 | a doctor's face from the front, looks, blinks, smiles, while a man in a hat passes between us, WANTED behind |
+| n8_start n8_portrait n8_island n8_say n8_kings n8_west n8_riina n8_table n8_right n8_judges n8_bombs n8_court n8_ops n8_raid n8_vanish n8_near n8_phone n8_name n8_hospital | near2 | the scene of the same name with its near shots, and with the change into the next scene; same cues |

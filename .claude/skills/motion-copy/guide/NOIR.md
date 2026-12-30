@@ -70,4 +70,10 @@ The first cut had good colours and light (likeness by eye 7.5 of 10) but weak mo
 - **The music follows the story** (`score.py` of the film): the bed stays, each part gets its own layer in the same key: music box for the child, slow steps for the boss, clock and bass for the hunt, only air for the dead, warm plucks for the quiet life.
 - A wall of posters or pictures never hangs dead: gusts pass from one to the next, moths at the lamp, the camera creeps on after it has arrived. `freezedetect` over .7 s = refused.
 - Same person, same clothes and hat in the wide and in the near shot; look at both side by side before rendering.
-Models: `near1.tsx` (`W` plays the old scene and cuts into the near shot).
+- **One scene becomes the next** (`bridge(kind, in, out)` in `near2.tsx`): in the last .36 s a round thing of this scene (lamp, eye, moon, hat) grows over the picture, in the first .5 s of the next it shrinks into a thing of the same shape there (light -> lamp over the portrait, glowing eye -> sun, hat -> hat of the king, moon -> sun). Three flat rings, light to deep. At most every second cut; the other cuts stay hard.
+- **Near shot of an old scene** (`zoom(set,kind,from,to,k0,k1)`): only where its drawing carries it. Nearness shows old faults: a fingertip that never touched the button, a gavel beside its block, a wrist lying on its cuff. Look at the moment of contact in both distances.
+- A hand that holds a stick from the side: back of the hand, then the handle right through with its end showing behind, then four fingers over it, thumb on top, sleeve LAST so that the wrist goes into it. The kit pose `grip` alone looks like a skewer when large.
+- A head from behind: hair cut round at the nape, both ears, neck, collar; never a bare oval.
+- Films carry **no burnt-in subtitles** (order of the user); place names, dates and labels stay.
+- Joined parts take their sound from the approved mixes only, never from the rendered picture files; compare likeness and loudness before delivery.
+Models: `near1.tsx` (`W` plays the old scene and cuts into the near shot), `near2.tsx` (`zoom`, `bridge`).
