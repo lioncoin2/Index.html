@@ -68,4 +68,6 @@ The first cut had good colours and light (likeness by eye 7.5 of 10) but weak mo
 - A wall behind a person is quiet: joints one tone darker than the stones (`"hush":true` on the layer), not black.
 - A hat hides all hair above its brim. A cup stops at the lip and tips: then its bottom shows, never the coffee. Fingers under a brim are drawn before the hat, the thumb after it.
 - **The music follows the story** (`score.py` of the film): the bed stays, each part gets its own layer in the same key: music box for the child, slow steps for the boss, clock and bass for the hunt, only air for the dead, warm plucks for the quiet life.
+- A wall of posters or pictures never hangs dead: gusts pass from one to the next, moths at the lamp, the camera creeps on after it has arrived. `freezedetect` over .7 s = refused.
+- Same person, same clothes and hat in the wide and in the near shot; look at both side by side before rendering.
 Models: `near1.tsx` (`W` plays the old scene and cuts into the near shot).
