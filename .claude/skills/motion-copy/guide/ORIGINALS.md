@@ -33,7 +33,7 @@ Studied films: light 19-49 of 100, 29-78 % dark; ONE hue rules, only people and 
 ### Calm places (H15, H16): softer and simpler
 1. Same people and movement, quiet place: layer `"calm":true`; the place asks `useCalm()` (`things/calm.tsx`: `Field Disc TownMass Rise`): one ground colour, near tones, two to four large silhouettes, one light. Models `an_porsche an_farm an_bank an_silver`.
 2. Only what the sentence names or somebody touches: no rows of windows, bricks, pipes, bystanders.
-3. Final colours, no `deep`: `"soft":{"at":[x,y],"glow":0.7}`. Hue by turns: red street, green day, emerald bank, teal hall; violet only for night or secret.
+3. Final colours, no `deep`: `"soft":{"at":[x,y],"glow":0.7}`. Hue by turns: red, green, emerald, teal; violet for night or secret.
 4. The hero keeps his details and our own face (H7a).
 
 ## 1. People
