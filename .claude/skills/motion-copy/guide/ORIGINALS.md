@@ -31,10 +31,10 @@ Studied films: light 19-49 of 100, 29-78 % dark; ONE hue rules, only people and 
 6. **Measure five scenes before drawing the rest:** `tools/light.py check PIC ..`.
 
 ### Calm places (H15, H16): softer and simpler
-1. Same people and movement, quiet place: layer `"calm":true`; the place asks `useCalm()` (`things/calm.tsx`: `Field Disc TownMass Rise`): one ground colour in near tones, two to four large silhouettes, one big light. Models `an_porsche an_farm an_bank an_silver`.
+1. Same people and movement, quiet place: layer `"calm":true`; the place asks `useCalm()` (`things/calm.tsx`: `Field Disc TownMass Rise`): one ground colour, near tones, two to four large silhouettes, one light. Models `an_porsche an_farm an_bank an_silver`.
 2. Only what the sentence names or somebody touches: no rows of windows, bricks, pipes, bystanders.
 3. Final colours, no `deep`: `"soft":{"at":[x,y],"glow":0.7}`. Hue by turns: red street, green day, emerald bank, teal hall; violet only for night or secret.
-4. The hero keeps every detail and our own face (H7a).
+4. The hero keeps his details and our own face (H7a).
 
 ## 1. People
 **Large faces: the eight approved ones are the model** (`things/faces.tsx`: `FaceBig`; kinds `faceeffort facefear facedoubt facesorrow facewonder faceanger facebliss facepain`; pictures locked in `look_lock.json`). The user chose them and their colours; no judge and no number overrides that. First the event, then its feeling, then its row in `library/face_worlds.json`: ONE light colours skin, hair, clothes and room together, a second large area stands against it, one small thing clashes. The same person changes colour when the feeling changes, and keeps skull, hair form and clothes, so that they are recognised. Folds, a shaped nose and fingers as in the eight are right there.
