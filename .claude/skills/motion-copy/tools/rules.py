@@ -148,7 +148,7 @@ def check(d):
         if bad: w=sorted(zip(A,tm),key=lambda x:x[0][k],reverse=v>hi)[:6]; print('       worst:',' '.join(f"{s['id']}={x[k]:.2f}" for x,s in w),'->',how); 
     v=change(A); bad=v<T['change'][0]; n+=bad; out['C9']=round(v,2); print(f"{'C9':5}{'neighbours differ in hue or light':32}{v:6.2f}  {T['change'][0]} - 1  {'BROKEN' if bad else 'kept'}")
     import hues; m,o=hues.check(A,[s['id'] for s in tm],{s['id']:(s.get('law') or {})|({'H2':'approved face','H4':'approved face'} if s.get('face') else {}) for s in F['scenes']}); out|=o
-    import light; print(); lit=F.get('look') in('bright','night') or '/motion-copy/example/' in os.path.abspath(d)+'/'; deep=light.show([(f'/{s["id"]}.jpg',light.m(f)) for f,s in zip(fs,tm)]) or lit
+    import light; print(); lit=F.get('look') in('bright','night') or '/motion-copy/example/' in os.path.abspath(d)+'/'; deep=light.show([(f'/{s["id"]}.jpg',light.m(f)) for f,s in zip(fs,tm)]) or lit; deep=(light.variety(fs) or lit) and deep
     if not deep: E.append('H14 not as deep as the studied films (above)')
     [print('BROKEN',e) for e in E]; ok=not E and n<=T['allowed'] and m<=1; J={}
     if os.path.exists(d+'/laws.json'): J={k:v for k,v in json.load(open(d+'/laws.json')).items() if k in('judge','user','eyes','bodies','told')}

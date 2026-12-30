@@ -95,6 +95,7 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - All 68 scenes were drawn before one was measured beside the studied films: light 66 instead of 19-49, 4 % dark instead of 29-78. The user saw it at once. Measure five scenes, then draw (`tools/light.py`, law H14). `borrowed-name 10`
 - Darkening a finished picture works shape by shape, not as a veil: large far shapes one deep hue, people and pages untouched. A page or person that was not marked `data-fg` sinks into the wall. `borrowed-name 11`
 - Yellow and orange walls pulled down in light turn to olive mud: large ones take the ruling hue, small ones go to amber (`deep.ts`). Sand keeps its yellow only when the scene stays light (`k` .15). `borrowed-name 12`
+- The user saw 12 studied pictures beside 12 of ours: not the same style. Cause was in our own laws: H10 asked for 15-30 small things, Deep light forbade green and yellow, and "something new every 3 s" was answered with a camera that never stops. Laws H10, H15, H16, H17 changed. `borrowed-name 14`
 - Dark blurred shapes in the corners give a first plane, but the same four corners in every scene are seen as a pattern: other corners, sizes and softness for every scene. `common 2`
 - Copies are the same body at .9 of the brightness and in another hue; darker copies turn to mud. `crowd 8`
 - A turn to red of a whole picture: matrix on everything, but the crowd of points keeps a little of its own hue (.36 of red from green), else the picture falls from 250 tones to 180. `crowd 10`
@@ -323,6 +324,7 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - A thing must not appear in one frame: let it fall in, walk out from behind something or grow; safe, police and desk had popped up. `borrowed-name 3`
 - When one picture stays longer than 3 s, show the second half of the sentence in it ("come by later": the hands of a small clock run from sun to moon beside the cheese). `borrowed-name 5`
 - Pages that turn or nights that pass quickly strobe: two soft ones say the same as eight. `borrowed-name 6`
+- A filter over a finished picture cannot make it calm; leaving out the place's small things can (four scenes, `things/calm.tsx`), and it takes less code than the crowded place did. `borrowed-name 15`
 - A key goes INTO the lock: cut it off at the keyhole and turn it, never lay it over the plate. `common 1`
 - A thought is read, not seen: the picture holds still for 12 s, only letters come (13-14 a second). The woven ground lies at half strength and moves a third as fast as in busy scenes, else it steals the reading. `crowd 1`
 - Growing upwards = camera and lines rise together; platforms with small ones and labyrinths are carried by the lines, each arrives .4-.6 s after the line that holds it. `crowd 2`

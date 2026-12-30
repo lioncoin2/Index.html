@@ -11,6 +11,7 @@ import {box,rp} from './rich1';
 import {tubeOf,limbPath} from './bodies';
 import {elbowOf} from './grasp';
 import {step} from './act';
+import {useCalm,Field,Disc,TownMass,Rise} from './calm';
 import {WingBird} from './wheels';
 import {CAST,OfficerHead} from './andreacast';
 type V=number[];
@@ -132,6 +133,12 @@ const Cloud=({x,y,s,c}:any)=><g transform={mv(x,y,s)}><path d={lobes([[-70,0,30]
 
 /* ================================================================ THE FARM */
 export const HillFarm=({id,t=0,b=t,at=[640,360,1],night=0,ear=0,lens=0,guard=0,stare=0,lookAt=[0,0],behind,children}:any)=>{const q=dark(night),qf=dark(night,.9),fr=(i:number)=>ez(stare*1.6-i*.12),SH=(i:number,p:any)=>{const u=fr(i);return <Sheep key={i} id={id+'sh'+i} t={t} {...p} front={Math.max(u,p.front||0)} graze={(p.graze||0)*(1-u)} look={u>.5?[0,0]:p.look} lid={u>.5?.36:p.lid??.3}/>};
+ if(useCalm())return <g><Field id={id} c={['#0cb4d4','#5ce0dc','#c4fce0']}/><Lay at={at} d={.12}><Disc x={250} y={130} r={84} o={.3}/><Cloud x={930+t*3} y={110} s={1.25} c={['#f4fff4','#c8f4ec']}/></Lay>
+  <Lay at={at} d={.45}><Rise x={240} y={470} w={900} h={110} c="#34c890"/><Rise x={1180} y={480} w={800} h={170} c="#1cb488"/></Lay>
+  <Lay at={at}><path d={hill(-360,1740,500,14,1.1)} fill="#0c9c78"/><OliveTree id={id+'ol'} t={t} b={b} x={640} y={520} s={.95} lens={lens} look={[.6*S(t*2.6),.3*S(t*1.9)]} q={(c:string)=>c}/>{behind}
+   <path d={`M-340,${f1(top(-340)+6)}`+N(34).map(i=>`L${-280+i*60},${f1(top(-280+i*60)+5)}`).join('')+'L1700,640H-340Z'} fill="#0c6c84"/><path d={`M-340,${f1(top(-340)+6)}`+N(34).map(i=>`L${-280+i*60},${f1(top(-280+i*60)+5)}`).join('')} {...RD} stroke="#2c9ca4" strokeWidth={12}/><EarStone x={694} y={548} s={.98} ear={ear} t={t} q={(c:string)=>c}/>
+   <path d="M-360,612C-100,596 200,620 520,608C860,596 1200,618 1700,606V1100H-360Z" fill="#0c8c60"/><path d="M-360,680C0,654 300,694 700,672C1060,654 1300,682 1700,666V1100H-360Z" fill="#0c7458"/>
+   {children}<FleeceGuard id={id+'gd'} t={t} x={856} y={676} s={.95} up={guard} look={stare>.5?[0,0]:[.7*S(t*1.7),-.1]}/></Lay><Lay at={at} d={1.35}>{SH(0,{x:1240,y:800,s:1.75,kind:0,f:-1,look:[-.5,-.2],front:.35,lid:.42})}</Lay></g>;
  return <g><Sky id={id} n={night} sun={[150-(at[0]-640)*.06,140-(at[1]-360)*.06]} moon={[1080,110]} t={t}/>
  <Lay at={at} d={.12}>{[[420,70,.8],[900,120,1.05],[1230,50,.7],[-40,250,.8]].map(([x,y,s],i)=><Cloud key={i} x={x+t*3} y={y} s={s} c={[qf('#fffadc'),qf('#ffdcb4')]}/>)}{[0,1,2].map(i=><WingBird key={i} t={b} x={760+i*44+t*5} y={86+i*17} k={.42} c={q('#7c50dc')} i={i}/>)}</Lay>
  <Lay at={at} d={.28}><path d={hill(-300,1620,318,44,.6)} fill={qf('#b488f4')}/><g transform="translate(560,270)"><path d={box(-60,-24,30,40,4)+box(-26,-34,26,50,4)+box(4,-22,34,40,4)+box(42,-30,24,46,4)+'M-14,-34V-60L-3,-76L8,-60V-34Z'} fill={qf('#e0b0fc')}/><path d={[[-50,-8],[-18,-18],[14,-6],[50,-14],[-6,-48]].map(([x,y])=>box(x,y,7,9,2)).join('')} fill={night>.4?'#ffec7c':qf('#7c48cc')}/></g><path d={hill(-300,1620,362,40,2.7)} fill={qf('#8c58e4')}/><path d={hill(-300,1620,420,30,2.9)} fill={qf('#7844d4')} opacity={.7}/></Lay>

@@ -218,6 +218,7 @@ def check(quiet=False):
         ev=events(s)+[L]; g=max((b-a,a) for a,b in zip(ev,ev[1:])) if len(ev)>1 else (L,0)
         z=PULSE.get(s['id'])   # measured on the draft by draft.py pulse: a whole picture has its beats inside
         if z and abs(z['len']-L)<.12*L and z.get('kind')==s['layers'][0].get('kind'): g=(z['same'],z['same_at'])
+        if z and z.get('median',0)>3.3 and abs(z['len']-L)<.12*L: W.append(f"{n}: the camera never rests (change {z['median']}, limit 3.3, studied 1.3): let it arrive and stay, law H17")
         if g[0]>3.2 and not P.get('exam'): E.append(f'{n}: nothing new happens for {g[0]:.1f} s from {g[1]:.1f} s (limit 3.2)')
         if L>14: W.append(f'{n}: {L:.0f} s long (reference film: about 8 s)')
         sig=(s.get('camera') and 'cam',(s.get('join') or {}).get('type'),tuple(sorted({l['type'] for l in s['layers'] if l['type'] not in('shade','specks','glow','clouds')})));

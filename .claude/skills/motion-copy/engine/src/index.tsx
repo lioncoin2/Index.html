@@ -3,7 +3,9 @@ import React from 'react';
 import {registerRoot,Composition,AbsoluteFill,Audio,Img,Sequence,staticFile,useCurrentFrame,random,interpolate,Easing} from 'remotion';
 import '@fontsource/ibm-plex-sans-arabic/500.css'; import '@fontsource/ibm-plex-sans-arabic/700.css';
 import FILM from './film.json';
-import {Thing} from './objects';
+import {Thing as Thing0} from './objects'; import {Calm} from './things/calm';
+/** "calm":true on a layer: its place is drawn quiet (things/calm.tsx) */
+const Thing=(p:any)=>p.l.calm?<Calm.Provider value={p.l.calm}><Thing0 {...p}/></Calm.Provider>:<Thing0 {...p}/>;
 import {Lit,Grade} from './things/hand'; import {Soft} from './things/soft';
 (globalThis as any).__bodies=(FILM as any).bodies;(globalThis as any).__mute=!!(FILM as any).mute;
 const F:any=FILM, TALL=F.h>F.w, W=TALL?720:1280,H=TALL?1280:720,FONT='IBM Plex Sans Arabic', C={extrapolateLeft:'clamp' as const,extrapolateRight:'clamp' as const};

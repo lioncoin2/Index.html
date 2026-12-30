@@ -9,10 +9,10 @@ The look the user has already approved in other pictures (`library/look_lock.jso
 | `bright`, only by name | «ألوان أكثر» | strong colours everywhere, four or five families, rich rooms, round toy-like forms with a soft run of colour, ground coloured, not black; no `"soft"` | kinds `h_..`, `bright1-8.tsx` |
 | `night`, only when asked for by name | «ألوان أغمق» | one light, the rest sinks into nearly black (H12), few large forms, `"soft"` finish | kinds `n_..`, `night1-3, 6-8.tsx` |
 
-The user, after whole films in `bright` and `night`: the colours of `bright` please, but it has too few details; the details of `night` please, but not its colours. After a trial of three scenes: take only the details of the dark one and give them the many colours. The marks for `night` below do not decide. One film, one look.
+The user: details of `night`, colours of `bright`; later: softer and simpler ("Calm places"). The marks for `night` below do not decide. One film, one look.
 
 ### How `rich` is painted
-1. **Draw as for `night`, paint as for `bright`:** same room, same things, same light and shadow shapes, nothing left out, nothing blurred away. An empty or blurred wall is a fault.
+1. **Draw as for `night`, paint as for `bright`:** same room, same things, same light and shadow shapes, nothing left out, nothing blurred away. A blurred wall is a fault; a calm one with large silhouettes is right (H16).
 2. **Colours by group, never by a filter over the picture** (tried: pupils and writing vanish, everything gets one hue): ground, room, people, helpers, hero. Ground and room are two different families that both differ from the hero's.
 3. The hero keeps his colours, also his dark parts (numbers, mouth, pupils, writing). Only what stands round him gets lighter.
 4. Ground = a run of three to five strong colours or one strong colour in three tones. No black, no brown, no grey; the darkest large area is a clear indigo, violet or teal (lightness 25 or more). Cast shadows deep violet or blue. Near cropped things at the edge: plum or violet, not black.
@@ -22,13 +22,20 @@ The user, after whole films in `bright` and `night`: the colours of `bright` ple
 8. Small dark flying things (papers, stones, birds) in front of the picture: middle blue or violet with a light side, never navy blocks over the whole frame. Sections 1, 2, 4, 5 hold for all three (in `bright` a run of colour inside a large form is welcome); section 3 is written for `night`, of it `bright` keeps: one source named before drawing, one hero, the camera moves its place.
 
 ### Deep light: the standard finish of `rich` (H14)
-Measured after the user saw it: our film light 66 of 100, 4 % dark; the studied ones 19-49 and 29-78 %. Half of their picture is nearly black-violet, ONE hue rules, only people and lamps shine.
+Studied films: light 19-49 of 100, 29-78 % dark; ONE hue rules, only people and lamps shine.
 1. Paint bright and in full detail as above; the engine lowers each SHAPE (`things/deep.ts`): large far ones to a deep tone of one hue, small ones half, near the light less; people, writing, sun, lamps stay lit.
 2. Scene: `"soft":{"at":[x,y],"deep":{"at":[x,y],"r":560,"hue":290,"k":0.95}}`; `at` where the hero stands, `r` 480 room - 640 land. Model: all 68 of `example/borrowed-name/film.json`.
-3. **Hue by the story:** night, prison 245-275 · secret, money, name 285-325 · danger, court 340-5 · hospital, water 195-230 · day outside 255-270. Never 40-190 (brown, olive). Neighbours differ.
-4. **Rest:** two to four day scenes of a long film stay light (`k` .15-.6).
+3. **Hue by the story:** night, prison 245-275 · secret, money, name 285-325 · danger, court 340-5 · hospital, water 195-230 · day outside 255-270. With `deep` never 40-190 (brown, olive): green, red and yellow grounds are painted as Calm places. Neighbours differ (H15).
+4. **Rest:** two to four day scenes stay light (`k` .15-.6).
 5. People, animals, talking things, pages, cards: `tools/mark.py FILE Piece ..` (`data-fg="1"` on the group), else they sink into the wall.
 6. **Measure five scenes before drawing the rest:** `tools/light.py check PIC ..`.
+
+### Calm places (H15, H16): softer and simpler
+Asked for by the user. Middle forms in a picture: studied 5, ours 36; small ones 24 and 109.
+1. Same people and movement, quiet place: layer `"calm":true`; the place asks `useCalm()` (`things/calm.tsx`: `Field Disc TownMass Rise`): one ground colour in near tones, two to four large silhouettes, one big light. Models `an_porsche an_farm an_bank an_silver`. The full place stays in the code.
+2. Out: rows of windows, bricks, pipes, flowers, bystanders. In: what the sentence names or somebody touches.
+3. Final colours, no `deep`: `"soft":{"at":[x,y],"glow":0.7}`. Hue by turns: red street, green day, emerald bank, teal hall; violet only for night or secret.
+4. The hero keeps every detail and our own face (H7a).
 
 ## 1. People
 **Large faces: the eight approved ones are the model** (`things/faces.tsx`: `FaceBig`; kinds `faceeffort facefear facedoubt facesorrow facewonder faceanger facebliss facepain`; pictures locked in `look_lock.json`). The user chose them and their colours; no judge and no number overrides that. First the event, then its feeling, then its row in `library/face_worlds.json`: ONE light colours skin, hair, clothes and room together, a second large area stands against it, one small thing clashes. The same person changes colour when the feeling changes, and keeps skull, hair form and clothes, so that they are recognised. Folds, a shaped nose and fingers as in the eight are right there.
@@ -67,7 +74,7 @@ The thing itself shines: white heart, its colour, a long soft tail, and that col
 
 ## 4. Ground and detail
 - Two hues in the ground, violet to blue, violet to teal, orange to yellow, indigo to magenta; the edge of the picture is the second hue, not black.
-- Rich but quiet: heaps of paper, shelves, windows, screens with lines, pipes, clouds, 15-30 of them, drawn in tones two or three steps from the ground. They are found at the second look; the hero is found at the first. Measured: their pictures have FEWER hard edges than ours had, not more.
+- Rich but quiet (since "Calm places": four to eight things, large): heaps of paper, shelves, windows, clouds, drawn in tones two or three steps from the ground. They are found at the second look; the hero is found at the first. Measured: their pictures have FEWER hard edges than ours had, not more.
 - One near thing cropped at the edge, dark and slightly blurred; something always drifts (paper, sparks, dust in two colours).
 
 ## 5. Colour of one scene: write it down first

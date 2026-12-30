@@ -3,6 +3,7 @@ import {Full,beat,go,mix,Say,R} from './kit';
 import {NameTag,Boss,BossHat,BossCoat,CoinMan,Andrea,Pico,CAST,placeOf,handOf,STRIDE} from './andreacast';
 import {DuskHouse,PalmTree} from './andrea1';
 import {Toon} from './bright';
+import {useCalm,Field,Disc,TownMass,Rise} from './calm';
 import {tubeOf} from './bodies';
 /** THE BORROWED NAME, part 17, look `rich`, wide 1280 x 720: the noisy son (an_porsche) and the end that is none (an_hinge).
  * Every place: at=[x,y,zoom] = the point of the room in the middle of the frame and how near (rest [640,360,1]). t for idle life, b = beat() clock for sway.
@@ -88,7 +89,11 @@ const HOUSES:any[]=[[-620,460,860,['#ffd0a0','#ff9c5c','#e85878'],3,3,1],[-330,4
 /** curly church, 0,0 = middle on the ground, 330 wide, 440 high */
 const Church=({t}:any)=><g><path d="M-160,0V-210H-120C-112,-262 -70,-280 -64,-330H64C70,-280 112,-262 120,-210H160V0Z" fill="#fff0c4"/><path d="M40,-330H64C70,-280 112,-262 120,-210H160V0H76C110,-120 60,-240 40,-330Z" fill="#ffb8a0"/><path d="M-172,-208H172M-84,-334Q0,-420 84,-334Z" {...RD} fill="#ff8c78" stroke="#ff8c78" strokeWidth={15}/><circle cy={-262} r={37} fill="#ff8c78"/><circle cy={-262} r={25} fill="#30b8d4"/><path d="M-25,-262H25M0,-287V-237" {...RD} stroke="#ff8c78" strokeWidth={6}/><path d="M-42,0V-110A42,42 0 0 1 42,-110V0Z" fill="#a440c0"/><path d="M-30,0V-108A30,30 0 0 1 30,-108V0Z" fill="#6c30b8"/><path d={[-104,104].map(X=>`M${X-20},-70V-130A20,20 0 0 1 ${X+20},-130V-70Z`).join('')} fill="#f49c94"/><path d="M-140,-6V-196M140,-6V-196M-66,-6V-196M66,-6V-196" {...RD} stroke="#ffd8a0" strokeWidth={13}/><path d={dots([[-136,-232,13],[136,-232,13],[0,-392,14]])} fill="#ffc428"/></g>;
 export const PIG:V[]=[[506,528,.62,1],[774,528,.62,-1],[318,600,.78,1],[214,622,.86,-1],[930,606,.8,-1],[1068,634,.86,1],[384,640,.9,1],[1206,602,.74,-1]];
-export const SunPiazza=({id,t=0,b=0,at=[640,360,1],shake=0,tip,line,suit,booth,shock=0,behind,front,pigeons=1,cat=1,children}:any)=>{const seen=(x:number,w:number,d=1)=>Math.abs(x-(640+(at[0]-640)*d))<640/at[2]+w,L=(d:number,k:any)=><Cam at={at} d={d}>{k}</Cam>;return <g>
+export const SunPiazza=({id,t=0,b=0,at=[640,360,1],shake=0,tip,line,suit,booth,shock=0,behind,front,pigeons=1,cat=1,children}:any)=>{const seen=(x:number,w:number,d=1)=>Math.abs(x-(640+(at[0]-640)*d))<640/at[2]+w,L=(d:number,k:any)=><Cam at={at} d={d}>{k}</Cam>;
+ if(useCalm())return <g><Field id={id} c={['#4c0c84','#a81c9c','#ff5c9c']}/>{L(.16,<Disc x={400} y={130} r={90} h="#ff9cd0" o={.22}/>)}{L(.8,<TownMass y={474} c="#440c74"/>)}
+  {L(1,<><path d="M-1900,466H3500V1400H-1900Z" fill="#ff3c64"/><path d="M-1900,600C-400,560 900,650 3500,590V1400H-1900Z" fill="#e8245c"/>{line&&<path d={`M-40,86Q640,${f1(190+4*S(b*2))} 1320,86`} {...RD} stroke="#ff7cb4" strokeWidth={6}/>}{line}{behind}{seen(640,260)&&<Fountain id={id+'f'} t={t} x={640} y={590} shake={shake} fright={cl(shake*1.4)} suit={suit}/>}
+  {booth&&seen(1820,260)&&<>{N(2).map(i=><Folk key={i} id={id+'q'+i} t={t} n={i} x={2100+i*130} y={604+(i%2)*10} s={.96} shock={shock*(1-.12*i)}/>)}<JobBooth id={id+'j'} t={t} x={1820} y={592} startle={shock} {...booth}/></>}{children}</>)}{front}</g>;
+ return <g>
  <linearGradient id={id+'s'} x1="0" y1="0" x2="0" y2="1"><stop stopColor="#10a8dc"/><stop offset=".4" stopColor="#40d8e0"/><stop offset=".7" stopColor="#d0fcd8"/></linearGradient><linearGradient id={id+'g'} x1="0" y1="0" x2="0" y2="1"><stop stopColor="#ffb07c"/><stop offset=".45" stopColor="#ff7c68"/><stop offset="1" stopColor="#ec4488"/></linearGradient>
  <rect width="1280" height="720" fill={`url(#${id}s)`}/>
  {L(.16,<><path d={N(14).map(i=>{const a=(i*360/14+t*2)*D2,c=a+.2;return `M330,110L${f1(330+1100*C(a))},${f1(110+1100*S(a))}L${f1(330+1100*C(c))},${f1(110+1100*S(c))}Z`}).join('')} fill="#a4f4e4" opacity={.3}/><circle cx={330} cy={110} r={84} fill="#fff8c0"/><circle cx={330} cy={110} r={66} fill="#ffe45c"/></>)}
