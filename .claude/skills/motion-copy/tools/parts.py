@@ -34,10 +34,10 @@ def bodies():
         for k,a in re.findall(r"(\w+):W\((.*?\]\])\)(?=[,}])",s):   # a kind that plays another one and cuts into near shots: n7_town:W(three1,'n5_town',(l,D,c)=>[[from,to,boy]])
             h=[re.search(rf'^const {n}\s*(?::any)?=.*?(?=^(?:export )?const |\Z)',s,re.M|re.S) for n in dict.fromkeys(re.findall(r',([a-z]\w+)(?=[\],])',a))]
             K[k]=(b,''.join(x[0] for x in h if x))
-        for x in re.finditer(r"^ .*\bbridge\(.*$|^ n\d_\w+:W\(.*$",s,re.M):   # a scene that changes into the next one: n8_kings:bridge(W(three1,'n5_kings',..),in,out), n8_table:bridge(Pt.n7_table,..): read the played scene and the near shots
+        for x in re.finditer(r"^ .*\bbridge\(.*$|^ n\d+_\w+:W\(.*$",s,re.M):   # a scene that changes into the next one: n8_kings:bridge(W(three1,'n5_kings',..),in,out), n8_table:bridge(Pt.n7_table,..): read the played scene and the near shots
             for q in re.finditer(r"(\w+):(?=(?:bridge|W)\()(.*?)(?=,? \w+:(?:bridge|W)\(|$)",x[0]):
                 h=[re.search(rf'^const {n}\s*(?::any)?=.*?(?=^(?:export )?const |\Z)',s,re.M|re.S) for n in dict.fromkeys(re.findall(r',([a-z]\w+)(?=[\],])',q[2]))]
-                later[q[1]]=(b,''.join(z[0] for z in h if z),re.findall(r"\b(n\d_\w+)",q[2]))
+                later[q[1]]=(b,''.join(z[0] for z in h if z),re.findall(r"\b(n\d+_\w+)",q[2]))
         m=list(re.finditer(r'^(?:K\.|const )?([a-z]\w*)(?::any)?\s*[:=]\s*\(\{l[,}]',s,re.M))   # K.name=({l,t,id})=>  const name=({l,..})=>  name:({l,..})=>
         for x in m:
             if re.search(rf'\b(?!{x[1]}\b)\w+:(?:\([^)]*\)=>)?{x[1]}\b',s) or re.search(rf'=><?{x[1]}\b',s): continue   # only the inside of a kind with another name

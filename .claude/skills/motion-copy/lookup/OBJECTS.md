@@ -577,3 +577,25 @@ A name is something you can wear: every scene shows that one idea with another t
 | n8_bell | near2 | a finger rings a bell, the name plate beside it (ANDREA) |
 | n8_doctor | near2 | a doctor's face from the front, looks, blinks, smiles, while a man in a hat passes between us, WANTED behind |
 | n8_start n8_portrait n8_island n8_say n8_kings n8_west n8_riina n8_table n8_right n8_judges n8_bombs n8_court n8_ops n8_raid n8_vanish n8_near n8_phone n8_name n8_hospital | near2 | the scene of the same name with its near shots, and with the change into the next scene; same cues |
+| n9_bell | near3 | a church bell swings very near, pigeons fly off, roofs below |
+| n9_face | near3 | an old man in a hat walks towards us, face near, street lamps run by |
+| n9_drop | near3 | a green drop swells and falls in a drip chamber |
+| n9_seen | near3 | one eye from very near sees police lights and jumps wide |
+| n9_cuffs | near3 | two wrists, the cuffs shut one after the other; cue: shut |
+| n9_watch | near3 | a watch face, hands race, the glass cracks; cue: crack |
+| n9_joy | near3 | three cheering faces, flag and paper bits |
+| n9_peel | near3 | the photograph on a card peels off, another face is under it |
+| n9_eyes | near3 | two glowing eyes under a brim open, a small figure mirrored in them (`see:'town'`: money towers) |
+| n9_alley n9_gone | near3 | a cat in a night alley; a coat on a hook whose owner is gone |
+| n9_bars | near3 | an old man behind bars closes his eyes |
+| n9_city n9_street n9_drip n9_trap n9_hands n9_years n9_square n9_thanks n9_card n9_giant n9_hunt n9_chair n9_cell | near3 | the scene of the same name (n1_, n2_) with near shots and the change into the next scene |
+| n10_pin | near4 | a hand pushes a pin into a photograph, a red thread runs on to the next |
+| n10_hiding | near4 | a man in a hat stands still in a crowd, two backs pass before him |
+| n10_root | near4 | a gold root grows through the earth and breaks into a cellar wall |
+| n10_bough | near4 | coins ripen on a bough while night becomes day |
+| n10_nobody | near4 | a safe whose flap letters turn and end in question marks |
+| n10_calm | near4 | a man with a moustache lifts his brows, a moth flies by |
+| n10_wash n10_peg | near4 | a dirty note is washed clean behind the glass; a clean note drips on a line; cue: peg |
+| n10_wide | near4 | a woman turns to us surprised, windows behind her go dark |
+| n10_toss | near4 | a big coin falls onto a pile and stands up, money towers grow |
+| n10_board n10_square n10_roots n10_world n10_grave n10_system n10_safes n10_empty n10_washers n10_posters n10_mountain n10_door n10_line n10_street n10_empire | near4 | the scene of the same name (n3_, n4_) with near shots and the change into the next scene; same cues |

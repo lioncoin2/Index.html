@@ -76,4 +76,6 @@ The first cut had good colours and light (likeness by eye 7.5 of 10) but weak mo
 - A head from behind: hair cut round at the nape, both ears, neck, collar; never a bare oval.
 - Films carry **no burnt-in subtitles** (order of the user); place names, dates and labels stay.
 - Joined parts take their sound from the approved mixes only, never from the rendered picture files; compare likeness and loudness before delivery.
-Models: `near1.tsx` (`W` plays the old scene and cuts into the near shot), `near2.tsx` (`zoom`, `bridge`).
+- People in the back of a crowd are seen from behind or half lost in the evening colour. A light face without eyes looks like a mistake.
+- A bar, a pole or a head that passes in front never stops over an eye.
+Models: `near1.tsx` (`W` plays the old scene and cuts into the near shot), `near2.tsx` (`zoom`, `bridge`), `near3.tsx`, `near4.tsx` (one near shot for each of 28 scenes).

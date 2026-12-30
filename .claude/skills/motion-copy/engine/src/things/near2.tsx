@@ -13,7 +13,7 @@ const Z=(K:any,L0:any,a:[number,number],b:[number,number],k0:number,k1:number,sp
   /* the old scene brings its own <Full>: enlarge it from outside, in the units of the layer */const X=lp(a[0],b[0],g),Y=lp(a[1],b[1],g);
   return <><g transform={`scale(${k.toFixed(4)}) translate(${(-(X-640)*.15625).toFixed(3)},${(-(Y-360)*.15625).toFixed(3)})`}><K id={id+'z'} t={t+L0.at} l={L0.l}/></g><Full><Drift t={t} n={16} c={['#ffd8a0','#fff']} v={[-26,-34]} len={3} w={8} o={.35} sd={9}/><Vig id={id} o={.5}/></Full></>};
 /** near shot made of the old scene `kind` itself */
-const zoom=(o:any,kind:string,a:[number,number],b:[number,number],k0:number,k1:number,sp=1)=>(at:number,l:any)=>Z(o[kind],{at,l},a,b,k0,k1,sp);
+export const zoom=(o:any,kind:string,a:[number,number],b:[number,number],k0:number,k1:number,sp=1)=>(at:number,l:any)=>Z(o[kind],{at,l},a,b,k0,k1,sp);
 /** out/in: [x,y,r,colours light to deep,shape?]; times: grows .34 s, shrinks .5 s */
 type P=[number,number,number,string[],string?];
 const Blob=({x,y,R,c,o=1,q}:any)=>q==='hat'?<g opacity={o}><HAT x={x} y={y+R*.5} s={R/52} p={{hat:[c[0],c[1],c[2]],band:c[1]}}/></g>:<g opacity={o}><path d={el(x,y,R*1.34)} fill={c[2]}/><path d={el(x,y,R*1.16)} fill={c[1]}/><path d={el(x,y,R)} fill={c[0]}/></g>;
@@ -115,7 +115,7 @@ const doctor=({l,t,id}:any)=>{const D=l?.dur||1.45,g=cl(t/D),px=lp(-330,1540,t/D
     {/* stethoscope */}<path d="M520,640C510,720 560,760 600,820M760,640C776,700 740,760 720,820" {...RD} stroke="#0c2c5c" strokeWidth={18}/></Cam>
    {/* he himself goes by, between us and the doctor */}<g transform={`translate(${f1(px)},${f1(470+Math.abs(S(t*5.2))*-12)}) scale(1.75)`}><path d="M-150,300C-140,150 -90,96 -20,84H30C90,96 130,150 140,300Z" fill="#1c1c84"/><path d="M-150,300C-140,150 -90,96 -20,84C-70,140 -80,210 -80,300Z" fill="#100c54"/>{/* neck, ears, hair cut round at the nape */}<path d="M-34,40H42V100Q4,118 -34,100Z" fill="#a84454"/><path d="M12,40H42V100Q28,108 12,108Z" fill="#e07c64"/><path d={el(-66,22,13,21)} fill="#a84454"/><path d={el(74,22,14,22)} fill="#e88868"/><path d={el(75,24,6,11)} fill="#b04c54"/><path d="M-62,-20C-68,30 -52,62 -34,70Q4,82 42,70C62,60 76,30 70,-20Z" fill="#241038"/><path d="M34,-20C44,20 40,54 30,73L42,70C62,60 76,30 70,-20Z" fill="#4c2468"/><path d="M-40,20Q-36,48 -26,60M-14,24Q-12,50 -6,66M14,24Q14,48 10,66" stroke="#4c2468" strokeWidth={5} {...RD}/><path d="M-60,98Q4,124 68,98L78,128Q4,152 -72,128Z" fill="#2c2cb0"/><HAT x={4} y={0} s={1.12}/></g>
    <Drift t={t} n={18} c={['#fff','#c8fff0']} v={[-10,-8]} len={2} w={5} o={.6}/><Vig id={id} o={.42}/></Full>};
-const sun=['#fff4c0','#ffd84c','#ffac1c'],cream=['#fffbe4','#fff0b4','#ffd87c'];
+export const sun=['#fff4c0','#ffd84c','#ffac1c'],cream=['#fffbe4','#fff0b4','#ffd87c'];
 const Pt=near1;
 export const near2:any={n8_lens:lens,n8_bowl:bowl,n8_cup:cup,n8_flame:flame,n8_fuse:fuse,n8_listen:listen,n8_slit:slit,n8_bell:bell,n8_doctor:doctor,
  n8_start:bridge(W(three1,'n5_start',(l,D,c)=>{const p=c[1]??3.95,b=c[2]??5.6;return [[1.5,p+.55,zoom(three1,'n5_start',[330,360],[300,430],1.9,2.3)(1.5,l)],[b-.06,D+.05,lens]]}),null,[640,360,150,cream]),
