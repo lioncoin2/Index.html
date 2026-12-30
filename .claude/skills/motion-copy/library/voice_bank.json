@@ -1,0 +1,255 @@
+{
+"note": "sentences already spoken by the channel voice; sound not stored here",
+"takes": {
+"borrowed-name-opening": {
+"film": "The borrowed name",
+"sentences": [
+{
+"t": "Palermo, Sicily.",
+"s": 0.09,
+"d": 2.35
+},
+{
+"t": "A Monday in January, twenty twenty-three.",
+"s": 2.56,
+"d": 3.36
+},
+{
+"t": "A man called Andrea arrives at a private clinic for his cancer treatment.",
+"s": 6.04,
+"d": 4.08
+},
+{
+"t": "But police have surrounded the building.",
+"s": 11.14,
+"d": 1.84
+},
+{
+"t": "Because this man is not Andrea.",
+"s": 13.1,
+"d": 3.7
+},
+{
+"t": "His real name is Matteo Messina Denaro.",
+"s": 17.98,
+"d": 3.48
+},
+{
+"t": "He's a Mafia boss, sentenced to life in prison for bombs that killed ten people.",
+"s": 21.58,
+"d": 5.11
+},
+{
+"t": "But he hasn't served a single day of it.",
+"s": 27.59,
+"d": 2.77
+},
+{
+"t": "For almost thirty years, he's been on the run from the police.",
+"s": 30.48,
+"d": 3.61
+},
+{
+"t": "In here, nobody knows that.",
+"s": 35.11,
+"d": 2.85
+},
+{
+"t": "For almost two years he's been the friendly one.",
+"s": 38.08,
+"d": 3.16
+},
+{
+"t": "On Mondays he sits with the other patients and chats.",
+"s": 41.36,
+"d": 3.24
+},
+{
+"t": "He even poses for a photo with somebody from the staff.",
+"s": 44.72,
+"d": 2.76
+},
+{
+"t": "But one day gave him away.",
+"s": 48.55,
+"d": 2.29
+},
+{
+"t": "While Andrea was having surgery here, the real Andrea was filmed in another town, out for a walk.",
+"s": 50.96,
+"d": 6.38
+},
+{
+"t": "This is the story of a man who hid from the law inside another man's name, and wore it like a coat.",
+"s": 58.48,
+"d": 6.86
+},
+{
+"t": "And of money that learned the very same trick.",
+"s": 65.46,
+"d": 2.89
+},
+{
+"t": "Because a name is a strange thing.",
+"s": 69.1,
+"d": 2.52
+},
+{
+"t": "You can't touch it.",
+"s": 71.74,
+"d": 1.36
+},
+{
+"t": "But you can lend it, you can steal it, and there are people who will even rent you theirs.",
+"s": 73.22,
+"d": 5.64
+},
+{
+"t": "So let's follow one name, and see who's wearing it.",
+"s": 79.5,
+"d": 3.57
+}
+]
+},
+"borrowed-name-two-minutes": {
+"film": "The borrowed name",
+"sentences": [
+{
+"t": "Palermo, Sicily, January twenty twenty-three.",
+"s": 0.05,
+"d": 4.37
+},
+{
+"t": "A sixty-year-old man called Andrea is on his way to a private clinic, for his next round of chemotherapy.",
+"s": 4.54,
+"d": 6.09
+},
+{
+"t": "But this morning, somebody is waiting for him.",
+"s": 11.36,
+"d": 2.99
+},
+{
+"t": "There are no shots, and there's no struggle.",
+"s": 15.87,
+"d": 3.01
+},
+{
+"t": "They ask him who he is, and he says:",
+"s": 19.0,
+"d": 2.9
+},
+{
+"t": "you know who I am.",
+"s": 22.02,
+"d": 1.2
+},
+{
+"t": "Within minutes, strangers are clapping in the street.",
+"s": 24.33,
+"d": 3.27
+},
+{
+"t": "And the very same day, the prime minister flies to Sicily, to thank the people who caught him.",
+"s": 28.23,
+"d": 5.16
+},
+{
+"t": "All of that, for a sick man called Andrea?",
+"s": 34.18,
+"d": 3.2
+},
+{
+"t": "Well, his name isn't Andrea.",
+"s": 37.5,
+"d": 2.91
+},
+{
+"t": "They've looked for him street by street, and door by door.",
+"s": 54.86,
+"d": 3.52
+},
+{
+"t": "And in the end he was sitting in a waiting room, under another man's name.",
+"s": 58.5,
+"d": 4.29
+},
+{
+"t": "So now they have him, and now he'll talk.",
+"s": 63.69,
+"d": 3.45
+},
+{
+"t": "But he doesn't.",
+"s": 67.26,
+"d": 0.85
+},
+{
+"t": "Eight months later he dies in custody, and he takes his secrets with him.",
+"s": 68.78,
+"d": 4.39
+},
+{
+"t": "That could be the end of the story.",
+"s": 74.23,
+"d": 2.35
+},
+{
+"t": "But the money is still out there.",
+"s": 76.7,
+"d": 2.06
+},
+{
+"t": "In twenty twenty-six, investigators say they've found more than two hundred million euros, in nine countries.",
+"s": 79.71,
+"d": 7.11
+},
+{
+"t": "Companies, villas, gold, even a piece of a bank.",
+"s": 86.94,
+"d": 3.73
+},
+{
+"t": "A share of it, they say, was meant for him.",
+"s": 91.32,
+"d": 2.82
+},
+{
+"t": "The people who held it deny that.",
+"s": 94.26,
+"d": 1.99
+},
+{
+"t": "But his name isn't on any of it.",
+"s": 96.98,
+"d": 2.36
+},
+{
+"t": "Because money can do exactly what he did.",
+"s": 99.46,
+"d": 3.04
+},
+{
+"t": "It borrows a name, walks through a few doors, and comes out clean.",
+"s": 102.62,
+"d": 4.29
+},
+{
+"t": "So it took thirty years to catch the man.",
+"s": 107.88,
+"d": 2.6
+},
+{
+"t": "And that may have been the easy part.",
+"s": 110.6,
+"d": 2.09
+},
+{
+"t": "Perhaps there's a hotel in your own town, with a lovely lobby and a friendly receptionist, and nobody in it can tell you who really owns the place.",
+"s": 113.64,
+"d": 8.24
+}
+]
+}
+}
+}

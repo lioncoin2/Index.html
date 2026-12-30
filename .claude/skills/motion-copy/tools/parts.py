@@ -113,6 +113,13 @@ def find(W):
             t=(str(x.get('see',''))+' '+str(x.get('move',''))).lower(); n=sum(w in t for w in W)
             if n: R.append((n,f"{f} {i} at {x['t']} s ({x['d']} s): {x.get('see','')}"[:230]))
     print('STUDIED SHOTS (open the frames of the best three beside the drawing)'); [print(' ',t) for _,t in sorted(R,key=lambda x:-x[0])[:10]]
+def inner(b):
+    """a kind that keeps each shot in a function of its own, t<c?mirror(t):doors(t): the text of those functions of the same file"""
+    if not b: return ''
+    s=open(T+b[0]).read(); o=''
+    for a in dict.fromkeys(re.findall(r'\b([a-z]\w*)\(t,',b[1])):
+        h=re.search(rf'^const {a}\s*(?::any)?=.*?(?=^(?:export )?const |^export default|\Z)',s,re.M|re.S); o+=h[0] if h else ''
+    return o
 def gate(d):
     P=json.load(open(d+'/film.json')); K,N=bodies(); C=copied(); E=[]
     RC=set()
@@ -127,7 +134,7 @@ def gate(d):
             if not (isinstance(i,int) and 0<=i<len(L)): E.append(f"{n}: there is no studied shot {x.get('film')} {i}")
         for k in dict.fromkeys(objects(s['layers'])):
             if k in C or k in RC: continue
-            use=[p for p in N if p in Q and re.search(rf'<{p}[ />]',K.get(k,('',''))[1])]; good=[p for p in use if Q[p]['mark']!='no']
+            use=[p for p in N if p in Q and re.search(rf'<{p}[ />]',K.get(k,('',''))[1]+inner(K.get(k)))]; good=[p for p in use if Q[p]['mark']!='no']
             if not good: E.append(f"{n}: {k} is drawn from nothing in the store ({'only from pieces marked no: '+', '.join(use) if use else 'no piece used'}); build it from pieces, or draw the missing piece beside its shot and put it in with parts.py add")
     return E
 def missing():

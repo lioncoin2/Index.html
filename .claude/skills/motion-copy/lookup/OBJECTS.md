@@ -476,6 +476,17 @@ A name is something you can wear: every scene shows that one idea with another t
 | an_bank | andrea5 | Go back to August, twenty twenty-three, when the boss is still alive in his cell. |
 | an_thread | andrea35 | the gold thread from the bank runs as a line through the picture from left to right: over snow mountains on the shoulders of a mar |
 | an_fugitive | andrea36 | who he is and that he runs, calm places: he rises behind the town, court paper and far flashes with ten candles, empty cell, police light one step behind him while the years run |
+| tw_arrive | andrea37 | morning street: man in a hat with the tag ANDREA straightens it and walks to the clinic; three officers rise behind the wall, finger on the lips (first two minutes, calm) |
+| tw_caught | andrea37 | officer stops him, empty hands up; near: notebook, he touches the hat, the officer's eyes grow (first two minutes, calm) |
+| tw_clap | andrea37 | people clap while the police van leaves; plane over the island lets a bunch of flowers down to three officers (first two minutes, calm) |
+| tw_unname | andrea38 | a glove turns the tag ANDREA to a question mark; small man, his shadow grows behind the town, hands on the roofs, windows go out, ten candles (first two minutes, calm) |
+| tw_doors | andrea38 | a row of doors through the years: he slips out one ahead of the officer; the last door is the waiting room, the list falls (first two minutes, calm) |
+| tw_silent | andrea38 | asked at the table: his speech bubble is zipped shut; calendar leaves, empty chair, box shuts, the key flies away (first two minutes, calm) |
+| tw_money | andrea39 | coin under the hat hushes and tiptoes off; magnifier over nine countries; company, villa, gold, bank; a share on the belt before the empty chair; three men deny (first two minutes, calm) |
+| tw_wash | andrea39 | dirty coin before the mirror puts on hat, tag, moustache; through three doorways, another look behind each, clean (first two minutes, calm) |
+| tw_easy | andrea40 | cell is locked, hands wiped; the officer turns to a mountain of coins in hats (first two minutes, calm) |
+| tw_hotel | andrea40 | hotel at night; guest asks at the desk for the owner: empty portrait, she shrugs, the bell is a coin (first two minutes, calm) |
+| tw_title | andrea40 | he takes name and coat from the line, dissolves before the moon, the coin picks up the hat, title on tags (first two minutes, calm) |
 | an_wash | andrea11 | To understand what they find, you have to know how to wash money. |
 | an_rent | andrea31 | a friendly shop at night like a costume hire, window full of gentlemen made of cardboard with tie and empty speech bubble, each wi |
 | an_dolls | andrea6 | And behind that one account, investigators say, stand companies inside companies, in Gibraltar, in Panama, in the Cayman Islands. |

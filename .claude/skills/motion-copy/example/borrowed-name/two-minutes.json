@@ -1,0 +1,1110 @@
+{
+ "lang": "en",
+ "digits": "en",
+ "w": 1920,
+ "h": 1080,
+ "wordsPerSecond": 2.75,
+ "start": 0.5,
+ "pictures": {},
+ "rigs": {},
+ "duck": {
+  "hold": 0.45,
+  "low": 0.62
+ },
+ "exam": true,
+ "bossface": "lit",
+ "tail": 3.2,
+ "title": "The borrowed name",
+ "lines": [
+  {
+   "id": "a1",
+   "text": "Palermo, Sicily, January twenty twenty-three. A sixty-year-old man called Andrea is on his way to a private clinic, for his next round of chemotherapy."
+  },
+  {
+   "id": "a2",
+   "text": "But this morning, somebody is waiting for him.",
+   "gap": 0.6
+  },
+  {
+   "id": "a3",
+   "text": "There are no shots, and there's no struggle. They ask him who he is, and he says: you know who I am.",
+   "gap": 0.9
+  },
+  {
+   "id": "a4",
+   "text": "Within minutes, strangers are clapping in the street.",
+   "gap": 0.7
+  },
+  {
+   "id": "a5",
+   "text": "And the very same day, the prime minister flies to Sicily, to thank the people who caught him.",
+   "gap": 0.3
+  },
+  {
+   "id": "a6",
+   "text": "All of that, for a sick man called Andrea? Well, his name isn't Andrea.",
+   "gap": 0.9
+  },
+  {
+   "id": "a7",
+   "text": "His real name is Matteo Messina Denaro. He's a Mafia boss, sentenced to life in prison for bombs that killed ten people.",
+   "gap": 0.6
+  },
+  {
+   "id": "a8",
+   "text": "For almost thirty years, he's been on the run from the police. They've looked for him street by street, and door by door. And in the end he was sitting in a waiting room, under another man's name.",
+   "gap": 0.5
+  },
+  {
+   "id": "a9",
+   "text": "So now they have him, and now he'll talk. But he doesn't.",
+   "gap": 0.9
+  },
+  {
+   "id": "b1",
+   "text": "Eight months later he dies in custody, and he takes his secrets with him.",
+   "gap": 0.6
+  },
+  {
+   "id": "b2",
+   "text": "That could be the end of the story. But the money is still out there.",
+   "gap": 1.0
+  },
+  {
+   "id": "b3",
+   "text": "In twenty twenty-six, investigators say they've found more than two hundred million euros, in nine countries. Companies, villas, gold, even a piece of a bank.",
+   "gap": 0.6
+  },
+  {
+   "id": "b4",
+   "text": "A share of it, they say, was meant for him. The people who held it deny that.",
+   "gap": 0.4
+  },
+  {
+   "id": "b5",
+   "text": "But his name isn't on any of it. Because money can do exactly what he did. It borrows a name, walks through a few doors, and comes out clean.",
+   "gap": 0.8
+  },
+  {
+   "id": "b6",
+   "text": "So it took thirty years to catch the man. And that may have been the easy part.",
+   "gap": 0.8
+  },
+  {
+   "id": "b7",
+   "text": "Perhaps there's a hotel in your own town, with a lovely lobby and a friendly receptionist, and nobody in it can tell you who really owns the place.",
+   "gap": 0.8
+  },
+  {
+   "id": "b8",
+   "text": "This is the story of a man who hid from the law inside another man's name, and wore it like a coat. And of money that learned the very same trick.",
+   "gap": 0.9
+  }
+ ],
+ "scenes": [
+  {
+   "world": "storm-violet",
+   "id": "t01",
+   "lines": [
+    "a1",
+    "a2"
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "tw_arrive",
+     "id": "tw_arrive",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "cues": [
+      "a1",
+      "a1:Andrea",
+      "a1:clinic",
+      "a2"
+     ],
+     "calm": true
+    }
+   ],
+   "tells": "morning street before a clinic: a man in a hat with the tag ANDREA walks to the door, behind the wall three police officers hold their breath",
+   "why": "first two minutes, order of the audio",
+   "soft": {
+    "at": [
+     640,
+     60
+    ],
+    "glow": 0.7
+   },
+   "from": [
+    {
+     "film": "r5",
+     "shot": 42,
+     "near": false,
+     "note": "composed from our own calm scenes, the shot is only a relative"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "forest/morning",
+     "at": 0.1,
+     "o": 0.22,
+     "d": 14
+    },
+    {
+     "kind": "step/stone",
+     "at": 0.9,
+     "o": 0.5
+    },
+    {
+     "kind": "step/gravel",
+     "at": 1.68,
+     "o": 0.5
+    },
+    {
+     "kind": "step/stone",
+     "at": 2.46,
+     "o": 0.5
+    },
+    {
+     "kind": "step/gravel",
+     "at": 3.24,
+     "o": 0.5
+    },
+    {
+     "kind": "step/stone",
+     "at": 4.02,
+     "o": 0.5
+    },
+    {
+     "kind": "step/gravel",
+     "at": 4.8,
+     "o": 0.5
+    },
+    {
+     "kind": "step/stone",
+     "at": 5.58,
+     "o": 0.5
+    },
+    {
+     "kind": "cloth/rustle",
+     "at": 6.43,
+     "o": 0.9
+    },
+    {
+     "kind": "step/stone",
+     "at": 7.8,
+     "o": 0.5
+    },
+    {
+     "kind": "step/gravel",
+     "at": 8.58,
+     "o": 0.5
+    },
+    {
+     "kind": "step/stone",
+     "at": 9.36,
+     "o": 0.5
+    },
+    {
+     "kind": "step/gravel",
+     "at": 10.14,
+     "o": 0.5
+    },
+    {
+     "kind": "swoosh/out",
+     "at": 11.43,
+     "o": 0.6
+    },
+    {
+     "kind": "pop",
+     "at": 11.93,
+     "o": 0.5
+    },
+    {
+     "kind": "pop",
+     "at": 12.23,
+     "o": 0.5
+    },
+    {
+     "kind": "pop",
+     "at": 12.53,
+     "o": 0.5
+    }
+   ]
+  },
+  {
+   "world": "storm-violet",
+   "id": "t02",
+   "lines": [
+    "a3"
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "tw_caught",
+     "id": "tw_caught",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "cues": [
+      "a3",
+      "a3:struggle",
+      "a3:ask",
+      "a3:you"
+     ],
+     "calm": true
+    }
+   ],
+   "tells": "in a side street a policeman stops the man in the hat, who calmly lifts both empty hands",
+   "why": "first two minutes, order of the audio",
+   "soft": {
+    "at": [
+     640,
+     60
+    ],
+    "glow": 0.7
+   },
+   "from": [
+    {
+     "film": "r6",
+     "shot": 71,
+     "near": false,
+     "note": "composed from our own calm scenes, the shot is only a relative"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "step/stone",
+     "at": 0.5,
+     "o": 0.7
+    },
+    {
+     "kind": "step/stone",
+     "at": 1.1,
+     "o": 0.6
+    },
+    {
+     "kind": "cloth/rustle",
+     "at": 2.22,
+     "o": 0.8
+    },
+    {
+     "kind": "pencil/write",
+     "at": 4.24,
+     "o": 0.7
+    },
+    {
+     "kind": "cloth/rustle",
+     "at": 6.5,
+     "o": 0.8
+    },
+    {
+     "kind": "sub",
+     "at": 7.0,
+     "o": 0.6
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "t03",
+   "lines": [
+    "a4",
+    "a5"
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "tw_clap",
+     "id": "tw_clap",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "cues": [
+      "a4",
+      "a5",
+      "a5:flies",
+      "a5:thank"
+     ],
+     "calm": true
+    }
+   ],
+   "tells": "people on the street clap; then a small government plane flies over the sea to the island",
+   "why": "first two minutes, order of the audio",
+   "soft": {
+    "at": [
+     640,
+     60
+    ],
+    "glow": 0.7
+   },
+   "from": [
+    {
+     "film": "r2",
+     "shot": 20,
+     "near": false,
+     "note": "composed from our own calm scenes, the shot is only a relative"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "applause/audience",
+     "at": 0.3,
+     "o": 1.1
+    },
+    {
+     "kind": "car_door/slam",
+     "at": 0.5,
+     "o": 0.6
+    },
+    {
+     "kind": "applause/audience",
+     "at": 2.4,
+     "o": 0.9
+    },
+    {
+     "kind": "pass/jet",
+     "at": 6.41,
+     "o": 0.8
+    },
+    {
+     "kind": "pop",
+     "at": 7.83,
+     "o": 0.6
+    }
+   ],
+   "join": {
+    "type": "wipe",
+    "d": 0.7
+   },
+   "joinSound": "whoosh"
+  },
+  {
+   "world": "storm-violet",
+   "id": "t04",
+   "lines": [
+    "a6",
+    "a7"
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "tw_unname",
+     "id": "tw_unname",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "cues": [
+      "a6",
+      "a6:Well",
+      "a7",
+      "a7:boss"
+     ],
+     "calm": true
+    }
+   ],
+   "tells": "the name tag ANDREA is turned round, its back is empty, and the shadow of the man grows into a huge boss over the town",
+   "why": "first two minutes, order of the audio",
+   "soft": {
+    "at": [
+     640,
+     60
+    ],
+    "glow": 0.7
+   },
+   "from": [
+    {
+     "film": "r4",
+     "shot": 27,
+     "near": false,
+     "note": "composed from our own calm scenes, the shot is only a relative"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "cloth/rustle",
+     "at": 0.7,
+     "o": 0.5
+    },
+    {
+     "kind": "flip",
+     "at": 4.02,
+     "o": 1.2
+    },
+    {
+     "kind": "whoosh-deep",
+     "at": 7.48,
+     "o": 0.7
+    },
+    {
+     "kind": "boom",
+     "at": 8.23,
+     "o": 0.7
+    },
+    {
+     "kind": "sub",
+     "at": 11.85,
+     "o": 0.9
+    },
+    {
+     "kind": "switch/light",
+     "at": 12.75,
+     "o": 0.7
+    },
+    {
+     "kind": "switch/light",
+     "at": 13.0,
+     "o": 0.7
+    },
+    {
+     "kind": "switch/light",
+     "at": 13.25,
+     "o": 0.7
+    },
+    {
+     "kind": "fire/whoosh",
+     "at": 14.55,
+     "o": 0.5
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "t05",
+   "lines": [
+    "a8"
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "tw_doors",
+     "id": "tw_doors",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "cues": [
+      "a8",
+      "a8:street",
+      "a8:door",
+      "a8:And",
+      "a8:waiting"
+     ],
+     "calm": true
+    }
+   ],
+   "tells": "a policeman knocks at door after door while the years run from 1993 to 2023; behind the last door the wanted man sits in a waiting room with the tag ANDREA",
+   "why": "first two minutes, order of the audio",
+   "soft": {
+    "at": [
+     640,
+     60
+    ],
+    "glow": 0.7
+   },
+   "from": [
+    {
+     "film": "r7",
+     "shot": 22,
+     "near": false,
+     "note": "composed from our own calm scenes, the shot is only a relative"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "close/door",
+     "at": 1.3,
+     "o": 0.8
+    },
+    {
+     "kind": "close/door",
+     "at": 2.9,
+     "o": 0.8
+    },
+    {
+     "kind": "close/door",
+     "at": 4.5,
+     "o": 0.8
+    },
+    {
+     "kind": "knock/door",
+     "at": 5.9,
+     "o": 1.2
+    },
+    {
+     "kind": "door/open",
+     "at": 6.5,
+     "o": 0.7
+    },
+    {
+     "kind": "knock/door",
+     "at": 7.3,
+     "o": 1.2
+    },
+    {
+     "kind": "door/opening",
+     "at": 8.28,
+     "o": 0.9
+    },
+    {
+     "kind": "paper/page",
+     "at": 10.68,
+     "o": 1
+    }
+   ],
+   "join": {
+    "type": "fade",
+    "d": 0.8
+   },
+   "joinSound": ""
+  },
+  {
+   "world": "storm-violet",
+   "id": "t06",
+   "lines": [
+    "a9",
+    "b1"
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "tw_silent",
+     "id": "tw_silent",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "cues": [
+      "a9",
+      "a9:But",
+      "b1",
+      "b1:secrets"
+     ],
+     "calm": true
+    }
+   ],
+   "tells": "at a table a policewoman waits with an empty notebook, the man says nothing; eight calendar leaves fall, his chair is empty, only the hat and a locked box are left",
+   "why": "first two minutes, order of the audio",
+   "soft": {
+    "at": [
+     640,
+     60
+    ],
+    "glow": 0.7
+   },
+   "from": [
+    {
+     "film": "r4",
+     "shot": 24,
+     "near": false,
+     "note": "composed from our own calm scenes, the shot is only a relative"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "pop",
+     "at": 0.7,
+     "o": 0.6
+    },
+    {
+     "kind": "pencil/write",
+     "at": 1.2,
+     "o": 0.5
+    },
+    {
+     "kind": "pro_zip/arc",
+     "at": 3.92,
+     "o": 1.6
+    },
+    {
+     "kind": "paper/page",
+     "at": 5.97,
+     "o": 0.6
+    },
+    {
+     "kind": "paper/page",
+     "at": 6.29,
+     "o": 0.6
+    },
+    {
+     "kind": "paper/page",
+     "at": 6.61,
+     "o": 0.6
+    },
+    {
+     "kind": "paper/page",
+     "at": 6.93,
+     "o": 0.6
+    },
+    {
+     "kind": "paper/page",
+     "at": 7.25,
+     "o": 0.6
+    },
+    {
+     "kind": "paper/page",
+     "at": 7.57,
+     "o": 0.6
+    },
+    {
+     "kind": "knock/desk",
+     "at": 9.27,
+     "o": 1
+    },
+    {
+     "kind": "lock/key",
+     "at": 9.77,
+     "o": 1
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "t07",
+   "lines": [
+    "b2",
+    "b3",
+    "b4"
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "tw_money",
+     "id": "tw_money",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "cues": [
+      "b2",
+      "b2:money",
+      "b3",
+      "b3:nine",
+      "b3:Companies",
+      "b3:villas",
+      "b3:gold",
+      "b3:bank",
+      "b4",
+      "b4:deny"
+     ],
+     "calm": true
+    }
+   ],
+   "tells": "a coin creeps out from under the hat and runs; on a map of countries money stands as houses, a villa, gold and a slice of a bank; three people shake their heads",
+   "why": "first two minutes, order of the audio",
+   "soft": {
+    "at": [
+     640,
+     60
+    ],
+    "glow": 0.7
+   },
+   "from": [
+    {
+     "film": "r5",
+     "shot": 33,
+     "near": false,
+     "note": "composed from our own calm scenes, the shot is only a relative"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "sub",
+     "at": 0.6,
+     "o": 0.5
+    },
+    {
+     "kind": "coin/flip",
+     "at": 3.3,
+     "o": 1
+    },
+    {
+     "kind": "slide",
+     "at": 5.88,
+     "o": 0.6
+    },
+    {
+     "kind": "coin/drop",
+     "at": 10.89,
+     "o": 0.45
+    },
+    {
+     "kind": "coin/drop",
+     "at": 11.01,
+     "o": 0.45
+    },
+    {
+     "kind": "coin/drop",
+     "at": 11.13,
+     "o": 0.45
+    },
+    {
+     "kind": "coin/drop",
+     "at": 11.25,
+     "o": 0.45
+    },
+    {
+     "kind": "boom",
+     "at": 11.49,
+     "o": 0.6
+    },
+    {
+     "kind": "pop",
+     "at": 13.11,
+     "o": 0.7
+    },
+    {
+     "kind": "pop",
+     "at": 14.05,
+     "o": 0.7
+    },
+    {
+     "kind": "pop",
+     "at": 14.71,
+     "o": 0.7
+    },
+    {
+     "kind": "pop",
+     "at": 16.31,
+     "o": 0.7
+    },
+    {
+     "kind": "coins/handful",
+     "at": 17.84,
+     "o": 0.8
+    },
+    {
+     "kind": "pop",
+     "at": 21.46,
+     "o": 0.6
+    }
+   ],
+   "join": {
+    "type": "fade",
+    "d": 0.8
+   },
+   "joinSound": ""
+  },
+  {
+   "world": "storm-violet",
+   "id": "t08",
+   "lines": [
+    "b5"
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "tw_wash",
+     "id": "tw_wash",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "cues": [
+      "b5",
+      "b5:borrows",
+      "b5:walks",
+      "b5:clean"
+     ],
+     "calm": true
+    }
+   ],
+   "tells": "the coin puts on a name tag and a moustache, walks through three doors and comes out shining in a suit",
+   "why": "first two minutes, order of the audio",
+   "soft": {
+    "at": [
+     640,
+     60
+    ],
+    "glow": 0.7
+   },
+   "from": [
+    {
+     "film": "r7",
+     "shot": 22,
+     "near": false,
+     "note": "composed from our own calm scenes, the shot is only a relative"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "shimmer",
+     "at": 0.8,
+     "o": 0.5
+    },
+    {
+     "kind": "cloth/rustle",
+     "at": 4,
+     "o": 0.7
+    },
+    {
+     "kind": "door/open",
+     "at": 6.17,
+     "o": 0.8
+    },
+    {
+     "kind": "door/open",
+     "at": 7.67,
+     "o": 0.7
+    },
+    {
+     "kind": "sparkle",
+     "at": 9.67,
+     "o": 0.8
+    }
+   ],
+   "join": {
+    "type": "wipe",
+    "d": 0.7
+   },
+   "joinSound": "whoosh"
+  },
+  {
+   "world": "storm-violet",
+   "id": "t09",
+   "lines": [
+    "b6"
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "tw_easy",
+     "id": "tw_easy",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "cues": [
+      "b6",
+      "b6:easy"
+     ],
+     "calm": true
+    }
+   ],
+   "tells": "left one small cell with one man, right a mountain of coins; a tiny policeman with one pair of handcuffs looks up at it",
+   "why": "first two minutes, order of the audio",
+   "soft": {
+    "at": [
+     640,
+     60
+    ],
+    "glow": 0.7
+   },
+   "from": [
+    {
+     "film": "r2",
+     "shot": 17,
+     "near": false,
+     "note": "composed from our own calm scenes, the shot is only a relative"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "close/door",
+     "at": 1.2,
+     "o": 1
+    },
+    {
+     "kind": "lock/key",
+     "at": 1.7,
+     "o": 0.8
+    },
+    {
+     "kind": "coins/floor",
+     "at": 3.99,
+     "o": 0.8
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "t10",
+   "lines": [
+    "b7"
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "tw_hotel",
+     "id": "tw_hotel",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "cues": [
+      "b7",
+      "b7:lobby",
+      "b7:receptionist",
+      "b7:nobody",
+      "b7:owns"
+     ],
+     "calm": true
+    }
+   ],
+   "tells": "a lovely hotel lobby, a friendly receptionist shrugs; the owner's portrait on the wall is an empty frame",
+   "why": "first two minutes, order of the audio",
+   "soft": {
+    "at": [
+     640,
+     60
+    ],
+    "glow": 0.7
+   },
+   "from": [
+    {
+     "film": "r10",
+     "shot": 21,
+     "near": false,
+     "note": "composed from our own calm scenes, the shot is only a relative"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "bell/desk",
+     "at": 3.97,
+     "o": 1
+    },
+    {
+     "kind": "page/turn",
+     "at": 5.73,
+     "o": 0.8
+    },
+    {
+     "kind": "keys/jingle",
+     "at": 7.55,
+     "o": 0.8
+    }
+   ],
+   "join": {
+    "type": "iris",
+    "d": 0.8
+   },
+   "joinSound": "whoosh-deep"
+  },
+  {
+   "world": "storm-violet",
+   "id": "t11",
+   "lines": [
+    "b8"
+   ],
+   "layers": [
+    {
+     "type": "object",
+     "kind": "tw_title",
+     "id": "tw_title",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "cues": [
+      "b8",
+      "b8:money"
+     ],
+     "calm": true
+    }
+   ],
+   "tells": "the man walks away and dissolves, the coin steps into his footprints; the title THE BORROWED NAME",
+   "why": "first two minutes, order of the audio",
+   "soft": {
+    "at": [
+     640,
+     60
+    ],
+    "glow": 0.7
+   },
+   "from": [
+    {
+     "film": "r5",
+     "shot": 72,
+     "near": false,
+     "note": "composed from our own calm scenes, the shot is only a relative"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "step/stone",
+     "at": 0.8,
+     "o": 0.5
+    },
+    {
+     "kind": "step/stone",
+     "at": 1.58,
+     "o": 0.5
+    },
+    {
+     "kind": "step/stone",
+     "at": 2.36,
+     "o": 0.5
+    },
+    {
+     "kind": "step/stone",
+     "at": 3.14,
+     "o": 0.5
+    },
+    {
+     "kind": "cloth/rustle",
+     "at": 4.6,
+     "o": 1
+    },
+    {
+     "kind": "coin/flip",
+     "at": 7.84,
+     "o": 1
+    },
+    {
+     "kind": "riser",
+     "at": 10.2,
+     "o": 0.6
+    },
+    {
+     "kind": "boom",
+     "at": 10.6,
+     "o": 0.8
+    }
+   ],
+   "join": {
+    "type": "fade",
+    "d": 0.8
+   },
+   "joinSound": ""
+  }
+ ]
+}
