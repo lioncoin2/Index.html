@@ -17,6 +17,8 @@ export const zoom=(o:any,kind:string,a:[number,number],b:[number,number],k0:numb
 /** out/in: [x,y,r,colours light to deep,shape?]; times: grows .34 s, shrinks .5 s */
 type P=[number,number,number,string[],string?];
 const Blob=({x,y,R,c,o=1,q}:any)=>q==='hat'?<g opacity={o}><HAT x={x} y={y+R*.5} s={R/52} p={{hat:[c[0],c[1],c[2]],band:c[1]}}/></g>:<g opacity={o}><path d={el(x,y,R*1.34)} fill={c[2]}/><path d={el(x,y,R*1.16)} fill={c[1]}/><path d={el(x,y,R)} fill={c[0]}/></g>;
+/** a whole scene drifts slowly nearer, so that no moment stands still: drift(kind,.05) = 5 % over the scene */
+export const drift=(K:any,k=.05)=>(a:any)=><g transform={`scale(${(1+k*cl(a.t/(a.l?.dur||6))).toFixed(4)})`}>{K(a)}</g>;
 export const bridge=(K:any,inn?:P|null,out?:P|null)=>({l,t,id}:any)=>{const D=l?.dur||6,u=cl(t/.5),v=cl((t-(D-.36))/.33),e=u*u*(3-2*u),w=v*v;
   return <><K l={l} t={t} id={id}/>{inn&&u<1?<Full><Blob x={lp(640,inn[0],e)} y={lp(360,inn[1],e)} R={lp(inn[4]==='hat'?1500:800,inn[2],e)} c={inn[3]} o={1-go(t,.42,.08)} q={inn[4]}/></Full>:null}{out&&v>0?<Full><Blob x={lp(out[0],640,w)} y={lp(out[1],360,w)} R={lp(out[2],out[4]==='hat'?1500:800,w)} c={out[3]} o={cl(v*8)} q={out[4]}/></Full>:null}</>};
 /* ---- 1 the lens from before: its blades open, light */

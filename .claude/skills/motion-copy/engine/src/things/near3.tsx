@@ -5,7 +5,7 @@ import {Sun,Bank} from './noir2';
 import {one1} from './one1';
 import {one2} from './one2';
 import {W} from './near1';
-import {zoom,bridge,sun,cream} from './near2';
+import {zoom,bridge,drift,sun,cream} from './near2';
 import {FM,FaceFront,Side,tint} from './near';
 import {S,C,PI,N,f1,cl,lp,rnd,RD,el,bx,Night,Glow,Vig,Rays,Cone,Drift,Rim,Plate,COPS,Hand} from './noir';
 /** THE BORROWED NAME, first part, second cut: near shots and bridges for the thirteen scenes of one1/one2. The old drawings stay as they are; each kind plays the old scene and cuts into it. */
@@ -136,7 +136,7 @@ export const near3:any={n9_bell:bell,n9_face:face,n9_drop:drop,n9_seen:seen,n9_c
  n9_years:bridge(W(one2,'n2_years',(l,D,c)=>[[2,4.1,watch,[3.55]]]),null,[330,150,130,or,'hat']),
  n9_square:bridge(W(one2,'n2_square',(l,D,c)=>[[1.2,2.45,joy]]),[636,150,56,or,'hat']),
  n9_thanks:bridge(W(one2,'n2_thanks',(l,D,c)=>[[2.4,3.65,zoom(one2,'n2_thanks',[652,480],[652,470],2.5,2.8)(2.4,l)]]),null,[265,371,14,cream]),
- n9_card:bridge(W(one2,'n2_card',(l,D,c)=>[[1.75,3.35,zoom(one2,'n2_card',[490,480],[490,500],2.2,2.6)(1.75,l)],[4.85,D+.05,peel]]),[640,106,40,cream]),
+ n9_card:bridge(drift(W(one2,'n2_card',(l,D,c)=>[[1.75,3.35,zoom(one2,'n2_card',[490,480],[490,500],2.2,2.6)(1.75,l)],[4.85,D+.05,peel]]),.06),[640,106,40,cream]),
  n9_giant:bridge(W(one2,'n2_giant',(l,D,c)=>[[3,4.13,eyes],[5.25,6.7,zoom(one2,'n2_giant',[640,560],[640,500],2.7,1.9)(5.25,l)]]),null,[640,676,110,['#ffe0a0','#ffb45c','#ff8c3c']]),
  n9_hunt:bridge(W(one2,'n2_hunt',(l,D,c)=>[[2.45,3.65,alley],[5,6.4,gone]]),[744,122,34,['#ffe0a0','#ffb45c','#ff8c3c']]),
  n9_chair:bridge(W(one2,'n2_chair',(l,D,c)=>[[2.25,3.6,zoom(one2,'n2_chair',[1000,480],[1010,500],2,2.3)(2.25,l)]]),null,[314,190,60,pale]),

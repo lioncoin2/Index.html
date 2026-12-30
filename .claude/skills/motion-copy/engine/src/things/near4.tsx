@@ -5,7 +5,7 @@ import {Sun,Moon,Bank} from './noir2';
 import {two1} from './two1';
 import {two2} from './two2';
 import {W} from './near1';
-import {zoom,bridge,sun,cream} from './near2';
+import {zoom,bridge,drift,sun,cream} from './near2';
 import {eyes} from './near3';
 import {FM,FaceFront,tint} from './near';
 import {S,C,PI,N,f1,cl,lp,rnd,RD,el,bx,Night,Glow,Vig,Rays,Cone,Drift,Rim,Hand} from './noir';
@@ -114,7 +114,7 @@ export const near4:any={n10_pin:pin,n10_hiding:hiding,n10_root:root,n10_bough:bo
  n10_safes:bridge(W(two1,'n3_safes',(l,D,c)=>[[2.95,D+.05,nobody]]),null,[636,541,60,sun]),
  n10_empty:bridge(W(two2,'n4_empty',(l,D,c)=>[[1.75,3.05,calm]]),[660,270,50,sun]),
  n10_washers:bridge(W(two2,'n4_washers',(l,D,c)=>[[3.85,5.5,wash]]),null,[1000,500,50,cream]),
- n10_posters:bridge(W(two2,'n4_posters',(l,D,c)=>[[4.2,5.5,zoom(two2,'n4_posters',[960,400],[970,440],1.9,2.2)(4.2,l)]]),[640,14,50,cream]),
+ n10_posters:bridge(drift(W(two2,'n4_posters',(l,D,c)=>[[4.2,5.5,zoom(two2,'n4_posters',[960,400],[970,440],1.9,2.2)(4.2,l)]]),.06),[640,14,50,cream]),
  n10_mountain:bridge(W(two2,'n4_mountain',(l,D,c)=>[[2.75,4,zoom(two2,'n4_mountain',[640,150],[700,130],1.7,2)(2.75,l)]]),null,[640,430,70,sun]),
  n10_door:bridge(W(two2,'n4_door',(l,D,c)=>[[1.2,2.35,zoom(two2,'n4_door',[680,400],[680,380],1.8,2.1)(1.2,l)],[4.7,5.95,zoom(two2,'n4_door',[640,560],[640,600],2.1,1.7)(4.7,l)]]),[640,380,110,sun]),
  n10_line:W(two2,'n4_line',(l,D,c)=>[[1,2.35,peg,[1.6]]]),
