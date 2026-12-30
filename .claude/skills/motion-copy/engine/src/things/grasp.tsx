@@ -42,6 +42,8 @@ const PALM=[[-24,13],[-6,12.6],[6,14.5],[17,24],[34,29]],HEEL=[[17,-23],[6,-14.5
 const LOOSE:{[k:string]:Pose}={
  raise:{web:.2,F:[[44,21,15,45,7.3],[48,7.5,5.5,54,7.8],[49,-6.5,-3.5,56,7.8],[46,-20,-13,50,7.7]],T:[28,-15,-46,44,9.6,16],cut:'M31,-12 C39,-7 42,3 37,13'},
  wave:{web:.24,F:[[45,20,25,43,7.6],[49,7,9,52,8.1],[50,-7,-7,53,8.1],[45,-20,-23,48,8]],T:[28,-15,-62,44,9.6,10],cut:'M31,-12 C39,-7 42,3 37,13'},
+ /** hanging hand of the NEAR arm: we see its back, thumb at the edge that looks where the person looks (f=1). `rest` = the FAR hand, palm side, thumb lies across */
+ hang:{web:.5,F:[[43,19,14,32,8.4,16],[49,7,9,38,8.8,16],[50,-6,6,39,8.8,16],[46,-17.5,3,35,8.4,16]],T:[20,-14,-33,42,9.4,34],over:true},
  rest:{web:.72,over:true,F:[[48,19.5,12,31,8.4,26],[52,6.5,9,40,8.8,26],[53,-6.5,6,42,8.8,26],[50,-19,4,37,8.6,26]],T:[27,-14,-18,38,9.2,22]},
 };
 /** closed outline of a loose hand */
@@ -52,7 +54,7 @@ export const Hand2=({id,t=0,x=0,y=0,a=0,b=0,f=1,size=100,pose='rest',part,o=1,la
  const M=(n:string,Q:number[][],q=1,g=6.5,sd=.85,over?:string)=>{const P=Q.map(p=>p[0]===-24?[-wr,p[1]]:p[0]===-6?[Math.max(-6,-wr*.4),p[1]]:p),d=soft(P,true),e=soft(Q.map(p=>p[0]===-24?[-90,p[1]]:p),true);return <g key={n}>{over&&<g clipPath={`url(#${id+over}d)`}><path d={d} transform="translate(3.4,4.6)" fill={sh}/></g>}<Shaded id={id+n} d={d} e={e} c={[mix(c[0],sh,1-q),mix(sk,sh,1-q),mix(sk,sh,sd>0?.85:0)]} l={[lx,ly]} g={g} rim={over?0:rim*q}/></g>},
  K=(d:string,w=cut)=><path key="k" d={d} {...RD} stroke={ln} strokeWidth={w}/>;
  const B:any[]=[],V:any[]=[];
- if(LOOSE[pose]){const p=LOOSE[pose];V.push(M('m',outline(p,o,lag,br)),o<.6&&K('M56,-13 L43,-12 M59,1 L45,1 M56,14 L44,13'),p.cut&&!back&&o>.6&&K(p.cut),p.over&&M('u',[[14,-20],[24,-22],...lobe([26,-13,3+lag*.3+(1-o)*20,38,9,0]).reverse(),[22,-1]],1,5,0,'m'))}
+ if(LOOSE[pose]){const p=LOOSE[pose],hg=pose==='hang';if(hg)V.push(M('h',[[2,-12],...lobe([12,-17,-30+(1-o)*8+lag*.3,49,10,34]).reverse(),[24,-6]],1,5));V.push(M('m',outline(p,o,lag,br)),o<.6&&K('M56,-13 L43,-12 M59,1 L45,1 M56,14 L44,13'),p.cut&&!back&&o>.6&&K(p.cut),p.over&&!hg&&M('u',[[14,-20],[24,-22],...lobe([26,-13,3+lag*.3+(1-o)*20,38,9,0]).reverse(),[22,-1]],1,5,0,'m'))}
  else if(pose==='open'){/* from the side: one flat mass of fingers that bends back a little, thumb free before the palm */
   const e=-6+(1-o)*34+lag*.6,q=e*.5+br(0)*.6,A=lobe([49,11,3+q,43,8.6,e]),Z=lobe([50,-4,1+q,50,8.8,e]);
   V.push(M('m',[[-24,13],[-6,12.6],[6,15],[20,22],[44,21],...A.slice(0,5),[(A[5][0]+Z[1][0])/2-2,(A[5][1]+Z[1][1])/2],...Z.slice(2),[44,-12],...lobe([27,-11,-44+e*.4,37,9.4,20]),[14,-19],[6,-14.5],[-6,-12.6],[-24,-13]]),K(`M${A[5][0]-3},${(A[5][1]+Z[1][1])/2} L${A[5][0]-22},${(A[5][1]+Z[1][1])/2-1}`))}
@@ -64,9 +66,10 @@ export const Hand2=({id,t=0,x=0,y=0,a=0,b=0,f=1,size=100,pose='rest',part,o=1,la
   V.push(M('m',[[I[0]+4,-31],[56,-31.5],[67,-29],[E[0],-22],[E[0]+.6,-15.4],[E[1],-8],[E[1]-.6,0],[E[2],8],[E[2]-3,15.4],[E[3],22],[E[3]-4,29],[56,31],[I[3]+4,30],[I[3]-1,22],[I[2],8],[I[1],-8],[I[0]-1,-22]]),K('M69,-15 L56,-15.4 M73,0 L52,0 M69,14.8 L52,14.8'),
    M('u',[[10,-17],[18,-25],[30,-32],[43,-31],...lobe([40,-20,22,27,9.2,16]).reverse(),[38,-10],[30,-8],[20,0]],1,5,.0,'m'))}
  else if(pose==='torch'){/* bar in line with the arm: fingers lie one above the other across it, thumb over them */
+  if(back)B.push(M('h',[[4,-12],...lobe([16,-21,-4+lag*.3,50,9.4,10]).reverse(),[24,-8]],1,5));
   B.push(M('n',[[-24,13],[-6,12.6],[6,15],[15,24],[34,28],[60,27],[73,20],[76,2],[72,-18],[58,-25],[34,-26],[15,-22],[6,-14.5],[-6,-12.6],[-24,-13]]));
   V.push(M('m',[[17,14],[18,24],[25,28.5],[31,26.6],[38,30],[45,27.6],[52,30],[59,27],[66,28],[74,24],[76.5,12],[76,-6],[73,-17],[66,-21],[52,-23],[38,-23],[24,-21],[18,-10]]),K('M31,27 L31.6,10 M45,28 L45.4,8 M59,27.4 L59,12'),
-   M('u',[[4,-14],[14,-23],[26,-26],...lobe([26,-15,15,43,9.4,8]).reverse(),[26,-2],[14,2]],1,5,0,'m'))}
+   !back&&M('u',[[4,-14],[14,-23],[26,-26],...lobe([26,-15,15,43,9.4,8]).reverse(),[26,-2],[14,2]],1,5,0,'m'))}
  else if(pose==='round'){/* ball of radius r: palm and far fingers behind it, near fingers and thumb close from both sides */
   const q=r/k,cx=30+q*.94,arc=(A:number[],w:number[],R0:number)=>{const n=A.length,O=A.map((v,i)=>[cx+C(v*D2)*(R0+w[i]),S(v*D2)*(R0+w[i])]),I=A.map((v,i)=>[cx+C(v*D2)*(R0-w[i]),S(v*D2)*(R0-w[i])]),e=A[n-1],s=Math.sign(A[n-1]-A[0]);return [...O,[cx+C(e*D2)*R0+C((e+90*s)*D2)*w[n-1],S(e*D2)*R0+S((e+90*s)*D2)*w[n-1]],...I.reverse()]};
   B.push(M('n',[[-24,13],[-6,12.6],[6,15],[20,20],...arc([165,135,105,78-20*(1-o)],[10,11,10,8.4],q+1),[cx,0],[24,-16],[6,-14.5],[-6,-12.6],[-24,-13]],.8));
