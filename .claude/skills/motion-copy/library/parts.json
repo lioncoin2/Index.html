@@ -49380,6 +49380,38 @@
 34
 ]
 ]
+},
+"Side": {
+"file": "near.tsx",
+"what": "one side of a face bigger than the picture, the eye is the hero, what it sees stands beside it",
+"words": "face near eye side profile fear decision light",
+"mark": "good",
+"fault": "the mouth hardly moves",
+"props": "id,p=FM,x=0,y=0,s=1,lid=0,look=[0,0],brow=0,sweat=0,old=0,smile=0,hat=1,edge='#ffe8c8',glow='#ff4cc0',refl,t=0",
+"from": [
+[
+"r7",
+62
+]
+]
+},
+"FaceFront": {
+"file": "near.tsx",
+"what": "a face from before that fills the picture: lid, look, brow, mouth, age, hat, sweat move",
+"words": "face near close-up feeling old young hat front",
+"mark": "good",
+"fault": "the head turns only a little, no real three-quarter view",
+"props": "id,p=FM,x=640,y=360,s=1,a=0,turn=0,nod=0,lid=0,low=0,look=[0,0],brow=0,wink=0,smile=0,open=0,old=0,kid=0,hat=0,hatY=0,sweat=0,light=1,iris,coat=1",
+"from": [
+[
+"r7",
+37
+],
+[
+"r7",
+82
+]
+]
 }
 }
 }

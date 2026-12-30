@@ -31,6 +31,9 @@ def bodies():
             for k,a in re.findall(r'(\w+):(?:\([^)]*\)=>)?([a-z]\w*)(?=[(,}]|$)',x[1]):   # const all:any={..}; counts the same
                 h=re.search(rf'^const {a}\s*(?::any)?=.*?(?=^(?:export )?const |^export default|\Z)',s,re.M|re.S)
                 if h and k not in K: K[k]=(b,h[0])
+        for k,a in re.findall(r"(\w+):W\((.*?\]\])\)(?=[,}])",s):   # a kind that plays another one and cuts into near shots: n7_town:W(three1,'n5_town',(l,D,c)=>[[from,to,boy]])
+            h=[re.search(rf'^const {n}\s*(?::any)?=.*?(?=^(?:export )?const |\Z)',s,re.M|re.S) for n in dict.fromkeys(re.findall(r',([a-z]\w+)(?=[\],])',a))]
+            K[k]=(b,''.join(x[0] for x in h if x))
         m=list(re.finditer(r'^(?:K\.|const )?([a-z]\w*)(?::any)?\s*[:=]\s*\(\{l[,}]',s,re.M))   # K.name=({l,t,id})=>  const name=({l,..})=>  name:({l,..})=>
         for x in m:
             if re.search(rf'\b(?!{x[1]}\b)\w+:(?:\([^)]*\)=>)?{x[1]}\b',s) or re.search(rf'=><?{x[1]}\b',s): continue   # only the inside of a kind with another name

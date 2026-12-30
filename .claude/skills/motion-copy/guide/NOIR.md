@@ -58,3 +58,14 @@ A white disc with two grey spots and a glow is nobody's moon. What the studied f
 - White lights and the hard shade of a wheel stay where the light is; only teeth, slots and bolts turn. Wheels mesh: distance = (n1+n2)*m, angle by `mesh`.
 - A `Sun` of rings alone on a dark sky reads as a target: clouds in front, the outer ring touching the next.
 - A hat before a wheel of its own colour disappears: the wheel behind it gets another colour.
+
+## Nearness (measured against r5, r6, r7 after the first cut of the third part)
+The first cut had good colours and light (likeness by eye 7.5 of 10) but weak movement and camera (5 of 10): nearly every shot stood at the same distance with a whole person from the side. Measured share of the picture that moves by itself: ours 2.5-5.7 %, studied films 3.0-13.8 %; edges (busyness of the background) ours 4.9-6.4 %, studied 2.6-5.4 %.
+- **Every scene longer than 5 s with a person gets a second distance**: a face or an eye that fills the picture, or the place from straight above or from very far. No two scenes in a row at the same distance. Cut on the word that matters.
+- Faces near: `FaceFront` and `Side` in `near.tsx` (lid, look, brow, smile, age, sweat, hat). Skin follows the event (`feel(p,'fear'|'sorrow'|'anger',k)`, the approved face worlds); a jump of colour takes .13 s, a slow one goes through grey.
+- What the eye sees stands beside it in the same picture, and is mirrored in it.
+- **Change instead of cut** where the sentence is about change: the young face grows old, the hat comes down over the eyes and other eyes come out.
+- A wall behind a person is quiet: joints one tone darker than the stones (`"hush":true` on the layer), not black.
+- A hat hides all hair above its brim. A cup stops at the lip and tips: then its bottom shows, never the coffee. Fingers under a brim are drawn before the hat, the thumb after it.
+- **The music follows the story** (`score.py` of the film): the bed stays, each part gets its own layer in the same key: music box for the child, slow steps for the boss, clock and bass for the hunt, only air for the dead, warm plucks for the quiet life.
+Models: `near1.tsx` (`W` plays the old scene and cuts into the near shot).
