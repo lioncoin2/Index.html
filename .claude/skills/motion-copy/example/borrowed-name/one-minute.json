@@ -17,7 +17,7 @@
   {
    "id": "01x",
    "text": "On the 16th of January 2023, in the Italian city of Palermo,",
-   "sec": 5,
+   "sec": 6.6,
    "gap": 0,
    "fact": {
     "source": "https://www.governo.it/en/node/21530"
@@ -26,7 +26,7 @@
   {
    "id": "02x",
    "text": "a sixty-year-old man named Andrea Bonafede was on his way to a private clinic,",
-   "sec": 4.6,
+   "sec": 5.0,
    "gap": 0,
    "fact": {
     "source": "https://www.governo.it/en/node/21530"
@@ -35,7 +35,7 @@
   {
    "id": "03x",
    "text": "to get his chemotherapy and carry on with his cancer treatment.",
-   "sec": 3.4,
+   "sec": 4.0,
    "gap": 0,
    "fact": {
     "source": "https://www.governo.it/en/node/21530"
@@ -44,7 +44,7 @@
   {
    "id": "04x",
    "text": "But before he could walk in, he found the police outside, already waiting for him.",
-   "sec": 5,
+   "sec": 5.9,
    "gap": 0,
    "fact": {
     "source": "https://www.governo.it/en/node/21530"
@@ -53,7 +53,7 @@
   {
    "id": "05x",
    "text": "He was arrested without any resistance.",
-   "sec": 3.5,
+   "sec": 2.7,
    "gap": 0,
    "fact": {
     "source": "https://www.governo.it/en/node/21530"
@@ -62,7 +62,7 @@
   {
    "id": "06x",
    "text": "As if he knew that a story this many years old had to end right here.",
-   "sec": 4.5,
+   "sec": 5.5,
    "gap": 0,
    "fact": {
     "source": "https://www.governo.it/en/node/21530"
@@ -70,8 +70,8 @@
   },
   {
    "id": "07x",
-   "text": "When the news got out, people celebrated, and Italy's prime minister flew to Sicily",
-   "sec": 4.3,
+   "text": "When the news got out, people celebrated,",
+   "sec": 3.2,
    "gap": 0,
    "fact": {
     "source": "https://www.governo.it/en/node/21530"
@@ -79,8 +79,8 @@
   },
   {
    "id": "08x",
-   "text": "to congratulate the security forces.",
-   "sec": 4.0,
+   "text": "and Italy's prime minister flew to Sicily to congratulate the security forces.",
+   "sec": 4.5,
    "gap": 0,
    "fact": {
     "source": "https://www.governo.it/en/node/21530"
@@ -89,7 +89,7 @@
   {
    "id": "09x",
    "text": "But why all this? The man they arrested isn't called Andrea Bonafede.",
-   "sec": 3.9,
+   "sec": 6.7,
    "gap": 0,
    "fact": {
     "source": "https://www.governo.it/en/node/21530"
@@ -98,7 +98,7 @@
   {
    "id": "10x",
    "text": "His name is Matteo Messina Denaro, one of the most dangerous men in the Sicilian Mafia.",
-   "sec": 6.8,
+   "sec": 7.9,
    "gap": 0,
    "fact": {
     "source": "https://www.governo.it/en/node/21530"
@@ -106,8 +106,8 @@
   },
   {
    "id": "11x",
-   "text": "For thirty years the state had been after him. Alley by alley, street by street, house by house.",
-   "sec": 6,
+   "text": "For thirty years, the state had been after him. Alley by alley, street by street, house by house.",
+   "sec": 7.4,
    "gap": 0,
    "fact": {
     "source": "https://www.governo.it/en/node/21530"
@@ -116,7 +116,7 @@
   {
    "id": "12x",
    "text": "Until they found him, being treated under another man's identity.",
-   "sec": 4,
+   "sec": 4.3,
    "gap": 0,
    "fact": {
     "source": "https://www.governo.it/en/node/21530"
@@ -125,7 +125,7 @@
   {
    "id": "13x",
    "text": "But a few months after he went to prison, Matteo died. Without confessing a thing.",
-   "sec": 6.6,
+   "sec": 7.3,
    "gap": 0,
    "fact": {
     "source": "https://www.governo.it/en/node/21530"
@@ -150,7 +150,8 @@
      "w": 1280,
      "idle": 0,
      "depth": 0,
-     "quiet": true
+     "quiet": true,
+     "dur": 6.6
     }
    ],
    "tells": "Palermo before sunrise: dome, roofs, sea, date plate",
@@ -168,13 +169,13 @@
      "kind": "waves/rocks",
      "at": 0,
      "o": 0.3,
-     "d": 5
+     "d": 6.6
     },
     {
      "kind": "forest/morning",
      "at": 0,
      "o": 0.2,
-     "d": 5
+     "d": 6.6
     },
     {
      "kind": "pop",
@@ -200,7 +201,8 @@
      "w": 1280,
      "idle": 0,
      "depth": 0,
-     "quiet": true
+     "quiet": true,
+     "dur": 5.0
     }
    ],
    "tells": "night street with lamps, a man in hat and coat walks to a lit clinic, name plate",
@@ -288,7 +290,8 @@
      "w": 1280,
      "idle": 0,
      "depth": 0,
-     "quiet": true
+     "quiet": true,
+     "dur": 4.0
     }
    ],
    "tells": "the drip bag glows, medicine runs into his hand",
@@ -319,7 +322,7 @@
     },
     {
      "kind": "drip/plink",
-     "at": 3,
+     "at": 3.05,
      "o": 0.6
     }
    ],
@@ -344,7 +347,8 @@
      "w": 1280,
      "idle": 0,
      "depth": 0,
-     "quiet": true
+     "quiet": true,
+     "dur": 5.9
     }
    ],
    "tells": "from behind his hat: the police step out of the dark before the door, blue and red light",
@@ -369,14 +373,19 @@
      "o": 0.45
     },
     {
+     "kind": "step/stone",
+     "at": 1.25,
+     "o": 0.45
+    },
+    {
      "kind": "boom",
-     "at": 1.9,
+     "at": 2.6,
      "o": 0.8
     },
     {
      "kind": "siren/pass",
-     "at": 1.95,
-     "o": 0.55
+     "at": 2.65,
+     "o": 0.5
     }
    ],
    "join": {
@@ -400,7 +409,8 @@
      "w": 1280,
      "idle": 0,
      "depth": 0,
-     "quiet": true
+     "quiet": true,
+     "dur": 2.7
     }
    ],
    "tells": "he holds out his hands, cuffs",
@@ -421,7 +431,7 @@
     },
     {
      "kind": "lock/key",
-     "at": 2,
+     "at": 1.35,
      "o": 1
     }
    ],
@@ -446,7 +456,8 @@
      "w": 1280,
      "idle": 0,
      "depth": 0,
-     "quiet": true
+     "quiet": true,
+     "dur": 5.5
     }
    ],
    "tells": "close face, the years roll from 1993 to 2023 and stop, he shuts his eyes",
@@ -467,7 +478,7 @@
     },
     {
      "kind": "boom",
-     "at": 2.85,
+     "at": 3.55,
      "o": 0.7
     }
    ],
@@ -492,7 +503,8 @@
      "w": 1280,
      "idle": 0,
      "depth": 0,
-     "quiet": true
+     "quiet": true,
+     "dur": 3.2
     }
    ],
    "tells": "square full of cheering people, news on the big screen, flag, confetti",
@@ -539,7 +551,8 @@
      "w": 1280,
      "idle": 0,
      "depth": 0,
-     "quiet": true
+     "quiet": true,
+     "dur": 4.5
     }
    ],
    "tells": "at the airport a woman in a coat shakes the hand of an officer",
@@ -600,7 +613,8 @@
      "w": 1280,
      "idle": 0,
      "depth": 0,
-     "quiet": true
+     "quiet": true,
+     "dur": 6.7
     }
    ],
    "tells": "identity card under a lamp gets the stamp FALSE",
@@ -621,12 +635,12 @@
     },
     {
      "kind": "stamp/press",
-     "at": 3.02,
+     "at": 3.93,
      "o": 1.2
     },
     {
      "kind": "sub",
-     "at": 3.05,
+     "at": 3.95,
      "o": 0.7
     }
    ],
@@ -651,7 +665,8 @@
      "w": 1280,
      "idle": 0,
      "depth": 0,
-     "quiet": true
+     "quiet": true,
+     "dur": 7.9
     }
    ],
    "tells": "tiny man in a pool of light, behind the town a giant in a hat with glowing eyes",
@@ -669,7 +684,7 @@
      "kind": "wind/window",
      "at": 0,
      "o": 0.25,
-     "d": 6.8
+     "d": 7.9
     },
     {
      "kind": "riser",
@@ -688,7 +703,7 @@
     },
     {
      "kind": "boom/heavy",
-     "at": 3.45,
+     "at": 4.19,
      "o": 1
     }
    ],
@@ -713,7 +728,8 @@
      "w": 1280,
      "idle": 0,
      "depth": 0,
-     "quiet": true
+     "quiet": true,
+     "dur": 7.4
     }
    ],
    "tells": "three officers with torches search house after house in the rain, the years run, a dark man slips off",
@@ -731,7 +747,7 @@
      "kind": "rain/street",
      "at": 0,
      "o": 0.4,
-     "d": 6
+     "d": 7.4
     },
     {
      "kind": "step/gravel",
@@ -792,6 +808,26 @@
      "kind": "step/gravel",
      "at": 4.98,
      "o": 0.4
+    },
+    {
+     "kind": "step/gravel",
+     "at": 5.42,
+     "o": 0.4
+    },
+    {
+     "kind": "step/gravel",
+     "at": 5.85,
+     "o": 0.4
+    },
+    {
+     "kind": "step/gravel",
+     "at": 6.29,
+     "o": 0.4
+    },
+    {
+     "kind": "step/gravel",
+     "at": 6.72,
+     "o": 0.4
     }
    ],
    "join": {
@@ -816,7 +852,8 @@
      "w": 1280,
      "idle": 0,
      "depth": 0,
-     "quiet": true
+     "quiet": true,
+     "dur": 4.3
     }
    ],
    "tells": "he sits at the drip, the file says another name, the shadow on the wall is the boss",
@@ -867,7 +904,8 @@
      "w": 1280,
      "idle": 0,
      "depth": 0,
-     "quiet": true
+     "quiet": true,
+     "dur": 7.3
     }
    ],
    "tells": "cell with a barred window, he sits, then only his hat is left, the tape runs on without a word",
@@ -884,8 +922,8 @@
     {
      "kind": "wind/window",
      "at": 0,
-     "o": 0.3,
-     "d": 6.5
+     "o": 0.13,
+     "d": 7.3
     },
     {
      "kind": "close/door",
@@ -894,8 +932,8 @@
     },
     {
      "kind": "sub",
-     "at": 3.6,
-     "o": 0.7
+     "at": 2.75,
+     "o": 0.22
     }
    ],
    "join": {

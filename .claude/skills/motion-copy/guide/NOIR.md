@@ -1,8 +1,19 @@
-# Noir: on trial since a full two-minute film was refused ("neither the same story nor the same drawing")
-Kit `engine/src/things/noir.tsx`, models `one1.tsx`, `one2.tsx` (13 scenes, one minute). The user has not judged it yet: ask before using it for a whole film.
+# Noir: the drawing of the Andrea film, chosen by the user (30 December 2026)
+Chosen after a full two-minute film was refused ("neither the same story nor the same drawing"). Kit `engine/src/things/noir.tsx`, models `one1.tsx`, `one2.tsx` (13 scenes, one minute). The older looks stay as they are.
 1. The refused film passed every measuring program. **A PASS is no likeness**; `calm` places had become empty places. Judge: a still beside a large studied frame, by eye, before the next scene is drawn.
 2. Draw beside frames, never from a written brief; the first scenes of a film are not handed to a helper.
 3. `Night` = one hue, bright only round the light, nearly black at the borders; `Vig` last. `Rim` = crisp light on the edge towards the lamp, 2-7 px, never all round (reads as a sticker). `Glow`, `Rays`, `Cone`, `Drift` for the air.
 4. Rows of houses with many small windows, a few lit; near row nearly black. One hero in full strong colours. `Person` bends at real joints: walk, sit, arms by wrist place; `Head big` for close faces.
 5. People standing in the dark are painted dark (`sink`), never made see-through: windows shine through them.
 6. A story given as a recording is told **point by point in its order**, scene borders on its seconds, own wording; no point dropped, none invented. Beside every sentence of ours stands its second in the source.
+7. No two officers alike: `COPS[i]` (skin, hair, chin, nose, beard, glasses). Handcuffs are bands across the wrist, not rings on the hand. A giant's hand shows four separate fingers with nails, else it is a lump.
+
+## The narrator tells it as a mystery (asked for by the user)
+Same own voice, other direction. Guides for crime narration agree: calm, low, almost detached; 140-160 words a minute; a silence after the line that changes everything; not every sentence dark, or the reveal has nowhere to go. In `eleven_v4` that is written with tags: `[deep voice] [mysteriously]` to open, `[matter of fact]` for the bright middle, `[curious, lowering his voice]` for the question, `[long pause]` before and after the name, `[almost whispering]` for the last line; three dots inside a sentence. Tags hold until the next one.
+
+Result of the first take: 162 words in 68.9 s with its pauses, middle pitch 88 Hz (the calm reading: 108). The music sinks almost to nothing for a second before the two sentences that turn the story; no effect under the last, near-whispered line.
+
+## Traps of the engine found with this minute
+- A drawing gets its scene's length only through the layer: `"dur": seconds`. Without it every movement runs on the default of its file and ends before the voice does. The cue seconds go in `"cues"` the same way.
+- Rows of houses must reach past the right edge at the END of the camera's drift: look at the last frame of a scene, not only its middle.
+- A stamp lies beside the name it denies, never on it.

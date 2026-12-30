@@ -9,7 +9,7 @@ The look the user has already approved in other pictures (`library/look_lock.jso
 | `bright`, only by name | «ألوان أكثر» | strong colours everywhere, four or five families, rich rooms, round toy-like forms with a soft run of colour, ground coloured, not black; no `"soft"` | kinds `h_..`, `bright1-8.tsx` |
 | `night`, only when asked for by name | «ألوان أغمق» | one light, the rest sinks into nearly black (H12), few large forms, `"soft"` finish | kinds `n_..`, `night1-3, 6-8.tsx` |
 
-User: details of `night`, colours of `bright`; later softer, simpler ("Calm places"). The marks for `night` do not decide. One look per film. Trial: `NOIR.md`
+User: details of `night`, colours of `bright`; later softer, simpler ("Calm places"). The marks for `night` do not decide. One look per film. Chosen: `NOIR.md`
 
 ### How `rich` is painted
 1. **Draw as for `night`, paint as for `bright`:** same room, same things, same light and shadow shapes, nothing left out, nothing blurred away. A blurred wall is a fault; a calm one with large silhouettes is right (H16).

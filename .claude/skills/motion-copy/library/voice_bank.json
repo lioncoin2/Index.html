@@ -250,6 +250,67 @@
 "d": 8.24
 }
 ]
+},
+"first-minute-mystery-1": {
+"film": "The borrowed name, first minute",
+"tone": "mystery",
+"sentences": [
+{
+"t": "On the 16th of January 2023, in the Italian city of Palermo, a sixty-year-old man named Andrea Bonafede was on his way to a private clinic, to get his chemotherapy and carry on with his cancer treatment.",
+"s": 0,
+"d": 14.12
+},
+{
+"t": "But before he could walk in, he found the police outside, already waiting for him.",
+"s": 14.81,
+"d": 5.38
+},
+{
+"t": "He was arrested without any resistance.",
+"s": 20.73,
+"d": 2.24
+},
+{
+"t": "As if he knew that a story this many years old had to end right here.",
+"s": 23.39,
+"d": 4.72
+},
+{
+"t": "When the news got out, people celebrated, and Italy's prime minister flew to Sicily to congratulate the security forces.",
+"s": 29.07,
+"d": 7.3
+},
+{
+"t": "But why all this?",
+"s": 36.75,
+"d": 1.56
+},
+{
+"t": "The man they arrested isn't called Andrea Bonafede.",
+"s": 39.13,
+"d": 3.64
+},
+{
+"t": "His name is Matteo Messina Denaro, one of the most dangerous men in the Sicilian Mafia.",
+"s": 43.35,
+"d": 7.08
+},
+{
+"t": "For thirty years, the state had been after him, alley by alley, street by street, house by house, until they found him, being treated under another man's identity.",
+"s": 51.23,
+"d": 11.1
+},
+{
+"t": "But a few months after he went to prison, Matteo died.",
+"s": 63.07,
+"d": 3.44
+},
+{
+"t": "Without confessing a thing.",
+"s": 66.31,
+"d": 2.46
+}
+]
 }
 }
 }
