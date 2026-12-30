@@ -3,7 +3,8 @@ import {Full,Say,R,mix,beat,kf} from './kit';
 import {step} from './act';
 import {tubeOf} from './bodies';
 import {N,S,C,D2,cl,sl,lp,f1,RD,line,poly,ell,box} from './rich6';
-import {CAST,Boss,BossHat,Andrea,CoinMan,NameTag,STRIDE,placeOf} from './andreacast';
+import {handOf,CAST,Boss,BossHat,Andrea,CoinMan,Clerk,NameTag,STRIDE,placeOf} from './andreacast';
+import {Field,Disc} from './calm';
 import {CamLayer,LifeCoat,WornLife,Stop,Patient} from './andrea2';
 /** the borrowed name, part 15. Two PLACES, wide stage, at = [x,y,zoom] = middle of the camera.
  * <Wardrobe id t at={[640,350,1]} on={0..1 lamps from left to right} slide={px} skip={[i]} lean={(x)=>degrees} spot={[x,k]} near={<..>}>people</Wardrobe>      theatre wardrobe, room x -400..2500, floor for feet y 664, rail y 44, whole people as coats every 176 px from x -148; the rail ends at x 2080
@@ -40,8 +41,8 @@ const CB='M-104,-198C-70,-168 -30,-156 12,-156C54,-156 96,-168 128,-198C112,-160
 /** the small lime coat on the coin (same x y s, arms down: his gloves come out of the sleeves) */
 export const CoinCoat=({x,y,s=1,f=1,puff=0}:any)=><g data-fg="1" transform={`translate(${f1(x)},${f1(y)}) scale(${s*f},${s})`}><path d={tubeOf([[104,-196,21],[110,-166,22],[112,-136,20]])} fill={c0[2]}/><path d="M94,-128L130,-128" {...RD} stroke={c0[0]} strokeWidth={12}/><g transform={`translate(12,-120) scale(${(1+.1*puff).toFixed(3)},${(1-.08*puff).toFixed(3)}) translate(-12,120)`}><path d={CB} fill={c0[1]}/><path d={CBS} fill={c0[2]}/><path d="M-78,-68Q8,-50 94,-68" {...RD} stroke={c0[0]} strokeWidth={12}/><path d="M-104,-198C-70,-168 -30,-156 12,-156C54,-156 96,-168 128,-198" {...RD} stroke={c0[0]} strokeWidth={15}/></g><path d={tubeOf([[-108,-200,24],[-117,-168,25],[-111,-136,22]])} fill={c0[1]}/><path d="M-131,-128L-90,-128" {...RD} stroke={c0[0]} strokeWidth={13}/></g>;
 /** the same coat, empty: 0,0 = its hook, about 230 long */
-export const SmallCoat=({x,y,s=1,a=0,lag=0}:any)=><g data-fg="1" transform={mv(x,y,s,a)}><path d="M0,26V14C12,10 12,-6 0,-6C-9,-6 -12,1 -11,7M-56,50Q-40,34 0,26Q40,34 56,50" {...RD} stroke="#ffe45c" strokeWidth={8}/>{[-1,1].map(m=><g key={m} transform={`rotate(${f1(-lag+m*3)} ${m*70} 62)`}><path d={tubeOf([[m*70,64,25],[m*96,112,23],[m*106,162,20]])} fill={c0[m<0?1:2]}/><path d={`M${m*88},166L${m*126},162`} {...RD} stroke={c0[0]} strokeWidth={12}/></g>)}<path d="M-40,34C-74,40 -86,56 -88,84L-94,214Q0,236 94,214L88,84C86,56 74,40 40,34Q0,58 -40,34Z" fill={c0[1]}/><path d="M40,34C74,40 86,56 88,84L94,214Q64,222 36,225C62,170 62,96 24,44Z" fill={c0[2]}/><path d="M-92,208Q0,230 92,208" {...RD} stroke={c0[0]} strokeWidth={12}/><path d="M0,56V214" {...RD} stroke="#1c8c5c" strokeWidth={7} strokeDasharray="1 13"/><path d="M-40,34Q0,58 40,34" {...RD} stroke={c0[0]} strokeWidth={14}/></g>;
-const wear2=({l,t,id}:any)=>{const [a=.35,b=2.735,c=5.121,m=6.121]=l?.cues||[],G=664,bs=.95,X1=1180,XC=1810,B=beat(t,[.05,a+.6,b,b+.6,c-.7,c,m-.35,m+1.1,m+1.7,m+2.2],.5,.3)+t*.15,
+export const SmallCoat=({x,y,s=1,a=0,lag=0,c:col,zip='#1c8c5c'}:any)=>{const cc:any=col||c0;return <g data-fg="1" transform={mv(x,y,s,a)}><path d="M0,26V14C12,10 12,-6 0,-6C-9,-6 -12,1 -11,7M-56,50Q-40,34 0,26Q40,34 56,50" {...RD} stroke="#ffe45c" strokeWidth={8}/>{[-1,1].map(m=><g key={m} transform={`rotate(${f1(-lag+m*3)} ${m*70} 62)`}><path d={tubeOf([[m*70,64,25],[m*96,112,23],[m*106,162,20]])} fill={cc[m<0?1:2]}/><path d={`M${m*88},166L${m*126},162`} {...RD} stroke={cc[0]} strokeWidth={12}/></g>)}<path d="M-40,34C-74,40 -86,56 -88,84L-94,214Q0,236 94,214L88,84C86,56 74,40 40,34Q0,58 -40,34Z" fill={cc[1]}/><path d="M40,34C74,40 86,56 88,84L94,214Q64,222 36,225C62,170 62,96 24,44Z" fill={cc[2]}/><path d="M-92,208Q0,230 92,208" {...RD} stroke={cc[0]} strokeWidth={12}/><path d="M0,56V214" {...RD} stroke={zip} strokeWidth={7} strokeDasharray="1 13"/><path d="M-40,34Q0,58 40,34" {...RD} stroke={cc[0]} strokeWidth={14}/></g>};
+const wear2=({l,t,id}:any)=>{if(l&&l.calm)return calmWear({l,t,id});const [a=.35,b=2.735,c=5.121,m=6.121]=l?.cues||[],G=664,bs=.95,X1=1180,XC=1810,B=beat(t,[.05,a+.6,b,b+.6,c-.7,c,m-.35,m+1.1,m+1.7,m+2.2],.5,.3)+t*.15,
  pk=cl((t+.2)/(b+.25)),XB=lp(430,X1,1-(1-pk)**1.35),go=cl((1-pk)*6),on=ez(t,.0,.95)*.88+.12,
  sl2=-352*(ez(t,b+.4,.42)*.5+ez(t,b+1.0,.42)*.5),tk=c-.72,wn=c-.17,fly=cl((t-tk)/.5),fall=cl((t-wn)/.17),worn=t>=wn+.17,f=t-wn-.17,puff=worn?Math.exp(-f*8)*C(f*24):0,open=worn?cl((f-.2)/.08)*(Math.abs(f-1)<.06||Math.abs(f-3.35)<.06?.05:1):0,
  both=m+1.95,cam=camOf([[0,[760,294,.82]],[.05,[1000,306,.85],b-.1],[b-.02,[1236,336,1.2],.001],[b,[1230,336,1.26],c-b-.5],[c-.84,[1200,300,1.02],.34],[m-.72,[XC-30,372,1.16],1.05],[m+.3,[XC-10,384,1.24],1.4],[both-.15,[1500,350,.95],.95],[both+.8,[1502,348,.985],2.5]],t),
@@ -94,7 +95,7 @@ export const NameMarket=({id,t=0,at=[640,330,1],on=1,rent=-1,sky=0,children}:any
   {children}</CamLayer></>;
 /** big ANDREA tag, w wide, 0,0 = its middle; turn in half rounds (odd = back with a question mark); hole = [y, k, side] something goes through it like through mist */
 const BigTag=({id,x,y,w=360,a=0,turn=0,hole,o=1}:any)=>{const c=C(turn*Math.PI),back=c<0,face=<><NameTag loop={0} w={w} name={back?' ':'ANDREA'}/>{back&&<Say y={w*.27} s={w*.43} c="#ff4c74">?</Say>}</>;return <g data-fg="1" transform={mv(x,y,1,a)} opacity={o}><g transform={`scale(${(Math.abs(c)<.05?.05:Math.abs(c)).toFixed(3)},1)`}>{!hole?face:N(44).map(i=>{const h=w*.74/44,Y=-w*.35+i*h,d=(Y+h/2-hole[0])/(w*.17),q=hole[1]*Math.exp(-d*d);return <g key={i}><clipPath id={id+'c'+i}><rect x={-w*.8} y={f1(Y)} width={w*1.6} height={f1(h+1.6)}/></clipPath><g clipPath={sl(id+'c'+i)}><g transform={`translate(${f1(hole[2]*q*w*.2+q*14*S(i*.42+hole[1]*7))},0)`}>{face}</g></g></g>})}</g></g>};
-const names=({l,t,id}:any)=>{const [a=.35,b=5.463,c=7.117,d=8.395,e=11.779,g=14.075]=l?.cues||[],n1=lp(a,b,.52),shC=b-.22,shD=c-.2,shE=d-.2,off=d+.5,shF=lp(d,e,.6),shG=g-.55,cut=g+.02,ti=g+.42,B=beat(t,[.05,a+.5,n1,n1+.6,b,b+.7,c+.2,d,off,shF,e,shG,cut,ti,ti+.7],.5,.3)+t*.15,
+const names=({l,t,id}:any)=>{if(l&&l.calm)return calmNames({l,t,id});const [a=.35,b=5.463,c=7.117,d=8.395,e=11.779,g=14.075]=l?.cues||[],n1=lp(a,b,.52),shC=b-.22,shD=c-.2,shE=d-.2,off=d+.5,shF=lp(d,e,.6),shG=g-.55,cut=g+.02,ti=g+.42,B=beat(t,[.05,a+.5,n1,n1+.6,b,b+.7,c+.2,d,off,shF,e,shG,cut,ti,ti+.7],.5,.3)+t*.15,
  on=ez(t,-.25,2.1),TX=640,TY=356,G=664,
  cam=camOf([[0,[640,250,.9]],[.05,[640,322,1.06],n1],[n1,[TX,346,1.62],.001],[n1+.02,[TX,350,1.74],shC-n1],[shC,[TX+30,356,1.9],.001],[shC+.02,[TX+20,356,1.78],1.5],[shD,[650,376,1.18],.001],[shD+.02,[660,378,1.25],1.2],[shE,[596,408,1.86],.001],[shE+.02,[606,404,1.94],off-shE],[off+.06,[470,120,1.1],.9],[shF,[1752,346,1.13],.001],[shF+.02,[1760,366,1.26],e-shF],[e+.35,[1760,316,1.12],1.4],[shG,[640,250,1.24],.001],[shG+.02,[640,236,1.16],cut-shG],[cut+.02,[640,-560,1],1.25],[ti+1,[640,-566,1.035],3]],t),
  /* the hand and the mist */
@@ -116,5 +117,101 @@ const names=({l,t,id}:any)=>{const [a=.35,b=5.463,c=7.117,d=8.395,e=11.779,g=14.
   {/* rented */}{t>=shF&&t<shG&&(()=>{const q=t-e,fx=kf([[0,2080],[.36,1814]],q),fy=560-150*S(cl(q/.42)*3.1416)-cl(q/.42)*66,h=t-e-.92,hg=pop(h,10,.6);return <>{q>0&&q<.42&&<g transform={`translate(${f1(lp(2120,1762,cl(q/.42)))},${f1(fy)}) scale(${Math.max(.12,Math.abs(C(q*16))).toFixed(3)},1)`}><circle r={44} fill="#ff9c1c"/><circle cx={-4} cy={-4} r={33} fill="#ffe45c"/></g>}{h>0&&<g transform={mv(lp(1760,1760,hg),lp(462,196,hg),lp(.35,.86,hg),3*S(t*2)+20*Math.exp(-h*3)*S(h*10))}><NameTag loop={0} w={330}/></g>}<Magpie x={2018} y={466-10*Math.abs(S(cl((t-e-.36)/.5)*6.28))} s={.8} f={-1} sit={1} flap={.12}/></>})()}
   {/* off like a kite, and the title */}{t>=shG&&<>{t<cut+.4&&<path d={`M${TX-26},${TY-160}L${TX-120},-60`} {...RD} stroke="#a43ce4" strokeWidth={6} opacity={t<cut?1:0}/>}{t>=ti&&<TitleTags u={t-ti} t={t} y={-790}/>}{t>=cut&&tail(kiteX,kiteY+kw*.34,lp(cl(kx*4),.62,kp))}{t<cut&&<path d={`M${kiteX+26},${kiteY-96}L${TX+120},-60`} {...RD} stroke="#a43ce4" strokeWidth={6}/>}<g transform={mv(kiteX,kiteY,1,ka)}><NameTag loop={0} w={kw}/></g></>}
  </NameMarket></Full>};
+// ------------------------------------------------------------------ calm versions (guide/ORIGINALS.md, "Calm places")
+/** one garment rail at height y from x0 to x1, on one post */
+const CalmRail=({y,x0,x1,post}:any)=><><path d={`M${post},${y}V-40`} {...RD} stroke="#c8547c" strokeWidth={16}/><path d={`M${x0},${y}H${x1}`} {...RD} stroke="#d8487c" strokeWidth={22}/><path d={`M${x0},${y-6}H${x1}`} {...RD} stroke="#ff9cac" strokeWidth={8}/></>;
+/** deep blue room, one red curtain at the edge x (f = -1: right edge), one big lamp over lx */
+const CalmRoom=({id,t,cx,f,lx}:any)=><><Field id={id} c={['#142078','#2032a4','#2a3cb4']}/><path d="M-60,640Q640,612 1340,640V800H-60Z" fill="#33309e"/><path d={ell(640,672,560,58)} fill="#4038b0"/>
+ <g transform={`rotate(${f1(.8*S(t*1.3))} ${lx} -200)`}><path d={`M${lx-60},66L${lx-270},650Q${lx},700 ${lx+270},650L${lx+60},66Z`} fill="#ffc890" opacity={.13}/><path d={`M${lx},-200V0`} {...RD} stroke="#5c6ce0" strokeWidth={9}/><path d={ell(lx,66,52,20)} fill="#fff0b0"/><path d={`M${lx-96},66Q${lx-88},-8 ${lx},-10Q${lx+88},-8 ${lx+96},66Z`} fill="#ff6c5c"/></g>
+ <g transform={`translate(${cx},0) scale(${f},1)`}><path d="M-200,-60H190C150,150 210,330 120,450C190,540 200,620 210,664Q10,690 -200,664Z" fill="#e0445c"/><path d="M40,-60C10,180 90,330 0,450C40,530 30,610 20,674M-90,-60C-110,200 -60,400 -110,670" {...RD} stroke="#b02c58" strokeWidth={34}/><path d="M60,446Q96,470 136,446" {...RD} stroke="#ffc04c" strokeWidth={20}/></g></>;
+/** police torch: beam from below the picture to a round spot on the wall */
+const Torch=({x,y=330}:any)=>x<-300||x>1600?null:<g data-flat="1"><radialGradient id="ctorch"><stop stopColor="#fff6c0" stopOpacity={.55}/><stop offset=".72" stopColor="#fff2b0" stopOpacity={.4}/><stop offset="1" stopColor="#fff2b0" stopOpacity={0}/></radialGradient><path d={`M${f1(lp(560,720,cl(x/1280)))},900L${f1(x-140)},${y+60}L${f1(x+140)},${y+60}Z`} fill="#fff6c0" opacity={.1}/><ellipse cx={f1(x)} cy={y} rx={185} ry={200} fill="url(#ctorch)"/></g>;
+/** clothes only, on a hanger from the rail: a pullover with a name tag on its chest ('' = blank) */
+const Hung=({x,y,s=1,a=0,c,zip='#fff0a0',name=' '}:any)=><g transform={mv(x,y,1,a)}><SmallCoat x={0} y={0} s={s} c={c} zip={zip}/><NameTag x={2} y={58*s} w={92*s} name={name} swing={-a*1.5}/></g>;
+const BLUE=['#8cc4ff','#4c80f8','#2c50c8'],ROSE=['#ffb0d0','#f4609c','#b83484'];
+const Stache=({x,y,s=1}:any)=><g transform={mv(x,y,s)}><path d="M0,0C-12,-6 -38,-2 -48,8C-36,24 -10,24 0,14C10,24 36,24 48,8C38,-2 12,-6 0,0Z" fill={K.tache[1]}/><path d="M-46,11C-30,22 -10,20 0,9C10,20 30,22 46,11C34,28 10,24 0,14C-10,24 -34,28 -46,11Z" fill={K.tache[2]}/></g>;
+const curl=(a:V[])=>a.map(([x,y,r])=>ell(x,y,r,r)).join('');
+/** the wig and the moustache on their strings, 0,0 = the hook */
+const Wig=({x,y,a=0}:any)=><g transform={mv(x,y,1.2,a)}><path d="M0,0L-4,40M0,0L18,104" {...RD} stroke="#ffe45c" strokeWidth={5}/><path d={curl([[-34,66,20],[-18,48,22],[6,44,22],[28,54,19],[38,76,14],[-40,86,14]])} fill={K.curls[1]}/><path d="M-36,58C-36,48 -24,44 -18,50M-2,36C0,26 14,26 18,34" {...RD} stroke={K.curls[0]} strokeWidth={5}/><Stache x={20} y={104} s={.8}/></g>;
+/** what the boss puts on over his own coat (same x y s, arms down): pullover, curls under his hat, moustache, tag. u = seconds since */
+const Disguise=({x,y,s,u,t}:any)=>{const c=K.lime,hands=['far','near'].map(q=>handOf('boss','down',q as any)),q=u>0?Math.exp(-u*8)*C(u*22):0,w=pop(u-.08,15,.55),m=pop(u-.22,15,.5),n=u-.34;
+ return <g data-fg="1" transform={mv(x,y,s)}><g transform={`translate(0,-170) scale(${(1+.08*q).toFixed(3)},${(1-.07*q).toFixed(3)}) translate(0,170)`}><path d="M-42,-394C-76,-390 -96,-370 -98,-336L-112,-168Q0,-140 112,-168L98,-336C96,-370 76,-390 42,-394Q0,-366 -42,-394Z" fill={c[1]}/><path d="M42,-394C76,-390 96,-370 98,-336L112,-168Q84,-161 52,-158C74,-240 70,-326 26,-384Z" fill={c[2]}/><path d="M-108,-170Q0,-144 108,-170" {...RD} stroke={c[0]} strokeWidth={15}/><path d="M-40,-392Q0,-366 40,-392" {...RD} stroke={c[0]} strokeWidth={14}/>
+   {hands.map(([X,Y],i)=>{const m2=X<0?-1:1,e=[X*.95+m2*14,Y-26];return <g key={i}><path d={tubeOf([[m2*70,-364,28],[lp(m2*70,e[0],.55)+m2*16,lp(-364,e[1],.55),24],[e[0],e[1],20]])} fill={c[i?1:2]}/><path d={`M${f1(e[0]-18)},${f1(e[1]+3)}L${f1(e[0]+18)},${f1(e[1])}`} {...RD} stroke={c[0]} strokeWidth={13}/><path d={tubeOf([[e[0],e[1]+12,17],[e[0],e[1]+32,19]])+tubeOf([[e[0]-m2*12,e[1]+18,8],[e[0]-m2*25,e[1]+32,7]])} fill={K.glove[i?1:2]}/><path d={`M${f1(e[0]-6)},${f1(e[1]+34)}v13M${f1(e[0]+7)},${f1(e[1]+34)}v13`} {...RD} stroke={K.glove[2]} strokeWidth={4}/></g>})}</g>
+  {w>0&&<><g transform={`translate(5,-462) scale(${w.toFixed(3)}) translate(-5,462)`}><path d={curl([[-52,-490,24],[-62,-462,21],[-54,-436,16],[62,-492,22],[70,-466,18],[62,-444,13]])} fill={K.curls[1]}/><path d="M-70,-468C-76,-478 -64,-488 -56,-480M64,-488C70,-498 84,-492 80,-482" {...RD} stroke={K.curls[0]} strokeWidth={5}/></g><BossHat x={4} y={-517} s={1}/></>}
+  {m>0&&<Stache x={13} y={-434} s={.95*m}/>}
+  {n>0&&<NameTag x={8} y={-340} w={118*pop(n,13,.55)} swing={22*Math.exp(-n*3)*S(n*11)+2*S(t*2)}/>}</g>};
+const calmWear=({l,t,id}:any)=>{const [a=.35,b=2.735,c=5.121,m=6.121]=l?.cues||[],G=664,bs=.95,XB0=470,CUT=m-.16,
+ tk=c-.72,wn=c-.17,fly=cl((t-tk)/.5),fall=cl((t-wn)/.17),worn=t>=c,u=t-c;
+ if(t<CUT){const pk=cl((t+.2)/(b+.25)),XB=lp(90,XB0,1-(1-pk)**1.35),go=cl((1-pk)*6),
+  s1=t<b-.1?-400:kf([[b-.1,-260],[b+2.1,1650]],t),s2=t<c-1.2?-400:kf([[c-1.2,-260],[c-.4,120],[c+.18,XB0],[c+.45,XB0+20],[CUT+.15,1500]],t),spot=t<c-1.2?s1:s2,
+  seen=cl((t-b-.1)/.2)*(1-cl((t-tk+.2)/.2)),
+  look=[kf([[0,.9],[.7,.9],[.9,-1],[1.9,-1],[2.1,.9],[b+.2,.9],[b+.45,-1],[b+1,0],[b+1.6,1],[tk-.3,1],[tk,.9],[wn,.3],[c+.2,0]],t),kf([[0,0],[tk,0],[tk+.2,-.8],[wn,-.5],[c+.2,0]],t)],
+  arms=t<tk?['down','reach',ez(t,tk-.45,.3)]:['reach','down',ez(t,tk+.12,.3)],
+  RY=185,lx=830,fx=lp(lx,XB0,fly),fy=S(fly*3.1416)*-70+lp(RY,G-600*bs-70,fly),rock=worn?4*S(cl((u-.55)/.7)*6.283):0,cam=camOf([[0,[640,360,1]],[.3,[640,356,1.06],b+1]],t),q=t-wn-.3;
+  return <Full><CamLayer at={cam}><CalmRoom id={id+'r'} t={t} cx={40} f={1} lx={620}/>
+   <Torch x={spot}/>
+   <CalmRail y={RY} x0={690} x1={1500} post={1340}/><path d={`M${lx},${RY}v22`} {...RD} stroke="#ffe45c" strokeWidth={7}/>
+   <Hung x={1045} y={RY+8} s={1.02} a={1.4*S(t*1.4+2)+(t>c?3*Math.exp(-Math.abs(t-c-.6)*3)*S(t*9):0)} c={BLUE}/><Hung x={1250} y={RY+8} s={1.02} a={1.4*S(t*1.3+4)} c={ROSE}/>
+   {t<=tk&&<><Hung x={lx} y={RY+8} s={1.08} a={1.2*S(t*1.5)+3*seen*Math.exp(-Math.max(0,t-b-.3)*2)*S(t*9)} zip="#1c8c5c" name="ANDREA"/><Wig x={lx-112} y={RY} a={3*S(t*1.7)}/></>}
+   <path d={ell(XB+4,G+6,130,17)} fill="#1c1870" opacity={.55}/><g transform={`rotate(${f1(rock*.5)} ${XB} ${G})`}><Boss id={id+'bo'} t={t} x={XB} y={G} s={bs} walk={XB/STRIDE.boss/bs} go={go} look={look} lid={t<b?.35:.1} arms={arms}/>{worn&&<Disguise x={XB} y={G} s={bs} u={u} t={t}/>}</g>
+   {t>tk&&!worn&&<g><SmallCoat x={fx} y={fall>0?lp(fy,G-430*bs,fall**1.6):fy} s={lp(1.08,1.3,fly)} a={-14*S(fly*3.1416)} lag={-20*S(fly*3.1416)}/><Wig x={fx-112*(1-fly)-30*fly} y={fall>0?lp(fy,G-560*bs,fall**1.6):fy-20*S(fly*3.1416)} a={-20*S(fly*3.1416)}/></g>}
+   {Math.abs(spot-XB)<260&&<g data-flat="1" opacity={.35}><ellipse cx={f1(spot)} cy={360} rx={170} ry={210} fill="url(#ctorch)"/></g>}
+  </CamLayer></Full>}
+ const XC=540,HX=XC+196,hops=[m+.18,m+.62],hop=(q:number)=>{const u=(t-q)/.3;return u>0&&u<1?S(u*3.1416):0},got=m+1.12,hc=hop(hops[0])*46+hop(hops[1])*58+hop(got-.17)*92,cf=cl((t-got)/.42),cw=t>got+.42,cfu=t-got-.42,cpf=cw?Math.exp(-cfu*8)*C(cfu*24):0,tip=ez(t,m-.02,.3)*(1-ez(t,got+.1,.2)),both=m+1.95,
+  jump=(q:number)=>{const u=(t-q)/.34;return u>0&&u<1?S(u*3.1416)*26:0},tw=jump(both+.6)+jump(both+1.2)*.6,swipe=(q:number)=>t>q?15*Math.exp(-(t-q)*3)*S((t-q)*9):0,
+  spot=t<both+.2?-400:kf([[both+.2,-260],[both+.75,XC],[both+1,XC+20],[both+1.55,1550]],t),cam=camOf([[0,[650,360,1]],[CUT,[640,366,1.07],2]],t);
+ return <Full><CamLayer at={cam}><CalmRoom id={id+'r'} t={t} cx={1250} f={-1} lx={520}/><Torch x={spot}/>
+  <CalmRail y={44} x0={-100} x1={1100} post={110}/><Hung x={170} y={52} s={1.02} a={1.3*S(t*1.4)} c={ROSE}/><Hung x={985} y={52} s={1.02} a={1.3*S(t*1.3+3)} c={BLUE}/>
+  <path d={`M${HX},44V92`} {...RD} stroke="#ffb43c" strokeWidth={9}/>{t<got&&<SmallCoat x={HX} y={96} lag={3*S(t*2.3)} a={3*S(t*2)+swipe(hops[0]+.15)*.6+swipe(hops[1]+.15)*.9}/>}
+  <path d={ell(XC+8,G+5,130-hc*.5,16)} fill="#1c1870" opacity={.55}/><g transform={`translate(0,${f1(-hc-tw)})`}><g transform={`translate(${XC},${G}) scale(${(1-.03*tip+.03*cpf).toFixed(3)},${(1+.05*tip-.05*cpf).toFixed(3)}) translate(${-XC},${-G})`}><CoinMan id={id+'co'} t={t} x={XC} y={G} s={.98} arms={['down','reach',Math.max(0,ez(t,m-.15,.25)-ez(t,got+.1,.25))]} look={t<got?[.7,-.9]:t<both?[0,.6]:[-1,0]} tache={cw?1-pop(cfu-.12,14,.6):1} tag={0}/>{cw&&<><CoinCoat x={XC} y={G} s={.98} puff={cpf}/><NameTag x={XC+26} y={G-166} w={112} swing={26*Math.exp(-cfu*3)*S(cfu*11)+2*S(t*2)}/></>}</g>
+   {t>got&&!cw&&<SmallCoat x={lp(HX,XC+22,cf)} y={lp(96,G-250,cf**1.4)-120*S(cf*3.1416)+hc} s={lp(1,1.16,cf)} lag={-20*S(cf*3.1416)} a={-24*S(cf*3.1416)}/>}</g>
+ </CamLayer></Full>};
+/** indigo night in near tones, one warm moon, one dark row of roofs */
+const CalmNight=({id,mx,my,r,town=true}:any)=><><Field id={id} c={['#1c1a70','#2c248c','#43309c']}/><Disc x={mx} y={my} r={r} c="#ffd47c" h="#ffb46c" o={.13}/>{town&&<path d="M-80,560C40,560 60,450 170,450S300,540 380,540C420,540 430,500 520,500S700,590 820,570C900,560 930,470 1060,470S1180,540 1360,520V800H-80Z" fill="#2a1e7c"/>}<path d="M-80,628Q640,590 1360,628V800H-80Z" fill="#3c2a94"/></>;
+/** lanterns on one rope */
+const Lamps=({t,P}:any)=><>{P.map(([x,y]:V,i:number)=><g key={i} transform={`rotate(${f1(4*S(t*1.3+i*1.7))} ${x} ${y-70})`}><path d={`M${x},${y-260}V${y-36}`} {...RD} stroke="#6c4cc8" strokeWidth={5}/><circle cx={x} cy={y} r={76} fill="url(#nmglow)"/><path d={ell(x,y,34,40)} fill="#ff9c4c"/><path d={ell(x,y,17,40)} fill="#ffcc6c"/><path d={box(x-20,y-48,40,14,7)+box(x-20,y+34,40,14,7)} fill="#d8487c"/></g>)}</>;
+const calmNames=({l,t,id}:any)=>{const [a=.35,b=5.463,c=7.117,d=8.395,e=11.779,g=14.075]=l?.cues||[],n1=lp(a,b,.52),shC=b-.22,shD=c-.2,off=d+.5,S3=g-.15,cut=g+.02,ti=g+.42,B=t,TX=640,TY=356,G=664,
+ glow=<radialGradient id="nmglow"><stop stopColor="#ffa83c" stopOpacity={.55}/><stop offset=".5" stopColor="#ff7c6c" stopOpacity={.2}/><stop offset="1" stopColor="#ff5c9c" stopOpacity={0}/></radialGradient>;
+ if(t<shD){const hin=kf([[shC,0],[b-.12,.12],[b+.16,1.08],[b+.3,1],[b+.62,1],[b+.95,0]],t),hx=lp(1500,TX-24,cl(hin*8))*(hin<.125?1:0)+(hin>=.125?lp(980,TX-24,hin):0),r=Math.max(0,t-b-.9),wob=r>0?Math.exp(-r*3.2)*S(r*15):0,thin=cl((hin-.15)/.6),
+   trn=t<n1+.3?0:t<n1+1.15?pop(t-n1-.3,8,.6):1+pop(t-n1-1.5,8,.6),cam=camOf([[0,[640,360,1]],[.2,[640,358,1.08],3]],t),ty=TY-18*(1-ez(t,0,1.4));
+  return <Full>{glow}<CamLayer at={cam}><CalmNight id={id+'n1'} mx={1020} my={150} r={120}/><Lamps t={t} P={[[130,250],[250,150],[1190,390]]}/>
+   <path d={`M${TX-28},${ty-116}L${TX-130},-80M${TX+28},${ty-116}L${TX+130},-80`} {...RD} stroke="#a46cf4" strokeWidth={7}/><circle cx={TX} cy={ty} r={430} fill="url(#nmglow)"/>
+   {hin>.02&&<g transform={`translate(${f1(hx)},${f1(TY+34)}) rotate(-86)`}><path d="M0,2V900" {...RD} stroke="#1cb4bc" strokeWidth={92}/><path d="M26,2V900" {...RD} stroke="#0c7c9c" strokeWidth={40}/><path d="M-44,24H46" {...RD} stroke="#ffd02c" strokeWidth={22}/><g transform="scale(1.3)"><Stop c={['#ffc08c','#f49c68','#d8607c']}/></g></g>}
+   <g transform={`translate(${TX},${f1(ty)}) skewX(${f1(9*wob)}) scale(${(1+.06*wob).toFixed(3)},${(1-.06*wob).toFixed(3)}) translate(${-TX},${f1(-ty)})`}><BigTag id={id+'bt'} x={TX} y={ty} w={400} a={2.4*S(B*1.5)} turn={trn} o={1-.55*thin}/></g>
+  </CamLayer></Full>}
+ if(t<S3){const A={x:250,y:G,s:1.12},P={x:690,y:G,s:.96,f:-1},WX=1000,WY=258,
+   ha=placeOf('andrea','give',A),hb=placeOf('boss','reach',P),pass=ez(t,c+.12,.26),mine=t<c+.12,his=t>c+.38&&t<d,held=t>c+.38&&t<off,
+   hc=[hb[0]-14,hb[1]-44],tug=t>d&&t<off?S((t-d)*34)*9*cl((t-d)*4):0,hang=e-.55,hung=t>=hang,
+   /* the magpie: comes in, pulls, flies a bow under the moon, hangs the tag in the window, sits on the awning */
+   tagAt=t<off?[hc[0]+tug*.7,hc[1]-Math.abs(tug)*.8]:[kf([[off,hc[0]],[off+.7,520],[off+1.6,840],[hang,WX]],t),kf([[off,hc[1]],[off+.7,60],[off+1.6,30],[hang,WY]],t)],
+   roof=[1200,62],bird=t<d?[lp(-160,hc[0]-66,ez(t,d-.8,.8)),lp(40,hc[1]-40,ez(t,d-.8,.8)**1.5)]:t<hang?[tagAt[0]+(t<off?-66:lp(-66,50,ez(t,off,.3))),tagAt[1]-44+(t<off?0:-46*ez(t,off,.3)+8*S(t*24))]:[lp(WX+50,roof[0],ez(t,hang,.4)),lp(WY-90,roof[1],ez(t,hang,.4))],
+   sits=t>hang+.4,face=1,
+   bx=(tagAt[0]-P.x)/300,look=t<d-.5?[.9,.3]:[-cl((bx+1)/2)*2+1,t<off?0:t<hang?-.8:-.4],
+   q=t-e,coin=cl((q-.35)/.45),ph=t-e-.8,hp=ph>0&&ph<.5?Math.abs(S(ph*12.6))*26*(1-ph*2):0,
+   cam=camOf([[0,[640,360,1]],[off+.3,[690,356,1.05],e-off-.6]],t);
+  return <Full>{glow}<CamLayer at={cam}><CalmNight id={id+'n2'} mx={560} my={130} r={104}/><Lamps t={t} P={[[90,120],[330,70],[820,110]]}/>
+   {/* the one stall */}<path d={box(860,120,450,620,40)} fill="#8c40c8"/><path d="M896,470V270C896,130 1284,130 1284,270V470Z" fill="#ffb44c"/><path d="M918,470V276C918,158 1262,158 1262,276V470Z" fill="#fff0a8"/>
+   {t>e-.1&&<g transform={`translate(0,${f1(250*(1-pop(t-e+.1,10,.7))-hp)})`}><Clerk id={id+'ck'} t={t} x={1172} y={532} s={.98} look={q<.35?[-.9,-.2]:[-.8,.3]}/></g>}
+   <path d={box(890,462,400,40,18)} fill="#ff5c8c"/><path d={box(906,500,368,220,22)} fill="#c43480"/>
+   {N(5).map(j=>{const x=850+j*94;return <path key={j} d={`M${x+10},100H${x+94}L${x+90},150Q${x+47},190 ${x},150Z`} fill={j%2?'#fff0cc':'#2cc4cc'}/>})}
+   <path d={`M${WX},${WY-64}V170`} {...RD} stroke="#c8547c" strokeWidth={7}/>
+   <path d={ell(A.x+4,G+4,128,16)+ell(P.x-4,G+4,128,16)} fill="#1c1470" opacity={.55}/>
+   <Boss id={id+'lb'} t={t} {...P} look={look} lid={t<d?.2:0} arms={t<c+.1?['down','reach',ez(t,c-.2,.24)]:t<off?['reach','card',ez(t,c+.42,.3)]:['card','down',ez(t,off+.1,.4)]} held={his?<NameTag w={lp(150,128,ez(t,c+.42,.3))} loop={0} x={14} y={-46} f={-1}/>:undefined}/>
+   <Andrea id={id+'la'} t={t} {...A} mood={t<c+.5?'kind':'guilty'} look={t<d?[.8,-.3]:[cl((tagAt[0]-A.x)/300),t<off?0:-.6]} arms={['give','down',ez(t,c+.62,.35)]} held={mine?<NameTag w={140} loop={0} x={14} y={-42}/>:undefined}/>
+   {!mine&&t<c+.38&&<NameTag loop={0} w={150} x={lp(ha[0]+16,hc[0],pass)} y={lp(ha[1]-46,hc[1],pass)-26*S(pass*3.1416)} swing={14*S(pass*6.283)}/>}
+   {t>=d&&!hung&&<g transform={mv(tagAt[0],tagAt[1],1,t<off?-8+tug:12*S(t*8))}><NameTag x={0} y={0} w={lp(128,170,ez(t,off+1.6,hang-off-1.6))} loop={0}/></g>}
+   {hung&&<g transform={mv(WX,WY,1,16*Math.exp(-(t-hang)*3)*S((t-hang)*10)+2*S(t*1.8))}><NameTag loop={0} w={170}/></g>}
+   {/* price card on the tag */}{q>0&&<g transform={`translate(${WX-44},${WY+50}) rotate(${f1(18*Math.exp(-q*2)*S(q*9)+4*S(t*2.1))}) scale(${pop(q,11,.5).toFixed(3)})`}><path d="M0,0V30" {...RD} stroke="#c8347c" strokeWidth={6}/><path d={box(-58,26,116,58,14)} fill="#ff4c74"/><circle cy={36} r={5} fill="#fff0cc"/><Say x={0} y={72} s={36} c="#fff8e0">RENT</Say></g>}
+   {q>.35&&coin<1&&<g transform={`translate(${f1(lp(820,1120,coin))},${f1(lp(420,470,coin)+60*S(coin*3.1416))}) scale(${Math.max(.12,Math.abs(C(q*14))).toFixed(3)},1)`}><circle r={36} fill="#ff9c1c"/><circle cx={-3} cy={-3} r={26} fill="#ffe45c"/></g>}
+   {t>d-.8&&<Magpie x={bird[0]} y={bird[1]} s={sits?.66:.95} f={face} a={sits?0:t<off?8:-6} sit={sits?1:0} flap={sits?.12:.5+.5*S(t*(t<hang?22:30))}/>}
+   {t>off&&t<off+.9&&N(5).map(i=>{const q=t-off;return <path key={i} transform={`translate(${f1(hc[0]+(R('fx'+i)-.5)*200+30*S(q*6+i))},${f1(hc[1]-30-60*R('fy'+i)+170*q)}) rotate(${f1(i*60+q*120)})`} d="M0,-18C10,-8 8,10 0,18C-8,10 -10,-8 0,-18Z" fill={i%2?'#fff4e4':'#6c54f0'}/>})}
+  </CamLayer></Full>}
+ /* off like a kite, and the title */
+ const kx=Math.max(0,t-cut),kp=ez(t,cut+.5,1.1),kiteX=lp(966-376*ez(t,cut-.1,.8)+40*S(kx*3),1118,kp),kiteY=lp(253-113*ez(t,cut-.1,.7),592,kp),kw=lp(lp(179,330,ez(t,S3,.6)),190,ez(t,cut+.3,1.1)),ka=lp(14*S(kx*5)*Math.exp(-kx*.5)-12*cl(kx*3),9+3*S(t*1.7),kp),
+  P=N(9).map(i=>[kiteX-20+26*S(t*4-i*.8)*(i/8),kiteY+kw*.34+i*28*lp(1,.55,kp)]),cam=camOf([[0,[640,360,1]],[S3,[640,354,1.035],3]],t);
+ return <Full>{glow}<CamLayer at={cam}><CalmNight id={id+'n3'} mx={1050} my={240} r={150}/><Lamps t={t} P={[[80,330],[1220,110]]}/>
+  <path d={`M${f1(kiteX)},${f1(kiteY+kw*.3)}Q${f1(lp(kiteX,1180,.5))},700 1200,820`} {...RD} stroke="#a46cf4" strokeWidth={4} opacity={.8*(1-kp)}/>
+  {t>=ti&&<TitleTags u={t-ti} t={t} y={128}/>}<path d={line(P)} {...RD} stroke="#ff5cac" strokeWidth={6}/>{[2,4,6,8].map(i=><path key={i} d={`M${f1(P[i][0]-15)},${f1(P[i][1]-9)}L${f1(P[i][0]+15)},${f1(P[i][1]+9)}V${f1(P[i][1]-9)}L${f1(P[i][0]-15)},${f1(P[i][1]+9)}Z`} fill={HUES[i/2]}/>)}<g transform={mv(kiteX,kiteY,1,ka)}><NameTag loop={0} w={kw}/></g>
+ </CamLayer></Full>};
 export const andrea15:any={an_wear2:({l,t,id}:any)=>wear2({l,t,id}),an_names:({l,t,id}:any)=>names({l,t,id})};
 export const andrea15Colors:any={an_wear2:'#1c28a8',an_names:'#3420a8'};

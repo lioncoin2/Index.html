@@ -14,6 +14,7 @@ import {lim,box,rp,ell,Pool} from './rich6';
 import {step} from './act';
 import {WingBird} from './wheels';
 import {BorrowStreet,castShade,spot,undress} from './andrea1';
+import {Field,Disc} from './calm';
 import {Boss,BossHead,CAST,NameTag,Officer,OfficerHead,STRIDE,handOf} from './andreacast';
 type V=number[];
 const N=(n:number)=>Array.from({length:Math.max(0,n)},(_,i)=>i),S=Math.sin,C=Math.cos,PI=Math.PI,D2=PI/180,f1=(v:number)=>String(Math.round(v*10)/10),lp=(a:number,b:number,k:number)=>a+(b-a)*k,cl=(v:number,a=0,b=1)=>Math.max(a,Math.min(b,v)),ez=(k:number)=>{k=cl(k);return k*k*(3-2*k)},RD={fill:'none',strokeLinecap:'round' as const,strokeLinejoin:'round' as const},L2=(p:V,q:V,k:number)=>[lp(p[0],q[0],k),lp(p[1],q[1],k)];
@@ -36,7 +37,7 @@ const Edge=({x,y,a,m,k,c,near}:any)=><g transform={`translate(${f1(x)},${f1(y)})
 export const clapAt=(t:number,i:number,since=t)=>{const P=.34+.13*R('cp'+i),u=((since/P)%1+1)%1,g=Math.pow(Math.abs(S(PI*cl((u-.13)/.87))),.75);return since<=0?1:g};
 /* ---------------------------------------------------------------- heads, 0,0 = middle, about 120 high */
 const Eye=({x,y,r=15,look=[0,0],o=1,sk}:any)=>o<.14?<path d={`M${f1(x-r)},${f1(y)}Q${f1(x)},${f1(y-r*.75)} ${f1(x+r)},${f1(y)}`} {...RD} stroke="#4c1c8c" strokeWidth={5.5}/>:<g><ellipse cx={x} cy={y} rx={r} ry={f1(r*1.1*(.3+.7*o))} fill="#ffffff"/><ellipse cx={f1(x+look[0]*r*.42)} cy={f1(y+look[1]*r*.42)} rx={f1(r*.54)} ry={f1(Math.min(r*.62,r*o*.85))} fill="#3c1c94"/><circle cx={f1(x+look[0]*r*.42-r*.17)} cy={f1(y+look[1]*r*.42-r*.24)} r={f1(r*.18)} fill="#ffffff"/>{o<.86&&<path d={`M${f1(x-r-1)},${f1(y-r*.2*o)}C${f1(x-r)},${f1(y-r*1.45)} ${f1(x+r)},${f1(y-r*1.45)} ${f1(x+r+1)},${f1(y-r*.2*o)}Q${f1(x)},${f1(y-r*.8*o)} ${f1(x-r-1)},${f1(y-r*.2*o)}Z`} fill={sk}/>}</g>;
-export const Noggin=({id,t=0,who=0,look=[.3,0],lid=.05,mouth='smile',joy=0}:any)=>{const W=WHO[who],s=W.sk,h=W.h,o=(1-lid)*(1-joy)*blinkK(t,id+'n',2.9+who*.4),lk=look;
+export const Noggin=({id,t=0,who=0,look=[.3,0],lid=.05,mouth='smile',joy=0,skin}:any)=>{const W=WHO[who],s=skin||W.sk,h=W.h,o=(1-lid)*(1-joy)*blinkK(t,id+'n',2.9+who*.4),lk=look;
  return <g data-fg="1">{who===0&&<><path d={ell(-34,-70,31,29)} fill={h[1]}/><path d="M-24,-96A31,29 0 0 1 -22,-44C-10,-60 -10,-82 -24,-96Z" fill={h[2]}/><path d="M-52,-78Q-42,-90 -28,-88" {...RD} stroke={h[0]} strokeWidth={5}/></>}
  {who===1&&<path d={lobes([[-52,-22,20],[-50,8,15]])} fill={h[2]}/>}{who===2&&<><path d={`M-50,-26C-86,${f1(-34+3*S(t*2.2))} -108,${f1(-12+5*S(t*2.2))} -104,16C-84,14 -62,2 -48,-10Z`} fill={h[2]}/><path d={`M-50,-22C-84,${f1(-4+3*S(t*2))} -92,${f1(24+5*S(t*2))} -80,48C-62,38 -50,12 -44,-4Z`} fill={h[1]}/></>}
  {who===4&&<path d={lobes([[-54,-14,26],[-58,18,24],[-44,40,18]])} fill={h[2]}/>}{who===5&&<><path d={lobes([[-58,-48,33],[60,-50,29]])} fill={h[1]}/><path d={lobes([[-46,-36,20],[70,-42,17]])} fill={h[2]}/><path d={lobes([[-68,-60,12],[52,-64,10]])} fill={h[0]}/></>}
@@ -56,7 +57,7 @@ export const Noggin=({id,t=0,who=0,look=[.3,0],lid=.05,mouth='smile',joy=0}:any)
  {who===3?<><path d="M28,24C14,18 -8,26 -16,42C0,48 20,44 30,34C40,44 54,44 62,38C58,24 42,18 28,24Z" fill="#fff4ec"/><path d="M28,24C30,30 30,32 30,34C40,44 54,44 62,38C58,24 42,18 28,24Z" fill="#d8bcf0"/>{mouth==='ha'&&<path d="M18,46Q30,60 44,45Z" fill="#8c1c64"/>}</>:mouth==='ha'?<><path d="M4,30Q26,38 47,28C48,50 38,57 27,57C14,57 6,47 4,30Z" fill="#8c1c64"/><path d="M9,33Q27,39 43,31L42,37Q26,43 11,39Z" fill="#fff"/><path d="M15,52Q26,44 37,51Q32,57 27,57Q19,57 15,52Z" fill="#ff6478"/></>:mouth==='o'?<path d={ell(26,41,9,11)} fill="#8c1c64"/>:mouth==='munch'?<path d={`M12,38Q20,${f1(34+5*S(t*16))} 28,38T42,36`} {...RD} stroke="#a4286c" strokeWidth={5}/>:<path d="M8,34Q25,49 43,32" {...RD} stroke="#a4286c" strokeWidth={5.5}/>}</g>};
 /* ---------------------------------------------------------------- the people */
 const egg=(sy:number,sw:number,hy:number,hw:number,nk:number)=>{const h=hy-sy,Y=(k:number)=>f1(sy+h*k),X=(v:number)=>f1(v),b=Math.max(sw,hw);return `M${X(-nk)},${Y(-.03)}C${X(-sw*.72)},${Y(-.02)} ${X(-sw*.98)},${Y(.08)} ${X(-sw)},${Y(.26)}C${X(-lp(sw,b,.6))},${Y(.5)} ${X(-b*1.02)},${Y(.72)} ${X(-hw)},${Y(1)}Q0,${f1(hy+13)} ${X(hw)},${Y(1)}C${X(b*1.04)},${Y(.72)} ${X(lp(sw,b,.6)*1.02)},${Y(.5)} ${X(sw)},${Y(.26)}C${X(sw*.98)},${Y(.08)} ${X(sw*.72)},${Y(-.02)} ${X(nk)},${Y(-.03)}Z`};
-export const Soul=({id,t=0,who=0,x=0,y=0,s=1,f=1,sit=0,clap,nr,fr,look=[.3,0],lid,mouth='smile',joy=0,lean=0,bob=0,held,lap,upper=0,headY=0,rise=1}:any)=>{const W=WHO[who],w=W.w,c=W.c,sk=W.sk,H=sit?178:W.H,ny=sit?-172:-(W.H+W.leg),br=1.6*S(t*1.9+who),sh=[[-46*w-2,34],[42*w+2,34]],tr=W.tr||sk,cf=who===4?TQ[1]:c[0],id2=id+who;
+export const Soul=({id,t=0,who=0,x=0,y=0,s=1,f=1,sit=0,clap,nr,fr,look=[.3,0],lid,mouth='smile',joy=0,lean=0,bob=0,held,lap,upper=0,headY=0,rise=1,skin}:any)=>{const W=WHO[who],w=W.w,c=W.c,sk=skin||W.sk,H=sit?178:W.H,ny=sit?-172:-(W.H+W.leg),br=1.6*S(t*1.9+who),sh=[[-46*w-2,34],[42*w+2,34]],tr=W.tr||sk,cf=who===4?TQ[1]:c[0],id2=id+who;
  const A=-76+5*S(t*.8+who),cx=18,cy=106,K=1.08,g=clap,ri=ez(rise),far=(z:any)=><Arm s={sh[1]} b={z[0]===undefined?[70*w,138]:[z[0],z[1]]} shape={z[2]||'rest'} turn={z[3]||0} side={z[4]??1} m={z[5]??1} c={[c[1],mix(c[1],c[2],.5),c[2]]} skin={sk} cuff={cf} held={z[6]}/>,near=(z:any)=><Arm s={sh[0]} b={z[0]===undefined?[-62*w,140]:[z[0],z[1]]} shape={z[2]||'rest'} turn={z[3]||0} side={z[4]??-1} m={z[5]??-1} c={c} skin={sk} cuff={cf} held={z[6]}/>;
  const hand=(m:number)=>{const q=g*40,h0=[cx-m*q,cy+q*.12],a0=A-m*g*15,h=[lp(m>0?-62*w:72*w,h0[0],ri),lp(140,h0[1],ri)-26*S(ri*PI)],ad=lp(m>0?82:-262,a0,ri),z=ad*D2;return {h,a:ad,w:[h[0]-C(z)*6*K+S(z)*12*m*K,h[1]-S(z)*6*K-C(z)*12*m*K]}},cl0=g!==undefined,hn=cl0?hand(1):null as any,hf=cl0?hand(-1):null as any,cs=[c[1],mix(c[1],c[2],.5),c[2]];
  const sleeve=(q:any,i:number,cc:any,h:any)=>{const e=elbowOf(sh[i],q.w,64,60,i?1:-1);return <><Limb a={sh[i]} e={e} b={q.w} w={[24,21,17]} c={cc} m={C(Math.atan2(q.w[1]-e[1],q.w[0]-e[0]))>=0?1:-1}/>{h}<Cuff b={q.w} e={e} r={18} c={cf}/></>};
@@ -65,7 +66,7 @@ export const Soul=({id,t=0,who=0,x=0,y=0,s=1,f=1,sit=0,clap,nr,fr,look=[.3,0],li
  <g transform={`rotate(${f1(lean)}) translate(0,${f1(ny+bob)})`}>{!cl0&&fr&&fr[7]!=='over'&&far(fr)}{!cl0&&!fr&&far([])}
   <path d={tubeOf([[2,8,21],[6,-18,20]])} fill={sk[2]}/><path d={egg(0,56*w,H,(sit?64:who===4?60:68)*w,24)} fill={c[1]}/><path d={`M20,-5C${f1(50*w)},0 ${f1(54*w)},20 ${f1(56*w)},46C${f1(60*w)},100 ${f1(66*w)},140 ${f1((sit?64:who===4?60:68)*w)},${H}Q40,${H+10} 16,${H+7}C${f1(36*w)},130 ${f1(42*w)},50 20,-5Z`} fill={c[2]}/>
   {who===4?<><path d="M-22,-4L6,40L30,-4" {...RD} stroke={TQ[1]} strokeWidth={10}/><path d={box(-46,96,42,40,8)} fill={mix(c[1],TQ[0],.5)}/><path d="M-34,100V80M-22,100V84" {...RD} stroke={CO[1]} strokeWidth={5}/></>:<><path d={`M-24,-4C-14,30 0,56 12,66C22,54 30,24 30,-4`} {...RD} stroke={c[0]} strokeWidth={12}/>{!sit&&<><path d={`M${f1(-59*w)},116Q0,132 ${f1(60*w)},116`} {...RD} stroke={c[0]} strokeWidth={15}/><path d="M14,126L4,172M18,126L30,166" {...RD} stroke={c[0]} strokeWidth={10}/></>}{who===2&&<path d={N(9).map(i=>ell(-52+(i%3)*42+(i>2&&i<6?16:0),70+Math.floor(i/3)*46,8,8)).join('')} fill={SU[1]}/>}{who===3&&<path d={N(4).map(i=>`M${-40+i*26},${60}V${H-4}`).join('')} {...RD} stroke={c[0]} strokeWidth={6} opacity={.6}/>}{who===5&&<path d={lobes([[-34,70,7],[-14,140,7],[-44,170,7],[30,150,6]])} fill={SU[0]}/>}</>}
-  <g transform={`translate(${f1(8+lean*.5)},${f1(-62+br+headY)}) rotate(${f1((look[0]||0)*3-lean*.6)}) scale(1.02)`}><Noggin id={id2} t={t} who={who} look={look} lid={lid} mouth={mouth} joy={joy}/></g>
+  <g transform={`translate(${f1(8+lean*.5)},${f1(-62+br+headY)}) rotate(${f1((look[0]||0)*3-lean*.6)}) scale(1.02)`}><Noggin id={id2} t={t} who={who} look={look} lid={lid} mouth={mouth} joy={joy} skin={skin}/></g>
   {cl0?<>{sleeve(hf,1,cs,<Edge {...{x:hf.h[0],y:hf.h[1],a:hf.a,m:-1,k:K,c:sk}}/>)}{sleeve(hn,0,c,<Edge {...{x:hn.h[0],y:hn.h[1],a:hn.a,m:1,k:K,c:sk,near:1}}/>)}{g<.12&&ri>.95&&<path d={[-34,0,34].map(q=>{const z=(A+q)*D2,p=[cx+C(A*D2)*44,cy+S(A*D2)*44];return `M${f1(p[0]+C(z)*46)},${f1(p[1]+S(z)*46)}L${f1(p[0]+C(z)*64)},${f1(p[1]+S(z)*64)}`}).join('')} {...RD} stroke="#fff6a4" strokeWidth={7}/>}</>:<>{held}{fr&&fr[7]==='over'&&far(fr)}{near(nr||[])}</>}</g>
  {sit?<g>{[1,-1].map(m=><g key={m}><path d={lim([[m*34*w,90,18],[m*34*w,128,16]])} fill={m<0?sk[1]:sk[2]}/>{shoe(m,150)}</g>)}{lap!==0&&<><path d={`M${f1(-74*w)},-8C${f1(-60*w)},-26 ${f1(60*w)},-26 ${f1(74*w)},-6C${f1(88*w)},30 ${f1(84*w)},90 ${f1(86*w)},118Q0,136 ${f1(-86*w)},118C${f1(-84*w)},90 ${f1(-90*w)},30 ${f1(-74*w)},-8Z`} fill={(lap||LI)[1]}/><path d={`M${f1(30*w)},-20C${f1(50*w)},-18 ${f1(64*w)},-14 ${f1(74*w)},-6C${f1(88*w)},30 ${f1(84*w)},90 ${f1(86*w)},118Q${f1(60*w)},126 ${f1(28*w)},128C${f1(46*w)},80 ${f1(44*w)},20 ${f1(30*w)},-20Z`} fill={(lap||LI)[2]}/><path d={N(3).map(i=>`M${f1(-84*w)},${24+i*36}Q0,${40+i*36} ${f1(84*w)},${24+i*36}`).join('')} {...RD} stroke={(lap||LI)[0]} strokeWidth={8} opacity={.75}/></>}</g>:null}</g>};
 /* ---------------------------------------------------------------- the boss in a chair */
@@ -101,8 +102,78 @@ const CARDS=({t}:any)=><g>{[-24,0,24].map((a,i)=><g key={i} transform={`rotate($
 const Knit=({t,L=120}:any)=>{const w=S(t*9)*5;return <g data-fg="1"><path d={`M-28,4H30V${L}Q0,${L+12} -28,${L}Z`} fill={TQ[1]}/><path d={N(Math.floor(L/26)).filter(i=>i%2===0).map(i=>`M-28,${6+i*26}H30V${28+i*26}H-28Z`).join('')} fill={SU[1]}/><path d={`M-40,${f1(26+w)}L36,${f1(-20-w)}M42,${f1(24-w)}L-34,${f1(-20+w)}`} {...RD} stroke={VI[1]} strokeWidth={6.5}/></g>};
 const Bub=({x,y,k=1,s=1,tail=-1,children}:any)=>k<=.01?null:<g data-fg="1" transform={T0(x,y,s*k)}><path d={lobes([[-96,0,58],[-44,-34,62],[34,-36,64],[94,-4,56],[40,28,58],[-40,30,56]])+ell(tail*96,78,17,15)+ell(tail*122,106,9,8)} fill="#ffffff"/>{children}</g>;
 /* ---------------------------------------------------------------- an_waiting */
+/* ---------------------------------------------------------------- an_waiting, calm: three shots (bowl of sweets, the chat, the photo) */
+/** deep skin, lit from the window: the face stays the clearest thing */
+const LIT=['#eca47c','#d27e5c','#a84c6c'];
+/** the quiet day room: one teal family, one big round window. win = [x,y,r] */
+const CalmRoom=({id,win}:any)=>{const [x,y,r]=win;return <g><Field id={id} c={['#c4f6e6','#a4ecda','#8ce0d2']}/>
+ <circle cx={x} cy={y} r={r+26} fill="#3cbcb4"/><clipPath id={id+'cw'}><circle cx={x} cy={y} r={r}/></clipPath><g clipPath={`url(#${id}cw)`}><rect x={x-r} y={y-r} width={r*2} height={r*2} fill="#d8fbff"/><Disc x={x+r*.36} y={y-r*.36} r={r*.27} c="#fff6a8" o={.45}/><path d={`M${x-r},${y+r*.5}Q${x-r*.3},${y+r*.12} ${x+r*.2},${y+r*.46}T${x+r},${y+r*.36}V${y+r}H${x-r}Z`} fill="#8ce8c0"/></g>
+ <path d={box(x-r-40,y+r+8,2*r+80,26,13)} fill="#34aca8"/><rect x={-40} y={604} width={1360} height={160} fill="#48c0b8"/><path d="M-40,604H1320" {...RD} stroke="#2ca4a4" strokeWidth={14}/></g>};
+const Bowl=({n=6}:any)=><g data-fg="1">{[[-42,-20,'#ff5c8c'],[-6,-28,'#ffd02c'],[32,-24,'#8c5cf0'],[-24,-40,'#4cb8fc'],[16,-44,'#ff8a3c'],[46,-12,'#ff5c8c']].slice(0,n).map((q:any,i)=><g key={i} transform={`translate(${q[0]},${q[1]})`}><path d="M-16,0L-28,-10V10ZM16,0L28,-10V10Z" fill={q[2]}/><circle r={18} fill={q[2]}/><path d="M-9,-6Q-3,-12 5,-10" {...RD} stroke="#fff" strokeWidth={5}/></g>)}<path d="M-72,-14H72C68,26 40,44 0,44C-40,44 -68,26 -72,-14Z" fill="#fff6ee"/><path d="M30,-14H72C68,26 40,44 0,44C38,34 44,8 30,-14Z" fill="#e4ccf0"/><path d="M-62,6Q0,22 62,6" {...RD} stroke="#ff6470" strokeWidth={10}/><path d={box(-30,40,60,14,7)} fill="#e4ccf0"/></g>;
+const calmWaiting=({l,t,id}:any)=>{const [,c1=5.98,c2=9.077,c3=10.978]=l?.cues||[],qb=c1-.13,qc=c3-.43;
+ const cam=(k:number,a:number,b:number,y=390)=>{const z=lp(a,b,ez(k));return `translate(640,${y}) scale(${z.toFixed(4)}) translate(-640,${-y})`},chair=['#5cd4d0','#30b4bc','#1c8c9c'];
+ if(t<qb){/* A: he brings the grandmother the bowl of sweets; the bowl is drawn after both, so that only fingers lie on it */
+  const T=1.9,a=T-t,rem=a<=0?0:a>.6?(a-.3)*235:a*a/1.2*235,sb=.98,walk=6-rem/(STRIDE.boss*sb),gg=ez(a/.45),bx=845+rem,
+  pull=ez((t-2.9)/.55),back=ez((t-3.3)/.55),k=t<3.3?.8+.2*ez((t-1.5)/.6):1-back,arms:any=['down','reach',k],
+  gx=440,gs=1.17,gy=690-172*gs,hb=handOf('boss','reach','far',{arms,walk,go:gg,t,id:id+'B'}),
+  h1=handOf('boss','reach','far',{arms:['down','reach',1],walk:6,go:0,t:3.3,id:id+'B'}),
+  offer=(h:any,x:number)=>[x-sb*h[0]-68,690+sb*h[1]-18],own=[gx+gs*96,gy+gs*(66-172)],
+  chew=t>4.95,bob=chew?-2.5*Math.abs(S(t*8)):0,
+  bw=t<2.9?offer(hb,bx):L2(offer(h1,845),own,pull),
+  bl=[(bw[0]-gx)/gs,(bw[1]-gy)/gs+172],
+  reach=ez((t-1.9)/.6),
+  /* wrists of her two hands, always under the bowl */
+  nrW=L2([-62,140],[Math.min(58,bl[0]-50),bl[1]+30],reach),frW=L2([74,140],[bl[0]+22,bl[1]+42],reach),
+  got=t>4.45,
+  hand=t<3.75?nrW:t<4.2?L2([46,96],[34,10],ez((t-3.75)/.45)):t<4.5?L2([34,10],[52,16],ez((t-4.2)/.3)):L2([52,16],[30,4],ez((t-4.5)/.45)),
+  hv=ez((t-5.05)/.5),
+  fingers=(pts:number[][],c:string,sh:string,o:number)=>o>0?<g opacity={o}>{pts.map((q,i)=><g key={i}><path d={`M${q[0]},${q[1]}L${q[2]},${q[3]}`} {...RD} stroke={sh} strokeWidth={14}/><path d={`M${q[0]},${q[1]-1}L${q[2]},${q[3]-1}`} {...RD} stroke={c} strokeWidth={10}/></g>)}</g>:null;
+  return <Full><g transform={cam(t/T,1,1.05)}><CalmRoom id={id+'ra'} win={[656,236,196]}/>
+   <path d={ell(gx+10,694,190,18)+ell(bx,696,120,15)} fill="#2ca4a4" opacity={.55}/>
+   <TrainChair x={gx-16} y={gy} c={chair} s={gs}/>
+   <g transform={`translate(${f1(bx)},690) scale(${-sb},${sb})`}><Boss id={id+'B'} t={t} walk={walk} go={gg} look={t<T?[.8,.1]:[.75,t<4.6?.35:.15]} lid={t>5.05?.5:.08} arms={arms}/></g>
+   <g transform={`translate(${f1(bx-18*sb)},${f1(690-404*sb+3*S(walk*4*PI)*gg)})`}><NameTag w={124} swing={2.4*S(t*2)}/></g>
+   <Soul id={id+'n'} t={t} who={0} sit={1} x={gx} y={gy} s={gs} lap={VI} look={chew?[.3,0]:t<2.2?[.9,-.3]:[.7,.35]} mouth={chew?'munch':t>2.2?'ha':'smile'} joy={t>5.15?1:0} bob={bob}
+     nr={[hand[0],hand[1],got?'fist':'rest',t<3.75?lp(0,-10,reach):lp(-10,-30,ez((t-3.75)/.45)),-1,-1,got?<g transform="translate(16,-6)"><circle r={15} fill="#ff5c8c"/><path d="M-14,0L-24,-8V8ZM14,0L24,-8V8Z" fill="#ff5c8c"/></g>:null]} fr={[frW[0],frW[1],'rest',-25*reach,-1,1]}/>
+   <TrainChair x={gx-16} y={gy} c={chair} s={gs} front={1}/>
+   <g data-fg="1" transform={`translate(${f1(bw[0])},${f1(bw[1])}) scale(1.1)`}><Bowl n={got?5:6}/>
+    {fingers([[-77,-3,-55,0],[-75,11,-51,13],[-68,25,-46,26]],'#ffc8b0','#f48c94',ez((t-2.55)/.2)*(1-ez((t-3.75)/.15)))}
+    {fingers([[14,50,12,33],[28,48,26,31],[42,43,39,27]],'#ffc8b0','#f48c94',ez((t-2.75)/.25))}
+    {fingers([[77,-3,55,0],[75,11,51,13],[68,25,46,26]],CAST.glove[1],CAST.glove[2],1-ez((t-3.3)/.15))}
+   </g>
+   {hv>0&&<g transform={`translate(${f1(668+10*S(t*3))},${f1(262-90*hv)})`}><Heart k={1.7*step(t-5.05,13,.55)} c={PK}/></g>}
+  </g></Full>}
+ if(t<qc){/* B: Mondays, between two patients */
+  const u=t-qb,ha=t-c2,laugh=ha>0,hop=(i:number)=>ha-i*.09>0?-9*Math.abs(S((ha-i*.09)*11))*Math.exp(-Math.max(0,ha-.7)*.9):0,
+  s1=1.17,y1=690-172*s1,sb=.99,by=690-160*sb,
+  talk1=step(t-(c1+.55),13,.6)*(1-ez((t-(c1+1.95))/.25)),talkB=step(t-(c1+2.1),13,.6),g1=ez((t-c1-.4)/.35)*(1-ez((t-c1-1.9)/.4)),gB=ez((t-c1-2)/.4)*(1-ez((t-c2-.1)/.4)),
+  cal=cl((t-c1-.1)/.55)+cl((t-c1-.75)/.55);
+  return <Full><g transform={cam(u/1.4,1.07,1)}><CalmRoom id={id+'rb'} win={[862,226,190]}/>
+   <g transform="translate(434,30) scale(.95)"><Cal t={t} n={cal}/></g>
+   <path d={ell(262,694,176,17)+ell(652,694,160,17)+ell(1032,694,200,17)} fill="#2ca4a4" opacity={.55}/>
+   {[[250,y1,s1],[640,by-6,1.05],[1036,y1,s1]].map((q,i)=><TrainChair key={i} x={q[0]} y={q[1]} c={chair} s={q[2]}/>)}
+   <Soul id={id+'c'} t={t} who={1} sit={1} x={262} y={y1} s={s1} lap={MI} look={laugh?[.5,0]:[.95,-.1]} mouth={laugh||(talk1>.5&&S(t*13)>0)?'ha':'smile'} joy={laugh?1:0} bob={hop(0)} lean={laugh?-4-2*S(ha*9):2*g1}
+     nr={[lp(-20,-8,g1),lp(118,100,g1),'rest',0,-1,-1]} fr={[lp(66,122,g1),lp(112,30+8*S(t*7),g1),g1>.3?'open':'rest',-30*g1,1,1]}/>
+   <SeatBoss id={id+'B'} t={t} x={644} y={by} s={sb} look={laugh?[.1,0]:t<c1+1.9?[-.9,.1]:[.9,.1]} lid={laugh?.5:.08} arms={['down','reach',gB]}/>
+   <Soul id={id+'g'} t={t} who={2} skin={LIT} sit={1} x={1030} y={y1} s={s1} f={-1} lap={SU} look={laugh?[.5,0]:[.95,-.1]} mouth={laugh?'ha':talkB>.5?'o':'smile'} joy={laugh?1:0} bob={hop(1)} lean={laugh?5+2*S(ha*8+1):0} fr={[70,112,'rest',0,1,1]} nr={[-30,120,'rest',0,-1,-1]}/>
+   {[[250,y1,s1],[640,by-6,1.05],[1036,y1,s1]].map((q,i)=>i!==1?<TrainChair key={i} x={q[0]} y={q[1]} c={chair} s={q[2]} front={1}/>:null)}
+   <Bub x={150} y={100} k={talk1} s={.66} tail={1}><g transform="translate(0,4)"><Heart k={1.9} c={CO}/></g></Bub>
+   <Bub x={856} y={106} k={talkB} s={.72} tail={-1}><g transform={`translate(4,0) rotate(${f1(4*S(t*3))})`}><Fishy k={lp(1.2,2.2,ez((t-c1-2.6)/.5))} c={SK}/></g></Bub>
+  </g></Full>}
+ /* C: the photo with somebody from the staff */
+ const u=t-qc,F=c3+1.2,v=t-F,fl=v<0?0:Math.exp(-v*5),sh=v>0?Math.exp(-v*3):0,inN=step(u-.05,10,.75),lean=ez((t-c3)/.6);
+ return <Full><g transform={cam(u/1.1,.95,1,360)}><Field id={id+'rc'} c={['#a4ecda','#6cd0c6','#48c0b8']}/>
+  <g transform={`translate(640,${f1(356-6*sh)}) rotate(${f1(-2+2*sh)})`}><path d={box(-512,-320,1036,660,70)} fill="#146c84"/><path d={box(-524,-336,1036,660,70)} fill="#30b4bc"/><path d={box(-504,-316,996,620,56)} fill="#145470"/><clipPath id={id+'ph'}><path d={box(-430,-300,848,588,36)}/></clipPath><g clipPath={`url(#${id}ph)`}>
+   <g transform="translate(-640,-360)"><CalmRoom id={id+'rq'} win={[640,250,236]}/></g>
+   <g transform={`translate(${f1(lp(-196,-166,lean)+2*S(t*1.3))},${f1(20+(v>0?8*ez(v/.2):0))}) rotate(${f1(5*lean+1.2*S(t*1.2))})`}><BossHead id={id+'bh'} t={t} s={.68} look={v>.5?[.9,.1]:[.15,.1]} lid={v>0&&v<.2?1:.05}/></g>
+   <g transform={`translate(${f1(lp(560,190,inN))},${f1(126+3*S(t*2.4))}) scale(-2.15,2.15) rotate(${f1(5*lean)})`}><g transform={`translate(0,${WHO[4].H+WHO[4].leg})`}><Soul id={id+'s'} t={t} who={4} upper={1} mouth={t>c3+.5?'ha':'smile'} joy={v>.55?1:0} lid={v>0&&v<.2?1:0} look={[-.15,.1]}/></g></g>
+   <rect x={-440} y={-310} width={870} height={610} fill="#fffef0" opacity={f1(fl)}/></g>
+   <path d={ell(456,-6,30,30)} fill="#fff4ec"/><path d={ell(456,-6,21-7*sh,21-7*sh)} fill={v>-.1&&v<.3?SU[1]:CO[1]}/><path d={ell(-466,-6,9,9)} fill={SK[1]}/>{v<0&&<path d="M-400,-232V-272H-360M388,-232V-272H348M-400,220V260H-360M388,220V260H348" {...RD} stroke="#fff" strokeWidth={9}/>}
+   <g transform="translate(318,316)"><path d={lim([[230,320,96],[180,150,82],[120,56,66]])} fill="#fff4ec"/><path d={lim([[150,90,70],[120,56,66]])} fill={TQ[1]}/><path d={lim([[110,44,42],[54,8,36],[4,-30,30]])} fill={SKIN.tan[1]}/><path d={ell(-6,-38,18,14)} fill={SKIN.tan[0]}/></g></g>
+  {v>.2&&N(4).map(i=>{const q=v-.2-i*.3;return q>0&&q<1.6?<g key={i} transform={`translate(${f1(1180+24*S(q*4+i*2))},${f1(430-260*q)})`}><Heart k={1.3*step(q,14,.6)*(1-.35*q)} c={i%2?SU:PK}/></g>:null})}
+ </g></Full>};
 const X0=[110,560,860,1165,1450],SY=538;
-const waiting=({l,t,id}:any)=>{const [,c1=6.715,c2=11.12,c3=13.42]=l?.cues||[],D=l?.dur||16.14,q1=Math.min(3.35,c1*.5),q2=c1-.14,q3=c1+1.45,q4=c2-.12,q5=c3-.34,shot=t<q1?0:t<q2?1:t<q3?2:t<q4?3:t<q5?4:5,u=t-[0,q1,q2,q3,q4,q5][shot],b=t;
+const waiting=({l,t,id}:any)=>{if(l?.calm)return calmWaiting({l,t,id});const [,c1=6.715,c2=11.12,c3=13.42]=l?.cues||[],D=l?.dur||16.14,q1=Math.min(3.35,c1*.5),q2=c1-.14,q3=c1+1.45,q4=c2-.12,q5=c3-.34,shot=t<q1?0:t<q2?1:t<q3?2:t<q4?3:t<q5?4:5,u=t-[0,q1,q2,q3,q4,q5][shot],b=t;
  /* the boss walks in */const xe=446,T=q1-.75,a=T-t,rem=a<=0?0:a>.6?(a-.3)*235:a*a/1.2*235,walk=6-rem/(STRIDE.boss*.93),gg=ez(a/.45),bx=xe-rem,wave=(i:number)=>ez((t-(.9+i*.32))/.25)*(1-ez((t-(2.3+i*.2))/.3)),
  off=t>q1?.72+.28*ez((t-q1-.05)/.45)-.4*ez((t-c1+.75)/.35):.72,tw=cl((t-T-.02)/.32),fx=tw<=0?1:tw>=1?-1:(tw<.5?Math.max(.14,C(tw*PI)):Math.min(-.14,C(tw*PI))),take=t-q1-.95,tk=ez(take/.35),up=ez((take-.55)/.42),gone=take>1.05,
  fish=step(t-q3-.45,11,.6),fish2=step(t-q3-1.35,11,.55),ha=t-(q3+2),laugh=(i:number)=>ha-i*.09>0?1:0,hb=(i:number)=>laugh(i)?-9*Math.abs(S((ha-i*.09)*11))*Math.exp(-Math.max(0,ha-1)*.7):0,

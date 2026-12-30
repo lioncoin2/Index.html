@@ -12,6 +12,7 @@ import {step} from './act';
 import {WingBird} from './wheels';
 import {Reception} from './andrea2';
 import {Boss,BossHat,CAST,CoinMan,NameTag,Officer,OfficerHead,STRIDE,handOf,tagMid} from './andreacast';
+import {Disc} from './calm';
 type V=number[];
 const N=(n:number)=>Array.from({length:Math.max(0,n)},(_,i)=>i),S=Math.sin,C=Math.cos,PI=Math.PI,f1=(v:number)=>String(Math.round(v*10)/10),lp=(a:number,b:number,k:number)=>a+(b-a)*k,cl=(v:number,a=0,b=1)=>Math.max(a,Math.min(b,v)),ez=(k:number)=>k*k*(3-2*k),RD={fill:'none',strokeLinecap:'round' as const,strokeLinejoin:'round' as const};
 const ci=(x:number,y:number,r:number)=>`M${f1(x-r)},${f1(y)}a${f1(r)},${f1(r)} 0 1 1 ${f1(2*r)},0a${f1(r)},${f1(r)} 0 1 1 ${f1(-2*r)},0Z`,el=(x:number,y:number,a:number,b:number)=>`M${f1(x-a)},${f1(y)}a${f1(a)},${f1(b)} 0 1 1 ${f1(2*a)},0a${f1(a)},${f1(b)} 0 1 1 ${f1(-2*a)},0Z`,lobes=(L:V[])=>L.map(q=>ci(q[0],q[1],q[2])).join('');
@@ -150,7 +151,7 @@ export const DoorOpen=({id,o=0,children}:any)=><g><clipPath id={id+'do'}><path d
 const RB=259,P0:V=[-330,.93],A1:V=[10,1.3],L2=Math.hypot(340,333);
 /** the way of the boss backwards from the door: d = units still to go -> [X, Z] */
 const wayB=(d:number):V=>d<L2?[lp(A1[0],P0[0],d/L2),lp(A1[1],P0[1],d/L2)]:[P0[0]-(d-L2),P0[1]];
-const clinic=({l,t,id}:any)=>{const [,c1=4.98,c2=9.86,c3=12.49]=l?.cues||[],b=t*.55+beat(t,[0,c1,c2,c2+.9,c3],1.1)*.45,
+const clinic=({l,t,id}:any)=>{if(l?.calm)return calmClinic({l,t,id});const [,c1=4.98,c2=9.86,c3=12.49]=l?.cues||[],b=t*.55+beat(t,[0,c1,c2,c2+.9,c3],1.1)*.45,
  T=c1+.12,q1=c1*.45,q2=Math.max(q1+1.2,c1-.42),q3=Math.min(c2-1.5,Math.max(c1+1.9,c2-2.9)),q4=c2-.06,a=T-t,rem=a<=0?0:a>.6?(a-.3)*215:a*a/1.2*215,[X,Z]=wayB(rem),walk=9.1-rem/RB,gg=ez(cl(a/.45)),
  P=N(6).map(i=>c2+.02+i*.3),pk=(i:number)=>cl(step(t-P[i],15,.8)),snoop=q1+.75,sn=t>q1&&t<q2?cl(step(t-snoop,16,.8))*(1-ez(cl((t-snoop-1.05)/.16))):0,
  shot=t<q1?0:t<q2?1:t<q3?2:t<q4?3:4,u=[t,t-q1,t-q2,t-q3,t-q4][shot],
@@ -176,5 +177,50 @@ const coin=({l,t,id}:any)=>{const [,c1=2.07,c2=2.9,c3=3.86,c4=5.77,c5=7.05]=l?.c
   return <Full><BorrowStreet id={id} c={c} b={b} t={t} day={day} sun={t<q1?up:1} warm={.8} cat={t<q1?(t>c2+.35?.8:-1):S(t*1.3)} add={[{Z:1.699,X:320,w:260,el:<DoorOpen id={id} o={o}/>},...(t<q1?[]:[{Z:Z+.001,el:<path d={castShade(c,X+6,Z,100,.24)} fill="#b04cc0" opacity={.5}/>},{Z,X,w:330,el:man(8.2-rem/RB,1)}])]}/></Full>}
  const T=q2+.6,a=T-t,rem=a<=0?0:a>.6?(a-.3)*225:a*a/1.2*225,z=ez(cl((t-tt+.1)/.5)),rch=ez(cl((t-T+.15)/.2))*(1-ez(cl((t-tt+.12)/.14))),at=[lp(610,590,z)+4*S(t*.7),lp(400,388,z),lp(1.08,1.17,z)+.012*(t-q2)];
  return <Full><Reception id={id+'R'} t={t} at={at} arm={0} wob={.5*S(t*6)*(t>c5?Math.exp(-(t-c5)*2):0)} green={ez(cl((t-c5-.06)/.2))} name={1} poster={0} eye={[-.8,t<c5?-.05:.3]} neck={.55} wait={[1,-.4]} look={[.9,0]} front={0}><path d={el(418-rem+6,690,104,13)} fill="#1c44b8" opacity={.5}/><g transform={`translate(${f1(418-rem)},688) scale(.93)`}>{man(8.2-rem/RB*1.07,ez(cl(a/.45)),rch)}</g></Reception></Full>};
+/* ---------------------------------------------------------------- an_clinic, calm: three shots in one place (coral morning, teal clinic) */
+const BS=.76,GY=648,DX=912,BX1=712;
+/** one large house without windows; 0,0 = middle of its foot */
+const Mass=({x,y=540,w,h,c,d}:any)=><g transform={`translate(${x},${y})`}><path d={`M${-w/2},40V${-h}H${w/2}V40Z`} fill={c}/><path d={`M${-w/2-22},${-h+6}Q${-w/2-22},${-h-26} ${-w/2+14},${-h-30}L0,${-h-92}L${w/2-14},${-h-30}Q${w/2+22},${-h-26} ${w/2+22},${-h+6}Z`} fill={d}/></g>;
+const DOOR='M-112,0V-270A112,112 0 0 1 112,-270V0Z';
+const CalmHouse=({id,glass}:any)=><g transform={`translate(${DX},610)`}>
+ <path d="M-236,-452C-236,-610 -128,-664 0,-664C128,-664 236,-610 236,-452Z" fill="#ff6c6c"/><path d="M80,-650C176,-622 236,-556 236,-452H128C160,-540 142,-612 80,-650Z" fill="#ee5070"/>
+ <path d="M-224,-460H224V20H-224Z" fill="#2ccbbd"/><path d="M110,-460H224V20H110Z" fill="#14a8ac"/><path d="M-250,-470Q0,-440 250,-470V-440Q0,-408 -250,-440Z" fill="#fff0e0"/>
+ <circle cy={-532} r={56} fill="#fff6ea"/><path d="M-12,-570H12V-544H38V-520H12V-494H-12V-520H-38V-544H-12Z" fill="#ff5c6c"/>
+ <path d="M-134,0V-270A134,134 0 0 1 134,-270V0Z" fill="#fff0e0"/><clipPath id={id+'dr'}><path d={DOOR}/></clipPath><path d={DOOR} fill="#ffe27a"/><g clipPath={`url(#${id}dr)`}><path d="M-112,-60H112V0H-112Z" fill="#ffc050"/>{glass}<path d="M-92,-280L-42,-340V-150L-92,-80ZM30,-250L64,-290V-120L30,-70Z" fill="#fffbe0" opacity={.45}/></g>
+ <path d="M0,-382V0" stroke="#fff0e0" strokeWidth={12}/><path d="M-24,-168V-112M24,-168V-112" {...RD} stroke="#14a8ac" strokeWidth={14}/><path d="M-170,0H170Q196,0 196,24H-196Q-196,0 -170,0Z" fill="#fff0e0"/></g>;
+/** an officer behind a ridge: head behind the roof (draw before the house), both hands on the two slopes (draw after it); x,y = the ridge */
+const roofHead=(id:string,t:number,who:number,p:number,sc:number,x:number,y:number,look:V)=>p>.02?<g transform={`translate(${x},${y}) scale(${sc})`}><g transform={`translate(0,${f1(lp(118,-30,ez(cl(p))))})`}><OfficerHead id={id} t={t} who={who} look={look}/></g></g>:null;
+const roofHands=(p:number,x:number,y:number,deg:number)=>[-1,1].map(m=>{const v=ez(cl(p*1.7-(m>0?.15:0))),dx=66,a=deg*PI/180;return v>.02?<g key={m} transform={`translate(${f1(x+m*dx)},${f1(y+dx*Math.tan(a)+2)}) rotate(${f1(m*deg)}) scale(${f1(.4+.8*v)})`}><path d={[[-13,0],[1,3],[14,1]].map(([u,w])=>tubeOf([[u,-10,8.6],[u,8+w,7.8]])).join('')} fill="#ffffff"/><path d="M-6,-3V10M8,-3V11" {...RD} stroke="#c8c4f4" strokeWidth={3}/></g>:null});
+const calmClinic=({l,t,id}:any)=>{const [,c1=4.86,c2=9.82,c3=12.55]=l?.cues||[],cB=c1,cC=c2-.4,
+ /* he walks in from the left and stops at the door */
+ arr=cB+1.5,st=STRIDE.boss*BS,V=.64,u=(q:number)=>{const a=.6;return q<=0?0:q<arr-a?q:q<arr?arr-a+a/2-(arr-q)**2/(2*a):arr-a/2},n=u(t)*V,tot=u(arr)*V,X=BX1-(tot-n)*st,walk=.3+n,gg=cl((arr-t)/.6),
+ rc=ez(cl((t-arr-.1)/.55)),P=N(6).map(i=>c2-.12+i*.42),pk=(i:number)=>cl(step(t-P[i],13,.8)),np=P.filter(p=>t>p+.14).length,
+ gl=cB+2.6,st3=t>=c3-.02,tb=st3?c3-.02:t,
+ seen=[[-1,.2],[1,.4],[-1,-.4],[1,-.5],[1,-.2],[-1,-.1]],eyes=[[.3,.9],[-1,0],[1,0],[.6,.9],[-1,-.3],[1,-.5]],
+ lk=st3?eyes[Math.floor(cl(t-c3,0,99)/.3)%6]:np?seen[np-1]:t>gl+.45?[1,.2]:t>arr?[.9,.1]:t>2.4&&t<3.5?[.4,-.3]:[.7,0],lid=st3?0:np?.05:t>gl+.45?0:.25,
+ k1=ez(cl(t/(cB*.9))),k2=ez(cl((t-cB)/2.6)),k3=ez(cl((t-cC)/2.4)),
+ cam=t<cB?[lp(448,548,k1),378,1.1]:t<cC?[lp(770,786,k2),lp(424,418,k2),lp(1.3,1.37,k2)]:[640,360,lp(1.06,1,k3)],
+ bob=handOf('boss','card',undefined,{walk,go:gg,t:tb,id:id+'B'}),b0=handOf('boss','card',undefined,{t:0,id:id+'B'}),
+ pop=1+.34*(step(t-cB-.25,13,.62)-step(t-cB-1.9,11,.85)),TW=128*BS,
+ hx=X+(18+bob[0]-b0[0])*BS,hy=GY+(-404+bob[1]-b0[1])*BS,sw=(2.4*S(walk*2*PI-.8)*gg+2*S(t*1.6)*(1-gg))*(1-cl((t-c3+.2)*20)),
+ v=t-c3,tug=v>-.16&&v<0?S((v+.16)/.16*PI/2):0,fl=cl(v/.44),TX=BX1+138,TY=GY+40,ew=216,ey=TY-ew*.33,fy0=hy+tagMid(TW),hop=v>.44?22*Math.exp(-(v-.44)*7)*Math.abs(S((v-.44)*15)):0,
+ sh=(x:number,y:number,a:number,b:number)=><path d={el(x,y,a,b)} fill="#d8506c" opacity={.45}/>,
+ of=(i:number,q:V)=>st3?[.8,.1]:t>P[i]?q:[.6,0];
+ return <Full><g transform={`translate(640,360) scale(${cam[2].toFixed(4)}) translate(${f1(-cam[0])},${f1(-cam[1])})`}>
+  <linearGradient id={id+'sk'} gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="540"><stop offset="0" stopColor="#ffa08c"/><stop offset=".5" stopColor="#ffbc94"/><stop offset="1" stopColor="#ffdca8"/></linearGradient><rect x={-320} y={-220} width={1920} height={1140} fill={`url(#${id}sk)`}/><Disc x={352} y={170} r={104} c="#fff08c" h="#fff6c8" o={.34}/>
+  {/* roofs: an officer behind each ridge */}
+  {roofHead(id+'r0',t,0,pk(2),1.3,120,193,of(2,[.8,.6]))}
+  {roofHead(id+'r1',t,2,pk(3),1.2,510,298,of(3,[.7,.6]))}
+  <Mass x={120} w={300} h={255} c="#ff8c84" d="#f4707c"/><Mass x={1270} w={300} h={300} c="#ff8c84" d="#f4707c"/><Mass x={510} w={230} h={150} c="#ff9e8c" d="#fc8480"/>{roofHands(pk(2),120,193,24.5)}{roofHands(pk(3),510,298,31.5)}
+  <path d="M-320,524C200,500 900,510 1600,528V900H-320Z" fill="#ff9478"/><path d="M-320,612C260,590 940,640 1600,606V900H-320Z" fill="#fc8470"/><path d={`M${DX-150},612H${DX+150}L${DX-60},900H${DX-720}Z`} fill="#ffb490"/>
+  {sh(214,568,190,16)}<g transform="translate(214,566) scale(.68)"><VanAid id={id+'v'} t={t} peep={pk(4)} look={of(4,[.9,.1])}/></g>
+  {sh(DX+10,626,280,18)}<CalmHouse id={id} glass={t>gl?<g transform={`translate(56,${f1(lp(110,-226,step(t-gl,8,.82)))}) scale(1.08)`}><path d="M-70,56C-60,36 60,36 74,56V360H-70Z" fill="#14b4b8"/><OfficerHead id={id+'gh'} t={t} who={0} look={[-.8,.15]}/></g>:null}/>
+  {sh(1196,652,90,14)}<g transform="translate(1188,650) scale(-.82,.82)"><PalmTree id={id+'p'} t={t} b={t*.55} peep={pk(5)} look={of(5,[.8,.2])}/></g>
+  {sh(420,626,160,13)}<g transform="translate(420,624) scale(.82)"><ParkBench id={id+'n'} t={t} peep={pk(0)} look={of(0,[.9,-.1])}/></g>
+  {sh(X+8,GY+2,116,17)}<Boss id={id+'B'} t={tb} x={X} y={GY} s={BS} walk={walk} go={gg} look={lk} lid={lid} arms={['down','reach',rc]}/>
+  {v<0?<NameTag x={f1(hx)} y={f1(hy-tug*8)} w={TW*pop} loop={1} swing={sw+tug*9}/>:<>{v>.12&&<path d={el(TX+6,TY+2,116*fl,13*fl)} fill="#b83c68" opacity={.5}/>}<path d={`M${f1(hx-6)},${f1(hy)}q-16,${f1(20+6*S(v*20)*Math.exp(-v*4))} -6,44M${f1(hx+6)},${f1(hy)}q20,16 13,${f1(36+8*S(v*17)*Math.exp(-v*4))}`} {...RD} stroke="#a43ce4" strokeWidth={4}/>{v<.24&&<path d={N(6).map(i=>{const a=i/5*3.7-.28,r=34+v*190,q=r+26*(1-v/.24);return `M${f1(hx+C(a)*r)},${f1(hy+20+S(a)*r)}L${f1(hx+C(a)*q)},${f1(hy+20+S(a)*q)}`}).join('')} {...RD} stroke="#fff6a0" strokeWidth={9}/>}
+   <TagTurn x={lp(hx,TX,fl)} y={lp(fy0,ey,fl*fl)-90*S(fl*PI)*(1-fl*.4)-hop} w={lp(TW,ew,ez(fl))} turn={3*ez(cl(v/.42))} rot={lp(0,7,fl)+(v>.44?5*Math.exp(-(v-.44)*6)*S((v-.44)*18):-26*S(fl*PI))} tail={v+.2}/></>}
+  {/* the bush, and who sits in it */}{sh(1096,708,160,15)}<g transform="translate(1096,556)"><Officer id={id+'bo'} t={t} who={1} peek={pk(1)} f={-1} s={1.2} look={of(1,[.8,-.1])}/></g><g transform="translate(1096,690) scale(1.16)"><path d={lobes([[-100,-52,50],[-40,-78,54],[34,-72,54],[100,-46,52]])+tubeOf([[-104,-28,40],[104,-28,40]])} fill="#14988c"/><path d={lobes([[-50,-96,24],[30,-90,22],[104,-58,18],[-108,-66,18]])} fill="#30c48c"/></g>
+ </g></Full>};
 export const andrea1:any={an_clinic:clinic,an_coin:coin};
 export const andrea1Colors:any={an_clinic:'#ff6cac',an_coin:'#ffc824'};
