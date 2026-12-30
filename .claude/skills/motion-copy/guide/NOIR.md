@@ -41,6 +41,8 @@ Result of the first take: 162 words in 68.9 s with its pauses, middle pitch 88 H
 ## Legs of a walk (refused by the user: "the feet have a problem, not the colour, only the movement")
 - What was wrong: one bent line for the whole leg, a shoe that was always flat, both feet pushed back and forth like posts, and 0.75 steps a second: slow motion.
 - Now `Person` takes ankle, height, pitch of the shoe and pitch of the toe cap from the recorded walk (`LX LY LP LT` in `noir.tsx`, 24 steps, same take as the arms). Order in every turn: heel lands with the toe up, sole flat, heel lifts while the toe cap stays on the ground, push off, knee swings through, heel lands. `Limb` = thigh and shin with a real knee, `Shoe` bends at the ball.
+- **A knee points to where the person looks** (`ik(..,1)`). It was -1 from the first day, hidden by the single curve; `body-keeper` saw it in the first strip with a real knee, the drawer had looked at the same sheet twice and called it good. Check on people WITHOUT a long coat.
+- A walk that stops ends at an even number + .22 (near foot under the body, far foot in the air); `settle` then sets the far foot down going forward.
 - **Cadence:** 1.1-1.8 steps a second. First the way and the time of the scene, then `stride` (.62 stroll, .8 normal, 1 brisk), then `walk={way/(92*s*stride)}`. Arms, bob and lift of the foot shrink with `stride` by themselves.
 - At the end of a walk the two feet come to rest one after the other, lifted, never both sliding.
 
