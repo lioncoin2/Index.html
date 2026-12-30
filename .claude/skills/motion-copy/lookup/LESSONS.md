@@ -28,6 +28,7 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - A sentence of three parts can stand on the wall in reading order: left who, middle the number, right of what. `ai-future 25`
 - Questions as a picture: lines grow .95 s on both sides of the head, question marks pop .07 s apart, light runs on the lines while the face stays still. `ball 10`
 - After the voice arrives the times change: pulse of the plan no longer counts; calm the travelling scenes (s05 s09 s19 s24 s37 s51 s52 s63 s65) and give s66 a beat at 7.4 s only then, on real times. `borrowed-name 13`
+- A blind viewer saw only pictures: wanted for 30 years, borrowed name, police near = understood; that he is a CRIMINAL rests on the word WANTED alone, he reads as a likeable mystery man. Not understood: s14 s15 s23 s45 s61. Missing pictures: what he did, the moment he vanishes, him slipping away as police arrive. The spoken opening says "missing", not that he runs from the police. `borrowed-name 20`
 - Two bodies cut open side by side is the shortest comparison there is: 2.6 s, nothing said. The third shot shows the difference as an act (one copies itself), not as a label. `crowd 7`
 - A blind judge gave these places 62, the old copies 47. First fault again: lobes of one size. `uneven` now cuts an edge into big, small and tiny lobes, and `Bank` and `CloudWall` carry hooks of light inside. `depths 10`
 - Words said "like her", the mother was green and the children red. The seven questions of `STYLE.md` found it, no number did. `germs 2`
@@ -288,6 +289,7 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - From wall to cause by a cut: same bodies, a third of the size, hung on threads to one flag. The eye understands "they all worked for this" without a word; 3.3 s still, then the camera goes up 286 px in .8 s. `ball 3`
 - New person in the same place = straight wipe from the left in .36 s, no cut. Cut = new place. Three wipes and three cuts in this part follow it. `ball 5`
 - Name of a part need not end with a cut: the words leave upwards, the judge comes up behind them in the same camera move. `ball 7`
+- Joins counted with `shots.py measure` on 9 minutes of the draft beside the seven wide studied films: a cut every 2.1 s against 4.1 (middle values), 26 against 11 a minute (one or two of twelve looked at were no real cuts), soft joins 23 against 41 of 100. No scene of ours has a `join` in film.json. So the film feels fast by its cuts as well as by its camera. `borrowed-name 18`
 - A picture inside a picture: first scene fills the frame, camera goes back in .5 s and it was only a screen. Works because the first scene is as rich as any other. `crowd 6`
 - A place that loses its points when the event starts looks switched off: the outflow must go on until the cut. `crowd 11`
 - The marbled middle of a cut ball cannot be faked with separate blots: they read as the skin of a cow. It needs the canvas marble (kind `flow`). `depths 7`
@@ -327,6 +329,7 @@ Made by `tools/lessons.py write` from `example/*/NOTES.md` and sorted by subject
 - When one picture stays longer than 3 s, show the second half of the sentence in it ("come by later": the hands of a small clock run from sun to moon beside the cheese). `borrowed-name 5`
 - Pages that turn or nights that pass quickly strobe: two soft ones say the same as eight. `borrowed-name 6`
 - A filter over a finished picture cannot make it calm; leaving out the place's small things can (four scenes, `things/calm.tsx`), and it takes less code than the crowded place did. `borrowed-name 15`
+- Narrator of the opening beside six studied ones: same height (110 Hz) and melody; faster than the long report (2.8 words a second against 2.4), fewer long pauses (6 a minute over .6 s against 8-9). Loudness cannot be compared: theirs has music under it. Feeling was not judged by an ear. `borrowed-name 19`
 - A key goes INTO the lock: cut it off at the keyhole and turn it, never lay it over the plate. `common 1`
 - A thought is read, not seen: the picture holds still for 12 s, only letters come (13-14 a second). The woven ground lies at half strength and moves a third as fast as in busy scenes, else it steals the reading. `crowd 1`
 - Growing upwards = camera and lines rise together; platforms with small ones and labyrinths are carried by the lines, each arrives .4-.6 s after the line that holds it. `crowd 2`
