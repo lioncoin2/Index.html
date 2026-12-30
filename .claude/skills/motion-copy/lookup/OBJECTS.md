@@ -504,3 +504,16 @@ A name is something you can wear: every scene shows that one idea with another t
 | an_square | andrea27 | the village square of an_forest from high above; |
 | an_mirror | andrea33 | tag ANDREA hangs alone in the dark on its string and turns; |
 | an_coin | andrea1 | Palermo, on another Monday morning. |
+| n1_city | one1 | Palermo before sunrise: dome, roofs in three rows, sea, birds, date plates; |
+| n1_street | one1 | night street with lamps: a man in hat and coat walks to a lit clinic, name plate; |
+| n1_drip | one1 | drip bag glows, medicine runs through the tube into a hand; |
+| n1_trap | one1 | from behind a hat: police step out of the dark before a door, blue and red light; |
+| n2_hands | one2 | he holds out his hands, an officer cuffs him; |
+| n2_years | one2 | close face, years roll 1993-2023 and stop, he shuts his eyes; |
+| n2_square | one2 | square full of cheering people, news on a big screen, flag, confetti; |
+| n2_thanks | one2 | airport at dusk: a woman in a coat shakes the hand of an officer; |
+| n2_card | one2 | identity card under a lamp gets the stamp FALSE; |
+| n2_giant | one2 | tiny man in a pool of light, a giant in a hat with glowing eyes rises behind the town; |
+| n2_hunt | one2 | officers with torches pass house after house in the rain, years run, a dark man slips off; |
+| n2_chair | one2 | man at a drip, file with another name, the shadow on the wall is the boss; |
+| n2_cell | one2 | cell with barred window: he sits, then only his hat is left, the tape runs without a word; |

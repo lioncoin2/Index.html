@@ -1,0 +1,907 @@
+{
+ "lang": "en",
+ "digits": "en",
+ "w": 1920,
+ "h": 1080,
+ "start": 0,
+ "pictures": {},
+ "rigs": {},
+ "exam": true,
+ "tail": 0,
+ "title": "The borrowed name, first minute",
+ "duck": {
+  "hold": 0.45,
+  "low": 0.62
+ },
+ "lines": [
+  {
+   "id": "01x",
+   "text": "On the 16th of January 2023, in the Italian city of Palermo,",
+   "sec": 5,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.governo.it/en/node/21530"
+   }
+  },
+  {
+   "id": "02x",
+   "text": "a sixty-year-old man named Andrea Bonafede was on his way to a private clinic,",
+   "sec": 4.6,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.governo.it/en/node/21530"
+   }
+  },
+  {
+   "id": "03x",
+   "text": "to get his chemotherapy and carry on with his cancer treatment.",
+   "sec": 3.4,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.governo.it/en/node/21530"
+   }
+  },
+  {
+   "id": "04x",
+   "text": "But before he could walk in, he found the police outside, already waiting for him.",
+   "sec": 5,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.governo.it/en/node/21530"
+   }
+  },
+  {
+   "id": "05x",
+   "text": "He was arrested without any resistance.",
+   "sec": 3.5,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.governo.it/en/node/21530"
+   }
+  },
+  {
+   "id": "06x",
+   "text": "As if he knew that a story this many years old had to end right here.",
+   "sec": 4.5,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.governo.it/en/node/21530"
+   }
+  },
+  {
+   "id": "07x",
+   "text": "When the news got out, people celebrated, and Italy's prime minister flew to Sicily",
+   "sec": 4.3,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.governo.it/en/node/21530"
+   }
+  },
+  {
+   "id": "08x",
+   "text": "to congratulate the security forces.",
+   "sec": 4.0,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.governo.it/en/node/21530"
+   }
+  },
+  {
+   "id": "09x",
+   "text": "But why all this? The man they arrested isn't called Andrea Bonafede.",
+   "sec": 3.9,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.governo.it/en/node/21530"
+   }
+  },
+  {
+   "id": "10x",
+   "text": "His name is Matteo Messina Denaro, one of the most dangerous men in the Sicilian Mafia.",
+   "sec": 6.8,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.governo.it/en/node/21530"
+   }
+  },
+  {
+   "id": "11x",
+   "text": "For thirty years the state had been after him. Alley by alley, street by street, house by house.",
+   "sec": 6,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.governo.it/en/node/21530"
+   }
+  },
+  {
+   "id": "12x",
+   "text": "Until they found him, being treated under another man's identity.",
+   "sec": 4,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.governo.it/en/node/21530"
+   }
+  },
+  {
+   "id": "13x",
+   "text": "But a few months after he went to prison, Matteo died. Without confessing a thing.",
+   "sec": 6.6,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.governo.it/en/node/21530"
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "world": "storm-violet",
+   "id": "s01",
+   "lines": [
+    "01x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n1_city",
+     "id": "n1_city",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "tells": "Palermo before sunrise: dome, roofs, sea, date plate",
+   "why": "first minute, order and seconds of the source",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 22,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "waves/rocks",
+     "at": 0,
+     "o": 0.3,
+     "d": 5
+    },
+    {
+     "kind": "forest/morning",
+     "at": 0,
+     "o": 0.2,
+     "d": 5
+    },
+    {
+     "kind": "pop",
+     "at": 2.3,
+     "o": 0.5
+    }
+   ]
+  },
+  {
+   "world": "storm-violet",
+   "id": "s02",
+   "lines": [
+    "02x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n1_street",
+     "id": "n1_street",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "tells": "night street with lamps, a man in hat and coat walks to a lit clinic, name plate",
+   "why": "first minute, order and seconds of the source",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 22,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "wind/open",
+     "at": 0,
+     "o": 0.25,
+     "d": 4.6
+    },
+    {
+     "kind": "step/stone",
+     "at": 0.25,
+     "o": 0.45
+    },
+    {
+     "kind": "step/stone",
+     "at": 0.78,
+     "o": 0.45
+    },
+    {
+     "kind": "pop",
+     "at": 1.15,
+     "o": 0.5
+    },
+    {
+     "kind": "step/stone",
+     "at": 1.3,
+     "o": 0.45
+    },
+    {
+     "kind": "step/stone",
+     "at": 1.83,
+     "o": 0.45
+    },
+    {
+     "kind": "step/stone",
+     "at": 2.36,
+     "o": 0.45
+    },
+    {
+     "kind": "step/stone",
+     "at": 2.88,
+     "o": 0.45
+    },
+    {
+     "kind": "step/stone",
+     "at": 3.41,
+     "o": 0.45
+    },
+    {
+     "kind": "step/stone",
+     "at": 3.93,
+     "o": 0.45
+    }
+   ],
+   "join": {
+    "type": "wipe",
+    "d": 0.5
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s03",
+   "lines": [
+    "03x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n1_drip",
+     "id": "n1_drip",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "tells": "the drip bag glows, medicine runs into his hand",
+   "why": "first minute, order and seconds of the source",
+   "from": [
+    {
+     "film": "r4",
+     "shot": 27,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "heart/beat",
+     "at": 0.2,
+     "o": 0.7
+    },
+    {
+     "kind": "drip/plink",
+     "at": 0.95,
+     "o": 0.7
+    },
+    {
+     "kind": "drip/plink",
+     "at": 2,
+     "o": 0.7
+    },
+    {
+     "kind": "drip/plink",
+     "at": 3,
+     "o": 0.6
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s04",
+   "lines": [
+    "04x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n1_trap",
+     "id": "n1_trap",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "tells": "from behind his hat: the police step out of the dark before the door, blue and red light",
+   "why": "first minute, order and seconds of the source",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 71,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "step/stone",
+     "at": 0.2,
+     "o": 0.45
+    },
+    {
+     "kind": "step/stone",
+     "at": 0.73,
+     "o": 0.45
+    },
+    {
+     "kind": "boom",
+     "at": 1.9,
+     "o": 0.8
+    },
+    {
+     "kind": "siren/pass",
+     "at": 1.95,
+     "o": 0.55
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s05",
+   "lines": [
+    "05x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n2_hands",
+     "id": "n2_hands",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "tells": "he holds out his hands, cuffs",
+   "why": "first minute, order and seconds of the source",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 71,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "cloth/rustle",
+     "at": 0.35,
+     "o": 0.9
+    },
+    {
+     "kind": "lock/key",
+     "at": 2,
+     "o": 1
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s06",
+   "lines": [
+    "06x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n2_years",
+     "id": "n2_years",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "tells": "close face, the years roll from 1993 to 2023 and stop, he shuts his eyes",
+   "why": "first minute, order and seconds of the source",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 42,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "ticktock",
+     "at": 0.2,
+     "o": 0.5
+    },
+    {
+     "kind": "boom",
+     "at": 2.85,
+     "o": 0.7
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s07",
+   "lines": [
+    "07x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n2_square",
+     "id": "n2_square",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "tells": "square full of cheering people, news on the big screen, flag, confetti",
+   "why": "first minute, order and seconds of the source",
+   "from": [
+    {
+     "film": "r2",
+     "shot": 20,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "crowd/cheer",
+     "at": 0,
+     "o": 0.8
+    },
+    {
+     "kind": "clap/group",
+     "at": 0.5,
+     "o": 0.6
+    }
+   ],
+   "join": {
+    "type": "wipe",
+    "d": 0.5
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s08",
+   "lines": [
+    "08x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n2_thanks",
+     "id": "n2_thanks",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "tells": "at the airport a woman in a coat shakes the hand of an officer",
+   "why": "first minute, order and seconds of the source",
+   "from": [
+    {
+     "film": "r2",
+     "shot": 20,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "pass/jet",
+     "at": 0,
+     "o": 0.5
+    },
+    {
+     "kind": "step/stone",
+     "at": 0.3,
+     "o": 0.5
+    },
+    {
+     "kind": "step/stone",
+     "at": 0.85,
+     "o": 0.5
+    },
+    {
+     "kind": "step/stone",
+     "at": 1.4,
+     "o": 0.5
+    },
+    {
+     "kind": "crowd/cheer",
+     "at": 2.6,
+     "o": 0.25
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s09",
+   "lines": [
+    "09x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n2_card",
+     "id": "n2_card",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "tells": "identity card under a lamp gets the stamp FALSE",
+   "why": "first minute, order and seconds of the source",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 33,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "slide",
+     "at": 0.1,
+     "o": 0.6
+    },
+    {
+     "kind": "stamp/press",
+     "at": 3.02,
+     "o": 1.2
+    },
+    {
+     "kind": "sub",
+     "at": 3.05,
+     "o": 0.7
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s10",
+   "lines": [
+    "10x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n2_giant",
+     "id": "n2_giant",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "tells": "tiny man in a pool of light, behind the town a giant in a hat with glowing eyes",
+   "why": "first minute, order and seconds of the source",
+   "from": [
+    {
+     "film": "r4",
+     "shot": 24,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "wind/window",
+     "at": 0,
+     "o": 0.25,
+     "d": 6.8
+    },
+    {
+     "kind": "riser",
+     "at": 0.2,
+     "o": 0.6
+    },
+    {
+     "kind": "boom/heavy",
+     "at": 1.5,
+     "o": 1
+    },
+    {
+     "kind": "boom",
+     "at": 1.75,
+     "o": 0.8
+    },
+    {
+     "kind": "boom/heavy",
+     "at": 3.45,
+     "o": 1
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s11",
+   "lines": [
+    "11x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n2_hunt",
+     "id": "n2_hunt",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "tells": "three officers with torches search house after house in the rain, the years run, a dark man slips off",
+   "why": "first minute, order and seconds of the source",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 22,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "rain/street",
+     "at": 0,
+     "o": 0.4,
+     "d": 6
+    },
+    {
+     "kind": "step/gravel",
+     "at": 0.2,
+     "o": 0.4
+    },
+    {
+     "kind": "step/gravel",
+     "at": 0.63,
+     "o": 0.4
+    },
+    {
+     "kind": "step/gravel",
+     "at": 1.07,
+     "o": 0.4
+    },
+    {
+     "kind": "step/gravel",
+     "at": 1.5,
+     "o": 0.4
+    },
+    {
+     "kind": "step/gravel",
+     "at": 1.94,
+     "o": 0.4
+    },
+    {
+     "kind": "step/gravel",
+     "at": 2.37,
+     "o": 0.4
+    },
+    {
+     "kind": "step/gravel",
+     "at": 2.81,
+     "o": 0.4
+    },
+    {
+     "kind": "step/gravel",
+     "at": 3.24,
+     "o": 0.4
+    },
+    {
+     "kind": "step/gravel",
+     "at": 3.68,
+     "o": 0.4
+    },
+    {
+     "kind": "step/gravel",
+     "at": 4.11,
+     "o": 0.4
+    },
+    {
+     "kind": "step/gravel",
+     "at": 4.55,
+     "o": 0.4
+    },
+    {
+     "kind": "step/gravel",
+     "at": 4.98,
+     "o": 0.4
+    }
+   ],
+   "join": {
+    "type": "wipe",
+    "d": 0.5
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s12",
+   "lines": [
+    "12x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n2_chair",
+     "id": "n2_chair",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "tells": "he sits at the drip, the file says another name, the shadow on the wall is the boss",
+   "why": "first minute, order and seconds of the source",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 72,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "heart/beat",
+     "at": 0.2,
+     "o": 0.6
+    },
+    {
+     "kind": "page/turn",
+     "at": 0.5,
+     "o": 0.8
+    },
+    {
+     "kind": "boom",
+     "at": 1.6,
+     "o": 0.6
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s13",
+   "lines": [
+    "13x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n2_cell",
+     "id": "n2_cell",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true
+    }
+   ],
+   "tells": "cell with a barred window, he sits, then only his hat is left, the tape runs on without a word",
+   "why": "first minute, order and seconds of the source",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 42,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "wind/window",
+     "at": 0,
+     "o": 0.3,
+     "d": 6.5
+    },
+    {
+     "kind": "close/door",
+     "at": 0.1,
+     "o": 1
+    },
+    {
+     "kind": "sub",
+     "at": 3.6,
+     "o": 0.7
+    }
+   ],
+   "join": {
+    "type": "fade",
+    "d": 0.5
+   }
+  }
+ ]
+}
