@@ -1,6 +1,7 @@
 import React from 'react';
 import {Hand2} from './grasp';
 import {Full,go,mix} from './kit';
+import {Sun,Bank} from './noir2';
 import {S,C,PI,N,f1,cl,lp,rnd,RD,el,bx,Night,Glow,Vig,Rays,Cone,Drift,Rim,Plate,House,Lamp,PAL,COPS,sink,Head,Person,Shadow,Hand} from './noir';
 /** ONE MINUTE, the story point by point as in the source: city, street, drip, trap. cues[0] = the line starts */
 const Cam=({x=640,y=360,k=1,children}:any)=><g transform={`translate(640,360) scale(${k.toFixed(4)}) translate(${f1(-x)},${f1(-y)})`}>{children}</g>;
@@ -10,7 +11,7 @@ const row=(y:number,n:number,s:number,c:string[],lit:string,on:number,sd:number,
   {k===0?<><path d={`M${f1(X+w*.15)},${f1(ty)}a${f1(w*.35)},${f1(w*.38)} 0 0 1 ${f1(w*.7)},0Z`} fill={c[2]}/><path d={`M${f1(X+w*.5)},${f1(ty-w*.36)}v${f1(-18*s)}m${f1(-6*s)},${f1(6*s)}h${f1(12*s)}`} {...RD} stroke={c[2]} strokeWidth={3*s}/></>:k===1?<path d={`M${f1(X-2)},${f1(ty)}L${f1(X+w/2)},${f1(ty-24*s)}L${f1(X+w+2)},${f1(ty)}Z`} fill={c[2]}/>:k===2?<><path d={`M${f1(X+w*.3)},${f1(ty)}v${f1(-44*s)}h${f1(24*s)}v${f1(44*s)}Z`} fill={c[0]}/><path d={`M${f1(X+w*.3-3)},${f1(ty-44*s)}l${f1(15*s)},${f1(-22*s)}l${f1(15*s)},${f1(22*s)}Z`} fill={c[2]}/><path d={bx(X+w*.3+8*s,ty-34*s,8*s,14*s,4)} fill={lit}/></>:k===3?<path d={`M${f1(X+w*.6)},${f1(ty)}v${f1(-26*s)}m${f1(-9*s)},${f1(4*s)}h${f1(18*s)}m${f1(-14*s)},${f1(7*s)}h${f1(10*s)}`} {...RD} stroke={c[2]} strokeWidth={2.4*s}/>:null}
   {N(Math.floor(w/(17*s))).map(a=>N(Math.min(9,Math.floor((h+70*s)/(24*s)))).map(b=>{const L=rnd(i*17+a*5+b*3+sd)<on;return <path key={a+'-'+b} d={bx(X+7*s+a*17*s,ty+16*s+b*24*s,8*s,12*s,L?1.5:3.5*s)} fill={L?(rnd(a+b*7+i)<.25?'#ff8c5c':lit):c[2]}/>}))}</g>})};
 const city=({l,t,id}:any)=>{const D=l?.dur||5,u=go(t,-.6,D+1.2),sun=go(t,.2,D);return <Full><Night id={id} c={['#ff7c54','#b0207c','#3c0c70','#0c0428']} x={840} y={400} r={820} ry={.6}/>
-  <Stars t={t} h={300}/><Rays id={id+'r'} x={840} y={410} r={760} n={13} c="#ffb05c" o={.16+.1*sun} t={t} sd={4}/><Glow id={id+'g'} x={840} y={410} r={360} c="#ffc47c" o={.75}/><path d={el(840,lp(440,396,sun),58)} fill="#fff0b8"/>
+  <Stars t={t} h={300}/><Rays id={id+'r'} x={840} y={410} r={760} n={13} c="#ffb05c" o={.16+.1*sun} t={t} sd={4}/><Sun id={id} x={840} y={lp(424,372,sun)} r={56} t={t} c={['#fff0cc','#ffd070','#ff9c4c','#f0546c']}/><Bank x={420} w={900} y={452} h={44} gap={[840,190]} t={t} c={['#ffc48c','#f0788c','#b83c8c']} sd={3}/>
   <g transform={`translate(${f1(lp(20,-20,u))},0)`}><path d="M-80,470C40,462 90,380 180,330C230,302 250,322 290,310C350,292 372,336 420,372C480,418 540,452 660,462C800,470 900,440 1010,432C1120,424 1200,452 1400,440V640H-80Z" fill="#5c1474"/><path d="M-80,470C40,462 90,380 180,330C196,321 208,318 220,317C190,352 210,392 250,430C270,450 300,470 330,480H-80Z" fill="#3c0c5c"/></g>
   <path d="M-80,470H1400V560H-80Z" fill="#7c1c80"/>{N(26).map(i=><path key={i} d={`M${f1(560+rnd(i)*560+S(t*1.2+i)*8)},${f1(476+rnd(i*3)*56)}h${f1(18+50*rnd(i*7))}`} {...RD} stroke="#ffb47c" strokeWidth={3} opacity={f1(.35+.5*rnd(i*5))}/>)}
   <g transform={`translate(${f1(lp(26,-26,u))},${f1(lp(14,0,u))})`}>{row(548,22,.72,['#48148c','#300c6c','#220854'],'#ffcc5c',.2,3)}</g>
@@ -27,7 +28,7 @@ const street=({l,t,id}:any)=>{const D=l?.dur||5,X=lp(330,860,t/D),cx=lp(520,760,
    <path d="M-400,600H1900V800H-400Z" fill="#160a4c"/><path d="M-400,600H1900V618H-400Z" fill="#3420a0"/><path d="M986,618L1106,618L1230,760H900Z" fill="#48d8c8" opacity=".3"/>{N(16).map(i=><path key={i} d={`M${-300+i*140},690h70`} {...RD} stroke="#5c44d8" strokeWidth={6} opacity=".6"/>)}
    {[90,470,800].map((q,i)=><g key={i}><Cone id={id+'c'+i} a={[q+67,374]} b1={[q-60,612]} b2={[q+194,612]} c="#ffcc5c" o={.5}/><path d={el(q+67,616,130,15)} fill="#ffc45c" opacity=".55"/><Glow id={id+'l'+i} x={q+67} y={372} r={90} c="#ffd87c" o={.8}/><Lamp x={q} y={612} h={250} c="#4a2cc0"/></g>)}
    {/* scooter */}<g transform="translate(652,612)"><path d="M-46,-20h70l22,-56h14" {...RD} stroke="#c81c68" strokeWidth={15}/><path d="M-58,-42q30,-22 58,0v18h-58Z" fill="#e8307c"/><path d="M-60,-52h50" {...RD} stroke="#1c0a54" strokeWidth={11}/><path d={el(-40,-14,17)+el(40,-14,17)} fill="#0c0430"/><path d={el(-40,-14,7)+el(40,-14,7)} fill="#8c78ff"/></g>
-   <Shadow x={X} y={614} w={92} o={.75}/><Rim id={id+'m'} dx={3.4} dy={2} c="#ffd87c"><Person p={P} x={X} y={612} s={.86} walk={X/79} head={{look:.5,mood:-1}} t={t}/></Rim>
+   <Shadow x={X} y={614} w={92} o={.75}/><Rim id={id+'m'} dx={3.4} dy={2} c="#ffd87c"><Person p={P} x={X} y={612} s={.86} walk={X/63.3} stride={.8} head={{look:.5,mood:-1}} t={t}/></Rim>
    <g opacity={go(t,1,.3)}><path d={`M${f1(X-30)},258L${f1(X-90)},196H${f1(X-120)}`} {...RD} stroke="#fff" strokeWidth={3}/><path d={el(X-30,258,5)} fill="#fff"/></g><Plate x={X-440} y={198} s={29} k={go(t,1.15,.45)}>ANDREA BONAFEDE</Plate><Plate x={X-440} y={252} s={23} k={go(t,.25,.3)} c="#5a34e8">60 YEARS OLD</Plate></Cam>
   <Drift t={t} n={26} c={['#6c54e8','#ffb45c']} v={[-30,-14]} len={3} w={4} o={.6}/><Vig id={id}/></Full>};
 /* ---- 3 the drip */

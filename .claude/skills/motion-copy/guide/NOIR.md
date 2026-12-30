@@ -20,7 +20,7 @@ Result of the first take: 162 words in 68.9 s with its pauses, middle pitch 88 H
 - **Hands (refused by the user: "looks as if it was not drawn").** `Hand` is `Hand2` (`grasp.tsx`) everywhere: one mass, wide palm, blunt fat fingers, size = chin to brow. Held thing: `part="back"`, thing, `part="front"`. Two people: `Shake`. Cuffs: fifth number of the arm, 0-1; sixth = how open, seventh = bend at the wrist.
 - **Arms (refused by the user with red lines: "the whole arm is curved the wrong way, the hand does not know right from left").** The kit bent hanging elbows FORWARD, against `agents/body-drawer.md` and the recorded walk that were already here. Now: a hanging arm takes its angles from the recorded walk (`WU`, `WF` in `noir.tsx`); standing: upper arm 14 degrees back, forearm 17 forward. The forearm is always further forward than the upper arm. A posed arm keeps bend -1.
 - **Left or right.** Who looks right shows the right side: near arm = right hand, seen from the BACK, thumb at the front edge (`hang`). Far arm = left hand, palm side, thumb lies across (`rest`). Who looks left is mirrored: near arm = LEFT hand. So a salute or a handshake of somebody who looks left is done with the FAR arm (`f`).
-- **Feet:** `walk={x/(92*s)}`, so a planted foot stays on its place; `settle` 0-1 ends a walk.
+- **Feet:** `walk={x/(92*s*stride)}`, so a planted foot stays on its place; `settle` 0-1 ends a walk. More: "Legs of a walk" at the end.
 - **A giant's hands** belong to a body: shoulders are seen first, then sleeve, cuff, back of the hand, fingers; same dark, same rim. The hands lift behind the roofs and come down before them.
 - **Nobody judges their own drawing.** The first minute was shown after the drawer's own look only, and the user found the faults. Every film with people goes in strips to `body-keeper` BEFORE the user sees it (first round here: 8 of 9 scenes refused, second 2 of 8).
 
@@ -37,3 +37,21 @@ Result of the first take: 162 words in 68.9 s with its pauses, middle pitch 88 H
 - Pieces for any money story, exported by `two1.tsx`: `Coin` (q = turned), `Stack`, `Bundle`, `HAT`, `Stars`, `Cam`, `T1`, colours `AU`, `GN`.
 - Faults met: rows of coins in a grid read as wallpaper (every coin needs its own place, tilt, squash, size); straight gold lines read as sticks (use an s-curve and small side roots); round blobs are no continents (coast with bays, light inner land); what grows must be absent before its start, or its base line shows; falling notes cross the eyes of the hero (keep them to the sides); the light cone goes BEHIND paper on a wall.
 - Refused by `body-keeper` and repaired: a raised sleeve ends in a round sausage on the coat (give `pit={0..1}`, a short round fold under the arm; a long one hangs like a spike); the far hand looked like another skin (now between the two tones of the near hand); two people without a gesture are statues (each needs one: point, hand to the cap, greet); a man who only shrinks into a corridor walks on a treadmill (move him sideways, `walk` = way / (92*s)).
+
+## Legs of a walk (refused by the user: "the feet have a problem, not the colour, only the movement")
+- What was wrong: one bent line for the whole leg, a shoe that was always flat, both feet pushed back and forth like posts, and 0.75 steps a second: slow motion.
+- Now `Person` takes ankle, height, pitch of the shoe and pitch of the toe cap from the recorded walk (`LX LY LP LT` in `noir.tsx`, 24 steps, same take as the arms). Order in every turn: heel lands with the toe up, sole flat, heel lifts while the toe cap stays on the ground, push off, knee swings through, heel lands. `Limb` = thigh and shin with a real knee, `Shoe` bends at the ball.
+- **Cadence:** 1.1-1.8 steps a second. First the way and the time of the scene, then `stride` (.62 stroll, .8 normal, 1 brisk), then `walk={way/(92*s*stride)}`. Arms, bob and lift of the foot shrink with `stride` by themselves.
+- At the end of a walk the two feet come to rest one after the other, lifted, never both sliding.
+
+## Sky and machines (`noir2.tsx`; refused by the user: "moon and sun are not like the original", "the turning mechanics are not like the original")
+A white disc with two grey spots and a glow is nobody's moon. What the studied frames do:
+| thing | signs |
+|---|---|
+| `Moon` big | lilac day side, violet night side behind ONE hard bowed edge, ring craters only on the day side, flat pills lying level, thin blue light on the far rim, small violet glow |
+| `Sickle` over a street | flat cream sickle, no marks, purple halo close to its edge |
+| `Sun` | cream disc in 3-4 flat rings with HARD edges, stronger colour outward; never a glow alone. Low sun: `Bank` of round clouds before its foot |
+| `Gear` `Robo` `Belt` | the studied films show no toothed wheels; taken from their factory arm: 3-4 tones of one colour, disc in disc with a dark hole, fat round corners, balls as bolts, white pill lights, ring rollers in a violet band, the same machines behind in ONE tone |
+- White lights and the hard shade of a wheel stay where the light is; only teeth, slots and bolts turn. Wheels mesh: distance = (n1+n2)*m, angle by `mesh`.
+- A `Sun` of rings alone on a dark sky reads as a target: clouds in front, the outer ring touching the next.
+- A hat before a wheel of its own colour disappears: the wheel behind it gets another colour.
