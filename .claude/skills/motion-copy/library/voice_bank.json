@@ -109,7 +109,8 @@
 "s": 79.5,
 "d": 3.57
 }
-]
+],
+"voice": "Channel Narrator"
 },
 "borrowed-name-two-minutes": {
 "film": "The borrowed name",
@@ -249,7 +250,8 @@
 "s": 113.64,
 "d": 8.24
 }
-]
+],
+"voice": "Channel Narrator"
 },
 "first-minute-mystery-1": {
 "film": "The borrowed name, first minute",
@@ -309,6 +311,441 @@
 "t": "Without confessing a thing.",
 "s": 66.31,
 "d": 2.46
+}
+],
+"voice": "Channel Narrator"
+},
+"us-borrowed-1": {
+"film": "The borrowed name, part 1",
+"voice": "Channel Narrator US",
+"sentences": [
+{
+"t": "On the 16th of January 2023, in the Italian city of Palermo, a 60 -year -old man named Andrea Bonafede was on his way to a private clinic to get his chemotherapy and carry on with his cancer treatment.",
+"s": 0.0,
+"d": 13.62
+},
+{
+"t": "But before he could walk in, he found the police outside, already waiting for him.",
+"s": 14.2,
+"d": 4.98
+},
+{
+"t": "He was arrested without any resistance, as if he knew that a story this many years old had to end right here.",
+"s": 19.62,
+"d": 7.26
+},
+{
+"t": "When the news got out, people celebrated, and Italy's prime minister flew to Sicily to congratulate the security forces.",
+"s": 27.42,
+"d": 6.76
+},
+{
+"t": "But why all this?",
+"s": 34.8,
+"d": 1.08
+},
+{
+"t": "The man they arrested isn't called Andrea Bonafede.",
+"s": 36.48,
+"d": 3.2
+},
+{
+"t": "His name is Matteo Messina Denaro, one of the most dangerous men in the Sicilian mafia.",
+"s": 40.26,
+"d": 5.44
+},
+{
+"t": "For 30 years, the state had been after him, alley by alley, street by street, house by house, until they found him being treated under another man's identity.",
+"s": 46.42,
+"d": 10.54
+},
+{
+"t": "But a few months after he went to prison, Matteo died without confessing a thing.",
+"s": 57.58,
+"d": 5.24
+}
+]
+},
+"us-borrowed-2": {
+"film": "The borrowed name, part 2",
+"voice": "Channel Narrator US",
+"sentences": [
+{
+"t": "But investigators kept digging for three more years.",
+"s": 0.0,
+"d": 3.96
+},
+{
+"t": "What they found is that for 30 years, Mateo had lived in hiding and almost nobody knew who he really was.",
+"s": 4.78,
+"d": 7.3
+},
+{
+"t": "And yet, in those same 30 years, investigators say, an empire was growing.",
+"s": 12.68,
+"d": 5.08
+},
+{
+"t": "Companies, real estate, hundreds of millions scattered across the world.",
+"s": 18.38,
+"d": 4.82
+},
+{
+"t": "And the worst part?",
+"s": 23.74,
+"d": 0.82
+},
+{
+"t": "Even after he died, investigators say, that money kept working day after day.",
+"s": 25.06,
+"d": 5.36
+},
+{
+"t": "Because Mateo had built a system we still suffer from today.",
+"s": 31.08,
+"d": 3.12
+},
+{
+"t": "Billions of dollars spread around the world and nobody knows who owns them.",
+"s": 34.74,
+"d": 4.48
+},
+{
+"t": "And even when we do find the owner, there is nothing we can do.",
+"s": 39.72,
+"d": 3.16
+},
+{
+"t": "The money has already passed through giant laundering networks, the kind that turn any dirty money clean.",
+"s": 43.36,
+"d": 6.02
+},
+{
+"t": "So this is the story of a mafia boss.",
+"s": 50.16,
+"d": 2.46
+},
+{
+"t": "Catching him took 30 years.",
+"s": 53.18,
+"d": 1.8
+},
+{
+"t": "And that was still a million times easier than finding out how much he was worth.",
+"s": 55.5,
+"d": 3.9
+},
+{
+"t": "Because today, when you catch a criminal, the story doesn't end.",
+"s": 59.86,
+"d": 3.48
+},
+{
+"t": "It has only just begun.",
+"s": 63.74,
+"d": 1.34
+},
+{
+"t": "You'll learn what money laundering really is.",
+"s": 65.66,
+"d": 2.34
+},
+{
+"t": "And you may be shocked that in your own country, there are companies, buildings, even luxury hotels, whose real owner nobody knows.",
+"s": 68.36,
+"d": 7.86
+},
+{
+"t": "So get ready.",
+"s": 76.88,
+"d": 0.72
+},
+{
+"t": "You're about to hear about billions and about empires of power and money that are hard to even imagine.",
+"s": 78.04,
+"d": 6.36
+}
+]
+},
+"us-borrowed-3": {
+"film": "The borrowed name, part 3",
+"voice": "Channel Narrator US",
+"sentences": [
+{
+"t": "Before we start, if you like stories like this one, subscribe.",
+"s": 0.0,
+"d": 3.54
+},
+{
+"t": "Now, let's begin.",
+"s": 4.46,
+"d": 1.3
+},
+{
+"t": "The man in this picture is Matteo Messina Denaro, one of the most dangerous mafia bosses in Sicily, and Sicily is where the mafia was born.",
+"s": 6.54,
+"d": 10.58
+},
+{
+"t": "Say Egypt and people think of Coshari.",
+"s": 18.0,
+"d": 2.5
+},
+{
+"t": "Say Brazil and they think of coffee.",
+"s": 21.06,
+"d": 1.98
+},
+{
+"t": "Say Sicily and they think of one word, mafia.",
+"s": 23.64,
+"d": 4.1
+},
+{
+"t": "Matteo was a boss and the son of a boss.",
+"s": 28.88,
+"d": 2.82
+},
+{
+"t": "He was born in Castelvetrano, a small town in the west of Sicily.",
+"s": 32.3,
+"d": 4.14
+},
+{
+"t": "His father ran the mafia there, and he raised the boy to take his place, and he did.",
+"s": 36.96,
+"d": 5.28
+},
+{
+"t": "By 1993, the west of Sicily belonged to Matteo.",
+"s": 42.84,
+"d": 4.14
+},
+{
+"t": "In those years, he stood close to one man, Dottorina, one of the strongest and most brutal mafia bosses in history.",
+"s": 47.64,
+"d": 8.6
+},
+{
+"t": "Rina was a leader of Cosa Nostra, that's the name of the Sicilian mafia.",
+"s": 56.84,
+"d": 4.38
+},
+{
+"t": "Many families, but one table.",
+"s": 61.88,
+"d": 2.16
+},
+{
+"t": "And at that table, Matteo became his right hand, in every crime he planned.",
+"s": 64.66,
+"d": 5.36
+},
+{
+"t": "Then came 1992.",
+"s": 70.9,
+"d": 1.48
+},
+{
+"t": "Two judges who fought the mafia, Giovanni Falcone and Paolo Borselino, were murdered.",
+"s": 73.32,
+"d": 5.54
+},
+{
+"t": "One year later, bombs in Rome, Florence, and Milan.",
+"s": 79.44,
+"d": 3.8
+},
+{
+"t": "For those bombs, a court gave Matteo life in prison, but his chair was empty.",
+"s": 83.72,
+"d": 6.06
+},
+{
+"t": "Italian police and Interpol set up a joint operations room just to catch this one man.",
+"s": 90.7,
+"d": 5.58
+},
+{
+"t": "They arrested people he knew, they raided the places he used to go.",
+"s": 96.82,
+"d": 3.9
+},
+{
+"t": "But in 1993, Matteo had already made his decision.",
+"s": 101.06,
+"d": 4.2
+},
+{
+"t": "He would disappear, completely.",
+"s": 105.84,
+"d": 2.1
+},
+{
+"t": "Years later, we learned where he was at the end.",
+"s": 109.08,
+"d": 2.84
+},
+{
+"t": "A small town called Campobello di Mazzara, just a few kilometers from the town where he was born.",
+"s": 111.92,
+"d": 6.18
+},
+{
+"t": "He lived a normal life there, but he never touched a phone.",
+"s": 118.62,
+"d": 3.54
+},
+{
+"t": "He called no one, not a single soul on earth.",
+"s": 122.58,
+"d": 3.22
+},
+{
+"t": "And the people there knew him by another name, not even Andrea.",
+"s": 126.24,
+"d": 3.5
+},
+{
+"t": "His face was on wanted posters everywhere.",
+"s": 130.54,
+"d": 2.5
+},
+{
+"t": "But the police only had old photos from when he was young.",
+"s": 133.48,
+"d": 3.38
+},
+{
+"t": "They were looking for a man who didn't exist anymore.",
+"s": 137.22,
+"d": 3.08
+},
+{
+"t": "So he walked into hospitals.",
+"s": 140.3,
+"d": 2.02
+},
+{
+"t": "He even walked into police stations, right past everyone, and nobody saw him.",
+"s": 142.86,
+"d": 5.42
+}
+]
+},
+"us-borrowed-4": {
+"film": "The borrowed name, part 4",
+"voice": "Channel Narrator US",
+"sentences": [
+{
+"t": "To understand how they caught him, you have to split the people around Matteo in two.",
+"s": 0.0,
+"d": 4.9
+},
+{
+"t": "There were the ones who saw him and had no idea, like a neighbor or a cop, and there were the ones who knew exactly who he was and helped him.",
+"s": 5.48,
+"d": 9.02
+},
+{
+"t": "Finding the man himself was close to impossible because the police had nothing on him but old stories and old photos, so they changed the target.",
+"s": 15.16,
+"d": 9.1
+},
+{
+"t": "Don't hunt the man, hunt the people who keep him hidden.",
+"s": 24.84,
+"d": 3.02
+},
+{
+"t": "Mafia men from his past, his own family, and the people of the village he grew up in, and nobody sat around waiting for luck.",
+"s": 27.86,
+"d": 8.18
+},
+{
+"t": "Year after year, they arrested more than 100 people, all suspected of helping him.",
+"s": 36.52,
+"d": 5.04
+},
+{
+"t": "Then, in 2015, one operation showed how he sent his messages.",
+"s": 42.04,
+"d": 4.54
+},
+{
+"t": "Police were watching a farm in the west of Sicily and they noticed something strange.",
+"s": 47.32,
+"d": 4.36
+},
+{
+"t": "Tiny pieces of paper folded tight were being hidden where nobody would look, until men from the mafia came to pick them up.",
+"s": 52.38,
+"d": 7.56
+},
+{
+"t": "But first, there was always a phone call, and on the phone, they only talked about sheep, hay, and cheese.",
+"s": 60.5,
+"d": 6.38
+},
+{
+"t": "Cheese meant an urgent message, hay meant something illegal.",
+"s": 67.5,
+"d": 3.92
+},
+{
+"t": "Every word had a second meaning.",
+"s": 71.96,
+"d": 1.76
+},
+{
+"t": "If you listened in, you'd hear two bored farmers, go to the farm and move the hay, go clean the sheep.",
+"s": 74.26,
+"d": 6.8
+},
+{
+"t": "But after every call, the police went back to the cameras they had hidden on that farm, and there he is, a man in ordinary clothes who came to load the hay into a sports car.",
+"s": 81.56,
+"d": 11.06
+},
+{
+"t": "Who moves hay in a sports car?",
+"s": 93.04,
+"d": 1.96
+},
+{
+"t": "The operation ended with 11 arrests, and at first glance, not one of them led to Matteo.",
+"s": 95.56,
+"d": 5.54
+},
+{
+"t": "But the police had a rule, in the mafia, even the smallest fish can take you to the whale.",
+"s": 101.38,
+"d": 5.56
+},
+{
+"t": "And from the circle around him came the first real clue.",
+"s": 107.42,
+"d": 3.46
+},
+{
+"t": "Matteo was sick, he had cancer, and he needed chemotherapy.",
+"s": 111.62,
+"d": 4.16
+},
+{
+"t": "But Matteo was still one step ahead.",
+"s": 115.78,
+"d": 2.9
+},
+{
+"t": "After those 11 arrests, he cut off everyone in the mafia, and for eight years, he didn't even leave his house.",
+"s": 119.18,
+"d": 6.86
+},
+{
+"t": "Until 2023, when his body was giving up, and for the first time in eight years, he had to open that door.",
+"s": 126.58,
+"d": 7.84
 }
 ]
 }

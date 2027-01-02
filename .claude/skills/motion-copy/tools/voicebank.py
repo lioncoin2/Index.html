@@ -17,8 +17,9 @@ def add(film,take,wav='n1.wav'):
             while j<len(W)-1 and not re.search(r'[.?!:]["”]?$',W[j]): j+=1
             a=m['words'][i] if i else 0; b=m['words'][j+1]-.12 if j+1<len(W) else m['len']; o.append(dict(t=' '.join(W[i:j+1]),s=round(m['start']+a,2),d=round(b-a,2))); i=j+1
     have={' '.join(n(q['t'])) for k,v in B['takes'].items() if k!=take for q in v['sentences']}; o=[q for q in o if ' '.join(n(q['t'])) not in have]   # a sentence used again stays with its first take
-    B['takes'][take]={'film':P['title'],'sentences':o}; json.dump(B,open(F,'w'),ensure_ascii=False,indent=0); print(take,len(o),'sentences')
-ALL=[(k,q) for k,v in B['takes'].items() for q in v['sentences']]; show=lambda k,q:print(f"{k}  {q['s']:7.2f} s  {q['d']:5.2f} s  {q['t']}")
+    B['takes'][take]={'film':P['title'],'voice':VOICE,'sentences':o}; json.dump(B,open(F,'w'),ensure_ascii=False,indent=0); print(take,len(o),'sentences')
+VOICE='Channel Narrator US'   # only sentences of the voice in use: two narrators never stand in one film
+ALL=[(k,q) for k,v in B['takes'].items() if v.get('voice')==VOICE for q in v['sentences']]; show=lambda k,q:print(f"{k}  {q['s']:7.2f} s  {q['d']:5.2f} s  {q['t']}")
 def find(*w): [show(k,q) for k,q in ALL if all(x.lower() in q['t'].lower() for x in w)]
 def match(film):
     for l in json.load(open(film+'/film.json'))['lines']:
