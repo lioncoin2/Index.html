@@ -37,3 +37,14 @@ Plan with words, facts, light and cue words: `film.json`. Scenes: `engine/src/th
 - Faults that came back in this round, look for them first: an arm that is not joined to the body (hush, shrug), doorways that read as canes, flowers that read as balloons, a lamp in a morning street, outlines like stickers on people taken from another scene.
 - 88 s of own music became 137 s without a new one: `breath.py music` with nine parts, quiet part again under "his name isn't Andrea" and under the title.
 - Measured on the first draft of these two minutes: middle forms 13, small 32, rims 19: all inside the studied range for the first time (the older opening had 32, 88, 30). It comes from the calm places alone. Left over: one ruling hue .61 (.62) and the clashing colour .18 (.14); a cream moon behind the title alone broke the law of cream, so moons take the colour of the night (violet) and things in gold stand out before it.
+
+## Fourth part (33 scenes, 142 s, all drawn with near shots and bridges)
+- Keepers on the first draft: 7 of 33 strips refused for bodies, 3 of 33 scenes not understood. Nothing of it was seen on single stills; the strips and the stranger found it.
+- Fault 1, a limb without its sleeve: a hand that waves over clothes of the same colour looks cut off. Forearm gets a lighter colour than the trunk, a shadow beside it, and the cuff sits round the wrist, not under it.
+- Fault 2, fingers as loose sticks: on a round thing held from outside, fingers are thick lines on radii (r 206 to 128 round a barrel of 146), their roots lie INSIDE the mass of the hand, the thumb closes the ring from below, cuff and sleeve follow (`hill` in `near6.tsx`).
+- Fault 3, a `torch` hand drawn only with `part="front"` has no palm: draw `back` before the bar and `front` after it, always both.
+- Fault 4, a tool between two hands seen from above: the tool goes into one hand, a knuckle lies over it, its light begins at its end.
+- Fault 5, a hat from behind needs its brim ON the band: no hair between them.
+- Fault 6, the old man was young in two scenes: every picture of him passes `old={1}` and grey hair from `FM.grey`, also from behind.
+- Arrested people are understood by cuffs and an officer at each end; hands in a row alone read as holding hands. An empty room is not "they stopped waiting": show who leaves. A clue that travels must be a thing with a sign on it (a sheet with a cross), not a line of light.
+- Registry: colours of a scene list are written out (`'#..'`), scenes wrapped in `bridge(..)` stand one per line in a `JOIN` block, the main list stays on one line; otherwise `film.py` and `parts.py` do not find them.
