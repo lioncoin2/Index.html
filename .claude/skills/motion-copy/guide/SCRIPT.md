@@ -116,3 +116,28 @@ Tables: `library/scripts/r8.md` to `library/scripts/r11.md`.
 
 ### Measured against, not only read
 `tools/script.py check FILE --form=F` says whether a script runs like the studied ones (speed, sentences, pauses, greeting); `library/script.json` holds the numbers of all eleven, no sentence. It cannot hear a missing "but" or a script that speaks to nobody. Our first script failed 9 of 12 rows: too slow and chopped into 6-word cries.
+
+## What makes people watch AND comment (measured 2 January 2027)
+The 230 most watched films of four large English channels (drawn science, 3-D shorts, true crime, true mystery) by views and number of comments; some 430 comments of eleven of them and of other shorts read. Limits: only the winners of big channels were looked at; a pattern, no proof.
+
+| kind | comments per 1000 views, middle value |
+|---|---|
+| short, how a thing works | .17 |
+| short, science | .55 |
+| long, true crime, solved | .76 |
+| long, science | 1.3 |
+| long, mystery without an answer | 1.9 |
+
+What lifts a film far above the usual value of its own kind:
+| trigger | proof | what the comments do |
+|---|---|---|
+| **The viewer gets a part to play on with** | imagined story "you are everybody": 5.0 against 1.3, 184 000 comments | fill the same sentence with their own example |
+| **A question without a clean answer** | two things that cannot both be true: .57 against .17 | say what would really happen, quarrel with each other |
+| **You, alone, now choose** | "you wake, everybody else is asleep, you must land": .56 against .17 | say what they would do |
+| **A gap in a true case** | who did it, why did nobody help | theories, anger, pity for one named person |
+| **A dry small line after the huge one** | "you die; you also lose the coin" | quote the line |
+| **A hidden thing in the picture** | a known figure for one second behind a rock: 10 000 likes on one comment | "who else saw it?" |
+
+Explaining how a thing works brings views, not talk.
+
+Gate for every topic, before the script: 1. Is the viewer inside it ("you")? 2. Is there one thing everybody knows, in an impossible state? 3. Which ONE question stays open at the last line, and can it be answered in five words by anybody? 4. What is hidden in the picture? Under three yes: another topic. The open question is asked by the story, never "tell me in the comments".

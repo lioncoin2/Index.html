@@ -5,7 +5,7 @@ Agents use much of the user's plan. Start only the roles below, and for a film u
 
 | step | who | result | gate |
 |---|---|---|---|
-| 1 topic | director | `NOTES.md`: topic, length, dialect, audience, one-sentence goal, what the user rejected before | - |
+| 1 topic | director | `NOTES.md`: topic, length, dialect, audience, one-sentence goal, what the user rejected before. The topic passes the four questions of `SCRIPT.md`, "What makes people watch AND comment" | - |
 | 2 facts | researcher | `RESEARCH.md` | every number has a page that was opened |
 | 3 script | scriptwriter | `SCRIPT.md`, second by second | - |
 | 4 attack | script-critic (fresh) | `tools/script.py check` first, then verdict and repairs | numbers of the form met, then PASS, or one rewrite and again |
