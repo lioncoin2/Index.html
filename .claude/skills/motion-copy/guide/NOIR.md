@@ -78,7 +78,7 @@ The first cut had good colours and light (likeness by eye 7.5 of 10) but weak mo
 - Joined parts take their sound from the approved mixes only, never from the rendered picture files; compare likeness and loudness before delivery.
 - People in the back of a crowd are seen from behind or half lost in the evening colour. A light face without eyes looks like a mistake.
 - A bar, a pole or a head that passes in front never stops over an eye.
-Models: `near1.tsx` (`W` plays the old scene and cuts into the near shot), `near2.tsx` (`zoom`, `bridge`, `drift`: a scene that would stand still comes slowly nearer), `near3.tsx`, `near4.tsx` (one near shot for each of 28 scenes).
+Models: `near1.tsx` (`W` plays the old scene and cuts into the near shot), `near2.tsx` (`zoom`, `bridge`, `drift`: a scene that would stand still comes slowly nearer), `near3.tsx`, `near4.tsx` (one near shot for each of 28 scenes), `near5.tsx` to `near8.tsx` (33 scenes drawn near and changing from the first line on, no old scene under them).
 
 ## The first short of our own (`light1.tsx`, upright, 14 scenes, 46 s, `example/only-light`)
 - **One town in four hues** (`dh`): violet, green street, blue night, red for the worst moment. The first cut had 100 of 100 pictures in blue and violet and the giant disappeared in it; purple on green stands out at once. The hue changes with the story, not by chance.

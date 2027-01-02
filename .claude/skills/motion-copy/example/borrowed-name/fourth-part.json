@@ -1,0 +1,2440 @@
+{
+ "lang": "en",
+ "digits": "en",
+ "w": 1920,
+ "h": 1080,
+ "start": 0,
+ "pictures": {},
+ "rigs": {},
+ "exam": true,
+ "tail": 0,
+ "title": "The borrowed name, fourth part",
+ "duck": {
+  "hold": 0.45,
+  "low": 0.62
+ },
+ "lines": [
+  {
+   "id": "01x",
+   "text": "To understand how they caught him, you have to split the people around Matteo in two.",
+   "sec": 6.2,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "02x",
+   "text": "There were the ones who saw him and had no idea, like a neighbor or",
+   "sec": 4.15,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "03x",
+   "text": "a cop,",
+   "sec": 1.05,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "04x",
+   "text": "and there were the ones who knew exactly who he was,",
+   "sec": 3.45,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "05x",
+   "text": "and helped him.",
+   "sec": 1.65,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "06x",
+   "text": "Finding the man himself was close to impossible,",
+   "sec": 3.1,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "07x",
+   "text": "because the police had nothing on him but old stories and old photos.",
+   "sec": 4.5,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "08x",
+   "text": "So, they changed the target. Don't hunt the man. Hunt the people who keep him hidden.",
+   "sec": 6.3,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "09x",
+   "text": "Mafia men from his past, his own family, and the people of the village he grew up in.",
+   "sec": 5.8,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "10x",
+   "text": "And nobody sat around waiting for luck.",
+   "sec": 2.85,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "11x",
+   "text": "Year after year, they arrested more than a hundred people, all suspected of helping him.",
+   "sec": 5.65,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "12x",
+   "text": "Then, in 2015, one operation showed how he sent his messages.",
+   "sec": 5.4,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "13x",
+   "text": "Police were watching a farm in the west of Sicily, and they noticed something strange.",
+   "sec": 5.3,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "14x",
+   "text": "Tiny pieces of paper folded tight were being hidden where nobody would look, until men from the mafia came to pick them up.",
+   "sec": 8.3,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "15x",
+   "text": "But first, there was always a phone call, and on the phone, they only talked about sheep, hay, and cheese.",
+   "sec": 7.5,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "16x",
+   "text": "Cheese meant an urgent message.",
+   "sec": 2.5,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "17x",
+   "text": "Hay meant something illegal.",
+   "sec": 2.15,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "18x",
+   "text": "Every word had a second meaning.",
+   "sec": 2.4,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "19x",
+   "text": "If you listened in, you'd hear two bored farmers.",
+   "sec": 3.5,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "20x",
+   "text": "Go to the farm and move the hay. Go clean the sheep.",
+   "sec": 4.25,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "21x",
+   "text": "But after every call, the police went back to",
+   "sec": 2.7,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "22x",
+   "text": "the cameras they had hidden on that farm.",
+   "sec": 2.5,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "23x",
+   "text": "And there he is, a man in ordinary clothes, who came to load the hay into a sports car.",
+   "sec": 6.6,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "24x",
+   "text": "Who moves hay in a sports car?",
+   "sec": 2.5,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "25x",
+   "text": "The operation ended with 11 arrests, and at first glance, not one of them led to Matteo.",
+   "sec": 6.0,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "26x",
+   "text": "But the police had a rule. In the mafia, even the smallest fish can take you to the whale.",
+   "sec": 6.3,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "27x",
+   "text": "And from the circle around him came the first real clue.",
+   "sec": 4.6,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "28x",
+   "text": "Matteo was sick. He had cancer, and he needed chemotherapy.",
+   "sec": 5.2,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "29x",
+   "text": "But Matteo was still one step ahead.",
+   "sec": 2.8,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "30x",
+   "text": "After those 11 arrests, he cut off everyone in the mafia,",
+   "sec": 3.95,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "31x",
+   "text": "and for eight years, he didn't even leave his house.",
+   "sec": 3.65,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "32x",
+   "text": "Until 2023, when his body was giving up.",
+   "sec": 4.2,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  },
+  {
+   "id": "33x",
+   "text": "And for the first time in eight years, he had to open that door.",
+   "sec": 5.6,
+   "gap": 0,
+   "fact": {
+    "source": "https://www.dailymaverick.co.za/article/2026-05-28-italy-busts-money-laundering-ring-tied-to-mafia-boss-messina-denaro/"
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "world": "storm-violet",
+   "id": "s01",
+   "lines": [
+    "01x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_split",
+     "id": "n12_split",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 6.2,
+     "cues": [
+      0,
+      3.3,
+      4.94
+     ]
+    }
+   ],
+   "tells": "people all round one man, seen from above; the square breaks in two",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r1",
+     "shot": 3,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "whoosh/low",
+     "at": 0.5,
+     "o": 0.5
+    },
+    {
+     "kind": "ice/crack",
+     "at": 3.3,
+     "o": 0.8
+    },
+    {
+     "kind": "boom/heavy",
+     "at": 4.95,
+     "o": 0.9
+    }
+   ]
+  },
+  {
+   "world": "storm-violet",
+   "id": "s02",
+   "lines": [
+    "02x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_neighbor",
+     "id": "n12_neighbor",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 4.15,
+     "cues": [
+      0,
+      0.96,
+      2.0
+     ]
+    }
+   ],
+   "tells": "a neighbour waters flowers while he walks by with a greeting",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 71,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "chirp/robin",
+     "at": 0.2,
+     "o": 0.3
+    },
+    {
+     "kind": "faucet/run",
+     "at": 0.3,
+     "o": 0.25,
+     "d": 3
+    }
+   ],
+   "join": {
+    "type": "wipe",
+    "d": 0.35
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s03",
+   "lines": [
+    "03x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_copglass",
+     "id": "n12_copglass",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 1.05,
+     "cues": [
+      0
+     ]
+    }
+   ],
+   "tells": "a police officer smiles, the wanted man walks by in both lenses",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 42,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "whoosh/airy",
+     "at": 0,
+     "o": 0.5
+    },
+    {
+     "kind": "pop",
+     "at": 0.5,
+     "o": 0.3
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s04",
+   "lines": [
+    "04x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_knows",
+     "id": "n12_knows",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 3.45,
+     "cues": [
+      0,
+      1.5,
+      2.8
+     ]
+    }
+   ],
+   "tells": "a man puts a finger on his lips, behind him a door closes",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 22,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "door/creak",
+     "at": 0.9,
+     "o": 0.4
+    },
+    {
+     "kind": "door/shut",
+     "at": 2.8,
+     "o": 0.8
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s05",
+   "lines": [
+    "05x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_ranks",
+     "id": "n12_ranks",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 1.65,
+     "cues": [
+      0
+     ]
+    }
+   ],
+   "tells": "people close ranks round him",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 71,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "step/stone",
+     "at": 0.15,
+     "o": 0.5
+    },
+    {
+     "kind": "step/stone",
+     "at": 0.32,
+     "o": 0.5
+    },
+    {
+     "kind": "step/stone",
+     "at": 0.48,
+     "o": 0.5
+    },
+    {
+     "kind": "boom",
+     "at": 0.85,
+     "o": 0.7
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s06",
+   "lines": [
+    "06x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_sea",
+     "id": "n12_sea",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 3.1,
+     "cues": [
+      0
+     ]
+    }
+   ],
+   "tells": "a sea of the same hats and a magnifying glass",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r1",
+     "shot": 3,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "whoosh/low",
+     "at": 0.1,
+     "o": 0.4
+    },
+    {
+     "kind": "swish/fast",
+     "at": 1.15,
+     "o": 0.5
+    },
+    {
+     "kind": "swish/fast",
+     "at": 2.1,
+     "o": 0.5
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s07",
+   "lines": [
+    "07x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_file",
+     "id": "n12_file",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 4.5,
+     "cues": [
+      0,
+      2.16,
+      3.28
+     ]
+    }
+   ],
+   "tells": "a folder opens: old stories and one old photo",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 71,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "book/open",
+     "at": 0.35,
+     "o": 0.7
+    },
+    {
+     "kind": "paper/card",
+     "at": 2.1,
+     "o": 0.7
+    },
+    {
+     "kind": "paper/card",
+     "at": 3.3,
+     "o": 0.8
+    }
+   ],
+   "join": {
+    "type": "fade",
+    "d": 0.35
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s08",
+   "lines": [
+    "08x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_target",
+     "id": "n12_target",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 6.3,
+     "cues": [
+      0,
+      0.98,
+      1.6,
+      2.9,
+      4.06,
+      5.46
+     ]
+    }
+   ],
+   "tells": "the crosshair leaves the man and goes to the ring of people",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r1",
+     "shot": 3,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "scan",
+     "at": 0.9,
+     "o": 0.5
+    },
+    {
+     "kind": "ui_pop/blip",
+     "at": 1.6,
+     "o": 0.6
+    },
+    {
+     "kind": "swish/fast",
+     "at": 2.9,
+     "o": 0.6
+    },
+    {
+     "kind": "ui_pop/blip",
+     "at": 4.06,
+     "o": 0.4
+    },
+    {
+     "kind": "ui_pop/blip",
+     "at": 4.34,
+     "o": 0.4
+    },
+    {
+     "kind": "ui_pop/blip",
+     "at": 4.619999999999999,
+     "o": 0.4
+    },
+    {
+     "kind": "ui_pop/blip",
+     "at": 4.8999999999999995,
+     "o": 0.4
+    },
+    {
+     "kind": "ui_pop/blip",
+     "at": 5.18,
+     "o": 0.4
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s09",
+   "lines": [
+    "09x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_three",
+     "id": "n12_three",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 5.8,
+     "cues": [
+      0,
+      2.14,
+      3.38,
+      4.76
+     ]
+    }
+   ],
+   "tells": "three pictures: the men, the family, the village",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 22,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "whoosh/low",
+     "at": 0.1,
+     "o": 0.5
+    },
+    {
+     "kind": "boom",
+     "at": 2.1,
+     "o": 0.5
+    },
+    {
+     "kind": "boom",
+     "at": 3.35,
+     "o": 0.5
+    },
+    {
+     "kind": "note/church_bell",
+     "at": 4.7,
+     "o": 0.3
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s10",
+   "lines": [
+    "10x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_luck",
+     "id": "n12_luck",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 2.85,
+     "cues": [
+      0,
+      2.04
+     ]
+    }
+   ],
+   "tells": "the office is empty, the chair still turns, the horseshoe falls",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 71,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "siren/pass",
+     "at": 0,
+     "o": 0.25,
+     "d": 2.7
+    },
+    {
+     "kind": "office_chair/roll",
+     "at": 0.2,
+     "o": 0.5
+    },
+    {
+     "kind": "metal/drop",
+     "at": 2.35,
+     "o": 0.7
+    }
+   ],
+   "join": {
+    "type": "wipe",
+    "d": 0.35
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s11",
+   "lines": [
+    "11x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_mugs",
+     "id": "n12_mugs",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 5.65,
+     "cues": [
+      0,
+      0.13,
+      0.81,
+      1.53,
+      2.53,
+      3.97,
+      5.01
+     ]
+    }
+   ],
+   "tells": "one police photo after the other, a wall of a hundred, all threads lead to one",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 22,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "camera/shutter",
+     "at": 0.13,
+     "o": 0.9
+    },
+    {
+     "kind": "camera/shutter",
+     "at": 0.81,
+     "o": 0.9
+    },
+    {
+     "kind": "camera/shutter",
+     "at": 1.53,
+     "o": 0.9
+    },
+    {
+     "kind": "paper/card",
+     "at": 1.95,
+     "o": 0.35
+    },
+    {
+     "kind": "paper/card",
+     "at": 2.08,
+     "o": 0.35
+    },
+    {
+     "kind": "paper/card",
+     "at": 2.21,
+     "o": 0.35
+    },
+    {
+     "kind": "paper/card",
+     "at": 2.34,
+     "o": 0.35
+    },
+    {
+     "kind": "paper/card",
+     "at": 2.4699999999999998,
+     "o": 0.35
+    },
+    {
+     "kind": "paper/card",
+     "at": 2.6,
+     "o": 0.35
+    },
+    {
+     "kind": "paper/card",
+     "at": 2.73,
+     "o": 0.35
+    },
+    {
+     "kind": "riser",
+     "at": 3.9,
+     "o": 0.35
+    },
+    {
+     "kind": "boom/heavy",
+     "at": 5.05,
+     "o": 0.7
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s12",
+   "lines": [
+    "12x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_hill",
+     "id": "n12_hill",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 5.4,
+     "cues": [
+      0,
+      0.92,
+      2.32,
+      4.34
+     ]
+    }
+   ],
+   "tells": "two officers on a hill, a farm mirrored in the binoculars",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r1",
+     "shot": 3,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "night/crickets",
+     "at": 0,
+     "o": 0.25,
+     "d": 5
+    },
+    {
+     "kind": "stamp/press",
+     "at": 0.9,
+     "o": 0.6
+    },
+    {
+     "kind": "dial/click",
+     "at": 2.5,
+     "o": 0.4
+    },
+    {
+     "kind": "dial/click",
+     "at": 4.15,
+     "o": 0.5
+    }
+   ],
+   "join": {
+    "type": "wipe",
+    "d": 0.35
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s13",
+   "lines": [
+    "13x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_farm",
+     "id": "n12_farm",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 5.3,
+     "cues": [
+      0,
+      1.26,
+      1.86,
+      3.38,
+      4.16
+     ]
+    }
+   ],
+   "tells": "through the glass: a man bends down at a stone wall",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r4",
+     "shot": 27,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "sheep/bleat",
+     "at": 0.5,
+     "o": 0.4
+    },
+    {
+     "kind": "dial/click",
+     "at": 3.1,
+     "o": 0.5
+    },
+    {
+     "kind": "whoosh/airy",
+     "at": 3.15,
+     "o": 0.4
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s14",
+   "lines": [
+    "14x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_paper",
+     "id": "n12_paper",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 8.3,
+     "cues": [
+      0,
+      1.6,
+      3.36,
+      3.98,
+      5.34,
+      6.34,
+      7.3
+     ]
+    }
+   ],
+   "tells": "a letter folds tiny, goes between two stones; at night another hand takes it",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 42,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "page/turn",
+     "at": 0.55,
+     "o": 0.7
+    },
+    {
+     "kind": "page/turn",
+     "at": 1.0,
+     "o": 0.7
+    },
+    {
+     "kind": "paper/card",
+     "at": 1.45,
+     "o": 0.7
+    },
+    {
+     "kind": "wind/open",
+     "at": 4.2,
+     "o": 0.3,
+     "d": 2
+    },
+    {
+     "kind": "step/stone",
+     "at": 4.5,
+     "o": 0.6
+    },
+    {
+     "kind": "owl/hoot",
+     "at": 5.3,
+     "o": 0.4
+    },
+    {
+     "kind": "step/stone",
+     "at": 6.5,
+     "o": 0.5
+    },
+    {
+     "kind": "paper/card",
+     "at": 7.3,
+     "o": 0.6
+    }
+   ],
+   "join": {
+    "type": "fade",
+    "d": 0.35
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s15",
+   "lines": [
+    "15x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_call",
+     "id": "n12_call",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 7.5,
+     "cues": [
+      0,
+      1.94,
+      4.96,
+      5.82,
+      6.56
+     ]
+    }
+   ],
+   "tells": "two men on the telephone; a sheep, hay and a cheese run along the wire",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 71,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "phone/ring",
+     "at": 0.05,
+     "o": 0.6
+    },
+    {
+     "kind": "phone/ring",
+     "at": 1.15,
+     "o": 0.6
+    },
+    {
+     "kind": "switch/push",
+     "at": 2.2,
+     "o": 0.6
+    },
+    {
+     "kind": "sheep/bleat",
+     "at": 5,
+     "o": 0.5
+    },
+    {
+     "kind": "cloth/rustle",
+     "at": 5.85,
+     "o": 0.5
+    },
+    {
+     "kind": "pop",
+     "at": 6.6,
+     "o": 0.5
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s16",
+   "lines": [
+    "16x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_cheese",
+     "id": "n12_cheese",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 2.5,
+     "cues": [
+      0,
+      0.18,
+      1.18
+     ]
+    }
+   ],
+   "tells": "a wedge comes out of the cheese and becomes an urgent letter",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 22,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "knife/slice",
+     "at": 0.35,
+     "o": 0.6
+    },
+    {
+     "kind": "whoosh/low",
+     "at": 1,
+     "o": 0.5
+    },
+    {
+     "kind": "warning/knock",
+     "at": 1.2,
+     "o": 0.7
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s17",
+   "lines": [
+    "17x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_hay",
+     "id": "n12_hay",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 2.15,
+     "cues": [
+      0,
+      0.26,
+      1.16
+     ]
+    }
+   ],
+   "tells": "the bale opens, parcels and money lie in it",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 22,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "bag/drop",
+     "at": 0.12,
+     "o": 0.6
+    },
+    {
+     "kind": "cloth/tear",
+     "at": 0.75,
+     "o": 0.7
+    },
+    {
+     "kind": "boom/heavy",
+     "at": 1.15,
+     "o": 0.7
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s18",
+   "lines": [
+    "18x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_words",
+     "id": "n12_words",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 2.4,
+     "cues": [
+      0,
+      0.55,
+      1.33
+     ]
+    }
+   ],
+   "tells": "three cards turn round, every picture has a second meaning",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r2",
+     "shot": 10,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "flip",
+     "at": 0.45,
+     "o": 0.7
+    },
+    {
+     "kind": "flip",
+     "at": 0.75,
+     "o": 0.7
+    },
+    {
+     "kind": "flip",
+     "at": 1.05,
+     "o": 0.7
+    },
+    {
+     "kind": "boom",
+     "at": 1.4,
+     "o": 0.4
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s19",
+   "lines": [
+    "19x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_tape",
+     "id": "n12_tape",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 3.5,
+     "cues": [
+      0,
+      0.51,
+      2.13
+     ]
+    }
+   ],
+   "tells": "a listener with headphones yawns beside the turning tape",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 71,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "switch/push",
+     "at": 0.05,
+     "o": 0.5
+    },
+    {
+     "kind": "tape/roll",
+     "at": 0.1,
+     "o": 0.25,
+     "d": 3
+    },
+    {
+     "kind": "yawn/person",
+     "at": 2.1,
+     "o": 0.5
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s20",
+   "lines": [
+    "20x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_bored",
+     "id": "n12_bored",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 4.25,
+     "cues": [
+      0,
+      0.21,
+      1.85,
+      2.75,
+      3.47
+     ]
+    }
+   ],
+   "tells": "two farmers with telephones, bored to death",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 22,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "rooster/crow",
+     "at": 0,
+     "o": 0.2
+    },
+    {
+     "kind": "sheep/bleat",
+     "at": 2.75,
+     "o": 0.4
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s21",
+   "lines": [
+    "21x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_screens",
+     "id": "n12_screens",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 2.7,
+     "cues": [
+      0,
+      1.0,
+      2.06
+     ]
+    }
+   ],
+   "tells": "an officer before a wall of screens winds the picture back",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 71,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "keyboard/mechanical",
+     "at": 0,
+     "o": 0.35,
+     "d": 2
+    },
+    {
+     "kind": "tape/roll",
+     "at": 0.9,
+     "o": 0.4,
+     "d": 1.5
+    },
+    {
+     "kind": "ui_pop/blip",
+     "at": 2.05,
+     "o": 0.5
+    }
+   ],
+   "join": {
+    "type": "wipe",
+    "d": 0.35
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s22",
+   "lines": [
+    "22x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_nest",
+     "id": "n12_nest",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 2.5,
+     "cues": [
+      0,
+      0.2,
+      1.04,
+      1.7
+     ]
+    }
+   ],
+   "tells": "a camera looks out of a nesting box",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r1",
+     "shot": 3,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "chirp/robin",
+     "at": 0.4,
+     "o": 0.5
+    },
+    {
+     "kind": "whoosh/airy",
+     "at": 0.85,
+     "o": 0.5
+    },
+    {
+     "kind": "camera/shutter",
+     "at": 1.55,
+     "o": 0.5
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s23",
+   "lines": [
+    "23x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_there",
+     "id": "n12_there",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 6.6,
+     "cues": [
+      0,
+      0.86,
+      2.3,
+      2.84,
+      3.82,
+      4.26,
+      4.74,
+      5.88
+     ]
+    }
+   ],
+   "tells": "on the recording a man in ordinary clothes loads hay into a sports car",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r4",
+     "shot": 27,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "step/pebbles",
+     "at": 0.2,
+     "o": 0.45
+    },
+    {
+     "kind": "step/pebbles",
+     "at": 0.7,
+     "o": 0.45
+    },
+    {
+     "kind": "step/pebbles",
+     "at": 1.2,
+     "o": 0.45
+    },
+    {
+     "kind": "whoosh/low",
+     "at": 2.15,
+     "o": 0.3
+    },
+    {
+     "kind": "step/pebbles",
+     "at": 3.7,
+     "o": 0.45
+    },
+    {
+     "kind": "step/pebbles",
+     "at": 4.08,
+     "o": 0.45
+    },
+    {
+     "kind": "bag/drop",
+     "at": 5.2,
+     "o": 0.7
+    },
+    {
+     "kind": "car_door/slam",
+     "at": 6.2,
+     "o": 0.5
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s24",
+   "lines": [
+    "24x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_drives",
+     "id": "n12_drives",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 2.5,
+     "cues": [
+      0,
+      0.2,
+      1.8
+     ]
+    }
+   ],
+   "tells": "the sports car races past with hay on its back, the sheep look after it",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r1",
+     "shot": 3,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "car_engine/start",
+     "at": 0,
+     "o": 0.4
+    },
+    {
+     "kind": "pass/car",
+     "at": 0.25,
+     "o": 0.7
+    },
+    {
+     "kind": "sheep/bleat",
+     "at": 1.75,
+     "o": 0.6
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s25",
+   "lines": [
+    "25x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_eleven",
+     "id": "n12_eleven",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 6.0,
+     "cues": [
+      0,
+      0.48,
+      1.7,
+      3.48,
+      4.18,
+      5.34
+     ]
+    }
+   ],
+   "tells": "eleven men in a row, the threads to the one man snap",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 22,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "gate/metal",
+     "at": 0.3,
+     "o": 0.6
+    },
+    {
+     "kind": "boom",
+     "at": 1.6,
+     "o": 0.6
+    },
+    {
+     "kind": "riser",
+     "at": 3.3,
+     "o": 0.35
+    },
+    {
+     "kind": "scissors/snip",
+     "at": 5.3,
+     "o": 0.8
+    },
+    {
+     "kind": "boom/heavy",
+     "at": 5.45,
+     "o": 0.6
+    }
+   ],
+   "join": {
+    "type": "wipe",
+    "d": 0.35
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s26",
+   "lines": [
+    "26x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_fish",
+     "id": "n12_fish",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 6.3,
+     "cues": [
+      0,
+      1.32,
+      2.44,
+      3.8,
+      5.04,
+      5.8
+     ]
+    }
+   ],
+   "tells": "the smallest fish swims on, the whale behind it opens its eye",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r1",
+     "shot": 3,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "water/plop",
+     "at": 0.1,
+     "o": 0.5
+    },
+    {
+     "kind": "straw/bubbles",
+     "at": 0.3,
+     "o": 0.35,
+     "d": 3
+    },
+    {
+     "kind": "swell/air",
+     "at": 4.5,
+     "o": 0.5
+    },
+    {
+     "kind": "boom/heavy",
+     "at": 5.75,
+     "o": 1
+    }
+   ],
+   "join": {
+    "type": "fade",
+    "d": 0.35
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s27",
+   "lines": [
+    "27x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_clue",
+     "id": "n12_clue",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 4.6,
+     "cues": [
+      0,
+      0.96,
+      2.56,
+      3.46
+     ]
+    }
+   ],
+   "tells": "one in the circle lights up, the line from him becomes a heartbeat",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r1",
+     "shot": 3,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "shine/air",
+     "at": 1,
+     "o": 0.5
+    },
+    {
+     "kind": "whoosh/low",
+     "at": 2.45,
+     "o": 0.5
+    },
+    {
+     "kind": "heart/beat",
+     "at": 3,
+     "o": 0.8,
+     "d": 1.6
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s28",
+   "lines": [
+    "28x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_sick",
+     "id": "n12_sick",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 5.2,
+     "cues": [
+      0,
+      0.22,
+      2.46,
+      3.94
+     ]
+    }
+   ],
+   "tells": "his tired face, a red spot in the picture of his chest, the drip",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 42,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "cough/person",
+     "at": 1.1,
+     "o": 0.5
+    },
+    {
+     "kind": "switch/wall",
+     "at": 2.15,
+     "o": 0.6
+    },
+    {
+     "kind": "boom",
+     "at": 2.55,
+     "o": 0.5
+    },
+    {
+     "kind": "water/plop",
+     "at": 4.1,
+     "o": 0.4
+    },
+    {
+     "kind": "water/plop",
+     "at": 4.7,
+     "o": 0.4
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s29",
+   "lines": [
+    "29x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_steps",
+     "id": "n12_steps",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 2.8,
+     "cues": [
+      0,
+      1.46
+     ]
+    }
+   ],
+   "tells": "glowing prints run on ahead of the torches",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r1",
+     "shot": 3,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "step/stone",
+     "at": 0.1,
+     "o": 0.55
+    },
+    {
+     "kind": "step/stone",
+     "at": 0.42,
+     "o": 0.55
+    },
+    {
+     "kind": "step/stone",
+     "at": 0.75,
+     "o": 0.55
+    },
+    {
+     "kind": "step/stone",
+     "at": 1.07,
+     "o": 0.55
+    },
+    {
+     "kind": "step/stone",
+     "at": 1.39,
+     "o": 0.55
+    },
+    {
+     "kind": "step/stone",
+     "at": 1.71,
+     "o": 0.55
+    },
+    {
+     "kind": "step/stone",
+     "at": 2.04,
+     "o": 0.55
+    },
+    {
+     "kind": "step/stone",
+     "at": 2.36,
+     "o": 0.55
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s30",
+   "lines": [
+    "30x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_cut",
+     "id": "n12_cut",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 3.95,
+     "cues": [
+      0,
+      0.26,
+      2.16,
+      3.48
+     ]
+    }
+   ],
+   "tells": "giant scissors cut every thread, the faces go dark",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 22,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "whoosh/low",
+     "at": 0.55,
+     "o": 0.5
+    },
+    {
+     "kind": "scissors/cut",
+     "at": 1.44,
+     "o": 1
+    },
+    {
+     "kind": "scissors/cut",
+     "at": 2.1,
+     "o": 1
+    },
+    {
+     "kind": "scissors/cut",
+     "at": 3.13,
+     "o": 1
+    }
+   ],
+   "join": {
+    "type": "wipe",
+    "d": 0.35
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s31",
+   "lines": [
+    "31x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_eight",
+     "id": "n12_eight",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 3.65,
+     "cues": [
+      0,
+      0.69,
+      2.87
+     ]
+    }
+   ],
+   "tells": "eight years pass over one shut house",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 42,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "clock/mechanical",
+     "at": 0,
+     "o": 0.45,
+     "d": 3
+    },
+    {
+     "kind": "wind/open",
+     "at": 0,
+     "o": 0.3,
+     "d": 3.5
+    },
+    {
+     "kind": "lock/latch",
+     "at": 2.9,
+     "o": 0.6
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s32",
+   "lines": [
+    "32x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_body",
+     "id": "n12_body",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 4.2,
+     "cues": [
+      0,
+      0.28,
+      3.08
+     ]
+    }
+   ],
+   "tells": "2023: he sinks into his chair, his eyes close",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 71,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "stamp/press",
+     "at": 0.2,
+     "o": 0.6
+    },
+    {
+     "kind": "sigh/person",
+     "at": 1.7,
+     "o": 0.5
+    },
+    {
+     "kind": "heart/beat",
+     "at": 2.5,
+     "o": 0.6,
+     "d": 1.6
+    }
+   ],
+   "join": {
+    "type": "fade",
+    "d": 0.35
+   }
+  },
+  {
+   "world": "storm-violet",
+   "id": "s33",
+   "lines": [
+    "33x"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "n12_door",
+     "id": "n12_door",
+     "x": 640,
+     "y": 360,
+     "w": 1280,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 5.6,
+     "cues": [
+      0,
+      0.24,
+      1.48,
+      2.95,
+      4.02
+     ]
+    }
+   ],
+   "tells": "eight marks on the wall, cobwebs tear, the door opens into the light",
+   "why": "fourth part, order of the source",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 22,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "pencil/write",
+     "at": 0.85,
+     "o": 0.4
+    },
+    {
+     "kind": "cloth/rustle",
+     "at": 2.3,
+     "o": 0.4
+    },
+    {
+     "kind": "door/creak",
+     "at": 3.05,
+     "o": 0.8
+    },
+    {
+     "kind": "shine/air",
+     "at": 3.7,
+     "o": 0.7
+    }
+   ],
+   "join": {
+    "type": "cut"
+   }
+  }
+ ]
+}

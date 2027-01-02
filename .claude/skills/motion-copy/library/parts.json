@@ -2913,7 +2913,7 @@
 "words": "web of nodes that hang together, network",
 "mark": "new",
 "fault": "",
-"props": "t,id,only",
+"props": "x,y,f=1,g=1,s=1,tear=0,t=0",
 "from": [
 [
 "r6",
@@ -49992,6 +49992,7 @@
 "Field",
 "Full",
 "Mass",
+"Car",
 "Clinic",
 "Officer",
 "OfficerHead"
@@ -50008,6 +50009,7 @@
 "Field",
 "Full",
 "Mass",
+"Car",
 "Shadow",
 "Boss",
 "Officer",
@@ -52898,6 +52900,835 @@
 "r6",
 11
 ]
+]
+},
+"n12_neighbor": {
+"file": "near5.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Glow",
+"Rim",
+"FaceFront",
+"Drift"
+]
+},
+"n12_copglass": {
+"file": "near5.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Rim",
+"FaceFront",
+"Mirror",
+"Cap@near5",
+"Drift"
+]
+},
+"n12_knows": {
+"file": "near5.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Glow",
+"Rim",
+"FaceFront",
+"Drift"
+]
+},
+"n12_ranks": {
+"file": "near5.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Glow",
+"Rim",
+"FaceFront",
+"Drift"
+]
+},
+"n12_sea": {
+"file": "near5.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Sun",
+"Bank",
+"Cam",
+"Glow",
+"FaceFront",
+"Drift"
+]
+},
+"n12_file": {
+"file": "near5.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"T1",
+"Full",
+"Glow",
+"Cam",
+"FaceFront",
+"Drift"
+]
+},
+"split": {
+"file": "near5.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Glow",
+"Top@near5",
+"Full",
+"Drift"
+]
+},
+"target": {
+"file": "near5.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Head",
+"Drift"
+]
+},
+"three": {
+"file": "near5.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Rim",
+"FaceFront",
+"Drift"
+]
+},
+"n12_luck": {
+"file": "near6.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Glow",
+"Drift"
+]
+},
+"n12_mugs": {
+"file": "near6.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Glow",
+"Cam",
+"FaceFront",
+"Head",
+"Plate"
+]
+},
+"n12_hill": {
+"file": "near6.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Sun",
+"Bank",
+"Cam",
+"Farm",
+"Sheep@near6",
+"Rim",
+"Plate",
+"Drift",
+"FaceFront",
+"Cap"
+]
+},
+"n12_farm": {
+"file": "near6.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Sun",
+"Bank",
+"Farm",
+"Sheep@near6",
+"Plate"
+]
+},
+"n12_paper": {
+"file": "near6.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Sun",
+"Stars",
+"Cam",
+"Glow",
+"Drift"
+]
+},
+"n12_call": {
+"file": "near6.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Handset",
+"Drift",
+"Sheep@near6",
+"Hay",
+"Cheese",
+"PhoneMan",
+"Glow"
+]
+},
+"n12_cheese": {
+"file": "near6.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Glow",
+"Cam",
+"Cheese",
+"Drift"
+]
+},
+"n12_hay": {
+"file": "near6.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Glow",
+"Bundle",
+"Hay",
+"Drift"
+]
+},
+"words": {
+"file": "near6.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Sheep@near6",
+"Hay",
+"Cheese",
+"Drift"
+]
+},
+"n12_tape": {
+"file": "near7.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Rim",
+"FaceFront",
+"Phones",
+"Drift"
+]
+},
+"n12_bored": {
+"file": "near7.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Sun",
+"Bank",
+"Hay",
+"Sheep",
+"Cam",
+"PhoneMan",
+"Drift"
+]
+},
+"n12_screens": {
+"file": "near7.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Glow",
+"Cam",
+"Farm",
+"Sheep",
+"Rim",
+"Drift"
+]
+},
+"n12_nest": {
+"file": "near7.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Farm",
+"Glow",
+"Bird@near7",
+"Drift"
+]
+},
+"n12_drives": {
+"file": "near7.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Sun",
+"Bank",
+"Cam",
+"Car@near7",
+"Sheep",
+"Drift"
+]
+},
+"n12_eleven": {
+"file": "near7.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Glow",
+"Plate",
+"Drift"
+]
+},
+"n12_fish": {
+"file": "near7.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Whale@near7",
+"Fish@near7",
+"Glow",
+"Drift"
+]
+},
+"there": {
+"file": "near7.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Bank",
+"Farm",
+"Cam",
+"Rim",
+"FaceFront",
+"Hay",
+"Sun",
+"Sheep",
+"Car@near7"
+]
+},
+"n12_clue": {
+"file": "near8.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Top",
+"Glow",
+"Drift"
+]
+},
+"n12_sick": {
+"file": "near8.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cone",
+"Cam",
+"Rim",
+"FaceFront",
+"Drift",
+"Glow"
+]
+},
+"n12_steps": {
+"file": "near8.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Cam",
+"Glow",
+"Sole@near8",
+"Top",
+"Drift"
+]
+},
+"n12_cut": {
+"file": "near8.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"FaceFront",
+"Glow",
+"Medal",
+"Scissors@near8",
+"Drift"
+]
+},
+"n12_eight": {
+"file": "near8.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Bank",
+"Glow",
+"Plate"
+]
+},
+"n12_body": {
+"file": "near8.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Glow",
+"Plate",
+"Drift",
+"Rim",
+"FaceFront"
+]
+},
+"n12_door": {
+"file": "near8.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Cam",
+"Glow",
+"Web",
+"Drift",
+"Night",
+"Rim"
+]
+},
+"Top": {
+"file": "andrea27.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,w=70,d=44,h=26,c=HC[0],r=K.coral,hop=0,i=0"
+},
+"Car": {
+"file": "andrea37.tsx",
+"what": "small rounded white car, side view, nose to the right; 0,0 = ground under its middle, 440 wide, 230 high",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1"
+},
+"Sole": {
+"file": "learn11.tsx",
+"what": "foot seen from the sole at the end of a bed; sock = colour of a sock with a hole for the big toe",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,f=1,w=0,sock"
+},
+"Whale": {
+"file": "learn13.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,k,t,f=1"
+},
+"Top@near5": {
+"file": "near5.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,a=0,s=1,c='#3c50e0',hat=0,hair='#2c103c',skin='#e89c78',t=0,i=0"
+},
+"Cap@near5": {
+"file": "near5.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "q=0,n=0,c=['#3c5ce8','#2440b8','#142478','#0a1048']"
+},
+"Mirror": {
+"file": "near5.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,q=0,c=['#ff9c5c','#8c2c9c','#1c0c5c'],children"
+},
+"BK": {
+"file": "near5.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": ""
+},
+"HP": {
+"file": "near5.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": ""
+},
+"Sheep@near6": {
+"file": "near6.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x=0,y=0,s=1,f=1,t=0,walk=1,chew=0,c=['#fff8ec','#e0d0f0','#a890d0']"
+},
+"Hay": {
+"file": "near6.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x=0,y=0,s=1,a=0,o=0"
+},
+"Cheese": {
+"file": "near6.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x=0,y=0,s=1,open=0,a=0"
+},
+"Handset": {
+"file": "near6.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "c=['#ff5c6c','#c81c48','#700c38']"
+},
+"Farm": {
+"file": "near6.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t=0,n=0"
+},
+"PhoneMan": {
+"file": "near6.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,X,Y=372,s=.72,e=-1,P,on=0,rim='#ffe08c',lid=.32,face={"
+},
+"Phones": {
+"file": "near7.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "c=['#ffc45c','#e8842c','#94381c'],talk=0"
+},
+"Bird@near7": {
+"file": "near7.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,f=1,t=0,c=['#ff9c5c','#e0503c','#8c1c3c'],look=0"
+},
+"Car@near7": {
+"file": "near7.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x=0,y=0,s=1,f=1,roll=0,sink:sk=0,c=['#ff7c6c','#f0243c','#a40c38','#540830'],lid=0,hay=0,t=0,on=0"
+},
+"Fish@near7": {
+"file": "near7.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,f=1,t=0,hat=0,c=['#ffe07c','#ffac2c','#d8642c']"
+},
+"Whale@near7": {
+"file": "near7.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t=0,open=0,c=['#4c58d0','#2830a0','#161c70','#0a0c44']"
+},
+"Medal": {
+"file": "near8.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,s=1,c='#ff9c3c'"
+},
+"Sole@near8": {
+"file": "near8.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,a=0,s=1,f=1,c='#ffe07c',o=1"
+},
+"Scissors@near8": {
+"file": "near8.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,a=0,open=1"
+},
+"n12_split": {
+"file": "near5.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Glow",
+"Top@near5",
+"Full",
+"Drift"
+]
+},
+"n12_target": {
+"file": "near5.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Head",
+"Drift"
+]
+},
+"n12_three": {
+"file": "near5.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Rim",
+"FaceFront",
+"Drift"
+]
+},
+"n12_words": {
+"file": "near6.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Sheep@near6",
+"Hay",
+"Cheese",
+"Drift"
+]
+},
+"n12_there": {
+"file": "near7.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Bank",
+"Farm",
+"Cam",
+"Rim",
+"FaceFront",
+"Hay",
+"Sun",
+"Sheep",
+"Car@near7"
 ]
 }
 }

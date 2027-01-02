@@ -608,3 +608,40 @@ A name is something you can wear: every scene shows that one idea with another t
 | li_safe li_comes | light1 | upright: somebody from behind before a window, light off and the giant goes; light on and its eye fills the glass |
 | Pieces: `Press` (right hand from its back that presses a button; use it instead of the old `Finger`, whose thumb showed the palm) `Giant` (head, two eyes, `turn`, `look`, `open`) `BigEye` (`see` = lit window mirrored) `Arms` with `chain` or `through` (arm that lives) `Blk` (house, `lit` per window) `Town` and `Street` (`dh` turns the hue) `Room` `Switch` `Nape` (head from behind) `hue` | light1 | for any night town, giant or room |
 | n10_town | near4 | the two glowing eyes of `n10_eyes` with money towers mirrored in them |
+| n12_split | near5 | people all round one man, seen from above; the square breaks in two |
+| n12_neighbor | near5 | a neighbour waters flowers while he walks by with a greeting |
+| n12_copglass | near5 | a police officer smiles, the wanted man walks by in both lenses |
+| n12_knows | near5 | a man puts a finger on his lips, behind him a door closes |
+| n12_ranks | near5 | people close ranks round him |
+| n12_sea | near5 | a sea of the same hats and a magnifying glass |
+| n12_file | near5 | a folder opens: old stories and one old photo |
+| n12_target | near5 | the crosshair leaves the man and goes to the ring of people |
+| n12_three | near5 | three pictures: the men, the family, the village |
+| n12_luck | near6 | the office is empty, the chair still turns, the horseshoe falls |
+| n12_mugs | near6 | one police photo after the other, a wall of a hundred, all threads lead to one |
+| n12_hill | near6 | two officers on a hill, a farm mirrored in the binoculars |
+| n12_farm | near6 | through the glass: a man bends down at a stone wall |
+| n12_paper | near6 | a letter folds tiny, goes between two stones; at night another hand takes it |
+| n12_call | near6 | two men on the telephone; a sheep, hay and a cheese run along the wire |
+| n12_cheese | near6 | a wedge comes out of the cheese and becomes an urgent letter |
+| n12_hay | near6 | the bale opens, parcels and money lie in it |
+| n12_words | near6 | three cards turn round, every picture has a second meaning |
+| n12_tape | near7 | a listener with headphones yawns beside the turning tape |
+| n12_bored | near7 | two farmers with telephones, bored to death |
+| n12_screens | near7 | an officer before a wall of screens winds the picture back |
+| n12_nest | near7 | a camera looks out of a nesting box |
+| n12_there | near7 | on the recording a man in ordinary clothes loads hay into a sports car |
+| n12_drives | near7 | the sports car races past with hay on its back, the sheep look after it |
+| n12_eleven | near7 | eleven men in a row, the threads to the one man snap |
+| n12_fish | near7 | the smallest fish swims on, the whale behind it opens its eye |
+| n12_clue | near8 | one in the circle lights up, the line from him becomes a heartbeat |
+| n12_sick | near8 | his tired face, a red spot in the picture of his chest, the drip |
+| n12_steps | near8 | glowing prints run on ahead of the torches |
+| n12_cut | near8 | giant scissors cut every thread, the faces go dark |
+| n12_eight | near8 | eight years pass over one shut house |
+| n12_body | near8 | 2023: he sinks into his chair, his eyes close |
+| n12_door | near8 | eight marks on the wall, cobwebs tear, the door opens into the light |
+| Top Cap Mirror BK | near5 | person from straight above; police cap and mirrored glasses for a front face; a person from behind |
+| Sheep Hay Cheese Handset PhoneMan Farm | near6 | sheep, bale, cheese with a wedge, receiver, a man on the telephone, a farm by day or night |
+| Phones Car Bird Whale Fish | near7 | headphones on a front face, sports car, bird, whale whose eye opens, small fish |
+| Medal Scissors Sole Web | near8 | hat in a lit circle, giant scissors, print of a shoe, cobweb that tears |
