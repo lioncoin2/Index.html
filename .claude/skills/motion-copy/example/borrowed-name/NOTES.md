@@ -52,4 +52,4 @@ Plan with words, facts, light and cue words: `film.json`. Scenes: `engine/src/th
 - A line that is cut needs three things to be read: a flash at the cut, the lower half falling, the upper half pulled up. Lines that only go limp are not seen.
 - A heartbeat without its owner is a puzzle: put the face behind it.
 - A head over a table edge needs neck and shoulders above the edge; smaller head, same place. The body-keeper let it pass, the eye on the contact sheet did not: look at the contact sheet yourself before the full render.
-- Threads over a dark ring: `ffmpeg` with four big pictures crashed once without a picture; the old file was then read as the new one. Look at the time of a file before trusting it.
+- `ffmpeg` with four big pictures crashed once without a picture; the old file was then read as the new one. Look at the time of a file before trusting it.
