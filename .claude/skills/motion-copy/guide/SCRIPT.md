@@ -141,3 +141,14 @@ What lifts a film far above the usual value of its own kind:
 Explaining how a thing works brings views, not talk.
 
 Gate for every topic, before the script: 1. Is the viewer inside it ("you")? 2. Is there one thing everybody knows, in an impossible state? 3. Which ONE question stays open at the last line, and can it be answered in five words by anybody? 4. What is hidden in the picture? Under three yes: another topic. The open question is asked by the story, never "tell me in the comments".
+
+### For a NEW channel: what rises from zero (measured 2 January 2027)
+The table above shows giants. Before choosing a topic also ask the official YouTube interface for drawn shorts of the last three months, then look at the channel behind each: subscribers, age, other films. Some 75 films, mostly of channels under 50 000 subscribers:
+| form | views |
+|---|---|
+| "What if you were the ONLY ONE who ...", told almost without words | 32 million and 5 million, both on channels with under 70 films; later copies of the first idea 10 000 to 950 000 |
+| one familiar thing grows at each step, a number on the picture counts it | 8 million on a channel a week old |
+| "What if you fell to the bottom of the sea" and its like | 1 000 to 30 000, one 280 000; "the ocean disappeared overnight": 1 200 |
+
+Limits: films were found by sorting after views, so failures are hardly seen; other films of the same two channels got 30 000 to 760 000; paid views cannot be seen from outside.
+Take from it: one figure against all others, understood with the sound off; the picture turns in the first second; 45 to 60 s; light against dark. Take the form, never the story: own idea, own people.
