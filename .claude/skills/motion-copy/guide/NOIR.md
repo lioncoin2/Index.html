@@ -79,3 +79,15 @@ The first cut had good colours and light (likeness by eye 7.5 of 10) but weak mo
 - People in the back of a crowd are seen from behind or half lost in the evening colour. A light face without eyes looks like a mistake.
 - A bar, a pole or a head that passes in front never stops over an eye.
 Models: `near1.tsx` (`W` plays the old scene and cuts into the near shot), `near2.tsx` (`zoom`, `bridge`, `drift`: a scene that would stand still comes slowly nearer), `near3.tsx`, `near4.tsx` (one near shot for each of 28 scenes).
+
+## The first short of our own (`light1.tsx`, upright, 14 scenes, 46 s, `example/only-light`)
+- **One town in four hues** (`dh`): violet, green street, blue night, red for the worst moment. The first cut had 100 of 100 pictures in blue and violet and the giant disappeared in it; purple on green stands out at once. The hue changes with the story, not by chance.
+- Dark windows in a near tone of the wall, only lit ones bright: then one lit window is found at once (before: every window was a black hole and the picture flickered).
+- **A thing that is not done must be shown as not done**: a finger that touches the switch and goes reads as "pressed". It stops before it, wags, goes; the other windows go dark behind it. (Found by the stranger.)
+- A window, a pole or a tower exactly above a head from behind reads as an aerial growing out of it.
+- An arm with a tight curl: the inner edge may not pass the centre of its bend (`Arms` holds it back), else it gets teeth. Two eyes of a giant need a street wide enough for both.
+- The whisper of danger before it is seen: an arm in the corner, a shadow on the table, an eye behind the blind, one per scene.
+- The music goes out with the light and comes back with it.
+- **Pressing hand:** seen from its back (nail of the long finger to us, thumb on its own side, knuckles on the other): `Press`. With the thumb across the folded fingers the palm is seen, and nobody knows left from right (refused by `body-keeper`).
+- **Waving hand:** right arm, palm to us: thumb toward the head. The sleeve begins at the shoulder, goes to an elbow (may hide under the sill), the cuff is drawn AFTER the hand.
+- Two renders side by side that need the same new sound disturb each other: build the sound once (`film.py sound`) before starting the parts.

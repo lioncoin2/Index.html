@@ -1384,7 +1384,8 @@
 ],
 "uses": [
 "S9",
-"LG"
+"LG",
+"Case"
 ]
 },
 "lampword": {
@@ -1950,7 +1951,7 @@
 "words": "low wall seen from above, brick edge",
 "mark": "new",
 "fault": "",
-"props": "x,y,w,h=52,b=44",
+"props": "x,w,c,d,door",
 "from": [
 [
 "r6",
@@ -2218,7 +2219,7 @@
 "words": "soft shadow or light oval",
 "mark": "new",
 "fault": "",
-"props": "x,y,rx,ry,c,id,o=1",
+"props": "x,y,a,b=a*.14,c='#12084c',o=.35",
 "from": [
 [
 "r6",
@@ -4868,7 +4869,7 @@
 "words": "smoke steam gas",
 "mark": "good",
 "fault": "",
-"props": "id,t,x,y,dir=1,c='#fce8a0',n=9",
+"props": "x,y,u",
 "from": [
 [
 "r5",
@@ -10360,7 +10361,7 @@
 "Full",
 "Fill",
 "LG",
-"Puffs",
+"Puffs@works",
 "CutTank"
 ]
 },
@@ -11127,11 +11128,11 @@
 },
 "Back": {
 "file": "found.tsx",
-"what": "",
+"what": "a doorway seen from the front, 200 x 390: left post and open leaf behind the coin, right post in front of it",
 "words": "round colour ground of several stops",
 "mark": "new",
 "fault": "",
-"props": "id,c,x=640,y=360,r=820",
+"props": "x,c",
 "from": [
 [
 "r2",
@@ -11757,7 +11758,9 @@
 "Down",
 "Halo",
 "FirTree",
-"GlowPool"
+"Spill",
+"GlowPool",
+"Corner"
 ]
 },
 "cargosea": {
@@ -11800,6 +11803,7 @@
 "Push",
 "Back",
 "Skin",
+"Air",
 "DartFish",
 "Lit",
 "Cut@wheels",
@@ -11861,7 +11865,9 @@
 "HeadS",
 "Bones@wheels",
 "Cuff",
-"Fist@wheels"
+"Fist@wheels",
+"Spill",
+"Air"
 ]
 },
 "motoride": {
@@ -11883,9 +11889,11 @@
 "Halo",
 "Marks",
 "GlowPool",
+"Spill",
 "Cut@wheels",
 "Bones@wheels",
-"Cuff"
+"Cuff",
+"Corner"
 ]
 },
 "oildusk": {
@@ -11906,6 +11914,7 @@
 "Push",
 "Down",
 "Halo",
+"Spill",
 "Cut@wheels",
 "Marks",
 "Open5",
@@ -11931,7 +11940,8 @@
 "Down",
 "Marks",
 "Cut@wheels",
-"Halo"
+"Halo",
+"Corner"
 ]
 },
 "cranesite": {
@@ -11979,7 +11989,9 @@
 "Full",
 "Push",
 "Down",
+"Spill",
 "Marks",
+"Corner",
 "Halo",
 "Cut@wheels",
 "Outside"
@@ -12002,6 +12014,7 @@
 "Full",
 "Push",
 "Down",
+"Spill",
 "Cut@wheels",
 "GlowPool",
 "Tone",
@@ -12055,12 +12068,14 @@
 "Down",
 "Halo",
 "Marks",
+"Spill",
 "Limb",
 "Boot",
 "Mitt",
 "Tone",
 "HeadS",
-"Cuff"
+"Cuff",
+"Corner"
 ]
 },
 "oldtemple": {
@@ -12082,7 +12097,9 @@
 "Down",
 "Halo",
 "SleeveArm",
-"Cut@wheels"
+"Cut@wheels",
+"Air",
+"Corner"
 ]
 },
 "awnstreet": {
@@ -12103,6 +12120,7 @@
 "Push",
 "Down",
 "Panes@wheels",
+"Spill",
 "MarketWalker",
 "Cut@wheels",
 "Limb"
@@ -12125,6 +12143,7 @@
 "Full",
 "Push",
 "Down",
+"Spill",
 "Halo",
 "Cut@wheels",
 "SteamSoft",
@@ -12175,13 +12194,14 @@
 "Push",
 "Down",
 "Halo",
+"Spill",
 "Walker",
 "Mitt",
 "HeadS",
+"Corner",
 "Tone",
 "Marks",
-"Eye3",
-"Cut@wheels"
+"Eye3"
 ]
 },
 "robotwalk": {
@@ -12203,6 +12223,7 @@
 "Down",
 "LG",
 "Halo",
+"Spill",
 "Lit",
 "Cut@wheels",
 "Marks"
@@ -12226,7 +12247,8 @@
 "Full",
 "Push",
 "Down",
-"Halo"
+"Halo",
+"Corner"
 ]
 },
 "whaleswim": {
@@ -12248,7 +12270,9 @@
 "Halo",
 "LG",
 "WhalePass",
-"DiveBoat"
+"Volume",
+"DiveBoat",
+"Corner"
 ]
 },
 "sharkside": {
@@ -12268,9 +12292,12 @@
 "Full",
 "Fill",
 "Halo",
+"Volume",
 "SharkFront",
 "Marks",
-"LG"
+"LG",
+"Spill",
+"Air"
 ]
 },
 "snakecrawl": {
@@ -12291,6 +12318,7 @@
 "Fill",
 "LG",
 "Marks",
+"Volume",
 "SnakeGlide",
 "Halo",
 "Mouse"
@@ -12318,7 +12346,9 @@
 "OrbWeb",
 "Form",
 "Look",
-"WebSpider"
+"WebSpider",
+"Volume",
+"Corner"
 ]
 },
 "beeflower": {
@@ -12339,7 +12369,9 @@
 "Full",
 "Fill",
 "Halo",
-"BeeBig"
+"BeeBig",
+"Volume",
+"Air"
 ]
 },
 "butterflyfly": {
@@ -12360,7 +12392,9 @@
 "Full",
 "Fill",
 "Halo",
-"Butterfly"
+"Butterfly",
+"Volume",
+"Air"
 ]
 },
 "horserun": {
@@ -12382,7 +12416,10 @@
 "Halo",
 "Gazelle",
 "LG",
-"HorseRun"
+"Spill",
+"Volume",
+"HorseRun",
+"Air"
 ]
 },
 "lionwalk": {
@@ -12405,7 +12442,10 @@
 "Gazelle",
 "LG",
 "Halo",
+"Volume",
 "LionFront",
+"Corner",
+"Air",
 "Near"
 ]
 },
@@ -12426,7 +12466,9 @@
 "Full",
 "Fill",
 "Halo",
-"WolfCall"
+"Volume",
+"WolfCall",
+"Air"
 ]
 },
 "elephantwalk": {
@@ -12448,8 +12490,10 @@
 "Hut",
 "Halo",
 "LG",
+"Spill",
 "Marks",
 "ElephantFront",
+"Volume",
 "Near"
 ]
 },
@@ -12471,6 +12515,7 @@
 "Fill",
 "Halo",
 "LG",
+"Volume",
 "Form",
 "SheepHead",
 "Marks",
@@ -12495,9 +12540,12 @@
 "Fill",
 "Halo",
 "LG",
+"Spill",
 "Marks",
 "ChickBig",
-"HenBig"
+"Volume",
+"HenBig",
+"Air"
 ]
 },
 "dinohunt": {
@@ -12518,9 +12566,12 @@
 "Fill",
 "Halo",
 "LG",
+"Spill",
 "Fern",
 "Prey",
-"RaptorFront"
+"Volume",
+"RaptorFront",
+"Air"
 ]
 },
 "dinotree": {
@@ -12542,6 +12593,7 @@
 "Fill",
 "Halo",
 "FlyDino",
+"Volume",
 "Marks",
 "LongHead",
 "Fern"
@@ -12564,7 +12616,8 @@
 "Full",
 "Fill",
 "Halo",
-"FlyDino"
+"FlyDino",
+"Volume"
 ]
 },
 "antwalk": {
@@ -12585,7 +12638,10 @@
 "Fill",
 "Halo",
 "AntBig",
-"LG"
+"LG",
+"Spill",
+"Volume",
+"Air"
 ]
 },
 "camelwalk": {
@@ -12606,7 +12662,11 @@
 "Fill",
 "Halo",
 "CamelWalk",
-"CamelFront"
+"Spill",
+"Volume",
+"CamelFront",
+"Air",
+"Corner"
 ]
 },
 "penguinice": {
@@ -12625,8 +12685,10 @@
 "uses": [
 "Full",
 "Fill",
+"Spill",
 "PenguinSide",
 "PenguinSlide",
+"Volume",
 "Near"
 ]
 },
@@ -12675,7 +12737,8 @@
 "uses": [
 "Full",
 "Push",
-"BloodRun"
+"BloodRun",
+"Corner"
 ]
 },
 "atomshells": {
@@ -12689,7 +12752,8 @@
 "uses": [
 "Full",
 "Push",
-"AtomShells"
+"AtomShells",
+"Corner"
 ]
 },
 "moonnear": {
@@ -12802,7 +12866,8 @@
 "LG",
 "Push",
 "Halo",
-"HandPhone"
+"HandPhone",
+"Corner"
 ]
 },
 "greenpower": {
@@ -12837,7 +12902,8 @@
 "Halo",
 "OpenBook",
 "PopCastle",
-"NearDark"
+"NearDark",
+"Air"
 ]
 },
 "keylock": {
@@ -12870,6 +12936,7 @@
 "Full",
 "LG",
 "Push",
+"Spill",
 "Halo",
 "PullMagnet",
 "Form"
@@ -12888,7 +12955,8 @@
 "Push",
 "SteelSafe",
 "Halo",
-"Stand"
+"Stand",
+"Corner"
 ]
 },
 "boxtv": {
@@ -12920,6 +12988,7 @@
 "LG",
 "Push",
 "Form",
+"Spill",
 "Halo",
 "Mug@common",
 "FilmCam",
@@ -12955,7 +13024,8 @@
 "LG",
 "Halo",
 "Push",
-"SkinCut"
+"SkinCut",
+"Corner"
 ]
 },
 "earcut": {
@@ -12986,6 +13056,7 @@
 "LG",
 "Push",
 "ChessMan",
+"Spill",
 "Halo"
 ]
 },
@@ -13004,6 +13075,7 @@
 "Juror",
 "Form",
 "Fold@common",
+"Spill",
 "LawHammer"
 ]
 },
@@ -13020,7 +13092,9 @@
 "LG",
 "Push",
 "Halo",
-"Mug@common"
+"Spill",
+"Mug@common",
+"Corner"
 ]
 },
 "warrocket": {
@@ -13062,6 +13136,7 @@
 "Dash",
 "CurlWave",
 "Soar",
+"Air",
 "SmallTrawler",
 "Wake",
 "Cut"
@@ -13086,6 +13161,7 @@
 "Push",
 "Bolt",
 "Bits",
+"Volume",
 "WindFunnel",
 "Cut",
 "Dust@forces",
@@ -13221,6 +13297,7 @@
 "Dust@forces",
 "GroundRift",
 "DriftCar",
+"Air",
 "Figure"
 ]
 },
@@ -13238,6 +13315,7 @@
 ]
 ],
 "uses": [
+"Volume",
 "PineOne",
 "Bits",
 "Full",
@@ -13246,8 +13324,10 @@
 "Halo",
 "BlazeWall",
 "CharTree",
+"Air",
 "LG",
-"RunFox"
+"RunFox",
+"Corner"
 ]
 },
 "junglefall": {
@@ -13272,6 +13352,7 @@
 "Bits",
 "FallCurtain",
 "LG",
+"Air",
 "FallParrot",
 "FernLeaf"
 ]
@@ -13301,7 +13382,8 @@
 "Halo",
 "SwayLamp",
 "DriftCar",
-"WetCat"
+"WetCat",
+"Corner"
 ]
 },
 "glassbreak": {
@@ -13350,6 +13432,7 @@
 "Bits",
 "SnowRush",
 "PineOne",
+"Spill",
 "Halo",
 "Figure"
 ]
@@ -13374,6 +13457,7 @@
 "Push",
 "Cut",
 "HookSea",
+"Volume",
 "Halo",
 "StormShip"
 ]
@@ -13543,6 +13627,7 @@
 "Glow",
 "Push",
 "NerveHand",
+"Volume",
 "Halo",
 "Bits"
 ]
@@ -13568,7 +13653,8 @@
 "Bits",
 "Halo",
 "CurledChild",
-"TwistCord"
+"TwistCord",
+"Corner"
 ]
 },
 "Limb": {
@@ -17052,7 +17138,7 @@
 "Full",
 "Shrub",
 "Block",
-"Clinic",
+"Clinic@rooms",
 "Stone"
 ]
 },
@@ -17627,6 +17713,7 @@
 "Say",
 "Full",
 "LG",
+"Stars",
 "Flag",
 "Actor",
 "Mind",
@@ -17662,6 +17749,7 @@
 "uses": [
 "Full",
 "LG",
+"Stars",
 "Say",
 "Grade"
 ]
@@ -18372,7 +18460,7 @@
 "Tall",
 "View",
 "TallHall",
-"Cone",
+"Cone@tall1",
 "Under",
 "SeatStool",
 "Slips",
@@ -18763,7 +18851,7 @@
 "Tall",
 "View",
 "TallHall",
-"Cone",
+"Cone@tall1",
 "Under",
 "ToyBike",
 "Curtain",
@@ -19104,7 +19192,7 @@
 "uses": [
 "S10",
 "LG",
-"Sun",
+"Sun@water",
 "Bush",
 "Earth",
 "Mood"
@@ -19166,7 +19254,7 @@
 "S10",
 "LG",
 "Bush",
-"Sun",
+"Sun@water",
 "Mood",
 "En"
 ]
@@ -19181,7 +19269,7 @@
 "uses": [
 "S10",
 "LG",
-"Sun",
+"Sun@water",
 "Bush",
 "En",
 "Tag@water"
@@ -19855,6 +19943,7 @@
 "kind": true,
 "uses": [
 "Glow",
+"Rim",
 "Heart"
 ]
 },
@@ -19922,7 +20011,8 @@
 "Workshop@century1",
 "LoneStool",
 "MachArm",
-"Say"
+"Say",
+"Corner"
 ]
 },
 "c_year": {
@@ -19939,8 +20029,10 @@
 "Push",
 "CogWheel",
 "Halo",
+"Spill",
 "FigureDrum",
-"SunCoin"
+"SunCoin",
+"Corner"
 ]
 },
 "c_coin": {
@@ -19956,7 +20048,8 @@
 "Halo",
 "SkyCloud",
 "SunCoin",
-"Say"
+"Say",
+"Corner"
 ]
 },
 "c_crib": {
@@ -19971,9 +20064,11 @@
 "LG",
 "On",
 "Halo",
+"Spill",
 "SleepBaby",
 "LittleFist",
-"Say"
+"Say",
+"Corner"
 ]
 },
 "c_hunt": {
@@ -20005,6 +20100,7 @@
 "Leaf",
 "Halo",
 "ScanArm",
+"Corner",
 "Say"
 ]
 },
@@ -20035,7 +20131,8 @@
 "GlowPool",
 "Bar",
 "WebSpider",
-"ChessMan"
+"ChessMan",
+"Corner"
 ]
 },
 "c_week": {
@@ -20052,6 +20149,7 @@
 "Desk",
 "Cut",
 "Mug",
+"Corner",
 "GlowPool",
 "Say",
 "Glass",
@@ -20071,6 +20169,7 @@
 "Push",
 "Cut",
 "LG",
+"Corner",
 "Say"
 ]
 },
@@ -20088,8 +20187,10 @@
 "GlowPool",
 "LG",
 "Cut",
+"Spill",
 "WingBird",
 "RimLit",
+"Corner",
 "Say"
 ]
 },
@@ -20161,7 +20262,8 @@
 "Other",
 "Tiny",
 "ScanArm",
-"Plate"
+"Plate",
+"Corner"
 ]
 },
 "c_exam": {
@@ -20177,6 +20279,7 @@
 "Tunnel",
 "Shoe",
 "Limb",
+"Corner",
 "Plate",
 "Say"
 ]
@@ -20215,7 +20318,8 @@
 "Full",
 "LG",
 "Figure",
-"Form"
+"Form",
+"Corner"
 ]
 },
 "figjar": {
@@ -20242,7 +20346,9 @@
 "Full",
 "LG",
 "Figure",
-"Halo"
+"Halo",
+"Air",
+"Corner"
 ]
 },
 "figcar": {
@@ -20271,7 +20377,8 @@
 "LG",
 "Halo",
 "Form",
-"Figure"
+"Figure",
+"Air"
 ]
 },
 "figtaste": {
@@ -20310,7 +20417,8 @@
 "uses": [
 "Full",
 "LG",
-"Figure"
+"Figure",
+"Corner"
 ]
 },
 "duo": {
@@ -20379,7 +20487,8 @@
 "Halo",
 "CityRow",
 "WideTree",
-"StreetLamp"
+"StreetLamp",
+"Air"
 ]
 },
 "mvrun": {
@@ -20411,7 +20520,8 @@
 "PaveWall",
 "RayBeam",
 "Halo",
-"Figure"
+"Figure",
+"Corner"
 ]
 },
 "mvladder": {
@@ -20442,7 +20552,9 @@
 "Block",
 "FruitCrate",
 "Ground",
-"Figure"
+"Figure",
+"Air",
+"Corner"
 ]
 },
 "mvpush": {
@@ -20472,7 +20584,8 @@
 "Full",
 "Halo",
 "PaperPile",
-"Figure"
+"Figure",
+"Corner"
 ]
 },
 "mvscare": {
@@ -20485,7 +20598,9 @@
 "uses": [
 "Full",
 "Halo",
-"SwampArm"
+"SwampArm",
+"Air",
+"Corner"
 ]
 },
 "shape": {
@@ -20547,7 +20662,7 @@
 },
 "back": {
 "file": "people.tsx",
-"what": "",
+"what": "light1",
 "words": "person from behind",
 "mark": "new",
 "fault": "",
@@ -23098,7 +23213,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "x,s=1,t,sick,id",
+"props": "x,y",
 "from": [
 [
 "r5",
@@ -23190,7 +23305,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "id,o=1,warm=0",
+"props": "id,a,b1,b2,c='#ffd87c',o=.55",
 "from": [
 [
 "r5",
@@ -23534,11 +23649,11 @@
 },
 "Sun": {
 "file": "water.tsx",
-"what": "",
+"what": "sun: cream disc inside flat rings with hard edges, each one stronger in colour toward the outside, one ring stands apart. `c` = colours from the disc outward",
 "words": "sun with a face, rays turn, can be sad",
 "mark": "new",
 "fault": "",
-"props": "x,y,s=1,t,look=[0,0],lid=0,sad=0",
+"props": "id,x,y,r=50,t=0,c=['#fdeecf','#fce467','#fcc500','#fc9800'],o=1",
 "from": [
 [
 "r11",
@@ -23859,7 +23974,7 @@
 "Full",
 "G2",
 "RG",
-"Rise",
+"Rise@learn3",
 "Puddle",
 "Pump",
 "Puff@learn3",
@@ -23884,7 +23999,7 @@
 "RG",
 "MiteDefs",
 "Mite@learn3",
-"Rise"
+"Rise@learn3"
 ]
 },
 "ballrows": {
@@ -23904,9 +24019,9 @@
 "Full",
 "RG",
 "MiteDefs",
-"Mass",
+"Mass@learn3",
 "Mite@learn3",
-"Rise",
+"Rise@learn3",
 "Say"
 ]
 },
@@ -23926,7 +24041,7 @@
 "uses": [
 "Full",
 "RG",
-"Rise",
+"Rise@learn3",
 "Wire",
 "Well",
 "Pump",
@@ -23951,9 +24066,9 @@
 "Full",
 "RG",
 "MiteDefs",
-"Rise",
+"Rise@learn3",
 "PayLamp",
-"Mass",
+"Mass@learn3",
 "Mite@learn3"
 ]
 },
@@ -24000,7 +24115,7 @@
 "Full",
 "RG",
 "G2",
-"Rise",
+"Rise@learn3",
 "FrontLaptop"
 ]
 },
@@ -25884,7 +25999,7 @@
 "words": "squares that rise",
 "mark": "new",
 "fault": "",
-"props": "id,t,x=0,y=0,n=5,w=30,h=80,c='#ff3c78',r=6,o=1",
+"props": "x=0,y,w,h,c",
 "from": [
 [
 "r6",
@@ -25978,7 +26093,7 @@
 "words": "mass of cloud with light rim",
 "mark": "new",
 "fault": "",
-"props": "P,r=52,k=1,rim='#ff2458',c='#16062c',d=[-6,-7],t=0",
+"props": "x,y=540,w,h,c,d",
 "from": [
 [
 "r6",
@@ -26504,7 +26619,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "x,y,r,c='#ffffff'",
+"props": "x,y,r",
 "from": [
 [
 "r9",
@@ -27756,7 +27871,7 @@
 "words": "delivery van, truck, goods",
 "mark": "new",
 "fault": "",
-"props": "",
+"props": "x,y,s,t",
 "from": [
 [
 "r6",
@@ -33536,7 +33651,7 @@
 "words": "graves posts rows field horizon",
 "mark": "new",
 "fault": "",
-"props": "t,o=1",
+"props": "id,c",
 "from": [
 [
 "r1",
@@ -37819,7 +37934,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "id,t,y,h=90,w=62,c,f=1,core"
+"props": "x,y,f=1,k=1"
 },
 "Nerve": {
 "file": "rich4.tsx",
@@ -39453,7 +39568,7 @@
 "words": "villain boss man coat hat person walk",
 "mark": "weak",
 "fault": "our own design in the measured style; the shot is only the nearest one; seen in stills, not yet judged in motion",
-"props": "id,t=0,x=0,y=0,s=1,f=1,walk=0,go=1,look=[0,0],lid=0,lift=0,arms='down',held",
+"props": "id,t=0,x=0,y=0,s=1,f=1,walk=0,go=1,look=[0,0],lid=0,lift=0,arms='down',held,cold=0",
 "from": [
 [
 "r5",
@@ -39467,7 +39582,7 @@
 "words": "villain face head hat close",
 "mark": "weak",
 "fault": "our own design in the measured style; the shot is only the nearest one; seen in stills, not yet judged in motion",
-"props": "id,t=0,x=0,y=0,s=1,f=1,look=[0,0],lid=0,lift=0,glove=1",
+"props": "id,t=0,x=0,y=0,s=1,f=1,look=[0,0],lid=0,lift=0,glove=1,cold=0",
 "from": [
 [
 "r4",
@@ -41198,6 +41313,7 @@
 "Eye",
 "Pool",
 "Full",
+"Field",
 "Folk",
 "PostGlobe",
 "Say",
@@ -41206,8 +41322,7 @@
 "MailHall",
 "Soft3",
 "Puff",
-"Boss",
-"BigLens"
+"Boss"
 ]
 },
 "phone": {
@@ -41258,7 +41373,8 @@
 "uses": [
 "WorkTable",
 "IdCard",
-"Tache"
+"Tache",
+"Press"
 ]
 },
 "House": {
@@ -41291,7 +41407,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "id,b=0,h=720,peep=0,look=[.6,.1],t=0"
+"props": "id,b=0,h=720,peep=0,look=[.6,.1],t=0,coat"
 },
 "OrangePot": {
 "file": "andrea1.tsx",
@@ -42215,7 +42331,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "id,t=0,who=0,look=[.3,0],lid=.05,mouth='smile',joy=0"
+"props": "id,t=0,who=0,look=[.3,0],lid=.05,mouth='smile',joy=0,skin"
 },
 "Soul": {
 "file": "andrea14.tsx",
@@ -42223,7 +42339,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "id,t=0,who=0,x=0,y=0,s=1,f=1,sit=0,clap,nr,fr,look=[.3,0],lid,mouth='smile',joy=0,lean=0,bob=0,held,lap,upper=0,headY=0,rise=1",
+"props": "id,t=0,who=0,x=0,y=0,s=1,f=1,sit=0,clap,nr,fr,look=[.3,0],lid,mouth='smile',joy=0,lean=0,bob=0,held,lap,upper=0,headY=0,rise=1,skin",
 "from": [
 [
 "r1",
@@ -42465,7 +42581,7 @@
 "words": "",
 "mark": "new",
 "fault": "",
-"props": "x,y,s=1,a=0,lag=0",
+"props": "x,y,s=1,a=0,lag=0,c:col,zip='#1c8c5c'",
 "from": [
 [
 "r2",
@@ -49387,7 +49503,7 @@
 "words": "face near eye side profile fear decision light",
 "mark": "good",
 "fault": "the mouth hardly moves",
-"props": "id,p=FM,x=0,y=0,s=1,lid=0,look=[0,0],brow=0,sweat=0,old=0,smile=0,hat=1,edge='#ffe8c8',glow='#ff4cc0',refl,t=0",
+"props": "id,p=FM,x=0,y=0,s=1,lid=0,look=[0,0],brow=0,sweat=0,old=0,smile=0,hat=1,tache=0,edge='#ffe8c8',glow='#ff4cc0',refl,t=0",
 "from": [
 [
 "r7",
@@ -49401,15 +49517,3386 @@
 "words": "face near close-up feeling old young hat front",
 "mark": "good",
 "fault": "the head turns only a little, no real three-quarter view",
-"props": "id,p=FM,x=640,y=360,s=1,a=0,turn=0,nod=0,lid=0,low=0,look=[0,0],brow=0,wink=0,smile=0,open=0,old=0,kid=0,hat=0,hatY=0,sweat=0,light=1,iris,coat=1",
+"props": "id,p=FM,x=640,y=360,s=1,a=0,turn=0,nod=0,lid=0,low=0,look=[0,0],brow=0,wink=0,smile=0,open=0,old=0,kid=0,hat=0,hatY=0,sweat=0,light=1,iris,coat=1,blush=1",
+"from": [
+[
+"r5",
+0
+]
+]
+},
+"li_midnight": {
+"file": "light1.tsx",
+"what": "light1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
 "from": [
 [
 "r7",
-37
+21
+]
+],
+"uses": [
+"Glow",
+"Tall",
+"Cam2",
+"Town",
+"Arms",
+"Blk",
+"Dark"
+]
+},
+"li_blinds": {
+"file": "light1.tsx",
+"what": "light1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+0
+]
+],
+"uses": [
+"Tall",
+"RG",
+"Glow",
+"LG",
+"FaceFront",
+"Arms",
+"Dark"
+]
+},
+"li_leave": {
+"file": "light1.tsx",
+"what": "light1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+11
+]
+],
+"uses": [
+"Town",
+"Arms",
+"RG",
+"Blk",
+"BigEye",
+"Tall",
+"Cam2",
+"Glow",
+"Switch",
+"LG",
+"Press@light1",
+"Dark"
+]
+},
+"li_only": {
+"file": "light1.tsx",
+"what": "light1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+0
+]
+],
+"uses": [
+"Tall",
+"Cam2",
+"Town",
+"Arms",
+"Dark",
+"Txt"
+]
+},
+"li_phone": {
+"file": "light1.tsx",
+"what": "light1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+11
+]
+],
+"uses": [
+"Tall",
+"Cam2",
+"RG",
+"Glow",
+"LG",
+"Txt",
+"Arms",
+"Dark"
+]
+},
+"li_whisper": {
+"file": "light1.tsx",
+"what": "light1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+11
+]
+],
+"uses": [
+"Tall",
+"Cam2",
+"RG",
+"Glow",
+"FaceFront",
+"Dark"
+]
+},
+"li_between": {
+"file": "light1.tsx",
+"what": "light1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+68
+]
+],
+"uses": [
+"Tall",
+"Cam2",
+"Street",
+"Giant",
+"SLamp",
+"Arms",
+"Dark"
+]
+},
+"li_wants": {
+"file": "light1.tsx",
+"what": "light1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+68
+]
+],
+"uses": [
+"Tall",
+"Cam2",
+"Street",
+"Giant",
+"SLamp",
+"Arms",
+"Glow",
+"Dark"
+]
+},
+"li_reach": {
+"file": "light1.tsx",
+"what": "light1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+11
+]
+],
+"uses": [
+"Town",
+"Arms",
+"RG",
+"Blk",
+"BigEye",
+"Tall",
+"Cam2",
+"Glow",
+"Switch",
+"LG",
+"Press@light1",
+"Dark"
+]
+},
+"li_child": {
+"file": "light1.tsx",
+"what": "light1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r10",
+1
+]
+],
+"uses": [
+"Tall",
+"Cam2",
+"Town",
+"Arms",
+"Dark",
+"RG",
+"Glow",
+"FaceFront"
+]
+},
+"li_turns": {
+"file": "light1.tsx",
+"what": "light1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+68
+]
+],
+"uses": [
+"Tall",
+"Cam2",
+"Town",
+"Arms",
+"Giant",
+"Dark"
+]
+},
+"li_safe": {
+"file": "light1.tsx",
+"what": "light1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r10",
+1
+]
+],
+"uses": [
+"Tall",
+"Cam2",
+"Room@light1",
+"Town",
+"Giant",
+"Nape",
+"Glow",
+"Dark"
+]
+},
+"li_comes": {
+"file": "light1.tsx",
+"what": "light1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r5",
+68
+]
+],
+"uses": [
+"Arms",
+"Tall",
+"Cam2",
+"Room@light1",
+"Town",
+"RG",
+"BigEye",
+"Nape",
+"Dark"
+]
+},
+"li_choose": {
+"file": "light1.tsx",
+"what": "light1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"from": [
+[
+"r6",
+11
+]
+],
+"uses": [
+"Town",
+"Arms",
+"RG",
+"Blk",
+"BigEye",
+"Tall",
+"Cam2",
+"Glow",
+"Switch",
+"LG",
+"Press@light1",
+"Dark"
+]
+},
+"calmClinic": {
+"file": "andrea1.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Mass",
+"VanAid",
+"OfficerHead",
+"PalmTree",
+"ParkBench",
+"Boss",
+"NameTag",
+"TagTurn",
+"Officer"
+]
+},
+"calmWaiting": {
+"file": "andrea14.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"TrainChair",
+"Boss",
+"NameTag",
+"Soul",
+"Heart",
+"SeatBoss",
+"Bub",
+"Field",
+"BossHead"
+]
+},
+"calmWear": {
+"file": "andrea15.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"CamLayer",
+"Boss",
+"SmallCoat",
+"CoinMan",
+"CoinCoat",
+"NameTag"
+]
+},
+"calmNames": {
+"file": "andrea15.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"CamLayer",
+"Stop",
+"BigTag",
+"Clerk",
+"Boss",
+"NameTag",
+"Andrea",
+"Say",
+"Magpie",
+"TitleTags"
+]
+},
+"calmTwo": {
+"file": "andrea3.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Field",
+"Rise",
+"Beam",
+"Andrea",
+"NameTag",
+"Pico"
+]
+},
+"an_fugitive": {
+"file": "andrea36.tsx",
+"what": "andrea36",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Field",
+"BossHead",
+"Fingers",
+"Say",
+"SmokeTower",
+"Candle",
+"NightCorner",
+"Boss",
+"Officer",
+"Wall"
+]
+},
+"tw_arrive": {
+"file": "andrea37.tsx",
+"what": "andrea37",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Field",
+"Full",
+"Mass",
+"Clinic",
+"Officer",
+"OfficerHead"
+]
+},
+"tw_caught": {
+"file": "andrea37.tsx",
+"what": "andrea37",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Field",
+"Full",
+"Mass",
+"Shadow",
+"Boss",
+"Officer",
+"BossHead"
+]
+},
+"tw_clap": {
+"file": "andrea37.tsx",
+"what": "andrea37",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Field",
+"Mass",
+"Van",
+"Shadow",
+"Soul",
+"Officer",
+"Bunch"
+]
+},
+"tw_unname": {
+"file": "andrea38.tsx",
+"what": "andrea38",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Field",
+"NameTag",
+"Say",
+"Candle",
+"Boss"
+]
+},
+"tw_doors": {
+"file": "andrea38.tsx",
+"what": "andrea38",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Field",
+"Soul",
+"Leaf",
+"BossHat",
+"Officer",
+"TrainChair",
+"SeatBoss"
+]
+},
+"tw_silent": {
+"file": "andrea38.tsx",
+"what": "andrea38",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"SeatBoss",
+"Full",
+"Room",
+"TrainChair",
+"Officer",
+"Table",
+"Page",
+"BossHat"
+]
+},
+"tw_money": {
+"file": "andrea39.tsx",
+"what": "andrea39",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": []
+},
+"tw_wash": {
+"file": "andrea39.tsx",
+"what": "andrea39",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": []
+},
+"tw_easy": {
+"file": "andrea40.tsx",
+"what": "andrea40",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Field",
+"SeatBoss",
+"Puffs",
+"Shadow"
+]
+},
+"tw_hotel": {
+"file": "andrea40.tsx",
+"what": "andrea40",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Field",
+"Say",
+"Shadow",
+"Case",
+"Palm"
+]
+},
+"tw_title": {
+"file": "andrea40.tsx",
+"what": "andrea40",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Field",
+"Shadow",
+"NameTag",
+"BossHat",
+"TitleTags"
+]
+},
+"n7_boy": {
+"file": "near1.tsx",
+"what": "near1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Rim",
+"FaceFront",
+"Drift"
+]
+},
+"n7_gaze": {
+"file": "near1.tsx",
+"what": "near1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Rim",
+"FaceFront",
+"Drift"
+]
+},
+"n7_above": {
+"file": "near1.tsx",
+"what": "near1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Glow",
+"Drift"
+]
+},
+"n7_before": {
+"file": "near1.tsx",
+"what": "near1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Glow",
+"Cam",
+"Side",
+"Drift"
+]
+},
+"n7_decide": {
+"file": "near1.tsx",
+"what": "near1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Stars",
+"Bank",
+"Cam",
+"Side",
+"Drift"
+]
+},
+"n7_coffee": {
+"file": "near1.tsx",
+"what": "near1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Rim",
+"FaceFront",
+"Drift"
+]
+},
+"n7_alone": {
+"file": "near1.tsx",
+"what": "near1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Stars",
+"Glow",
+"Drift"
+]
+},
+"n7_older": {
+"file": "near1.tsx",
+"what": "near1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Glow",
+"Cam",
+"Rim",
+"FaceFront",
+"Drift"
+]
+},
+"n7_through": {
+"file": "near1.tsx",
+"what": "near1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Rim",
+"FaceFront",
+"Drift"
+]
+},
+"n7_portrait": {
+"file": "near1.tsx",
+"what": "near1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Rim",
+"FaceFront",
+"Drift"
+]
+},
+"n7_town": {
+"file": "near1.tsx",
+"what": "near1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Rim",
+"FaceFront",
+"Drift"
+]
+},
+"n7_table": {
+"file": "near1.tsx",
+"what": "near1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Glow",
+"Drift"
+]
+},
+"n7_riina": {
+"file": "near1.tsx",
+"what": "near1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Glow",
+"Cam",
+"Side",
+"Drift"
+]
+},
+"n7_vanish": {
+"file": "near1.tsx",
+"what": "near1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Stars",
+"Bank",
+"Cam",
+"Side",
+"Drift"
+]
+},
+"n7_phone": {
+"file": "near1.tsx",
+"what": "near1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Rim",
+"FaceFront",
+"Drift",
+"Stars",
+"Glow"
+]
+},
+"n7_outline": {
+"file": "near1.tsx",
+"what": "near1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Glow",
+"Cam",
+"Rim",
+"FaceFront",
+"Drift"
+]
+},
+"n7_station": {
+"file": "near1.tsx",
+"what": "near1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Rim",
+"FaceFront",
+"Drift"
+]
+},
+"n8_judges": {
+"file": "near2.tsx",
+"what": "near2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Glow",
+"Rim",
+"Drift",
+"Cone",
+"T1",
+"Plate"
+]
+},
+"n8_hospital": {
+"file": "near2.tsx",
+"what": "near2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Poster",
+"Cam",
+"Rim",
+"FaceFront",
+"HAT",
+"Drift",
+"Shadow"
+]
+},
+"n9_hands": {
+"file": "near3.tsx",
+"what": "near3",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Glow",
+"Cam",
+"Drift",
+"Rim"
+]
+},
+"n10_board": {
+"file": "near4.tsx",
+"what": "near4",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Glow",
+"Cam",
+"FaceFront",
+"T1",
+"Drift",
+"Coin",
+"Night",
+"Head",
+"Cone",
+"Rim"
+]
+},
+"n10_system": {
+"file": "near4.tsx",
+"what": "near4",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Bundle",
+"Stack",
+"Rim",
+"HAT",
+"Drift"
+]
+},
+"n10_line": {
+"file": "near4.tsx",
+"what": "near4",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Note",
+"T1",
+"Stars",
+"House",
+"Coin",
+"Bundle"
+]
+},
+"n10_street": {
+"file": "near4.tsx",
+"what": "near4",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Rim",
+"FaceFront",
+"Drift",
+"T1",
+"Stars",
+"House",
+"Glow",
+"Cone",
+"Lamp",
+"Shadow"
+]
+},
+"n10_empire": {
+"file": "near4.tsx",
+"what": "near4",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Big",
+"Drift",
+"Stack",
+"Stars",
+"Glow",
+"Rim"
+]
+},
+"n1_city": {
+"file": "one1.tsx",
+"what": "one1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Stars",
+"Sun",
+"Bank",
+"Plate"
+]
+},
+"n1_street": {
+"file": "one1.tsx",
+"what": "one1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Stars",
+"Cam",
+"House",
+"Glow",
+"Cone",
+"Lamp",
+"Shadow",
+"Rim",
+"Plate",
+"Drift"
+]
+},
+"n1_drip": {
+"file": "one1.tsx",
+"what": "one1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Glow",
+"Rim",
+"Drift",
+"Plate"
+]
+},
+"n1_trap": {
+"file": "one1.tsx",
+"what": "one1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Glow",
+"Full",
+"Night",
+"Cam",
+"Shadow",
+"Rim"
+]
+},
+"n2_hands": {
+"file": "one2.tsx",
+"what": "one2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Glow",
+"Cam",
+"Rim",
+"Drift"
+]
+},
+"n2_years": {
+"file": "one2.tsx",
+"what": "one2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"T1",
+"Glow",
+"Rim",
+"Head",
+"Drift"
+]
+},
+"n2_square": {
+"file": "one2.tsx",
+"what": "one2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Shadow",
+"Full",
+"Night",
+"Cam",
+"House",
+"Glow",
+"T1",
+"Head"
+]
+},
+"n2_thanks": {
+"file": "one2.tsx",
+"what": "one2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Drift",
+"Glow",
+"Rim",
+"Shadow",
+"Shake",
+"Plate"
+]
+},
+"n2_card": {
+"file": "one2.tsx",
+"what": "one2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cone",
+"T1",
+"Head",
+"Drift"
+]
+},
+"n2_giant": {
+"file": "one2.tsx",
+"what": "one2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Rim",
+"Full",
+"Night",
+"Cam",
+"Glow",
+"Drift",
+"Plate"
+]
+},
+"n2_hunt": {
+"file": "one2.tsx",
+"what": "one2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Cone",
+"Glow",
+"Full",
+"Night",
+"Cam",
+"House",
+"Shadow",
+"Rim",
+"Hand",
+"Drift",
+"T1",
+"Plate"
+]
+},
+"n2_chair": {
+"file": "one2.tsx",
+"what": "one2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Glow",
+"Rim",
+"Cone",
+"T1",
+"Head",
+"Drift"
+]
+},
+"n2_cell": {
+"file": "one2.tsx",
+"what": "one2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Glow",
+"Rim",
+"Drift"
+]
+},
+"n5_start": {
+"file": "three1.tsx",
+"what": "three1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Cone",
+"Rim",
+"Glow",
+"T1",
+"Hand",
+"Drift"
+]
+},
+"n5_portrait": {
+"file": "three1.tsx",
+"what": "three1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Cone",
+"Rim",
+"Head",
+"T1",
+"Drift"
+]
+},
+"n5_island": {
+"file": "three1.tsx",
+"what": "three1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Stars",
+"Cam",
+"Glow",
+"Rim",
+"Town",
+"Drift"
+]
+},
+"n5_say": {
+"file": "three1.tsx",
+"what": "three1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Sun",
+"Bank",
+"Plate",
+"Stars",
+"Town",
+"Glow",
+"Rim",
+"HAT",
+"T1",
+"Drift"
+]
+},
+"n5_kings": {
+"file": "three1.tsx",
+"what": "three1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Shadow",
+"Rim",
+"HAT",
+"Drift"
+]
+},
+"n5_town": {
+"file": "three1.tsx",
+"what": "three1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Sun",
+"Bank",
+"Cam",
+"Town",
+"Shadow",
+"Rim",
+"HAT",
+"Plate",
+"Drift"
+]
+},
+"n5_west": {
+"file": "three1.tsx",
+"what": "three1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Town",
+"Rim",
+"HAT",
+"Plate"
+]
+},
+"n5_riina": {
+"file": "three1.tsx",
+"what": "three1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Rim",
+"Glow",
+"Shadow",
+"Plate",
+"Drift"
+]
+},
+"n5_table": {
+"file": "three1.tsx",
+"what": "three1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Boss",
+"Full",
+"Night",
+"Cam",
+"Cone",
+"Glow",
+"Rim",
+"Plate",
+"Drift"
+]
+},
+"n5_right": {
+"file": "three1.tsx",
+"what": "three1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Glow",
+"Rim",
+"Drift"
+]
+},
+"n5_judges": {
+"file": "three1.tsx",
+"what": "three1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Cone",
+"Rim",
+"Glow",
+"T1",
+"Full",
+"Night",
+"Cam",
+"Plate",
+"Drift"
+]
+},
+"n6_bombs": {
+"file": "three2.tsx",
+"what": "three2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Stars",
+"Cam",
+"Glow",
+"Plate",
+"Drift"
+]
+},
+"n6_court": {
+"file": "three2.tsx",
+"what": "three2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Glow",
+"Rim",
+"Cone",
+"Shadow",
+"T1",
+"Plate",
+"Drift"
+]
+},
+"n6_ops": {
+"file": "three2.tsx",
+"what": "three2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Glow",
+"T1",
+"Shadow",
+"Rim",
+"Plate",
+"Drift"
+]
+},
+"n6_raid": {
+"file": "three2.tsx",
+"what": "three2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Glow",
+"Cone",
+"Full",
+"Night",
+"Stars",
+"Cam",
+"House",
+"HAT"
+]
+},
+"n6_vanish": {
+"file": "three2.tsx",
+"what": "three2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Stars",
+"Cam",
+"Bank",
+"Lamp",
+"Glow",
+"Cone",
+"Shadow",
+"Rim",
+"HAT",
+"Plate",
+"Drift"
+]
+},
+"n6_near": {
+"file": "three2.tsx",
+"what": "three2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"HAT",
+"Full",
+"Night",
+"Sun",
+"Bank",
+"Cam",
+"Town",
+"Cone",
+"Plate",
+"Drift"
+]
+},
+"n6_phone": {
+"file": "three2.tsx",
+"what": "three2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Shadow",
+"Rim",
+"Glow",
+"Drift"
+]
+},
+"n6_name": {
+"file": "three2.tsx",
+"what": "three2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Glow",
+"Rim",
+"T1"
+]
+},
+"n6_wanted": {
+"file": "three2.tsx",
+"what": "three2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Poster@three2",
+"T1",
+"Lamp",
+"Glow",
+"Drift"
+]
+},
+"n6_outline": {
+"file": "three2.tsx",
+"what": "three2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"T1",
+"Cone",
+"Shadow",
+"Rim",
+"Poster@three2",
+"Drift"
+]
+},
+"n6_hospital": {
+"file": "three2.tsx",
+"what": "three2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Shadow",
+"Rim"
+]
+},
+"n6_station": {
+"file": "three2.tsx",
+"what": "three2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"T1",
+"Poster@three2",
+"Glow",
+"Shadow",
+"Rim"
+]
+},
+"n3_board": {
+"file": "two1.tsx",
+"what": "two1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Coin@two1",
+"Full",
+"Night",
+"Cam@two1",
+"Glow",
+"Head",
+"T1@two1",
+"Cone",
+"Rim",
+"Drift"
+]
+},
+"n3_square": {
+"file": "two1.tsx",
+"what": "two1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"T1@two1",
+"Full",
+"Night",
+"Stars@two1",
+"Cam@two1",
+"House",
+"Glow",
+"Rim",
+"Shadow",
+"Plate",
+"Drift"
+]
+},
+"n3_roots": {
+"file": "two1.tsx",
+"what": "two1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam@two1",
+"Glow",
+"Coin@two1",
+"Drift"
+]
+},
+"n3_world": {
+"file": "two1.tsx",
+"what": "two1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Plate",
+"Full",
+"Night",
+"Stars@two1",
+"Cam@two1",
+"Glow",
+"Coin@two1"
+]
+},
+"n3_grave": {
+"file": "two1.tsx",
+"what": "two1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Stars@two1",
+"Sun",
+"Bank",
+"Cam@two1",
+"Glow",
+"Coin@two1",
+"Rim",
+"T1@two1",
+"HAT",
+"Stack@two1",
+"Drift"
+]
+},
+"n3_system": {
+"file": "two1.tsx",
+"what": "two1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam@two1",
+"Bundle@two1",
+"Stack@two1",
+"Rim",
+"HAT",
+"Drift"
+]
+},
+"n3_safes": {
+"file": "two1.tsx",
+"what": "two1",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"T1@two1",
+"Full",
+"Night",
+"Glow",
+"Bundle@two1",
+"Stack@two1",
+"Drift",
+"Plate"
+]
+},
+"n4_empty": {
+"file": "two2.tsx",
+"what": "two2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Glow",
+"Rim",
+"Shadow",
+"Cone",
+"Hand",
+"Plate",
+"Drift"
+]
+},
+"n4_washers": {
+"file": "two2.tsx",
+"what": "two2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Coin",
+"Bundle",
+"Full",
+"Night",
+"Cam",
+"Glow",
+"Plate"
+]
+},
+"n4_posters": {
+"file": "two2.tsx",
+"what": "two2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Cone",
+"T1",
+"Head",
+"Glow",
+"Drift"
+]
+},
+"n4_mountain": {
+"file": "two2.tsx",
+"what": "two2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Stars",
+"Bundle",
+"Coin",
+"Rim",
+"Shadow",
+"T1",
+"Drift"
+]
+},
+"n4_door": {
+"file": "two2.tsx",
+"what": "two2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Glow",
+"T1",
+"Stack",
+"Drift"
+]
+},
+"n4_line": {
+"file": "two2.tsx",
+"what": "two2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"T1",
+"Full",
+"Night",
+"Stars",
+"Cam",
+"House",
+"Coin",
+"Bundle"
+]
+},
+"n4_street": {
+"file": "two2.tsx",
+"what": "two2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"T1",
+"Full",
+"Night",
+"Stars",
+"Cam",
+"House",
+"Glow",
+"Cone",
+"Lamp",
+"Rim",
+"Shadow"
+]
+},
+"n4_empire": {
+"file": "two2.tsx",
+"what": "two2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Stack",
+"Full",
+"Night",
+"Stars",
+"Cam",
+"Glow",
+"Rim",
+"Drift"
+]
+},
+"n8_start": {
+"file": "near2.tsx",
+"what": "near2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Glow",
+"Drift",
+"Cone",
+"Rim",
+"T1",
+"Hand"
+]
+},
+"n8_portrait": {
+"file": "near2.tsx",
+"what": "near2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Rim",
+"FaceFront",
+"Drift"
+]
+},
+"n8_island": {
+"file": "near2.tsx",
+"what": "near2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Stars",
+"Cam",
+"Glow",
+"Rim",
+"Town",
+"Drift"
+]
+},
+"n8_say": {
+"file": "near2.tsx",
+"what": "near2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Glow",
+"Cam",
+"Drift",
+"Night",
+"Sun",
+"Bank",
+"Plate",
+"Stars",
+"Town",
+"Rim",
+"HAT",
+"T1"
+]
+},
+"n8_kings": {
+"file": "near2.tsx",
+"what": "near2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Shadow",
+"Rim",
+"HAT",
+"Drift"
+]
+},
+"n8_west": {
+"file": "near2.tsx",
+"what": "near2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Town",
+"Rim",
+"HAT",
+"Plate"
+]
+},
+"n8_riina": {
+"file": "near2.tsx",
+"what": "near2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Glow",
+"Cam",
+"Side",
+"Drift"
+]
+},
+"n8_table": {
+"file": "near2.tsx",
+"what": "near2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Glow",
+"Drift"
+]
+},
+"n8_right": {
+"file": "near2.tsx",
+"what": "near2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Glow",
+"Rim",
+"Drift"
+]
+},
+"n8_bombs": {
+"file": "near2.tsx",
+"what": "near2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Stars",
+"Cam",
+"Glow",
+"Plate",
+"Drift"
+]
+},
+"n8_court": {
+"file": "near2.tsx",
+"what": "near2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Glow",
+"Rim",
+"Cone",
+"Shadow",
+"T1",
+"Plate",
+"Drift"
+]
+},
+"n8_ops": {
+"file": "near2.tsx",
+"what": "near2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Rim",
+"FaceFront",
+"Drift",
+"Glow",
+"T1",
+"Shadow",
+"Plate"
+]
+},
+"n8_raid": {
+"file": "near2.tsx",
+"what": "near2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Glow",
+"Cone",
+"Full",
+"Night",
+"Stars",
+"Cam",
+"House",
+"HAT"
+]
+},
+"n8_vanish": {
+"file": "near2.tsx",
+"what": "near2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Stars",
+"Bank",
+"Cam",
+"Side",
+"Drift"
+]
+},
+"n8_near": {
+"file": "near2.tsx",
+"what": "near2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Glow",
+"Cam",
+"Drift",
+"HAT",
+"Night",
+"Sun",
+"Bank",
+"Town",
+"Cone",
+"Plate"
+]
+},
+"n8_phone": {
+"file": "near2.tsx",
+"what": "near2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Rim",
+"FaceFront",
+"Drift",
+"Stars",
+"Glow"
+]
+},
+"n8_name": {
+"file": "near2.tsx",
+"what": "near2",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Glow",
+"T1",
+"Rim",
+"Hand",
+"Drift"
+]
+},
+"n9_city": {
+"file": "near3.tsx",
+"what": "near3",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Sun",
+"Bank",
+"Cam",
+"Drift",
+"Plate",
+"Stars"
+]
+},
+"n9_street": {
+"file": "near3.tsx",
+"what": "near3",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Glow",
+"Cam",
+"Rim",
+"FaceFront",
+"Drift",
+"Stars",
+"House",
+"Cone",
+"Lamp",
+"Shadow",
+"Plate"
+]
+},
+"n9_drip": {
+"file": "near3.tsx",
+"what": "near3",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Glow",
+"Drift",
+"Rim",
+"Plate"
+]
+},
+"n9_trap": {
+"file": "near3.tsx",
+"what": "near3",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Glow",
+"Cam",
+"Side",
+"Drift",
+"Shadow",
+"Rim"
+]
+},
+"n9_years": {
+"file": "near3.tsx",
+"what": "near3",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Glow",
+"Cam",
+"T1",
+"Drift",
+"Rim",
+"Head"
+]
+},
+"n9_square": {
+"file": "near3.tsx",
+"what": "near3",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"FaceFront",
+"Full",
+"Night",
+"Cam",
+"Rim",
+"Shadow",
+"House",
+"Glow",
+"T1",
+"Head"
+]
+},
+"n9_thanks": {
+"file": "near3.tsx",
+"what": "near3",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Drift",
+"Glow",
+"Rim",
+"Shadow",
+"Shake",
+"Plate"
+]
+},
+"n9_card": {
+"file": "near3.tsx",
+"what": "near3",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Cam",
+"Glow",
+"FaceFront",
+"Drift",
+"Night",
+"Cone",
+"T1",
+"Head"
+]
+},
+"n9_giant": {
+"file": "near3.tsx",
+"what": "near3",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Rim",
+"Full",
+"Night",
+"Cam",
+"Glow",
+"Drift",
+"Plate"
+]
+},
+"n9_hunt": {
+"file": "near3.tsx",
+"what": "near3",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Rim",
+"Glow",
+"Cone",
+"Drift",
+"Stars",
+"House",
+"Shadow",
+"Hand",
+"T1",
+"Plate"
+]
+},
+"n9_chair": {
+"file": "near3.tsx",
+"what": "near3",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Glow",
+"Rim",
+"Cone",
+"T1",
+"Head",
+"Drift"
+]
+},
+"n9_cell": {
+"file": "near3.tsx",
+"what": "near3",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Rim",
+"FaceFront",
+"Drift",
+"Glow"
+]
+},
+"n10_square": {
+"file": "near4.tsx",
+"what": "near4",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Glow",
+"Cam",
+"Rim",
+"FaceFront",
+"Drift",
+"T1",
+"Stars",
+"House",
+"Shadow",
+"Plate"
+]
+},
+"n10_roots": {
+"file": "near4.tsx",
+"what": "near4",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Glow",
+"Drift",
+"Coin"
+]
+},
+"n10_world": {
+"file": "near4.tsx",
+"what": "near4",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Plate",
+"Full",
+"Night",
+"Stars",
+"Cam",
+"Glow",
+"Coin"
+]
+},
+"n10_grave": {
+"file": "near4.tsx",
+"what": "near4",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Stars",
+"Sun",
+"Bank",
+"Cam",
+"Big",
+"Drift",
+"Glow",
+"Coin",
+"Rim",
+"T1",
+"HAT",
+"Stack"
+]
+},
+"n10_safes": {
+"file": "near4.tsx",
+"what": "near4",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Cam",
+"T1",
+"Drift",
+"Night",
+"Glow",
+"Bundle",
+"Stack",
+"Plate"
+]
+},
+"n10_empty": {
+"file": "near4.tsx",
+"what": "near4",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Glow",
+"Cam",
+"Rim",
+"FaceFront",
+"Drift",
+"Shadow",
+"Cone",
+"Hand",
+"Plate"
+]
+},
+"n10_washers": {
+"file": "near4.tsx",
+"what": "near4",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Cam",
+"Big",
+"Note",
+"Coin",
+"Bundle",
+"Night",
+"Glow",
+"Plate"
+]
+},
+"n10_posters": {
+"file": "near4.tsx",
+"what": "near4",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Cone",
+"T1",
+"Head",
+"Glow",
+"Drift"
+]
+},
+"n10_mountain": {
+"file": "near4.tsx",
+"what": "near4",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Stars",
+"Bundle",
+"Coin",
+"Rim",
+"Shadow",
+"T1",
+"Drift"
+]
+},
+"n10_door": {
+"file": "near4.tsx",
+"what": "near4",
+"words": "",
+"mark": "new",
+"fault": "",
+"kind": true,
+"uses": [
+"Full",
+"Night",
+"Cam",
+"Glow",
+"T1",
+"Stack",
+"Drift"
+]
+},
+"Bundle": {
+"file": "andrea15.tsx",
+"what": "open suitcase of money on the floor, 0,0 = middle of its foot, 270 wide; front=0: lid and inside, front=1: the box in front of whatever stands in it",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,a=0"
+},
+"Rim": {
+"file": "andrea20.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "a,h=0,s=1,f=1,k=0,children"
+},
+"Candle": {
+"file": "andrea36.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,t=0,k=1"
+},
+"SmokeTower": {
+"file": "andrea36.tsx",
+"what": "a flash behind the roofs, then a slow tower of smoke with a lit side",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,u,t=0"
+},
+"NightCorner": {
+"file": "andrea36.tsx",
+"what": "two house walls with a lane between them, moon light; the light cone of the police is handed in",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,at,cone,back,children"
+},
+"Shadow": {
+"file": "andrea37.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,a,c,o=.45"
+},
+"Stack": {
+"file": "andrea39.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,n,r=52"
+},
+"Case": {
+"file": "andrea40.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "",
+"from": [
+[
+"r6",
+108
+]
+]
+},
+"Stars": {
+"file": "future.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "a,t,n=70,h=380"
+},
+"Rise@learn3": {
+"file": "learn3.tsx",
+"what": "round bubbles that rise from something alive or hot; box = half width, height",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x=0,y=0,n=5,w=30,h=80,c='#ff3c78',r=6,o=1",
+"from": [
+[
+"r6",
+147
 ],
 [
+"r6",
+154
+],
+[
+"r6",
+155
+],
+[
+"r6",
+156
+],
+[
+"r6",
+159
+],
+[
+"r6",
+165
+]
+]
+},
+"Mass@learn3": {
+"file": "learn3.tsx",
+"what": "the dark mass behind the ball with one lit rim: it only makes the outline of many into ONE thing",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "P,r=52,k=1,rim='#ff2458',c='#16062c',d=[-6,-7],t=0",
+"from": [
+[
+"r6",
+155
+],
+[
+"r6",
+159
+]
+]
+},
+"Volume": {
+"file": "light.tsx",
+"what": "ONLY for one simple form (ball, egg, cloud): over a composed thing it reads as a see-through slab. Shade and light CUT after the thing's own outline (soft=1 only for glowing, wet or gas-like things: a",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,to=[-.6,-.8],s=70,c='#ffe49c',sh='#ff5c74',back,k=.6,l=.4,rim=0,rc,soft=0,box=[-300,-300,1900,1400],children,...q",
+"from": [
+[
 "r7",
-82
+7
+]
+]
+},
+"Halo@light": {
+"file": "light.tsx",
+"what": "air round a source: strong heart, long soft tail, breathing. Behind the thing that stands before it, before the thing it shines on",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t=0,x,y,r=160,c='#ffc85c',o=.8,f=.04,b='screen'"
+},
+"Spill": {
+"file": "light.tsx",
+"what": "light that falls out of a window, door or lamp onto a surface: corners of the patch in order, strong at the first edge, gone at the last. c from the ladder of the ground (one step lighter), and only w",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,P,c='#ffb84c',o=.75,b='normal',soft=3",
+"from": [
+[
+"r7",
+15
+]
+]
+},
+"Air": {
+"file": "light.tsx",
+"what": "specks in three sizes, dense at x,y and thin outward, all pushed one way by v; near ones large and out of focus. kind: dot, bit (square splinter), leaf, spark",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x=640,y=360,w=520,h=300,n=46,v=[14,-20],c=['#ffe49c','#ff8c5c'],kind='dot',o=.9,near=4",
+"from": [
+[
+"r7",
+15
+]
+]
+},
+"Corner": {
+"file": "light.tsx",
+"what": "the picture sinks at its edge; x,y = where the light stays. c dark of the same hue, never black over a warm world",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x=640,y=340,r=860,c='#1c0448',o=.8",
+"from": [
+[
+"r7",
+7
+]
+]
+},
+"Dark": {
+"file": "light1.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,o=.9,x=360,y=600,r=820,c='#03010f'",
+"from": [
+[
+"r7",
+21
+],
+[
+"r5",
+0
+],
+[
+"r6",
+11
+],
+[
+"r5",
+68
+],
+[
+"r10",
+1
+]
+]
+},
+"Cam2": {
+"file": "light1.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x=360,y=640,k=1,a=0,children",
+"from": [
+[
+"r7",
+21
+],
+[
+"r6",
+11
+],
+[
+"r5",
+0
+],
+[
+"r5",
+68
+],
+[
+"r10",
+1
+]
+]
+},
+"Arms": {
+"file": "light1.tsx",
+"what": "arm over a spine P: w0 thick, w1 at the tip, rs = side of the suckers (1/-1), the other side carries the rim of light",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,P,w0=60,w1=10,c=SKIN,rs=1,s0=.1,rw=.16,suck=1",
+"from": [
+[
+"r7",
+21
+],
+[
+"r5",
+0
+],
+[
+"r6",
+11
+],
+[
+"r5",
+68
+],
+[
+"r10",
+1
+]
+]
+},
+"BigEye": {
+"file": "light1.tsx",
+"what": "one eye as large as a house: open 0-1, look [x,y] -1..1, slit = how narrow the level bar of the pupil is, see = lit window mirrored in it",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,r=100,open=1,look=[0,0],slit=.5,see=0,lid=['#5c1488','#30085c','#a8349c'],hard=0,f=1,glow=1",
+"from": [
+[
+"r6",
+11
+],
+[
+"r5",
+68
+]
+]
+},
+"Giant": {
+"file": "light1.tsx",
+"what": "the head, 0,0 = between the eyes, about 420 wide and 560 high at s=1; turn -1..1 moves the face round the head",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,s=1,turn=0,look=[0,0],open=1,t=0,slit=.5,see=0,a=0,rim='#ffb45c',dark=0",
+"from": [
+[
+"r5",
+68
+],
+[
+"r10",
+1
+]
+]
+},
+"Blk": {
+"file": "light1.tsx",
+"what": "house: x left, y foot, w, h; cx, cy = place of one window; lit(i,j,X,Y) 0..1; c = front, side, lines, dark glass. Each one gets its own roof and things on the wall",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,w,h,c,sd=1,cx=44,cy=62,lit,skip,side=.22,t=0,roof=1,cut=0",
+"from": [
+[
+"r7",
+21
+],
+[
+"r6",
+11
+]
+]
+},
+"Town": {
+"file": "light1.tsx",
+"what": "lit(layer,X,Y,key) decides each window; you, kid = 0..1 light; behind = drawn between the far and the middle row, between = before the middle row",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t=0,lit=()=>0,you=1,kid=0,behind,between,front,moon=1,sky=['#4a24b4','#1c0c64','#07031f'],sy=420,dh=0,dk=1,dv=1,mine=1",
+"from": [
+[
+"r7",
+21
+],
+[
+"r6",
+11
+],
+[
+"r5",
+0
+],
+[
+"r10",
+1
+],
+[
+"r5",
+68
+]
+]
+},
+"Switch": {
+"file": "light1.tsx",
+"what": "switch on the wall: on 0..1, s = size",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,s=1,on=1,hot=0",
+"from": [
+[
+"r6",
+11
+]
+]
+},
+"Room@light1": {
+"file": "light1.tsx",
+"what": "wall with a big window; on = lamp 0..1, out = what stands outside (own stage 720x1280 behind the glass), wx.. = the opening",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t=0,on=1,out:outside,wx=90,wy=150,ww=540,wh=700,children,eye=0",
+"from": [
+[
+"r10",
+1
+],
+[
+"r5",
+68
+]
+]
+},
+"Finger": {
+"file": "light1.tsx",
+"what": "pointing hand with a sleeve: g = place of the fingertip, a = direction it points to",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,g,a=-120,size=300,t=0,f=1,dark=0,c=SK,sl=SLV",
+"from": [
+[
+"r6",
+11
+]
+]
+},
+"Nape": {
+"file": "light1.tsx",
+"what": "a head from behind with shoulders, 0,0 = nape; on = light in the room",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,on=1,a=0,edge='#ffc45c'",
+"from": [
+[
+"r10",
+1
+],
+[
+"r5",
+68
+]
+]
+},
+"Street": {
+"file": "light1.tsx",
+"what": "7 a street; something far too big goes through it. cues: enormous, moving, between",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,gap=0,children,mid,dh=-88",
+"from": [
+[
+"r5",
+68
+]
+]
+},
+"SLamp": {
+"file": "light1.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,s=1,on=1,f=1,bend=0",
+"from": [
+[
+"r5",
+68
+]
+]
+},
+"Eye@near": {
+"file": "near.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,x,y,s=1,m=1,lid=0,low=0,look=[0,0],p,iris='#7c3cb0'"
+},
+"T1": {
+"file": "one2.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s,c='#fff',o=1,a='middle',ls=.04,children"
+},
+"Fingers@rich4": {
+"file": "rich4.tsx",
+"what": "fingers of tissue, each with its own light side, a core of thin vessels and a row of round cells at its foot",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,y,h=90,w=62,c,f=1,core"
+},
+"Clinic@rooms": {
+"file": "rooms.tsx",
+"what": "old hospital: long low wing and a high middle house",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,s=1,t,sick,id",
+"from": [
+[
+"r1",
+14
+],
+[
+"r1",
+14
+],
+[
+"r1",
+15
+],
+[
+"r1",
+15
+],
+[
+"r1",
+17
+],
+[
+"r1",
+17
+]
+]
+},
+"Cone@tall1": {
+"file": "tall1.tsx",
+"what": "cone of mint light from the very top down on the seat; warm 0-1 = narrow to wide",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,o=1,warm=0",
+"from": [
+[
+"r5",
+20
+],
+[
+"r5",
+22
+]
+]
+},
+"Poster@three2": {
+"file": "three2.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,a=0,t=0,i=0,old=0"
+},
+"Cam@two1": {
+"file": "two1.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x=640,y=360,k=1,children"
+},
+"T1@two1": {
+"file": "two1.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s,c='#fff',o=1,a='middle',ls=.04,children"
+},
+"Stars@two1": {
+"file": "two1.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "n=70,t=0,h=380"
+},
+"Coin@two1": {
+"file": "two1.tsx",
+"what": "thick coin seen from the front; q = how far it is turned, 1 open .. 0 edge",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x=0,y=0,r=20,q=1,a=0,c=AU"
+},
+"Stack@two1": {
+"file": "two1.tsx",
+"what": "stack of lying coins, x,y = middle of its foot",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,n=6,r=26,c=AU,sd=1"
+},
+"Bundle@two1": {
+"file": "two1.tsx",
+"what": "bundle of notes, half from above",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,a=0,c=GN"
+},
+"HAT": {
+"file": "two1.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,a=0,p=PAL.man"
+},
+"Sun@water": {
+"file": "water.tsx",
+"what": "",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,s=1,t,look=[0,0],lid=0,sad=0",
+"from": [
+[
+"r11",
+12
+],
+[
+"r11",
+13
+]
+]
+},
+"Puffs@works": {
+"file": "works.tsx",
+"what": "soft puffs that leave a machine. r5 55",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,t,x,y,dir=1,c='#fce8a0',n=9",
+"from": [
+[
+"r5",
+55
+]
+]
+},
+"Press": {
+"file": "andrea3.tsx",
+"what": "great stamp seen a little from above, 0,0 = middle of its plate, plate as big as the photo",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "x,y,a=0,s=1,o=1",
+"from": [
+[
+"r6",
+11
+]
+]
+},
+"Press@light1": {
+"file": "light1.tsx",
+"what": "right hand that presses, seen from its BACK: nail of the long finger to us, thumb on the left beside it, three knuckles on the right. g = fingertip, a = direction, k = 0..1 how far the finger is bent ",
+"words": "",
+"mark": "new",
+"fault": "",
+"props": "id,g,a=-113,size=330,c=SK,sl=SLV",
+"from": [
+[
+"r6",
+11
 ]
 ]
 }

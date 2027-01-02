@@ -1,0 +1,947 @@
+{
+ "title": "The only light left on",
+ "lang": "en",
+ "digits": "en",
+ "w": 1080,
+ "h": 1920,
+ "start": 0,
+ "tail": 0,
+ "exam": true,
+ "fiction": true,
+ "pictures": {},
+ "rigs": {},
+ "duck": {
+  "hold": 1.0,
+  "low": 0.3
+ },
+ "lines": [
+  {
+   "id": "u01",
+   "text": "Every night at midnight, the whole city turns off its lights.",
+   "sec": 4.25,
+   "gap": 0
+  },
+  {
+   "id": "u02",
+   "text": "Nobody talks about why.",
+   "sec": 1.95,
+   "gap": 0
+  },
+  {
+   "id": "u03",
+   "text": "Tonight, you leave yours on.",
+   "sec": 2.55,
+   "gap": 0
+  },
+  {
+   "id": "u04",
+   "text": "Four million windows go dark. Yours is the only one left.",
+   "sec": 5.25,
+   "gap": 0
+  },
+  {
+   "id": "u05",
+   "text": "Then your phone rings.",
+   "sec": 1.85,
+   "gap": 0
+  },
+  {
+   "id": "u06",
+   "text": "It's your neighbor, whispering. Turn it off. Before it sees you.",
+   "sec": 5.35,
+   "gap": 0
+  },
+  {
+   "id": "u07",
+   "text": "Outside, something enormous is moving between the buildings.",
+   "sec": 3.7,
+   "gap": 0
+  },
+  {
+   "id": "u08",
+   "text": "And it isn't looking for you. It's looking for the light.",
+   "sec": 4.3,
+   "gap": 0
+  },
+  {
+   "id": "u09",
+   "text": "You reach for the switch.",
+   "sec": 1.05,
+   "gap": 0
+  },
+  {
+   "id": "u10",
+   "text": "But across the city, another window turns on. A child's window.",
+   "sec": 5.35,
+   "gap": 0
+  },
+  {
+   "id": "u11",
+   "text": "And the thing turns around.",
+   "sec": 2.2,
+   "gap": 0
+  },
+  {
+   "id": "u12",
+   "text": "Go dark, and you're safe.",
+   "sec": 2.1,
+   "gap": 0
+  },
+  {
+   "id": "u13",
+   "text": "Leave it on, and it comes to you instead.",
+   "sec": 3.1,
+   "gap": 0
+  },
+  {
+   "id": "u14",
+   "text": "So... do you turn it off?",
+   "sec": 2.95,
+   "gap": 0
+  }
+ ],
+ "scenes": [
+  {
+   "world": "storm-violet",
+   "id": "s01",
+   "lines": [
+    "u01"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "li_midnight",
+     "id": "li_midnight",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 4.25,
+     "cues": [
+      0.8,
+      1.4,
+      3.5
+     ]
+    }
+   ],
+   "tells": "a clock strikes twelve and every window of a city goes dark, one after the other",
+   "why": "strange rule in the first second",
+   "from": [
+    {
+     "film": "r7",
+     "shot": 21,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "city/street",
+     "at": 0,
+     "o": 0.35,
+     "d": 3
+    },
+    {
+     "kind": "note/church_bell",
+     "at": 0.8,
+     "o": 1
+    },
+    {
+     "kind": "switch/industrial",
+     "at": 1.5,
+     "o": 0.5
+    },
+    {
+     "kind": "switch/light",
+     "at": 1.9,
+     "o": 0.5
+    },
+    {
+     "kind": "switch/lamp",
+     "at": 2.3,
+     "o": 0.5
+    },
+    {
+     "kind": "switch/light",
+     "at": 2.7,
+     "o": 0.5
+    },
+    {
+     "kind": "switch/panel",
+     "at": 3.05,
+     "o": 0.5
+    },
+    {
+     "kind": "power_down/synth",
+     "at": 3.4,
+     "o": 0.5
+    }
+   ],
+   "joinSound": ""
+  },
+  {
+   "world": "dream-violet",
+   "id": "s02",
+   "lines": [
+    "u02"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "li_blinds",
+     "id": "li_blinds",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 1.95,
+     "cues": [
+      0.45,
+      0.95,
+      1.35
+     ]
+    }
+   ],
+   "tells": "three neighbours look out worried and pull their blinds down",
+   "why": "everybody knows, nobody says",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 0,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "slide",
+     "at": 0.55,
+     "o": 0.7
+    },
+    {
+     "kind": "slide",
+     "at": 1.05,
+     "o": 0.7
+    },
+    {
+     "kind": "slide",
+     "at": 1.45,
+     "o": 0.7
+    }
+   ],
+   "joinSound": ""
+  },
+  {
+   "world": "club-orange",
+   "id": "s03",
+   "lines": [
+    "u03"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "li_leave",
+     "id": "li_leave",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 2.55,
+     "cues": [
+      0.3,
+      1.05
+     ]
+    }
+   ],
+   "tells": "a finger reaches for the light switch, stops and goes away: the light stays on",
+   "why": "the viewer breaks the rule",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 11,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "whoosh",
+     "at": 0.15,
+     "o": 0.5
+    },
+    {
+     "kind": "switch/light",
+     "at": 1.35,
+     "o": 0.5
+    },
+    {
+     "kind": "switch/lamp",
+     "at": 1.6,
+     "o": 0.5
+    },
+    {
+     "kind": "switch/light",
+     "at": 1.85,
+     "o": 0.5
+    },
+    {
+     "kind": "heart/beat",
+     "at": 0.9,
+     "o": 1.6,
+     "d": 1.5
+    }
+   ],
+   "joinSound": ""
+  },
+  {
+   "world": "storm-violet",
+   "id": "s04",
+   "lines": [
+    "u04"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "li_only",
+     "id": "li_only",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 5.25,
+     "cues": [
+      0.7,
+      2.2,
+      3.5
+     ]
+    }
+   ],
+   "tells": "four million lit windows go out until a single one is left",
+   "why": "alone against a city",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 0,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "whoosh",
+     "at": 0.05,
+     "o": 0.5
+    },
+    {
+     "kind": "tick",
+     "at": 1.1,
+     "o": 0.6
+    },
+    {
+     "kind": "tick",
+     "at": 1.5,
+     "o": 0.6
+    },
+    {
+     "kind": "tick",
+     "at": 1.9,
+     "o": 0.6
+    },
+    {
+     "kind": "power_down/synth",
+     "at": 2.2,
+     "o": 0.7
+    },
+    {
+     "kind": "boom",
+     "at": 3.55,
+     "o": 0.6
+    },
+    {
+     "kind": "wind/window",
+     "at": 2.4,
+     "o": 0.5,
+     "d": 2.7
+    }
+   ],
+   "joinSound": ""
+  },
+  {
+   "world": "club-orange",
+   "id": "s05",
+   "lines": [
+    "u05"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "li_phone",
+     "id": "li_phone",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 1.85,
+     "cues": [
+      0.35
+     ]
+    }
+   ],
+   "tells": "a phone rings on a table, the neighbour is calling",
+   "why": "somebody knows",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 11,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "phone/vibrate",
+     "at": 0.35,
+     "o": 1.1,
+     "d": 0.7
+    },
+    {
+     "kind": "phone/vibrate",
+     "at": 1.3,
+     "o": 1.1,
+     "d": 0.5
+    }
+   ],
+   "joinSound": ""
+  },
+  {
+   "world": "teal-surface",
+   "id": "s06",
+   "lines": [
+    "u06"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "li_whisper",
+     "id": "li_whisper",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 5.35,
+     "cues": [
+      2.31,
+      2.95,
+      4.1,
+      4.5
+     ]
+    }
+   ],
+   "tells": "a scared man whispers into a phone in the dark, something with a yellow eye goes past behind the blind",
+   "why": "the warning",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 11,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "heart/beat",
+     "at": 1.5,
+     "o": 1.4,
+     "d": 1.4
+    },
+    {
+     "kind": "drone/dark",
+     "at": 2.6,
+     "o": 1.3
+    },
+    {
+     "kind": "floor/creak",
+     "at": 3.5,
+     "o": 0.6
+    },
+    {
+     "kind": "reverse_swell/dark",
+     "at": 4.1,
+     "o": 0.7
+    }
+   ],
+   "joinSound": ""
+  },
+  {
+   "world": "storm-violet",
+   "id": "s07",
+   "lines": [
+    "u07"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "li_between",
+     "id": "li_between",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 3.7,
+     "cues": [
+      1.1,
+      2.36,
+      2.72
+     ]
+    }
+   ],
+   "tells": "a giant arm with suckers pushes through a street between houses",
+   "why": "the danger is seen",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 68,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "whoosh-deep",
+     "at": 0.9,
+     "o": 0.9
+    },
+    {
+     "kind": "rumble/quake",
+     "at": 1.1,
+     "o": 0.8
+    },
+    {
+     "kind": "crash",
+     "at": 1.15,
+     "o": 0.45
+    },
+    {
+     "kind": "bear/growl",
+     "at": 2.2,
+     "o": 0.6,
+     "d": 1.5
+    }
+   ],
+   "joinSound": ""
+  },
+  {
+   "world": "storm-violet",
+   "id": "s08",
+   "lines": [
+    "u08"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "li_wants",
+     "id": "li_wants",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 4.3,
+     "cues": [
+      0.15,
+      1.2,
+      3.2
+     ]
+    }
+   ],
+   "tells": "a giant octopus looks at a street lamp and puts it out with its arm",
+   "why": "the turn: it wants the light",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 68,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "boom",
+     "at": 0.2,
+     "o": 0.7
+    },
+    {
+     "kind": "whoosh-deep",
+     "at": 2.75,
+     "o": 0.7
+    },
+    {
+     "kind": "bulb/burst",
+     "at": 3.32,
+     "o": 1.1
+    },
+    {
+     "kind": "boom/deep",
+     "at": 3.34,
+     "o": 0.8
+    }
+   ],
+   "joinSound": ""
+  },
+  {
+   "world": "club-orange",
+   "id": "s09",
+   "lines": [
+    "u09"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "li_reach",
+     "id": "li_reach",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 1.05,
+     "cues": [
+      0.08,
+      0.82
+     ]
+    }
+   ],
+   "tells": "a finger hurries to the light switch while the giant eye passes the window",
+   "why": "you could be safe",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 11,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "whoosh",
+     "at": 0.3,
+     "o": 0.7
+    }
+   ],
+   "joinSound": ""
+  },
+  {
+   "world": "honey",
+   "id": "s10",
+   "lines": [
+    "u10"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "li_child",
+     "id": "li_child",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 5.35,
+     "cues": [
+      2.35,
+      3.7
+     ]
+    }
+   ],
+   "tells": "far away in the dark city one more window lights up, a child waves from it",
+   "why": "somebody smaller is in danger",
+   "from": [
+    {
+     "film": "r10",
+     "shot": 1,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "wind/window",
+     "at": 0,
+     "o": 0.5,
+     "d": 2.3
+    },
+    {
+     "kind": "switch/light",
+     "at": 2.35,
+     "o": 1.1
+    },
+    {
+     "kind": "shine/air",
+     "at": 2.4,
+     "o": 0.5
+    },
+    {
+     "kind": "whoosh",
+     "at": 3.5,
+     "o": 0.6
+    },
+    {
+     "kind": "note/music_box",
+     "at": 3.75,
+     "o": 0.8
+    },
+    {
+     "kind": "note/music_box",
+     "at": 4.35,
+     "o": 0.6
+    }
+   ],
+   "joinSound": ""
+  },
+  {
+   "world": "blood",
+   "id": "s11",
+   "lines": [
+    "u11"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "li_turns",
+     "id": "li_turns",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 2.2,
+     "cues": [
+      0.75
+     ]
+    }
+   ],
+   "tells": "the giant turns its head to the small lit window",
+   "why": "the worst happens",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 68,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "whoosh-deep",
+     "at": 0.05,
+     "o": 0.6
+    },
+    {
+     "kind": "riser/dark",
+     "at": 0.75,
+     "o": 0.7
+    },
+    {
+     "kind": "rumble/quake",
+     "at": 0.9,
+     "o": 0.9
+    },
+    {
+     "kind": "bear/growl",
+     "at": 1.0,
+     "o": 0.8,
+     "d": 1.2
+    }
+   ],
+   "joinSound": ""
+  },
+  {
+   "world": "night",
+   "id": "s12",
+   "lines": [
+    "u12"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "li_safe",
+     "id": "li_safe",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 2.1,
+     "cues": [
+      0.4
+     ]
+    }
+   ],
+   "tells": "somebody switches the light off and watches the giant go away to the other window",
+   "why": "first choice and its price",
+   "from": [
+    {
+     "film": "r10",
+     "shot": 1,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "switch/light",
+     "at": 0.4,
+     "o": 1.2
+    },
+    {
+     "kind": "room_tone/quiet",
+     "at": 0.45,
+     "o": 0.6,
+     "d": 1.6
+    }
+   ],
+   "joinSound": ""
+  },
+  {
+   "world": "club-orange",
+   "id": "s13",
+   "lines": [
+    "u13"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "li_comes",
+     "id": "li_comes",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 3.1,
+     "cues": [
+      1.15,
+      1.9
+     ]
+    }
+   ],
+   "tells": "with the light on, the giant eye fills the window before a person",
+   "why": "second choice and its price",
+   "from": [
+    {
+     "film": "r5",
+     "shot": 68,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "riser/dark",
+     "at": 1.1,
+     "o": 0.8
+    },
+    {
+     "kind": "whoosh-deep",
+     "at": 1.5,
+     "o": 0.8
+    },
+    {
+     "kind": "crash",
+     "at": 1.9,
+     "o": 0.8
+    },
+    {
+     "kind": "glass/break",
+     "at": 1.95,
+     "o": 0.5
+    }
+   ],
+   "joinSound": ""
+  },
+  {
+   "world": "club-orange",
+   "id": "s14",
+   "lines": [
+    "u14"
+   ],
+   "before": 0,
+   "layers": [
+    {
+     "type": "object",
+     "kind": "li_choose",
+     "id": "li_choose",
+     "x": 360,
+     "y": 640,
+     "w": 720,
+     "idle": 0,
+     "depth": 0,
+     "quiet": true,
+     "dur": 2.95,
+     "cues": [
+      0.1,
+      2.2
+     ]
+    }
+   ],
+   "tells": "a finger trembles on the light switch between the giant eye and the small lit window of the child",
+   "why": "the viewer has to choose",
+   "from": [
+    {
+     "film": "r6",
+     "shot": 11,
+     "near": false,
+     "note": "light and depth studied there, own picture"
+    }
+   ],
+   "sound": [
+    {
+     "kind": "heart/beat",
+     "at": 0.1,
+     "o": 1,
+     "d": 2.6
+    },
+    {
+     "kind": "clock/ticktock",
+     "at": 1.6,
+     "o": 0.5,
+     "d": 1.2
+    }
+   ],
+   "joinSound": ""
+  }
+ ]
+}

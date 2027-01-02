@@ -599,3 +599,12 @@ A name is something you can wear: every scene shows that one idea with another t
 | n10_wide | near4 | a woman turns to us surprised, windows behind her go dark |
 | n10_toss | near4 | a big coin falls onto a pile and stands up, money towers grow |
 | n10_board n10_square n10_roots n10_world n10_grave n10_system n10_safes n10_empty n10_washers n10_posters n10_mountain n10_door n10_line n10_street n10_empire | near4 | the scene of the same name (n3_, n4_) with near shots and the change into the next scene; same cues |
+| li_midnight li_only | light1 | upright: tower clock strikes twelve, a town goes dark window by window; camera leaves one window, a counter runs from 4,000,000 to 1 |
+| li_blinds | light1 | upright: three neighbours look out, their blinds fall one after the other |
+| li_leave li_reach li_choose | light1 | upright: light switch near; the finger says no and goes, hurries, trembles; a giant eye in the window beside it |
+| li_phone li_whisper | light1 | upright: phone rings on a table, rings run in the tea; frightened face lit by a phone, a yellow eye goes past behind the blind |
+| li_between li_wants | light1 | upright: street in perspective, an arm with suckers comes down; giant octopus puts out a street lamp |
+| li_child li_turns | light1 | upright: a far window lights up, a child waves from it; the giant turns to it over the roofs |
+| li_safe li_comes | light1 | upright: somebody from behind before a window, light off and the giant goes; light on and its eye fills the glass |
+| Pieces: `Press` (right hand from its back that presses a button; use it instead of the old `Finger`, whose thumb showed the palm) `Giant` (head, two eyes, `turn`, `look`, `open`) `BigEye` (`see` = lit window mirrored) `Arms` with `chain` or `through` (arm that lives) `Blk` (house, `lit` per window) `Town` and `Street` (`dh` turns the hue) `Room` `Switch` `Nape` (head from behind) `hue` | light1 | for any night town, giant or room |
+| n10_town | near4 | the two glowing eyes of `n10_eyes` with money towers mirrored in them |
