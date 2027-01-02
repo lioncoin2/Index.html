@@ -48,3 +48,8 @@ Plan with words, facts, light and cue words: `film.json`. Scenes: `engine/src/th
 - Fault 6, the old man was young in two scenes: every picture of him passes `old={1}` and grey hair from `FM.grey`, also from behind.
 - Arrested people are understood by cuffs and an officer at each end; hands in a row alone read as holding hands. An empty room is not "they stopped waiting": show who leaves. A clue that travels must be a thing with a sign on it (a sheet with a cross), not a line of light.
 - Registry: colours of a scene list are written out (`'#..'`), scenes wrapped in `bridge(..)` stand one per line in a `JOIN` block, the main list stays on one line; otherwise `film.py` and `parts.py` do not find them.
+- Second round of the keepers: cuffs must close round the wrist (a band across the sleeve end, both hands apart, a short chain), rings beside a hand read as spectacles. Men in a row all face ONE way; where two face each other in the middle their hands and noses collide.
+- A line that is cut needs three things to be read: a flash at the cut, the lower half falling, the upper half pulled up. Lines that only go limp are not seen.
+- A heartbeat without its owner is a puzzle: put the face behind it.
+- A head over a table edge needs neck and shoulders above the edge; smaller head, same place. The body-keeper let it pass, the eye on the contact sheet did not: look at the contact sheet yourself before the full render.
+- Threads over a dark ring: `ffmpeg` with four big pictures crashed once without a picture; the old file was then read as the new one. Look at the time of a file before trusting it.
